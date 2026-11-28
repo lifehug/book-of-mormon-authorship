@@ -228,3 +228,12 @@ def test_judged_summary_counts_and_gloss_table():
     )
     assert g["alternatives_with_closer_of_rule_and_model"]["median"] == 1
     assert pub["unparsed"] == [] and priv[0]["set"] == 11
+
+
+def test_mapping_ids_and_yes_no():
+    from lab.utoaztecan import mapping_id, parse_yes_no
+
+    assert mapping_id("oshl", "2", {"id": "H6083"}) == "map-oshl-2-H6083"
+    assert parse_yes_no("YES. The glosses...") == "YES"
+    assert parse_yes_no("\n**No**, because") == "NO"
+    assert parse_yes_no("It depends") is None

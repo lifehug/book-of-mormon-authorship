@@ -26,6 +26,7 @@ Usage::
     python -m lab.utoaztecan run        # both, then targets -> data/lab/setting/uto_aztecan
     python -m lab.utoaztecan vocabulary # his Comparative Vocabulary (lab.utoaztecan_vocab)
     python -m lab.utoaztecan vocabulary-rerun  # one pair per meaning, multi-branch sets
+    python -m lab.utoaztecan mappings   # rerun with only the meaning mappings judged right
 """
 
 from __future__ import annotations
@@ -367,6 +368,7 @@ class Data:
         self.cache: dict[str, dict] = {}
         self._wold = self._nel = self._asjp = self._gh = None
         self.concept_keys, self.concept_names = self._concept_index()
+        self.keep_mapping: dict[str, set[str]] | None = None  # which -> job ids judged right
 
     # -- sources --
     def wold(self):
@@ -471,7 +473,11 @@ class Data:
         if key not in self.cache:
             entries = strong_entries() if which == "oshl" else coptic_entries()
             self.cache[key] = map_lexicon(entries, self.concept_keys)
-        return self.cache[key]
+        got = self.cache[key]
+        if self.keep_mapping is None:
+            return got
+        keep = self.keep_mapping.get(which, set())
+        return {c: e for c, e in got.items() if mapping_id(which, c, e) in keep}
 
 
 # ---------------------------------------------------------------------------------------------
@@ -1584,19 +1590,22 @@ def check(cfg: dict, data: Data | None = None) -> dict:
     }
 
 
-def run(cfg: dict) -> dict:
+def run(cfg: dict, data: Data | None = None, write: bool = True) -> dict:
+    """The whole test; ``write=False`` (the mappings rerun) leaves the private job files alone."""
     u = cfg["lab"]["utoaztecan"]
-    data = Data(cfg)
+    data = data or Data(cfg)
     res: dict = {"settings": u}
-    try:
-        public, records, jobs = his_way(cfg)
-        res["his_way"] = public
-        _write_private(records, jobs)
-    except (OSError, StopIteration, subprocess.CalledProcessError) as exc:
-        res["his_way"] = {"state": f"not attempted ({type(exc).__name__})"}
+    if write:
+        try:
+            public, records, jobs = his_way(cfg)
+            res["his_way"] = public
+            _write_private(records, jobs)
+        except (OSError, StopIteration, subprocess.CalledProcessError) as exc:
+            res["his_way"] = {"state": f"not attempted ({type(exc).__name__})"}
     chk = check(cfg, data)
     res["known_answer"] = chk
-    _write_mapping_jobs(data)
+    if write:
+        _write_mapping_jobs(data)
     passed = {n for n, c in chk["by_size"].items() if c["passed"]}
     if not passed:
         res["stopped"] = (
@@ -1649,6 +1658,75 @@ def _write_private(records: list[dict], jobs: list[dict]) -> None:
     out(PRIV / "judge_his_way.jsonl").write_text(js, encoding="utf-8")
 
 
+def mapping_id(which: str, cid: str, e: dict) -> str:
+    """The judge question id of one lexicon-to-meaning mapping."""
+    return f"map-{which}-{cid}-{e['id']}"
+
+
+def parse_yes_no(reply: str) -> str | None:
+    m = re.match(r"\W*(YES|NO)\b", (reply or "").strip(), re.I)
+    return m.group(1).upper() if m else None
+
+
+def mappings(cfg: dict) -> dict:
+    """The rule's Coptic and Hebrew meaning mappings as the model read them (simulated), and the
+    whole run again with only the mappings read as right, beside the first run's verdicts."""
+    data = Data(cfg)
+    ans = {}
+    path = PRIV / "answers_mappings.jsonl"
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            r = json.loads(line)
+            ans[r["id"]] = r["reply"]
+    counts: dict = {}
+    keep: dict[str, set[str]] = {}
+    for which in ("oshl", "cdo"):
+        try:
+            mapped = data.lexicon_map(which)
+        except OSError:
+            continue
+        c = {"mapped": len(mapped), "yes": 0, "no": 0, "open": 0, "unreadable": 0}
+        keep[which] = set()
+        for cid, e in mapped.items():
+            jid = mapping_id(which, cid, e)
+            if jid not in ans:
+                c["open"] += 1
+                continue
+            v = parse_yes_no(ans[jid])
+            if v is None:
+                c["unreadable"] += 1
+            elif v == "YES":
+                c["yes"] += 1
+                keep[which].add(jid)
+            else:
+                c["no"] += 1
+        c["yes_share"] = round(c["yes"] / c["mapped"], 4) if c["mapped"] else None
+        counts[which] = c
+    res: dict = {
+        "label": "SIMULATED: each mapping read by an AI model (lab.judge, sonnet)",
+        "mappings": counts,
+    }
+    if any(c["open"] or c["unreadable"] for c in counts.values()):
+        res["state"] = "not rerun: mappings open or unreadable; re-ask them first"
+        return res
+    data.keep_mapping = keep
+    again = run(cfg, data, write=False)
+    first = json.loads((OUT / "result.json").read_text())
+    side = {}
+    t1, t2 = first.get("targets") or {}, again.get("targets") or {}
+    for name in sorted(set(t1) | set(t2)):
+        a, b = t1.get(name, {}), t2.get(name, {})
+        side[name] = {
+            "first": {k: a.get(k) for k in ("n", "p", "p_holm", "verdict")},
+            "checked_mappings": {k: b.get(k) for k in ("n", "p", "p_holm", "verdict")},
+        }
+    res["targets"] = side
+    res["not_scored_first"] = first.get("targets_not_scored")
+    res["not_scored_checked"] = again.get("targets_not_scored")
+    res["stopped_checked"] = again.get("stopped")
+    return res
+
+
 def _write_mapping_jobs(data: Data) -> None:
     """Questions for the paced judge (simulated): is each lexicon-to-meaning mapping right?"""
     jobs = []
@@ -1681,7 +1759,15 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument(
         "cmd",
-        choices=["his-way", "his-way-judged", "check", "run", "vocabulary", "vocabulary-rerun"],
+        choices=[
+            "his-way",
+            "his-way-judged",
+            "check",
+            "run",
+            "vocabulary",
+            "vocabulary-rerun",
+            "mappings",
+        ],
     )
     a = ap.parse_args(argv)
     if a.cmd == "vocabulary":
@@ -1707,6 +1793,13 @@ def main(argv: list[str] | None = None) -> int:
         brief = {k: v for k, v in public.items() if k != "judged_sets"}
         print(json.dumps(brief | {"judged": {k: v for k, v in public["judged_sets"].items()
                                              if k != "per_set"}}, indent=1))  # fmt: skip
+        return 0
+    if a.cmd == "mappings":
+        res = _stamp(mappings(cfg))
+        out(OUT / "mappings.json").write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps({k: v for k, v in res.items() if k != "targets"}, indent=1))
+        for name, r in (res.get("targets") or {}).items():
+            print(name, r["first"], "->", r["checked_mappings"])
         return 0
     if a.cmd == "check":
         res = _stamp(check(cfg))
