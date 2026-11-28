@@ -70,6 +70,8 @@ def test_parse_first_and_second_and_letters():
     assert tw.parse_first("S,H,M") == ("S", "H", "M")
     assert tw.parse_first("Answer: o , b , e") == ("O", "B", "E")
     assert tw.parse_first("I think the people have it") is None
+    assert tw.parse_first("W,X,U") == ("N", "X", "U")
+    assert tw.parse_first("W,W,M") is None and tw.parse_first("A,X,A") is None
     assert tw.parse_second("others has main") == ("O", "H", "M")
     assert tw.parse_second("OWNER: people STATE: other sense PLACE: unclear") == ("S", "W", "U")
     assert tw.parse_letter("B", "ABCDE") == "B" and tw.parse_letter("maybe", "YN") is None

@@ -646,8 +646,15 @@ _P2 = {"main": "M", "elsewhere": "E", "unclear": "U"}
 
 
 def parse_first(reply: str) -> tuple[str, str, str] | None:
-    m = re.search(r"\b([SOAFPN])\s*,\s*([HLBXW])\s*,\s*([MEU])\b", reply.upper())
-    return (m.group(1), m.group(2), m.group(3)) if m else None
+    """(whose, state, place). A reply whose state is X (states nothing) but whose first letter
+    is not a whose code, as in "W,X,U" (BOM-109, 2026-11-28: six replies came back so through
+    five askings), is read as nobody's and stating nothing: with X, whose cannot change a score."""
+    up = reply.upper()
+    m = re.search(r"\b([SOAFPN])\s*,\s*([HLBXW])\s*,\s*([MEU])\b", up)
+    if m:
+        return (m.group(1), m.group(2), m.group(3))
+    m = re.search(r"\b[A-Z]\s*,\s*X\s*,\s*([MEU])\b", up)
+    return ("N", "X", m.group(1)) if m else None
 
 
 def parse_second(reply: str) -> tuple[str, str, str] | None:
