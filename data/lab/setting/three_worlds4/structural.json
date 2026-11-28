@@ -1,0 +1,1583 @@
+{
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-109 fourth design); the third design's answers, read under each variant",
+ "variants": {
+  "third_recomputed": {
+   "settings": {
+    "absence": "third",
+    "drop_news": false,
+    "kept": "third"
+   },
+   "features_kept": 20,
+   "kept": [
+    "chariots",
+    "asses_camels",
+    "cattle",
+    "sheep_goats",
+    "swine",
+    "vine_olive_fig",
+    "iron_steel",
+    "silk_linen",
+    "plough",
+    "tents",
+    "maize",
+    "cacao",
+    "maguey_pulque",
+    "feathers",
+    "turkeys",
+    "dogs_eaten",
+    "pyramids",
+    "causeways",
+    "canoes",
+    "printing"
+   ],
+   "unsettled": 23,
+   "known_passed": "4 of 8",
+   "diaz_passes": false,
+   "known": {
+    "kjv_kings": {
+     "sides_with": "near_east",
+     "lead": 6,
+     "agree": {
+      "near_east": 15,
+      "mesoamerica": 1,
+      "america_1820s": 5,
+      "contemporary": 9
+     },
+     "resample_lead_share": {
+      "near_east": 0.9995,
+      "tie": 0.0005
+     },
+     "stated": 15,
+     "passes": true,
+     "misses": []
+    },
+    "josephus_wars_whiston": {
+     "sides_with": "near_east",
+     "lead": 5,
+     "agree": {
+      "near_east": 12,
+      "mesoamerica": 1,
+      "america_1820s": 4,
+      "contemporary": 7
+     },
+     "resample_lead_share": {
+      "near_east": 0.9985,
+      "tie": 0.0015
+     },
+     "stated": 12,
+     "passes": true,
+     "misses": []
+    },
+    "brinton_annals_cakchiquels_1885": {
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 3,
+      "america_1820s": 2,
+      "contemporary": 1
+     },
+     "resample_lead_share": {
+      "mesoamerica": 0.6925,
+      "tie": 0.3075
+     },
+     "stated": 3,
+     "passes": false,
+     "misses": []
+    },
+    "bernal_diaz_keatinge_1800": {
+     "sides_with": "mesoamerica",
+     "lead": 3,
+     "agree": {
+      "near_east": 6,
+      "mesoamerica": 13,
+      "america_1820s": 9,
+      "contemporary": 10
+     },
+     "resample_lead_share": {
+      "contemporary": 0.165,
+      "mesoamerica": 0.745,
+      "near_east": 0.0005,
+      "tie": 0.0895
+     },
+     "stated": 18,
+     "passes": false,
+     "misses": [
+      "cattle",
+      "pyramids",
+      "silk_linen",
+      "swine",
+      "turkeys"
+     ]
+    },
+    "gage_english_american_1648": {
+     "sides_with": "contemporary",
+     "lead": 2,
+     "agree": {
+      "near_east": 7,
+      "mesoamerica": 7,
+      "america_1820s": 5,
+      "contemporary": 9
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.0065,
+      "contemporary": 0.5255,
+      "mesoamerica": 0.171,
+      "near_east": 0.119,
+      "tie": 0.178
+     },
+     "stated": 14,
+     "passes": true,
+     "misses": [
+      "asses_camels",
+      "cattle",
+      "maguey_pulque",
+      "silk_linen",
+      "swine",
+      "turkeys",
+      "vine_olive_fig"
+     ]
+    },
+    "spalding_manuscript_story": {
+     "sides_with": "america_1820s",
+     "lead": 4,
+     "agree": {
+      "near_east": 8,
+      "mesoamerica": 8,
+      "america_1820s": 12,
+      "contemporary": 6
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.823,
+      "contemporary": 0.003,
+      "near_east": 0.0985,
+      "tie": 0.0755
+     },
+     "stated": 16,
+     "passes": false,
+     "misses": [
+      "maize",
+      "plough",
+      "pyramids",
+      "turkeys"
+     ]
+    },
+    "view_of_the_hebrews_1825": {
+     "sides_with": "america_1820s",
+     "lead": 3,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 9,
+      "america_1820s": 12,
+      "contemporary": 5
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.9715,
+      "tie": 0.0285
+     },
+     "stated": 12,
+     "passes": true,
+     "misses": []
+    },
+    "mathews_behemoth_1839": {
+     "sides_with": "america_1820s",
+     "lead": 1,
+     "agree": {
+      "near_east": 6,
+      "mesoamerica": 6,
+      "america_1820s": 7,
+      "contemporary": 6
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.3155,
+      "contemporary": 0.1435,
+      "mesoamerica": 0.0855,
+      "near_east": 0.15,
+      "tie": 0.3055
+     },
+     "stated": 12,
+     "passes": false,
+     "misses": [
+      "canoes",
+      "chariots",
+      "pyramids",
+      "silk_linen",
+      "tents"
+     ]
+    }
+   }
+  },
+  "D1_explicit": {
+   "settings": {
+    "absence": "explicit",
+    "drop_news": false,
+    "kept": "third"
+   },
+   "features_kept": 2,
+   "kept": [
+    "cattle",
+    "iron_steel"
+   ],
+   "unsettled": 37,
+   "known_passed": "0 of 8",
+   "diaz_passes": false,
+   "known": {
+    "kjv_kings": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 2,
+     "passes": false,
+     "misses": []
+    },
+    "josephus_wars_whiston": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 2,
+     "passes": false,
+     "misses": []
+    },
+    "brinton_annals_cakchiquels_1885": {
+     "sides_with": "tie: ",
+     "lead": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "resample_lead_share": {},
+     "stated": 0,
+     "passes": false,
+     "misses": []
+    },
+    "bernal_diaz_keatinge_1800": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 1,
+     "passes": false,
+     "misses": [
+      "cattle"
+     ]
+    },
+    "gage_english_american_1648": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 1,
+     "passes": false,
+     "misses": [
+      "cattle"
+     ]
+    },
+    "spalding_manuscript_story": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 1,
+     "passes": false,
+     "misses": []
+    },
+    "view_of_the_hebrews_1825": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 1,
+     "passes": false,
+     "misses": []
+    },
+    "mathews_behemoth_1839": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 1,
+     "passes": false,
+     "misses": []
+    }
+   }
+  },
+  "D1_silence_nonfiction": {
+   "settings": {
+    "absence": "silence_nonfiction",
+    "drop_news": false,
+    "kept": "third"
+   },
+   "features_kept": 19,
+   "kept": [
+    "chariots",
+    "asses_camels",
+    "sheep_goats",
+    "swine",
+    "vine_olive_fig",
+    "iron_steel",
+    "plough",
+    "hebrew_rites",
+    "tents",
+    "maize",
+    "cacao",
+    "maguey_pulque",
+    "feathers",
+    "turkeys",
+    "dogs_eaten",
+    "pyramids",
+    "causeways",
+    "canoes",
+    "printing"
+   ],
+   "unsettled": 24,
+   "known_passed": "5 of 8",
+   "diaz_passes": true,
+   "known": {
+    "kjv_kings": {
+     "sides_with": "near_east",
+     "lead": 6,
+     "agree": {
+      "near_east": 15,
+      "mesoamerica": 1,
+      "america_1820s": 6,
+      "contemporary": 9
+     },
+     "resample_lead_share": {
+      "near_east": 1.0
+     },
+     "stated": 15,
+     "passes": true,
+     "misses": []
+    },
+    "josephus_wars_whiston": {
+     "sides_with": "near_east",
+     "lead": 5,
+     "agree": {
+      "near_east": 11,
+      "mesoamerica": 1,
+      "america_1820s": 5,
+      "contemporary": 6
+     },
+     "resample_lead_share": {
+      "near_east": 0.997,
+      "tie": 0.003
+     },
+     "stated": 11,
+     "passes": true,
+     "misses": []
+    },
+    "brinton_annals_cakchiquels_1885": {
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 3,
+      "america_1820s": 2,
+      "contemporary": 1
+     },
+     "resample_lead_share": {
+      "mesoamerica": 0.6925,
+      "tie": 0.3075
+     },
+     "stated": 3,
+     "passes": false,
+     "misses": []
+    },
+    "bernal_diaz_keatinge_1800": {
+     "sides_with": "mesoamerica",
+     "lead": 5,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 14,
+      "america_1820s": 9,
+      "contemporary": 8
+     },
+     "resample_lead_share": {
+      "contemporary": 0.028,
+      "mesoamerica": 0.943,
+      "tie": 0.029
+     },
+     "stated": 17,
+     "passes": true,
+     "misses": [
+      "pyramids",
+      "swine",
+      "turkeys"
+     ]
+    },
+    "gage_english_american_1648": {
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "agree": {
+      "near_east": 5,
+      "mesoamerica": 8,
+      "america_1820s": 5,
+      "contemporary": 7
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.011,
+      "contemporary": 0.2325,
+      "mesoamerica": 0.5095,
+      "near_east": 0.0765,
+      "tie": 0.1705
+     },
+     "stated": 13,
+     "passes": true,
+     "misses": [
+      "asses_camels",
+      "maguey_pulque",
+      "swine",
+      "turkeys",
+      "vine_olive_fig"
+     ]
+    },
+    "spalding_manuscript_story": {
+     "sides_with": "america_1820s",
+     "lead": 1,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 2,
+      "america_1820s": 3,
+      "contemporary": 1
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.4325,
+      "near_east": 0.1765,
+      "tie": 0.391
+     },
+     "stated": 4,
+     "passes": false,
+     "misses": [
+      "plough"
+     ]
+    },
+    "view_of_the_hebrews_1825": {
+     "sides_with": "america_1820s",
+     "lead": 4,
+     "agree": {
+      "near_east": 5,
+      "mesoamerica": 8,
+      "america_1820s": 12,
+      "contemporary": 6
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.992,
+      "tie": 0.008
+     },
+     "stated": 12,
+     "passes": true,
+     "misses": []
+    },
+    "mathews_behemoth_1839": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 1,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.2305,
+      "tie": 0.7695
+     },
+     "stated": 3,
+     "passes": false,
+     "misses": [
+      "chariots"
+     ]
+    }
+   }
+  },
+  "D4_no_newspapers": {
+   "settings": {
+    "absence": "third",
+    "drop_news": true,
+    "kept": "third"
+   },
+   "features_kept": 20,
+   "kept": [
+    "chariots",
+    "asses_camels",
+    "cattle",
+    "sheep_goats",
+    "swine",
+    "vine_olive_fig",
+    "iron_steel",
+    "silk_linen",
+    "plough",
+    "tents",
+    "maize",
+    "cacao",
+    "maguey_pulque",
+    "feathers",
+    "turkeys",
+    "dogs_eaten",
+    "pyramids",
+    "causeways",
+    "canoes",
+    "printing"
+   ],
+   "unsettled": 23,
+   "known_passed": "4 of 8",
+   "diaz_passes": false,
+   "known": {
+    "kjv_kings": {
+     "sides_with": "near_east",
+     "lead": 6,
+     "agree": {
+      "near_east": 15,
+      "mesoamerica": 1,
+      "america_1820s": 5,
+      "contemporary": 9
+     },
+     "resample_lead_share": {
+      "near_east": 0.9995,
+      "tie": 0.0005
+     },
+     "stated": 15,
+     "passes": true,
+     "misses": []
+    },
+    "josephus_wars_whiston": {
+     "sides_with": "near_east",
+     "lead": 5,
+     "agree": {
+      "near_east": 12,
+      "mesoamerica": 1,
+      "america_1820s": 4,
+      "contemporary": 7
+     },
+     "resample_lead_share": {
+      "near_east": 0.9985,
+      "tie": 0.0015
+     },
+     "stated": 12,
+     "passes": true,
+     "misses": []
+    },
+    "brinton_annals_cakchiquels_1885": {
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 3,
+      "america_1820s": 2,
+      "contemporary": 1
+     },
+     "resample_lead_share": {
+      "mesoamerica": 0.6925,
+      "tie": 0.3075
+     },
+     "stated": 3,
+     "passes": false,
+     "misses": []
+    },
+    "bernal_diaz_keatinge_1800": {
+     "sides_with": "mesoamerica",
+     "lead": 3,
+     "agree": {
+      "near_east": 6,
+      "mesoamerica": 13,
+      "america_1820s": 9,
+      "contemporary": 10
+     },
+     "resample_lead_share": {
+      "contemporary": 0.165,
+      "mesoamerica": 0.745,
+      "near_east": 0.0005,
+      "tie": 0.0895
+     },
+     "stated": 18,
+     "passes": false,
+     "misses": [
+      "cattle",
+      "pyramids",
+      "silk_linen",
+      "swine",
+      "turkeys"
+     ]
+    },
+    "gage_english_american_1648": {
+     "sides_with": "contemporary",
+     "lead": 2,
+     "agree": {
+      "near_east": 7,
+      "mesoamerica": 7,
+      "america_1820s": 5,
+      "contemporary": 9
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.0065,
+      "contemporary": 0.5255,
+      "mesoamerica": 0.171,
+      "near_east": 0.119,
+      "tie": 0.178
+     },
+     "stated": 14,
+     "passes": true,
+     "misses": [
+      "asses_camels",
+      "cattle",
+      "maguey_pulque",
+      "silk_linen",
+      "swine",
+      "turkeys",
+      "vine_olive_fig"
+     ]
+    },
+    "spalding_manuscript_story": {
+     "sides_with": "america_1820s",
+     "lead": 4,
+     "agree": {
+      "near_east": 8,
+      "mesoamerica": 8,
+      "america_1820s": 12,
+      "contemporary": 6
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.823,
+      "contemporary": 0.003,
+      "near_east": 0.0985,
+      "tie": 0.0755
+     },
+     "stated": 16,
+     "passes": false,
+     "misses": [
+      "maize",
+      "plough",
+      "pyramids",
+      "turkeys"
+     ]
+    },
+    "view_of_the_hebrews_1825": {
+     "sides_with": "america_1820s",
+     "lead": 3,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 9,
+      "america_1820s": 12,
+      "contemporary": 5
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.9715,
+      "tie": 0.0285
+     },
+     "stated": 12,
+     "passes": true,
+     "misses": []
+    },
+    "mathews_behemoth_1839": {
+     "sides_with": "america_1820s",
+     "lead": 1,
+     "agree": {
+      "near_east": 6,
+      "mesoamerica": 6,
+      "america_1820s": 7,
+      "contemporary": 6
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.3155,
+      "contemporary": 0.1435,
+      "mesoamerica": 0.0855,
+      "near_east": 0.15,
+      "tie": 0.3055
+     },
+     "stated": 12,
+     "passes": false,
+     "misses": [
+      "canoes",
+      "chariots",
+      "pyramids",
+      "silk_linen",
+      "tents"
+     ]
+    }
+   }
+  },
+  "D5_two_of_three": {
+   "settings": {
+    "absence": "third",
+    "drop_news": false,
+    "kept": "two_of_three"
+   },
+   "features_kept": 28,
+   "kept": [
+    "chariots",
+    "asses_camels",
+    "cattle",
+    "sheep_goats",
+    "swine",
+    "vine_olive_fig",
+    "iron_steel",
+    "brass_bronze",
+    "silk_linen",
+    "plough",
+    "hebrew_rites",
+    "tents",
+    "maize",
+    "beans_squash_chili",
+    "cacao",
+    "maguey_pulque",
+    "cotton",
+    "feathers",
+    "obsidian",
+    "turkeys",
+    "dogs_eaten",
+    "pyramids",
+    "cement",
+    "causeways",
+    "codices",
+    "canoes",
+    "vanished_race",
+    "printing"
+   ],
+   "unsettled": 8,
+   "known_passed": "4 of 8",
+   "diaz_passes": false,
+   "known": {
+    "kjv_kings": {
+     "sides_with": "near_east",
+     "lead": 8,
+     "agree": {
+      "near_east": 19,
+      "mesoamerica": 1,
+      "america_1820s": 7,
+      "contemporary": 11
+     },
+     "resample_lead_share": {
+      "contemporary": 0.001,
+      "near_east": 0.997,
+      "tie": 0.002
+     },
+     "stated": 20,
+     "passes": true,
+     "misses": []
+    },
+    "josephus_wars_whiston": {
+     "sides_with": "near_east",
+     "lead": 7,
+     "agree": {
+      "near_east": 16,
+      "mesoamerica": 1,
+      "america_1820s": 6,
+      "contemporary": 9
+     },
+     "resample_lead_share": {
+      "contemporary": 0.004,
+      "near_east": 0.992,
+      "tie": 0.004
+     },
+     "stated": 17,
+     "passes": true,
+     "misses": [
+      "vanished_race"
+     ]
+    },
+    "brinton_annals_cakchiquels_1885": {
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 3,
+      "america_1820s": 3,
+      "contemporary": 2
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.252,
+      "mesoamerica": 0.3695,
+      "tie": 0.3785
+     },
+     "stated": 4,
+     "passes": false,
+     "misses": []
+    },
+    "bernal_diaz_keatinge_1800": {
+     "sides_with": "mesoamerica",
+     "lead": 4,
+     "agree": {
+      "near_east": 7,
+      "mesoamerica": 16,
+      "america_1820s": 11,
+      "contemporary": 12
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.0065,
+      "contemporary": 0.121,
+      "mesoamerica": 0.8065,
+      "near_east": 0.002,
+      "tie": 0.064
+     },
+     "stated": 23,
+     "passes": false,
+     "misses": [
+      "cattle",
+      "obsidian",
+      "pyramids",
+      "silk_linen",
+      "swine",
+      "turkeys"
+     ]
+    },
+    "gage_english_american_1648": {
+     "sides_with": "contemporary",
+     "lead": 2,
+     "agree": {
+      "near_east": 7,
+      "mesoamerica": 9,
+      "america_1820s": 7,
+      "contemporary": 11
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.029,
+      "contemporary": 0.6195,
+      "mesoamerica": 0.1765,
+      "near_east": 0.027,
+      "tie": 0.148
+     },
+     "stated": 18,
+     "passes": true,
+     "misses": [
+      "asses_camels",
+      "cattle",
+      "cement",
+      "maguey_pulque",
+      "silk_linen",
+      "swine",
+      "turkeys",
+      "vine_olive_fig"
+     ]
+    },
+    "spalding_manuscript_story": {
+     "sides_with": "america_1820s",
+     "lead": 5,
+     "agree": {
+      "near_east": 8,
+      "mesoamerica": 10,
+      "america_1820s": 15,
+      "contemporary": 10
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.8515,
+      "contemporary": 0.0505,
+      "mesoamerica": 0.019,
+      "near_east": 0.012,
+      "tie": 0.067
+     },
+     "stated": 22,
+     "passes": false,
+     "misses": [
+      "brass_bronze",
+      "maize",
+      "plough",
+      "pyramids",
+      "turkeys"
+     ]
+    },
+    "view_of_the_hebrews_1825": {
+     "sides_with": "america_1820s",
+     "lead": 5,
+     "agree": {
+      "near_east": 6,
+      "mesoamerica": 10,
+      "america_1820s": 15,
+      "contemporary": 9
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.97,
+      "contemporary": 0.015,
+      "near_east": 0.0005,
+      "tie": 0.0145
+     },
+     "stated": 18,
+     "passes": true,
+     "misses": [
+      "beans_squash_chili",
+      "brass_bronze"
+     ]
+    },
+    "mathews_behemoth_1839": {
+     "sides_with": "america_1820s",
+     "lead": 2,
+     "agree": {
+      "near_east": 8,
+      "mesoamerica": 6,
+      "america_1820s": 10,
+      "contemporary": 8
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.5285,
+      "contemporary": 0.1165,
+      "mesoamerica": 0.0055,
+      "near_east": 0.1655,
+      "tie": 0.184
+     },
+     "stated": 16,
+     "passes": false,
+     "misses": [
+      "canoes",
+      "chariots",
+      "pyramids",
+      "silk_linen",
+      "tents"
+     ]
+    }
+   }
+  },
+  "D4_D5": {
+   "settings": {
+    "absence": "third",
+    "drop_news": true,
+    "kept": "two_of_three"
+   },
+   "features_kept": 28,
+   "kept": [
+    "chariots",
+    "asses_camels",
+    "cattle",
+    "sheep_goats",
+    "swine",
+    "vine_olive_fig",
+    "iron_steel",
+    "brass_bronze",
+    "silk_linen",
+    "plough",
+    "hebrew_rites",
+    "tents",
+    "maize",
+    "beans_squash_chili",
+    "cacao",
+    "maguey_pulque",
+    "cotton",
+    "feathers",
+    "obsidian",
+    "turkeys",
+    "dogs_eaten",
+    "pyramids",
+    "cement",
+    "causeways",
+    "codices",
+    "canoes",
+    "vanished_race",
+    "printing"
+   ],
+   "unsettled": 8,
+   "known_passed": "4 of 8",
+   "diaz_passes": false,
+   "known": {
+    "kjv_kings": {
+     "sides_with": "near_east",
+     "lead": 8,
+     "agree": {
+      "near_east": 19,
+      "mesoamerica": 1,
+      "america_1820s": 7,
+      "contemporary": 11
+     },
+     "resample_lead_share": {
+      "contemporary": 0.001,
+      "near_east": 0.997,
+      "tie": 0.002
+     },
+     "stated": 20,
+     "passes": true,
+     "misses": []
+    },
+    "josephus_wars_whiston": {
+     "sides_with": "near_east",
+     "lead": 7,
+     "agree": {
+      "near_east": 16,
+      "mesoamerica": 1,
+      "america_1820s": 6,
+      "contemporary": 9
+     },
+     "resample_lead_share": {
+      "contemporary": 0.004,
+      "near_east": 0.992,
+      "tie": 0.004
+     },
+     "stated": 17,
+     "passes": true,
+     "misses": [
+      "vanished_race"
+     ]
+    },
+    "brinton_annals_cakchiquels_1885": {
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 3,
+      "america_1820s": 3,
+      "contemporary": 2
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.252,
+      "mesoamerica": 0.3695,
+      "tie": 0.3785
+     },
+     "stated": 4,
+     "passes": false,
+     "misses": []
+    },
+    "bernal_diaz_keatinge_1800": {
+     "sides_with": "mesoamerica",
+     "lead": 4,
+     "agree": {
+      "near_east": 7,
+      "mesoamerica": 16,
+      "america_1820s": 11,
+      "contemporary": 12
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.0065,
+      "contemporary": 0.121,
+      "mesoamerica": 0.8065,
+      "near_east": 0.002,
+      "tie": 0.064
+     },
+     "stated": 23,
+     "passes": false,
+     "misses": [
+      "cattle",
+      "obsidian",
+      "pyramids",
+      "silk_linen",
+      "swine",
+      "turkeys"
+     ]
+    },
+    "gage_english_american_1648": {
+     "sides_with": "contemporary",
+     "lead": 2,
+     "agree": {
+      "near_east": 7,
+      "mesoamerica": 9,
+      "america_1820s": 7,
+      "contemporary": 11
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.029,
+      "contemporary": 0.6195,
+      "mesoamerica": 0.1765,
+      "near_east": 0.027,
+      "tie": 0.148
+     },
+     "stated": 18,
+     "passes": true,
+     "misses": [
+      "asses_camels",
+      "cattle",
+      "cement",
+      "maguey_pulque",
+      "silk_linen",
+      "swine",
+      "turkeys",
+      "vine_olive_fig"
+     ]
+    },
+    "spalding_manuscript_story": {
+     "sides_with": "america_1820s",
+     "lead": 5,
+     "agree": {
+      "near_east": 8,
+      "mesoamerica": 10,
+      "america_1820s": 15,
+      "contemporary": 10
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.8515,
+      "contemporary": 0.0505,
+      "mesoamerica": 0.019,
+      "near_east": 0.012,
+      "tie": 0.067
+     },
+     "stated": 22,
+     "passes": false,
+     "misses": [
+      "brass_bronze",
+      "maize",
+      "plough",
+      "pyramids",
+      "turkeys"
+     ]
+    },
+    "view_of_the_hebrews_1825": {
+     "sides_with": "america_1820s",
+     "lead": 5,
+     "agree": {
+      "near_east": 6,
+      "mesoamerica": 10,
+      "america_1820s": 15,
+      "contemporary": 9
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.97,
+      "contemporary": 0.015,
+      "near_east": 0.0005,
+      "tie": 0.0145
+     },
+     "stated": 18,
+     "passes": true,
+     "misses": [
+      "beans_squash_chili",
+      "brass_bronze"
+     ]
+    },
+    "mathews_behemoth_1839": {
+     "sides_with": "america_1820s",
+     "lead": 2,
+     "agree": {
+      "near_east": 8,
+      "mesoamerica": 6,
+      "america_1820s": 10,
+      "contemporary": 8
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.5285,
+      "contemporary": 0.1165,
+      "mesoamerica": 0.0055,
+      "near_east": 0.1655,
+      "tie": 0.184
+     },
+     "stated": 16,
+     "passes": false,
+     "misses": [
+      "canoes",
+      "chariots",
+      "pyramids",
+      "silk_linen",
+      "tents"
+     ]
+    }
+   }
+  },
+  "D1_explicit_D4_D5": {
+   "settings": {
+    "absence": "explicit",
+    "drop_news": true,
+    "kept": "two_of_three"
+   },
+   "features_kept": 4,
+   "kept": [
+    "cattle",
+    "swine",
+    "iron_steel",
+    "plough"
+   ],
+   "unsettled": 12,
+   "known_passed": "0 of 8",
+   "diaz_passes": false,
+   "known": {
+    "kjv_kings": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 2,
+     "passes": false,
+     "misses": []
+    },
+    "josephus_wars_whiston": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 2,
+     "passes": false,
+     "misses": []
+    },
+    "brinton_annals_cakchiquels_1885": {
+     "sides_with": "tie: ",
+     "lead": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "resample_lead_share": {},
+     "stated": 0,
+     "passes": false,
+     "misses": []
+    },
+    "bernal_diaz_keatinge_1800": {
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 2,
+     "passes": false,
+     "misses": [
+      "cattle"
+     ]
+    },
+    "gage_english_american_1648": {
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 2,
+     "passes": false,
+     "misses": [
+      "cattle"
+     ]
+    },
+    "spalding_manuscript_story": {
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 2,
+     "passes": false,
+     "misses": []
+    },
+    "view_of_the_hebrews_1825": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 1,
+     "passes": false,
+     "misses": []
+    },
+    "mathews_behemoth_1839": {
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "stated": 1,
+     "passes": false,
+     "misses": []
+    }
+   }
+  },
+  "D1_silence_nonfiction_D4_D5": {
+   "settings": {
+    "absence": "silence_nonfiction",
+    "drop_news": true,
+    "kept": "two_of_three"
+   },
+   "features_kept": 29,
+   "kept": [
+    "chariots",
+    "asses_camels",
+    "cattle",
+    "sheep_goats",
+    "swine",
+    "vine_olive_fig",
+    "iron_steel",
+    "brass_bronze",
+    "silk_linen",
+    "plough",
+    "hebrew_rites",
+    "tents",
+    "maize",
+    "beans_squash_chili",
+    "cacao",
+    "maguey_pulque",
+    "cotton",
+    "feathers",
+    "obsidian",
+    "turkeys",
+    "dogs_eaten",
+    "pyramids",
+    "cement",
+    "causeways",
+    "codices",
+    "canoes",
+    "vanished_race",
+    "egyptian_script",
+    "printing"
+   ],
+   "unsettled": 7,
+   "known_passed": "4 of 8",
+   "diaz_passes": false,
+   "known": {
+    "kjv_kings": {
+     "sides_with": "near_east",
+     "lead": 8,
+     "agree": {
+      "near_east": 19,
+      "mesoamerica": 1,
+      "america_1820s": 8,
+      "contemporary": 11
+     },
+     "resample_lead_share": {
+      "contemporary": 0.001,
+      "near_east": 0.997,
+      "tie": 0.002
+     },
+     "stated": 20,
+     "passes": true,
+     "misses": []
+    },
+    "josephus_wars_whiston": {
+     "sides_with": "near_east",
+     "lead": 7,
+     "agree": {
+      "near_east": 16,
+      "mesoamerica": 1,
+      "america_1820s": 7,
+      "contemporary": 9
+     },
+     "resample_lead_share": {
+      "contemporary": 0.004,
+      "near_east": 0.991,
+      "tie": 0.005
+     },
+     "stated": 17,
+     "passes": true,
+     "misses": [
+      "vanished_race"
+     ]
+    },
+    "brinton_annals_cakchiquels_1885": {
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 3,
+      "america_1820s": 3,
+      "contemporary": 2
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.252,
+      "mesoamerica": 0.3695,
+      "tie": 0.3785
+     },
+     "stated": 4,
+     "passes": false,
+     "misses": []
+    },
+    "bernal_diaz_keatinge_1800": {
+     "sides_with": "mesoamerica",
+     "lead": 3,
+     "agree": {
+      "near_east": 7,
+      "mesoamerica": 16,
+      "america_1820s": 11,
+      "contemporary": 13
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.004,
+      "contemporary": 0.1905,
+      "mesoamerica": 0.7145,
+      "near_east": 0.001,
+      "tie": 0.09
+     },
+     "stated": 24,
+     "passes": false,
+     "misses": [
+      "cattle",
+      "egyptian_script",
+      "obsidian",
+      "pyramids",
+      "silk_linen",
+      "swine",
+      "turkeys"
+     ]
+    },
+    "gage_english_american_1648": {
+     "sides_with": "contemporary",
+     "lead": 2,
+     "agree": {
+      "near_east": 7,
+      "mesoamerica": 9,
+      "america_1820s": 7,
+      "contemporary": 11
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.029,
+      "contemporary": 0.6195,
+      "mesoamerica": 0.1765,
+      "near_east": 0.027,
+      "tie": 0.148
+     },
+     "stated": 18,
+     "passes": true,
+     "misses": [
+      "asses_camels",
+      "cattle",
+      "cement",
+      "maguey_pulque",
+      "silk_linen",
+      "swine",
+      "turkeys",
+      "vine_olive_fig"
+     ]
+    },
+    "spalding_manuscript_story": {
+     "sides_with": "america_1820s",
+     "lead": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 3,
+      "america_1820s": 5,
+      "contemporary": 3
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.64,
+      "contemporary": 0.056,
+      "mesoamerica": 0.064,
+      "near_east": 0.0315,
+      "tie": 0.2085
+     },
+     "stated": 7,
+     "passes": false,
+     "misses": [
+      "plough"
+     ]
+    },
+    "view_of_the_hebrews_1825": {
+     "sides_with": "america_1820s",
+     "lead": 5,
+     "agree": {
+      "near_east": 6,
+      "mesoamerica": 11,
+      "america_1820s": 16,
+      "contemporary": 9
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.968,
+      "contemporary": 0.0005,
+      "mesoamerica": 0.008,
+      "tie": 0.0235
+     },
+     "stated": 19,
+     "passes": true,
+     "misses": [
+      "beans_squash_chili",
+      "brass_bronze"
+     ]
+    },
+    "mathews_behemoth_1839": {
+     "sides_with": "near_east",
+     "lead": 1,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 1,
+      "america_1820s": 3,
+      "contemporary": 3
+     },
+     "resample_lead_share": {
+      "america_1820s": 0.185,
+      "near_east": 0.4035,
+      "tie": 0.4115
+     },
+     "stated": 5,
+     "passes": false,
+     "misses": [
+      "chariots"
+     ]
+    }
+   }
+  }
+ },
+ "config_sha256": "1c64c2492e671efec0b3e9bdaa69f93103175c5ed95cb9f30213676d4adc9d45",
+ "markers_sha256": "7f5af1a7568ef8cf2a119cec355435e2db3995497a66a7917587cc4ec2047752",
+ "git_commit": "77bff70d979f089a6b0230370676f4ac6d4dd360"
+}

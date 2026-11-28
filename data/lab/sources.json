@@ -383,6 +383,17 @@
   "tests": "BOM-108 BOM-110",
   "url": "https://aztecglyphs.wired-humanities.org/advsearch-all-grid?field_semantic_categories_new_ta_tid=128&page={n}|29"
  },
+ "bancroft_native_races_v2_1875/nativeracesofpac02banc_djvu.txt": {
+  "bytes": 2064519,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/bancroft_native_races_v2_1875/nativeracesofpac02banc_djvu.txt",
+  "sha256": "44389f2cac1c1bd365e8894e107f3690232080df7dda86d8fcebffaed086f43e",
+  "state": "fetched",
+  "terms": "public domain (1875)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/nativeracesofpac02banc/nativeracesofpac02banc_djvu.txt"
+ },
  "baum_marvelous_land_of_oz.txt": {
   "bytes": 269453,
   "date": "2026-11-22",
@@ -414,6 +425,18 @@
   "terms": "public domain (scan and OCR text)",
   "tests": "BOM-109 BOM-111 BOM-112 BOM-114 BOM-115",
   "url": "https://archive.org/details/behemothlegend00mathrich"
+ },
+ "bellamy1818": {
+  "bytes": 93363872,
+  "date": "2026-11-27",
+  "group": "translation",
+  "note": "saved by the owner by hand from Google Books on 2026-11-27 (his browser session passed the site's bot check); NYPL copy, 597 pages, Google's OCR text layer. Also in the folder: pdftotext_owner.txt (pdftotext of the PDF as supplied, two columns interleaved line by line), text.txt (the text layer in reading order: python -m lab.sources columns book.pdf text.txt). Volume covers Genesis to Deuteronomy only.",
+  "path": "data/corpus/lab/sources/translation/bellamy1818/book.pdf",
+  "sha256": "da2c422a2fac341f40fca4a81f461439442190213b7934ca4c78c0a412b0cf82",
+  "state": "fetched",
+  "terms": "public domain (Bellamy, The Holy Bible, Newly Translated from the Original Hebrew, London 1818); Google Books scan, free full view",
+  "tests": "BOM-133",
+  "url": "https://books.google.com/books?id=SP1PAAAAYAAJ"
  },
  "bib_fict_4103140": {
   "bytes": 227506,
@@ -546,6 +569,17 @@
   "terms": "public domain",
   "tests": "BOM-109 BOM-111 BOM-112 BOM-114 BOM-115",
   "url": "https://aleph.pglaf.org/2/0/7/7/20775/20775-0.txt"
+ },
+ "brinton_gueguence_1883/40559-8.txt": {
+  "bytes": 219826,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/brinton_gueguence_1883/40559-8.txt",
+  "sha256": "5dbf7dbc8062f2a4dd0f12b129428f1484cf74c0488d3eb69e754e98c6f57b9c",
+  "state": "fetched",
+  "terms": "public domain (1883; Project Gutenberg 40559 as mirrored on the Internet Archive)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/thegegenceacomed40559gut/40559-8.txt"
  },
  "brinton_maya_chronicles_1882.txt": {
   "bytes": 360669,
@@ -1710,6 +1744,17 @@
   "tests": "BOM-99 BOM-105",
   "url": "https://archive.org/details/journaloflifetra00scotiala"
  },
+ "joyce_mexican_archaeology_1914/mexicanarchaeolo00joycuoft_djvu.txt": {
+  "bytes": 798326,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/joyce_mexican_archaeology_1914/mexicanarchaeolo00joycuoft_djvu.txt",
+  "sha256": "5f007167dac5d4529a6278aaf3b62e9fab69f1f58efd802d3ad5bb6b888d4910",
+  "state": "fetched",
+  "terms": "public domain (1914)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/mexicanarchaeolo00joycuoft/mexicanarchaeolo00joycuoft_djvu.txt"
+ },
  "kestemont2015_hildegard.pdf": {
   "bytes": 1635544,
   "date": "2026-11-20",
@@ -1721,6 +1766,17 @@
   "terms": "copyright the authors or journal; private copy",
   "tests": "BOM-105",
   "url": "https://core.ac.uk/download/55887776.pdf"
+ },
+ "kingsborough_antiquities_v6_1831/AntiquitiesMexi6King_djvu.txt": {
+  "bytes": 2674276,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/kingsborough_antiquities_v6_1831/AntiquitiesMexi6King_djvu.txt",
+  "sha256": "3c597150a1bea5da3f7d94e58cf2084ed16304f25c65055151beb0a7dab01d4f",
+  "state": "fetched",
+  "terms": "public domain (1831)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/AntiquitiesMexi6King/AntiquitiesMexi6King_djvu.txt"
  },
  "kirchhoff1943_mesoamerica_tlatoani1960.pdf": {
   "bytes": 1431907,
@@ -2051,6 +2107,61 @@
   "terms": "public-domain newspapers (1832-36) in the centerplace.org transcription; private",
   "tests": "BOM-104",
   "url": "http://centerplace.org/history/ma/v2n10.htm"
+ },
+ "mackie_alvarado_guatemala_1924/accountofconques0000sedl_djvu.txt": {
+  "bytes": 168342,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/mackie_alvarado_guatemala_1924/accountofconques0000sedl_djvu.txt",
+  "sha256": "61a0abee6e8cd015a646dc55cb6b461d2cb291d5203fbc2eccb10c55edc25a35",
+  "state": "fetched",
+  "terms": "public domain (1924)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/accountofconques0000sedl/accountofconques0000sedl_djvu.txt"
+ },
+ "macnutt_cortes_letters_1908/lettersofcorts01cortuoft_djvu.txt": {
+  "bytes": 840310,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/macnutt_cortes_letters_1908/lettersofcorts01cortuoft_djvu.txt",
+  "sha256": "998bf1614303064386efbdcab25669d5ba9eb3fce422e8e603230db30768d843",
+  "state": "fetched",
+  "terms": "public domain (1908)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/lettersofcorts01cortuoft/lettersofcorts01cortuoft_djvu.txt"
+ },
+ "macnutt_cortes_letters_1908/lettersofcorts02cortuoft_djvu.txt": {
+  "bytes": 879223,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/macnutt_cortes_letters_1908/lettersofcorts02cortuoft_djvu.txt",
+  "sha256": "5229245aa7bff0e1bf1e547c23cf471002d62f656e5d993d40719a92b76410e7",
+  "state": "fetched",
+  "terms": "public domain (1908)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/lettersofcorts02cortuoft/lettersofcorts02cortuoft_djvu.txt"
+ },
+ "macnutt_de_orbe_novo_1912/deorbenovo01anghuoft_djvu.txt": {
+  "bytes": 789522,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/macnutt_de_orbe_novo_1912/deorbenovo01anghuoft_djvu.txt",
+  "sha256": "602a753ded953ae7c28f34634f74f8b06931c5bfe442f71fba13520e9d0abd63",
+  "state": "fetched",
+  "terms": "public domain (1912)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/deorbenovo01anghuoft/deorbenovo01anghuoft_djvu.txt"
+ },
+ "macnutt_de_orbe_novo_1912/deorbenovo02angh_djvu.txt": {
+  "bytes": 970884,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/macnutt_de_orbe_novo_1912/deorbenovo02angh_djvu.txt",
+  "sha256": "6680b0b77026c6c800fb8113b5354a0dcef155b08d5b42895a9d4da3af1934de",
+  "state": "fetched",
+  "terms": "public domain (1912)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/deorbenovo02angh/deorbenovo02angh_djvu.txt"
  },
  "mainprinciplesof00maim": {
   "bytes": 630694,
@@ -2483,6 +2594,28 @@
   "tests": "BOM-108 BOM-110",
   "url": "https://archive.org/details/pen-afiel-nombres-geograficos-de-mexico"
  },
+ "phillips_codex_ramirez_1884/982343_djvu.txt": {
+  "bytes": 119004,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/phillips_codex_ramirez_1884/982343_djvu.txt",
+  "sha256": "db60df8cc9ec028743dd32bb3bb9bed57c41d7c137e4933b5497021420bd0423",
+  "state": "fetched",
+  "terms": "public domain (1883-84, JSTOR Early Journal Content)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/jstor-982343/982343_djvu.txt"
+ },
+ "phillips_history_mexicans_paintings_1883/History_of_the_Mexicans_as_Told_by_Their_Paintings-converted_djvu.txt": {
+  "bytes": 120365,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/phillips_history_mexicans_paintings_1883/History_of_the_Mexicans_as_Told_by_Their_Paintings-converted_djvu.txt",
+  "sha256": "69489d0e9ca386dcc65b984e1c585806a3fd8879a8da5fdbe9a596e6a177072d",
+  "state": "fetched",
+  "terms": "public domain (Phillips 1883; this file is an undated re-edition by Alec Christensen, whose introduction is his: only Phillips's translation is read)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/history-of-the-mexicans-as-told-by-their-paintings-converted/History%20of%20the%20Mexicans%20as%20Told%20by%20Their%20Paintings-converted_djvu.txt"
+ },
  "phipps1977_lectures_on_faith_thesis.pdf": {
   "bytes": 3221336,
   "date": "2026-11-20",
@@ -2579,6 +2712,17 @@
   "terms": "public domain; a summary",
   "tests": "BOM-109 BOM-111 BOM-112 BOM-114 BOM-115",
   "url": "https://aleph.pglaf.org/5/6/5/5/56550/56550-8.txt"
+ },
+ "prescott_conquest_of_mexico_1843/historyofconques01pres_0_djvu.txt": {
+  "bytes": 1039107,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/prescott_conquest_of_mexico_1843/historyofconques01pres_0_djvu.txt",
+  "sha256": "e241362f8c3b3a7827e7fedabeb5e8c7e093591160c61855b7aca1c3ca8cbfc1",
+  "state": "fetched",
+  "terms": "public domain (1843)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/historyofconques01pres_0/historyofconques01pres_0_djvu.txt"
  },
  "principlesofnatu00davi": {
   "bytes": 2453798,
@@ -2828,6 +2972,17 @@
   "tests": "BOM-102",
   "url": "https://rsc.byu.edu/preserved-translation/conditional-clauses"
  },
+ "saville_anonymous_conqueror_1917/narrativeofsomet00saviuoft_djvu.txt": {
+  "bytes": 79489,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/saville_anonymous_conqueror_1917/narrativeofsomet00saviuoft_djvu.txt",
+  "sha256": "810342fdd09e616b83ae70e68045c0fefb8412a93916215f06db5e2d7b6aef86",
+  "state": "fetched",
+  "terms": "public domain (1917)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/narrativeofsomet00saviuoft/narrativeofsomet00saviuoft_djvu.txt"
+ },
  "schneider_2021.pdf": {
   "bytes": 184537,
   "date": "2026-11-18",
@@ -2949,6 +3104,28 @@
   "terms": "Stanford University Libraries; offered for reuse (Copyright Renewal Database page)",
   "tests": "BOM-109",
   "url": "https://web.stanford.edu/dept/SUL/collections/copyrightrenewals/files/20170427-copyright-renewals-records.csv.zip"
+ },
+ "stephens_incidents_central_america_1841/incidentsoftrave02stepuoft_djvu.txt": {
+  "bytes": 996675,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/stephens_incidents_central_america_1841/incidentsoftrave02stepuoft_djvu.txt",
+  "sha256": "9d12a240e8719fea24fc468d23be610163f4bae792e3afda7d85139e19d7fc44",
+  "state": "fetched",
+  "terms": "public domain (1841)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/incidentsoftrave02stepuoft/incidentsoftrave02stepuoft_djvu.txt"
+ },
+ "stephens_incidents_central_america_1841/incidentsoftrave11841step_djvu.txt": {
+  "bytes": 773951,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/stephens_incidents_central_america_1841/incidentsoftrave11841step_djvu.txt",
+  "sha256": "0715379084c0c174fec2f4ba477d559e5074e95ae1ca26f00d6ae5bb65eb3fa7",
+  "state": "fetched",
+  "terms": "public domain (1841)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/incidentsoftrave11841step/incidentsoftrave11841step_djvu.txt"
  },
  "strangeeffectsof00sout": {
   "bytes": 1409596,
@@ -3099,6 +3276,17 @@
   "terms": "CC BY-SA 4.0",
   "tests": "BOM-108",
   "url": "https://huggingface.co/datasets/thesaurus-linguae-aegyptiae/tla-late_egyptian-v19-premium/resolve/main/train.jsonl"
+ },
+ "tozzer_landa_relacion_1941/mpl.305.897265.toz.18.1869_djvu.txt": {
+  "bytes": 1923118,
+  "date": "2026-11-28",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/tozzer_landa_relacion_1941/mpl.305.897265.toz.18.1869_djvu.txt",
+  "sha256": "866563ba4d6c3637b4406848f142ea30ef871aafde4afa6d089b8bdfd3c754a4",
+  "state": "fetched",
+  "terms": "public domain (1941, Peabody Papers 18; no renewal found in the Stanford renewal data, checked 2026-11-28)",
+  "tests": "BOM-109",
+  "url": "https://archive.org/download/mpl.305.897265.toz.18.1869/mpl.305.897265.toz.18.1869_djvu.txt"
  },
  "treaties_okstate": {
   "bytes": 54828782,

@@ -1,0 +1,2740 @@
+{
+ "cuts": {
+  "prescott": {
+   "state": "cut",
+   "words": 66431
+  },
+  "bancroft": {
+   "state": "cut",
+   "words": 279248
+  },
+  "joyce": {
+   "state": "cut",
+   "words": 108907
+  },
+  "mendoza": {
+   "state": "cut",
+   "words": 19625
+  },
+  "phillips": {
+   "state": "cut",
+   "words": 15146
+  },
+  "clavigero2": {
+   "state": "cut",
+   "words": 114045
+  }
+ },
+ "texts": {
+  "kjv_kings": {
+   "role": "known",
+   "world": "near_east",
+   "row": "native",
+   "words": 48290,
+   "fiction": false,
+   "marker_hits": 285,
+   "sampled_third": 179,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "josephus_antiquities_whiston": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "native",
+   "words": 544274,
+   "fiction": false,
+   "marker_hits": 2120,
+   "sampled_third": 353,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "josephus_wars_whiston": {
+   "role": "known",
+   "world": "near_east",
+   "row": "native",
+   "words": 234992,
+   "fiction": false,
+   "marker_hits": 468,
+   "sampled_third": 229,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "calmet_dictionary_1812": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "outsider_books",
+   "words": 497267,
+   "fiction": false,
+   "marker_hits": 3344,
+   "sampled_third": 484,
+   "added_hits": {
+    "maguey_pulque": 2,
+    "bloodletting": 1
+   },
+   "added_sampled": 3,
+   "parts": []
+  },
+  "harmer_observations_1808": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "outsider_books",
+   "words": 136707,
+   "fiction": false,
+   "marker_hits": 858,
+   "sampled_third": 324,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "burder_oriental_customs_1807": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "outsider_books",
+   "words": 116368,
+   "fiction": false,
+   "marker_hits": 907,
+   "sampled_third": 331,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "popol_vuh_christenson": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "native",
+   "words": 109219,
+   "fiction": false,
+   "marker_hits": 579,
+   "sampled_third": 238,
+   "added_hits": {
+    "ball_game": 25,
+    "pyramids": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "brinton_maya_chronicles_1882": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "native",
+   "words": 8485,
+   "fiction": false,
+   "marker_hits": 192,
+   "sampled_third": 26,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "brinton_rig_veda_americanus_1890": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "native",
+   "words": 2037,
+   "fiction": false,
+   "marker_hits": 18,
+   "sampled_third": 18,
+   "added_hits": {
+    "ball_game": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "brinton_nahuatl_poetry_1887": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "native",
+   "words": 9573,
+   "fiction": false,
+   "marker_hits": 22,
+   "sampled_third": 16,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "brinton_annals_cakchiquels_1885": {
+   "role": "known",
+   "world": "mesoamerica",
+   "row": "native",
+   "words": 19432,
+   "fiction": false,
+   "marker_hits": 43,
+   "sampled_third": 43,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "solis_conquest_of_mexico_1724": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "outsider_eyewitness",
+   "words": 244003,
+   "fiction": false,
+   "marker_hits": 510,
+   "sampled_third": 190,
+   "added_hits": {
+    "canoes": 13,
+    "bloodletting": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "clavigero_1787_vol1": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "outsider_books",
+   "words": 325020,
+   "fiction": false,
+   "marker_hits": 1671,
+   "sampled_third": 717,
+   "added_hits": {
+    "maguey_pulque": 13,
+    "bloodletting": 5,
+    "turkeys": 2,
+    "pyramids": 1
+   },
+   "added_sampled": 22,
+   "parts": [
+    "clavigero_1787_vol2_dissertations"
+   ]
+  },
+  "robertson_history_of_america": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "outsider_books",
+   "words": 363215,
+   "fiction": false,
+   "marker_hits": 592,
+   "sampled_third": 347,
+   "added_hits": {
+    "bloodletting": 1,
+    "canoes": 2
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "humboldt_researches_1814": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "outsider_books",
+   "words": 147472,
+   "fiction": false,
+   "marker_hits": 1619,
+   "sampled_third": 365,
+   "added_hits": {
+    "canoes": 8,
+    "maguey_pulque": 7
+   },
+   "added_sampled": 8,
+   "parts": []
+  },
+  "spinden_ancient_civilizations_1917": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "outsider_books",
+   "words": 53986,
+   "fiction": false,
+   "marker_hits": 768,
+   "sampled_third": 266,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 0,
+   "parts": []
+  },
+  "bernal_diaz_keatinge_1800": {
+   "role": "known",
+   "world": "mesoamerica",
+   "row": "outsider_eyewitness",
+   "words": 239048,
+   "fiction": false,
+   "marker_hits": 914,
+   "sampled_third": 291,
+   "added_hits": {
+    "canoes": 9
+   },
+   "added_sampled": 0,
+   "parts": []
+  },
+  "gage_english_american_1648": {
+   "role": "known",
+   "world": "mesoamerica",
+   "row": "outsider_eyewitness",
+   "words": 196059,
+   "fiction": false,
+   "marker_hits": 871,
+   "sampled_third": 344,
+   "added_hits": {
+    "canoes": 19,
+    "maguey_pulque": 2
+   },
+   "added_sampled": 17,
+   "parts": []
+  },
+  "atwater_archaeologia_1820": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_antiquities",
+   "words": 32927,
+   "fiction": false,
+   "marker_hits": 348,
+   "sampled_third": 111,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "clinton_discourse_and_western_new_york": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_antiquities",
+   "words": 26807,
+   "fiction": false,
+   "marker_hits": 57,
+   "sampled_third": 57,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "harris_tour_1805": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_antiquities",
+   "words": 62273,
+   "fiction": false,
+   "marker_hits": 228,
+   "sampled_third": 155,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "madison_fortifications_1809": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_antiquities",
+   "words": 4197,
+   "fiction": false,
+   "marker_hits": 26,
+   "sampled_third": 22,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "brackenridge_tumuli_1818": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_antiquities",
+   "words": 3138,
+   "fiction": false,
+   "marker_hits": 63,
+   "sampled_third": 40,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "mcculloh_researches_1817": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_antiquities",
+   "words": 49857,
+   "fiction": false,
+   "marker_hits": 235,
+   "sampled_third": 212,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 0,
+   "parts": []
+  },
+  "mcculloh_researches_1829": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_antiquities",
+   "words": 240189,
+   "fiction": false,
+   "marker_hits": 1150,
+   "sampled_third": 486,
+   "added_hits": {
+    "ball_game": 1,
+    "maguey_pulque": 9,
+    "canoes": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "haywood_tennessee_1823": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_antiquities",
+   "words": 143936,
+   "fiction": false,
+   "marker_hits": 1131,
+   "sampled_third": 422,
+   "added_hits": {
+    "ball_game": 4
+   },
+   "added_sampled": 4,
+   "parts": []
+  },
+  "del_rio_palenque_1822": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_antiquities",
+   "words": 38306,
+   "fiction": false,
+   "marker_hits": 181,
+   "sampled_third": 148,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "adair_american_indians_1775": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_origins",
+   "words": 202895,
+   "fiction": false,
+   "marker_hits": 865,
+   "sampled_third": 340,
+   "added_hits": {
+    "ball_game": 3
+   },
+   "added_sampled": 3,
+   "parts": []
+  },
+  "ingram_ten_tribes_1792": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_origins",
+   "words": 9560,
+   "fiction": false,
+   "marker_hits": 86,
+   "sampled_third": 53,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "boudinot_star_1816": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_origins",
+   "words": 92623,
+   "fiction": false,
+   "marker_hits": 347,
+   "sampled_third": 183,
+   "added_hits": {
+    "bloodletting": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "hale_genius_of_oblivion_1823": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_fiction",
+   "words": 18942,
+   "fiction": true,
+   "marker_hits": 39,
+   "sampled_third": 38,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "sigourney_traits_1822": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_fiction",
+   "words": 66740,
+   "fiction": true,
+   "marker_hits": 173,
+   "sampled_third": 153,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "seaver_jemison_1826": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 51674,
+   "fiction": false,
+   "marker_hits": 143,
+   "sampled_third": 118,
+   "added_hits": {
+    "ball_game": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "heckewelder_indian_nations_1819": {
+   "role": "reference",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 160533,
+   "fiction": false,
+   "marker_hits": 333,
+   "sampled_third": 218,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "spalding_manuscript_story": {
+   "role": "known",
+   "world": "america_1820s",
+   "row": "imitation",
+   "words": 42305,
+   "fiction": true,
+   "marker_hits": 98,
+   "sampled_third": 91,
+   "added_hits": {
+    "bloodletting": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "view_of_the_hebrews_1825": {
+   "role": "known",
+   "world": "america_1820s",
+   "row": "s_origins",
+   "words": 105466,
+   "fiction": false,
+   "marker_hits": 712,
+   "sampled_third": 275,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "mathews_behemoth_1839": {
+   "role": "known",
+   "world": "america_1820s",
+   "row": "s_fiction",
+   "words": 43958,
+   "fiction": true,
+   "marker_hits": 302,
+   "sampled_third": 140,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "late_war_1816": {
+   "role": "control",
+   "world": "contemporary",
+   "row": "bible_style",
+   "words": 55534,
+   "fiction": false,
+   "marker_hits": 141,
+   "sampled_third": 131,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "first_book_of_napoleon_1809": {
+   "role": "control",
+   "world": "contemporary",
+   "row": "bible_style",
+   "words": 21439,
+   "fiction": false,
+   "marker_hits": 26,
+   "sampled_third": 26,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "snowden_american_revolution_1823": {
+   "role": "control",
+   "world": "contemporary",
+   "row": "bible_style",
+   "words": 78222,
+   "fiction": false,
+   "marker_hits": 114,
+   "sampled_third": 106,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "chronicles_of_eri_1822": {
+   "role": "control",
+   "world": null,
+   "row": "bible_style",
+   "words": 129193,
+   "fiction": false,
+   "marker_hits": 407,
+   "sampled_third": 114,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "book_of_abraham_1842": {
+   "role": "control",
+   "world": "near_east",
+   "row": "dictation",
+   "words": 6298,
+   "fiction": false,
+   "marker_hits": 28,
+   "sampled_third": 28,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "book_of_moses_1830": {
+   "role": "control",
+   "world": "near_east",
+   "row": "dictation",
+   "words": 11817,
+   "fiction": false,
+   "marker_hits": 19,
+   "sampled_third": 19,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "psalmanazar_formosa_1704": {
+   "role": "control",
+   "world": null,
+   "row": "imitation_other",
+   "words": 74634,
+   "fiction": true,
+   "marker_hits": 297,
+   "sampled_third": 185,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "ossian_1799": {
+   "role": "control",
+   "world": null,
+   "row": "imitation_other",
+   "words": 97382,
+   "fiction": true,
+   "marker_hits": 137,
+   "sampled_third": 62,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "maundrell_journey_1823": {
+   "role": "control",
+   "world": null,
+   "row": "place_not_period",
+   "words": 48209,
+   "fiction": false,
+   "marker_hits": 138,
+   "sampled_third": 131,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "book_of_mormon": {
+   "role": "book",
+   "world": null,
+   "row": "book",
+   "words": 268258,
+   "fiction": false,
+   "marker_hits": 702,
+   "sampled_third": 250,
+   "added_hits": {
+    "bloodletting": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "roys_chumayel_1933": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "native",
+   "words": 28015,
+   "fiction": false,
+   "marker_hits": 647,
+   "sampled_third": 124,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "prescott_conquest_book1_1843": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "outsider_books",
+   "words": 62306,
+   "fiction": false,
+   "marker_hits": 363,
+   "sampled_third": 208,
+   "added_hits": {
+    "maguey_pulque": 3,
+    "ball_game": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "bancroft_native_races_v2_1875": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "outsider_books",
+   "words": 264340,
+   "fiction": false,
+   "marker_hits": 1258,
+   "sampled_third": 442,
+   "added_hits": {
+    "bloodletting": 12,
+    "ball_game": 1,
+    "maguey_pulque": 3,
+    "turkeys": 1,
+    "canoes": 2,
+    "pyramids": 2
+   },
+   "added_sampled": 5,
+   "parts": []
+  },
+  "joyce_mexican_archaeology_1914": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "outsider_books",
+   "words": 105893,
+   "fiction": false,
+   "marker_hits": 1081,
+   "sampled_third": 292,
+   "added_hits": {
+    "maguey_pulque": 5,
+    "ball_game": 3,
+    "pyramids": 1
+   },
+   "added_sampled": 0,
+   "parts": []
+  },
+  "codex_mendoza_purchas_1625": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "native",
+   "words": 19305,
+   "fiction": false,
+   "marker_hits": 147,
+   "sampled_third": 72,
+   "added_hits": {
+    "canoes": 9,
+    "pyramids": 1,
+    "bloodletting": 1
+   },
+   "added_sampled": 11,
+   "parts": []
+  },
+  "phillips_history_mexicans_paintings_1883": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "native",
+   "words": 14875,
+   "fiction": false,
+   "marker_hits": 79,
+   "sampled_third": 73,
+   "added_hits": {
+    "bloodletting": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "kjv_pentateuch": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "native",
+   "words": 157367,
+   "fiction": false,
+   "marker_hits": 1454,
+   "sampled_third": 261,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "kjv_joshua_ruth": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "native",
+   "words": 40654,
+   "fiction": false,
+   "marker_hits": 181,
+   "sampled_third": 160,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "kjv_samuel": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "native",
+   "words": 45965,
+   "fiction": false,
+   "marker_hits": 242,
+   "sampled_third": 163,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "kjv_chronicles_esther": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "native",
+   "words": 70344,
+   "fiction": false,
+   "marker_hits": 343,
+   "sampled_third": 201,
+   "added_hits": {
+    "bloodletting": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "kjv_job_song": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "native",
+   "words": 85234,
+   "fiction": false,
+   "marker_hits": 222,
+   "sampled_third": 158,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "kjv_prophets": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "native",
+   "words": 164717,
+   "fiction": false,
+   "marker_hits": 717,
+   "sampled_third": 255,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "kjv_apocrypha": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "native",
+   "words": 140884,
+   "fiction": false,
+   "marker_hits": 450,
+   "sampled_third": 230,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "kjv_gospels_acts": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "native",
+   "words": 108402,
+   "fiction": false,
+   "marker_hits": 390,
+   "sampled_third": 180,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "kjv_epistles_revelation": {
+   "role": "reference",
+   "world": "near_east",
+   "row": "native",
+   "words": 72369,
+   "fiction": false,
+   "marker_hits": 192,
+   "sampled_third": 120,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "contemp|hathitrust:aeu.ark:/13960/t2t44rg02": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 125577,
+   "fiction": false,
+   "marker_hits": 171,
+   "sampled_third": 145,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "contemp|hathitrust:aeu.ark:/13960/t4gm92c4j": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 57874,
+   "fiction": false,
+   "marker_hits": 128,
+   "sampled_third": 100,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "contemp|hathitrust:aeu.ark:/13960/t7vm4wc78": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 44503,
+   "fiction": false,
+   "marker_hits": 167,
+   "sampled_third": 87,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "contemp|hathitrust:loc.ark:/13960/t07w6t51v": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 119882,
+   "fiction": false,
+   "marker_hits": 141,
+   "sampled_third": 95,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "contemp|institutional_books:32044010452944": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 144409,
+   "fiction": false,
+   "marker_hits": 450,
+   "sampled_third": 253,
+   "added_hits": {
+    "ball_game": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "contemp|institutional_books:32044019955384": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 74995,
+   "fiction": false,
+   "marker_hits": 185,
+   "sampled_third": 136,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "contemp|institutional_books:32044107273757": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 54695,
+   "fiction": false,
+   "marker_hits": 385,
+   "sampled_third": 121,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "contemp|institutional_books:HH28W2": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 152123,
+   "fiction": false,
+   "marker_hits": 532,
+   "sampled_third": 343,
+   "added_hits": {
+    "maguey_pulque": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "contemp|institutional_books:HXJW47": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 43525,
+   "fiction": false,
+   "marker_hits": 149,
+   "sampled_third": 73,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "contemp|internet_archive:acompletehistor00butlgoog": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 141833,
+   "fiction": false,
+   "marker_hits": 252,
+   "sampled_third": 215,
+   "added_hits": {
+    "maguey_pulque": 1,
+    "turkeys": 1
+   },
+   "added_sampled": 2,
+   "parts": []
+  },
+  "contemp|internet_archive:bim_eighteenth-century_the-history-of-north-ame_oliphant-edward_1800": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 226917,
+   "fiction": false,
+   "marker_hits": 906,
+   "sampled_third": 359,
+   "added_hits": {
+    "pyramids": 2,
+    "ball_game": 1
+   },
+   "added_sampled": 3,
+   "parts": []
+  },
+  "contemp|tcp:N28620": {
+   "role": "reference",
+   "world": "contemporary",
+   "row": "sample",
+   "words": 37648,
+   "fiction": false,
+   "marker_hits": 84,
+   "sampled_third": 83,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|tcp:N14428": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 5821,
+   "fiction": false,
+   "marker_hits": 13,
+   "sampled_third": 13,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:bim_eighteenth-century_an-historical-and-politi_fermin-philippe_1781": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 25737,
+   "fiction": false,
+   "marker_hits": 116,
+   "sampled_third": 94,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:plainfactsbeinge00whar": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 52616,
+   "fiction": false,
+   "marker_hits": 26,
+   "sampled_third": 26,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t8bg3h58c": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 82207,
+   "fiction": false,
+   "marker_hits": 298,
+   "sampled_third": 201,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|institutional_books:HXJ3RQ": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 76853,
+   "fiction": false,
+   "marker_hits": 359,
+   "sampled_third": 211,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:cihm_35625": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 113799,
+   "fiction": false,
+   "marker_hits": 312,
+   "sampled_third": 217,
+   "added_hits": {
+    "ball_game": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|tcp:N16494": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 9679,
+   "fiction": false,
+   "marker_hits": 23,
+   "sampled_third": 23,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t21c2rk79": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 69506,
+   "fiction": false,
+   "marker_hits": 223,
+   "sampled_third": 119,
+   "added_hits": {
+    "ball_game": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|internet_archive:aboriginalbriton00rich": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 3604,
+   "fiction": false,
+   "marker_hits": 12,
+   "sampled_third": 12,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:bim_eighteenth-century_songs-of-the-aboriginal-_richards-george_1792": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 4056,
+   "fiction": false,
+   "marker_hits": 10,
+   "sampled_third": 10,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t2b863j78": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 49103,
+   "fiction": false,
+   "marker_hits": 37,
+   "sampled_third": 37,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t5s764v4s": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 57197,
+   "fiction": false,
+   "marker_hits": 158,
+   "sampled_third": 150,
+   "added_hits": {
+    "maguey_pulque": 1,
+    "turkeys": 1
+   },
+   "added_sampled": 2,
+   "parts": []
+  },
+  "rule|internet_archive:bim_eighteenth-century_the-discovery-settleme_filson-john_1793_1": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 53929,
+   "fiction": false,
+   "marker_hits": 179,
+   "sampled_third": 160,
+   "added_hits": {
+    "maguey_pulque": 1,
+    "turkeys": 1
+   },
+   "added_sampled": 2,
+   "parts": []
+  },
+  "rule|internet_archive:cihm_55705": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 103698,
+   "fiction": false,
+   "marker_hits": 523,
+   "sampled_third": 221,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|tcp:N20389": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 22904,
+   "fiction": false,
+   "marker_hits": 94,
+   "sampled_third": 67,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:mdp.69015000004040": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_fiction",
+   "words": 15926,
+   "fiction": true,
+   "marker_hits": 11,
+   "sampled_third": 11,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:bim_eighteenth-century_an-elegiac-and-historica_maurice-thomas_1795": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 7055,
+   "fiction": false,
+   "marker_hits": 21,
+   "sampled_third": 21,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:bp_1397650": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 3658,
+   "fiction": false,
+   "marker_hits": 13,
+   "sampled_third": 13,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:bim_eighteenth-century_a-topographical-descript_imlay-gilbert_1797": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 241799,
+   "fiction": false,
+   "marker_hits": 1014,
+   "sampled_third": 351,
+   "added_hits": {
+    "turkeys": 2
+   },
+   "added_sampled": 2,
+   "parts": []
+  },
+  "rule|internet_archive:newviewsoforigin00bartarch": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_origins",
+   "words": 31592,
+   "fiction": false,
+   "marker_hits": 42,
+   "sampled_third": 42,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:messagepresident00unitrich": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 36610,
+   "fiction": false,
+   "marker_hits": 21,
+   "sampled_third": 21,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|tcp:N25332": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 34852,
+   "fiction": false,
+   "marker_hits": 65,
+   "sampled_third": 60,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:yale.39002085618867": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 89798,
+   "fiction": false,
+   "marker_hits": 177,
+   "sampled_third": 160,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:bim_eighteenth-century_grove-hill-a-descriptiv_maurice-thomas_1799": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 13497,
+   "fiction": false,
+   "marker_hits": 67,
+   "sampled_third": 67,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:indianantiquiti01maurgoog": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 92082,
+   "fiction": false,
+   "marker_hits": 405,
+   "sampled_third": 285,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:anessayonpropaga00crawrich": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_origins",
+   "words": 27889,
+   "fiction": false,
+   "marker_hits": 117,
+   "sampled_third": 104,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:newuniversalbiog01hard2": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 166937,
+   "fiction": false,
+   "marker_hits": 291,
+   "sampled_third": 160,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|internet_archive:Ayer_364_9_U5_1802": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 4346,
+   "fiction": false,
+   "marker_hits": 30,
+   "sampled_third": 29,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:viewofsoilclimat02voln": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 115158,
+   "fiction": false,
+   "marker_hits": 219,
+   "sampled_third": 197,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:travelsthroughca00heri_1": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 108591,
+   "fiction": false,
+   "marker_hits": 382,
+   "sampled_third": 273,
+   "added_hits": {
+    "bloodletting": 2
+   },
+   "added_sampled": 2,
+   "parts": []
+  },
+  "rule|hathitrust:yale.39002030808357": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 91731,
+   "fiction": false,
+   "marker_hits": 525,
+   "sampled_third": 173,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:b28778388_0007": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 80491,
+   "fiction": false,
+   "marker_hits": 451,
+   "sampled_third": 281,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:fallofmogultrage00mauriala": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 27158,
+   "fiction": false,
+   "marker_hits": 62,
+   "sampled_third": 61,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t18k82r3k": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 153398,
+   "fiction": false,
+   "marker_hits": 489,
+   "sampled_third": 305,
+   "added_hits": {
+    "bloodletting": 2
+   },
+   "added_sampled": 2,
+   "parts": []
+  },
+  "rule|internet_archive:cihm_35682": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 144798,
+   "fiction": false,
+   "marker_hits": 519,
+   "sampled_third": 311,
+   "added_hits": {
+    "bloodletting": 2
+   },
+   "added_sampled": 2,
+   "parts": []
+  },
+  "rule|internet_archive:strangerinameric00injans": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 182591,
+   "fiction": false,
+   "marker_hits": 823,
+   "sampled_third": 338,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:travelsinsoutha01ponsgoog": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 139660,
+   "fiction": false,
+   "marker_hits": 380,
+   "sampled_third": 174,
+   "added_hits": {
+    "maguey_pulque": 1,
+    "canoes": 1,
+    "ball_game": 2
+   },
+   "added_sampled": 4,
+   "parts": []
+  },
+  "rule|internet_archive:voyagelapartieor00pons": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 136356,
+   "fiction": false,
+   "marker_hits": 425,
+   "sampled_third": 189,
+   "added_hits": {
+    "ball_game": 3
+   },
+   "added_sampled": 3,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t7rn40399": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 83873,
+   "fiction": false,
+   "marker_hits": 358,
+   "sampled_third": 278,
+   "added_hits": {
+    "pyramids": 2
+   },
+   "added_sampled": 2,
+   "parts": []
+  },
+  "rule|hathitrust:mcg.ark:/13960/t9284463z": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 30764,
+   "fiction": false,
+   "marker_hits": 113,
+   "sampled_third": 109,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:travelscaptslew00mackgoog": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 81710,
+   "fiction": false,
+   "marker_hits": 324,
+   "sampled_third": 258,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:uc2.ark:/13960/t7zk58c7s": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 52485,
+   "fiction": false,
+   "marker_hits": 222,
+   "sampled_third": 150,
+   "added_hits": {
+    "canoes": 12
+   },
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:c4b87bef-4ba8-486a-9880-e7658a275096": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 24608,
+   "fiction": false,
+   "marker_hits": 144,
+   "sampled_third": 141,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:lifeadventuresan00oehlrich": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 60577,
+   "fiction": false,
+   "marker_hits": 205,
+   "sampled_third": 119,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:bwb_T3-CBR-178": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 154593,
+   "fiction": false,
+   "marker_hits": 756,
+   "sampled_third": 350,
+   "added_hits": {
+    "maguey_pulque": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|internet_archive:cihm_60833": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 58230,
+   "fiction": false,
+   "marker_hits": 375,
+   "sampled_third": 261,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|internet_archive:indianantiquitie0000thom": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 76977,
+   "fiction": false,
+   "marker_hits": 311,
+   "sampled_third": 134,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:addresstomembers02jenk": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_antiquities",
+   "words": 5531,
+   "fiction": false,
+   "marker_hits": 9,
+   "sampled_third": 9,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:interestingaccou01lewi": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 81470,
+   "fiction": false,
+   "marker_hits": 319,
+   "sampled_third": 249,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:jubileesermoncon00park_0": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 51983,
+   "fiction": false,
+   "marker_hits": 53,
+   "sampled_third": 49,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:militarytopograp00meli": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 40484,
+   "fiction": false,
+   "marker_hits": 123,
+   "sampled_third": 81,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:voyageAbyssinia00Salt": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 178754,
+   "fiction": false,
+   "marker_hits": 879,
+   "sampled_third": 334,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|internet_archive:delaplainesrepos12dela": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 38303,
+   "fiction": false,
+   "marker_hits": 42,
+   "sampled_third": 42,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:emigrantsguideor00cinc": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 60413,
+   "fiction": false,
+   "marker_hits": 286,
+   "sampled_third": 199,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t80k35f1c": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 48069,
+   "fiction": false,
+   "marker_hits": 132,
+   "sampled_third": 105,
+   "added_hits": {
+    "maguey_pulque": 1,
+    "bloodletting": 1
+   },
+   "added_sampled": 2,
+   "parts": []
+  },
+  "rule|internet_archive:ahistoryuniteds00goog": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 136059,
+   "fiction": false,
+   "marker_hits": 350,
+   "sampled_third": 277,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:correspondencebe00heck": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 28610,
+   "fiction": false,
+   "marker_hits": 35,
+   "sampled_third": 35,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|internet_archive:travelsthroughwe00thom": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 104616,
+   "fiction": false,
+   "marker_hits": 519,
+   "sampled_third": 291,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:viewofleadmineso01scho": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 75509,
+   "fiction": false,
+   "marker_hits": 442,
+   "sampled_third": 231,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:voyagetohudsonsb00mackiala": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 43946,
+   "fiction": false,
+   "marker_hits": 137,
+   "sampled_third": 109,
+   "added_hits": {
+    "bloodletting": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|internet_archive:westerntourinser00heal": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 24924,
+   "fiction": false,
+   "marker_hits": 101,
+   "sampled_third": 92,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t2b86b00m": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 42057,
+   "fiction": false,
+   "marker_hits": 182,
+   "sampled_third": 116,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|institutional_books:32044097882559": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 164472,
+   "fiction": false,
+   "marker_hits": 397,
+   "sampled_third": 294,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|institutional_books:HXJ3SH": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 287960,
+   "fiction": false,
+   "marker_hits": 1915,
+   "sampled_third": 400,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:originofamerican00amer": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 10051,
+   "fiction": false,
+   "marker_hits": 31,
+   "sampled_third": 28,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:historyofbrazilc00hend_0": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 238777,
+   "fiction": false,
+   "marker_hits": 1471,
+   "sampled_third": 355,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:journaloftravels00nutt": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 92806,
+   "fiction": false,
+   "marker_hits": 438,
+   "sampled_third": 255,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t1tf0c14x": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 8795,
+   "fiction": false,
+   "marker_hits": 25,
+   "sampled_third": 25,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t70v98j3p": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 187643,
+   "fiction": false,
+   "marker_hits": 562,
+   "sampled_third": 321,
+   "added_hits": {
+    "maguey_pulque": 2
+   },
+   "added_sampled": 2,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t74t7r08v": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 3355,
+   "fiction": false,
+   "marker_hits": 13,
+   "sampled_third": 13,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:cihm_17822": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 7873,
+   "fiction": false,
+   "marker_hits": 24,
+   "sampled_third": 24,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t8x92sk49": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 18874,
+   "fiction": false,
+   "marker_hits": 46,
+   "sampled_third": 46,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|institutional_books:32044000316505": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 273591,
+   "fiction": false,
+   "marker_hits": 1092,
+   "sampled_third": 438,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|institutional_books:32044014773980": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 134805,
+   "fiction": false,
+   "marker_hits": 288,
+   "sampled_third": 168,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|institutional_books:HWG1KX": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 124518,
+   "fiction": false,
+   "marker_hits": 626,
+   "sampled_third": 352,
+   "added_hits": {
+    "maguey_pulque": 5
+   },
+   "added_sampled": 5,
+   "parts": []
+  },
+  "rule|internet_archive:cihm_21156": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 17254,
+   "fiction": false,
+   "marker_hits": 38,
+   "sampled_third": 38,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:cihm_37944": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 151309,
+   "fiction": false,
+   "marker_hits": 358,
+   "sampled_third": 248,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:mannerscustoms00huntrich": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 104119,
+   "fiction": false,
+   "marker_hits": 244,
+   "sampled_third": 193,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:remarksduringjou00hodg": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 100130,
+   "fiction": false,
+   "marker_hits": 440,
+   "sampled_third": 202,
+   "added_hits": {
+    "ball_game": 3
+   },
+   "added_sampled": 3,
+   "parts": []
+  },
+  "rule|hathitrust:aeu.ark:/13960/t54f2f37r": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 104596,
+   "fiction": false,
+   "marker_hits": 298,
+   "sampled_third": 224,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:yale.39002008723760": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 14618,
+   "fiction": false,
+   "marker_hits": 27,
+   "sampled_third": 27,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|institutional_books:32044014221220": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 41810,
+   "fiction": false,
+   "marker_hits": 115,
+   "sampled_third": 115,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|institutional_books:HX4MJF": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 155883,
+   "fiction": false,
+   "marker_hits": 386,
+   "sampled_third": 275,
+   "added_hits": {
+    "ball_game": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|internet_archive:ancienthistoryor00rafirich": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_antiquities",
+   "words": 13285,
+   "fiction": false,
+   "marker_hits": 110,
+   "sampled_third": 54,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:gpl_652381": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 90169,
+   "fiction": false,
+   "marker_hits": 607,
+   "sampled_third": 397,
+   "added_hits": {
+    "maguey_pulque": 16,
+    "pyramids": 2
+   },
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|institutional_books:HNQMQ7": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 136415,
+   "fiction": false,
+   "marker_hits": 480,
+   "sampled_third": 269,
+   "added_hits": {
+    "turkeys": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|internet_archive:b29309694": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 105684,
+   "fiction": false,
+   "marker_hits": 336,
+   "sampled_third": 217,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:historicalsketch00blun": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 39156,
+   "fiction": false,
+   "marker_hits": 8,
+   "sampled_third": 8,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:jstor-30079121": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 18776,
+   "fiction": false,
+   "marker_hits": 67,
+   "sampled_third": 67,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:5f1b0c76-4bcd-4e48-b937-081944dc88aa": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 4305,
+   "fiction": false,
+   "marker_hits": 0,
+   "sampled_third": 0,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:historyofuniteds01grim": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 123313,
+   "fiction": false,
+   "marker_hits": 406,
+   "sampled_third": 203,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:b22009206": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 11658,
+   "fiction": false,
+   "marker_hits": 95,
+   "sampled_third": 63,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:substanceofjour00west": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 73710,
+   "fiction": false,
+   "marker_hits": 357,
+   "sampled_third": 211,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:viewofwestflorid00will": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 63564,
+   "fiction": false,
+   "marker_hits": 261,
+   "sampled_third": 167,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|institutional_books:32044035984905": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_origins",
+   "words": 72855,
+   "fiction": false,
+   "marker_hits": 364,
+   "sampled_third": 212,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:cihm_59538": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_origins",
+   "words": 63568,
+   "fiction": false,
+   "marker_hits": 297,
+   "sampled_third": 181,
+   "added_hits": {
+    "pyramids": 2
+   },
+   "added_sampled": 2,
+   "parts": []
+  },
+  "rule|internet_archive:treatingoftheface00cobbrich": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": null,
+   "words": 140680,
+   "fiction": false,
+   "marker_hits": 1410,
+   "sampled_third": 287,
+   "added_hits": {
+    "pyramids": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "rule|hathitrust:ia.ark:/13960/t78s4vb0g": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_origins",
+   "words": 82818,
+   "fiction": false,
+   "marker_hits": 378,
+   "sampled_third": 245,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|hathitrust:nnc2.ark:/13960/s236x4cttr2": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 17673,
+   "fiction": false,
+   "marker_hits": 17,
+   "sampled_third": 17,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|institutional_books:32044038457354": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 67301,
+   "fiction": false,
+   "marker_hits": 66,
+   "sampled_third": 66,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:lifeofrevdavidbr00brai_0": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 164719,
+   "fiction": false,
+   "marker_hits": 111,
+   "sampled_third": 84,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  },
+  "rule|internet_archive:petitiontohonsen00np": {
+   "role": "rule",
+   "world": "america_1820s",
+   "row": "s_contemporary_indians",
+   "words": 11138,
+   "fiction": false,
+   "marker_hits": 16,
+   "sampled_third": 16,
+   "added_hits": {},
+   "added_sampled": 0,
+   "parts": []
+  }
+ },
+ "new_texts": {
+  "prescott_conquest_book1_1843": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "outsider_books",
+   "words": 62306,
+   "fiction": false,
+   "marker_hits": 363,
+   "sampled_third": 208,
+   "added_hits": {
+    "maguey_pulque": 3,
+    "ball_game": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "bancroft_native_races_v2_1875": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "outsider_books",
+   "words": 264340,
+   "fiction": false,
+   "marker_hits": 1258,
+   "sampled_third": 442,
+   "added_hits": {
+    "bloodletting": 12,
+    "ball_game": 1,
+    "maguey_pulque": 3,
+    "turkeys": 1,
+    "canoes": 2,
+    "pyramids": 2
+   },
+   "added_sampled": 5,
+   "parts": []
+  },
+  "joyce_mexican_archaeology_1914": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "outsider_books",
+   "words": 105893,
+   "fiction": false,
+   "marker_hits": 1081,
+   "sampled_third": 292,
+   "added_hits": {
+    "maguey_pulque": 5,
+    "ball_game": 3,
+    "pyramids": 1
+   },
+   "added_sampled": 0,
+   "parts": []
+  },
+  "codex_mendoza_purchas_1625": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "native",
+   "words": 19305,
+   "fiction": false,
+   "marker_hits": 147,
+   "sampled_third": 72,
+   "added_hits": {
+    "canoes": 9,
+    "pyramids": 1,
+    "bloodletting": 1
+   },
+   "added_sampled": 11,
+   "parts": []
+  },
+  "phillips_history_mexicans_paintings_1883": {
+   "role": "reference",
+   "world": "mesoamerica",
+   "row": "native",
+   "words": 14875,
+   "fiction": false,
+   "marker_hits": 79,
+   "sampled_third": 73,
+   "added_hits": {
+    "bloodletting": 1
+   },
+   "added_sampled": 1,
+   "parts": []
+  },
+  "clavigero_1787_vol2_dissertations": "merged or not attempted"
+ },
+ "added_words": {
+  "ball_game": {
+   "ball play": {
+    "hits": 9,
+    "texts": 4,
+    "by_text": {
+     "adair_american_indians_1775": 3,
+     "haywood_tennessee_1823": 2,
+     "joyce_mexican_archaeology_1914": 1,
+     "rule|internet_archive:remarksduringjou00hodg": 3
+    }
+   },
+   "ball player": {
+    "hits": 1,
+    "texts": 1,
+    "by_text": {
+     "joyce_mexican_archaeology_1914": 1
+    }
+   },
+   "ballgame": {
+    "hits": 7,
+    "texts": 2,
+    "by_text": {
+     "joyce_mexican_archaeology_1914": 1,
+     "popol_vuh_christenson": 6
+    }
+   },
+   "game at ball": {
+    "hits": 2,
+    "texts": 2,
+    "by_text": {
+     "rule|hathitrust:aeu.ark:/13960/t21c2rk79": 1,
+     "rule|internet_archive:cihm_35625": 1
+    }
+   },
+   "play at ball": {
+    "hits": 2,
+    "texts": 2,
+    "by_text": {
+     "bancroft_native_races_v2_1875": 1,
+     "brinton_rig_veda_americanus_1890": 1
+    }
+   },
+   "play ball": {
+    "hits": 14,
+    "texts": 4,
+    "by_text": {
+     "popol_vuh_christenson": 11,
+     "rule|institutional_books:HX4MJF": 1,
+     "rule|internet_archive:travelsinsoutha01ponsgoog": 1,
+     "rule|internet_archive:voyagelapartieor00pons": 1
+    }
+   },
+   "played ball": {
+    "hits": 3,
+    "texts": 1,
+    "by_text": {
+     "popol_vuh_christenson": 3
+    }
+   },
+   "playing at ball": {
+    "hits": 3,
+    "texts": 3,
+    "by_text": {
+     "contemp|institutional_books:32044010452944": 1,
+     "contemp|internet_archive:bim_eighteenth-century_the-history-of-north-ame_oliphant-edward_1800": 1,
+     "prescott_conquest_book1_1843": 1
+    }
+   },
+   "playing ball": {
+    "hits": 12,
+    "texts": 6,
+    "by_text": {
+     "haywood_tennessee_1823": 2,
+     "mcculloh_researches_1829": 1,
+     "popol_vuh_christenson": 5,
+     "rule|internet_archive:travelsinsoutha01ponsgoog": 1,
+     "rule|internet_archive:voyagelapartieor00pons": 2,
+     "seaver_jemison_1826": 1
+    }
+   }
+  },
+  "bloodletting": {
+   "blood from their": {
+    "hits": 9,
+    "texts": 6,
+    "by_text": {
+     "bancroft_native_races_v2_1875": 4,
+     "clavigero_1787_vol1": 1,
+     "kjv_chronicles_esther": 1,
+     "rule|hathitrust:aeu.ark:/13960/t18k82r3k": 1,
+     "rule|internet_archive:cihm_35682": 1,
+     "rule|internet_archive:travelsthroughca00heri_1": 1
+    }
+   },
+   "draw blood": {
+    "hits": 17,
+    "texts": 10,
+    "by_text": {
+     "bancroft_native_races_v2_1875": 7,
+     "calmet_dictionary_1812": 1,
+     "clavigero_1787_vol1": 2,
+     "codex_mendoza_purchas_1625": 1,
+     "phillips_history_mexicans_paintings_1883": 1,
+     "rule|hathitrust:aeu.ark:/13960/t18k82r3k": 1,
+     "rule|hathitrust:aeu.ark:/13960/t80k35f1c": 1,
+     "rule|internet_archive:cihm_35682": 1,
+     "rule|internet_archive:travelsthroughca00heri_1": 1,
+     "rule|internet_archive:voyagetohudsonsb00mackiala": 1
+    }
+   },
+   "draw his own blood": {
+    "hits": 1,
+    "texts": 1,
+    "by_text": {
+     "clavigero_1787_vol1": 1
+    }
+   },
+   "draws blood": {
+    "hits": 1,
+    "texts": 1,
+    "by_text": {
+     "bancroft_native_races_v2_1875": 1
+    }
+   },
+   "let their blood": {
+    "hits": 1,
+    "texts": 1,
+    "by_text": {
+     "clavigero_1787_vol1": 1
+    }
+   },
+   "offering their blood": {
+    "hits": 1,
+    "texts": 1,
+    "by_text": {
+     "solis_conquest_of_mexico_1724": 1
+    }
+   },
+   "pierce their": {
+    "hits": 3,
+    "texts": 3,
+    "by_text": {
+     "book_of_mormon": 1,
+     "boudinot_star_1816": 1,
+     "robertson_history_of_america": 1
+    }
+   },
+   "piercing their": {
+    "hits": 1,
+    "texts": 1,
+    "by_text": {
+     "spalding_manuscript_story": 1
+    }
+   }
+  },
+  "canoes": {
+   "canoa": {
+    "hits": 23,
+    "texts": 2,
+    "by_text": {
+     "codex_mendoza_purchas_1625": 7,
+     "gage_english_american_1648": 16
+    }
+   },
+   "canoas": {
+    "hits": 23,
+    "texts": 9,
+    "by_text": {
+     "bancroft_native_races_v2_1875": 2,
+     "bernal_diaz_keatinge_1800": 1,
+     "codex_mendoza_purchas_1625": 2,
+     "gage_english_american_1648": 3,
+     "humboldt_researches_1814": 8,
+     "mcculloh_researches_1829": 1,
+     "robertson_history_of_america": 2,
+     "rule|internet_archive:travelsinsoutha01ponsgoog": 1,
+     "solis_conquest_of_mexico_1724": 3
+    }
+   },
+   "piragua": {
+    "hits": 14,
+    "texts": 3,
+    "by_text": {
+     "bernal_diaz_keatinge_1800": 1,
+     "rule|hathitrust:uc2.ark:/13960/t7zk58c7s": 12,
+     "solis_conquest_of_mexico_1724": 1
+    }
+   },
+   "piraguas": {
+    "hits": 16,
+    "texts": 2,
+    "by_text": {
+     "bernal_diaz_keatinge_1800": 7,
+     "solis_conquest_of_mexico_1724": 9
+    }
+   }
+  },
+  "maguey_pulque": {
+   "aloe": {
+    "hits": 49,
+    "texts": 11,
+    "by_text": {
+     "clavigero_1787_vol1": 9,
+     "contemp|internet_archive:acompletehistor00butlgoog": 1,
+     "joyce_mexican_archaeology_1914": 5,
+     "mcculloh_researches_1829": 8,
+     "prescott_conquest_book1_1843": 3,
+     "rule|hathitrust:aeu.ark:/13960/t5s764v4s": 1,
+     "rule|hathitrust:aeu.ark:/13960/t70v98j3p": 2,
+     "rule|hathitrust:aeu.ark:/13960/t80k35f1c": 1,
+     "rule|institutional_books:HWG1KX": 4,
+     "rule|internet_archive:bim_eighteenth-century_the-discovery-settleme_filson-john_1793_1": 1,
+     "rule|internet_archive:gpl_652381": 14
+    }
+   },
+   "aloes": {
+    "hits": 10,
+    "texts": 7,
+    "by_text": {
+     "calmet_dictionary_1812": 2,
+     "clavigero_1787_vol1": 1,
+     "contemp|institutional_books:HH28W2": 1,
+     "humboldt_researches_1814": 2,
+     "rule|institutional_books:HWG1KX": 1,
+     "rule|internet_archive:bwb_T3-CBR-178": 1,
+     "rule|internet_archive:gpl_652381": 2
+    }
+   },
+   "metl": {
+    "hits": 15,
+    "texts": 6,
+    "by_text": {
+     "bancroft_native_races_v2_1875": 3,
+     "clavigero_1787_vol1": 3,
+     "gage_english_american_1648": 2,
+     "humboldt_researches_1814": 5,
+     "mcculloh_researches_1829": 1,
+     "rule|internet_archive:travelsinsoutha01ponsgoog": 1
+    }
+   }
+  },
+  "pyramids": {
+   "cue": {
+    "hits": 22,
+    "texts": 19,
+    "by_text": {
+     "bancroft_native_races_v2_1875": 2,
+     "clavigero_1787_vol1": 1,
+     "codex_mendoza_purchas_1625": 1,
+     "contemp|hathitrust:aeu.ark:/13960/t4gm92c4j": 1,
+     "contemp|internet_archive:bim_eighteenth-century_the-history-of-north-ame_oliphant-edward_1800": 2,
+     "heckewelder_indian_nations_1819": 1,
+     "mcculloh_researches_1817": 1,
+     "popol_vuh_christenson": 1,
+     "roys_chumayel_1933": 1,
+     "rule|hathitrust:aeu.ark:/13960/t2b863j78": 1,
+     "rule|hathitrust:aeu.ark:/13960/t7rn40399": 1,
+     "rule|institutional_books:32044000316505": 1,
+     "rule|internet_archive:cihm_59538": 1,
+     "rule|internet_archive:cihm_60833": 1,
+     "rule|internet_archive:correspondencebe00heck": 1,
+     "rule|internet_archive:gpl_652381": 2,
+     "rule|internet_archive:newuniversalbiog01hard2": 1,
+     "rule|internet_archive:treatingoftheface00cobbrich": 1,
+     "rule|internet_archive:voyageAbyssinia00Salt": 1
+    }
+   },
+   "cues": {
+    "hits": 3,
+    "texts": 3,
+    "by_text": {
+     "rule|hathitrust:aeu.ark:/13960/t7rn40399": 1,
+     "rule|institutional_books:32044035984905": 1,
+     "rule|internet_archive:cihm_59538": 1
+    }
+   },
+   "temple mounds": {
+    "hits": 2,
+    "texts": 2,
+    "by_text": {
+     "joyce_mexican_archaeology_1914": 1,
+     "spinden_ancient_civilizations_1917": 1
+    }
+   }
+  },
+  "turkeys": {
+   "gallinas": {
+    "hits": 1,
+    "texts": 1,
+    "by_text": {
+     "bancroft_native_races_v2_1875": 1
+    }
+   },
+   "huexolotl": {
+    "hits": 1,
+    "texts": 1,
+    "by_text": {
+     "clavigero_1787_vol1": 1
+    }
+   },
+   "indian hen": {
+    "hits": 6,
+    "texts": 5,
+    "by_text": {
+     "contemp|internet_archive:acompletehistor00butlgoog": 1,
+     "rule|hathitrust:aeu.ark:/13960/t5s764v4s": 1,
+     "rule|institutional_books:HNQMQ7": 1,
+     "rule|internet_archive:bim_eighteenth-century_a-topographical-descript_imlay-gilbert_1797": 2,
+     "rule|internet_archive:bim_eighteenth-century_the-discovery-settleme_filson-john_1793_1": 1
+    }
+   },
+   "totolin": {
+    "hits": 1,
+    "texts": 1,
+    "by_text": {
+     "clavigero_1787_vol1": 1
+    }
+   }
+  }
+ },
+ "added_by_feature": {
+  "ball_game": {
+   "hits": 53,
+   "sampled": 25
+  },
+  "bloodletting": {
+   "hits": 34,
+   "sampled": 27
+  },
+  "canoes": {
+   "hits": 76,
+   "sampled": 33
+  },
+  "maguey_pulque": {
+   "hits": 74,
+   "sampled": 30
+  },
+  "pyramids": {
+   "hits": 27,
+   "sampled": 19
+  },
+  "turkeys": {
+   "hits": 9,
+   "sampled": 9
+  }
+ },
+ "excluded": {
+  "landa_tozzer_1941": "Tozzer's 1,154 notes are set on the same pages as Landa's text and interleave with it in the OCR; no start and end marker separates them (the block line-length split is bimodal but leaves about 80 blocks ambiguous): left out. Landa tr. Gates 1937 can be saved by hand from sacred-texts.com",
+  "kingsborough_antiquities_v6_1831": "Kingsborough's own footnotes argue that the Mexicans were Israelites: they would put Israelite descent and Hebrew rites into a Mesoamerican reference",
+  "stephens_incidents_1841": "mostly travel among the Spaniards and Indians of 1839-40: the people's own day, not the ancient builders",
+  "mackie_alvarado_1924": "the Spaniards' own campaign (the Diaz problem)",
+  "macnutt_cortes_letters_1908": "the Spaniards' own campaign (the Diaz problem)",
+  "macnutt_de_orbe_novo_1912": "the Spaniards' own deeds (the Diaz problem); much of it not Mexico",
+  "acosta_1604": "the Diaz problem, and much of it is Peru",
+  "phillips_codex_ramirez_1884": "the same translation as phillips_history_mexicans_paintings_1883 (Phillips called the Historia de los Mexicanos por sus pinturas the Codex Ramirez): read once",
+  "brinton_gueguence_1883": "not in the recommended set: a colonial comedy (mules, money, a Spanish governor)",
+  "saville_anonymous_conqueror_1917": "not in the recommended set (optional; short)"
+ },
+ "config_sha256": "1c64c2492e671efec0b3e9bdaa69f93103175c5ed95cb9f30213676d4adc9d45",
+ "markers_sha256": "7f5af1a7568ef8cf2a119cec355435e2db3995497a66a7917587cc4ec2047752",
+ "git_commit": "77bff70d979f089a6b0230370676f4ac6d4dd360"
+}

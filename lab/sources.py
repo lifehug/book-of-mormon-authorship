@@ -886,6 +886,56 @@ def _sources() -> list[dict]:
         f"{IA}/details/book-of-chilam-balam-the-of-chumayel",
         PD + " (Roys 1933, copyright not renewed; sacred-texts edition, J.B. Hare 2003, "
         "mirrored on the Internet Archive)")  # fmt: skip
+    # BOM-109 fourth design: the research note's downloads of 2026-11-28
+    # (docs/research/2026-11-28-three-worlds-fourth-sources.md; SOURCES.md beside them), each the
+    # Internet Archive OCR text as served. Which are read, and the cuts: lab.three_worlds4.
+    for folder, item, file, terms in (
+        ("tozzer_landa_relacion_1941", "mpl.305.897265.toz.18.1869",
+         "mpl.305.897265.toz.18.1869_djvu.txt",
+         PD + " (1941, Peabody Papers 18; no renewal found in the Stanford renewal data, "
+         "checked 2026-11-28)"),
+        ("macnutt_cortes_letters_1908", "lettersofcorts01cortuoft",
+         "lettersofcorts01cortuoft_djvu.txt", PD + " (1908)"),
+        ("macnutt_cortes_letters_1908", "lettersofcorts02cortuoft",
+         "lettersofcorts02cortuoft_djvu.txt", PD + " (1908)"),
+        ("saville_anonymous_conqueror_1917", "narrativeofsomet00saviuoft",
+         "narrativeofsomet00saviuoft_djvu.txt", PD + " (1917)"),
+        ("mackie_alvarado_guatemala_1924", "accountofconques0000sedl",
+         "accountofconques0000sedl_djvu.txt", PD + " (1924)"),
+        ("macnutt_de_orbe_novo_1912", "deorbenovo01anghuoft", "deorbenovo01anghuoft_djvu.txt",
+         PD + " (1912)"),
+        ("macnutt_de_orbe_novo_1912", "deorbenovo02angh", "deorbenovo02angh_djvu.txt",
+         PD + " (1912)"),
+        ("prescott_conquest_of_mexico_1843", "historyofconques01pres_0",
+         "historyofconques01pres_0_djvu.txt", PD + " (1843)"),
+        ("bancroft_native_races_v2_1875", "nativeracesofpac02banc",
+         "nativeracesofpac02banc_djvu.txt", PD + " (1875)"),
+        ("kingsborough_antiquities_v6_1831", "AntiquitiesMexi6King",
+         "AntiquitiesMexi6King_djvu.txt", PD + " (1831)"),
+        ("brinton_gueguence_1883", "thegegenceacomed40559gut", "40559-8.txt",
+         PD + " (1883; Project Gutenberg 40559 as mirrored on the Internet Archive)"),
+        ("phillips_history_mexicans_paintings_1883",
+         "history-of-the-mexicans-as-told-by-their-paintings-converted",
+         "History of the Mexicans as Told by Their Paintings-converted_djvu.txt",
+         PD + " (Phillips 1883; this file is an undated re-edition by Alec Christensen, whose "
+         "introduction is his: only Phillips's translation is read)"),
+        ("phillips_codex_ramirez_1884", "jstor-982343", "982343_djvu.txt",
+         PD + " (1883-84, JSTOR Early Journal Content)"),
+        ("joyce_mexican_archaeology_1914", "mexicanarchaeolo00joycuoft",
+         "mexicanarchaeolo00joycuoft_djvu.txt", PD + " (1914)"),
+        ("stephens_incidents_central_america_1841", "incidentsoftrave11841step",
+         "incidentsoftrave11841step_djvu.txt", PD + " (1841)"),
+        ("stephens_incidents_central_america_1841", "incidentsoftrave02stepuoft",
+         "incidentsoftrave02stepuoft_djvu.txt", PD + " (1841)"),
+    ):  # fmt: skip
+        add(
+            f"{folder}/{file.replace(' ', '_')}",
+            "setting",
+            g109,
+            "file",
+            f"{IA}/download/{item}/{urllib.parse.quote(file)}",
+            terms,
+        )
     return rows
 
 

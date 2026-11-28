@@ -2442,6 +2442,81 @@ lab:                              # the research lab (exploratory tooling; reads
     long_files: [known, reference, rule, control, book]   # this design's long files (its prompt), in the order to run once its check passes
     reused_files: [partb, vogel, manchester_subject]       # then the second design's files whose prompt does not depend on the attribution prompt (jobs and answers stay in that card's folder)
     late_files: [manchester, rule_reported]   # last: Manchester mentions with this design's prompt (written once the Manchester subject answers exist); then the rule-drawn works answered D (contemporary Indians), reported and not pooled, so not needed for any check or score
+  three_worlds4:                   # BOM-109 fourth design (lab; exploratory): card data/private/lab/owner/2026-11-28-three-worlds-fourth/card.md; every value set 2026-11-28, after the third design's known-text check missed (4 of 8) and before any answer of this design existed. Values not named here are the third design's (lab.three_worlds3 over lab.three_worlds2), overlaid by lab.threeworlds4.cfg4; the first-reading prompt is the third design's, unchanged, so its answers are reused
+    texts_add:                     # D3: name: [role, world, row, source, subject]; "cut:<key>" reads cuts.<key>
+      prescott_conquest_book1_1843: [reference, mesoamerica, outsider_books, "cut:prescott", mexico_outsider]
+      bancroft_native_races_v2_1875: [reference, mesoamerica, outsider_books, "cut:bancroft", mexico_outsider]
+      joyce_mexican_archaeology_1914: [reference, mesoamerica, outsider_books, "cut:joyce", mexico_outsider]
+      codex_mendoza_purchas_1625: [reference, mesoamerica, native, "cut:mendoza", maya]
+      phillips_history_mexicans_paintings_1883: [reference, mesoamerica, native, "cut:phillips", maya]
+      clavigero_1787_vol2_dissertations: [part, mesoamerica, outsider_books, "cut:clavigero2", mexico_outsider]
+    merge:                         # a part text's mentions and words join its host's: one author's work is one text
+      clavigero_1787_vol2_dissertations: clavigero_1787_vol1
+    cuts:                          # each cut: from the first (or start_nth) occurrence of start to the first end after it (null: the end of the text); a missing marker leaves the text out (not attempted), never cut elsewhere
+      prescott:                    # Book I, "View of the Aztec Civilization", only: the Appendix (origins) and Books II-VII (the conquest, the Diaz problem) left out
+        source: "lab:sources/setting/prescott_conquest_of_mexico_1843/historyofconques01pres_0_djvu.txt"
+        start: "VIEW  OF  THE  AZTEC  CIVILIZATION."
+        start_nth: 2               # the first is the table of contents
+        end: "BOOK  SECOND."
+      bancroft:                    # Native Races vol. 2 from chapter II (the civilized nations) to the end; chapter I is his general essay on savagism and civilization, not about the people
+        source: "lab:sources/setting/bancroft_native_races_v2_1875/nativeracesofpac02banc_djvu.txt"
+        start: "GENERAL    VIEW    OP    THE    CIVILIZED    NATIONS."
+        start_nth: 1
+        end: null
+      joyce:                       # Mexican Archaeology from chapter I to the index
+        source: "lab:sources/setting/joyce_mexican_archaeology_1914/mexicanarchaeolo00joycuoft_djvu.txt"
+        start: "CHAPTER  I— MEXICO:   TRIBAL   HISTORY"
+        start_nth: 1
+        end: "INDEX"
+      mendoza:                     # Purchas, Pilgrimes III, book 5, chapter VII (the Codex Mendoza gloss) only
+        source: "lib:tcp:A71305"
+        start: "CHAP. VII. The History of the Mexican Nation, described in pictures by the Mexican Author explained in the Mexican language; which exposition translated into Spanish, and thence into English, together with the said"
+        start_nth: 1
+        end: "CHAP. VIII. Conquest of Mexico"
+      phillips:                    # Phillips's translation only: Christensen's introduction, Phillips's own introduction and his notes (an outsider's commentary, as with Roys) left out
+        source: "lab:sources/setting/phillips_history_mexicans_paintings_1883/History_of_the_Mexicans_as_Told_by_Their_Paintings-converted_djvu.txt"
+        start: "CHAPTER 1ST. [p.616]"
+        start_nth: 1
+        end: "APPENDIX, [p.643]"
+      clavigero2:                  # vol. 2's Dissertations (land, animals, inhabitants) only: Books VIII-X are the Spanish conquest (the Diaz problem)
+        source: "lib:internet_archive:bim_eighteenth-century_the-history-of-mexico-c_clavigero-francesco-sav_1787_2"
+        start: "DISSERTATIONS. "
+        start_nth: 1
+        end: null
+    excluded:                      # D3, sources of the research note left out, and why
+      landa_tozzer_1941: "Tozzer's 1,154 notes are set on the same pages as Landa's text and interleave with it in the OCR; no start and end marker separates them (the block line-length split is bimodal but leaves about 80 blocks ambiguous): left out. Landa tr. Gates 1937 can be saved by hand from sacred-texts.com"
+      kingsborough_antiquities_v6_1831: "Kingsborough's own footnotes argue that the Mexicans were Israelites: they would put Israelite descent and Hebrew rites into a Mesoamerican reference"
+      stephens_incidents_1841: "mostly travel among the Spaniards and Indians of 1839-40: the people's own day, not the ancient builders"
+      mackie_alvarado_1924: "the Spaniards' own campaign (the Diaz problem)"
+      macnutt_cortes_letters_1908: "the Spaniards' own campaign (the Diaz problem)"
+      macnutt_de_orbe_novo_1912: "the Spaniards' own deeds (the Diaz problem); much of it not Mexico"
+      acosta_1604: "the Diaz problem, and much of it is Peru"
+      phillips_codex_ramirez_1884: "the same translation as phillips_history_mexicans_paintings_1883 (Phillips called the Historia de los Mexicanos por sus pinturas the Codex Ramirez): read once"
+      brinton_gueguence_1883: "not in the recommended set: a colonial comedy (mules, money, a Spanish governor)"
+      saville_anonymous_conqueror_1917: "not in the recommended set (optional; short)"
+    drop_rows: [s_newspapers]      # D4: the newspaper row stated nothing on any feature (0 of 47 settled by it); its texts are not read
+    rows_pooled:                   # the third design's, newspapers dropped
+      near_east: [native, outsider_books]
+      mesoamerica: [native, outsider_eyewitness, outsider_books]
+      america_1820s: [s_antiquities, s_origins, s_fiction]
+      contemporary: [sample]
+    absence: silence_nonfiction    # D1, deciding: absent from an explicit lack (S,L) or from silence in a text of absent_min_words or more outside fiction_rows (topic_min as before); "explicit": only from a lack; both reported
+    absence_variants: [explicit, silence_nonfiction]
+    fiction_rows: [s_fiction, imitation, imitation_other]   # invented stories, poems and imitations: their silence is what the author chose to tell. The Book of Mormon's row ("book") is not among them: it is read in the form it presents (a history), which says nothing of whether it is one; it is scored under both absence variants
+    kept_rule: two_of_three        # D5: kept when at least kept_min_settled of the three ancient worlds are settled and the settled worlds (the contemporary column with them when settled) do not all agree; an unsettled world gets no agreement
+    kept_min_settled: 2
+    marker_context:                # D6: an added word that names the feature only in a Mexican context (lab.threeworlds4_features.CONTEXT_WORDS)
+      near: 'mexic|maguey|pulque|agave|octli|metl|indian|america|aztec|new spain|anahuac|tlascal|tezcuc'
+      within: 40                   # words either side
+    d2_features: [horses, asses_camels, cattle, sheep_goats, swine, wheat_barley, vine_olive_fig, silk_linen, iron_steel, brass_bronze, plough, chariots]
+    d2_seed: 20261128              # the D2 made-up passages and the draw of its real mentions
+    d2_synthetic_things: 5         # 5 things x 8 frames = 40 made-up passages
+    d2_bar_synthetic: 0.85         # made-up passages: share whose answer is right as the score reads it (stands against recoded)
+    d2_real_n: 60                  # real mentions read by both readers (never the book), drawn by d2_seed
+    d2_real_strata: {mesoamerica: 30, other: 30}   # half from texts of the Mesoamerica world (where native kinds and brought stock are written), half from the rest
+    d2_bar_agree: 0.8              # the two readers agree on stands against recoded
+    d2_second_reader: opus
+    late_files: [new_vocab_book, d2_book]   # the book's questions, run last; scored only if every check passes
   voice_encoder:                   # BOM-101 (lab; exploratory): fine-tune the second style encoder so one writer in two registers counts as the same; Mac GPU only; card data/private/lab/owner/2026-11-21-voice-encoder/card.md
     base: data/corpus/style_embed/runs/style_v2/style.pt   # starting weights (the second encoder); never overwritten
     out_dir: data/corpus/lab/voice_encoder
