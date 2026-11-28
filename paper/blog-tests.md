@@ -124,7 +124,7 @@ compares against.
 | BOM-108 | The names are Hebrew, or Egyptian, or invented | Tvedtnes and others; Wilcox 2013, 2019 | 124 names against census names, Spalding, Tolkien | Hebrew inscriptions, Egyptian, Maya, Nahuatl, treaty signers, period print, four inventing authors | **Done**, with a limit |
 | BOM-110 | Place names come from towns around the Great Lakes | Holley; replies | name by name | the same match rule on every other region | **Done** |
 | BOM-111 | Its animals, plants and metals do or do not fit ancient America | Coe 1973; Sorenson | lists | Bible, 1820s writing, native texts, Spanish chronicles | **Done** |
-| BOM-109, BOM-112 | 131 details match the ancient Maya | Dale and Dale 2019; critics | one book, coded by the authors | three checklists, ten texts, coded blind | BOM-112 **done on the third design: the book has 107 of 131, more than any control; the King James histories have 88**; BOM-109 **third design's check passed (whose 130/130; two readers kappa 0.77); long reading queued** |
+| BOM-109, BOM-112 | 131 details match the ancient Maya | Dale and Dale 2019; critics | one book, coded by the authors | three checklists, ten texts, coded blind | BOM-112 **done on the third design: the book has 107 of 131, more than any control; the King James histories have 88**; BOM-109 **third design: reader's check passed, but with every answer in, the known-text check missed (4 of 8, Díaz among the misses); book not scored** |
 | BOM-113 | 174 of 226 claimed anachronisms are now confirmed | Roper 2025 | one coder, no control | place and period required; Spalding as control | **Done: holds only loosely (31% strict, 85% loose); the controls match it loosely** |
 | BOM-114 | The weights in Alma 11 match ancient systems | Welch 1999 | five systems searched | random systems as the baseline; number habits against Bible, modern and Mesoamerican texts | **Part done** |
 | BOM-115 | Its warfare is ancient, or it is mound-builder forts | Vogel 1986 and others | examples | Bible, Josephus, American wars, conquest accounts | **Done** |
@@ -2816,15 +2816,64 @@ models), the two agreed on whose 89 times in 100, a kappa of 0.77, against bars 
 line between the book's own people and the author's own world, the one that sank the second design,
 held this time: of the 13 places where the two readers named different worlds, 2 were on that line.
 
-So the long reading goes ahead: about 13,500 questions, roughly 45 hours, queued behind the other
-tests.
+So the long reading went ahead: about 16,000 questions over four days, queued behind the other
+tests (the model reading every mention is simulated judging).
 
-**What it means, and what it doesn't.** No answer yet on the Book of Mormon. What the failures show
-is about the method, and it applies to every list on both sides: a word in a text is not a thing
-its people had, and nobody's list has asked whose the thing is.
+**Getting every answer readable.** When the reading ended, the score refused to run: every
+question had a reply, but 78 replies were in a form the code can't read. The usual slip was the
+model putting its "used in another sense" letter in the slot for whose it is. A text with even one
+unreadable reply counts as incomplete, so I set those 78 aside (kept, not deleted) and asked again.
+Each asking fixed about two-thirds. After six rounds, six were left that came back exactly the same
+every time, all saying "used in another sense, states nothing". A reply that says the passage
+states nothing can't change any score, whoever the thing belongs to, so I wrote that reading into
+the code and moved on.
 
-**What's left, in progress.** The long reading (queued), then Vogel's ideas and the Manchester
-library list alongside.
+One thing showed up while the gaps were filling. Halfway through, with some reference books still
+incomplete, Díaz passed. With every answer in, he missed. The world values move as the reference
+books fill in, and Díaz's lead was never large.
+
+**The check, with every answer in: missed.** Four of the eight known texts pass. The rule for a pass
+is that the text's own world leads the next one by at least two agreements, and stays alone in the
+lead in at least 90 percent of 2,000 resamples of the features.
+
+| Known text | Its world | Sides with | Lead | Alone in the lead | Pass |
+| --- | --- | --- | --- | --- | --- |
+| 1 and 2 Kings | Near East | Near East | 6 | 99.9% | yes |
+| Josephus, *War* | Near East | Near East | 5 | 99.9% | yes |
+| *View of the Hebrews* | 1820s | 1820s | 3 | 97% | yes |
+| Gage, *The English-American* (1648) | Mexico, seen by an outsider: needs only to beat the 1820s | his own day (Mexico 7, 1820s 5) | 2 | | yes |
+| Spalding's manuscript | 1820s | 1820s | 4 | 82% | no |
+| Bernal Díaz | Mexico | Mexico | 3 | 75% | **no** |
+| Mathews, *Behemoth* | 1820s | 1820s | 1 | 32% | no |
+| Annals of the Cakchiquels | Mexico | Mexico | 1 | 69% | no |
+
+Every one of the eight leans the right way. But four lean too lightly to count, and Díaz is one of
+them. Díaz had to pass or the run stopped. So the Book of Mormon is not scored, in the third design
+as in the first two.
+
+**Why it missed.** Look at which features survived. A feature stays in the comparison only if the
+worlds disagree on it and each world's own books settle it. Twenty survived: chariots, camels and
+asses, cattle, sheep, swine, vine and olive, iron, silk and linen, the plough, tents, maize, cacao,
+maguey, feathers, turkeys, dogs eaten, pyramids, causeways, canoes, printing. The famous ones fell
+out as unsettled: horses, wheat, coins, brass, metal plates, mounds, forts, a vanished race, Hebrew
+descent, Hebrew language, Egyptian script. Unsettled means the world's own books, read by the model
+for whose they are, don't agree among themselves often enough to give a value. The features the
+debate is about are the ones the sources themselves are split on. What's left is mostly farming and
+animals, and a book that mentions only a few of those (the Cakchiquel annals state three) can't lead
+by much.
+
+**What it means, and what it doesn't.** No answer on the Book of Mormon from this design. The
+method now reads whose a thing is, and that part works: the two readers agreed and the made-up
+passages came out right. What doesn't work is the comparison underneath it. With these sources,
+the three worlds aren't distinct enough on the features in dispute to tell even known texts apart
+firmly. That cuts against every list on both sides that treats "horses" or "coins" as a clean
+marker of one world: on our reading, the sources of each world don't agree among themselves on
+those either.
+
+**What's left.** Three designs have now missed at the known-answer step. A fourth would need more
+sources for each world, so that the disputed features settle, rather than another change to the
+reader. The 4,721 rule-drawn works were moved to the end of the queue to be reported beside the
+score; with no score, they have nothing to stand beside.
 
 ### Words that were supposed to be dead (BOM-118)
 

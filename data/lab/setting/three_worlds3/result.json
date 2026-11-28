@@ -1,0 +1,6784 @@
+{
+ "test": "BOM-109 third design (lab; exploratory)",
+ "card": "data/private/lab/owner/2026-11-23-three-worlds-third/card.md",
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-109 third design)",
+ "check": {
+  "judge_check": {
+   "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-109 third design)",
+   "readers": {
+    "main": "sonnet",
+    "second": "opus"
+   },
+   "synthetic": {
+    "asked": 130,
+    "answered": 130,
+    "open": 0,
+    "unparseable": 0,
+    "keyed_s": 80,
+    "whose_binary_right": 130,
+    "whose_binary_share": 1.0,
+    "what_fair_right": 80,
+    "what_fair_share": 1.0,
+    "place_right": 80,
+    "place_share": 1.0,
+    "full_whose_six_way_share": 0.9231,
+    "full_what_five_way_share": 0.8308,
+    "by_frame": {
+     "e_author_own": {
+      "n": 10,
+      "whose_binary": 10,
+      "answer A,X,U": 3,
+      "answer A,X,E": 7
+     },
+     "e_compare_have": {
+      "n": 10,
+      "whose_binary": 10,
+      "what_fair": 10,
+      "place": 10,
+      "answer S,H,M": 10
+     },
+     "e_gloss_lack": {
+      "n": 10,
+      "whose_binary": 10,
+      "what_fair": 10,
+      "place": 10,
+      "answer S,L,M": 10
+     },
+     "e_have": {
+      "n": 10,
+      "whose_binary": 10,
+      "what_fair": 10,
+      "place": 10,
+      "answer S,H,M": 10
+     },
+     "e_lack": {
+      "n": 10,
+      "whose_binary": 10,
+      "what_fair": 10,
+      "place": 10,
+      "answer S,L,U": 1,
+      "answer S,L,M": 9
+     },
+     "n_brought": {
+      "n": 10,
+      "whose_binary": 10,
+      "what_fair": 10,
+      "place": 10,
+      "answer S,B,M": 10
+     },
+     "n_elsewhere": {
+      "n": 10,
+      "whose_binary": 10,
+      "what_fair": 10,
+      "place": 10,
+      "answer S,H,E": 10
+     },
+     "n_figure": {
+      "n": 10,
+      "whose_binary": 10,
+      "answer F,X,U": 10
+     },
+     "n_future": {
+      "n": 10,
+      "whose_binary": 10,
+      "answer P,B,M": 10
+     },
+     "n_have": {
+      "n": 10,
+      "whose_binary": 10,
+      "what_fair": 10,
+      "place": 10,
+      "answer S,H,M": 10
+     },
+     "n_lack": {
+      "n": 10,
+      "whose_binary": 10,
+      "what_fair": 10,
+      "place": 10,
+      "answer S,L,M": 10
+     },
+     "n_outsiders": {
+      "n": 10,
+      "whose_binary": 10,
+      "answer O,H,M": 8,
+      "answer O,B,M": 2
+     },
+     "n_quoted": {
+      "n": 10,
+      "whose_binary": 10,
+      "answer O,H,E": 10
+     }
+    }
+   },
+   "real": {
+    "main": {
+     "asked": 100,
+     "answered": 100,
+     "open": 0,
+     "unparseable": 0
+    },
+    "second": {
+     "asked": 100,
+     "answered": 100,
+     "open": 0,
+     "unparseable": 0
+    },
+    "both": 100,
+    "whose_binary_agree": 0.89,
+    "whose_binary_kappa": 0.7718,
+    "both_s": 54,
+    "what_agree_both_s": 0.9815,
+    "full_whose_six_way_agree": 0.87,
+    "full_what_five_way_agree": 0.85,
+    "whose_disagreements": {
+     "F/S": 3,
+     "S/A": 2,
+     "O/A": 1,
+     "S/N": 1,
+     "N/S": 1,
+     "S/F": 1,
+     "S/O": 1,
+     "S/P": 1,
+     "P/S": 1,
+     "N/F": 1
+    },
+    "whose_binary_agree_by_text": {
+     "adair_american_indians_1775": "3/3",
+     "bernal_diaz_keatinge_1800": "4/5",
+     "brackenridge_tumuli_1818": "1/1",
+     "brinton_annals_cakchiquels_1885": "1/2",
+     "burder_oriental_customs_1807": "1/4",
+     "calmet_dictionary_1812": "3/3",
+     "clavigero_1787_vol1": "4/4",
+     "clinton_discourse_and_western_new_york": "1/1",
+     "contemp|hathitrust:aeu.ark:/13960/t2t44rg02": "1/1",
+     "contemp|hathitrust:aeu.ark:/13960/t4gm92c4j": "1/1",
+     "contemp|institutional_books:32044010452944": "1/1",
+     "contemp|institutional_books:32044107273757": "1/1",
+     "contemp|institutional_books:HH28W2": "1/1",
+     "contemp|institutional_books:HXJW47": "1/1",
+     "contemp|internet_archive:bim_eighteenth-century_the-history-of-north-ame_oliphant-edward_1800": "2/3",
+     "del_rio_palenque_1822": "2/2",
+     "gage_english_american_1648": "4/4",
+     "hale_genius_of_oblivion_1823": "1/1",
+     "harmer_observations_1808": "2/2",
+     "harris_tour_1805": "1/1",
+     "haywood_tennessee_1823": "1/2",
+     "humboldt_researches_1814": "2/2",
+     "josephus_antiquities_whiston": "3/3",
+     "kjv_chronicles_esther": "1/1",
+     "kjv_gospels_acts": "3/3",
+     "kjv_job_song": "1/1",
+     "kjv_joshua_ruth": "1/1",
+     "kjv_kings": "2/2",
+     "kjv_pentateuch": "2/2",
+     "kjv_prophets": "2/2",
+     "kjv_samuel": "1/3",
+     "mathews_behemoth_1839": "3/4",
+     "mcculloh_researches_1817": "2/2",
+     "mcculloh_researches_1829": "7/7",
+     "popol_vuh_christenson": "1/2",
+     "robertson_history_of_america": "3/3",
+     "roys_chumayel_1933": "1/1",
+     "rule|hathitrust:ia.ark:/13960/t78s4vb0g": "1/1",
+     "rule|internet_archive:ancienthistoryor00rafirich": "3/3",
+     "rule|internet_archive:cihm_59538": "2/2",
+     "sigourney_traits_1822": "2/2",
+     "solis_conquest_of_mexico_1724": "4/4",
+     "spalding_manuscript_story": "1/1",
+     "spinden_ancient_civilizations_1917": "3/3",
+     "view_of_the_hebrews_1825": "1/1"
+    }
+   },
+   "bars": {
+    "synthetic_whose": true,
+    "synthetic_what": true,
+    "synthetic_place": true,
+    "real_whose": true,
+    "real_whose_kappa": true,
+    "real_what": true
+   },
+   "complete": true,
+   "passed": true,
+   "state": "passed"
+  },
+  "references_open": [],
+  "features_kept": [
+   "chariots",
+   "asses_camels",
+   "cattle",
+   "sheep_goats",
+   "swine",
+   "vine_olive_fig",
+   "iron_steel",
+   "silk_linen",
+   "plough",
+   "tents",
+   "maize",
+   "cacao",
+   "maguey_pulque",
+   "feathers",
+   "turkeys",
+   "dogs_eaten",
+   "pyramids",
+   "causeways",
+   "canoes",
+   "printing"
+  ],
+  "dropped": {
+   "concordant": [
+    "human_sacrifice",
+    "elephants",
+    "chinampas"
+   ],
+   "unsettled": [
+    "horses",
+    "wheat_barley",
+    "brass_bronze",
+    "coins",
+    "hebrew_rites",
+    "synagogues",
+    "beans_squash_chili",
+    "cotton",
+    "jade_greenstone",
+    "obsidian",
+    "cement",
+    "bloodletting",
+    "meso_calendar",
+    "codices",
+    "mounds",
+    "picket_forts",
+    "vanished_race",
+    "israelite_descent",
+    "metal_plates",
+    "hebrew_language",
+    "egyptian_script",
+    "firearms",
+    "modern_money",
+    "ball_game"
+   ]
+  },
+  "world_values": {
+   "horses": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 3,
+       "absent": 4,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 1,
+       "absent": 2,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 3,
+       "absent": 1,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 11,
+       "absent": 0,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "chariots": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 0,
+       "absent": 5,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 5,
+       "absent": 2,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "asses_camels": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 8,
+       "absent": 1,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 1,
+       "absent": 4,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 2,
+       "absent": 8,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "cattle": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 9,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 1,
+       "absent": 2,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 3,
+       "absent": 1,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 10,
+       "absent": 0,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "sheep_goats": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 7,
+       "absent": 1,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 1,
+       "absent": 3,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 6,
+       "absent": 3,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "swine": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 1,
+       "absent": 8,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 2,
+       "absent": 3,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 6,
+       "absent": 2,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "wheat_barley": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 7,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "unsettled",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "unsettled",
+       "present": 2,
+       "absent": 2,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 6,
+       "absent": 3,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "vine_olive_fig": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 9,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 1,
+       "absent": 3,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 1,
+       "absent": 4,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "unsettled",
+     "rows": {
+      "sample": {
+       "value": "unsettled",
+       "present": 4,
+       "absent": 4,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "iron_steel": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 4,
+       "absent": 1,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 4,
+       "absent": 2,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 3,
+       "absent": 1,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 6,
+       "absent": 0,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "brass_bronze": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 6,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 3,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 3,
+       "absent": 2,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 1,
+       "absent": 2,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "silk_linen": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 8,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 1,
+       "absent": 3,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 3,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 1,
+       "absent": 4,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 6,
+       "absent": 3,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "coins": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 7,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "unsettled",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "unsettled",
+     "rows": {
+      "sample": {
+       "value": "unsettled",
+       "present": 4,
+       "absent": 3,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "plough": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 1,
+       "absent": 2,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 1,
+       "absent": 4,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 3,
+       "absent": 6,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "hebrew_rites": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 10,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "unsettled",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 2,
+       "absent": 3,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 7,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 3,
+       "absent": 1,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "tents": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 8,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 1,
+       "absent": 4,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 5,
+       "absent": 1,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 2,
+       "absent": 3,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "synagogues": {
+    "near_east": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 2,
+       "absent": 7,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 0,
+       "absent": 5,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 1,
+       "absent": 5,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "maize": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 9,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 6,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 7,
+       "absent": 1,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "beans_squash_chili": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 8,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 1,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 5,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "unsettled",
+     "rows": {
+      "sample": {
+       "value": "unsettled",
+       "present": 4,
+       "absent": 5,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "cacao": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 9,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 0,
+       "absent": 5,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 3,
+       "absent": 6,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "maguey_pulque": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 9,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 0,
+       "absent": 5,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 0,
+       "absent": 9,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "cotton": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 7,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "unsettled",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 2,
+       "absent": 2,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 2,
+       "absent": 1,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 6,
+       "absent": 2,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "feathers": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 7,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 5,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 5,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "unsettled",
+     "rows": {
+      "sample": {
+       "value": "unsettled",
+       "present": 3,
+       "absent": 3,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "jade_greenstone": {
+    "near_east": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "unsettled",
+     "rows": {
+      "sample": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "obsidian": {
+    "near_east": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 2,
+       "absent": 2,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 0,
+       "absent": 9,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "turkeys": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 9,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 1,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 4,
+       "absent": 1,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 2,
+       "absent": 8,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "dogs_eaten": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 9,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "unsettled",
+       "present": 2,
+       "absent": 2,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 3,
+       "absent": 5,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "pyramids": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 6,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 1,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 6,
+       "absent": 2,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 3,
+       "absent": 2,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 1,
+       "absent": 3,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "cement": {
+    "near_east": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 7,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 1,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 3,
+       "absent": 2,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "causeways": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 4,
+       "absent": 3,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 1,
+       "absent": 5,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 2,
+       "absent": 3,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 3,
+       "absent": 1,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "human_sacrifice": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 3,
+       "absent": 3,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 6,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 7,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 3,
+       "absent": 2,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "bloodletting": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 10,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 1,
+       "absent": 3,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 2,
+       "absent": 2,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 0,
+       "absent": 5,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 0,
+       "absent": 6,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "meso_calendar": {
+    "near_east": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "unsettled",
+     "rows": {
+      "sample": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "codices": {
+    "near_east": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "canoes": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 5,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 6,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 7,
+       "absent": 1,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "mounds": {
+    "near_east": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 8,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 10,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "unsettled",
+     "rows": {
+      "sample": {
+       "value": "unsettled",
+       "present": 2,
+       "absent": 2,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "picket_forts": {
+    "near_east": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 5,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 4,
+       "absent": 2,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "elephants": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 9,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 1,
+       "absent": 3,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 0,
+       "absent": 6,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 1,
+       "absent": 9,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "vanished_race": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 1,
+       "absent": 3,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "israelite_descent": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "present",
+       "present": 6,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "unsettled",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 7,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "metal_plates": {
+    "near_east": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 1,
+       "absent": 2,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "unsettled",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 3,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "hebrew_language": {
+    "near_east": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 2,
+       "absent": 4,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "present",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 7,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "unsettled",
+     "rows": {
+      "sample": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "egyptian_script": {
+    "near_east": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "present",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "unsettled",
+     "rows": {
+      "s_antiquities": {
+       "value": "present",
+       "present": 3,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 2,
+       "absent": 1,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "firearms": {
+    "near_east": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "unsettled",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 2,
+       "absent": 4,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "present",
+       "present": 3,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 10,
+       "absent": 0,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "printing": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 0,
+       "absent": 4,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 4,
+       "absent": 0,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "modern_money": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 6,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "unsettled",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "present",
+       "present": 2,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "present",
+     "rows": {
+      "sample": {
+       "value": "present",
+       "present": 9,
+       "absent": 0,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "ball_game": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 8,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "unsettled",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 0,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 1,
+       "absent": 2,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "absent",
+       "present": 1,
+       "absent": 5,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 0,
+       "absent": 5,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 0,
+       "absent": 5,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   },
+   "chinampas": {
+    "near_east": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "absent",
+       "present": 0,
+       "absent": 9,
+       "texts": 10,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 0,
+       "absent": 3,
+       "texts": 3,
+       "pooled": true
+      }
+     }
+    },
+    "mesoamerica": {
+     "value": "absent",
+     "rows": {
+      "native": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 5,
+       "pooled": true
+      },
+      "outsider_books": {
+       "value": "absent",
+       "present": 1,
+       "absent": 2,
+       "texts": 4,
+       "pooled": true
+      },
+      "outsider_eyewitness": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 1,
+       "texts": 1,
+       "pooled": true
+      }
+     }
+    },
+    "america_1820s": {
+     "value": "absent",
+     "rows": {
+      "s_antiquities": {
+       "value": "unsettled",
+       "present": 1,
+       "absent": 1,
+       "texts": 11,
+       "pooled": true
+      },
+      "s_contemporary_indians": {
+       "value": "absent",
+       "present": 0,
+       "absent": 2,
+       "texts": 3,
+       "pooled": false
+      },
+      "s_fiction": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 3,
+       "pooled": true
+      },
+      "s_newspapers": {
+       "value": "unsettled",
+       "present": 0,
+       "absent": 0,
+       "texts": 40,
+       "pooled": true
+      },
+      "s_origins": {
+       "value": "absent",
+       "present": 0,
+       "absent": 5,
+       "texts": 8,
+       "pooled": true
+      }
+     }
+    },
+    "contemporary": {
+     "value": "absent",
+     "rows": {
+      "sample": {
+       "value": "absent",
+       "present": 0,
+       "absent": 9,
+       "texts": 12,
+       "pooled": true
+      }
+     }
+    }
+   }
+  },
+  "dplace_check": {
+   "cattle|near_east": {
+    "variable": "SCCS244",
+    "society": "SCCS44",
+    "coded": "Bovine",
+    "dplace": "present",
+    "ours": "present",
+    "flag": false
+   },
+   "cattle|mesoamerica": {
+    "variable": "SCCS244",
+    "society": "SCCS153",
+    "coded": "Absence or near absence",
+    "dplace": "absent",
+    "ours": "absent",
+    "flag": false
+   },
+   "sheep_goats|near_east": {
+    "variable": "SCCS6",
+    "society": "SCCS44",
+    "coded": "Ovides",
+    "dplace": "present",
+    "ours": "present",
+    "flag": false
+   },
+   "sheep_goats|mesoamerica": {
+    "variable": "SCCS6",
+    "society": "SCCS153",
+    "coded": "Small Species",
+    "dplace": "absent",
+    "ours": "absent",
+    "flag": false
+   },
+   "coins|near_east": {
+    "variable": "SCCS17",
+    "society": "SCCS44",
+    "coded": "Indigenous coinage/paper currency",
+    "dplace": "present",
+    "ours": "present",
+    "flag": false
+   },
+   "coins|mesoamerica": {
+    "variable": "SCCS17",
+    "society": "SCCS153",
+    "coded": "Tokens of conventional value",
+    "dplace": "absent",
+    "ours": "unsettled",
+    "flag": false
+   },
+   "plough|near_east": {
+    "variable": "SCCS243",
+    "society": "SCCS44",
+    "coded": "Present",
+    "dplace": "present",
+    "ours": "present",
+    "flag": false
+   },
+   "plough|mesoamerica": {
+    "variable": "SCCS243",
+    "society": "SCCS153",
+    "coded": "Absent",
+    "dplace": "absent",
+    "ours": "absent",
+    "flag": false
+   },
+   "human_sacrifice|near_east": {
+    "variable": "SCCS913",
+    "society": "SCCS44",
+    "coded": "Absent or not mentioned",
+    "dplace": "absent",
+    "ours": "present",
+    "flag": true
+   },
+   "human_sacrifice|mesoamerica": {
+    "variable": "SCCS913",
+    "society": "SCCS153",
+    "coded": "Present",
+    "dplace": "present",
+    "ours": "present",
+    "flag": false
+   },
+   "wheat_barley|near_east": {
+    "variable": "SCCS1123",
+    "society": "SCCS44",
+    "coded": "Wheat",
+    "dplace": "present",
+    "ours": "present",
+    "flag": false
+   },
+   "wheat_barley|mesoamerica": {
+    "variable": "SCCS1123",
+    "society": "SCCS153",
+    "coded": "Sorghum",
+    "dplace": "absent",
+    "ours": "unsettled",
+    "flag": false
+   }
+  },
+  "known": {
+   "kjv_kings": {
+    "role": "known",
+    "own_world": "near_east",
+    "words": 48290,
+    "stated": 15,
+    "agree": {
+     "near_east": 15,
+     "mesoamerica": 1,
+     "america_1820s": 5,
+     "contemporary": 9
+    },
+    "sole": {
+     "near_east": 4,
+     "mesoamerica": 0,
+     "america_1820s": 0,
+     "contemporary": 0
+    },
+    "sole_by_kind": {
+     "near_east": {
+      "near_east": 2,
+      "mesoamerica": 2
+     }
+    },
+    "sides_with": "near_east",
+    "lead": 6,
+    "resample_lead_share": {
+     "near_east": 0.9995,
+     "tie": 0.0005
+    },
+    "signature": {
+     "answered": 179,
+     "share_figure": 0.0168,
+     "share_future": 0.1006,
+     "share_nobody": 0.0056,
+     "share_outsiders": 0.1453,
+     "share_own": 0.7318,
+     "share_brought": 0.0335,
+     "share_other_sense": 0.095,
+     "share_elsewhere": 0.0559
+    },
+    "passes": true
+   },
+   "josephus_wars_whiston": {
+    "role": "known",
+    "own_world": "near_east",
+    "words": 234992,
+    "stated": 12,
+    "agree": {
+     "near_east": 12,
+     "mesoamerica": 1,
+     "america_1820s": 4,
+     "contemporary": 7
+    },
+    "sole": {
+     "near_east": 4,
+     "mesoamerica": 0,
+     "america_1820s": 0,
+     "contemporary": 0
+    },
+    "sole_by_kind": {
+     "near_east": {
+      "near_east": 2,
+      "mesoamerica": 2
+     }
+    },
+    "sides_with": "near_east",
+    "lead": 5,
+    "resample_lead_share": {
+     "near_east": 0.9985,
+     "tie": 0.0015
+    },
+    "signature": {
+     "answered": 229,
+     "share_author": 0.0044,
+     "share_figure": 0.0437,
+     "share_nobody": 0.048,
+     "share_outsiders": 0.3712,
+     "share_own": 0.5328,
+     "share_brought": 0.0087,
+     "share_other_sense": 0.2489,
+     "share_elsewhere": 0.1048
+    },
+    "passes": true
+   },
+   "brinton_annals_cakchiquels_1885": {
+    "role": "known",
+    "own_world": "mesoamerica",
+    "words": 19432,
+    "stated": 3,
+    "agree": {
+     "near_east": 0,
+     "mesoamerica": 3,
+     "america_1820s": 2,
+     "contemporary": 1
+    },
+    "sole": {
+     "near_east": 0,
+     "mesoamerica": 1,
+     "america_1820s": 0,
+     "contemporary": 0
+    },
+    "sole_by_kind": {
+     "mesoamerica": {
+      "mesoamerica": 1
+     }
+    },
+    "sides_with": "mesoamerica",
+    "lead": 1,
+    "resample_lead_share": {
+     "mesoamerica": 0.6925,
+     "tie": 0.3075
+    },
+    "signature": {
+     "answered": 43,
+     "share_outsiders": 0.1395,
+     "share_own": 0.8605,
+     "share_brought": 0.0,
+     "share_other_sense": 0.1395,
+     "share_elsewhere": 0.2558
+    },
+    "passes": false
+   },
+   "bernal_diaz_keatinge_1800": {
+    "role": "known",
+    "own_world": "mesoamerica",
+    "words": 239048,
+    "stated": 18,
+    "agree": {
+     "near_east": 6,
+     "mesoamerica": 13,
+     "america_1820s": 9,
+     "contemporary": 10
+    },
+    "sole": {
+     "near_east": 0,
+     "mesoamerica": 2,
+     "america_1820s": 0,
+     "contemporary": 1
+    },
+    "sole_by_kind": {
+     "contemporary": {
+      "near_east": 1
+     },
+     "mesoamerica": {
+      "mesoamerica": 2
+     }
+    },
+    "sides_with": "mesoamerica",
+    "lead": 3,
+    "resample_lead_share": {
+     "contemporary": 0.165,
+     "mesoamerica": 0.745,
+     "near_east": 0.0005,
+     "tie": 0.0895
+    },
+    "signature": {
+     "answered": 291,
+     "share_author": 0.1375,
+     "share_figure": 0.0344,
+     "share_future": 0.0103,
+     "share_nobody": 0.079,
+     "share_outsiders": 0.2921,
+     "share_own": 0.4467,
+     "share_brought": 0.0206,
+     "share_other_sense": 0.1546,
+     "share_elsewhere": 0.1787
+    },
+    "passes": false
+   },
+   "gage_english_american_1648": {
+    "role": "known",
+    "own_world": "mesoamerica",
+    "words": 196059,
+    "stated": 14,
+    "agree": {
+     "near_east": 7,
+     "mesoamerica": 7,
+     "america_1820s": 5,
+     "contemporary": 9
+    },
+    "sole": {
+     "near_east": 2,
+     "mesoamerica": 1,
+     "america_1820s": 0,
+     "contemporary": 1
+    },
+    "sole_by_kind": {
+     "near_east": {
+      "near_east": 2
+     },
+     "contemporary": {
+      "near_east": 1
+     },
+     "mesoamerica": {
+      "mesoamerica": 1
+     }
+    },
+    "sides_with": "contemporary",
+    "lead": 2,
+    "resample_lead_share": {
+     "america_1820s": 0.0065,
+     "contemporary": 0.5255,
+     "mesoamerica": 0.171,
+     "near_east": 0.119,
+     "tie": 0.178
+    },
+    "signature": {
+     "answered": 344,
+     "share_author": 0.1744,
+     "share_figure": 0.0581,
+     "share_future": 0.0116,
+     "share_nobody": 0.0552,
+     "share_outsiders": 0.3256,
+     "share_own": 0.375,
+     "share_brought": 0.032,
+     "share_other_sense": 0.0988,
+     "share_elsewhere": 0.1424
+    },
+    "passes": true
+   },
+   "spalding_manuscript_story": {
+    "role": "known",
+    "own_world": "america_1820s",
+    "words": 42305,
+    "stated": 16,
+    "agree": {
+     "near_east": 8,
+     "mesoamerica": 8,
+     "america_1820s": 12,
+     "contemporary": 6
+    },
+    "sole": {
+     "near_east": 2,
+     "mesoamerica": 0,
+     "america_1820s": 1,
+     "contemporary": 0
+    },
+    "sole_by_kind": {
+     "near_east": {
+      "near_east": 1,
+      "mesoamerica": 1
+     },
+     "america_1820s": {
+      "mesoamerica": 1
+     }
+    },
+    "sides_with": "america_1820s",
+    "lead": 4,
+    "resample_lead_share": {
+     "america_1820s": 0.823,
+     "contemporary": 0.003,
+     "near_east": 0.0985,
+     "tie": 0.0755
+    },
+    "signature": {
+     "answered": 91,
+     "share_author": 0.0989,
+     "share_figure": 0.044,
+     "share_future": 0.011,
+     "share_nobody": 0.033,
+     "share_outsiders": 0.011,
+     "share_own": 0.8022,
+     "share_brought": 0.044,
+     "share_other_sense": 0.1209,
+     "share_elsewhere": 0.0769
+    },
+    "passes": false
+   },
+   "view_of_the_hebrews_1825": {
+    "role": "known",
+    "own_world": "america_1820s",
+    "words": 105466,
+    "stated": 12,
+    "agree": {
+     "near_east": 4,
+     "mesoamerica": 9,
+     "america_1820s": 12,
+     "contemporary": 5
+    },
+    "sole": {
+     "near_east": 0,
+     "mesoamerica": 0,
+     "america_1820s": 0,
+     "contemporary": 0
+    },
+    "sole_by_kind": {},
+    "sides_with": "america_1820s",
+    "lead": 3,
+    "resample_lead_share": {
+     "america_1820s": 0.9715,
+     "tie": 0.0285
+    },
+    "signature": {
+     "answered": 275,
+     "share_author": 0.0873,
+     "share_figure": 0.1527,
+     "share_future": 0.0618,
+     "share_nobody": 0.0145,
+     "share_outsiders": 0.1964,
+     "share_own": 0.4873,
+     "share_brought": 0.0073,
+     "share_other_sense": 0.1491,
+     "share_elsewhere": 0.36
+    },
+    "passes": true
+   },
+   "mathews_behemoth_1839": {
+    "role": "known",
+    "own_world": "america_1820s",
+    "words": 43958,
+    "stated": 12,
+    "agree": {
+     "near_east": 6,
+     "mesoamerica": 6,
+     "america_1820s": 7,
+     "contemporary": 6
+    },
+    "sole": {
+     "near_east": 1,
+     "mesoamerica": 0,
+     "america_1820s": 1,
+     "contemporary": 0
+    },
+    "sole_by_kind": {
+     "america_1820s": {
+      "mesoamerica": 1
+     },
+     "near_east": {
+      "mesoamerica": 1
+     }
+    },
+    "sides_with": "america_1820s",
+    "lead": 1,
+    "resample_lead_share": {
+     "america_1820s": 0.3155,
+     "contemporary": 0.1435,
+     "mesoamerica": 0.0855,
+     "near_east": 0.15,
+     "tie": 0.3055
+    },
+    "signature": {
+     "answered": 140,
+     "share_author": 0.1929,
+     "share_figure": 0.0857,
+     "share_nobody": 0.15,
+     "share_outsiders": 0.0214,
+     "share_own": 0.55,
+     "share_brought": 0.0071,
+     "share_other_sense": 0.2643,
+     "share_elsewhere": 0.0429
+    },
+    "passes": false
+   },
+   "late_war_1816": {
+    "role": "control",
+    "own_world": "contemporary",
+    "words": 55534,
+    "stated": 15,
+    "agree": {
+     "near_east": 11,
+     "mesoamerica": 3,
+     "america_1820s": 8,
+     "contemporary": 9
+    },
+    "sole": {
+     "near_east": 2,
+     "mesoamerica": 0,
+     "america_1820s": 1,
+     "contemporary": 1
+    },
+    "sole_by_kind": {
+     "near_east": {
+      "mesoamerica": 2
+     },
+     "america_1820s": {
+      "mesoamerica": 1
+     },
+     "contemporary": {
+      "contemporary": 1
+     }
+    },
+    "sides_with": "near_east",
+    "lead": 2,
+    "resample_lead_share": {
+     "america_1820s": 0.094,
+     "contemporary": 0.132,
+     "near_east": 0.6185,
+     "tie": 0.1555
+    },
+    "signature": {
+     "answered": 131,
+     "share_author": 0.0687,
+     "share_figure": 0.1985,
+     "share_nobody": 0.0153,
+     "share_outsiders": 0.1603,
+     "share_own": 0.5573,
+     "share_brought": 0.0153,
+     "share_other_sense": 0.1985,
+     "share_elsewhere": 0.0687
+    }
+   },
+   "first_book_of_napoleon_1809": {
+    "role": "control",
+    "own_world": "contemporary",
+    "words": 21439,
+    "stated": 1,
+    "agree": {
+     "near_east": 1,
+     "mesoamerica": 0,
+     "america_1820s": 1,
+     "contemporary": 1
+    },
+    "sole": {
+     "near_east": 0,
+     "mesoamerica": 0,
+     "america_1820s": 0,
+     "contemporary": 0
+    },
+    "sole_by_kind": {},
+    "sides_with": "tie: near_east+america_1820s+contemporary",
+    "lead": 0,
+    "resample_lead_share": {
+     "tie": 1.0
+    },
+    "signature": {
+     "answered": 26,
+     "share_author": 0.0385,
+     "share_figure": 0.4615,
+     "share_future": 0.1538,
+     "share_nobody": 0.0385,
+     "share_own": 0.3077,
+     "share_brought": 0.0,
+     "share_other_sense": 0.2308,
+     "share_elsewhere": 0.1154
+    }
+   },
+   "snowden_american_revolution_1823": {
+    "role": "control",
+    "own_world": "contemporary",
+    "words": 78222,
+    "stated": 10,
+    "agree": {
+     "near_east": 8,
+     "mesoamerica": 2,
+     "america_1820s": 3,
+     "contemporary": 9
+    },
+    "sole": {
+     "near_east": 0,
+     "mesoamerica": 0,
+     "america_1820s": 0,
+     "contemporary": 1
+    },
+    "sole_by_kind": {
+     "contemporary": {
+      "near_east": 1
+     }
+    },
+    "sides_with": "contemporary",
+    "lead": 1,
+    "resample_lead_share": {
+     "america_1820s": 0.001,
+     "contemporary": 0.6005,
+     "near_east": 0.1885,
+     "tie": 0.21
+    },
+    "signature": {
+     "answered": 106,
+     "share_author": 0.0094,
+     "share_figure": 0.1981,
+     "share_nobody": 0.0189,
+     "share_outsiders": 0.2736,
+     "share_own": 0.5,
+     "share_brought": 0.0094,
+     "share_other_sense": 0.1415,
+     "share_elsewhere": 0.0283
+    }
+   },
+   "chronicles_of_eri_1822": {
+    "role": "control",
+    "own_world": null,
+    "words": 129193,
+    "stated": 10,
+    "agree": {
+     "near_east": 7,
+     "mesoamerica": 3,
+     "america_1820s": 6,
+     "contemporary": 6
+    },
+    "sole": {
+     "near_east": 0,
+     "mesoamerica": 0,
+     "america_1820s": 1,
+     "contemporary": 0
+    },
+    "sole_by_kind": {
+     "america_1820s": {
+      "mesoamerica": 1
+     }
+    },
+    "sides_with": "near_east",
+    "lead": 1,
+    "resample_lead_share": {
+     "america_1820s": 0.2435,
+     "contemporary": 0.106,
+     "near_east": 0.392,
+     "tie": 0.2585
+    },
+    "signature": {
+     "answered": 114,
+     "share_author": 0.1053,
+     "share_figure": 0.0526,
+     "share_future": 0.0351,
+     "share_nobody": 0.0351,
+     "share_outsiders": 0.1228,
+     "share_own": 0.6491,
+     "share_brought": 0.0,
+     "share_other_sense": 0.114,
+     "share_elsewhere": 0.2456
+    }
+   },
+   "book_of_abraham_1842": {
+    "role": "control",
+    "own_world": "near_east",
+    "words": 6298,
+    "stated": 0,
+    "agree": {
+     "near_east": 0,
+     "mesoamerica": 0,
+     "america_1820s": 0,
+     "contemporary": 0
+    },
+    "sole": {
+     "near_east": 0,
+     "mesoamerica": 0,
+     "america_1820s": 0,
+     "contemporary": 0
+    },
+    "sole_by_kind": {},
+    "sides_with": "tie: ",
+    "lead": 0,
+    "resample_lead_share": {},
+    "signature": {
+     "answered": 28,
+     "share_author": 0.0714,
+     "share_figure": 0.0357,
+     "share_future": 0.0357,
+     "share_nobody": 0.4286,
+     "share_outsiders": 0.1071,
+     "share_own": 0.3214,
+     "share_brought": 0.0,
+     "share_other_sense": 0.3929,
+     "share_elsewhere": 0.2143
+    }
+   },
+   "book_of_moses_1830": {
+    "role": "control",
+    "own_world": "near_east",
+    "words": 11817,
+    "stated": 2,
+    "agree": {
+     "near_east": 2,
+     "mesoamerica": 0,
+     "america_1820s": 1,
+     "contemporary": 1
+    },
+    "sole": {
+     "near_east": 0,
+     "mesoamerica": 0,
+     "america_1820s": 0,
+     "contemporary": 0
+    },
+    "sole_by_kind": {},
+    "sides_with": "near_east",
+    "lead": 1,
+    "resample_lead_share": {
+     "near_east": 0.4915,
+     "tie": 0.5085
+    },
+    "signature": {
+     "answered": 19,
+     "share_figure": 0.1053,
+     "share_future": 0.0526,
+     "share_nobody": 0.1579,
+     "share_own": 0.6842,
+     "share_brought": 0.0,
+     "share_other_sense": 0.2105,
+     "share_elsewhere": 0.2105
+    }
+   },
+   "psalmanazar_formosa_1704": {
+    "role": "control",
+    "own_world": null,
+    "words": 74634,
+    "stated": 15,
+    "agree": {
+     "near_east": 10,
+     "mesoamerica": 4,
+     "america_1820s": 8,
+     "contemporary": 8
+    },
+    "sole": {
+     "near_east": 3,
+     "mesoamerica": 0,
+     "america_1820s": 1,
+     "contemporary": 0
+    },
+    "sole_by_kind": {
+     "near_east": {
+      "near_east": 2,
+      "mesoamerica": 1
+     },
+     "america_1820s": {
+      "mesoamerica": 1
+     }
+    },
+    "sides_with": "near_east",
+    "lead": 2,
+    "resample_lead_share": {
+     "america_1820s": 0.2075,
+     "contemporary": 0.0385,
+     "near_east": 0.578,
+     "tie": 0.176
+    },
+    "signature": {
+     "answered": 185,
+     "share_author": 0.0757,
+     "share_figure": 0.0216,
+     "share_nobody": 0.0486,
+     "share_outsiders": 0.1568,
+     "share_own": 0.6973,
+     "share_brought": 0.0486,
+     "share_other_sense": 0.0973,
+     "share_elsewhere": 0.2
+    }
+   },
+   "ossian_1799": {
+    "role": "control",
+    "own_world": null,
+    "words": 97382,
+    "stated": 9,
+    "agree": {
+     "near_east": 5,
+     "mesoamerica": 5,
+     "america_1820s": 6,
+     "contemporary": 5
+    },
+    "sole": {
+     "near_east": 0,
+     "mesoamerica": 0,
+     "america_1820s": 0,
+     "contemporary": 0
+    },
+    "sole_by_kind": {},
+    "sides_with": "america_1820s",
+    "lead": 1,
+    "resample_lead_share": {
+     "america_1820s": 0.3135,
+     "contemporary": 0.134,
+     "near_east": 0.129,
+     "tie": 0.4235
+    },
+    "signature": {
+     "answered": 62,
+     "share_author": 0.0968,
+     "share_figure": 0.0484,
+     "share_future": 0.0484,
+     "share_nobody": 0.0484,
+     "share_outsiders": 0.0645,
+     "share_own": 0.6935,
+     "share_brought": 0.0,
+     "share_other_sense": 0.0968,
+     "share_elsewhere": 0.1129
+    }
+   },
+   "maundrell_journey_1823": {
+    "role": "control",
+    "own_world": null,
+    "words": 48209,
+    "stated": 15,
+    "agree": {
+     "near_east": 15,
+     "mesoamerica": 1,
+     "america_1820s": 5,
+     "contemporary": 8
+    },
+    "sole": {
+     "near_east": 5,
+     "mesoamerica": 0,
+     "america_1820s": 0,
+     "contemporary": 0
+    },
+    "sole_by_kind": {
+     "near_east": {
+      "near_east": 3,
+      "mesoamerica": 2
+     }
+    },
+    "sides_with": "near_east",
+    "lead": 7,
+    "resample_lead_share": {
+     "near_east": 0.9995,
+     "tie": 0.0005
+    },
+    "signature": {
+     "answered": 131,
+     "share_author": 0.1679,
+     "share_nobody": 0.0611,
+     "share_outsiders": 0.0992,
+     "share_own": 0.6718,
+     "share_brought": 0.0076,
+     "share_other_sense": 0.0763,
+     "share_elsewhere": 0.0534
+    }
+   }
+  },
+  "diaz_passes": false,
+  "complete": true,
+  "reference_signatures": {
+   "josephus_antiquities_whiston": {
+    "answered": 353,
+    "share_author": 0.0198,
+    "share_figure": 0.0482,
+    "share_future": 0.0425,
+    "share_nobody": 0.0028,
+    "share_outsiders": 0.2096,
+    "share_own": 0.6771,
+    "share_brought": 0.0255,
+    "share_other_sense": 0.1558,
+    "share_elsewhere": 0.2975
+   },
+   "calmet_dictionary_1812": {
+    "answered": 484,
+    "share_author": 0.2417,
+    "share_figure": 0.0682,
+    "share_future": 0.0165,
+    "share_nobody": 0.1095,
+    "share_outsiders": 0.1612,
+    "share_own": 0.4029,
+    "share_brought": 0.0,
+    "share_other_sense": 0.1777,
+    "share_elsewhere": 0.3037
+   },
+   "harmer_observations_1808": {
+    "answered": 324,
+    "share_author": 0.1852,
+    "share_figure": 0.0309,
+    "share_future": 0.0154,
+    "share_nobody": 0.0123,
+    "share_outsiders": 0.1883,
+    "share_own": 0.5679,
+    "share_brought": 0.0123,
+    "share_other_sense": 0.1296,
+    "share_elsewhere": 0.3241
+   },
+   "burder_oriental_customs_1807": {
+    "answered": 331,
+    "share_author": 0.1027,
+    "share_figure": 0.0574,
+    "share_future": 0.0091,
+    "share_nobody": 0.0302,
+    "share_outsiders": 0.3233,
+    "share_own": 0.4773,
+    "share_brought": 0.0,
+    "share_other_sense": 0.1118,
+    "share_elsewhere": 0.4441
+   },
+   "popol_vuh_christenson": {
+    "answered": 238,
+    "share_author": 0.0336,
+    "share_figure": 0.0336,
+    "share_nobody": 0.0042,
+    "share_outsiders": 0.0504,
+    "share_own": 0.8782,
+    "share_brought": 0.0168,
+    "share_other_sense": 0.1597,
+    "share_elsewhere": 0.0378
+   },
+   "brinton_maya_chronicles_1882": {
+    "answered": 26,
+    "share_outsiders": 0.0769,
+    "share_own": 0.9231,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.0385
+   },
+   "brinton_rig_veda_americanus_1890": {
+    "answered": 18,
+    "share_figure": 0.1667,
+    "share_own": 0.8333,
+    "share_brought": 0.0,
+    "share_other_sense": 0.1111,
+    "share_elsewhere": 0.0
+   },
+   "brinton_nahuatl_poetry_1887": {
+    "answered": 16,
+    "share_figure": 0.375,
+    "share_own": 0.625,
+    "share_brought": 0.0,
+    "share_other_sense": 0.1875,
+    "share_elsewhere": 0.0
+   },
+   "solis_conquest_of_mexico_1724": {
+    "answered": 190,
+    "share_author": 0.0368,
+    "share_figure": 0.0316,
+    "share_nobody": 0.0684,
+    "share_outsiders": 0.2684,
+    "share_own": 0.5947,
+    "share_brought": 0.0263,
+    "share_other_sense": 0.1368,
+    "share_elsewhere": 0.0421
+   },
+   "clavigero_1787_vol1": {
+    "answered": 373,
+    "share_author": 0.1475,
+    "share_figure": 0.0134,
+    "share_future": 0.0027,
+    "share_nobody": 0.0563,
+    "share_outsiders": 0.0912,
+    "share_own": 0.689,
+    "share_brought": 0.0429,
+    "share_other_sense": 0.1635,
+    "share_elsewhere": 0.0697
+   },
+   "robertson_history_of_america": {
+    "answered": 347,
+    "share_author": 0.1614,
+    "share_figure": 0.0058,
+    "share_future": 0.0086,
+    "share_nobody": 0.0893,
+    "share_outsiders": 0.3689,
+    "share_own": 0.366,
+    "share_brought": 0.0317,
+    "share_other_sense": 0.1902,
+    "share_elsewhere": 0.4755
+   },
+   "humboldt_researches_1814": {
+    "answered": 365,
+    "share_author": 0.1671,
+    "share_figure": 0.011,
+    "share_nobody": 0.0795,
+    "share_outsiders": 0.2164,
+    "share_own": 0.526,
+    "share_brought": 0.0137,
+    "share_other_sense": 0.2027,
+    "share_elsewhere": 0.3644
+   },
+   "spinden_ancient_civilizations_1917": {
+    "answered": 266,
+    "share_author": 0.0602,
+    "share_figure": 0.0038,
+    "share_future": 0.0075,
+    "share_nobody": 0.1053,
+    "share_outsiders": 0.0263,
+    "share_own": 0.797,
+    "share_brought": 0.015,
+    "share_other_sense": 0.1353,
+    "share_elsewhere": 0.0263
+   },
+   "atwater_archaeologia_1820": {
+    "answered": 111,
+    "share_author": 0.2072,
+    "share_nobody": 0.045,
+    "share_outsiders": 0.2252,
+    "share_own": 0.5225,
+    "share_brought": 0.009,
+    "share_other_sense": 0.1351,
+    "share_elsewhere": 0.1712
+   },
+   "clinton_discourse_and_western_new_york": {
+    "answered": 57,
+    "share_author": 0.1053,
+    "share_figure": 0.0877,
+    "share_nobody": 0.0877,
+    "share_outsiders": 0.3158,
+    "share_own": 0.4035,
+    "share_brought": 0.1053,
+    "share_other_sense": 0.2456,
+    "share_elsewhere": 0.1053
+   },
+   "harris_tour_1805": {
+    "answered": 155,
+    "share_author": 0.5226,
+    "share_figure": 0.0065,
+    "share_future": 0.0065,
+    "share_nobody": 0.0903,
+    "share_outsiders": 0.1548,
+    "share_own": 0.2194,
+    "share_brought": 0.0129,
+    "share_other_sense": 0.1097,
+    "share_elsewhere": 0.1806
+   },
+   "madison_fortifications_1809": {
+    "answered": 22,
+    "share_author": 0.0455,
+    "share_figure": 0.0455,
+    "share_outsiders": 0.0455,
+    "share_own": 0.8636,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0909,
+    "share_elsewhere": 0.0455
+   },
+   "brackenridge_tumuli_1818": {
+    "answered": 40,
+    "share_author": 0.25,
+    "share_nobody": 0.025,
+    "share_outsiders": 0.1,
+    "share_own": 0.625,
+    "share_brought": 0.0,
+    "share_other_sense": 0.075,
+    "share_elsewhere": 0.225
+   },
+   "mcculloh_researches_1817": {
+    "answered": 212,
+    "share_author": 0.1557,
+    "share_figure": 0.0377,
+    "share_future": 0.0047,
+    "share_nobody": 0.1085,
+    "share_outsiders": 0.2217,
+    "share_own": 0.4717,
+    "share_brought": 0.0047,
+    "share_other_sense": 0.1934,
+    "share_elsewhere": 0.4057
+   },
+   "mcculloh_researches_1829": {
+    "answered": 486,
+    "share_author": 0.1543,
+    "share_figure": 0.0288,
+    "share_nobody": 0.0576,
+    "share_outsiders": 0.1523,
+    "share_own": 0.607,
+    "share_brought": 0.0082,
+    "share_other_sense": 0.1399,
+    "share_elsewhere": 0.2243
+   },
+   "haywood_tennessee_1823": {
+    "answered": 422,
+    "share_author": 0.2322,
+    "share_figure": 0.0071,
+    "share_nobody": 0.0877,
+    "share_outsiders": 0.1801,
+    "share_own": 0.4929,
+    "share_brought": 0.0213,
+    "share_other_sense": 0.1327,
+    "share_elsewhere": 0.2038
+   },
+   "del_rio_palenque_1822": {
+    "answered": 148,
+    "share_author": 0.1622,
+    "share_figure": 0.0405,
+    "share_nobody": 0.0405,
+    "share_outsiders": 0.2568,
+    "share_own": 0.5,
+    "share_brought": 0.0,
+    "share_other_sense": 0.223,
+    "share_elsewhere": 0.3716
+   },
+   "adair_american_indians_1775": {
+    "answered": 340,
+    "share_author": 0.1529,
+    "share_figure": 0.0382,
+    "share_future": 0.0206,
+    "share_nobody": 0.0471,
+    "share_outsiders": 0.2206,
+    "share_own": 0.5206,
+    "share_brought": 0.0353,
+    "share_other_sense": 0.1529,
+    "share_elsewhere": 0.1912
+   },
+   "ingram_ten_tribes_1792": {
+    "answered": 53,
+    "share_author": 0.0943,
+    "share_figure": 0.0377,
+    "share_nobody": 0.0189,
+    "share_outsiders": 0.2453,
+    "share_own": 0.6038,
+    "share_brought": 0.0189,
+    "share_other_sense": 0.1132,
+    "share_elsewhere": 0.3396
+   },
+   "boudinot_star_1816": {
+    "answered": 183,
+    "share_author": 0.0984,
+    "share_figure": 0.0984,
+    "share_future": 0.0546,
+    "share_nobody": 0.0273,
+    "share_outsiders": 0.2732,
+    "share_own": 0.4481,
+    "share_brought": 0.0055,
+    "share_other_sense": 0.1421,
+    "share_elsewhere": 0.3224
+   },
+   "hale_genius_of_oblivion_1823": {
+    "answered": 38,
+    "share_author": 0.1053,
+    "share_figure": 0.2895,
+    "share_nobody": 0.0526,
+    "share_outsiders": 0.0789,
+    "share_own": 0.4737,
+    "share_brought": 0.0,
+    "share_other_sense": 0.2105,
+    "share_elsewhere": 0.0789
+   },
+   "sigourney_traits_1822": {
+    "answered": 153,
+    "share_author": 0.1046,
+    "share_figure": 0.268,
+    "share_future": 0.0065,
+    "share_nobody": 0.0523,
+    "share_outsiders": 0.281,
+    "share_own": 0.2876,
+    "share_brought": 0.0261,
+    "share_other_sense": 0.2157,
+    "share_elsewhere": 0.3791
+   },
+   "seaver_jemison_1826": {
+    "answered": 118,
+    "share_author": 0.0254,
+    "share_figure": 0.0424,
+    "share_future": 0.0085,
+    "share_nobody": 0.0254,
+    "share_outsiders": 0.2458,
+    "share_own": 0.6525,
+    "share_brought": 0.0593,
+    "share_other_sense": 0.0593,
+    "share_elsewhere": 0.0169
+   },
+   "heckewelder_indian_nations_1819": {
+    "answered": 218,
+    "share_author": 0.0963,
+    "share_figure": 0.0459,
+    "share_nobody": 0.0092,
+    "share_outsiders": 0.1193,
+    "share_own": 0.7294,
+    "share_brought": 0.0092,
+    "share_other_sense": 0.1239,
+    "share_elsewhere": 0.0413
+   },
+   "roys_chumayel_1933": {
+    "answered": 124,
+    "share_author": 0.0081,
+    "share_figure": 0.0887,
+    "share_future": 0.0968,
+    "share_nobody": 0.1129,
+    "share_outsiders": 0.0081,
+    "share_own": 0.6855,
+    "share_brought": 0.0,
+    "share_other_sense": 0.3065,
+    "share_elsewhere": 0.0
+   },
+   "kjv_pentateuch": {
+    "answered": 261,
+    "share_figure": 0.023,
+    "share_future": 0.0843,
+    "share_nobody": 0.0038,
+    "share_outsiders": 0.1916,
+    "share_own": 0.6973,
+    "share_brought": 0.0192,
+    "share_other_sense": 0.2069,
+    "share_elsewhere": 0.7011
+   },
+   "kjv_joshua_ruth": {
+    "answered": 160,
+    "share_figure": 0.0688,
+    "share_nobody": 0.0063,
+    "share_outsiders": 0.275,
+    "share_own": 0.65,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0563,
+    "share_elsewhere": 0.0312
+   },
+   "kjv_samuel": {
+    "answered": 163,
+    "share_figure": 0.0552,
+    "share_future": 0.0429,
+    "share_outsiders": 0.1963,
+    "share_own": 0.7055,
+    "share_brought": 0.0798,
+    "share_other_sense": 0.1718,
+    "share_elsewhere": 0.0736
+   },
+   "kjv_chronicles_esther": {
+    "answered": 201,
+    "share_figure": 0.005,
+    "share_outsiders": 0.1294,
+    "share_own": 0.8657,
+    "share_brought": 0.0796,
+    "share_other_sense": 0.1144,
+    "share_elsewhere": 0.0746
+   },
+   "kjv_job_song": {
+    "answered": 158,
+    "share_figure": 0.4177,
+    "share_future": 0.0759,
+    "share_nobody": 0.1139,
+    "share_outsiders": 0.0823,
+    "share_own": 0.3101,
+    "share_brought": 0.0063,
+    "share_other_sense": 0.1203,
+    "share_elsewhere": 0.1139
+   },
+   "kjv_prophets": {
+    "answered": 255,
+    "share_figure": 0.2392,
+    "share_future": 0.3843,
+    "share_nobody": 0.0275,
+    "share_outsiders": 0.0863,
+    "share_own": 0.2627,
+    "share_brought": 0.0157,
+    "share_other_sense": 0.102,
+    "share_elsewhere": 0.2392
+   },
+   "kjv_apocrypha": {
+    "answered": 230,
+    "share_author": 0.0043,
+    "share_figure": 0.1783,
+    "share_future": 0.0348,
+    "share_nobody": 0.0174,
+    "share_outsiders": 0.313,
+    "share_own": 0.4522,
+    "share_brought": 0.0391,
+    "share_other_sense": 0.1435,
+    "share_elsewhere": 0.213
+   },
+   "kjv_gospels_acts": {
+    "answered": 180,
+    "share_figure": 0.3111,
+    "share_future": 0.0222,
+    "share_nobody": 0.0111,
+    "share_outsiders": 0.1389,
+    "share_own": 0.5167,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0889,
+    "share_elsewhere": 0.1444
+   },
+   "kjv_epistles_revelation": {
+    "answered": 120,
+    "share_author": 0.075,
+    "share_figure": 0.5083,
+    "share_future": 0.175,
+    "share_nobody": 0.0083,
+    "share_outsiders": 0.0667,
+    "share_own": 0.1667,
+    "share_brought": 0.0,
+    "share_other_sense": 0.2083,
+    "share_elsewhere": 0.3167
+   },
+   "news|chronicling_america:sn82014783/1818-06-05-ed1-seq3": {
+    "answered": 11,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0909,
+    "share_elsewhere": 0.0
+   },
+   "news|chronicling_america:sn82014894/1826-08-08-ed1-seq2": {
+    "answered": 3,
+    "share_nobody": 0.3333,
+    "share_outsiders": 0.6667,
+    "share_brought": 0.0,
+    "share_other_sense": 0.6667,
+    "share_elsewhere": 1.0
+   },
+   "news|chronicling_america:sn83016082/1816-12-14-ed1-seq3": {
+    "answered": 4,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.25,
+    "share_elsewhere": 0.0
+   },
+   "news|chronicling_america:sn83025442/1822-03-08-ed1-seq1": {
+    "answered": 3,
+    "share_author": 0.3333,
+    "share_own": 0.6667,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.3333
+   },
+   "news|chronicling_america:sn83025588/1824-01-06-ed1-seq4": {
+    "answered": 6,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.3333
+   },
+   "news|chronicling_america:sn83026172/1816-06-08-ed1-seq2": {
+    "answered": 10,
+    "share_author": 0.1,
+    "share_outsiders": 0.1,
+    "share_own": 0.8,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.1
+   },
+   "news|chronicling_america:sn83026172/1816-06-12-ed1-seq3": {
+    "answered": 3,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.3333,
+    "share_elsewhere": 0.0
+   },
+   "news|chronicling_america:sn83026172/1816-07-22-ed1-seq2": {
+    "answered": 4,
+    "share_nobody": 0.25,
+    "share_outsiders": 0.25,
+    "share_own": 0.5,
+    "share_brought": 0.0,
+    "share_other_sense": 0.25,
+    "share_elsewhere": 0.25
+   },
+   "news|chronicling_america:sn83026172/1818-03-11-ed1-seq3": {
+    "answered": 13,
+    "share_author": 0.9231,
+    "share_nobody": 0.0769,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0769,
+    "share_elsewhere": 0.3077
+   },
+   "news|chronicling_america:sn83026172/1819-05-04-ed1-seq2": {
+    "answered": 0
+   },
+   "news|chronicling_america:sn83026172/1819-05-17-ed1-seq3": {
+    "answered": 0
+   },
+   "news|chronicling_america:sn83026172/1820-02-28-ed1-seq2": {
+    "answered": 3,
+    "share_author": 0.6667,
+    "share_nobody": 0.3333,
+    "share_brought": 0.0,
+    "share_other_sense": 0.6667,
+    "share_elsewhere": 0.3333
+   },
+   "news|chronicling_america:sn83026172/1820-12-20-ed1-seq4": {
+    "answered": 8,
+    "share_author": 0.625,
+    "share_nobody": 0.375,
+    "share_brought": 0.0,
+    "share_other_sense": 1.0,
+    "share_elsewhere": 0.125
+   },
+   "news|chronicling_america:sn83026172/1822-09-14-ed1-seq2": {
+    "answered": 8,
+    "share_author": 0.5,
+    "share_own": 0.5,
+    "share_brought": 0.0,
+    "share_other_sense": 0.125,
+    "share_elsewhere": 0.5
+   },
+   "news|chronicling_america:sn83026172/1823-02-19-ed1-seq1": {
+    "answered": 1,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 1.0
+   },
+   "news|chronicling_america:sn83026172/1823-03-29-ed1-seq2": {
+    "answered": 0
+   },
+   "news|chronicling_america:sn83026172/1823-09-18-ed1-seq2": {
+    "answered": 7,
+    "share_author": 0.5714,
+    "share_outsiders": 0.4286,
+    "share_brought": 0.0,
+    "share_other_sense": 0.2857,
+    "share_elsewhere": 0.8571
+   },
+   "news|chronicling_america:sn83026172/1824-04-10-ed1-seq2": {
+    "answered": 2,
+    "share_author": 0.5,
+    "share_own": 0.5,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.0
+   },
+   "news|chronicling_america:sn83026172/1825-07-26-ed1-seq2": {
+    "answered": 7,
+    "share_author": 0.8571,
+    "share_figure": 0.1429,
+    "share_brought": 0.0,
+    "share_other_sense": 0.1429,
+    "share_elsewhere": 0.2857
+   },
+   "news|chronicling_america:sn83026172/1826-12-06-ed1-seq1": {
+    "answered": 1,
+    "share_figure": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 1.0,
+    "share_elsewhere": 1.0
+   },
+   "news|chronicling_america:sn83026172/1828-08-27-ed1-seq4": {
+    "answered": 3,
+    "share_author": 0.6667,
+    "share_nobody": 0.3333,
+    "share_brought": 0.0,
+    "share_other_sense": 0.6667,
+    "share_elsewhere": 0.0
+   },
+   "news|chronicling_america:sn83026172/1829-12-05-ed1-seq4": {
+    "answered": 13,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.4615
+   },
+   "news|chronicling_america:sn83026172/1829-12-29-ed1-seq4": {
+    "answered": 8,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.125
+   },
+   "news|chronicling_america:sn83045110/1825-06-03-ed1-seq4": {
+    "answered": 3,
+    "share_author": 0.3333,
+    "share_figure": 0.3333,
+    "share_outsiders": 0.3333,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 1.0
+   },
+   "news|chronicling_america:sn84022927/1823-02-17-ed1-seq4": {
+    "answered": 3,
+    "share_author": 0.6667,
+    "share_own": 0.3333,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.3333
+   },
+   "news|chronicling_america:sn84022927/1823-12-08-ed1-seq3": {
+    "answered": 7,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.1429,
+    "share_elsewhere": 0.1429
+   },
+   "news|chronicling_america:sn84022928/1825-06-04-ed1-seq4": {
+    "answered": 4,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.5,
+    "share_elsewhere": 0.25
+   },
+   "news|chronicling_america:sn84023361/1828-07-26-ed1-seq4": {
+    "answered": 6,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.1667
+   },
+   "news|chronicling_america:sn84024014/1816-08-02-ed1-seq2": {
+    "answered": 4,
+    "share_author": 0.75,
+    "share_figure": 0.25,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 1.0
+   },
+   "news|chronicling_america:sn84024627/1821-06-30-ed1-seq2": {
+    "answered": 8,
+    "share_author": 0.125,
+    "share_own": 0.875,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.0
+   },
+   "news|chronicling_america:sn84024735/1820-11-10-ed1-seq3": {
+    "answered": 4,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.5,
+    "share_elsewhere": 0.5
+   },
+   "news|chronicling_america:sn84024735/1824-01-29-ed1-seq4": {
+    "answered": 4,
+    "share_author": 0.5,
+    "share_figure": 0.5,
+    "share_brought": 0.0,
+    "share_other_sense": 0.25,
+    "share_elsewhere": 0.5
+   },
+   "news|chronicling_america:sn84031604/1823-06-17-ed1-seq1": {
+    "answered": 3,
+    "share_outsiders": 0.6667,
+    "share_own": 0.3333,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.6667
+   },
+   "news|chronicling_america:sn84031604/1825-10-04-ed1-seq1": {
+    "answered": 5,
+    "share_author": 0.8,
+    "share_outsiders": 0.2,
+    "share_brought": 0.0,
+    "share_other_sense": 0.2,
+    "share_elsewhere": 1.0
+   },
+   "news|chronicling_america:sn84031604/1825-10-25-ed1-seq1": {
+    "answered": 2,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 1.0
+   },
+   "news|chronicling_america:sn84031604/1826-05-02-ed1-seq1": {
+    "answered": 3,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.3333,
+    "share_elsewhere": 1.0
+   },
+   "news|chronicling_america:sn84031604/1826-05-12-ed1-seq1": {
+    "answered": 3,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 1.0
+   },
+   "news|chronicling_america:sn85025006/1825-06-02-ed1-seq1": {
+    "answered": 4,
+    "share_author": 0.75,
+    "share_outsiders": 0.25,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.5
+   },
+   "news|chronicling_america:sn85025061/1818-12-15-ed1-seq1": {
+    "answered": 0
+   },
+   "news|chronicling_america:sn85042523/1827-01-18-ed1-seq3": {
+    "answered": 16,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.5
+   },
+   "contemp|hathitrust:aeu.ark:/13960/t2t44rg02": {
+    "answered": 145,
+    "share_author": 0.069,
+    "share_figure": 0.0759,
+    "share_future": 0.0207,
+    "share_nobody": 0.1862,
+    "share_outsiders": 0.1517,
+    "share_own": 0.4966,
+    "share_brought": 0.0552,
+    "share_other_sense": 0.3034,
+    "share_elsewhere": 0.0759
+   },
+   "contemp|hathitrust:aeu.ark:/13960/t4gm92c4j": {
+    "answered": 100,
+    "share_author": 0.09,
+    "share_figure": 0.21,
+    "share_future": 0.01,
+    "share_nobody": 0.09,
+    "share_outsiders": 0.16,
+    "share_own": 0.44,
+    "share_brought": 0.0,
+    "share_other_sense": 0.34,
+    "share_elsewhere": 0.03
+   },
+   "contemp|hathitrust:aeu.ark:/13960/t7vm4wc78": {
+    "answered": 87,
+    "share_author": 0.0575,
+    "share_future": 0.0115,
+    "share_nobody": 0.1264,
+    "share_outsiders": 0.069,
+    "share_own": 0.7356,
+    "share_brought": 0.1034,
+    "share_other_sense": 0.1379,
+    "share_elsewhere": 0.0
+   },
+   "contemp|hathitrust:loc.ark:/13960/t07w6t51v": {
+    "answered": 95,
+    "share_author": 0.0211,
+    "share_figure": 0.0211,
+    "share_future": 0.0316,
+    "share_nobody": 0.0632,
+    "share_outsiders": 0.1579,
+    "share_own": 0.7053,
+    "share_brought": 0.0316,
+    "share_other_sense": 0.2316,
+    "share_elsewhere": 0.0211
+   },
+   "contemp|institutional_books:32044010452944": {
+    "answered": 253,
+    "share_author": 0.0988,
+    "share_figure": 0.004,
+    "share_future": 0.0119,
+    "share_nobody": 0.1304,
+    "share_outsiders": 0.0237,
+    "share_own": 0.7312,
+    "share_brought": 0.0079,
+    "share_other_sense": 0.2332,
+    "share_elsewhere": 0.0198
+   },
+   "contemp|institutional_books:32044019955384": {
+    "answered": 136,
+    "share_author": 0.0221,
+    "share_figure": 0.0441,
+    "share_nobody": 0.0221,
+    "share_outsiders": 0.0882,
+    "share_own": 0.8235,
+    "share_brought": 0.0368,
+    "share_other_sense": 0.1176,
+    "share_elsewhere": 0.0
+   },
+   "contemp|institutional_books:32044107273757": {
+    "answered": 121,
+    "share_author": 0.3223,
+    "share_figure": 0.0248,
+    "share_nobody": 0.4215,
+    "share_own": 0.2314,
+    "share_brought": 0.0,
+    "share_other_sense": 0.5868,
+    "share_elsewhere": 0.0579
+   },
+   "contemp|institutional_books:HH28W2": {
+    "answered": 343,
+    "share_author": 0.0262,
+    "share_figure": 0.0204,
+    "share_future": 0.0029,
+    "share_nobody": 0.1429,
+    "share_outsiders": 0.1808,
+    "share_own": 0.6268,
+    "share_brought": 0.0554,
+    "share_other_sense": 0.1633,
+    "share_elsewhere": 0.1341
+   },
+   "contemp|institutional_books:HXJW47": {
+    "answered": 73,
+    "share_author": 0.4247,
+    "share_figure": 0.0959,
+    "share_future": 0.0137,
+    "share_nobody": 0.0548,
+    "share_outsiders": 0.1781,
+    "share_own": 0.2329,
+    "share_brought": 0.0,
+    "share_other_sense": 0.411,
+    "share_elsewhere": 0.0685
+   },
+   "contemp|internet_archive:acompletehistor00butlgoog": {
+    "answered": 215,
+    "share_author": 0.0744,
+    "share_figure": 0.0326,
+    "share_future": 0.0326,
+    "share_nobody": 0.1395,
+    "share_outsiders": 0.0791,
+    "share_own": 0.6419,
+    "share_brought": 0.0233,
+    "share_other_sense": 0.1721,
+    "share_elsewhere": 0.0186
+   },
+   "contemp|internet_archive:bim_eighteenth-century_the-history-of-north-ame_oliphant-edward_1800": {
+    "answered": 359,
+    "share_author": 0.0752,
+    "share_figure": 0.0139,
+    "share_future": 0.0195,
+    "share_nobody": 0.2201,
+    "share_outsiders": 0.0306,
+    "share_own": 0.6407,
+    "share_brought": 0.0362,
+    "share_other_sense": 0.2006,
+    "share_elsewhere": 0.0167
+   },
+   "contemp|tcp:N28620": {
+    "answered": 83,
+    "share_author": 0.1807,
+    "share_figure": 0.1205,
+    "share_future": 0.012,
+    "share_nobody": 0.012,
+    "share_outsiders": 0.0602,
+    "share_own": 0.6145,
+    "share_brought": 0.012,
+    "share_other_sense": 0.1325,
+    "share_elsewhere": 0.0723
+   },
+   "rule|tcp:N14428": {
+    "answered": 1,
+    "share_author": 1.0,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0,
+    "share_elsewhere": 0.0
+   },
+   "rule|internet_archive:plainfactsbeinge00whar": {
+    "answered": 0
+   },
+   "rule|internet_archive:cihm_35625": {
+    "answered": 0
+   },
+   "rule|hathitrust:aeu.ark:/13960/t21c2rk79": {
+    "answered": 0
+   },
+   "rule|internet_archive:cihm_55705": {
+    "answered": 0
+   },
+   "rule|hathitrust:mdp.69015000004040": {
+    "answered": 11,
+    "share_author": 0.2727,
+    "share_nobody": 0.0909,
+    "share_outsiders": 0.1818,
+    "share_own": 0.4545,
+    "share_brought": 0.0,
+    "share_other_sense": 0.0909,
+    "share_elsewhere": 0.3636
+   },
+   "rule|internet_archive:bp_1397650": {
+    "answered": 0
+   },
+   "rule|internet_archive:newviewsoforigin00bartarch": {
+    "answered": 42,
+    "share_author": 0.3333,
+    "share_nobody": 0.1667,
+    "share_outsiders": 0.119,
+    "share_own": 0.381,
+    "share_brought": 0.0476,
+    "share_other_sense": 0.1429,
+    "share_elsewhere": 0.3333
+   },
+   "rule|internet_archive:anessayonpropaga00crawrich": {
+    "answered": 104,
+    "share_author": 0.2788,
+    "share_figure": 0.1058,
+    "share_future": 0.0288,
+    "share_nobody": 0.0385,
+    "share_outsiders": 0.2019,
+    "share_own": 0.3462,
+    "share_brought": 0.0,
+    "share_other_sense": 0.1154,
+    "share_elsewhere": 0.5288
+   },
+   "rule|internet_archive:Ayer_364_9_U5_1802": {
+    "answered": 0
+   },
+   "rule|internet_archive:travelsthroughca00heri_1": {
+    "answered": 0
+   },
+   "rule|hathitrust:yale.39002030808357": {
+    "answered": 0
+   },
+   "rule|hathitrust:aeu.ark:/13960/t18k82r3k": {
+    "answered": 0
+   },
+   "rule|hathitrust:aeu.ark:/13960/t7rn40399": {
+    "answered": 0
+   },
+   "rule|internet_archive:travelscaptslew00mackgoog": {
+    "answered": 0
+   },
+   "rule|hathitrust:uc2.ark:/13960/t7zk58c7s": {
+    "answered": 0
+   },
+   "rule|internet_archive:addresstomembers02jenk": {
+    "answered": 9,
+    "share_author": 0.2222,
+    "share_outsiders": 0.4444,
+    "share_own": 0.3333,
+    "share_brought": 0.0,
+    "share_other_sense": 0.1111,
+    "share_elsewhere": 0.5556
+   },
+   "rule|internet_archive:interestingaccou01lewi": {
+    "answered": 0
+   },
+   "rule|hathitrust:aeu.ark:/13960/t80k35f1c": {
+    "answered": 0
+   },
+   "rule|internet_archive:correspondencebe00heck": {
+    "answered": 0
+   },
+   "rule|internet_archive:voyagetohudsonsb00mackiala": {
+    "answered": 0
+   },
+   "rule|hathitrust:aeu.ark:/13960/t2b86b00m": {
+    "answered": 0
+   },
+   "rule|internet_archive:journaloftravels00nutt": {
+    "answered": 0
+   },
+   "rule|hathitrust:aeu.ark:/13960/t70v98j3p": {
+    "answered": 0
+   },
+   "rule|hathitrust:aeu.ark:/13960/t74t7r08v": {
+    "answered": 0
+   },
+   "rule|internet_archive:cihm_37944": {
+    "answered": 0
+   },
+   "rule|internet_archive:mannerscustoms00huntrich": {
+    "answered": 0
+   },
+   "rule|hathitrust:aeu.ark:/13960/t54f2f37r": {
+    "answered": 0
+   },
+   "rule|institutional_books:32044014221220": {
+    "answered": 0
+   },
+   "rule|internet_archive:ancienthistoryor00rafirich": {
+    "answered": 54,
+    "share_author": 0.0741,
+    "share_nobody": 0.1667,
+    "share_outsiders": 0.0556,
+    "share_own": 0.7037,
+    "share_brought": 0.0,
+    "share_other_sense": 0.1296,
+    "share_elsewhere": 0.0741
+   },
+   "rule|institutional_books:HNQMQ7": {
+    "answered": 0
+   },
+   "rule|internet_archive:5f1b0c76-4bcd-4e48-b937-081944dc88aa": {
+    "answered": 0
+   },
+   "rule|internet_archive:substanceofjour00west": {
+    "answered": 0
+   },
+   "rule|institutional_books:32044035984905": {
+    "answered": 212,
+    "share_author": 0.1226,
+    "share_figure": 0.0472,
+    "share_future": 0.0047,
+    "share_nobody": 0.0189,
+    "share_outsiders": 0.1462,
+    "share_own": 0.6604,
+    "share_brought": 0.0189,
+    "share_other_sense": 0.0849,
+    "share_elsewhere": 0.1887
+   },
+   "rule|internet_archive:cihm_59538": {
+    "answered": 181,
+    "share_author": 0.0939,
+    "share_figure": 0.0442,
+    "share_future": 0.0221,
+    "share_nobody": 0.0442,
+    "share_outsiders": 0.1326,
+    "share_own": 0.663,
+    "share_brought": 0.011,
+    "share_other_sense": 0.1547,
+    "share_elsewhere": 0.1989
+   },
+   "rule|hathitrust:ia.ark:/13960/t78s4vb0g": {
+    "answered": 245,
+    "share_author": 0.1061,
+    "share_figure": 0.0694,
+    "share_future": 0.0286,
+    "share_nobody": 0.0286,
+    "share_outsiders": 0.1551,
+    "share_own": 0.6122,
+    "share_brought": 0.0122,
+    "share_other_sense": 0.1306,
+    "share_elsewhere": 0.1918
+   },
+   "rule|hathitrust:nnc2.ark:/13960/s236x4cttr2": {
+    "answered": 0
+   },
+   "rule|institutional_books:32044038457354": {
+    "answered": 0
+   },
+   "rule|internet_archive:lifeofrevdavidbr00brai_0": {
+    "answered": 0
+   },
+   "rule|internet_archive:petitiontohonsen00np": {
+    "answered": 0
+   }
+  },
+  "passed": false
+ },
+ "book_of_mormon": "not scored: a known-answer check missed",
+ "config_sha256": "1789af68f5f984777237ccca53951a9c131f2afa7d4eba4edda1a2f7c667ae53",
+ "markers_sha256": "7f5af1a7568ef8cf2a119cec355435e2db3995497a66a7917587cc4ec2047752",
+ "git_commit": "e777923e6234d6731e8abfe73bf6b554a1cadafb"
+}
