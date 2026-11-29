@@ -124,7 +124,7 @@ compares against.
 | BOM-108 | The names are Hebrew, or Egyptian, or invented | Tvedtnes and others; Wilcox 2013, 2019 | 124 names against census names, Spalding, Tolkien | Hebrew inscriptions, Egyptian, Maya, Nahuatl, treaty signers, period print, four inventing authors | **Done**, with a limit |
 | BOM-110 | Place names come from towns around the Great Lakes | Holley; replies | name by name | the same match rule on every other region | **Done** |
 | BOM-111 | Its animals, plants and metals do or do not fit ancient America | Coe 1973; Sorenson | lists | Bible, 1820s writing, native texts, Spanish chronicles | **Done** |
-| BOM-109, BOM-112 | 131 details match the ancient Maya | Dale and Dale 2019; critics | one book, coded by the authors | three checklists, ten texts, coded blind | BOM-112 **done on the third design: the book has 107 of 131, more than any control; the King James histories have 88**; BOM-109 **third design: reader's check passed, but with every answer in, the known-text check missed (4 of 8, Díaz among the misses); book not scored** |
+| BOM-109, BOM-112 | 131 details match the ancient Maya | Dale and Dale 2019; critics | one book, coded by the authors | three checklists, ten texts, coded blind | BOM-112 **done on the third design: the book has 107 of 131, more than any control; the King James histories have 88**; BOM-109 **closed after three designs: the known-text check missed (4 of 8, Díaz among the misses); a fourth was built and not run; the method can't place the book's setting** |
 | BOM-113 | 174 of 226 claimed anachronisms are now confirmed | Roper 2025 | one coder, no control | place and period required; Spalding as control | **Done: holds only loosely (31% strict, 85% loose); the controls match it loosely** |
 | BOM-114 | The weights in Alma 11 match ancient systems | Welch 1999 | five systems searched | random systems as the baseline; number habits against Bible, modern and Mesoamerican texts | **Part done** |
 | BOM-115 | Its warfare is ancient, or it is mound-builder forts | Vogel 1986 and others | examples | Bible, Josephus, American wars, conquest accounts | **Done** |
@@ -2862,18 +2862,37 @@ debate is about are the ones the sources themselves are split on. What's left is
 animals, and a book that mentions only a few of those (the Cakchiquel annals state three) can't lead
 by much.
 
-**What it means, and what it doesn't.** No answer on the Book of Mormon from this design. The
-method now reads whose a thing is, and that part works: the two readers agreed and the made-up
-passages came out right. What doesn't work is the comparison underneath it. With these sources,
-the three worlds aren't distinct enough on the features in dispute to tell even known texts apart
-firmly. That cuts against every list on both sides that treats "horses" or "coins" as a clean
-marker of one world: on our reading, the sources of each world don't agree among themselves on
-those either.
+**A fourth design, built and not run.** I looked at every wrong call behind the four misses. Half
+were "absent" read from silence: Díaz never matches a "turkeys" or "pyramids" marker in 239,000
+words, because he writes "fowls" and "temples". Others were native animals under Old World names:
+Díaz's "hogs of the country, with the navel on the back" are peccaries, and the "cattle" of Cíbola
+are bison. And the Mexico world had too few books, so horses, coins and metal plates dropped out
+for everyone. A fourth design was built for all of that: eight more Mexico sources found by a
+research agent (Clavigero's second volume, Prescott, Bancroft, Joyce, three codex translations),
+period words, a question about native kinds, and silence counted only in non-fiction.
 
-**What's left.** Three designs have now missed at the known-answer step. A fourth would need more
-sources for each world, so that the disputed features settle, rather than another change to the
-reader. The 4,721 rule-drawn works were moved to the end of the queue to be reported beside the
-score; with no score, they have nothing to stand beside.
+Before spending any reading, I scored the old answers with just the rule changes. The best mix got
+5 of 8. And the fiction rule had a cost I hadn't seen: with silence no longer counted in novels,
+Spalding and *Behemoth* state only three or four features each, too few for any lead. The
+Cakchiquel annals fail under every rule for the same reason. So two of the three 1820s known texts
+could never pass, however good the method got, and dropping them from the check would leave the
+world the debate is about barely tested.
+
+That is where Dave and I stopped. Each fix was reasonable, but four designs bending toward a check
+is the method fitting the check, not the question.
+
+**What it means, and what it doesn't.** This test can't say which world the book's picture
+belongs to. Not because the book is unclear, but because the method can't place texts whose world
+we already know. Two things came out of it that stand. Every list on both sides counts a word as a
+thing its people had, without asking whose it is; Díaz shows how wrong that goes. And each world's
+own books disagree among themselves on horses, coins and metal plates, the very features the
+argument is about.
+
+**What's left.** The sharper question, "does the book contain things that can't belong to the
+ancient Americas?", goes to the anachronism tests: BOM-113 counts the published lists, and BOM-134
+reads genuine ancient texts the same way as the book, to see how many such slips a real ancient
+text carries. The 4,721 works about Native Americans of the writers' own day, set apart as a
+reported row, are still queued last, at Dave's word, as one more row of the table.
 
 ### Words that were supposed to be dead (BOM-118)
 
