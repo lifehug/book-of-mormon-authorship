@@ -1,0 +1,66 @@
+{
+ "label": "SIMULATED: each mapping read by an AI model (lab.judge, sonnet)",
+ "mappings": {
+  "oshl": {
+   "mapped": 970,
+   "yes": 550,
+   "no": 420,
+   "open": 0,
+   "unreadable": 0,
+   "yes_share": 0.567
+  },
+  "cdo": {
+   "mapped": 1009,
+   "yes": 691,
+   "no": 318,
+   "open": 0,
+   "unreadable": 0,
+   "yes_share": 0.6848
+  }
+ },
+ "targets": {
+  "yaqui_coptic": {
+   "first": {
+    "n": 663,
+    "p": 0.49305069493050696,
+    "p_holm": 1.0,
+    "verdict": "no layer of the size claimed in these lists"
+   },
+   "checked_mappings": {
+    "n": 470,
+    "p": 0.30486951304869514,
+    "p_holm": 1.0,
+    "verdict": "no layer of the size claimed in these lists"
+   }
+  }
+ },
+ "not_scored_first": {
+  "yaqui_biblical_hebrew": "cannot tell (check missed at this list size)",
+  "yaqui_late_egyptian": "cannot tell (check missed at this list size)",
+  "greenhill_biblical_hebrew": "cannot tell (check missed at this list size)",
+  "greenhill_arabic": "cannot tell (check missed at this list size)",
+  "greenhill_aramaic": "cannot tell (check missed at this list size)",
+  "greenhill_late_egyptian": "cannot tell (check missed at this list size)",
+  "greenhill_coptic": "cannot tell (check missed at this list size)",
+  "pua_biblical_hebrew": "cannot tell (check missed at this list size)",
+  "pua_aramaic": "cannot tell (check missed at this list size)",
+  "pua_late_egyptian": "cannot tell (check missed at this list size)",
+  "pua_coptic": "cannot tell (check missed at this list size)"
+ },
+ "not_scored_checked": {
+  "yaqui_biblical_hebrew": "cannot tell (check missed at this list size)",
+  "yaqui_late_egyptian": "cannot tell (check missed at this list size)",
+  "greenhill_biblical_hebrew": "cannot tell (check missed at this list size)",
+  "greenhill_arabic": "cannot tell (check missed at this list size)",
+  "greenhill_aramaic": "cannot tell (check missed at this list size)",
+  "greenhill_late_egyptian": "cannot tell (check missed at this list size)",
+  "greenhill_coptic": "cannot tell (check missed at this list size)",
+  "pua_biblical_hebrew": "cannot tell (check missed at this list size)",
+  "pua_aramaic": "cannot tell (check missed at this list size)",
+  "pua_late_egyptian": "cannot tell (check missed at this list size)",
+  "pua_coptic": "cannot tell (check missed at this list size)"
+ },
+ "stopped_checked": null,
+ "config_sha256": "1c64c2492e671efec0b3e9bdaa69f93103175c5ed95cb9f30213676d4adc9d45",
+ "commit": "15b2848ffaf3b18ebe223a4d0f85263360940559"
+}

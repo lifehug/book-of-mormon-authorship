@@ -129,7 +129,7 @@ compares against.
 | BOM-114 | The weights in Alma 11 match ancient systems | Welch 1999 | five systems searched | random systems as the baseline; number habits against Bible, modern and Mesoamerican texts | **Part done** |
 | BOM-115 | Its warfare is ancient, or it is mound-builder forts | Vogel 1986 and others | examples | Bible, Josephus, American wars, conquest accounts | **Done** |
 | BOM-116 | Its geography fits Mesoamerica, or the Great Lakes | Sorenson and others | argued from verses | every model against random regions; second design on real terrain | **Both designs' checks failed; not scored on fit; consistency cannot be compared (invented stories state too little geography)** |
-| BOM-117 | Uto-Aztecan languages carry Hebrew and Egyptian words | Stubbs 2015 | his pairing alone | his sets checked against his own rules and his 2011 vocabulary; his rules on 8 languages that never met; word lists against unrelated and borrowing pairs | **Yaqui-Coptic: no layer of the claimed size; his rules find Hebrew no more than unrelated languages (a Modern Hebrew lead did not survive its rerun)** |
+| BOM-117 | Uto-Aztecan languages carry Hebrew and Egyptian words | Stubbs 2015 | his pairing alone | his sets checked against his own rules and his 2011 vocabulary; his rules on 8 languages that never met; word lists against unrelated and borrowing pairs | **Yaqui-Coptic: no layer of the claimed size; his rules find Hebrew no more than unrelated languages (a Modern Hebrew lead did not survive its rerun); unchanged with the dictionary matches checked** |
 
 ## Results so far
 
@@ -3144,12 +3144,28 @@ The 340 counts meanings with a Near Eastern source anywhere in the family, not w
 carries from Egyptian. If Yaqui has fewer than about 85, this test does not speak to it. And my fake
 loans follow a perfectly regular rule, which real loans do not, so finding them every time
 overstates how well the test would find real ones. Coptic is also only a stand-in for the Egyptian of
-600 BC, and its words were matched to meanings by gloss without a reader's check. Even a positive
+600 BC, and its words were first matched to meanings by gloss, by a rule (checked below). Even a positive
 result would not have said who, when, or by what route. For the other eleven, the honest answer is
 that open word lists this short cannot settle the claim either way.
 
-**What's left.** The model questions on how the Hebrew and Coptic dictionary words were matched to
-meanings (prepared, not yet run). A person's check of a sample of the model's readings of his sets,
+**Checking the dictionary matches.** The rule matched a Hebrew or Coptic dictionary word to a
+meaning when one of its English glosses was the meaning's name. That is loose: a Hebrew word glossed
+"violent; deadly; brave" gets matched to "brave", though its everyday sense is fierce. So a model
+read every match (simulated) and said whether the word's everyday meaning really is that meaning:
+1,979 questions, run on 28 November.
+
+| Dictionary | Matches by the rule | Read as right |
+| --- | --- | --- |
+| Biblical Hebrew | 970 | 550 (57%) |
+| Coptic | 1,009 | 691 (68%) |
+
+Close to half the Hebrew matches and a third of the Coptic ones were loose. I then ran the whole
+test again with only the matches read as right. Yaqui against Coptic falls from 663 meanings to 470,
+the check still passes at that size, and the answer stays the same: no layer of the size his index
+implies (p = 0.30, against 0.49 before). The other comparisons stay "cannot tell". So the first
+result did not lean on the loose matches.
+
+**What's left.** A person's check of a sample of the model's readings of his sets,
 if wanted. The 2011 printing's reconstructions, from before the 2015 book, if I can get a copy. A
 Yaqui-only count of his sets, with fake loans planted at that size. A check that works on 40-word
 lists. *Changes in Languages* is not replicated until bought.
