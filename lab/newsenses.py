@@ -644,23 +644,31 @@ def jobs2(cfg: dict, force_unchecked: bool = False) -> dict:
                 plan.append((r, era, w, side))
                 docs.setdefault(w, None)
     print(f"{len(plan):,} uses to read from {len(docs):,} works", flush=True)
-    jobs_, missing = [], 0
-    for w in sorted(docs):
+    # one work in memory at a time (all 3,690 at once exhausted memory, 2026-11-29); the jobs
+    # are written in plan order as before
+    by_work: dict[str, list[int]] = defaultdict(list)
+    for k, (_r, _era, w, _side) in enumerate(plan):
+        by_work[w].append(k)
+    made: dict[int, dict] = {}
+    missing = 0
+    for w in sorted(by_work):
         try:
-            docs[w] = Doc(w, door.text_of(meta[w]))
+            doc = Doc(w, door.text_of(meta[w]))
         except OSError:
-            docs[w] = None
-    for r, era, w, side in plan:
-        doc = docs[w]
-        p = tuple(r["phrase"].split())
-        pos = uses[r["phrase"]][w]
-        if doc is None or tuple(doc.words[pos : pos + len(p)]) != p:
-            missing += 1  # unreadable or changed since the scan: not attempted
-            continue
-        jobs_.append({"id": f"s2|{r['pid']}|{era}|{w}",
-                      "prompt": step2_prompt(r["phrase"], r["sense"],
-                                             doc.passage(pos, pos + len(p), d["context_words"]),
-                                             side)})  # fmt: skip
+            doc = None
+        for k in by_work[w]:
+            r, era, _, side = plan[k]
+            p = tuple(r["phrase"].split())
+            pos = uses[r["phrase"]][w]
+            if doc is None or tuple(doc.words[pos : pos + len(p)]) != p:
+                missing += 1  # unreadable or changed since the scan: not attempted
+                continue
+            made[k] = {"id": f"s2|{r['pid']}|{era}|{w}",
+                       "prompt": step2_prompt(r["phrase"], r["sense"],
+                                              doc.passage(pos, pos + len(p), d["context_words"]),
+                                              side)}  # fmt: skip
+        del doc
+    jobs_ = [made[k] for k in sorted(made)]
     _write(JOBS["step2"], jobs_)
     return {"step2": len(jobs_), "not_attempted": missing, "named_new_in_book": named_new,
             "new_phrases_with_enough_uses": {k: len(v) for k, v in cands.items()},
