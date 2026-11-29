@@ -11,6 +11,66 @@
   "tests": "BOM-133",
   "url": "https://books.google.com/books?id=SP1PAAAAYAAJ"
  },
+ "budge_book_of_the_bee_1886": {
+  "bytes": 987277,
+  "date": "2026-11-29",
+  "group": "apocrypha",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Book of the Bee, tr. E. A. Wallis Budge (1886); 66 files, 987,277 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_budge_book_of_the_bee_1886.jsonl",
+  "path": "data/corpus/lab/sources/apocrypha/budge_book_of_the_bee_1886",
+  "sha256": "ba42e11d79ca07de0a1ebff6d0dd648fecf5d8eecdc6763d1e6c3beb97948dd9",
+  "state": "fetched",
+  "terms": "public domain (US; Budge 1886); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/chr/bb/index.htm"
+ },
+ "budge_cave_of_treasures_1927": {
+  "bytes": 758144,
+  "date": "2026-11-29",
+  "group": "apocrypha",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Book of the Cave of Treasures, tr. E. A. Wallis Budge (1927); 37 files, 758,144 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_budge_cave_of_treasures_1927.jsonl",
+  "path": "data/corpus/lab/sources/apocrypha/budge_cave_of_treasures_1927",
+  "sha256": "76a7a8284e1249bd04bcf9da0b3031d795d9d6bed0f0325ba49a58fad172a872",
+  "state": "fetched",
+  "terms": "public domain (US; Budge 1927); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/chr/bct/index.htm"
+ },
+ "budge_egyptian_book_of_the_dead_1895": {
+  "bytes": 1365534,
+  "date": "2026-11-29",
+  "group": "egypt",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Egyptian Book of the Dead, tr. E. A. Wallis Budge (1895); 45 files, 1,365,534 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_budge_egyptian_book_of_the_dead_1895.jsonl",
+  "path": "data/corpus/lab/sources/egypt/budge_egyptian_book_of_the_dead_1895",
+  "sha256": "360b6cda0fbfff24d2db4404c95ff720fef342b07436ff7167539fb0a2d307ec",
+  "state": "fetched",
+  "terms": "public domain (US; Budge 1895); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/egy/ebod/index.htm"
+ },
+ "budge_egyptian_heaven_and_hell_1905": {
+  "bytes": 1344479,
+  "date": "2026-11-29",
+  "group": "egypt",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Egyptian Heaven and Hell, E. A. Wallis Budge (1905, 3 vols); 80 files, 1,344,479 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_budge_egyptian_heaven_and_hell_1905.jsonl",
+  "path": "data/corpus/lab/sources/egypt/budge_egyptian_heaven_and_hell_1905",
+  "sha256": "f769d7fcb3758d0b3973969d36b31ea602da9063fbf48b765965b43b095fe22f",
+  "state": "fetched",
+  "terms": "public domain (US; Budge 1905); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/egy/ehh.htm"
+ },
+ "budge_legends_of_the_gods_1912": {
+  "bytes": 890930,
+  "date": "2026-11-29",
+  "group": "egypt",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: Legends of the Gods: The Egyptian Texts, E. A. Wallis Budge (1912); 68 files, 890,930 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_budge_legends_of_the_gods_1912.jsonl",
+  "path": "data/corpus/lab/sources/egypt/budge_legends_of_the_gods_1912",
+  "sha256": "20ac0512e20a83699d5262ba172450a440c52a80d7fe0dc47cdaa86c97daadb7",
+  "state": "fetched",
+  "terms": "public domain (US; Budge 1912); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/egy/leg/index.htm"
+ },
  "casse_authentic_narrative.pdf": {
   "bytes": 5882647,
   "date": "2026-11-29",
@@ -35,6 +95,30 @@
   "tests": "BOM-128,BOM-130",
   "url": "derived"
  },
+ "charles_book_of_enoch_1917": {
+  "bytes": 1218088,
+  "date": "2026-11-29",
+  "group": "apocrypha",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Book of Enoch, tr. R. H. Charles (1917); 116 files, 1,218,088 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_charles_book_of_enoch_1917.jsonl",
+  "path": "data/corpus/lab/sources/apocrypha/charles_book_of_enoch_1917",
+  "sha256": "ed860db61e0e7a0c803dca93ae797abf5939b6cae40065475a38164018449052",
+  "state": "fetched",
+  "terms": "public domain (US; R. H. Charles 1917); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/bib/boe/index.htm"
+ },
+ "charles_book_of_jubilees_1917": {
+  "bytes": 1251018,
+  "date": "2026-11-29",
+  "group": "apocrypha",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Book of Jubilees, tr. R. H. Charles (1917); 90 files, 1,251,018 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_charles_book_of_jubilees_1917.jsonl",
+  "path": "data/corpus/lab/sources/apocrypha/charles_book_of_jubilees_1917",
+  "sha256": "d6f30901289bcb8454e720f5385ae59ed0fe61f38fe7f17ea1121cfb9fba925b",
+  "state": "fetched",
+  "terms": "public domain (US; R. H. Charles 1917); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/bib/jub/index.htm"
+ },
  "dale2019_worlds_greatest_guesser.pdf": {
   "bytes": 734819,
   "date": "2026-11-21",
@@ -46,6 +130,18 @@
   "terms": "copyright the Interpreter Foundation; private copy",
   "tests": "BOM-112",
   "url": "https://cdn.interpreterfoundation.org/jnlpdf/dale-v32-2019-pp77-186-PDF.pdf"
+ },
+ "de_manhar_zohar_bereshith_1900": {
+  "bytes": 1820158,
+  "date": "2026-11-29",
+  "group": "judaism",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Zohar: Bereshith to Lekh Lekha, tr. Nurho de Manhar (1900\u201314 / ST edition); 113 files, 1,820,158 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_de_manhar_zohar_bereshith_1900.jsonl",
+  "path": "data/corpus/lab/sources/judaism/de_manhar_zohar_bereshith_1900",
+  "sha256": "8c33a790c5cbd5211415607b89a972aa778060f6e48c18f95e040b43ee810709",
+  "state": "fetched",
+  "terms": "public domain (US; Nurho de Manhar, Sacred Texts edition); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/jud/zdm/index.htm"
  },
  "edwards2004_chiasmus_by_chance.pdf": {
   "bytes": 366809,
@@ -83,6 +179,18 @@
   "tests": "BOM-124",
   "url": "https://scholarsarchive.byu.edu/jbms/vol24/iss1/2"
  },
+ "hale_iroquois_book_of_rites_1883": {
+  "bytes": 594576,
+  "date": "2026-11-29",
+  "group": "setting",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Iroquois Book of Rites, Horatio Hale (1883; Brinton's Library of Aboriginal American Literature, vol. II); 25 files, 594,576 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_hale_iroquois_book_of_rites_1883.jsonl",
+  "path": "data/corpus/lab/sources/setting/hale_iroquois_book_of_rites_1883",
+  "sha256": "0f3886e809ee3a766d0c937e0e9cab2c077b9f9e98fe20601565141190dd2569",
+  "state": "fetched",
+  "terms": "public domain (US; Horatio Hale 1883); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/nam/iro/ibr/index.htm"
+ },
  "hathitrust_marc.jsonl": {
   "bytes": 3149839,
   "date": "2026-11-29",
@@ -95,6 +203,18 @@
   "tests": "BOM-102",
   "url": "https://catalog.hathitrust.org/api/volumes/full/json/"
  },
+ "hewitt_iroquoian_cosmology_1903": {
+  "bytes": 281766,
+  "date": "2026-11-29",
+  "group": "setting",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: Iroquoian Cosmology, J. N. B. Hewitt (1903, ARBAE 21:127\u2013339); 8 files, 281,766 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_hewitt_iroquoian_cosmology_1903.jsonl",
+  "path": "data/corpus/lab/sources/setting/hewitt_iroquoian_cosmology_1903",
+  "sha256": "5977445495e67c9d77b9e16186c303de338e2db5e4c856fa603f57aebfb72dda",
+  "state": "fetched",
+  "terms": "public domain (US; Hewitt 1903); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/nam/iro/irc/index.htm"
+ },
  "hilton1990_verifying_wordprint.pdf": {
   "bytes": 6816570,
   "date": "2026-11-20",
@@ -106,6 +226,18 @@
   "terms": "copyright the authors or journal; private copy",
   "tests": "BOM-121",
   "url": "https://scholarsarchive.byu.edu/byusq/vol30/iss3/15"
+ },
+ "hoole_didache_1894": {
+  "bytes": 110708,
+  "date": "2026-11-29",
+  "group": "early_christian",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Didache, tr. Charles H. Hoole (1894); 7 files, 110,708 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_hoole_didache_1894.jsonl",
+  "path": "data/corpus/lab/sources/early_christian/hoole_didache_1894",
+  "sha256": "2e752801107316fb768354b85180cce8acaa94bf492f29f7d70cc18201f51849",
+  "state": "fetched",
+  "terms": "public domain (US; Charles H. Hoole 1894); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/chr/did/index.htm"
  },
  "immoral_tendency_of_error.pdf": {
   "bytes": 1954247,
@@ -131,6 +263,18 @@
   "tests": "BOM-130,BOM-135",
   "url": "derived"
  },
+ "james_biblical_antiquities_philo_1917": {
+  "bytes": 1130900,
+  "date": "2026-11-29",
+  "group": "apocrypha",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Biblical Antiquities of Philo, tr. M. R. James (1917); 82 files, 1,130,900 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_james_biblical_antiquities_philo_1917.jsonl",
+  "path": "data/corpus/lab/sources/apocrypha/james_biblical_antiquities_philo_1917",
+  "sha256": "c0246a60c313140cf03004b14bf27bc687e7ccec83fd268c5765f2078cf3d31e",
+  "state": "fetched",
+  "terms": "public domain (US; M. R. James 1917); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/bib/bap/index.htm"
+ },
  "kestemont2015_hildegard.pdf": {
   "bytes": 1635544,
   "date": "2026-11-20",
@@ -142,6 +286,30 @@
   "terms": "copyright the authors or journal; private copy",
   "tests": "BOM-105",
   "url": "https://core.ac.uk/download/55887776.pdf"
+ },
+ "king_code_of_hammurabi_1915": {
+  "bytes": 179420,
+  "date": "2026-11-29",
+  "group": "ane",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Code of Hammurabi, tr. L. W. King (1915); 10 files, 179,420 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_king_code_of_hammurabi_1915.jsonl",
+  "path": "data/corpus/lab/sources/ane/king_code_of_hammurabi_1915",
+  "sha256": "28b27b32d20dbe753fc717409d6496de0e59a8fb569c78759b455bfb27e62b61",
+  "state": "fetched",
+  "terms": "public domain (US; L. W. King 1915); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/ane/ham/index.htm"
+ },
+ "king_seven_tablets_creation_1902": {
+  "bytes": 422764,
+  "date": "2026-11-29",
+  "group": "ane",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Seven Tablets of Creation (Enuma Elish), L. W. King (1902); 18 files, 422,764 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_king_seven_tablets_creation_1902.jsonl",
+  "path": "data/corpus/lab/sources/ane/king_seven_tablets_creation_1902",
+  "sha256": "da6e4b1ee83388d6e719f5ee8b236915db3c360ed7e298252c4db742825f62d3",
+  "state": "fetched",
+  "terms": "public domain (US; L. W. King 1902); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/ane/stc/index.htm"
  },
  "landa_gates_1937": {
   "bytes": 1046303,
@@ -179,6 +347,66 @@
   "tests": "BOM-104",
   "url": "https://scholarsarchive.byu.edu/byusq/vol20/iss3/2/"
  },
+ "legge_chinese_classics": {
+  "bytes": 3444062,
+  "date": "2026-11-29",
+  "group": "translation_controls",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: James Legge, core Confucian classics (Analects, Great Learning, Doctrine of the Mean, 1893; Mencius, 1895; Sacred Books of the East vol. 3, 1879); 235 files, 3,444,062 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_legge_chinese_classics.jsonl. Works included, each kept as downloaded: Analects https://archive.sacred-texts.com/cfu/conf1.htm ; Great Learning https://archive.sacred-texts.com/cfu/conf2.htm ; Doctrine of the Mean https://archive.sacred-texts.com/cfu/conf3.htm ; Mencius https://archive.sacred-texts.com/cfu/menc/index.htm ; SBE vol. 3 (Shu King, Shih King, Hsiao King) https://archive.sacred-texts.com/cfu/sbe03/index.htm. Combined Unicode /cfu/cfu.htm, Book of Poetry 1876, Li Ki, and Yi King omitted to avoid duplicates.",
+  "path": "data/corpus/lab/sources/translation_controls/legge_chinese_classics",
+  "sha256": "4bff30e3bf3c297f4cf8d7e56d41d36348e210be3ded250f64914efd29a23154",
+  "state": "fetched",
+  "terms": "public domain (US; Legge 1879/1893/1895); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/cfu/"
+ },
+ "markham_apu_ollantay_1910": {
+  "bytes": 288464,
+  "date": "2026-11-29",
+  "group": "setting",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: Apu Ollantay, tr. Clements Markham (1910); 21 files, 288,464 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_markham_apu_ollantay_1910.jsonl",
+  "path": "data/corpus/lab/sources/setting/markham_apu_ollantay_1910",
+  "sha256": "016f1274a09f9db42dab034ba90cbe93a079e4656e3a40db9a0799cc247dc1cd",
+  "state": "fetched",
+  "terms": "public domain (US; Markham 1910); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/nam/inca/oll/index.htm"
+ },
+ "markham_rites_laws_yncas_1873": {
+  "bytes": 484241,
+  "date": "2026-11-29",
+  "group": "setting",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: Narratives of the Rites and Laws of the Yncas, tr. Clements R. Markham (1873); 9 files, 484,241 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_markham_rites_laws_yncas_1873.jsonl",
+  "path": "data/corpus/lab/sources/setting/markham_rites_laws_yncas_1873",
+  "sha256": "34ac0b0b911874b363a95e10301e618a7236b5f41f1c377238622573813b4274",
+  "state": "fetched",
+  "terms": "public domain (US; Markham 1873); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/nam/inca/rly/index.htm"
+ },
+ "mathers_kabbalah_unveiled_1912": {
+  "bytes": 1322573,
+  "date": "2026-11-29",
+  "group": "judaism",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Kabbalah Unveiled, S. L. MacGregor Mathers (1912); 78 files, 1,322,573 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_mathers_kabbalah_unveiled_1912.jsonl",
+  "path": "data/corpus/lab/sources/judaism/mathers_kabbalah_unveiled_1912",
+  "sha256": "2cc12bd0bd9037ed741262bcb5a843eabec288b4f8655c64c2e99f36138eff31",
+  "state": "fetched",
+  "terms": "public domain (US; Mathers 1912); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/jud/tku/index.htm"
+ },
+ "mead_pistis_sophia_1921": {
+  "bytes": 2105274,
+  "date": "2026-11-29",
+  "group": "early_christian",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: Pistis Sophia, tr. G. R. S. Mead (1921); 158 files, 2,105,274 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_mead_pistis_sophia_1921.jsonl",
+  "path": "data/corpus/lab/sources/early_christian/mead_pistis_sophia_1921",
+  "sha256": "e596b8332b17e227d4807f70c569586318714c38722a41e6b619cb6360aa8b6b",
+  "state": "fetched",
+  "terms": "public domain (US; G. R. S. Mead 1921); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/chr/ps/index.htm"
+ },
  "metcalfe1993_new_approaches.pdf": {
   "bytes": 166144784,
   "date": "2026-11-29",
@@ -190,6 +418,30 @@
   "terms": "copyright Signature Books 1993; private",
   "tests": "BOM-120",
   "url": "not recorded (macOS kept https://archive.org/)"
+ },
+ "mooney_myths_of_the_cherokee_1900": {
+  "bytes": 1459470,
+  "date": "2026-11-29",
+  "group": "setting",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: Myths of the Cherokee, James Mooney (1900, 19th ARBAE); 129 files, 1,459,470 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_mooney_myths_of_the_cherokee_1900.jsonl",
+  "path": "data/corpus/lab/sources/setting/mooney_myths_of_the_cherokee_1900",
+  "sha256": "5f4f2bf297ecb2c3e5c6a5797232787fdc9b4348d0627e5c873dc6dc52925d21",
+  "state": "fetched",
+  "terms": "public domain (US; Mooney 1900); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/nam/cher/motc/index.htm"
+ },
+ "mooney_sacred_formulas_cherokee_1891": {
+  "bytes": 707369,
+  "date": "2026-11-29",
+  "group": "setting",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: Sacred Formulas of the Cherokee, James Mooney (1891, 7th ARBAE); 56 files, 707,369 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_mooney_sacred_formulas_cherokee_1891.jsonl",
+  "path": "data/corpus/lab/sources/setting/mooney_sacred_formulas_cherokee_1891",
+  "sha256": "0ff22ae4eacdacac28113d85c8e2ecc71f162e306e5294f99309009a180bb8e7",
+  "state": "fetched",
+  "terms": "public domain (US; Mooney 1891); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/nam/cher/sfoc/index.htm"
  },
  "phipps1977_lectures_on_faith_thesis.pdf": {
   "bytes": 3221336,
@@ -203,6 +455,30 @@
   "tests": "BOM-104",
   "url": "https://scholarsarchive.byu.edu/etd/5045"
  },
+ "platt_forgotten_books_of_eden_1926": {
+  "bytes": 3232763,
+  "date": "2026-11-29",
+  "group": "apocrypha",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Forgotten Books of Eden, ed. Rutherford H. Platt, Jr. (1926); 299 files, 3,232,763 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_platt_forgotten_books_of_eden_1926.jsonl",
+  "path": "data/corpus/lab/sources/apocrypha/platt_forgotten_books_of_eden_1926",
+  "sha256": "5e297ecb62fd6d17ed86146eaa531894484d7a710d4133a8114731c107142a10",
+  "state": "fetched",
+  "terms": "public domain (US; Platt 1926); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/bib/fbe/index.htm"
+ },
+ "platt_lost_books_of_the_bible_1926": {
+  "bytes": 1446075,
+  "date": "2026-11-29",
+  "group": "apocrypha",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Lost Books of the Bible (1926 ed., Rutherford H. Platt, Jr.); 36 files, 1,446,075 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_platt_lost_books_of_the_bible_1926.jsonl",
+  "path": "data/corpus/lab/sources/apocrypha/platt_lost_books_of_the_bible_1926",
+  "sha256": "04ebf9da9bd167ee27c9f69c1add53626485e20b094112a6f0453060372e1544",
+  "state": "fetched",
+  "terms": "public domain (US; 1926 edition); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/bib/lbob/index.htm"
+ },
  "reynolds2005_lectures_on_faith.pdf": {
   "bytes": 8977012,
   "date": "2026-11-20",
@@ -214,6 +490,18 @@
   "terms": "copyright the authors or journal; private copy",
   "tests": "BOM-104",
   "url": "https://scholarsarchive.byu.edu/facpub/1480"
+ },
+ "rodwell_koran_1861": {
+  "bytes": 23195189,
+  "date": "2026-11-29",
+  "group": "translation_controls",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Koran, tr. J. M. Rodwell (Williams and Norgate, 1861, first edition); 3 files, 23,195,189 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_rodwell_koran_1861.jsonl. PDF https://archive.org/download/koran00unkngoog/koran00unkngoog.pdf and OCR https://archive.org/download/koran00unkngoog/koran00unkngoog_djvu.txt. Sacred Texts hosts the 1876 second edition, not used here. OCR begins with Google Books boilerplate.",
+  "path": "data/corpus/lab/sources/translation_controls/rodwell_koran_1861",
+  "sha256": "fe0f7044a52c62221c87bb0773f2455f07cdb43a61dd4d02f576cd3209e27b6c",
+  "state": "fetched",
+  "terms": "public domain (US; Rodwell 1861 first edition); Internet Archive item koran00unkngoog (Google-digitized Oxford copy); PDF and OCR text kept raw",
+  "tests": "none yet",
+  "url": "https://archive.org/details/koran00unkngoog"
  },
  "roper2012_stylometry_short_history.pdf": {
   "bytes": 1222722,
@@ -263,6 +551,30 @@
   "tests": "BOM-118 BOM-119",
   "url": "https://scholarsarchive.byu.edu/byusq/vol57/iss3/5"
  },
+ "smith_chaldean_account_of_genesis_1876": {
+  "bytes": 695863,
+  "date": "2026-11-29",
+  "group": "ane",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Chaldean Account of Genesis, George Smith (1876); 25 files, 695,863 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_smith_chaldean_account_of_genesis_1876.jsonl",
+  "path": "data/corpus/lab/sources/ane/smith_chaldean_account_of_genesis_1876",
+  "sha256": "03ce2b23b3e49a38b6f7893b99087dd0515eeb731deb114b8508b8a56fbb9a12",
+  "state": "fetched",
+  "terms": "public domain (US; George Smith 1876); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/ane/caog/index.htm"
+ },
+ "spence_myths_mexico_peru_1913": {
+  "bytes": 655097,
+  "date": "2026-11-29",
+  "group": "setting",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Myths of Mexico and Peru, Lewis Spence (1913); 12 files, 655,097 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_spence_myths_mexico_peru_1913.jsonl",
+  "path": "data/corpus/lab/sources/setting/spence_myths_mexico_peru_1913",
+  "sha256": "e8a08cae052707ddafe3a36a3c367a69afe92ccebf3c55efa9622b729209863c",
+  "state": "fetched",
+  "terms": "public domain (US; Lewis Spence 1913); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/nam/mmp/index.htm"
+ },
  "stubbs2011_uto_aztecan_vocabulary.pdf": {
   "bytes": 4196920,
   "date": "2026-11-29",
@@ -274,6 +586,18 @@
   "terms": "copyright Brian D. Stubbs; revised online edition 2020, research use permitted; private",
   "tests": "BOM-117",
   "url": "not recorded (owner to fill in)"
+ },
+ "thompson_epic_of_gilgamish_1928": {
+  "bytes": 310325,
+  "date": "2026-11-29",
+  "group": "ane",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Epic of Gilgamish, tr. R. Campbell Thompson (1928); 17 files, 310,325 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_thompson_epic_of_gilgamish_1928.jsonl",
+  "path": "data/corpus/lab/sources/ane/thompson_epic_of_gilgamish_1928",
+  "sha256": "36c0c7d6bdf6fb7cc1a2d480ebc0b4c2346df511583a101f01a5f137fd750031",
+  "state": "fetched",
+  "terms": "public domain (US; R. Campbell Thompson 1928); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/ane/eog/index.htm"
  },
  "townsend2025_biblical_scholarship.pdf": {
   "bytes": 689718,
@@ -334,5 +658,17 @@
   "terms": "copyright the authors or journal; private copy",
   "tests": "BOM-107",
   "url": "https://scholarsarchive.byu.edu/jbms/vol4/iss2/1"
+ },
+ "wilkins_bhagvat_geeta_1785": {
+  "bytes": 2750248,
+  "date": "2026-11-29",
+  "group": "translation_controls",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Bhagvat-Geeta, or Dialogues of Kreeshna and Arjoon, tr. Charles Wilkins (C. Nourse, 1785, first edition); 3 files, 2,750,248 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_wilkins_bhagvat_geeta_1785.jsonl. PDF https://archive.org/download/dli.ministry.10212/E01479_The_Bhagavat_Geeta_or_dialogues_of_Kreeshna_and_Arjoon.pdf and OCR https://archive.org/download/dli.ministry.10212/E01479_The_Bhagavat_Geeta_or_dialogues_of_Kreeshna_and_Arjoon_djvu.txt. 1959 Scholars' Facsimiles reprint avoided. OCR has typical scan errors.",
+  "path": "data/corpus/lab/sources/translation_controls/wilkins_bhagvat_geeta_1785",
+  "sha256": "4f7ca6096d983ab55d8ece444872bb721160a8431d9fc30e31f3d8756246abbe",
+  "state": "fetched",
+  "terms": "public domain (US; Wilkins 1785, C. Nourse first edition); Internet Archive item dli.ministry.10212; PDF and OCR text kept raw",
+  "tests": "none yet",
+  "url": "https://archive.org/details/dli.ministry.10212"
  }
 }
