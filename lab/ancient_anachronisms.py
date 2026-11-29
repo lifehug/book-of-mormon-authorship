@@ -31,6 +31,7 @@ Usage::
     python -m lab.ancient_anachronisms check          # the four checks -> .../check.json
     python -m lab.ancient_anachronisms jobs2 --stage main    # coding jobs from the main lists
     python -m lab.ancient_anachronisms score          # check, then rates -> .../result.json
+    python -m lab.ancient_anachronisms disqualifiers  # the horses-debate items, by name
 """
 
 from __future__ import annotations
@@ -774,6 +775,104 @@ def bom113() -> dict:
                     "this test's rates per 10,000 words"}  # fmt: skip
 
 
+# ------------------------------------------------------------------------------ disqualifiers
+
+# The owner's addition (card, 2026-11-28): the items the horses debate names, one row each.
+# item -> (BOM-109 third design feature, BOM-113 Roper ids, regex over BOM-134's short item names)
+DISQUALIFIERS = {
+    "horses": ("horses", ["roper_001", "roper_002", "roper_003", "roper_004"], r"\bhorses?\b"),
+    "asses and camels": ("asses_camels", ["roper_005", "roper_006", "roper_007"],
+                         r"\b(asses?|camels?)\b"),
+    "cattle": ("cattle", ["roper_008", "roper_009", "roper_010", "roper_011", "roper_012"],
+               r"\b(cattle|cows?|ox|oxen|kine)\b"),
+    "sheep and goats": ("sheep_goats", ["roper_013", "roper_014", "roper_015"],
+                        r"\b(sheep|goats?|flocks?)\b"),
+    "swine": ("swine", ["roper_020"], r"\bswine\b"),
+    "wheat and barley": ("wheat_barley", ["roper_115", "roper_116"], r"\b(wheat|barley)\b"),
+    "vine, olive, fig": ("vine_olive_fig", ["roper_118", "roper_119"],
+                         r"\b(vines?|vineyards?|olives?|figs?|grapes?|wine)\b"),
+    "silk and linen": ("silk_linen", ["roper_112", "roper_113"], r"\b(silk|linen)\b"),
+    "iron and steel": ("iron_steel", ["roper_035", "roper_036", "roper_045", "roper_068",
+                                      "roper_072", "roper_073", "roper_074", "roper_075",
+                                      "roper_076"], r"\b(iron|steel)\b"),
+    "brass and bronze": ("brass_bronze", ["roper_069", "roper_071", "roper_082"],
+                         r"\b(brass|bronze|copper)\b"),
+    "chariots": ("chariots", ["roper_110"], r"\bchariots?\b"),
+    "elephants": ("elephants", ["roper_017", "roper_018", "roper_019"], r"\belephants?\b"),
+    "coins and money": (None, ["roper_079", "roper_080", "roper_081", "roper_147"],
+                        r"\b(coins?|money|senine|senum|shiblon|limnah|antion|onti|amnor|ezrom)\b"),
+}  # fmt: skip
+BOM109_BOOK = NOTES / "owner" / "2026-11-23-three-worlds-third" / "answers_book.jsonl"
+WHOSE = {"S": "the book's people", "O": "others", "A": "author's world", "F": "figure or quoted",
+         "P": "prophecy", "N": "nobody"}  # fmt: skip
+WHAT = {"H": "have", "L": "lack", "B": "brought", "X": "none said", "W": "other sense"}
+
+
+def item_codes(code: dict, text: str, rx: str) -> tuple[Counter, Counter]:
+    """BOM-134's codes for one text's items matching ``rx``; and the anachronism items by name."""
+    c: Counter = Counter()
+    named: Counter = Counter()
+    for i, job in code["jobs"].items():
+        if job["text"] != text or i not in code["answers"]:
+            continue
+        for it, cd in zip(job["items"], code["answers"][i], strict=True):
+            if re.search(rx, it.lower()):
+                c[cd["code"] + ("/" + cd["kind"] if cd["kind"] else "")] += 1
+                if cd["code"] == ANACH:
+                    named[it.lower()] += 1
+    return c, named
+
+
+def disqualifiers(cfg: dict) -> dict:
+    """Per named item: whose it is in the book (BOM-109 third design, counts only), Roper's status
+    and BOM-113's code, BOM-134's codes in the book's sample, and the genuine texts' anachronisms
+    of the same thing. No model calls."""
+    s = settings(cfg)
+    code = read_stage("code", code_parser)
+    if code["open"] or code["unreadable"] or not code["jobs"]:
+        return {"refused": "BOM-134's coding answers are not complete", "answers": state(code)}
+    b109: dict[str, dict] = {}
+    if BOM109_BOOK.exists():
+        for r in _load(BOM109_BOOK):
+            parts = [x.strip() for x in (r.get("reply") or "").split(",")]
+            if len(parts) != 3 or parts[0] not in WHOSE or parts[1] not in WHAT:
+                continue
+            f = b109.setdefault(
+                r["id"].split("|")[1], {"n": 0, "whose": Counter(), "what": Counter()}
+            )
+            f["n"] += 1
+            f["whose"][WHOSE[parts[0]]] += 1
+            f["what"][WHAT[parts[1]]] += 1
+    items = {x["id"]: x for x in json.loads((a113.OUT / "items.json").read_text())["items"]}
+    judged = {}
+    for r in _load(a113.PRIVATE / "answers_bom.jsonl"):
+        p = a113.parse_judged(r.get("reply", ""), a113.CODES)
+        if p:
+            judged[r["id"].split("|", 1)[1]] = p["code"]
+    genuine = [n for n in s["texts"] if s["texts"][n]["group"] == "genuine"]
+    rows = {}
+    for name, (feat, rids, rx) in DISQUALIFIERS.items():
+        f = b109.get(feat) if feat else None
+        book, named = item_codes(code, "book_of_mormon", rx)
+        gen = {}
+        for g in genuine:
+            c, nm = item_codes(code, g, rx)
+            na = {k: v for k, v in c.items() if k.startswith(ANACH)}
+            if na:
+                gen[g] = {"items_coded": sum(c.values()), "anachronisms": na,
+                          "named": dict(nm.most_common(4))}  # fmt: skip
+        rows[name] = {
+            "bom109_book": None if f is None else {"readings": f["n"], "whose": dict(f["whose"]),
+                                                   "what": dict(f["what"])},
+            "roper": [{"id": i, "label": items[i]["label"], "status": items[i]["roper_status"],
+                       "bom113_code": judged.get(i)} for i in rids if i in items],
+            "bom134_book": {"codes": dict(book), "named": dict(named.most_common(4))},
+            "genuine_anachronisms": gen,
+        }  # fmt: skip
+    return {"label": "simulated judging by an AI model (counts from BOM-109, BOM-113, BOM-134)",
+            "items": rows}  # fmt: skip
+
+
 # ------------------------------------------------------------------------------ commands
 
 
@@ -818,7 +917,7 @@ def _stamp(res: dict) -> dict:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument("cmd", choices=["texts", "jobs", "jobs2", "add-plants", "add-plant-codes",
-                                    "check", "score"])  # fmt: skip
+                                    "check", "score", "disqualifiers"])  # fmt: skip
     ap.add_argument("--stage", choices=["check", "main"], default="main")
     a = ap.parse_args(argv)
     cfg = config.load()
@@ -848,6 +947,14 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps({k: v.get("passed") for k, v in res.items() if isinstance(v, dict)
                           and "passed" in v}), "passed" if res["passed"] else "MISSED")  # fmt: skip
         return 0 if res["passed"] else 1
+    if a.cmd == "disqualifiers":
+        res = disqualifiers(cfg)
+        if "refused" in res:
+            print("refused:", res["refused"])
+            return 1
+        out(OUT / "disqualifiers.json").write_text(json.dumps(_stamp(res), indent=1) + "\n")
+        print("wrote", OUT / "disqualifiers.json")
+        return 0
     res = score(cfg)
     if "refused" in res:
         print("refused:", res["refused"])

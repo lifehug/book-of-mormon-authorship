@@ -246,3 +246,20 @@ def test_plants_in_notes_or_excluded_texts_are_left_out_and_refilled(card):
     assert aa.add_plant_codes(cfg) == {"added": 1, "skipped": {}}
     code = [json.loads(x) for x in (card / "jobs_check_code.jsonl").read_text().splitlines()]
     assert code[-1]["id"] == "plant2|clock|t1|2" and len(code) == 3
+
+
+def test_disqualifier_rows_name_real_roper_items_and_match_their_words():
+    import json
+    import re
+
+    from lab import anachronisms as a113
+    from lab.ancient_anachronisms import DISQUALIFIERS
+
+    p = a113.OUT / "items.json"
+    ids = {x["id"] for x in json.loads(p.read_text())["items"]} if p.exists() else None
+    for name, (_feat, rids, rx) in DISQUALIFIERS.items():
+        if ids is not None:
+            assert set(rids) <= ids, name
+        word = name.split()[0].rstrip(",")
+        assert re.search(rx, word), name
+    assert not re.search(DISQUALIFIERS["horses"][2], "horseradish")

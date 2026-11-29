@@ -126,6 +126,7 @@ compares against.
 | BOM-111 | Its animals, plants and metals do or do not fit ancient America | Coe 1973; Sorenson | lists | Bible, 1820s writing, native texts, Spanish chronicles | **Done** |
 | BOM-109, BOM-112 | 131 details match the ancient Maya | Dale and Dale 2019; critics | one book, coded by the authors | three checklists, ten texts, coded blind | BOM-112 **done on the third design: the book has 107 of 131, more than any control; the King James histories have 88**; BOM-109 **closed after three designs: the known-text check missed (4 of 8, Díaz among the misses); a fourth was built and not run; the method can't place the book's setting** |
 | BOM-113 | 174 of 226 claimed anachronisms are now confirmed | Roper 2025 | one coder, no control | place and period required; Spalding as control | **Done: holds only loosely (31% strict, 85% loose); the controls match it loosely** |
+| BOM-134 | "If it were ancient, it would have zero anachronisms" | a claim the owner met, 2026 | the book alone | 7 genuine ancient texts in period English, 3 fakes, read the same way (simulated coding) | **Done: genuine texts 0.7 to 22 per 10,000 words (in the story 0 to 9.4); all 3 fakes above all genuine; the book 52, between Ossian (35) and Eri and Spalding (124, 136); the nearest genuine case to the horses is the camels in Genesis** |
 | BOM-114 | The weights in Alma 11 match ancient systems | Welch 1999 | five systems searched | random systems as the baseline; number habits against Bible, modern and Mesoamerican texts | **Part done** |
 | BOM-115 | Its warfare is ancient, or it is mound-builder forts | Vogel 1986 and others | examples | Bible, Josephus, American wars, conquest accounts | **Done** |
 | BOM-116 | Its geography fits Mesoamerica, or the Great Lakes | Sorenson and others | argued from verses | every model against random regions; second design on real terrain | **Both designs' checks failed; not scored on fit; consistency cannot be compared (invented stories state too little geography)** |
@@ -3635,3 +3636,167 @@ verses were to be added. With a judge that can't separate commentaries, adding v
 the rule scorable, so I'm not rerunning it. If the run were redone, the check would have to use
 pairs of notes that clearly disagree, which on Luke 12 are few. Henry's note at 12:48 should also
 be shown whole.
+
+### Would a real ancient text have zero anachronisms? (BOM-134)
+
+**The claim.** "The Book of Mormon has numerous anachronisms. If it were ancient, it would have
+zero." That's a claim about real ancient texts, and nobody had counted theirs. And the question I
+asked alongside it: is there one thing that settles it, like the horses, and do genuine ancient
+texts have anything like it?
+
+**Their way first.** The lists of the book's anachronisms (Roper's tally of 227, BOM-113) look at
+the book alone. Roper's count of confirmations is for the book's items only, and so is every
+critic's list. No one has read a real ancient text the same way and counted what turns up.
+
+**What I tried.** Twelve texts, each read the same way. Seven genuine ancient texts in the English
+of 1611 to 1820: the King James histories (Genesis to Kings), Whiston's Josephus (*Antiquities*
+I-XI), Pope's Iliad and Odyssey, Beloe's Herodotus (1791), Sale's Koran (1734), and the native
+Mesoamerican texts BOM-111 used. Three fakes presented as ancient: Macpherson's Ossian, the
+*Chronicles of Eri* (1822) and Spalding's manuscript. *The Late War* (1816), set in its own time.
+And the 1830 Book of Mormon.
+
+From each, 140 passages of 300 words, drawn by seed. An AI model lists the concrete things in each
+passage. Then for every thing it says whether that thing is attested in the text's own claimed
+place and time: Abraham's Canaan for Genesis 12, the Troy of about 1200 BC for the Iliad, and for
+the book, Mesoamerica from about 600 BC to AD 421, as in BOM-113 (simulated judging). An
+anachronism is one of two kinds. Either the thing itself is in the story, or the English is a
+translator's word for an original word that meant something period-correct, like the King James
+"steel" for bronze. The second kind needs an original you can check. Where none is extant (the
+book, Ossian, Eri, Spalding) every anachronism counts as in the story. Both kinds and the total are
+reported.
+
+**The check.** Four known answers before any real text was scored:
+
+- (a) find 40 planted anachronisms (gunpowder, a printed book, a clock, a pistol), at least 9 in 10;
+- (b) catch the textbook cases (camels with Abraham, Philistines with Abraham and Isaac, Ur "of
+  the Chaldees", Dan in Genesis 14, the King James "steel", "Easter" in Acts 12, iron among Homer's
+  heroes), at least 6 of 7;
+- (c) a second model (Opus) agrees on at least 100 item codes, kappa at least 0.6;
+- (d) BOM-113's twelve reader questions still come out right.
+
+**When it failed, and what I changed.** Check (a) missed: 29 of 40, below the bar. When I looked
+at the 11 misses, 9 were plants that had landed in a footnote or an editor's note, and the model
+had said, rightly, that those passages weren't the text's own words. Beloe's Herodotus and Sale's
+Koran print their notes inside the text. So the planted check was testing something the main run
+never counts. Two of the misses were in the Mesoamerican texts, whose own setting runs into the
+Spanish conquest, when guns, clocks and printed books did exist there. So a pistol there isn't an
+anachronism at all. I changed the check to count only plants in passages read as the text's own
+words, to leave the Mesoamerican texts out of it, and to draw 32 more plants to fill the places.
+The same questions, the same bar. The second time: 37 of 40 (gunpowder 10 of 10, printed book 10
+of 10, clock 9, pistol 8; all three misses in Herodotus). The rest passed too: the textbook cases
+7 of 7, agreement kappa 0.61 on 102 items, the reader check 12 of 12.
+
+In the main run, 5 of 3,179 replies were unreadable: the model gave an answer, then "corrected" it
+and gave a second. Those replies were set aside (kept, not used) and the questions asked again.
+
+**The result.**
+
+| Text | Kind | Passages scored | In the story, per 10,000 words | Translation words | All | 95% range (all) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Koran (Sale) | genuine | 91 | 0.0 | 0.7 | 0.7 | 0.0-1.8 |
+| Herodotus (Beloe) | genuine | 97 | 0.7 | 1.0 | 1.7 | 0.3-3.4 |
+| Mesoamerican native texts | genuine | 94 | 1.8 | 2.5 | 4.3 | 1.8-7.1 |
+| King James histories | genuine | 140 | 4.0 | 5.7 | 9.8 | 5.7-14.8 |
+| Josephus (Whiston) | genuine | 121 | 9.4 | 2.5 | 11.9 | 8.0-16.0 |
+| Odyssey (Pope) | genuine | 140 | 1.7 | 13.6 | 15.2 | 11.4-19.1 |
+| Iliad (Pope) | genuine | 140 | 2.4 | 19.8 | 22.1 | 17.9-26.9 |
+| *The Late War* (own time) | 1816 | 135 | 3.2 | – | 3.2 | 1.5-5.4 |
+| Ossian | fake | 136 | 34.6 | – | 34.6 | 26.5-44.1 |
+| **Book of Mormon** | | **140** | **52.1** | **–** | **52.1** | **43.6-61.0** |
+| *Chronicles of Eri* | fake | 134 | 124.1 | – | 124.1 | 103.5-145.0 |
+| Spalding's manuscript | fake | 135 | 135.6 | – | 135.6 | 119.8-151.9 |
+
+Passages read as notes or front matter weren't scored (49 of the Koran's 140, 43 of Herodotus's).
+
+Three things come out of it.
+
+First, real ancient texts aren't at zero. Every genuine text has some: 0.7 to 22 per 10,000 words.
+Most of the high counts are translation words, though: Pope's "steel" and "brass" for Homer's
+bronze, the King James "brass". Count only things in the story, and the genuine texts run from 0
+to 9.4, with Josephus highest, and the King James histories at 4, mostly the textbook cases:
+camels with Abraham, Philistines, place names before their time.
+
+Second, the measure works. All three fakes come out above all seven genuine texts, on both counts.
+The test can tell a known fake from a real ancient text read in old English.
+
+Third, the book is at 52 per 10,000 words, all of it counted in the story by the rule. That's
+above every genuine text: 2.4 times the highest total (the Iliad) and 5.6 times the highest
+in-story count (Josephus). Among the fakes it sits between Ossian (35; the ranges just touch) and
+Eri and Spalding (124 and 136).
+
+What makes up the book's 52? There are 219 coded items. About 79 of them are religious and
+Israelite words judged against Mesoamerica: church, Zion, the house of Israel, Gentiles,
+scriptures, judges. Then swords (15), silver (6), plates (5), herds, "flocks", wine and vineyard.
+The coder also counts names it can't attest (Lamanites, Zarahemla), as it does in every text
+(Heshbon and Edom in Genesis, Selma and Lochlin in Ossian), so that's the same for all. After
+seeing the result I made one rough cut of my own: take the 79 religious words out, and 140 items
+remain, about 33 per 10,000. That's still above every genuine text, and level with Ossian.
+
+**The owner's question: is there one thing that settles it, like the horses?** For each item the
+debate names, here is whose it is in the book, its standing in Roper's tally (with BOM-113's code),
+what this test coded in the book's 140 passages, and what turned up of the same kind in the genuine
+texts. "Whose" is BOM-109's reading of the book's mentions of that thing (simulated): counts only,
+no score.
+
+| Item | In the book, whose (BOM-109, readings) | Roper's status (BOM-113's code) | This test, book's sample | Same kind in the genuine texts |
+| --- | --- | --- | --- | --- |
+| Horses | the book's people 11, figure 2, prophecy 1 of 14; "have" 13 | 3 confirmed, 1 partial ("in Book of Mormon times"); BOM-113: all four "the Americas, another time or place" (the Ice Age horses) | 1 anachronism | none in the sample; the nearest kind is camels with Abraham (below) |
+| Asses and camels | people 2, figure 4 of 6 | 2 partial, 1 unconfirmed; Old World only | none sampled | **camels: King James histories 3, Josephus 1**, all in the story |
+| Cattle | people 7, prophecy 3, figure 5 of 15 | 5 confirmed (4 by reading the word as another animal); BOM-113: Old World only | 1 | none |
+| Sheep and goats | figure (a "flock" of people) 12, people 3 of 15 | 3 confirmed; Old World only | 6 ("flocks") | none |
+| Swine | people 1, figure 1 of 2 | 1 confirmed (by reading the word); Old World only | none sampled | none |
+| Wheat and barley | people 5 of 6 | wheat unconfirmed; barley confirmed (BOM-113: in the Americas, another time or place) | 2 | none |
+| Vine, olive, fig | figure or quotation 15 of 15 (the olive-tree allegory, Isaiah) | grapes, wine confirmed; Old World only | 12 (wine 6, vineyard 4, olive 2) | none |
+| Silk and linen | people 10, prophecy 4, figure 1 of 15 | both confirmed; Old World only | 3 | none |
+| Iron and steel | people 5, figure 9, others 1 of 15 | 5 confirmed, 1 partial, 3 unconfirmed (steel in the New World, steel swords there, iron smelting); mostly Old World only | 2 anachronisms, 1 attested, 1 can't tell | **translation words: Pope's Iliad 18 ("steel" 14), Odyssey 5, the King James "bow of steel"** |
+| Brass and bronze | the book's people 15 of 15; have 13, brought 2 | 2 confirmed (Old World only), copper partial | 3 | **translation words: King James "brass" 9, Iliad 11, Odyssey 7, Josephus 3** |
+| Chariots | people 5, figure 2, prophecy 1 of 8 | partial; Old World only | none sampled | none |
+| Elephants | people 2 of 2 | 2 confirmed, 1 partial; BOM-113: the Americas, another time (mammoths) | none sampled | none |
+| Coins and money | (not a BOM-109 feature) | metal money confirmed, gold money partial, silver money unconfirmed, money names partial | 1 ("money") | King James "money" 2, translation word |
+
+So: yes, genuine ancient texts have the same kinds of thing. **The camels in Genesis are the
+genuine case nearest the horses.** An animal is in the story, owned and used by the people, at a
+time before the animal was there, and this test catches it the same way. The metals have
+neighbours too, but of the other kind: Homer's "steel" and the King James "brass" are a
+translator's word for a known original that meant bronze. That defence needs the original. For the
+book there is none to check, so by this test's rule its brass and steel count in the story, as
+Ossian's harps do.
+
+And no, there's no single item that settles it by itself. Genesis carries the camels and is still
+at 4 per 10,000 in the story. What separates the book from the genuine texts isn't any one item.
+It's the rate. The horses matter less here than the debate makes them seem. In the book they are
+the people's own (11 of 14 readings), so they can't be read away as a figure of speech. But they
+are one coded item in 140 passages. The vine and the flocks, mostly figures of speech in BOM-109's
+reading, add more to the count than the horses do. That's a weakness in this test's coder, and it's
+said below.
+
+**What it means, and what it doesn't.** The claim as said, "if ancient, zero", is wrong: no real
+ancient text read this way has zero, and the Iliad has 22 per 10,000 words. A fair form of it
+stands on this measure: read the same way, the book carries anachronisms at more than twice the
+rate of any genuine text held, and at five times the in-story rate. It falls among the known fakes,
+not among the genuine texts. That says how well the book's things fit Mesoamerica from 600 BC to AD
+421 as this coder judges them. It does not settle where the book came from.
+
+What it doesn't show:
+
+- Every count is one model's coding (simulated). A second model agreed at kappa 0.61 on the check
+  items, which is moderate.
+- The setting is BOM-113's, Mesoamerica. A reader who places the book elsewhere in the Americas,
+  or reads its Israelite religion as brought from Jerusalem, would set the questions differently.
+  The religious words are a large part of the count; the rough cut above takes them out, and the
+  book is still above every genuine text.
+- The coder doesn't separate a figure of speech from a thing in the story. The vineyard of the
+  allegory counts like a vineyard. The same is true for every text, and it is the place this test
+  could be sharpened next.
+- The translation-word kind can't be given to any text without an extant original. That is the
+  rule, and it's why the fakes and the book show none. Ossian claimed to be a translation too.
+
+**What's left.** A second wave of controls is tagged on the card: more texts printed as
+translations of ancient originals before 1830 (Laurence's *Book of Enoch*, 1821; the *Testaments
+of the Twelve Patriarchs*, 1791; Hone's *Apocryphal New Testament*, 1820; Hesiod; *Sacontala*),
+and later translations from the Sacred Texts set. Also a rerun with the coder told to separate
+figure, quotation and prophecy from things the people have, using BOM-109's whose-and-what
+questions, so the vineyard of an allegory stops counting as a vineyard.
+
+Commands: `python -m lab.ancient_anachronisms score` (rates, `data/lab/setting/
+ancient_anachronisms/result.json`) and `disqualifiers` (the table above, `disqualifiers.json`).

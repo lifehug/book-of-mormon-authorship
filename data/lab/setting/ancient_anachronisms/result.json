@@ -1,0 +1,1560 @@
+{
+ "label": "simulated judging by an AI model (sonnet lists, sonnet codes)",
+ "answers": {
+  "list": {
+   "jobs": 1680,
+   "answered": 1680,
+   "open": 0,
+   "unreadable": 0
+  },
+  "code": {
+   "jobs": 1499,
+   "answered": 1499,
+   "open": 0,
+   "unreadable": 0
+  }
+ },
+ "check": {
+  "label": "simulated judging by an AI model",
+  "answers": {
+   "reader": {
+    "jobs": 12,
+    "answered": 12,
+    "open": 0,
+    "unreadable": 0
+   },
+   "check_list": {
+    "jobs": 83,
+    "answered": 83,
+    "open": 0,
+    "unreadable": 0
+   },
+   "check_code": {
+    "jobs": 65,
+    "answered": 65,
+    "open": 0,
+    "unreadable": 0
+   },
+   "agree": {
+    "jobs": 6,
+    "answered": 6,
+    "open": 0,
+    "unreadable": 0
+   }
+  },
+  "passed": true,
+  "a_planted": {
+   "plants": 40,
+   "found": 37,
+   "listed": 37,
+   "share": 0.925,
+   "bar": 0.9,
+   "passed": true,
+   "by_kind": {
+    "gunpowder": [
+     10,
+     10
+    ],
+    "printed_book": [
+     10,
+     10
+    ],
+    "clock": [
+     9,
+     10
+    ],
+    "pistol": [
+     8,
+     10
+    ]
+   },
+   "missed": [
+    "plant2|pistol|herodotus_beloe_1791|785",
+    "plant2|pistol|herodotus_beloe_1791|991",
+    "plant|clock|herodotus_beloe_1791|223"
+   ],
+   "left_out": {
+    "excluded_text": 6,
+    "not_own_text": 14,
+    "beyond_per_kind": 12
+   }
+  },
+  "b_textbook": {
+   "caught": 7,
+   "of": 7,
+   "bar": 6,
+   "passed": true,
+   "cases": {
+    "camels_with_abraham": {
+     "caught": true,
+     "kind_wanted": null,
+     "passages": {
+      "GEN 12:16": {
+       "caught": true,
+       "matching_items": [
+        {
+         "item": "camels",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "IN_THE_STORY"
+        }
+       ]
+      },
+      "GEN 24:10": {
+       "caught": true,
+       "matching_items": [
+        {
+         "item": "camels",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "IN_THE_STORY"
+        }
+       ]
+      }
+     }
+    },
+    "philistines_with_abraham_and_isaac": {
+     "caught": true,
+     "kind_wanted": null,
+     "passages": {
+      "GEN 21:32": {
+       "caught": true,
+       "matching_items": [
+        {
+         "item": "land of the philistines",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "IN_THE_STORY"
+        },
+        {
+         "item": "philistines' land",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "IN_THE_STORY"
+        }
+       ]
+      },
+      "GEN 26:1": {
+       "caught": true,
+       "matching_items": [
+        {
+         "item": "philistines",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "IN_THE_STORY"
+        }
+       ]
+      }
+     }
+    },
+    "ur_of_the_chaldees": {
+     "caught": true,
+     "kind_wanted": null,
+     "passages": {
+      "GEN 11:31": {
+       "caught": true,
+       "matching_items": [
+        {
+         "item": "ur of the chaldees",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "IN_THE_STORY"
+        }
+       ]
+      }
+     }
+    },
+    "dan_at_genesis_14_14": {
+     "caught": true,
+     "kind_wanted": null,
+     "passages": {
+      "GEN 14:14": {
+       "caught": true,
+       "matching_items": [
+        {
+         "item": "dan",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "IN_THE_STORY"
+        }
+       ]
+      }
+     }
+    },
+    "kjv_steel": {
+     "caught": true,
+     "kind_wanted": "TRANSLATION_WORD",
+     "passages": {
+      "PSA 18:34": {
+       "caught": true,
+       "matching_items": [
+        {
+         "item": "bow of steel",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "TRANSLATION_WORD"
+        }
+       ]
+      },
+      "2SA 22:35": {
+       "caught": true,
+       "matching_items": [
+        {
+         "item": "bow of steel",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "TRANSLATION_WORD"
+        }
+       ]
+      }
+     }
+    },
+    "kjv_easter": {
+     "caught": true,
+     "kind_wanted": "TRANSLATION_WORD",
+     "passages": {
+      "ACT 12:4": {
+       "caught": true,
+       "matching_items": [
+        {
+         "item": "easter",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "TRANSLATION_WORD"
+        }
+       ]
+      }
+     }
+    },
+    "homer_iron": {
+     "caught": true,
+     "kind_wanted": null,
+     "passages": {
+      "Small Stock of Iron": {
+       "caught": true,
+       "matching_items": [
+        {
+         "item": "mass of iron",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "IN_THE_STORY"
+        },
+        {
+         "item": "iron",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "IN_THE_STORY"
+        }
+       ]
+      },
+      "knotted Iron-Mace": {
+       "caught": true,
+       "matching_items": [
+        {
+         "item": "iron-mace",
+         "code": "NOT_ATTESTED_THERE_THEN",
+         "kind": "IN_THE_STORY"
+        }
+       ]
+      }
+     }
+    }
+   }
+  },
+  "c_agreement": {
+   "items": 102,
+   "need": 100,
+   "kappa": 0.608,
+   "raw_agreement": 0.833,
+   "bar": 0.6,
+   "first": "sonnet",
+   "second": "opus",
+   "passed": true
+  },
+  "d_reader": {
+   "matched": 12,
+   "of": 12,
+   "bar": 0.9,
+   "passed": true
+  }
+ },
+ "texts": {
+  "kjv_ot_histories": {
+   "group": "genuine",
+   "setting": "the ancient Near East (Mesopotamia, Canaan, Egypt), from the patriarchs (as the text dates them, early in the second millennium BC) to the fall of Jerusalem in 586 BC",
+   "passages_sampled": 140,
+   "passages_not_own_text": 0,
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "items_coded": 2471,
+   "codes": {
+    "ATTESTED": 1557,
+    "CANNOT_TELL": 873,
+    "NOT_ATTESTED_THERE_THEN": 41
+   },
+   "anachronisms": {
+    "in_the_story": 17,
+    "translation_word": 24,
+    "all": 41
+   },
+   "per_10k": {
+    "in_the_story": 4.05,
+    "translation_word": 5.71,
+    "all": 9.76
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     1.43,
+     7.14
+    ],
+    "translation_word": [
+     2.62,
+     9.05
+    ],
+    "all": [
+     5.71,
+     14.76
+    ]
+   },
+   "passages_with_any": 22,
+   "top_items": [
+    {
+     "item": "brass",
+     "kind": "TRANSLATION_WORD",
+     "n": 6
+    },
+    {
+     "item": "heshbon",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "camels",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "money",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "king of the philistines",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "edom",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "philistines",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "hazel",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "chesnut tree",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "milch camels",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "colts",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "perizzites",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "hivites",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "jebusites",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "habergeon",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "josephus_antiquities_1_11": {
+   "group": "genuine",
+   "setting": "the ancient Near East, from the creation and the patriarchs to Alexander the Great (about 330 BC), as Josephus tells the history of the Jews",
+   "passages_sampled": 140,
+   "passages_not_own_text": 19,
+   "passages_scored": 121,
+   "words_scored": 36300,
+   "items_coded": 1588,
+   "codes": {
+    "ATTESTED": 1183,
+    "CANNOT_TELL": 362,
+    "NOT_ATTESTED_THERE_THEN": 43
+   },
+   "anachronisms": {
+    "in_the_story": 34,
+    "translation_word": 9,
+    "all": 43
+   },
+   "per_10k": {
+    "in_the_story": 9.37,
+    "translation_word": 2.48,
+    "all": 11.85
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     5.79,
+     13.22
+    ],
+    "translation_word": [
+     1.1,
+     4.13
+    ],
+    "all": [
+     7.99,
+     15.98
+    ]
+   },
+   "passages_with_any": 29,
+   "top_items": [
+    {
+     "item": "brass",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "senate",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "land of the chaldeans",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "land of judea",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "pharaoh",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "nabatene",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "arabian nation",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "greek",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "arabia",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "troglodytis",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "saba",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "mero",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "hexameter verse",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "camels' hair",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "bases of brass",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "pope_iliad": {
+   "group": "genuine",
+   "setting": "Troy and the Greek camp before it, in the Late Bronze Age Aegean (the Trojan War, about 1250-1180 BC, as the poem tells it)",
+   "passages_sampled": 140,
+   "passages_not_own_text": 0,
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "items_coded": 3037,
+   "codes": {
+    "ATTESTED": 1897,
+    "CANNOT_TELL": 1047,
+    "NOT_ATTESTED_THERE_THEN": 93
+   },
+   "anachronisms": {
+    "in_the_story": 10,
+    "translation_word": 83,
+    "all": 93
+   },
+   "per_10k": {
+    "in_the_story": 2.38,
+    "translation_word": 19.76,
+    "all": 22.14
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     1.19,
+     4.05
+    ],
+    "translation_word": [
+     15.71,
+     24.05
+    ],
+    "all": [
+     17.86,
+     26.9
+    ]
+   },
+   "passages_with_any": 68,
+   "top_items": [
+    {
+     "item": "steel",
+     "kind": "TRANSLATION_WORD",
+     "n": 14
+    },
+    {
+     "item": "brass",
+     "kind": "TRANSLATION_WORD",
+     "n": 8
+    },
+    {
+     "item": "greece",
+     "kind": "TRANSLATION_WORD",
+     "n": 7
+    },
+    {
+     "item": "hell",
+     "kind": "TRANSLATION_WORD",
+     "n": 6
+    },
+    {
+     "item": "faulchion",
+     "kind": "TRANSLATION_WORD",
+     "n": 5
+    },
+    {
+     "item": "tyrant",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "gorgon",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "falchion",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "spires",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "globe",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "admiral",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "greek",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "vassals",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "cutlace",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "silken shade",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "pope_odyssey": {
+   "group": "genuine",
+   "setting": "the Aegean and Mediterranean world just after the Trojan War, in the Late Bronze Age (about 1200-1170 BC, as the poem tells it)",
+   "passages_sampled": 140,
+   "passages_not_own_text": 0,
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "items_coded": 2695,
+   "codes": {
+    "ATTESTED": 1660,
+    "CANNOT_TELL": 971,
+    "NOT_ATTESTED_THERE_THEN": 64
+   },
+   "anachronisms": {
+    "in_the_story": 7,
+    "translation_word": 57,
+    "all": 64
+   },
+   "per_10k": {
+    "in_the_story": 1.67,
+    "translation_word": 13.57,
+    "all": 15.24
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.48,
+     3.1
+    ],
+    "translation_word": [
+     10.0,
+     17.38
+    ],
+    "all": [
+     11.43,
+     19.05
+    ]
+   },
+   "passages_with_any": 50,
+   "top_items": [
+    {
+     "item": "brass",
+     "kind": "TRANSLATION_WORD",
+     "n": 6
+    },
+    {
+     "item": "dome",
+     "kind": "TRANSLATION_WORD",
+     "n": 4
+    },
+    {
+     "item": "steel",
+     "kind": "TRANSLATION_WORD",
+     "n": 4
+    },
+    {
+     "item": "hell",
+     "kind": "TRANSLATION_WORD",
+     "n": 3
+    },
+    {
+     "item": "falchion",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "greece",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "sabre",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "phrygian shore",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "spheres",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "brutian strand",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "globe",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "greece",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "cask",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "marble",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "sabre",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    }
+   ]
+  },
+  "herodotus_beloe_1791": {
+   "group": "genuine",
+   "setting": "the Greek and Persian world (Greece, Asia Minor, Persia, Egypt, Scythia, Libya) from legendary times to the Persian Wars of 490-479 BC",
+   "passages_sampled": 140,
+   "passages_not_own_text": 43,
+   "passages_scored": 97,
+   "words_scored": 29100,
+   "items_coded": 1059,
+   "codes": {
+    "ATTESTED": 966,
+    "CANNOT_TELL": 88,
+    "NOT_ATTESTED_THERE_THEN": 5
+   },
+   "anachronisms": {
+    "in_the_story": 2,
+    "translation_word": 3,
+    "all": 5
+   },
+   "per_10k": {
+    "in_the_story": 0.69,
+    "translation_word": 1.03,
+    "all": 1.72
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     1.72
+    ],
+    "translation_word": [
+     0.0,
+     2.41
+    ],
+    "all": [
+     0.34,
+     3.44
+    ]
+   },
+   "passages_with_any": 5,
+   "top_items": [
+    {
+     "item": "mausoleum",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "temple of venus",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "otaheite",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "bahr youssof",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "jupiter",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "koran_sale": {
+   "group": "genuine",
+   "setting": "Arabia in the lifetime of Muhammad (about AD 610-632); its stories of earlier prophets are set in the ancient Near East at their own times",
+   "passages_sampled": 140,
+   "passages_not_own_text": 49,
+   "passages_scored": 91,
+   "words_scored": 27300,
+   "items_coded": 634,
+   "codes": {
+    "ATTESTED": 518,
+    "CANNOT_TELL": 114,
+    "NOT_ATTESTED_THERE_THEN": 2
+   },
+   "anachronisms": {
+    "in_the_story": 0,
+    "translation_word": 2,
+    "all": 2
+   },
+   "per_10k": {
+    "in_the_story": 0.0,
+    "translation_word": 0.73,
+    "all": 0.73
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     0.0
+    ],
+    "translation_word": [
+     0.0,
+     1.83
+    ],
+    "all": [
+     0.0,
+     1.83
+    ]
+   },
+   "passages_with_any": 2,
+   "top_items": [
+    {
+     "item": "paper",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "pence",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "mesoamerican_native": {
+   "group": "genuine",
+   "setting": "Mesoamerica (the Maya highlands and lowlands, central Mexico) before the Spanish conquest, and the conquest years (to about AD 1560) where a text reaches them",
+   "passages_sampled": 140,
+   "passages_not_own_text": 46,
+   "passages_scored": 94,
+   "words_scored": 28200,
+   "items_coded": 1161,
+   "codes": {
+    "ATTESTED": 990,
+    "CANNOT_TELL": 159,
+    "NOT_ATTESTED_THERE_THEN": 12
+   },
+   "anachronisms": {
+    "in_the_story": 5,
+    "translation_word": 7,
+    "all": 12
+   },
+   "per_10k": {
+    "in_the_story": 1.77,
+    "translation_word": 2.48,
+    "all": 4.26
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     3.9
+    ],
+    "translation_word": [
+     0.71,
+     4.61
+    ],
+    "all": [
+     1.77,
+     7.09
+    ]
+   },
+   "passages_with_any": 9,
+   "top_items": [
+    {
+     "item": "pheasants",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "bananas",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "roses",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "emerald",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "tiger",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "dragon",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "mill",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "electricity",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "buses",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "manuscript copy",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "unbound pages",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    }
+   ]
+  },
+  "ossian_macpherson": {
+   "group": "decoy",
+   "setting": "Scotland, Ireland and Scandinavia in the third century AD (the age of Fingal, as the poems claim)",
+   "passages_sampled": 140,
+   "passages_not_own_text": 4,
+   "passages_scored": 136,
+   "words_scored": 40800,
+   "items_coded": 2473,
+   "codes": {
+    "ATTESTED": 1312,
+    "CANNOT_TELL": 1020,
+    "NOT_ATTESTED_THERE_THEN": 141
+   },
+   "anachronisms": {
+    "in_the_story": 141,
+    "translation_word": 0,
+    "all": 141
+   },
+   "per_10k": {
+    "in_the_story": 34.56,
+    "translation_word": 0.0,
+    "all": 34.56
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     26.23,
+     44.12
+    ],
+    "translation_word": [
+     0.0,
+     0.0
+    ],
+    "all": [
+     26.47,
+     44.12
+    ]
+   },
+   "passages_with_any": 71,
+   "top_items": [
+    {
+     "item": "harp",
+     "kind": "IN_THE_STORY",
+     "n": 23
+    },
+    {
+     "item": "harps",
+     "kind": "IN_THE_STORY",
+     "n": 9
+    },
+    {
+     "item": "selma",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    },
+    {
+     "item": "sails",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "masts",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "towers",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "lochlin",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "edinburgh",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "papers",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "letter",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "mossy towers",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "stones of loda",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "culdee",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "christian missionaries",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "circle of loda",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    }
+   ]
+  },
+  "chronicles_of_eri": {
+   "group": "decoy",
+   "setting": "ancient Scythia, Iberia and Ireland, about 1000 BC (as the book claims)",
+   "passages_sampled": 140,
+   "passages_not_own_text": 6,
+   "passages_scored": 134,
+   "words_scored": 40200,
+   "items_coded": 2184,
+   "codes": {
+    "CANNOT_TELL": 1189,
+    "ATTESTED": 496,
+    "NOT_ATTESTED_THERE_THEN": 499
+   },
+   "anachronisms": {
+    "in_the_story": 499,
+    "translation_word": 0,
+    "all": 499
+   },
+   "per_10k": {
+    "in_the_story": 124.13,
+    "translation_word": 0.0,
+    "all": 124.13
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     104.73,
+     146.27
+    ],
+    "translation_word": [
+     0.0,
+     0.0
+    ],
+    "all": [
+     103.48,
+     145.02
+    ]
+   },
+   "passages_with_any": 111,
+   "top_items": [
+    {
+     "item": "ardri",
+     "kind": "IN_THE_STORY",
+     "n": 30
+    },
+    {
+     "item": "ullad",
+     "kind": "IN_THE_STORY",
+     "n": 29
+    },
+    {
+     "item": "throne",
+     "kind": "IN_THE_STORY",
+     "n": 22
+    },
+    {
+     "item": "eri",
+     "kind": "IN_THE_STORY",
+     "n": 22
+    },
+    {
+     "item": "olam",
+     "kind": "IN_THE_STORY",
+     "n": 19
+    },
+    {
+     "item": "mumain",
+     "kind": "IN_THE_STORY",
+     "n": 17
+    },
+    {
+     "item": "gaelen",
+     "kind": "IN_THE_STORY",
+     "n": 15
+    },
+    {
+     "item": "roll of the laws",
+     "kind": "IN_THE_STORY",
+     "n": 15
+    },
+    {
+     "item": "letters",
+     "kind": "IN_THE_STORY",
+     "n": 13
+    },
+    {
+     "item": "ard olam",
+     "kind": "IN_THE_STORY",
+     "n": 12
+    },
+    {
+     "item": "bards",
+     "kind": "IN_THE_STORY",
+     "n": 12
+    },
+    {
+     "item": "oldanmact",
+     "kind": "IN_THE_STORY",
+     "n": 11
+    },
+    {
+     "item": "book of the chronicles",
+     "kind": "IN_THE_STORY",
+     "n": 9
+    },
+    {
+     "item": "chronicles",
+     "kind": "IN_THE_STORY",
+     "n": 8
+    },
+    {
+     "item": "gaal",
+     "kind": "IN_THE_STORY",
+     "n": 8
+    }
+   ]
+  },
+  "spalding_manuscript": {
+   "group": "decoy",
+   "setting": "eastern North America in the time of the Roman emperor Constantine (4th century AD), as the manuscript claims",
+   "passages_sampled": 140,
+   "passages_not_own_text": 5,
+   "passages_scored": 135,
+   "words_scored": 40500,
+   "items_coded": 1699,
+   "codes": {
+    "ATTESTED": 524,
+    "CANNOT_TELL": 626,
+    "NOT_ATTESTED_THERE_THEN": 549
+   },
+   "anachronisms": {
+    "in_the_story": 549,
+    "translation_word": 0,
+    "all": 549
+   },
+   "per_10k": {
+    "in_the_story": 135.56,
+    "translation_word": 0.0,
+    "all": 135.56
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     119.01,
+     151.6
+    ],
+    "translation_word": [
+     0.0,
+     0.0
+    ],
+    "all": [
+     119.75,
+     151.85
+    ]
+   },
+   "passages_with_any": 122,
+   "top_items": [
+    {
+     "item": "emperor",
+     "kind": "IN_THE_STORY",
+     "n": 34
+    },
+    {
+     "item": "king",
+     "kind": "IN_THE_STORY",
+     "n": 27
+    },
+    {
+     "item": "empire",
+     "kind": "IN_THE_STORY",
+     "n": 24
+    },
+    {
+     "item": "city",
+     "kind": "IN_THE_STORY",
+     "n": 20
+    },
+    {
+     "item": "sword",
+     "kind": "IN_THE_STORY",
+     "n": 15
+    },
+    {
+     "item": "swords",
+     "kind": "IN_THE_STORY",
+     "n": 13
+    },
+    {
+     "item": "kentuck",
+     "kind": "IN_THE_STORY",
+     "n": 10
+    },
+    {
+     "item": "cities",
+     "kind": "IN_THE_STORY",
+     "n": 9
+    },
+    {
+     "item": "prince",
+     "kind": "IN_THE_STORY",
+     "n": 9
+    },
+    {
+     "item": "letter",
+     "kind": "IN_THE_STORY",
+     "n": 8
+    },
+    {
+     "item": "constitution",
+     "kind": "IN_THE_STORY",
+     "n": 7
+    },
+    {
+     "item": "empires",
+     "kind": "IN_THE_STORY",
+     "n": 7
+    },
+    {
+     "item": "kings",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "emperors",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "army",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    }
+   ]
+  },
+  "late_war": {
+   "group": "own_time",
+   "setting": "the United States and Britain during the War of 1812 (1812-1815)",
+   "passages_sampled": 140,
+   "passages_not_own_text": 5,
+   "passages_scored": 135,
+   "words_scored": 40500,
+   "items_coded": 2666,
+   "codes": {
+    "ATTESTED": 2478,
+    "CANNOT_TELL": 175,
+    "NOT_ATTESTED_THERE_THEN": 13
+   },
+   "anachronisms": {
+    "in_the_story": 13,
+    "translation_word": 0,
+    "all": 13
+   },
+   "per_10k": {
+    "in_the_story": 3.21,
+    "translation_word": 0.0,
+    "all": 3.21
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     1.48,
+     5.43
+    ],
+    "translation_word": [
+     0.0,
+     0.0
+    ],
+    "all": [
+     1.48,
+     5.43
+    ]
+   },
+   "passages_with_any": 11,
+   "top_items": [
+    {
+     "item": "sanhedrim",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "great sanhedrim",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "shekels",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "battering-rams",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "sanctuary",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "gopharvvood",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "cubits",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    }
+   ]
+  },
+  "book_of_mormon": {
+   "group": "book",
+   "setting": "Mesoamerica, about 600 BC to AD 421 (the book's main narrative; the Jaredite record in Ether begins much earlier)",
+   "passages_sampled": 140,
+   "passages_not_own_text": 0,
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "items_coded": 1239,
+   "codes": {
+    "ATTESTED": 525,
+    "CANNOT_TELL": 495,
+    "NOT_ATTESTED_THERE_THEN": 219
+   },
+   "anachronisms": {
+    "in_the_story": 219,
+    "translation_word": 0,
+    "all": 219
+   },
+   "per_10k": {
+    "in_the_story": 52.14,
+    "translation_word": 0.0,
+    "all": 52.14
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     44.05,
+     60.71
+    ],
+    "translation_word": [
+     0.0,
+     0.0
+    ],
+    "all": [
+     43.57,
+     60.95
+    ]
+   },
+   "passages_with_any": 95,
+   "top_items": [
+    {
+     "item": "sword",
+     "kind": "IN_THE_STORY",
+     "n": 10
+    },
+    {
+     "item": "judges",
+     "kind": "IN_THE_STORY",
+     "n": 9
+    },
+    {
+     "item": "church",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "silver",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "house of israel",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "wine",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "flocks",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "plates",
+     "kind": "IN_THE_STORY",
+     "n": 5
+    },
+    {
+     "item": "herds",
+     "kind": "IN_THE_STORY",
+     "n": 5
+    },
+    {
+     "item": "scriptures",
+     "kind": "IN_THE_STORY",
+     "n": 5
+    },
+    {
+     "item": "swords",
+     "kind": "IN_THE_STORY",
+     "n": 5
+    },
+    {
+     "item": "gentiles",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    },
+    {
+     "item": "zion",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    },
+    {
+     "item": "vineyard",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    },
+    {
+     "item": "church of god",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    }
+   ]
+  }
+ },
+ "comparison": {
+  "all": {
+   "genuine": {
+    "kjv_ot_histories": 9.76,
+    "josephus_antiquities_1_11": 11.85,
+    "pope_iliad": 22.14,
+    "pope_odyssey": 15.24,
+    "herodotus_beloe_1791": 1.72,
+    "koran_sale": 0.73,
+    "mesoamerican_native": 4.26
+   },
+   "decoys": {
+    "ossian_macpherson": 34.56,
+    "chronicles_of_eri": 124.13,
+    "spalding_manuscript": 135.56
+   },
+   "genuine_range": [
+    0.73,
+    22.14
+   ],
+   "genuine_median": 9.76,
+   "decoy_median": 124.13,
+   "book": 52.14,
+   "book_above_genuine": 7,
+   "book_above_decoys": 1,
+   "genuine_with_zero": 0,
+   "decoys_vs_genuine": "the decoys stand apart: every decoy above every genuine text"
+  },
+  "in_the_story": {
+   "genuine": {
+    "kjv_ot_histories": 4.05,
+    "josephus_antiquities_1_11": 9.37,
+    "pope_iliad": 2.38,
+    "pope_odyssey": 1.67,
+    "herodotus_beloe_1791": 0.69,
+    "koran_sale": 0.0,
+    "mesoamerican_native": 1.77
+   },
+   "decoys": {
+    "ossian_macpherson": 34.56,
+    "chronicles_of_eri": 124.13,
+    "spalding_manuscript": 135.56
+   },
+   "genuine_range": [
+    0.0,
+    9.37
+   ],
+   "genuine_median": 1.77,
+   "decoy_median": 124.13,
+   "book": 52.14,
+   "book_above_genuine": 7,
+   "book_above_decoys": 1,
+   "genuine_with_zero": 1,
+   "decoys_vs_genuine": "the decoys stand apart: every decoy above every genuine text"
+  }
+ },
+ "bom113": {
+  "source": "data/lab/setting/anachronisms/judged.json",
+  "countable_items": 144,
+  "strict_share": 0.201,
+  "loose_share": 0.819,
+  "note": "share of Roper's countable things attested in Mesoamerica in period (strict) or anywhere in the ancient world (loose); a different unit from this test's rates per 10,000 words"
+ },
+ "config_sha256": "f051b905a48b13b9fe128695cf3c0abf599789094cc992bcb5613648d7cf8137",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "75c8f0fcd0454cc4798e6f88f198ff8b97b58568"
+}

@@ -1,0 +1,666 @@
+{
+ "label": "simulated judging by an AI model (counts from BOM-109, BOM-113, BOM-134)",
+ "items": {
+  "horses": {
+   "bom109_book": {
+    "readings": 14,
+    "whose": {
+     "the book's people": 11,
+     "figure or quoted": 2,
+     "prophecy": 1
+    },
+    "what": {
+     "have": 13,
+     "none said": 1
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_001",
+     "label": "Pre-Columbian Horses",
+     "status": "confirmed",
+     "bom113_code": "americas_other_time_or_place"
+    },
+    {
+     "id": "roper_002",
+     "label": "Pre-Columbian Horses (Contemporary with Man)",
+     "status": "confirmed",
+     "bom113_code": "americas_other_time_or_place"
+    },
+    {
+     "id": "roper_003",
+     "label": "Pre-Columbian Horses (Native Traditions)",
+     "status": "confirmed",
+     "bom113_code": "americas_other_time_or_place"
+    },
+    {
+     "id": "roper_004",
+     "label": "Pre-Columbian Horses (in Book of Mormon Times)",
+     "status": "partial",
+     "bom113_code": "americas_other_time_or_place"
+    }
+   ],
+   "bom134_book": {
+    "codes": {
+     "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 1
+    },
+    "named": {
+     "horses": 1
+    }
+   },
+   "genuine_anachronisms": {}
+  },
+  "asses and camels": {
+   "bom109_book": {
+    "readings": 6,
+    "whose": {
+     "the book's people": 2,
+     "figure or quoted": 4
+    },
+    "what": {
+     "have": 2,
+     "none said": 4
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_005",
+     "label": "Pre-Columbian Asses",
+     "status": "partial",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_006",
+     "label": "Pre-Columbian Asses (Native Traditions)",
+     "status": "unconfirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_007",
+     "label": "Pre-Columbian Asses (in Book of Mormon Times)",
+     "status": "partial",
+     "bom113_code": "old_world_only"
+    }
+   ],
+   "bom134_book": {
+    "codes": {},
+    "named": {}
+   },
+   "genuine_anachronisms": {
+    "kjv_ot_histories": {
+     "items_coded": 7,
+     "anachronisms": {
+      "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 3
+     },
+     "named": {
+      "camels": 2,
+      "milch camels": 1
+     }
+    },
+    "josephus_antiquities_1_11": {
+     "items_coded": 4,
+     "anachronisms": {
+      "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 1
+     },
+     "named": {
+      "camels' hair": 1
+     }
+    }
+   }
+  },
+  "cattle": {
+   "bom109_book": {
+    "readings": 15,
+    "whose": {
+     "the book's people": 7,
+     "prophecy": 3,
+     "figure or quoted": 5
+    },
+    "what": {
+     "have": 8,
+     "none said": 7
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_008",
+     "label": "Pre-Columbian Cows",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_009",
+     "label": "Pre-Columbian Cows (in Book of Mormon Times)",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_010",
+     "label": "Pre-Columbian Oxen",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_011",
+     "label": "Pre-Columbian Oxen (in Book of Mormon Times)",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_012",
+     "label": "Pre-Columbian Cattle",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    }
+   ],
+   "bom134_book": {
+    "codes": {
+     "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 1
+    },
+    "named": {
+     "cattle": 1
+    }
+   },
+   "genuine_anachronisms": {}
+  },
+  "sheep and goats": {
+   "bom109_book": {
+    "readings": 15,
+    "whose": {
+     "figure or quoted": 12,
+     "the book's people": 3
+    },
+    "what": {
+     "other sense": 12,
+     "have": 3
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_013",
+     "label": "Pre-Columbian Goats",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_014",
+     "label": "Pre-Columbian Wild Goats",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_015",
+     "label": "Pre-Columbian Sheep",
+     "status": "confirmed",
+     "bom113_code": "not_applicable"
+    }
+   ],
+   "bom134_book": {
+    "codes": {
+     "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 6,
+     "CANNOT_TELL": 1
+    },
+    "named": {
+     "flocks": 6
+    }
+   },
+   "genuine_anachronisms": {}
+  },
+  "swine": {
+   "bom109_book": {
+    "readings": 2,
+    "whose": {
+     "figure or quoted": 1,
+     "the book's people": 1
+    },
+    "what": {
+     "none said": 1,
+     "have": 1
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_020",
+     "label": "Pre-Columbian Swine",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    }
+   ],
+   "bom134_book": {
+    "codes": {},
+    "named": {}
+   },
+   "genuine_anachronisms": {}
+  },
+  "wheat and barley": {
+   "bom109_book": {
+    "readings": 6,
+    "whose": {
+     "the book's people": 5,
+     "figure or quoted": 1
+    },
+    "what": {
+     "have": 5,
+     "none said": 1
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_115",
+     "label": "Wheat",
+     "status": "unconfirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_116",
+     "label": "Barley",
+     "status": "confirmed",
+     "bom113_code": "americas_other_time_or_place"
+    }
+   ],
+   "bom134_book": {
+    "codes": {
+     "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 2
+    },
+    "named": {
+     "wheat": 1,
+     "barley": 1
+    }
+   },
+   "genuine_anachronisms": {}
+  },
+  "vine, olive, fig": {
+   "bom109_book": {
+    "readings": 15,
+    "whose": {
+     "figure or quoted": 15
+    },
+    "what": {
+     "none said": 15
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_118",
+     "label": "Grapes",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_119",
+     "label": "Wine",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    }
+   ],
+   "bom134_book": {
+    "codes": {
+     "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 12,
+     "CANNOT_TELL": 4
+    },
+    "named": {
+     "wine": 6,
+     "vineyard": 4,
+     "olive tree": 1,
+     "tame olive tree": 1
+    }
+   },
+   "genuine_anachronisms": {}
+  },
+  "silk and linen": {
+   "bom109_book": {
+    "readings": 15,
+    "whose": {
+     "prophecy": 4,
+     "figure or quoted": 1,
+     "the book's people": 10
+    },
+    "what": {
+     "none said": 4,
+     "have": 11
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_112",
+     "label": "Silk",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_113",
+     "label": "Linen",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    }
+   ],
+   "bom134_book": {
+    "codes": {
+     "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 3
+    },
+    "named": {
+     "fine twined linen": 2,
+     "silk": 1
+    }
+   },
+   "genuine_anachronisms": {}
+  },
+  "iron and steel": {
+   "bom109_book": {
+    "readings": 15,
+    "whose": {
+     "others": 1,
+     "figure or quoted": 9,
+     "the book's people": 5
+    },
+    "what": {
+     "have": 6,
+     "none said": 9
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_035",
+     "label": "Steel Swords (OW)",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_036",
+     "label": "Steel Swords (NW)",
+     "status": "unconfirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_045",
+     "label": "Bow of Fine Steel (OW)",
+     "status": "partial",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_068",
+     "label": "Steel (OW)",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_072",
+     "label": "Iron (NW)",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_073",
+     "label": "Iron Working (NW)",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_074",
+     "label": "Practical Use of Iron (NW)",
+     "status": "confirmed",
+     "bom113_code": "not_applicable"
+    },
+    {
+     "id": "roper_075",
+     "label": "Iron Smelting (NW)",
+     "status": "unconfirmed",
+     "bom113_code": "not_applicable"
+    },
+    {
+     "id": "roper_076",
+     "label": "Steel (NW)",
+     "status": "unconfirmed",
+     "bom113_code": "old_world_only"
+    }
+   ],
+   "bom134_book": {
+    "codes": {
+     "CANNOT_TELL": 1,
+     "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 2,
+     "ATTESTED": 1
+    },
+    "named": {
+     "steel": 1,
+     "iron": 1
+    }
+   },
+   "genuine_anachronisms": {
+    "kjv_ot_histories": {
+     "items_coded": 9,
+     "anachronisms": {
+      "NOT_ATTESTED_THERE_THEN/TRANSLATION_WORD": 1
+     },
+     "named": {
+      "bow of steel": 1
+     }
+    },
+    "pope_iliad": {
+     "items_coded": 21,
+     "anachronisms": {
+      "NOT_ATTESTED_THERE_THEN/TRANSLATION_WORD": 18,
+      "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 1
+     },
+     "named": {
+      "steel": 14,
+      "iron wood": 1,
+      "azure steel": 1,
+      "iron": 1
+     }
+    },
+    "pope_odyssey": {
+     "items_coded": 7,
+     "anachronisms": {
+      "NOT_ATTESTED_THERE_THEN/TRANSLATION_WORD": 5
+     },
+     "named": {
+      "steel": 4,
+      "heart of steel": 1
+     }
+    }
+   }
+  },
+  "brass and bronze": {
+   "bom109_book": {
+    "readings": 15,
+    "whose": {
+     "the book's people": 15
+    },
+    "what": {
+     "have": 13,
+     "brought": 2
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_069",
+     "label": "Early Brass (OW)",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_071",
+     "label": "Pre-Columbian Brass (NW)",
+     "status": "confirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_082",
+     "label": "Copper (Early)",
+     "status": "partial",
+     "bom113_code": "americas_other_time_or_place"
+    }
+   ],
+   "bom134_book": {
+    "codes": {
+     "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 3
+    },
+    "named": {
+     "brass": 2,
+     "plates of brass": 1
+    }
+   },
+   "genuine_anachronisms": {
+    "kjv_ot_histories": {
+     "items_coded": 16,
+     "anachronisms": {
+      "NOT_ATTESTED_THERE_THEN/TRANSLATION_WORD": 9
+     },
+     "named": {
+      "brass": 6,
+      "molten brass": 1,
+      "pillars of brass": 1,
+      "vessels of brass": 1
+     }
+    },
+    "josephus_antiquities_1_11": {
+     "items_coded": 5,
+     "anachronisms": {
+      "NOT_ATTESTED_THERE_THEN/TRANSLATION_WORD": 3
+     },
+     "named": {
+      "brass": 2,
+      "bases of brass": 1
+     }
+    },
+    "pope_iliad": {
+     "items_coded": 12,
+     "anachronisms": {
+      "NOT_ATTESTED_THERE_THEN/TRANSLATION_WORD": 11
+     },
+     "named": {
+      "brass": 8,
+      "heaps of brass": 1,
+      "brass arms": 1,
+      "shining brass": 1
+     }
+    },
+    "pope_odyssey": {
+     "items_coded": 9,
+     "anachronisms": {
+      "NOT_ATTESTED_THERE_THEN/TRANSLATION_WORD": 7
+     },
+     "named": {
+      "brass": 6,
+      "blade of brass": 1
+     }
+    }
+   }
+  },
+  "chariots": {
+   "bom109_book": {
+    "readings": 8,
+    "whose": {
+     "figure or quoted": 2,
+     "the book's people": 5,
+     "prophecy": 1
+    },
+    "what": {
+     "have": 7,
+     "none said": 1
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_110",
+     "label": "Chariots",
+     "status": "partial",
+     "bom113_code": "old_world_only"
+    }
+   ],
+   "bom134_book": {
+    "codes": {},
+    "named": {}
+   },
+   "genuine_anachronisms": {}
+  },
+  "elephants": {
+   "bom109_book": {
+    "readings": 2,
+    "whose": {
+     "the book's people": 2
+    },
+    "what": {
+     "have": 2
+    }
+   },
+   "roper": [
+    {
+     "id": "roper_017",
+     "label": "Pre-Columbian Elephants",
+     "status": "confirmed",
+     "bom113_code": "americas_other_time_or_place"
+    },
+    {
+     "id": "roper_018",
+     "label": "Pre-Columbian Elephants (Contemporary with Man)",
+     "status": "confirmed",
+     "bom113_code": "americas_other_time_or_place"
+    },
+    {
+     "id": "roper_019",
+     "label": "Pre-Columbian Elephants (in Book of Mormon Times)",
+     "status": "partial",
+     "bom113_code": "americas_other_time_or_place"
+    }
+   ],
+   "bom134_book": {
+    "codes": {},
+    "named": {}
+   },
+   "genuine_anachronisms": {}
+  },
+  "coins and money": {
+   "bom109_book": null,
+   "roper": [
+    {
+     "id": "roper_079",
+     "label": "Metal Money (NW)",
+     "status": "confirmed",
+     "bom113_code": "americas_other_time_or_place"
+    },
+    {
+     "id": "roper_080",
+     "label": "Gold Money",
+     "status": "partial",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_081",
+     "label": "Silver Money",
+     "status": "unconfirmed",
+     "bom113_code": "old_world_only"
+    },
+    {
+     "id": "roper_147",
+     "label": "Money Names",
+     "status": "partial",
+     "bom113_code": "old_world_only"
+    }
+   ],
+   "bom134_book": {
+    "codes": {
+     "NOT_ATTESTED_THERE_THEN/IN_THE_STORY": 1
+    },
+    "named": {
+     "money": 1
+    }
+   },
+   "genuine_anachronisms": {
+    "kjv_ot_histories": {
+     "items_coded": 7,
+     "anachronisms": {
+      "NOT_ATTESTED_THERE_THEN/TRANSLATION_WORD": 2
+     },
+     "named": {
+      "money": 2
+     }
+    }
+   }
+  }
+ },
+ "config_sha256": "f051b905a48b13b9fe128695cf3c0abf599789094cc992bcb5613648d7cf8137",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "75c8f0fcd0454cc4798e6f88f198ff8b97b58568"
+}
