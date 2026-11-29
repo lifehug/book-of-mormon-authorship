@@ -165,6 +165,8 @@ file is derived: `genre.parquet` is tracked because it is about 40 hours of loca
 replicator who obtains the sources under their own agreements must be able to apply our labels
 without re-running the pipeline (BOM-44).
 
+**A source is held only when it is registered** (owner, 2026-11-29). Every outside source the lab gets, by code, by hand, by an agent, bought or sent, goes in through `.claude/skills/lab-add-source`: kept whole in its folder, registered with `python -m lab.sources add` (code fetches register themselves), its story in the folder's SOURCES.md. `python -m lab.sources check` and `tests/test_lab_sources_registered.py` fail on anything held but unregistered.
+
 **Before fetching or saying we lack something, read `docs/holdings.md`** (regenerate with
 `python -m metadata.holdings`): every data folder, and every candidate source with how much is
 held, used and set aside. Folder names can name only the part first used

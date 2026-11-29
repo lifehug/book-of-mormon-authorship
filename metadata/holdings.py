@@ -140,6 +140,23 @@ def sources_table() -> list[str]:
     return rows
 
 
+def lab_sources_table() -> list[str]:
+    """Every outside source the lab holds, from its register (``lab.sources._load``: fetched by
+    code, plus ``data/lab/sources_by_hand.json`` for anything saved by hand, by an agent or
+    bought)."""
+    from lab.sources import _load
+
+    rec = _load()
+    rows = ["| Name | Group | Tests | Where | Size | Terms | From |",
+            "| --- | --- | --- | --- | --- | --- | --- |"]  # fmt: skip
+    for name, v in sorted(rec.items(), key=lambda kv: (kv[1].get("group", ""), kv[0].lower())):
+        size = f"{v['bytes']:,}" if isinstance(v.get("bytes"), int) else ""
+        terms = str(v.get("terms", "")).replace("|", "/")[:90]
+        rows.append(f"| {name} | {v.get('group', '')} | {v.get('tests', '')} | "
+                    f"`{v.get('path', '')}` | {size} | {terms} | {v.get('url', '')} |")  # fmt: skip
+    return rows
+
+
 def build() -> int:
     from datetime import date
 
@@ -162,6 +179,14 @@ def build() -> int:
         "Words are whitespace tokens as `ingest.candidate_words` counts them.",
         "",
         *sources_table(),
+        "",
+        "## The lab's outside sources",
+        "",
+        "One row per registered source (`data/lab/sources.json` and `data/lab/sources_by_hand.json`).",
+        "Add one with `python -m lab.sources add`; `python -m lab.sources check` lists anything held",
+        "but unregistered, and `tests/test_lab_sources_registered.py` fails the build on it.",
+        "",
+        *lab_sources_table(),
         "",
         "## Every data folder",
         "",

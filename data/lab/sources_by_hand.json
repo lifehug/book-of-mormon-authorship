@@ -11,6 +11,30 @@
   "tests": "BOM-133",
   "url": "https://books.google.com/books?id=SP1PAAAAYAAJ"
  },
+ "casse_authentic_narrative.pdf": {
+  "bytes": 5882647,
+  "date": "2026-11-29",
+  "group": "nephi28",
+  "note": "saved by the owner from Google Books in his browser, 2026-11-27; 169 pages",
+  "path": "data/corpus/lab/sources/nephi28/casse_authentic_narrative.pdf",
+  "sha256": "cf7ace362d41ecdf955ca28a82e96f6c4ff4237ff36d1d0ca96bb3737c49a376",
+  "state": "fetched",
+  "terms": "public domain (George Richard Casse, London 1828); Google Books scan",
+  "tests": "BOM-128,BOM-130",
+  "url": "https://www.google.com/books/edition/Authentic_Narrative_of_the_Sufferings_of/tqNcAAAAcAAJ"
+ },
+ "casse_authentic_narrative.txt": {
+  "bytes": 284963,
+  "date": "2026-11-29",
+  "group": "nephi28",
+  "note": "derived: pdftotext -layout of casse_authentic_narrative.pdf",
+  "path": "data/corpus/lab/sources/nephi28/casse_authentic_narrative.txt",
+  "sha256": "7184b86cb4061fc3d6a32767f2cb76306ba8d19858345cf81acda5fb2718d39a",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-128,BOM-130",
+  "url": "derived"
+ },
  "dale2019_worlds_greatest_guesser.pdf": {
   "bytes": 734819,
   "date": "2026-11-21",
@@ -59,6 +83,18 @@
   "tests": "BOM-124",
   "url": "https://scholarsarchive.byu.edu/jbms/vol24/iss1/2"
  },
+ "hathitrust_marc.jsonl": {
+  "bytes": 3149839,
+  "date": "2026-11-29",
+  "group": "translation_labels",
+  "note": "fetched by python -m lab.sources marc: fields 041, 240, 765, 546 for every HathiTrust record we hold",
+  "path": "data/corpus/lab/sources/translation_labels/hathitrust_marc.jsonl",
+  "sha256": "79336e90bc7b4ff4efd1df1e087766a970d8ea6cc406f23c1c5b969d4302e87b",
+  "state": "fetched",
+  "terms": "HathiTrust catalog records, open (CC0 metadata)",
+  "tests": "BOM-102",
+  "url": "https://catalog.hathitrust.org/api/volumes/full/json/"
+ },
  "hilton1990_verifying_wordprint.pdf": {
   "bytes": 6816570,
   "date": "2026-11-20",
@@ -71,6 +107,30 @@
   "tests": "BOM-121",
   "url": "https://scholarsarchive.byu.edu/byusq/vol30/iss3/15"
  },
+ "immoral_tendency_of_error.pdf": {
+  "bytes": 1954247,
+  "date": "2026-11-29",
+  "group": "nephi28",
+  "note": "saved by the owner from Google Books in his browser, 2026-11-27; 45 pages",
+  "path": "data/corpus/lab/sources/nephi28/immoral_tendency_of_error.pdf",
+  "sha256": "86853a090b5a17c7a9c54c7c79d014054f662642f77697790e49d232330a058d",
+  "state": "fetched",
+  "terms": "public domain (Stephen Chapin, Amherst N.H. 1809); Google Books scan",
+  "tests": "BOM-130,BOM-135",
+  "url": "https://www.google.com/books/edition/The_Immoral_Tendency_of_Error_in_Sentime/qWeLqf90-_8C"
+ },
+ "immoral_tendency_of_error.txt": {
+  "bytes": 63307,
+  "date": "2026-11-29",
+  "group": "nephi28",
+  "note": "derived: pdftotext -layout of immoral_tendency_of_error.pdf",
+  "path": "data/corpus/lab/sources/nephi28/immoral_tendency_of_error.txt",
+  "sha256": "2f8d57c6bda5021314f81d4c8a1408ff1cb1f9363076292f62277e4607c78cf2",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-130,BOM-135",
+  "url": "derived"
+ },
  "kestemont2015_hildegard.pdf": {
   "bytes": 1635544,
   "date": "2026-11-20",
@@ -82,6 +142,54 @@
   "terms": "copyright the authors or journal; private copy",
   "tests": "BOM-105",
   "url": "https://core.ac.uk/download/55887776.pdf"
+ },
+ "landa_gates_1937": {
+  "bytes": 1046303,
+  "date": "2026-11-29",
+  "group": "setting",
+  "note": "saved by the owner from his own browser, 2026-11-29: index.htm, ybac00-67.htm, errata.htm (70 pages); manifest data/manifests/lab_landa_gates_1937.jsonl",
+  "path": "data/corpus/lab/sources/setting/landa_gates",
+  "sha256": "b7676287b0a95df33def7176961fdb6b26929a92165036628a9787dc43f7b974",
+  "state": "fetched",
+  "terms": "public domain per sacred-texts.com (Gates 1937, copyright not renewed; renewal not checked by us); site terms: non-commercial copying with attribution",
+  "tests": "none yet",
+  "url": "https://sacred-texts.com/nam/maya/ybac/index.htm"
+ },
+ "landa_gates_1937.txt": {
+  "bytes": 498632,
+  "date": "2026-11-29",
+  "group": "setting",
+  "note": "derived: the 70 pages' text in contents order, tags stripped; 88,537 words",
+  "path": "data/corpus/lab/sources/setting/landa_gates_1937.txt",
+  "sha256": "07146393dd529c225b99735f166680f8bc112af48038e873cc7148879d9d8ca6",
+  "state": "fetched",
+  "terms": "as landa_gates_1937",
+  "tests": "none yet",
+  "url": "derived"
+ },
+ "larsen1980_wordprints.pdf": {
+  "bytes": 7585621,
+  "date": "2026-11-29",
+  "group": "papers",
+  "note": "saved by the owner in his browser, 2026-11-23 (ADDED-2026-11-23.md)",
+  "path": "data/private/lab/sources/papers/larsen1980_wordprints.pdf",
+  "sha256": "414a154fb14721c34a0e045bbc16eb53435e982fd4f282d3cdc300f12f1781df",
+  "state": "fetched",
+  "terms": "open access; kept private with the other papers",
+  "tests": "BOM-104",
+  "url": "https://scholarsarchive.byu.edu/byusq/vol20/iss3/2/"
+ },
+ "metcalfe1993_new_approaches.pdf": {
+  "bytes": 166144784,
+  "date": "2026-11-29",
+  "group": "papers",
+  "note": "supplied by the owner, 2026-11-23; whole book, 474 PDF pages; Git LFS (ADDED-2026-11-23.md)",
+  "path": "data/private/lab/sources/papers/metcalfe1993_new_approaches.pdf",
+  "sha256": "5f01ddaad7060ab32808850cc29741c2b75eaebc92c769da0ef0851544a677ac",
+  "state": "fetched",
+  "terms": "copyright Signature Books 1993; private",
+  "tests": "BOM-120",
+  "url": "not recorded (macOS kept https://archive.org/)"
  },
  "phipps1977_lectures_on_faith_thesis.pdf": {
   "bytes": 3221336,
@@ -155,6 +263,42 @@
   "tests": "BOM-118 BOM-119",
   "url": "https://scholarsarchive.byu.edu/byusq/vol57/iss3/5"
  },
+ "stubbs2011_uto_aztecan_vocabulary.pdf": {
+  "bytes": 4196920,
+  "date": "2026-11-29",
+  "group": "papers",
+  "note": "supplied by the owner, 2026-11-23; whole book, 431 PDF pages (ADDED-2026-11-23.md)",
+  "path": "data/private/lab/sources/papers/stubbs2011_uto_aztecan_vocabulary.pdf",
+  "sha256": "5753bf0c522bd9aa16ad234555a32b5c3a4752d0a04cb0a86aa8e774da292f8f",
+  "state": "fetched",
+  "terms": "copyright Brian D. Stubbs; revised online edition 2020, research use permitted; private",
+  "tests": "BOM-117",
+  "url": "not recorded (owner to fill in)"
+ },
+ "townsend2025_biblical_scholarship.pdf": {
+  "bytes": 689718,
+  "date": "2026-11-29",
+  "group": "papers",
+  "note": "supplied by the owner, 2026-11-24 (ADDED-2026-11-23.md)",
+  "path": "data/private/lab/sources/papers/townsend2025_biblical_scholarship.pdf",
+  "sha256": "1e24c1852d7ab41277d7b68f69174985060bcd67dd9c3a96a6c6a7281588b2d6",
+  "state": "fetched",
+  "terms": "copyright De Gruyter; no open licence stated; private",
+  "tests": "BOM-122",
+  "url": "https://doi.org/10.1515/jbr-2024-0001"
+ },
+ "trismegistos_people": {
+  "bytes": 217647805,
+  "date": "2026-11-29",
+  "group": "names",
+  "note": "fetched by python -m lab.sources tm, one person a request, ids 1-500,000; still running when registered (2026-11-29), so bytes and sha256 are a snapshot of that day",
+  "path": "data/corpus/lab/sources/names/trismegistos_people",
+  "sha256": "b415ce31d78688b3cd5c38cfa81fc79a0677308bc3d6c137d2e31af88437308c",
+  "state": "fetched",
+  "terms": "Trismegistos data services, open; robots.txt pace (one request every 3 s) kept",
+  "tests": "BOM-108",
+  "url": "https://www.trismegistos.org/dataservices/rdf/per/?format=json&id="
+ },
  "tvedtnes2000_names_hebrew_inscriptions.pdf": {
   "bytes": 2258403,
   "date": "2026-11-20",
@@ -166,6 +310,18 @@
   "terms": "copyright the authors or journal; private copy",
   "tests": "BOM-108",
   "url": "https://scholarsarchive.byu.edu/jbms/vol9/iss1/11"
+ },
+ "urantia_1955_unzipped": {
+  "bytes": 7002748,
+  "date": "2026-11-29",
+  "group": "received",
+  "note": "derived: urantia_book_1955_v1.22_txt.zip unzipped, files unchanged",
+  "path": "data/corpus/lab/sources/received/urantia_1955",
+  "sha256": "1506864219b8dc02923f7fd6896168adfcd26b645b3cfbab2ed21c5a9d96f811",
+  "state": "fetched",
+  "terms": "as urantia_book_1955_v1.22_txt.zip",
+  "tests": "BOM-125",
+  "url": "derived"
  },
  "welch1995_chiasmus_criteria.pdf": {
   "bytes": 2045804,

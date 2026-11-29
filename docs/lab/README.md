@@ -21,6 +21,7 @@ With Claude Code open in this repository you can also just ask. Four skills carr
 | "Set up a test of ..." | `lab-new-test` | writes a one-page test card, checks the method on known answers first, then runs it |
 | "Where does the paper's 59% come from?" | `lab-replicate` | traces a published number to its results file and reruns it |
 | "This should go in the study" | `lab-promote` | opens an issue for the owner; merges nothing |
+| "Get this book" / "I saved these files" / "Do we have X?" | `lab-add-source` | checks holdings, terms and placement; keeps the source whole; registers it (`lab.sources add`); regenerates `docs/holdings.md` |
 
 ## The three pieces
 

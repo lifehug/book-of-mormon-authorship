@@ -16,6 +16,9 @@ confirmed for this material on 2026-11-18.
 Usage::
 
     python -m lab.sources list              # every source: group, test, terms, state
+    python -m lab.sources add PATH --name N --group G --tests T --url U --terms X --note Y
+                                            # register a source saved by hand, by an agent, bought
+    python -m lab.sources check             # every held file or folder is registered
     python -m lab.sources fetch [NAME ...]   # fetch all, or the named sources or groups
     python -m lab.sources marc               # catalog records that mark translations (HathiTrust)
     python -m lab.sources tm [--last N]      # Trismegistos People, one person a request
@@ -1154,6 +1157,67 @@ def _load() -> dict:
     return record
 
 
+IGNORED = ("SOURCES.md", ".DS_Store")
+
+
+def _rel(path: str) -> str:
+    """A register path relative to the repository root."""
+    p = Path(path)
+    try:
+        return str(p.resolve().relative_to(Path.cwd().resolve()))
+    except ValueError:
+        return str(p)
+
+
+def unregistered(record: dict | None = None) -> list[str]:
+    """Every file or folder in the lab's source folders (``<root>/<group>/<item>``) that no
+    register entry covers: an entry covers an item when its path is the item, inside it, or
+    contains it. Notes named ``SOURCES.md`` or ``ADDED-*.md`` and unfinished ``.part`` files are
+    not sources."""
+    record = _load() if record is None else record
+    paths = [_rel(v["path"]) for v in record.values() if v.get("path")]
+    missing = []
+    for root in (OPEN, PRIVATE):
+        if not root.is_dir():
+            continue
+        for group in sorted(x for x in root.iterdir() if x.is_dir()):
+            for item in sorted(group.iterdir()):
+                n = item.name
+                if n in IGNORED or n.startswith(("ADDED-", ".")) or n.endswith(".part"):
+                    continue
+                r = _rel(str(item))
+                if not any(p == r or p.startswith(r + "/") or r.startswith(p + "/")
+                           for p in paths):  # fmt: skip
+                    missing.append(r)
+    return missing
+
+
+def add(path: str, name: str, group: str, tests: str, url: str, terms: str, note: str) -> dict:
+    """Register a source that no fetcher in this module got: saved by hand, fetched by an agent,
+    bought or sent. The file or folder must already be in place, whole and unedited; size and
+    checksum are computed here (a folder's checksum is over its files' names and checksums, in
+    order). Written to ``sources_by_hand.json``, which ``_load`` merges into the record."""
+    dest = Path(path)
+    if not dest.exists():
+        raise SystemExit(f"{path}: not found; put the source in place first")
+    added = json.loads(BY_HAND.read_text()) if BY_HAND.exists() else {}
+    if name in added or name in _load():
+        raise SystemExit(f"{name}: already registered")
+    if dest.is_file():
+        sha = _sha(dest)
+    else:
+        h = hashlib.sha256()
+        for f in sorted(x for x in dest.rglob("*") if x.is_file()):
+            h.update(f"{f.relative_to(dest)}\t{_sha(f)}\n".encode())
+        sha = h.hexdigest()
+    entry = {"bytes": _size(dest), "date": time.strftime("%Y-%m-%d"), "group": group,
+             "note": note, "path": _rel(path), "sha256": sha, "state": "fetched",
+             "terms": terms, "tests": tests, "url": url}  # fmt: skip
+    added[name] = entry
+    out(BY_HAND).write_text(json.dumps(added, indent=1, sort_keys=True) + "\n")
+    return {name: entry}
+
+
 def _save(record: dict) -> None:
     out(RECORD).write_text(json.dumps(record, indent=1, sort_keys=True) + "\n")
 
@@ -1327,6 +1391,11 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     sp = ap.add_subparsers(dest="cmd", required=True)
     sp.add_parser("list")
+    sp.add_parser("check")
+    ad = sp.add_parser("add")
+    ad.add_argument("path")
+    for f in ("name", "group", "tests", "url", "terms", "note"):
+        ad.add_argument(f"--{f}", required=True)
     sp.add_parser("fetch").add_argument("names", nargs="*")
     sp.add_parser("marc")
     sp.add_parser("tm").add_argument("--last", type=int, default=500_000)
@@ -1342,6 +1411,16 @@ def main(argv: list[str] | None = None) -> int:
         return 1 if fetch(a.names) else 0
     if a.cmd == "marc":
         return marc()
+    if a.cmd == "add":
+        res = add(a.path, a.name, a.group, a.tests, a.url, a.terms, a.note)
+        print(json.dumps(res, indent=1))
+        return 0
+    if a.cmd == "check":
+        miss = unregistered()
+        for m in miss:
+            print("not registered:", m)
+        print(f"{len(miss)} unregistered")
+        return 1 if miss else 0
     record = _load()
     for s in _sources():
         state = record.get(s["name"], {}).get("state", "not fetched")
