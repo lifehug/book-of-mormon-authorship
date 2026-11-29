@@ -8,14 +8,14 @@
    "unreadable": 0
   },
   "check_list": {
-   "jobs": 51,
-   "answered": 51,
+   "jobs": 83,
+   "answered": 83,
    "open": 0,
    "unreadable": 0
   },
   "check_code": {
-   "jobs": 42,
-   "answered": 42,
+   "jobs": 65,
+   "answered": 65,
    "open": 0,
    "unreadable": 0
   },
@@ -26,40 +26,42 @@
    "unreadable": 0
   }
  },
- "passed": false,
+ "passed": true,
  "a_planted": {
-  "plants": 29,
-  "found": 28,
-  "listed": 28,
-  "share": 0.966,
+  "plants": 40,
+  "found": 37,
+  "listed": 37,
+  "share": 0.925,
   "bar": 0.9,
-  "passed": false,
+  "passed": true,
   "by_kind": {
    "gunpowder": [
-    8,
-    8
+    10,
+    10
    ],
    "printed_book": [
-    8,
-    8
+    10,
+    10
    ],
    "clock": [
-    6,
-    7
+    9,
+    10
    ],
    "pistol": [
-    6,
-    6
+    8,
+    10
    ]
   },
   "missed": [
+   "plant2|pistol|herodotus_beloe_1791|785",
+   "plant2|pistol|herodotus_beloe_1791|991",
    "plant|clock|herodotus_beloe_1791|223"
   ],
   "left_out": {
    "excluded_text": 6,
-   "not_own_text": 5
-  },
-  "short": "29 plants count, 40 needed"
+   "not_own_text": 14,
+   "beyond_per_kind": 12
+  }
  },
  "b_textbook": {
   "caught": 7,
@@ -247,8 +249,8 @@
   "bar": 0.9,
   "passed": true
  },
- "config_sha256": "5c6151b52776071da43563777b0b128c755a3f03702ebc7c0dcbcec1702be9bb",
+ "config_sha256": "f051b905a48b13b9fe128695cf3c0abf599789094cc992bcb5613648d7cf8137",
  "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
  "registered": true,
- "git_commit": "b7c59fa9bb1137d55e29d42eb25be57e12cc4a33"
+ "git_commit": "204ad935df660f05f07c28a64b6ebfa04e0a2e1a"
 }
