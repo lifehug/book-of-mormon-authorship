@@ -26,6 +26,8 @@ Usage::
     python -m lab.ancient_anachronisms texts          # sizes and settings -> .../texts.json
     python -m lab.ancient_anachronisms jobs           # reader, check-list and main-list jobs
     python -m lab.ancient_anachronisms jobs2 --stage check   # coding + agreement jobs (check)
+    python -m lab.ancient_anachronisms add-plants     # check (a) second draw of plants
+    python -m lab.ancient_anachronisms add-plant-codes  # coding jobs for those plants
     python -m lab.ancient_anachronisms check          # the four checks -> .../check.json
     python -m lab.ancient_anachronisms jobs2 --stage main    # coding jobs from the main lists
     python -m lab.ancient_anachronisms score          # check, then rates -> .../result.json
@@ -370,6 +372,67 @@ def planted_jobs(cfg: dict, samples: dict[str, list[tuple[int, str]]]) -> list[d
     return res
 
 
+def extra_plant_jobs(
+    cfg: dict, samples: dict[str, list[tuple[int, str]]], used: set[tuple[str, int]]
+) -> list[dict]:
+    """Check (a), second draw (2026-11-28): ``extra_per_kind`` new plants per kind in genuine
+    passages outside ``exclude_texts`` and not already planted (seed salt ``planted-2``)."""
+    s = settings(cfg)
+    pl = s["planted"]
+    skip = set(pl.get("exclude_texts") or [])
+    pool = [(n, i, p) for n, t in s["texts"].items() if t["group"] == "genuine" and n not in skip
+            for i, p in samples.get(n, []) if (n, i) not in used]  # fmt: skip
+    kinds = list(pl["kinds"])
+    k = pl["extra_per_kind"]
+    pick = random.Random(f"{s['seed']}-planted-2").sample(pool, k * len(kinds))
+    return [{"id": f"plant2|{kinds[j // k]}|{n}|{i}", "text": n,
+             "passage": plant(p, pl["kinds"][kinds[j // k]]["sentence"])}
+            for j, (n, i, p) in enumerate(pick)]  # fmt: skip
+
+
+def add_plants(cfg: dict) -> dict:
+    """Append the second draw of plants to the check's list jobs (answers already given are
+    kept: the judge resumes by id)."""
+    texts = all_texts(cfg)
+    samples = {n: sample(n, t, cfg) for n, t in texts.items() if t is not None}
+    path = CARD / FILES["check_list"][0]
+    have = _load(path)
+    used = {(j["id"].split("|")[2], int(j["id"].split("|")[3])) for j in have
+            if j["id"].startswith(("plant|", "plant2|"))}  # fmt: skip
+    ids = {j["id"] for j in have}
+    new = [{**{k: v for k, v in j.items() if k != "passage"}, "prompt": list_prompt(j["passage"]),
+            "passage": j["passage"]} for j in extra_plant_jobs(cfg, samples, used)
+           if j["id"] not in ids]  # fmt: skip
+    _write("check_list", have + new)
+    return {"added": len(new), "list_jobs": len(have) + len(new)}
+
+
+def add_plant_codes(cfg: dict) -> dict:
+    """Append coding jobs for second-draw plants read as the text's own words, leaving the
+    first draw's coding jobs and the agreement sample as they are."""
+    r = read_stage("check_list", lambda reply, job: parse_list(reply))
+    path = CARD / FILES["check_code"][0]
+    have = _load(path)
+    ids = {j["id"] for j in have}
+    new, skipped = [], Counter()
+    for i, job in r["jobs"].items():
+        if not i.startswith("plant2|") or i in ids:
+            continue
+        got = r["answers"].get(i)
+        if got is None:
+            skipped["open"] += 1
+        elif not got["own_text"]:
+            skipped["not_own_text"] += 1
+        elif not got["items"]:
+            skipped["no_items"] += 1
+        else:
+            new.append({"id": i, "text": job.get("text"), "items": got["items"],
+                        "prompt": code_prompt(setting_of(cfg, job["text"]), job["passage"],
+                                              got["items"])})  # fmt: skip
+    _write("check_code", have + new)
+    return {"added": len(new), "skipped": dict(skipped)}
+
+
 def textbook_jobs(cfg: dict, texts: dict[str, str | None]) -> tuple[list[dict], list[str]]:
     """Check (b): a passage around each textbook case; (jobs, passages not found)."""
     s = settings(cfg)
@@ -511,22 +574,38 @@ def run_check(cfg: dict) -> dict:
             return [], []
         return cjobs[i]["items"], codes[i]
 
-    pk = s["planted"]["kinds"]
-    plants = {}
-    for i in stages["check_list"]["jobs"]:
-        if i.startswith("plant|"):
-            kind = i.split("|")[1]
-            items, cs = got(i)
-            plants[i] = {"kind": kind, "listed": any(_matches(x, pk[kind]["match"]) for x in
-                                                     lists[i]["items"]),
-                         "found": found(items, cs, pk[kind]["match"])}  # fmt: skip
+    pl = s["planted"]
+    pk = pl["kinds"]
+    skip = set(pl.get("exclude_texts") or [])
+    plants, left_out = {}, Counter()
+    ordered = [i for i in stages["check_list"]["jobs"] if i.startswith("plant|")]
+    ordered += [i for i in stages["check_list"]["jobs"] if i.startswith("plant2|")]
+    for i in ordered:
+        kind, text = i.split("|")[1:3]
+        if text in skip:
+            left_out["excluded_text"] += 1
+            continue
+        if pl.get("own_text_only") and not lists[i]["own_text"]:
+            left_out["not_own_text"] += 1
+            continue
+        if sum(p["kind"] == kind for p in plants.values()) >= pl["per_kind"]:
+            left_out["beyond_per_kind"] += 1
+            continue
+        items, cs = got(i)
+        plants[i] = {"kind": kind, "listed": any(_matches(x, pk[kind]["match"]) for x in
+                                                 lists[i]["items"]),
+                     "found": found(items, cs, pk[kind]["match"])}  # fmt: skip
     share = sum(p["found"] for p in plants.values()) / len(plants) if plants else 0.0
     planted = {"plants": len(plants), "found": sum(p["found"] for p in plants.values()),
                "listed": sum(p["listed"] for p in plants.values()), "share": round(share, 3),
                "bar": s["bar_planted"], "passed": bool(plants) and share >= s["bar_planted"],
                "by_kind": {k: [sum(p["found"] for p in plants.values() if p["kind"] == k),
                                sum(p["kind"] == k for p in plants.values())] for k in pk},
-               "missed": sorted(i for i, p in plants.items() if not p["found"])}  # fmt: skip
+               "missed": sorted(i for i, p in plants.items() if not p["found"]),
+               "left_out": dict(left_out)}  # fmt: skip
+    if len(plants) < pl["per_kind"] * len(pk):
+        planted["passed"] = False
+        planted["short"] = f"{len(plants)} plants count, {pl['per_kind'] * len(pk)} needed"
     cases = {}
     for case, c in s["textbook"].items():
         per = {}
@@ -738,7 +817,8 @@ def _stamp(res: dict) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["texts", "jobs", "jobs2", "check", "score"])
+    ap.add_argument("cmd", choices=["texts", "jobs", "jobs2", "add-plants", "add-plant-codes",
+                                    "check", "score"])  # fmt: skip
     ap.add_argument("--stage", choices=["check", "main"], default="main")
     a = ap.parse_args(argv)
     cfg = config.load()
@@ -754,6 +834,10 @@ def main(argv: list[str] | None = None) -> int:
     if a.cmd == "jobs2":
         res = code_jobs(cfg, a.stage)
         print(json.dumps(res, indent=1))
+        return 0
+    if a.cmd in ("add-plants", "add-plant-codes"):
+        fn = add_plants if a.cmd == "add-plants" else add_plant_codes
+        print(json.dumps(fn(cfg), indent=1))
         return 0
     if a.cmd == "check":
         res = run_check(cfg)

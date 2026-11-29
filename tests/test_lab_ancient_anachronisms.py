@@ -219,3 +219,30 @@ def test_score_rates_and_gate(card, monkeypatch):
     }
     assert d1["per_10k"]["all"] == 2000.0
     assert res["comparison"]["all"]["decoys_vs_genuine"].startswith("the decoys stand apart")
+
+
+def test_plants_in_notes_or_excluded_texts_are_left_out_and_refilled(card):
+    cfg = _cfg()
+    pl = cfg["lab"]["ancient_anachronisms"]["planted"]
+    pl |= {"own_text_only": True, "exclude_texts": ["t2"], "extra_per_kind": 1}
+    _check_files(card)
+    lists = [json.loads(x) for x in (card / "jobs_check_list.jsonl").read_text().splitlines()]
+    ans = [json.loads(x) for x in (card / "answers_check_list.jsonl").read_text().splitlines()]
+    # the first plant sits in an editor's note: it no longer counts, so the second draw refills
+    ans[0]["reply"] = '{"own_text": "no", "items": ["clock"]}'
+    lists += [
+        {"id": "plant|clock|t2|1", "text": "t2", "passage": "p", "prompt": "q"},
+        {"id": "plant2|clock|t1|2", "text": "t1", "passage": "p", "prompt": "q"},
+    ]
+    ans += [
+        {"id": "plant|clock|t2|1", "reply": '{"own_text": "yes", "items": ["clock"]}'},
+        {"id": "plant2|clock|t1|2", "reply": '{"own_text": "yes", "items": ["clock"]}'},
+    ]
+    _write(card, "jobs_check_list.jsonl", lists)
+    _write(card, "answers_check_list.jsonl", ans)
+    res = aa.run_check(cfg)["a_planted"]
+    assert res["left_out"] == {"not_own_text": 1, "excluded_text": 1}
+    assert res["plants"] == 1 and res["found"] == 0 and not res["passed"]
+    assert aa.add_plant_codes(cfg) == {"added": 1, "skipped": {}}
+    code = [json.loads(x) for x in (card / "jobs_check_code.jsonl").read_text().splitlines()]
+    assert code[-1]["id"] == "plant2|clock|t1|2" and len(code) == 3

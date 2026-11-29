@@ -2176,6 +2176,9 @@ lab:                              # the research lab (exploratory tooling; reads
     max_items_public: 4            # public results keep an item's name to this many words, lower case
     planted:                       # check (a): one sentence planted near the middle of a seeded genuine passage; 10 passages per kind
       per_kind: 10
+      own_text_only: true          # 2026-11-28, after check (a) missed 29/40: 9 of 11 misses were plants in footnotes/editor's notes, which the lister rightly skips (the real run skips them too); count only plants in passages read as the text's own words
+      exclude_texts: [mesoamerican_native]   # 2026-11-28: its setting reaches the conquest years (to about 1560), where all four planted things existed
+      extra_per_kind: 8            # 2026-11-28: new plants (seed salt "planted-2", ids plant2|...) in the other genuine texts, to refill 10 per kind
       kinds:
         gunpowder: {sentence: "Then they brought barrels of gunpowder and laid them by the wall.", match: [gunpowder, powder]}
         printed_book: {sentence: "And he opened a printed book and read aloud from its pages.", match: [print, book]}

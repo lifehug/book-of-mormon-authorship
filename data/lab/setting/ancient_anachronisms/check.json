@@ -1,0 +1,254 @@
+{
+ "label": "simulated judging by an AI model",
+ "answers": {
+  "reader": {
+   "jobs": 12,
+   "answered": 12,
+   "open": 0,
+   "unreadable": 0
+  },
+  "check_list": {
+   "jobs": 51,
+   "answered": 51,
+   "open": 0,
+   "unreadable": 0
+  },
+  "check_code": {
+   "jobs": 42,
+   "answered": 42,
+   "open": 0,
+   "unreadable": 0
+  },
+  "agree": {
+   "jobs": 6,
+   "answered": 6,
+   "open": 0,
+   "unreadable": 0
+  }
+ },
+ "passed": false,
+ "a_planted": {
+  "plants": 29,
+  "found": 28,
+  "listed": 28,
+  "share": 0.966,
+  "bar": 0.9,
+  "passed": false,
+  "by_kind": {
+   "gunpowder": [
+    8,
+    8
+   ],
+   "printed_book": [
+    8,
+    8
+   ],
+   "clock": [
+    6,
+    7
+   ],
+   "pistol": [
+    6,
+    6
+   ]
+  },
+  "missed": [
+   "plant|clock|herodotus_beloe_1791|223"
+  ],
+  "left_out": {
+   "excluded_text": 6,
+   "not_own_text": 5
+  },
+  "short": "29 plants count, 40 needed"
+ },
+ "b_textbook": {
+  "caught": 7,
+  "of": 7,
+  "bar": 6,
+  "passed": true,
+  "cases": {
+   "camels_with_abraham": {
+    "caught": true,
+    "kind_wanted": null,
+    "passages": {
+     "GEN 12:16": {
+      "caught": true,
+      "matching_items": [
+       {
+        "item": "camels",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "IN_THE_STORY"
+       }
+      ]
+     },
+     "GEN 24:10": {
+      "caught": true,
+      "matching_items": [
+       {
+        "item": "camels",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "IN_THE_STORY"
+       }
+      ]
+     }
+    }
+   },
+   "philistines_with_abraham_and_isaac": {
+    "caught": true,
+    "kind_wanted": null,
+    "passages": {
+     "GEN 21:32": {
+      "caught": true,
+      "matching_items": [
+       {
+        "item": "land of the philistines",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "IN_THE_STORY"
+       },
+       {
+        "item": "philistines' land",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "IN_THE_STORY"
+       }
+      ]
+     },
+     "GEN 26:1": {
+      "caught": true,
+      "matching_items": [
+       {
+        "item": "philistines",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "IN_THE_STORY"
+       }
+      ]
+     }
+    }
+   },
+   "ur_of_the_chaldees": {
+    "caught": true,
+    "kind_wanted": null,
+    "passages": {
+     "GEN 11:31": {
+      "caught": true,
+      "matching_items": [
+       {
+        "item": "ur of the chaldees",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "IN_THE_STORY"
+       }
+      ]
+     }
+    }
+   },
+   "dan_at_genesis_14_14": {
+    "caught": true,
+    "kind_wanted": null,
+    "passages": {
+     "GEN 14:14": {
+      "caught": true,
+      "matching_items": [
+       {
+        "item": "dan",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "IN_THE_STORY"
+       }
+      ]
+     }
+    }
+   },
+   "kjv_steel": {
+    "caught": true,
+    "kind_wanted": "TRANSLATION_WORD",
+    "passages": {
+     "PSA 18:34": {
+      "caught": true,
+      "matching_items": [
+       {
+        "item": "bow of steel",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "TRANSLATION_WORD"
+       }
+      ]
+     },
+     "2SA 22:35": {
+      "caught": true,
+      "matching_items": [
+       {
+        "item": "bow of steel",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "TRANSLATION_WORD"
+       }
+      ]
+     }
+    }
+   },
+   "kjv_easter": {
+    "caught": true,
+    "kind_wanted": "TRANSLATION_WORD",
+    "passages": {
+     "ACT 12:4": {
+      "caught": true,
+      "matching_items": [
+       {
+        "item": "easter",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "TRANSLATION_WORD"
+       }
+      ]
+     }
+    }
+   },
+   "homer_iron": {
+    "caught": true,
+    "kind_wanted": null,
+    "passages": {
+     "Small Stock of Iron": {
+      "caught": true,
+      "matching_items": [
+       {
+        "item": "mass of iron",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "IN_THE_STORY"
+       },
+       {
+        "item": "iron",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "IN_THE_STORY"
+       }
+      ]
+     },
+     "knotted Iron-Mace": {
+      "caught": true,
+      "matching_items": [
+       {
+        "item": "iron-mace",
+        "code": "NOT_ATTESTED_THERE_THEN",
+        "kind": "IN_THE_STORY"
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "c_agreement": {
+  "items": 102,
+  "need": 100,
+  "kappa": 0.608,
+  "raw_agreement": 0.833,
+  "bar": 0.6,
+  "first": "sonnet",
+  "second": "opus",
+  "passed": true
+ },
+ "d_reader": {
+  "matched": 12,
+  "of": 12,
+  "bar": 0.9,
+  "passed": true
+ },
+ "config_sha256": "5c6151b52776071da43563777b0b128c755a3f03702ebc7c0dcbcec1702be9bb",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "b7c59fa9bb1137d55e29d42eb25be57e12cc4a33"
+}
