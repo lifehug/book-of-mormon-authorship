@@ -89,7 +89,7 @@ compares against.
 | Test | The claim | Who | Before | Here | Status |
 | --- | --- | --- | --- | --- | --- |
 | BOM-126 | Phrases come from histories of the Revolution; Abinadi follows Bunyan | Donofrio; Davis 2012 | the claimed source alone | the claimed source ranked among every volume in the library | **Done** |
-| BOM-122 | Changes to Isaiah follow Adam Clarke's commentary | Townsend 2025; Jackson's reply | Clarke alone | every commentary and annotated Bible held, by wording and by reading the notes | **Clarke does not stand out; one real example (Isaiah 9:3); Clarke's scan read at under half the changes, to fix** |
+| BOM-122 | Changes to Isaiah follow Adam Clarke's commentary | Townsend 2025; Jackson's reply | Clarke alone | every commentary and annotated Bible held, by wording and by reading the notes | **Clarke does not stand out; one real example (Isaiah 9:3); with his garbled verses found, 9 of 428 (2.1%) against 1.96% for the rest, 6th** |
 | BOM-124 | New Testament wording appears centuries before Christ | many | single cases | the rate by section, against sermons and period translators | **Done** |
 | BOM-123 | "Secret combinations" meant Freemasons in 1830 | Vogel 1989; replies | examples from each side | every use in print 1780 to 1835, by year | **Done: Masonic in about 4 of 10 uses by 1827-1830, not almost all** |
 | BOM-128 | Its Bible blends ("eat, drink, and be merry, for tomorrow we die") are 1820s idiom | a reader of the first paper, 2026 | examples | every joined King James phrase, dated by when print first holds it | **Dating failed four designs; counted: his pair is in print from 1695, 35 works, most 1790-1829; the chapter's other joins are in no other book** |
@@ -2284,16 +2284,39 @@ asked, 4; outside what a word-by-word test can line up, 4 (11:4, 2:10, 49:1, 29:
 Townsend himself to other books, 1 (2:16). Under the rule as I first wrote it, the counts are 1, 5,
 2, 3 and 1.
 
-**What's left.** Fix the hole first, and that's now under way. The first result stays as it was,
-beside the fuller one. Where Clarke's scan garbles the King
-James line, his verse is now found by matching overlapping three-word runs, so one broken word
-doesn't hide it. That finds 191 of the 286 changes he was never asked about; 95 still can't be
-found. Those 191 go to the same model with the same question, along with 20 made-up readings as a
-check, and all four of Townsend's lost examples (11:6, 14:3, 14:32, 48:11) are among them.
-Separately, the five passages a word-by-word test can't line up (the cross-references at 11:4, the
-long additions at 2:10 and 2:16, the words before 49:1, the rewrite of Isaiah 29) are arguments
-about ideas, not readings, and this test can't settle them. And a person should check the model's
-yeses.
+**Filling the hole.** Where Clarke's scan garbles the King James line, I now find his verse by
+matching overlapping three-word runs, so one broken word doesn't hide it. That found 191 of the 286
+changes he was never asked about; 95 still can't be found in his scan. Those 191 went to the same
+model with the same question (simulated judging), with 20 made-up readings mixed in as a check.
+The check passed: the model said no to all 20 (bar 90 percent).
+
+**The result, with the hole filled.** Clarke now answers at 428 of the book's changes instead of
+237. He supports 9 of them, 2.1 percent. The other commentaries together support 1.96 percent.
+That puts Clarke 6th among the works, not first, and the chance of a gap that size with nothing
+behind it is about one in two (p = 0.47). So the answer is the same as before: Clarke does not
+stand out.
+
+The seven new yeses are small: "honorable" for "honourable", "inhabitants" for "inhabitant",
+"iniquities" for "iniquity", "astonished" for "astonied", and three dropped or added little words.
+None is one of Townsend's examples. All four of his lost examples (11:6, 14:3, 14:32, 48:11) were
+found this time, and at every one the model read Clarke's note and said no: the note does not
+argue for the book's reading.
+
+| Townsend's example | Clarke's note, read this time |
+| --- | --- |
+| 11:5-6 "and then shall" | no |
+| 14:3 "that day" | no |
+| 14:32 "nations" | no |
+| 48:11 "I will not suffer" | no |
+
+**What it means, and what it doesn't, with the hole filled.** On Townsend's case: one real example
+(9:3), not a pattern. Clarke's notes carry the King James wording near several of the book's
+readings, but at the places Townsend names they don't argue for the change. Nine changes of 428 is
+the same rate as any commentary of the time. The five passages a word-by-word test can't line up
+(11:4, 2:10, 2:16, 49:1, Isaiah 29) are arguments about ideas, and this test doesn't settle them.
+
+**What's left.** The 95 changes still not found in Clarke's scan, if a cleaner scan turns up. A
+person's check of the model's yeses.
 
 ### Can the scripture voice be subtracted out? (BOM-100)
 
