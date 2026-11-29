@@ -607,11 +607,16 @@ def score(cfg: dict) -> dict:
         res["located"] = {k: {x: v[x] for x in ("work_id", "luke12_coverage", "meets_bar",
                                                  "real_questions")}
                           for k, v in res["located"].items()}  # fmt: skip
-    if not chk["passed"]:
-        res["stopped"] = "the judge's known-answer check is not passed or not complete"
-        return res
     real_ids = [j["id"] for j in _load(FILES["real"])]
     a_real = {r["id"]: parse(r["reply"]) for r in _load(FILES["real_answers"])}
+    if not chk["passed"]:
+        res["stopped"] = "the judge's known-answer check is not passed or not complete"
+        # reported, not scored: the counts stand beside the failed check, with no verdict
+        res["real_reported"] = rates(a_real, real_ids)
+        dec_ids = [j["id"] for j in _load(FILES["decoy"])]
+        a_dec = {r["id"]: parse(r["reply"]) for r in _load(FILES["decoy_answers"])}
+        res["decoy_reported"] = rates(a_dec, dec_ids) if dec_ids else None
+        return res
     res["real"] = rates(a_real, real_ids)
     res["real_open"] = sum(i not in a_real for i in real_ids)
     res["verdict"] = verdict(res["real"], d["named"], d)

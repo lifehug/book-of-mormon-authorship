@@ -1,0 +1,255 @@
+{
+ "judging": "simulated judging by an AI model (lab.judge, model sonnet); made-up uses written by opus (simulated)",
+ "known_answer": {
+  "items": 12,
+  "answered": 12,
+  "right": 5,
+  "rate": 0.4167,
+  "bar": 0.85,
+  "yes_right": 12,
+  "no_right": 5,
+  "attempted": false,
+  "passed": false
+ },
+ "located": {
+  "henry": {
+   "work_id": "internet_archive:expositionofoldn05inhenr",
+   "luke12_coverage": 1.0,
+   "meets_bar": true,
+   "real_questions": 12
+  },
+  "clarke": {
+   "work_id": "internet_archive:clarkescommentar00clar",
+   "luke12_coverage": 0.9831,
+   "meets_bar": true,
+   "real_questions": 12
+  },
+  "doddridge": {
+   "work_id": "internet_archive:familyexpositor00doddgoog",
+   "luke12_coverage": 0.6102,
+   "meets_bar": false,
+   "real_questions": 2
+  },
+  "scott": {
+   "work_id": "internet_archive:holybiblecontain04scot",
+   "luke12_coverage": 0.7966,
+   "meets_bar": false,
+   "real_questions": 5
+  },
+  "wesley": {
+   "work_id": "tcp:N18482",
+   "luke12_coverage": 0.7966,
+   "meets_bar": false,
+   "real_questions": 6
+  },
+  "poole": {
+   "work_id": "tcp:A55368",
+   "luke12_coverage": 0.9661,
+   "meets_bar": true,
+   "real_questions": 12
+  },
+  "burkitt": {
+   "work_id": "internet_archive:bim_eighteenth-century_expository-notes-with-p_1789",
+   "luke12_coverage": 1.0,
+   "meets_bar": true,
+   "real_questions": 12
+  },
+  "guyse": {
+   "work_id": "internet_archive:practicalexposit02guys",
+   "luke12_coverage": 0.7627,
+   "meets_bar": false,
+   "real_questions": 6
+  },
+  "baxter": {
+   "work_id": "tcp:A26981",
+   "luke12_coverage": 0.9661,
+   "meets_bar": true,
+   "real_questions": 12
+  },
+  "hammond": {
+   "work_id": "tcp:A45436",
+   "luke12_coverage": 0.8983,
+   "meets_bar": false,
+   "real_questions": 12
+  },
+  "pitman": {
+   "work_id": "internet_archive:criticalcommenta05pitmuoft",
+   "luke12_coverage": 0.9831,
+   "meets_bar": true,
+   "real_questions": 12
+  },
+  "macknight": {
+   "work_id": "institutional_books:AH4429",
+   "luke12_coverage": 0.9492,
+   "meets_bar": true,
+   "real_questions": 11
+  },
+  "brown": {
+   "work_id": "internet_archive:gtu_32400000046924",
+   "luke12_coverage": 0.9661,
+   "meets_bar": true,
+   "real_questions": 12
+  }
+ },
+ "stopped": "the judge's known-answer check is not passed or not complete",
+ "real_reported": {
+  "henry": {
+   "asked": 12,
+   "no": 11,
+   "unclear": 1,
+   "verses": 8,
+   "rate": 0.0
+  },
+  "clarke": {
+   "asked": 12,
+   "no": 12,
+   "verses": 8,
+   "rate": 0.0
+  },
+  "poole": {
+   "asked": 12,
+   "no": 11,
+   "yes": 1,
+   "verses": 8,
+   "rate": 0.0833
+  },
+  "burkitt": {
+   "asked": 12,
+   "no": 12,
+   "verses": 8,
+   "rate": 0.0
+  },
+  "baxter": {
+   "asked": 12,
+   "no": 12,
+   "verses": 8,
+   "rate": 0.0
+  },
+  "hammond": {
+   "asked": 12,
+   "no": 12,
+   "verses": 8,
+   "rate": 0.0
+  },
+  "pitman": {
+   "asked": 12,
+   "no": 12,
+   "verses": 8,
+   "rate": 0.0
+  },
+  "macknight": {
+   "asked": 11,
+   "no": 11,
+   "verses": 7,
+   "rate": 0.0
+  },
+  "brown": {
+   "asked": 12,
+   "no": 10,
+   "unclear": 2,
+   "verses": 8,
+   "rate": 0.0
+  },
+  "scott": {
+   "asked": 5,
+   "yes": 1,
+   "no": 3,
+   "unclear": 1,
+   "verses": 5,
+   "rate": 0.2
+  },
+  "wesley": {
+   "asked": 6,
+   "no": 6,
+   "verses": 6,
+   "rate": 0.0
+  },
+  "guyse": {
+   "asked": 6,
+   "no": 6,
+   "verses": 6,
+   "rate": 0.0
+  },
+  "doddridge": {
+   "asked": 2,
+   "no": 2,
+   "verses": 2,
+   "rate": 0.0
+  }
+ },
+ "decoy_reported": {
+  "henry": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  },
+  "clarke": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  },
+  "doddridge": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  },
+  "scott": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  },
+  "wesley": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  },
+  "poole": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  },
+  "burkitt": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  },
+  "guyse": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  },
+  "baxter": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  },
+  "hammond": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  },
+  "pitman": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  },
+  "macknight": {
+   "asked": 1,
+   "no": 1,
+   "verses": 1,
+   "rate": 0.0
+  }
+ },
+ "config_sha256": "1c64c2492e671efec0b3e9bdaa69f93103175c5ed95cb9f30213676d4adc9d45"
+}

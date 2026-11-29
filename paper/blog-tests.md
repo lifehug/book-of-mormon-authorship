@@ -95,7 +95,7 @@ compares against.
 | BOM-128 | Its Bible blends ("eat, drink, and be merry, for tomorrow we die") are 1820s idiom | a reader of the first paper, 2026 | examples | every joined King James phrase, dated by when print first holds it | **Dating failed four designs; counted: his pair is in print from 1695, 35 works, most 1790-1829; the chapter's other joins are in no other book** |
 | BOM-129 | "A few stripes" and other New Testament phrases are used in the sense of the 1820s Universalism debate | the same reader | examples | each new sense against 1640-1779 and 1780-1829 print (simulated reading) | TBD |
 | BOM-130 | 2 Nephi 28 draws on *Scripture Inquiry* (1828), a Hillsborough sermon (1809) and others | the same reader | the named books | the named books ranked among the whole library, with sermons on the same topics | **Done: none of the four stands out from ordinary Universalism writing** |
-| BOM-131 | 2 Nephi 28 reads Luke 12 the way Henry and Clarke did | the same reader | two commentaries | every New Testament commentary held (simulated reading) | TBD |
+| BOM-131 | 2 Nephi 28 reads Luke 12 the way Henry and Clarke did | the same reader | two commentaries | 13 commentaries held (simulated reading) | **Check failed (the commentaries mostly agree; the judge can't tell them apart); reported: 2 yes of 126, Henry 0 of 12, Clarke 0 of 12; at "few stripes" all ten readable say punishment fits knowledge, the book says few stripes then saved** |
 | BOM-135 | 2 Nephi 28 follows the order of argument of Chapin's 1809 farewell sermon: three reasons, then seven "improvements" | a reader on Reddit (r/mormon), 2026 | the two read side by side | ordered outlines of both (simulated reading), lined up in order, against 60 sermons of the time and *Scripture Inquiry* | no: Chapin lines up with 1 of the chapter's 12 points, 41st of 61, the group's middle |
 | BOM-103 | The book answers the religious debates of 1820s New York | Campbell 1831 | a list | the print dates of the nearest passages, topic by topic | **Check failed twice; not scored** |
 
@@ -3549,3 +3549,89 @@ is word for word: "tomorrow" or "we shall die" are not counted, so the real numb
 
 **What's left.** The counts with spelling variants. Casse's memoir (London, 1828), which Dave downloaded, has the
 joined saying with "tomorrow", the spelling this count misses.
+
+### Luke 12, as Henry and Clarke read it (BOM-131)
+
+**The claim.** The same reader said 2 Nephi 28 doesn't only borrow Luke 12's words. It reads them
+the way the Bible commentaries of the day did, and he named two, Matthew Henry and Adam Clarke.
+"Eat, drink, and be merry" is the rich fool of Luke 12:19. "Beaten with few stripes" is the
+servant of Luke 12:47-48. If the book follows one commentary's reading where the others differ,
+that commentary is a candidate source for the ideas, not just the wording.
+
+**Their way first.** The reader set the book beside Henry and Clarke. Two commentaries can't show
+that those two stand out, so this test puts them in a group: every commentary on the New Testament
+the library holds with readable notes on Luke 12. That is thirteen: Henry, Clarke, Poole, Burkitt,
+Baxter, Hammond, Pitman, Macknight, Brown, Scott, Wesley, Guyse and Doddridge.
+
+**What I tried.** First, find where the book reuses Luke 12: a run of words, or a rare pair, that
+the book shares with a Luke 12 verse and no other chapter of the Bible has. That found 12 passages
+at 8 verses. Some are real borrowings (12:19 "eat, drink, and be merry", 12:48 "few stripes").
+Several are chance ("people insomuch that they", which is just how the book talks). Chance matches
+go to every commentary alike, so they can't favour one.
+
+Then, for each passage and each commentary, an AI model reads the commentary's note on the verse
+and the book's passage and answers one question (simulated judging): does the book use the verse
+in the sense this note gives it? Henry or Clarke is the answer only if its rate of yes is the
+highest, at least 20 points above the middle commentary, over at least 10 verses. As a decoy, *The
+Late War* (1816) has one Luke 12 phrase, "many stripes", and goes through the same questions.
+
+**The check.** A second model reads two commentaries' notes on the same verse. If the notes read
+the verse differently, it writes a made-up passage that follows one and not the other. The judge
+then has to say yes for the note followed and no for the other, on at least 85% of 40 such pairs.
+
+**When it failed, and why.** The check failed. That failure is itself the first finding.
+
+The writer was given 80 pairs of notes on the same verse. It judged 68 of them to say the same
+thing and found only 12 that differ. On Luke 12, the commentaries of 1650-1830 mostly agree with
+each other. So the check got 12 items, not 40. On those 12, the judge said yes for the note
+followed all 12 times. But it also said yes for the *other* note 7 times out of 12. Even where the
+writer saw a difference, the judge mostly didn't. Two notes that both call the rich man's "eat,
+drink, and be merry" the folly of worldly security read alike to it.
+
+So this judge can't tell one commentary from another on Luke 12, and the rule ("Henry stands above
+the rest") can't be scored. The failure only runs one way, though. The judge says yes too easily.
+It doesn't say no too easily: all 12 "followed" items got their yes.
+
+**What came back anyway.** The real questions were asked before the check was scored, so here they
+are. They are reported, not scored, with no verdict attached.
+
+| Commentary | The book follows its reading (yes / asked) | Verses |
+| --- | --- | --- |
+| Henry | 0 / 12 | 8 |
+| Clarke | 0 / 12 | 8 |
+| Poole | 1 / 12 | 8 |
+| Scott | 1 / 5 | 5 |
+| Burkitt, Baxter, Hammond, Pitman, Brown | 0 / 12 each | 8 |
+| Macknight | 0 / 11 | 7 |
+| Wesley, Guyse | 0 / 6 each | 6 |
+| Doddridge | 0 / 2 | 2 |
+| *The Late War* (decoy), every commentary | 0 / 1 each | 1 |
+
+Two yeses in 126 questions, from a judge that leans toward yes. Both are at 12:19, where Poole and
+Scott read "eat, drink, and be merry" as sinful mirth in false security, and the judge found that
+close enough to the book. With almost the same note from Henry and Clarke, it said no. That's the
+check's weakness showing up in the real run.
+
+The verse the reader cared most about is clear-cut. At Luke 12:47-48, "few stripes", ten of the
+twelve commentaries asked could be read (Henry's and Scott's notes ran past the window the judge
+was shown). All ten read the verse the same way: punishment is in proportion to what the servant
+knew. Clarke, as the judge summed him up: "punishment is proportioned to the light and knowledge".
+The book uses the words for something else: a false doctrine that God will beat the guilty "with a
+few stripes" and save them at last. Not one commentary reads it that way.
+
+**What it means, and what it doesn't.** No sign that the book reads Luke 12 the way Henry or Clarke
+did. Nor any other commentary: where it borrows Luke 12, it does so in a sense none of the thirteen
+gives. On "few stripes" the commentaries agree with each other and the book departs from all of
+them. A judge that can't separate close commentaries can't show that Henry is closer than Poole. It
+can show that the book is not close to any of them, and that's what it shows.
+
+It does not say where the book's sense came from. "God will beat us with a few stripes, and at last
+we shall be saved" sounds like the Universalism debate the reader pointed to, a doctrine of limited
+punishment that preachers quoted in order to attack it. That is the next test's question (BOM-129):
+was the phrase used in that sense in the print of 1780-1830, and before?
+
+**What's left.** The card wanted at least 10 verses. Luke 12 gives 8, and BOM-129's new-sense
+verses were to be added. With a judge that can't separate commentaries, adding verses won't make
+the rule scorable, so I'm not rerunning it. If the run were redone, the check would have to use
+pairs of notes that clearly disagree, which on Luke 12 are few. Henry's note at 12:48 should also
+be shown whole.
