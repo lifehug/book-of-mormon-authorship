@@ -1,0 +1,48 @@
+{
+ "label": "simulated judging by an AI model",
+ "answers": {
+  "check_list": {
+   "jobs": 20,
+   "answered": 20,
+   "open": 0,
+   "unreadable": 0
+  },
+  "check_code": {
+   "jobs": 20,
+   "answered": 20,
+   "open": 0,
+   "unreadable": 0
+  }
+ },
+ "plants": 20,
+ "not_own_text": 0,
+ "found": 19,
+ "share": 0.95,
+ "bar": 0.9,
+ "passed": true,
+ "by_kind": {
+  "gunpowder": [
+   5,
+   5
+  ],
+  "printed_book": [
+   5,
+   5
+  ],
+  "clock": [
+   5,
+   5
+  ],
+  "pistol": [
+   4,
+   5
+  ]
+ },
+ "missed": [
+  "plant|pistol|hesiod_elton_1815|63"
+ ],
+ "config_sha256": "5376561079904360101f59a72b2c89f25953fb1879d22ed8345949c51ab9ec1f",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "b8b23a6c38d5d28bd108ef926f8a714e3fd9566d"
+}
