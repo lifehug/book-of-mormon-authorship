@@ -1,0 +1,190 @@
+{
+ "texts": {
+  "seven_tablets_king_1902": {
+   "group": "genuine",
+   "kind": "sacred_html",
+   "setting": "Babylonia (southern Mesopotamia) of the late second millennium BC, where the poem was told; its story is set at the creation of the world, among the gods",
+   "source": "ane/king_seven_tablets_creation_1902",
+   "words": 8503,
+   "windows": 28,
+   "sampled": 28
+  },
+  "hammurabi_king_1915": {
+   "group": "genuine",
+   "kind": "sacred_html",
+   "setting": "Babylon under King Hammurabi, about 1792-1750 BC",
+   "source": "ane/king_code_of_hammurabi_1915",
+   "words": 11964,
+   "windows": 39,
+   "sampled": 39
+  },
+  "gilgamish_thompson_1928": {
+   "group": "genuine",
+   "kind": "sacred_html",
+   "setting": "southern Mesopotamia (Uruk and the lands around it) in the early third millennium BC, the age of King Gilgamesh, as the epic tells it (its versions were written about 1800-1100 BC)",
+   "source": "ane/thompson_epic_of_gilgamish_1928",
+   "words": 19232,
+   "windows": 64,
+   "sampled": 64
+  },
+  "book_of_the_dead_budge_1895": {
+   "group": "genuine",
+   "kind": "sacred_html",
+   "setting": "Egypt of the New Kingdom (the Papyrus of Ani, about 1250 BC), and the Egyptian underworld it describes",
+   "source": "egypt/budge_egyptian_book_of_the_dead_1895",
+   "words": 42001,
+   "windows": 140,
+   "sampled": 140
+  },
+  "legends_of_the_gods_budge_1912": {
+   "group": "genuine",
+   "kind": "sacred_html",
+   "setting": "Egypt of the Pharaohs (texts written from the New Kingdom to the Ptolemaic period, about 1500-30 BC); their stories are set among the gods and the early kings",
+   "source": "egypt/budge_legends_of_the_gods_1912",
+   "words": 24780,
+   "windows": 82,
+   "sampled": 82
+  },
+  "didache_hoole_1894": {
+   "group": "genuine",
+   "kind": "sacred_html",
+   "setting": "the early Christian communities of Syria or Palestine, about AD 50-120",
+   "source": "early_christian/hoole_didache_1894",
+   "words": 3016,
+   "windows": 10,
+   "sampled": 10
+  },
+  "biblical_antiquities_james_1917": {
+   "group": "genuine",
+   "kind": "sacred_html",
+   "setting": "the ancient Near East from Adam to the death of Saul, as the book tells the history (written in Judea about AD 70-150)",
+   "source": "apocrypha/james_biblical_antiquities_philo_1917",
+   "words": 31937,
+   "windows": 106,
+   "sampled": 106
+  },
+  "hesiod_elton_1815": {
+   "group": "genuine",
+   "kind": "library",
+   "setting": "archaic Greece (Boeotia), about 700 BC, Hesiod's own time; the Theogony tells of the gods' generations",
+   "source": [
+    "internet_archive:remainsofhesioda00hesiuoft"
+   ],
+   "words": 57195,
+   "windows": 190,
+   "sampled": 140
+  },
+  "sacontala_jones_1792": {
+   "group": "genuine",
+   "kind": "library",
+   "setting": "ancient India (the Ganges plain and the Himalayan hermitages) in the legendary age of King Dushyanta, as the play tells it (Kalidasa wrote about AD 400)",
+   "source": [
+    "internet_archive:sacontalaorfatal00kali_0"
+   ],
+   "words": 31981,
+   "windows": 106,
+   "sampled": 106
+  },
+  "bhagvat_geeta_wilkins_1785": {
+   "group": "genuine",
+   "kind": "ocr",
+   "setting": "the battlefield of Kurukshetra in ancient northern India, on the eve of the Mahabharata war, as the poem tells it (composed about 400 BC-AD 200)",
+   "source": "translation_controls/wilkins_bhagvat_geeta_1785/wilkins_bhagvat_geeta_1785_djvu.txt",
+   "words": 21063,
+   "windows": 70,
+   "sampled": 70
+  },
+  "legge_chinese_classics": {
+   "group": "genuine",
+   "kind": "sacred_html",
+   "setting": "China of the Zhou dynasty (Confucius about 551-479 BC, Mencius about 372-289 BC); the Book of Documents and the Book of Poetry reach back to the legendary emperors Yao and Shun and to the Xia, Shang and early Zhou, judged at the time each passage tells of",
+   "source": "translation_controls/legge_chinese_classics",
+   "words": 170515,
+   "windows": 568,
+   "sampled": 140
+  },
+  "koran_rodwell_1861": {
+   "group": "genuine",
+   "kind": "ocr",
+   "setting": "Arabia in the lifetime of Muhammad (about AD 610-632); its stories of earlier prophets are set in the ancient Near East at their own times",
+   "source": "translation_controls/rodwell_koran_1861/koran00unkngoog_djvu.txt",
+   "words": 203036,
+   "windows": 676,
+   "sampled": 140
+  },
+  "enoch_laurence_1821": {
+   "group": "pseudepigraphon",
+   "kind": "library",
+   "setting": "the world before the Flood, in the days of Enoch and Noah (Genesis 5-9), and Enoch's visions of heaven, as the book claims (written in Judea about 300-100 BC)",
+   "source": [
+    "hathitrust:yale.39002005226072"
+   ],
+   "words": 40166,
+   "windows": 133,
+   "sampled": 133
+  },
+  "enoch_charles_1917": {
+   "group": "pseudepigraphon",
+   "kind": "sacred_html",
+   "setting": "the world before the Flood, in the days of Enoch and Noah (Genesis 5-9), and Enoch's visions of heaven, as the book claims (written in Judea about 300-100 BC)",
+   "source": "apocrypha/charles_book_of_enoch_1917",
+   "words": 38566,
+   "windows": 128,
+   "sampled": 128
+  },
+  "jubilees_charles_1917": {
+   "group": "pseudepigraphon",
+   "kind": "sacred_html",
+   "setting": "Mount Sinai in the time of Moses, where an angel tells the history from the creation to the exodus, as the book claims; each passage judged at the time it tells of (written in Judea about 160-150 BC)",
+   "source": "apocrypha/charles_book_of_jubilees_1917",
+   "words": 47889,
+   "windows": 159,
+   "sampled": 140
+  },
+  "twelve_patriarchs_1791": {
+   "group": "pseudepigraphon",
+   "kind": "library",
+   "setting": "Egypt at the deaths of Jacob's twelve sons, in the patriarchal age (early in the second millennium BC as the Bible dates it), as the book claims (written about 200 BC-AD 200)",
+   "source": [
+    "internet_archive:bim_eighteenth-century_the-testament-of-the-twe_1791"
+   ],
+   "words": 28727,
+   "windows": 95,
+   "sampled": 95
+  },
+  "hone_apocryphal_nt_1820": {
+   "group": "pseudepigraphon",
+   "kind": "library",
+   "setting": "Judea and the eastern Mediterranean in the time of Jesus and the apostles, about 4 BC-AD 67, as the books claim (written in the second to fourth centuries AD, some later)",
+   "source": [
+    "internet_archive:apocryphalnewtes0000vari_l6a3"
+   ],
+   "words": 142259,
+   "windows": 474,
+   "sampled": 140
+  },
+  "pistis_sophia_mead_1921": {
+   "group": "pseudepigraphon",
+   "kind": "sacred_html",
+   "setting": "Jesus and his disciples on the Mount of Olives after the resurrection, about AD 30-45, as the text claims (written in Egypt about AD 250-350)",
+   "source": "early_christian/mead_pistis_sophia_1921",
+   "words": 90392,
+   "windows": 301,
+   "sampled": 140
+  }
+ },
+ "held_out": [
+  "egypt/budge_egyptian_heaven_and_hell_1905"
+ ],
+ "calls": {
+  "check_list": 20,
+  "check_code_at_most": 20,
+  "list": 1841,
+  "code_at_most": 1841,
+  "total_at_most": 3722
+ },
+ "config_sha256": "5376561079904360101f59a72b2c89f25953fb1879d22ed8345949c51ab9ec1f",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "08d3f4a15f36607c5826c6db95d552537f802abe"
+}

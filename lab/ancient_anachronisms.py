@@ -37,6 +37,7 @@ Usage::
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import random
 import re
@@ -53,6 +54,7 @@ from metadata import config
 OUT = REGISTRY / "setting" / "ancient_anachronisms"
 CARD = NOTES / "owner" / "2026-11-27-ancient-anachronisms"
 NAMES = FAST / "sources" / "names"
+LAB_SOURCES = FAST / "sources"
 KJV = Path("data/kjv/kjv.jsonl")
 CODES = ("ATTESTED", "NOT_ATTESTED_THERE_THEN", "CANNOT_TELL")
 KINDS = ("IN_THE_STORY", "TRANSLATION_WORD")
@@ -132,6 +134,11 @@ def load_text(name: str, t: dict, cfg: dict) -> str | None:
             except OSError:
                 return None
         return clean("\n".join(parts))
+    if k == "sacred_html":
+        return sacred_html(t)
+    if k == "ocr":
+        raw = _file(LAB_SOURCES / t["file"])
+        return None if raw is None else clean(cut(raw, t.get("keep")))
     if k == "control":
         raw = a113.control_text(t["spec"])
         return None if raw is None else clean(raw)
@@ -144,6 +151,61 @@ def load_text(name: str, t: dict, cfg: dict) -> str | None:
     if k == "bom":
         return bom_text(False)
     raise ValueError(f"unknown text kind {k!r}")
+
+
+# Sacred Texts pages (wave 2, 2026-11-29): one chapter a page; a page whose title names front or
+# back matter is skipped, and so are a text's ``skip_pages`` (regex on the file's relative path).
+_SKIP_TITLE = re.compile(r"title page|preface|contents|introduction|bibliograph|index|errata|"
+                         r"addenda|erratum|abbreviation|notes?\b|list of plates|appendix|"
+                         r"file moved", re.I)  # fmt: skip
+
+
+def _page_title(s: str) -> str:
+    m = re.search(r"<title>(.*?)</title>", s, re.S | re.I)
+    t = html.unescape(m.group(1)).split("|")[0].strip() if m else ""
+    return t.split(":", 1)[-1]
+
+
+def page_text(s: str) -> str:
+    """A Sacred Texts page's own words: navigation, footnotes, small-print notes, margin line
+    numbers, page markers and footnote marks removed."""
+    s = s[max(0, s.lower().find("<body")) :]
+    m = re.search(r"</center>\s*<hr\s*/?>", s, re.I)
+    s = s[m.end() :] if m else s
+    s = re.split(r"<h\d[^>]*>\s*Footnotes\s*</h\d>", s, flags=re.I)[0]
+    s = re.split(r"<hr\s*/?>\s*<center>\s*<a href=\"[^\"]*index", s, flags=re.I)[0]
+    s = re.sub(r"(?is)<script.*?</script>|<nav.*?</nav>", " ", s)
+    s = re.sub(r"(?is)<center>(?:(?!</center>).)*?(Previous|Next)(?:(?!</center>).)*?</center>",
+               " ", s)  # fmt: skip
+    s = re.sub(r"(?is)<font[^>]*size=\"?(2|1|-1)\"?[^>]*>.*?</font>", " ", s)
+    s = re.sub(r"(?is)<span class=\"margnote\">.*?</span>", " ", s)
+    s = re.sub(r"(?is)<h\d[^>]*>.*?</h\d>", "\n", s)
+    s = re.sub(r"(?i)<(p|br|div)[^>]*>", "\n", s)
+    s = html.unescape(re.sub(r"<[^>]+>", " ", s))
+    s = re.sub(r"\{(footnote )?p\. ?\w+\}|\[\d+\]|\[paragraph continues\]", " ", s)
+    lines = [x for x in s.split("\n") if not re.match(r"\s*(Next|Previous):", x)]
+    return re.sub(r"[ \t]+", " ", "\n".join(x for x in lines if x.strip())).strip()
+
+
+def sacred_html(t: dict) -> str | None:
+    d = LAB_SOURCES / t["dir"]
+    if not d.is_dir():
+        return None
+    skip = re.compile(t["skip_pages"]) if t.get("skip_pages") else None
+    drop = re.compile(t["drop_lines"]) if t.get("drop_lines") else None
+    parts = []
+    for f in sorted(d.rglob("*.htm")):
+        rel = str(f.relative_to(d))
+        s = f.read_text(encoding="utf-8", errors="replace")
+        if f.name in ("index.htm", "pageidx.htm") or _SKIP_TITLE.search(_page_title(s)):
+            continue
+        if skip and skip.search(rel):
+            continue
+        b = page_text(s)
+        if drop:
+            b = "\n".join(x for x in b.split("\n") if not drop.match(x))
+        parts.append(b)
+    return clean("\n".join(parts)) or None
 
 
 def all_texts(cfg: dict) -> dict[str, str | None]:
@@ -483,7 +545,7 @@ def make_jobs(cfg: dict) -> dict:
             "label": "simulated judging by an AI model; prepared, not run"}  # fmt: skip
 
 
-def code_jobs(cfg: dict, stage: str) -> dict:
+def code_jobs(cfg: dict, stage: str, agree: bool = True) -> dict:
     """Step 2 from step 1's answers: one coding question per passage that is the book's own text
     and lists at least one item. Unreadable or open step-1 answers are reported, not written."""
     lst = "check_list" if stage == "check" else "list"
@@ -505,7 +567,7 @@ def code_jobs(cfg: dict, stage: str) -> dict:
                      "prompt": code_prompt(setting, job["passage"], got["items"])})  # fmt: skip
     res = {"step1": state(r), "skipped": dict(skipped),
            "code": _write("check_code" if stage == "check" else "code", jobs)}  # fmt: skip
-    if stage == "check":
+    if stage == "check" and agree:
         s = settings(cfg)
         order = sorted(jobs, key=lambda j: j["id"])
         random.Random(f"{s['seed']}-agree").shuffle(order)
@@ -665,6 +727,17 @@ def score(cfg: dict) -> dict:
     if "refused" in chk or not chk["passed"]:
         return {"refused": chk.get("refused", "the check missed: the texts are not scored"),
                 "check": chk}  # fmt: skip
+    res = rates(s)
+    if "refused" in res:
+        return res
+    return {"label": "simulated judging by an AI model (" + s["list_model"] + " lists, "
+            + s["code_model"] + " codes)", "answers": res["answers"], "check": chk,
+            "texts": res["texts"], "comparison": compare(res["texts"], s),
+            "bom113": bom113()}  # fmt: skip
+
+
+def rates(s: dict) -> dict:
+    """Per-text rates from the main list and coding answers (``s`` = the settings block)."""
     lst = read_stage("list", lambda reply, job: parse_list(reply))
     code = read_stage("code", code_parser)
     st = {"list": state(lst), "code": state(code)}
@@ -724,9 +797,7 @@ def score(cfg: dict) -> dict:
             "top_items": [{"item": it, "kind": kd, "n": c} for (it, kd), c in
                           row["items"].most_common(15)],
         }  # fmt: skip
-    return {"label": "simulated judging by an AI model (" + s["list_model"] + " lists, "
-            + s["code_model"] + " codes)", "answers": st, "check": chk,
-            "texts": res, "comparison": compare(res, s), "bom113": bom113()}  # fmt: skip
+    return {"answers": st, "texts": res}
 
 
 def compare(res: dict, s: dict) -> dict:
@@ -884,8 +955,8 @@ def texts_report(cfg: dict) -> dict:
         words = None if t is None else len(t.split())
         win = None if words is None else words // s["passage_words"]
         res[n] = {"group": spec["group"], "kind": spec["kind"], "setting": spec["setting"],
-                  "source": spec.get("ids") or spec.get("file") or spec.get("spec")
-                  or spec.get("books") or spec["kind"],
+                  "source": spec.get("ids") or spec.get("file") or spec.get("dir")
+                  or spec.get("spec") or spec.get("books") or spec["kind"],
                   "words": words, "windows": win,
                   "sampled": None if win is None else min(s["passages_per_text"], win)}  # fmt: skip
     return res
