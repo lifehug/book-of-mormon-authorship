@@ -93,7 +93,7 @@ compares against.
 | BOM-124 | New Testament wording appears centuries before Christ | many | single cases | the rate by section, against sermons and period translators | **Done** |
 | BOM-123 | "Secret combinations" meant Freemasons in 1830 | Vogel 1989; replies | examples from each side | every use in print 1780 to 1835, by year | **Done: Masonic in about 4 of 10 uses by 1827-1830, not almost all** |
 | BOM-128 | Its Bible blends ("eat, drink, and be merry, for tomorrow we die") are 1820s idiom | a reader of the first paper, 2026 | examples | every joined King James phrase, dated by when print first holds it | **Dating failed four designs; counted: his pair is in print from 1695, 35 works, most 1790-1829; the chapter's other joins are in no other book** |
-| BOM-129 | "A few stripes" and other New Testament phrases are used in the sense of the 1820s Universalism debate | the same reader | examples | each new sense against 1640-1779 and 1780-1829 print (simulated reading) | TBD |
+| BOM-129 | "A few stripes" and other New Testament phrases are used in the sense of the 1820s Universalism debate | the same reader | examples | each new sense against 1640-1779 and 1780-1829 print (simulated reading) | **No move to the 1820s: the book's new senses are rare in both eras (about 1 use in 16-20), -2 points late; "few stripes" in the book's sense in 0 of 40 uses** |
 | BOM-130 | 2 Nephi 28 draws on *Scripture Inquiry* (1828), a Hillsborough sermon (1809) and others | the same reader | the named books | the named books ranked among the whole library, with sermons on the same topics | **Done: none of the four stands out from ordinary Universalism writing** |
 | BOM-131 | 2 Nephi 28 reads Luke 12 the way Henry and Clarke did | the same reader | two commentaries | 13 commentaries held (simulated reading) | **Check failed (the commentaries mostly agree; the judge can't tell them apart); reported: 2 yes of 126, Henry 0 of 12, Clarke 0 of 12; at "few stripes" all ten readable say punishment fits knowledge, the book says few stripes then saved** |
 | BOM-135 | 2 Nephi 28 follows the order of argument of Chapin's 1809 farewell sermon: three reasons, then seven "improvements" | a reader on Reddit (r/mormon), 2026 | the two read side by side | ordered outlines of both (simulated reading), lined up in order, against 60 sermons of the time and *Scripture Inquiry* | no: Chapin lines up with 1 of the chapter's 12 points, 41st of 61, the group's middle |
@@ -3800,3 +3800,113 @@ questions, so the vineyard of an allegory stops counting as a vineyard.
 
 Commands: `python -m lab.ancient_anachronisms score` (rates, `data/lab/setting/
 ancient_anachronisms/result.json`) and `disqualifiers` (the table above, `disqualifiers.json`).
+
+### "A few stripes": a new sense, but whose? (BOM-129)
+
+**The claim.** The same reader again. 2 Nephi 28 takes New Testament words and gives them a
+meaning their verse doesn't have. In Luke 12:47-48 "few stripes" is for the servant who didn't
+know his master's will: punishment in proportion to what you knew. In the book it's a false
+teaching, "God will beat us with a few stripes, and at last we shall be saved". The reader says
+that's the Universalism debate of the 1820s, so the new sense dates the book.
+
+**Their way first.** The reader showed the examples, which are real. BOM-131 already found that
+none of thirteen commentaries reads "few stripes" the book's way. What nobody had counted is
+whether print *of the 1820s* used these phrases in the book's sense more than print before it did.
+A new sense that is new in 1780-1829 is a clue to the author's setting. One that print already
+had in the 1600s isn't.
+
+**What I tried.** Three steps, each answered by an AI model (simulated judging):
+
+1. Take the New Testament phrases that turn up in the book's chapters set before Christ (BOM-124,
+   with BOM-128's stricter filter, so everyday English like "in the morning" is out). For each,
+   the model reads the King James verse and the book's passage and says whether the book uses it
+   in the SAME sense or a NEW one, and writes the new sense in one line. 908 phrases asked.
+2. For up to 40 phrases answered NEW, draw 20 library books from 1640-1779 and 20 from 1780-1829
+   that use the phrase word for word, one use per book. The model reads each use and answers: does
+   it carry the book's new sense? "A few stripes" and "eat, drink, and be merry" are always in.
+3. For phrases about punishment after death, the model also says which side the passage takes:
+   endless punishment (FOR), punishment that ends or everyone saved (AGAINST), or neither.
+
+The verdict: per phrase, the share of yes in 1780-1829 minus the share in 1640-1779, averaged over
+the phrases. "Period sense" needs the average at least 15 points up, with the 95% range above
+zero. "Older sense" is within 5 points of zero, or down.
+
+Two decoys go through the same steps: *The Late War* (1816) and 20 sermons printed in the 1650s.
+The 1650s sermons must not come out "period sense". A phrase used in its new sense in 1655 can't
+be dated to the 1820s.
+
+**The check.** 60 made-up items with known answers: 20 verses against themselves (must be SAME),
+20 passages that use a verse's phrase in a plainly other sense (must be NEW), and 20 period-style
+uses with a stated sense (yes or no). At least 90% right on each, and a second model (Opus)
+agreeing on 100 real step-1 items with kappa at least 0.6. It passed: SAME 20 of 20, NEW 18 of
+20, uses 19 of 20, kappa 0.64.
+
+**What changed on the way, and why.** The first build used BOM-124's phrase list as it stood. BOM-128
+then showed that list keeps almost every King James phrase, plain English included, and a judge
+could call an ordinary phrase a "new sense". So the phrases went through BOM-128's stricter filter
+first: the book's 2,746 fell to 1,089. The first plan also ran to about 120,000 questions. I cut
+it to about 6,700: the sermons' step-1 questions drawn down to the book's count, 40 phrases per
+source in step 2, 20 uses per era instead of 40. The verdict rule didn't change. And the Mac
+restarted halfway through step 2. The answers file was whole, and the run picked up where it
+stopped.
+
+**The result.** In step 1 the model called 346 of the book's 908 phrases a new sense (38%),
+*The Late War*'s 46 of 108 (43%), the 1650s sermons' 216 of 908 (24%). Then step 2:
+
+| Source | Phrases | Yes share, 1640-1779 | Yes share, 1780-1829 | Late minus early (95% range) | Verdict |
+| --- | --- | --- | --- | --- | --- |
+| Book of Mormon | 39 | 6.4% | 5.1% | -2.1 points (-4.7 to +0.3) | older sense |
+| *The Late War* (decoy) | 40 | 5.1% | 5.4% | +0.3 points (-1.9 to +2.5) | older sense |
+| 1650s sermons (decoy) | 40 | 7.9% | 3.7% | -4.2 points (-7.5 to -1.3) | older sense |
+
+(The shares are means over the 40 phrases read; the verdict column is over the phrases step 1
+called NEW, which leaves out "eat, drink, and be merry".)
+
+Two things stand out.
+
+First, the book's new senses are rare in print in *either* era. About one use in sixteen to twenty
+carries the book's sense, before 1780 or after. Half its phrases (21 of 40) got no yes at all. Where the
+book bends a New Testament phrase, it mostly bends it its own way.
+
+Second, there is no move toward the 1820s. If anything the shares go slightly down, as they do for
+the sermons. The decoy did what it should: the 1650s sermons' new senses are *more* common in the
+earlier era, which holds their own decade. The test can see a lean toward an era, and the book
+shows none toward the 1820s.
+
+**The two phrases the reader named.**
+
+*A few stripes.* Not one of the 40 library uses read carries the book's sense, in either era. They
+all quote Luke for what Luke says: degrees of punishment, the servant who didn't know punished less.
+On the side question, 8 of the 20 early uses and 6 of the 20 late ones argue for endless punishment
+using the verse, 2 late ones argue against it, and the rest take no side. So "few stripes" was in
+the debate over punishment, but print used it to say punishment is fair and graded. Not one use is
+the book's light-punishment-then-saved teaching. That fits BOM-131's thirteen commentaries.
+
+*Eat, drink, and be merry.* Here step 1 said SAME: the book uses it as Luke does, for living at
+ease. So it isn't in the verdict. Read anyway, the book's sense (at ease, with God excusing sin)
+turns up in 6 of 20 early uses and 12 of 20 late ones. That's a rise of 30 points, on one phrase,
+20 uses an era, and it's close to Luke's own sense. On its own, that's suggestive and doesn't settle
+anything. It does match BOM-128: the pairing with "for tomorrow we die" is in print from 1695,
+mostly 1790-1829.
+
+**What it means, and what it doesn't.** The book's new senses don't date it to the 1820s on this
+measure. They aren't the period's usage, and they aren't the earlier period's either. Most of them
+appear in neither era's print. That fits a writer bending Bible phrases to their own ends. It
+doesn't fit one taking ready-made senses from the debate of the day. It does not say the book
+isn't of its time. BOM-130 and BOM-135 found 2 Nephi 28's ideas in ordinary Universalism writing.
+This test only finds that the *phrases* weren't carried over in those senses.
+
+What it doesn't show:
+
+- Every reading is one model's (simulated). The check passed, but step 1's SAME/NEW line has only
+  moderate agreement between two models (kappa 0.64), and a phrase can be called NEW for a small
+  shift.
+- The "book's sense" in step 2 is the one line step 1 wrote. A narrow line ("everyone is saved in
+  the end") gets few yeses anywhere. That keeps the shares low for every source alike, but it means
+  the test asks for the book's exact sense, not a family resemblance.
+- 20 uses per era is small for any one phrase. The verdict rests on the average over about 40.
+- The library is what HathiTrust, Harvard and TCP hold. It is heavier on sermons and theology in
+  the earlier era.
+
+Commands: `python -m lab.newsenses score` (`data/lab/reruns/new_senses/result.json`). Jobs and
+answers are in the private repo (`data/private/lab/owner/2026-11-27-new-senses/`).

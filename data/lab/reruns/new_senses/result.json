@@ -1,0 +1,3480 @@
+{
+ "judging": "simulated judging by an AI model (lab.judge; step 1 and 2 by sonnet, agreement by opus)",
+ "card": "data/private/lab/owner/2026-11-27-new-senses/card.md",
+ "config_sha256": "5376561079904360101f59a72b2c89f25953fb1879d22ed8345949c51ab9ec1f",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "ebb4e334480bfd92c8717fb1d5f71627b6178fe5",
+ "known_answer": {
+  "kinds": {
+   "same": {
+    "items": 20,
+    "not_yet_answered": 0,
+    "unparsed": 0,
+    "right": 20,
+    "share": 1.0
+   },
+   "new": {
+    "items": 20,
+    "not_yet_answered": 0,
+    "unparsed": 0,
+    "right": 18,
+    "share": 0.9
+   },
+   "use": {
+    "items": 20,
+    "not_yet_answered": 0,
+    "unparsed": 0,
+    "right": 19,
+    "share": 0.95,
+    "side_right": 18,
+    "side_items": 20
+   }
+  },
+  "agreement": {
+   "items": 100,
+   "both_answered": 100,
+   "kappa": 0.6374,
+   "bar": 0.6
+  },
+  "bar": 0.9,
+  "attempted": true,
+  "items_passed": true,
+  "agreement_passed": true,
+  "passed": true
+ },
+ "step1": {
+  "book_of_mormon": {
+   "NEW": 346,
+   "SAME": 562
+  },
+  "late_war_1816": {
+   "SAME": 62,
+   "NEW": 46
+  },
+  "sermons_1650s": {
+   "NEW": 216,
+   "SAME": 692
+  }
+ },
+ "step2_open": 0,
+ "phrases": [
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "according to the flesh he",
+   "refs": [
+    "Acts 2:30"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "according to the flesh that",
+   "refs": [
+    "2 Corinthians 1:17"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "according to the spirit",
+   "refs": [
+    "Romans 1:4"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 18,
+     "YES": 2
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.1,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.1
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "according to the spirit of",
+   "refs": [
+    "Romans 1:4"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "all things now they",
+   "refs": [
+    "1 Corinthians 9:25"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "and again he saith",
+   "refs": [
+    "Romans 15:10"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 10,
+     "answered": 10,
+     "NO": 10
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "because thou hast seen",
+   "refs": [
+    "John 20:29"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 19,
+     "side_FOR": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "bring forth good fruit",
+   "refs": [
+    "Luke 6:43",
+    "Matthew 7:18"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 1,
+     "NO": 19
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "eat drink and be merry",
+   "refs": [
+    "Luke 12:19"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 14,
+     "side_NEITHER": 17,
+     "YES": 6,
+     "yes_side_NEITHER": 5,
+     "side_FOR": 3,
+     "yes_side_FOR": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 12,
+     "side_NEITHER": 18,
+     "yes_side_NEITHER": 11,
+     "NO": 8,
+     "side_FOR": 2,
+     "yes_side_FOR": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.3,
+    "late": 0.6
+   },
+   "step1_answer": "SAME",
+   "difference": 0.3
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "few stripes",
+   "refs": [
+    "Luke 12:47",
+    "Luke 12:48"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 12,
+     "side_FOR": 8
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_FOR": 6,
+     "side_AGAINST": 2,
+     "side_NEITHER": 12
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "forth and began to",
+   "refs": [
+    "Mark 8:11"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 13,
+     "answered": 13,
+     "NO": 13
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "god of abraham and of isaac and",
+   "refs": [
+    "Acts 3:13"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 1,
+     "NO": 19
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "god was able to",
+   "refs": [
+    "Hebrews 11:19"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "house of israel have",
+   "refs": [
+    "Acts 7:42"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "in the kingdom of god",
+   "refs": [
+    "Luke 13:28",
+    "Luke 13:29",
+    "Luke 14:15"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 5,
+     "side_FOR": 2,
+     "yes_side_FOR": 1,
+     "NO": 15,
+     "side_NEITHER": 18,
+     "yes_side_NEITHER": 4
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 18,
+     "side_NEITHER": 18,
+     "YES": 2,
+     "side_AGAINST": 2,
+     "yes_side_AGAINST": 1,
+     "yes_side_NEITHER": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.25,
+    "late": 0.1
+   },
+   "step1_answer": "NEW",
+   "difference": -0.15
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "in the kingdom of heaven but",
+   "refs": [
+    "Matthew 5:19",
+    "Matthew 8:11"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 17,
+     "side_FOR": 3
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 16,
+     "side_FOR": 4
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "in the power of god",
+   "refs": [
+    "1 Corinthians 2:5"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "inherit the kingdom of god",
+   "refs": [
+    "1 Corinthians 15:50",
+    "1 Corinthians 6:10",
+    "1 Corinthians 6:9"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "side_AGAINST": 1,
+     "side_NEITHER": 15,
+     "side_FOR": 4,
+     "YES": 1,
+     "yes_side_NEITHER": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 16,
+     "side_NEITHER": 17,
+     "side_FOR": 3,
+     "YES": 4,
+     "yes_side_NEITHER": 4
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.2
+   },
+   "step1_answer": "NEW",
+   "difference": 0.15
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "last which shall be first",
+   "refs": [
+    "Luke 13:30"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 17,
+     "answered": 17,
+     "NO": 17
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "may be made manifest",
+   "refs": [
+    "1 Corinthians 11:19",
+    "John 3:21"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "my beloved son and",
+   "refs": [
+    "1 Corinthians 4:17"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 10,
+     "YES": 10
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 16,
+     "YES": 4
+    }
+   },
+   "yes_share": {
+    "early": 0.5,
+    "late": 0.2
+   },
+   "step1_answer": "NEW",
+   "difference": -0.3
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "of the holy ghost which",
+   "refs": [
+    "1 Corinthians 6:19",
+    "Titus 3:5"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "said unto him now",
+   "refs": [
+    "Luke 11:39"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 6,
+     "YES": 14
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 12,
+     "YES": 8
+    }
+   },
+   "yes_share": {
+    "early": 0.7,
+    "late": 0.4
+   },
+   "step1_answer": "NEW",
+   "difference": -0.3
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "saying depart from me",
+   "refs": [
+    "Luke 5:8"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "take no thought for",
+   "refs": [
+    "Luke 12:22",
+    "Matthew 6:25"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "that jesus is the christ the",
+   "refs": [
+    "John 20:31"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "that the testimony of two",
+   "refs": [
+    "John 8:17"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "the hardness of your hearts",
+   "refs": [
+    "Matthew 19:8"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 17,
+     "YES": 3
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.15,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.15
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "the kings of the gentiles",
+   "refs": [
+    "Luke 22:25"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "the lord of the harvest",
+   "refs": [
+    "Luke 10:2",
+    "Matthew 9:38"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "the name of the father and",
+   "refs": [
+    "Matthew 28:19"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "the power of the spirit",
+   "refs": [
+    "Luke 4:14",
+    "Romans 15:19"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 19,
+     "side_FOR": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "side_NEITHER": 20,
+     "YES": 1,
+     "yes_side_NEITHER": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "the time is now",
+   "refs": [
+    "Matthew 14:15"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 1,
+     "NO": 19
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "the voice of one crying",
+   "refs": [
+    "John 1:23",
+    "Luke 3:4",
+    "Mark 1:3"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "the word of christ",
+   "refs": [
+    "Colossians 3:16"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "side_NEITHER": 19,
+     "side_FOR": 1,
+     "YES": 1,
+     "yes_side_NEITHER": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "therefore as many as",
+   "refs": [
+    "Philippians 3:15"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 17,
+     "YES": 3
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 4,
+     "NO": 16
+    }
+   },
+   "yes_share": {
+    "early": 0.15,
+    "late": 0.2
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "to remember the words",
+   "refs": [
+    "Acts 20:35"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 18,
+     "YES": 2
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.1,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "turn the hearts of",
+   "refs": [
+    "Luke 1:17"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "with a pure heart and",
+   "refs": [
+    "1 Peter 1:22"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "side_NEITHER": 20,
+     "YES": 1,
+     "yes_side_NEITHER": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 19,
+     "side_FOR": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "write the things which",
+   "refs": [
+    "Revelation 1:19"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "a place where two",
+   "refs": [
+    "Acts 27:41",
+    "Mark 11:4"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "a thief in the night",
+   "refs": [
+    "1 Thessalonians 5:2",
+    "2 Peter 3:10"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "about an hundred and twenty",
+   "refs": [
+    "Acts 1:15"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "about the eleventh hour",
+   "refs": [
+    "Matthew 20:6",
+    "Matthew 20:9"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "about the space of half an hour",
+   "refs": [
+    "Revelation 8:1"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 16,
+     "YES": 4
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.2,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": -0.15
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "and the chief captains",
+   "refs": [
+    "Revelation 6:15"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "and their eyes were opened and they",
+   "refs": [
+    "Luke 24:31"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 18,
+     "answered": 18,
+     "NO": 18
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "and they sent forth",
+   "refs": [
+    "Acts 11:22"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 17,
+     "answered": 17,
+     "NO": 17
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "as they led him away",
+   "refs": [
+    "Luke 23:26"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 10,
+     "answered": 10,
+     "NO": 10
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "bind him hand and foot and",
+   "refs": [
+    "Matthew 22:13"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "burst asunder in the",
+   "refs": [
+    "Acts 1:18"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "came forth to be",
+   "refs": [
+    "Luke 3:7"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "come as a thief in the night",
+   "refs": [
+    "2 Peter 3:10"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "entered into the heart of",
+   "refs": [
+    "1 Corinthians 2:9"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "fire and smoke and",
+   "refs": [
+    "Revelation 9:17"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "hid themselves in the",
+   "refs": [
+    "Revelation 6:15"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "in the hebrew tongue",
+   "refs": [
+    "Acts 21:40",
+    "Acts 22:2",
+    "Acts 26:14"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "likened unto a man",
+   "refs": [
+    "Matthew 13:24"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "men of the earth",
+   "refs": [
+    "Revelation 18:23"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "now the people of",
+   "refs": [
+    "1 Peter 2:10"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 15,
+     "YES": 5
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.25
+   },
+   "step1_answer": "NEW",
+   "difference": 0.2
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "of sin and death",
+   "refs": [
+    "Romans 8:2"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "of the seventh day",
+   "refs": [
+    "Hebrews 4:4"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "parts of the earth to",
+   "refs": [
+    "Luke 11:31",
+    "Matthew 12:42"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "pieces of silver in the",
+   "refs": [
+    "Matthew 27:5"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "sent down from heaven",
+   "refs": [
+    "1 Peter 1:12"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "shall be brought low and",
+   "refs": [
+    "Luke 3:5"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 10,
+     "YES": 10
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 15,
+     "YES": 5
+    }
+   },
+   "yes_share": {
+    "early": 0.5,
+    "late": 0.25
+   },
+   "step1_answer": "NEW",
+   "difference": -0.25
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the earth shall rejoice",
+   "refs": [
+    "Revelation 11:10"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the king came in",
+   "refs": [
+    "Matthew 22:11"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the length and the breadth",
+   "refs": [
+    "Revelation 21:16"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the life of the world",
+   "refs": [
+    "John 6:51"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the mark of the beast",
+   "refs": [
+    "Revelation 16:2",
+    "Revelation 19:20"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the name of his father",
+   "refs": [
+    "Luke 1:59"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 16,
+     "YES": 4
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 14,
+     "YES": 6
+    }
+   },
+   "yes_share": {
+    "early": 0.2,
+    "late": 0.3
+   },
+   "step1_answer": "NEW",
+   "difference": 0.1
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the people and the chief",
+   "refs": [
+    "Luke 22:66"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the place which is called",
+   "refs": [
+    "Luke 23:33"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 15,
+     "NO": 5
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 19,
+     "NO": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.75,
+    "late": 0.95
+   },
+   "step1_answer": "NEW",
+   "difference": 0.2
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the rest of the men",
+   "refs": [
+    "Revelation 9:20"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the space of half an hour",
+   "refs": [
+    "Revelation 8:1"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the temple of the great",
+   "refs": [
+    "Acts 19:27"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "the voice of mighty",
+   "refs": [
+    "Revelation 19:6"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "their deeds were evil",
+   "refs": [
+    "John 3:19"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "late_war_1816",
+   "work_id": null,
+   "phrase": "written in the books",
+   "refs": [
+    "Revelation 20:12"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 2,
+     "NO": 18
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.1,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A79993",
+   "phrase": "aliens from the commonwealth of israel",
+   "refs": [
+    "Ephesians 2:12"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A96181",
+   "phrase": "bodies of the saints which",
+   "refs": [
+    "Matthew 27:52"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 7,
+     "side_NEITHER": 20,
+     "yes_side_NEITHER": 7,
+     "NO": 13
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 19,
+     "side_AGAINST": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.35,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.35
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A53688",
+   "phrase": "cannot enter into the",
+   "refs": [
+    "John 3:5"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A32801",
+   "phrase": "christ the lord of",
+   "refs": [
+    "James 2:1"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A32801",
+   "phrase": "christ the son of mary",
+   "refs": [
+    "2 John 1:3",
+    "John 11:27",
+    "John 20:31"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 18,
+     "YES": 2
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.1,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A79993",
+   "phrase": "eat manna and are dead",
+   "refs": [
+    "John 6:58"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "side_NEITHER": 20,
+     "YES": 1,
+     "yes_side_NEITHER": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A93147",
+   "phrase": "for a good man",
+   "refs": [
+    "Romans 5:7"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 17,
+     "YES": 3
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.15,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.15
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A94169",
+   "phrase": "for no man ever",
+   "refs": [
+    "Ephesians 5:29"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A86053",
+   "phrase": "god hath not given",
+   "refs": [
+    "2 Timothy 1:7"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A41497",
+   "phrase": "have the gospel preached",
+   "refs": [
+    "Matthew 11:5"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 18,
+     "YES": 2
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.1,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.1
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A79993",
+   "phrase": "his goods are in peace",
+   "refs": [
+    "Luke 11:21"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 11,
+     "NO": 9
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 17,
+     "YES": 3
+    }
+   },
+   "yes_share": {
+    "early": 0.55,
+    "late": 0.15
+   },
+   "step1_answer": "NEW",
+   "difference": -0.4
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A96181",
+   "phrase": "i see men as trees walking",
+   "refs": [
+    "Mark 8:24"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 13,
+     "answered": 13,
+     "NO": 12,
+     "side_NEITHER": 13,
+     "YES": 1,
+     "yes_side_NEITHER": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 18,
+     "side_NEITHER": 20,
+     "YES": 2,
+     "yes_side_NEITHER": 2
+    }
+   },
+   "yes_share": {
+    "early": 0.0769,
+    "late": 0.1
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0231
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A32801",
+   "phrase": "in favour with god and",
+   "refs": [
+    "Luke 2:52"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A86053",
+   "phrase": "in god the father and",
+   "refs": [
+    "1 Thessalonians 1:1"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A86053",
+   "phrase": "is the kingdom of god",
+   "refs": [
+    "Luke 13:18",
+    "Luke 18:16",
+    "Luke 6:20"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A94169",
+   "phrase": "jesus christ who was",
+   "refs": [
+    "2 Corinthians 1:19"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A79993",
+   "phrase": "labour in the lord",
+   "refs": [
+    "Romans 16:12"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 17,
+     "side_NEITHER": 20,
+     "YES": 3,
+     "yes_side_NEITHER": 3
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 18,
+     "side_NEITHER": 20,
+     "YES": 2,
+     "yes_side_NEITHER": 2
+    }
+   },
+   "yes_share": {
+    "early": 0.15,
+    "late": 0.1
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A53688",
+   "phrase": "mystery of the gospel",
+   "refs": [
+    "Ephesians 6:19"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 19,
+     "side_FOR": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A87005",
+   "phrase": "not in temples made with hands",
+   "refs": [
+    "Acts 17:24",
+    "Acts 7:48"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A96401",
+   "phrase": "place and the people",
+   "refs": [
+    "Luke 4:42"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A89845",
+   "phrase": "preaching the kingdom of god",
+   "refs": [
+    "Acts 20:25",
+    "Acts 28:31"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A86053",
+   "phrase": "satan for the destruction of the flesh that the spirit may be saved in the day of",
+   "refs": [
+    "1 Corinthians 5:5"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "side_NEITHER": 19,
+     "side_FOR": 1,
+     "YES": 1,
+     "yes_side_NEITHER": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 17,
+     "side_AGAINST": 2,
+     "side_FOR": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A47400",
+   "phrase": "shall receive that your joy may be full",
+   "refs": [
+    "John 16:24"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A32801",
+   "phrase": "son of god god",
+   "refs": [
+    "1 John 4:15"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 9,
+     "NO": 11
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 18,
+     "YES": 2
+    }
+   },
+   "yes_share": {
+    "early": 0.45,
+    "late": 0.1
+   },
+   "step1_answer": "NEW",
+   "difference": -0.35
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A41497",
+   "phrase": "that the holy ghost",
+   "refs": [
+    "Acts 1:8",
+    "Acts 20:23"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A53688",
+   "phrase": "the fearful and unbelieving",
+   "refs": [
+    "Revelation 21:8"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A86270",
+   "phrase": "the holy ghost to",
+   "refs": [
+    "Acts 16:6"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "side_NEITHER": 20,
+     "YES": 1,
+     "yes_side_NEITHER": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A53688",
+   "phrase": "the lord jesus christ the",
+   "refs": [
+    "2 John 1:3"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A86053",
+   "phrase": "the lord jesus shall be",
+   "refs": [
+    "2 Thessalonians 1:7"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A87005",
+   "phrase": "the mystery of the kingdom",
+   "refs": [
+    "Mark 4:11"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A53688",
+   "phrase": "the spirit of god for",
+   "refs": [
+    "1 Corinthians 2:14"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:B08964",
+   "phrase": "the synagogue of satan",
+   "refs": [
+    "Revelation 2:9",
+    "Revelation 3:9"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 18,
+     "YES": 2
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 17,
+     "YES": 3
+    }
+   },
+   "yes_share": {
+    "early": 0.1,
+    "late": 0.15
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A32801",
+   "phrase": "the testimony of god",
+   "refs": [
+    "1 Corinthians 2:1"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": -0.05
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A79993",
+   "phrase": "thus hath the lord dealt with",
+   "refs": [
+    "Luke 1:25"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 17,
+     "answered": 17,
+     "NO": 17
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A51284",
+   "phrase": "to speak any thing",
+   "refs": [
+    "1 Thessalonians 1:8"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 18,
+     "YES": 2
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.1
+   },
+   "step1_answer": "NEW",
+   "difference": 0.1
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A86053",
+   "phrase": "up at the last day",
+   "refs": [
+    "John 6:40",
+    "John 6:44",
+    "John 6:54"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 13,
+     "side_FOR": 6,
+     "side_AGAINST": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 18,
+     "side_AGAINST": 2
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A53688",
+   "phrase": "we are made partakers of",
+   "refs": [
+    "Hebrews 3:14"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.05,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A79993",
+   "phrase": "we cannot tell and",
+   "refs": [
+    "Mark 11:33",
+    "Matthew 21:27"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A41497",
+   "phrase": "written in our hearts",
+   "refs": [
+    "2 Corinthians 3:2"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 7,
+     "YES": 13
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 10,
+     "YES": 10
+    }
+   },
+   "yes_share": {
+    "early": 0.65,
+    "late": 0.5
+   },
+   "step1_answer": "NEW",
+   "difference": -0.15
+  },
+  {
+   "source": "sermons_1650s",
+   "work_id": "tcp:A86053",
+   "phrase": "yet once more i shake not the earth only but",
+   "refs": [
+    "Hebrews 12:26"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 19,
+     "YES": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.05
+   },
+   "step1_answer": "NEW",
+   "difference": 0.05
+  }
+ ],
+ "verdicts": {
+  "book_of_mormon": {
+   "phrases": 39,
+   "mean_difference": -0.0205,
+   "ci95": [
+    -0.0474,
+    0.0026
+   ],
+   "verdict": "older sense"
+  },
+  "late_war_1816": {
+   "phrases": 40,
+   "mean_difference": 0.0025,
+   "ci95": [
+    -0.0187,
+    0.025
+   ],
+   "verdict": "older sense"
+  },
+  "sermons_1650s": {
+   "phrases": 40,
+   "mean_difference": -0.0419,
+   "ci95": [
+    -0.0752,
+    -0.0132
+   ],
+   "verdict": "older sense"
+  }
+ },
+ "named": [
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "few stripes",
+   "refs": [
+    "Luke 12:47",
+    "Luke 12:48"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_NEITHER": 12,
+     "side_FOR": 8
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 20,
+     "side_FOR": 6,
+     "side_AGAINST": 2,
+     "side_NEITHER": 12
+    }
+   },
+   "yes_share": {
+    "early": 0.0,
+    "late": 0.0
+   },
+   "step1_answer": "NEW",
+   "difference": 0.0
+  },
+  {
+   "source": "book_of_mormon",
+   "work_id": null,
+   "phrase": "eat drink and be merry",
+   "refs": [
+    "Luke 12:19"
+   ],
+   "by_era": {
+    "early": {
+     "asked": 20,
+     "answered": 20,
+     "NO": 14,
+     "side_NEITHER": 17,
+     "YES": 6,
+     "yes_side_NEITHER": 5,
+     "side_FOR": 3,
+     "yes_side_FOR": 1
+    },
+    "late": {
+     "asked": 20,
+     "answered": 20,
+     "YES": 12,
+     "side_NEITHER": 18,
+     "yes_side_NEITHER": 11,
+     "NO": 8,
+     "side_FOR": 2,
+     "yes_side_FOR": 1
+    }
+   },
+   "yes_share": {
+    "early": 0.3,
+    "late": 0.6
+   },
+   "step1_answer": "SAME",
+   "difference": 0.3
+  }
+ ]
+}
