@@ -1,0 +1,52 @@
+{
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-137).",
+ "sizes": {
+  "check": {
+   "questions": 12,
+   "items": 48
+  },
+  "agree": {
+   "questions": 44,
+   "items": 107
+  },
+  "main": {
+   "questions": 1019,
+   "items": 2667
+  }
+ },
+ "main_passages_by_text": {
+  "kjv_ot_histories": 22,
+  "josephus_antiquities_1_11": 29,
+  "pope_iliad": 68,
+  "pope_odyssey": 50,
+  "herodotus_beloe_1791": 5,
+  "koran_sale": 2,
+  "mesoamerican_native": 9,
+  "ossian_macpherson": 71,
+  "chronicles_of_eri": 111,
+  "spalding_manuscript": 122,
+  "late_war": 11,
+  "book_of_mormon": 95,
+  "seven_tablets_king_1902": 1,
+  "hammurabi_king_1915": 7,
+  "gilgamish_thompson_1928": 16,
+  "book_of_the_dead_budge_1895": 9,
+  "legends_of_the_gods_budge_1912": 1,
+  "biblical_antiquities_james_1917": 19,
+  "hesiod_elton_1815": 18,
+  "sacontala_jones_1792": 1,
+  "bhagvat_geeta_wilkins_1785": 2,
+  "legge_chinese_classics": 12,
+  "koran_rodwell_1861": 3,
+  "enoch_laurence_1821": 46,
+  "enoch_charles_1917": 55,
+  "jubilees_charles_1917": 68,
+  "twelve_patriarchs_1791": 50,
+  "hone_apocryphal_nt_1820": 15,
+  "pistis_sophia_mead_1921": 101
+ },
+ "config_sha256": "d7b8a8a7de15da724b8460749505e50b3671ed59360cce1eff41aef045aeaa2f",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "ee168b39753eb1b19838c89f1bc95b6bf70f3daa"
+}

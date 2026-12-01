@@ -2238,6 +2238,20 @@ lab:                              # the research lab (exploratory tooling; reads
       twelve_patriarchs_1791: {kind: library, ids: ["internet_archive:bim_eighteenth-century_the-testament-of-the-twe_1791"], keep: ["The te[fs]l?ament of Reuben, made", "BOOKS SOLD BY"], setting: "Egypt at the deaths of Jacob's twelve sons, in the patriarchal age (early in the second millennium BC as the Bible dates it), as the book claims (written about 200 BC-AD 200)"}
       hone_apocryphal_nt_1820: {kind: library, ids: ["internet_archive:apocryphalnewtes0000vari_l6a3"], keep: ["(?m)^CHAP\\. I\\.", "THE END \\n+OF THE APOCRYPHAL"], setting: "Judea and the eastern Mediterranean in the time of Jesus and the apostles, about 4 BC-AD 67, as the books claim (written in the second to fourth centuries AD, some later)"}
       pistis_sophia_mead_1921: {kind: sacred_html, dir: early_christian/mead_pistis_sophia_1921, setting: "Jesus and his disciples on the Mount of Olives after the resurrection, about AD 30-45, as the text claims (written in Egypt about AD 250-350)"}
+  anachronism_use:                 # BOM-137 (lab): how each anachronism of BOM-134 and BOM-136 is used (simulated judging by an AI model); card data/private/lab/owner/2026-12-01-anachronism-use/card.md; set 2026-12-01 before any answer
+    model: sonnet                  # one question per own-text passage with at least one item coded NOT_ATTESTED_THERE_THEN, both waves
+    second_model: opus             # agreement: the same questions on real passages
+    uses: [NOTE, QUOTED, VISION, FIGURE, NAME, THING]   # the first that applies, in this order
+    agreement_seed: 20261201
+    agreement_items: 100           # real passages drawn by seed until at least this many items
+    kappa_bar: 0.6                 # Cohen's kappa over the six uses, second model against the first
+    check_bar: 43                  # of the 48 composed items (check_items.json in the card folder)
+    check_bar_per_use: 6           # of 8, for every use
+    bootstrap: 2000
+    rates:                         # uses counted in each reported rate, same passages and words as BOM-134/136
+      things: [THING]
+      with_names: [THING, NAME]
+      own_words: [QUOTED, VISION, FIGURE, NAME, THING]
   dale_checklist:                  # BOM-112 first part (lab; exploratory): Dale and Dale 2019 keyed; arithmetic redone; control questions prepared (simulated AI judging, not run)
     source: "Dale and Dale 2019, Joseph Smith: The World's Greatest Guesser, Interpreter (header: 31 (2019); file name: v32), pp. 77-186; https://cdn.interpreterfoundation.org/jnlpdf/dale-v32-2019-pp77-186-PDF.pdf"
     first_pdf_page_journal: 75     # the PDF's n-th page (0-based) is journal page 75 + n (PDF page 3 carries header 78)
