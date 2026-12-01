@@ -2916,8 +2916,19 @@ argument is about.
 **What's left.** The sharper question, "does the book contain things that can't belong to the
 ancient Americas?", goes to the anachronism tests: BOM-113 counts the published lists, and BOM-134
 reads genuine ancient texts the same way as the book, to see how many such slips a real ancient
-text carries. The 4,721 works about Native Americans of the writers' own day, set apart as a
-reported row, are still queued last, at Dave's word, as one more row of the table.
+text carries.
+
+**The last row (2026-12-01).** One row was queued last, at Dave's word: 32 works of 1780-1829
+about the Native Americans of the writers' own day, 4,721 questions. They were kept out of the
+1820s profile from the start, because they describe real people, not an imagined past. Read the
+same way as the known texts (simulated judging), the row states 19 of the 20 kept features and
+sides with the 1820s: agreements Near East 8, Mexico 11, 1820s 16, a lead of 5, alone in the lead
+in 95% of resamples. Its own picture is the frontier's: cattle, iron, tents, maize, canoes,
+feathers and dogs eaten present; chariots, camels, vines, silk, pyramids and causeways absent.
+Since the check missed, this is reported, not scored. And it's no surprise: these are 1820s books,
+judged against an 1820s profile drawn from other 1820s books. Nine replies came back in a form the
+reader couldn't parse. They were kept aside and asked again, and eight came back readable. One
+question gave the same odd reply four times, so one work of the 32 stays open and is left out.
 
 ### Words that were supposed to be dead (BOM-118)
 

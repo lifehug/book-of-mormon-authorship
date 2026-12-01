@@ -1,0 +1,55 @@
+{
+ "test": "BOM-109 third design, rows reported apart (lab; exploratory)",
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-109 third design); reported, not scored: the known-answer check missed",
+ "check_passed": false,
+ "features_kept": 20,
+ "rows": {
+  "america_1820s/s_contemporary_indians": {
+   "texts": 32,
+   "complete": 31,
+   "open": 1,
+   "stated": 19,
+   "agree": {
+    "near_east": 8,
+    "mesoamerica": 11,
+    "america_1820s": 16,
+    "contemporary": 10
+   },
+   "sides_with": "america_1820s",
+   "lead": 5,
+   "resample_lead_share": {
+    "america_1820s": 0.9465,
+    "contemporary": 0.0215,
+    "near_east": 0.001,
+    "tie": 0.031
+   },
+   "values": {
+    "chariots": "absent",
+    "asses_camels": "absent",
+    "cattle": "present",
+    "sheep_goats": "absent",
+    "vine_olive_fig": "absent",
+    "iron_steel": "present",
+    "silk_linen": "absent",
+    "plough": "absent",
+    "tents": "present",
+    "maize": "present",
+    "cacao": "absent",
+    "maguey_pulque": "absent",
+    "feathers": "present",
+    "turkeys": "absent",
+    "dogs_eaten": "present",
+    "pyramids": "absent",
+    "causeways": "absent",
+    "canoes": "present",
+    "printing": "absent"
+   }
+  }
+ },
+ "open_texts": [
+  "rule|hathitrust:aeu.ark:/13960/t70v98j3p"
+ ],
+ "config_sha256": "5376561079904360101f59a72b2c89f25953fb1879d22ed8345949c51ab9ec1f",
+ "markers_sha256": "7f5af1a7568ef8cf2a119cec355435e2db3995497a66a7917587cc4ec2047752",
+ "git_commit": "87a3887fc838c152d86a2243ec8b6e951726bab5"
+}

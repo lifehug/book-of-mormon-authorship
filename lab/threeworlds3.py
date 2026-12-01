@@ -38,6 +38,7 @@ Usage::
     python -m lab.threeworlds3 run          # the checks, then (only if passed) the book, Part B
     python -m lab.threeworlds3 manchester   # Manchester reading (b), only if the checks passed
     python -m lab.threeworlds3 replication  # step 1: the published checklists beside ours (1 min)
+    python -m lab.threeworlds3 reported     # the rows reported apart (contemporary Indians), last
 """
 
 from __future__ import annotations
@@ -587,6 +588,43 @@ def cmd_check(cfg: dict) -> dict:
     return evaluate(texts, ments, all_answers(cfg), meta_of(), cfg)
 
 
+def cmd_reported(cfg: dict) -> dict:
+    """The rows reported apart (contemporary Indians among them; never pooled), read last: each
+    row's value per kept feature from its own texts, and which world that row sides with, by the
+    same ``side`` as the known texts. Reported, not scored; the check missed (see check.json)."""
+    c3 = cfg3(cfg)
+    texts, ments = collect(c3)
+    answers = all_answers(cfg)
+    answers.update(tw.load_answers([CARD / "answers_rule_reported.jsonl"]))
+    ev = evaluate(texts, ments, answers, meta_of(), cfg, log=False)
+    rep = [t for t in texts if t["role"] == "rule" and t["row"] and not pooled(t, c3)
+           and t["name"] in ments]  # fmt: skip
+    states, status, _sig = tw.score_texts(rep, ments, answers, c3, False)
+    ref = [t for t in texts if t["role"] in ("reference", "rule") and t["row"]]
+    pooled_states, _st, _sg = tw.score_texts([t for t in ref if pooled(t, c3)], ments, answers,
+                                             c3, False)  # fmt: skip
+    values = tw.world_values({**pooled_states, **states}, tw.world_rows(texts), c3)
+    keep = ev["features_kept"]
+    rows: dict[str, dict] = {}
+    for t in rep:
+        r = rows.setdefault(f"{t['world']}/{t['row']}", {"texts": 0, "complete": 0, "open": 0})
+        r["texts"] += 1
+        r["complete" if t["name"] in states else "open"] += 1
+    for key, r in rows.items():
+        world, row = key.split("/", 1)
+        vals = {fid: values[fid][world]["rows"].get(row, {}).get("value") for fid in keep}
+        st = {fid: v for fid, v in vals.items() if v in ("present", "absent")}
+        sd = tw.side(st, keep, ev["world_values"], c3)
+        r.update({k: sd[k] for k in ("stated", "agree", "sides_with", "lead",
+                                     "resample_lead_share")})  # fmt: skip
+        r["values"] = st
+    return {"test": "BOM-109 third design, rows reported apart (lab; exploratory)",
+            "label": SIMULATED + "; reported, not scored: the known-answer check missed",
+            "check_passed": ev["passed"], "features_kept": len(keep), "rows": rows,
+            "open_texts": sorted(n for n, x in status.items()
+                                 if x.get("answered") != x.get("asked"))}  # fmt: skip
+
+
 def cmd_run(cfg: dict) -> dict:
     c3 = cfg3(cfg)
     texts, ments = collect(c3)
@@ -902,7 +940,7 @@ def write(path: Path, res: dict) -> None:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("cmd", choices=["texts", "jobs", "dev", "judge-check", "queue", "check", "run",
-                                    "manchester", "replication"])  # fmt: skip
+                                    "manchester", "replication", "reported"])  # fmt: skip
     ap.add_argument("--any-hour", action="store_true")
     a = ap.parse_args(argv)
     cfg = config.load()
@@ -952,6 +990,16 @@ def main(argv: list[str] | None = None) -> int:
             b = res["book_of_mormon"]
             print("checks passed:", res["check"]["passed"], "| book:",
                   b if isinstance(b, str) else b.get("verdict"))  # fmt: skip
+        elif a.cmd == "reported":
+            res = cmd_reported(cfg)
+            write(OUT / "reported.json", res)
+            print(json.dumps({k: v for k, v in res.items() if k != "rows"}, indent=1))
+            for k, r in res["rows"].items():
+                print(
+                    f"  {k}: {r['texts']} texts ({r['open']} open), stated {r.get('stated')}, "
+                    f"{r.get('agree')} -> {r.get('sides_with')} lead {r.get('lead')} "
+                    f"{r.get('resample_lead_share')}"
+                )
         elif a.cmd == "manchester":
             res = cmd_manchester(cfg)
             write(OUT / "manchester.json", res)
