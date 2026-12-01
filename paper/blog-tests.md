@@ -127,6 +127,7 @@ compares against.
 | BOM-109, BOM-112 | 131 details match the ancient Maya | Dale and Dale 2019; critics | one book, coded by the authors | three checklists, ten texts, coded blind | BOM-112 **done on the third design: the book has 107 of 131, more than any control; the King James histories have 88**; BOM-109 **closed after three designs: the known-text check missed (4 of 8, Díaz among the misses); a fourth was built and not run; the method can't place the book's setting** |
 | BOM-113 | 174 of 226 claimed anachronisms are now confirmed | Roper 2025 | one coder, no control | place and period required; Spalding as control | **Done: holds only loosely (31% strict, 85% loose); the controls match it loosely** |
 | BOM-134 | "If it were ancient, it would have zero anachronisms" | a claim the owner met, 2026 | the book alone | 7 genuine ancient texts in period English, 3 fakes, read the same way (simulated coding) | **Done: genuine texts 0.7 to 22 per 10,000 words (in the story 0 to 9.4); all 3 fakes above all genuine; the book 52, between Ossian (35) and Eri and Spalding (124, 136); the nearest genuine case to the horses is the camels in Genesis** |
+| BOM-136 | The same, with more genuine texts and with books that claim to be older than they are | the owner, 2026 | – | 12 more genuine texts (Babylon, Egypt, India, China) and 6 pseudepigrapha read against their claimed setting (simulated coding) | **Genuine 0 to 22 (19 texts; 7 at zero in the story); Enoch, Jubilees, Twelve Patriarchs 22-34; the book (52) above all genuine and 5 of 6 pseudepigrapha; two Enoch translations 22 and 32** |
 | BOM-114 | The weights in Alma 11 match ancient systems | Welch 1999 | five systems searched | random systems as the baseline; number habits against Bible, modern and Mesoamerican texts | **Part done** |
 | BOM-115 | Its warfare is ancient, or it is mound-builder forts | Vogel 1986 and others | examples | Bible, Josephus, American wars, conquest accounts | **Done** |
 | BOM-116 | Its geography fits Mesoamerica, or the Great Lakes | Sorenson and others | argued from verses | every model against random regions; second design on real terrain | **Both designs' checks failed; not scored on fit; consistency cannot be compared (invented stories state too little geography)** |
@@ -3910,3 +3911,128 @@ What it doesn't show:
 
 Commands: `python -m lab.newsenses score` (`data/lab/reruns/new_senses/result.json`). Jobs and
 answers are in the private repo (`data/private/lab/owner/2026-11-27-new-senses/`).
+
+### More ancient texts, and books that claim to be older than they are (BOM-136)
+
+**Why a second wave.** BOM-134 read seven genuine ancient texts, mostly Greek and Hebrew in old
+English, and three fakes. Two questions were left. Would texts from other places (Babylon, Egypt,
+India, China) look the same? And what about the closest real comparison to the book: ancient books
+that claim a setting older than when they were written? Enoch claims to be by the man before the
+Flood. It was written in the last centuries BC. If those books come out high when read against the
+setting they claim, the measure picks up "not written when and where it says", not "modern".
+
+**What I tried.** BOM-134's exact method, unchanged: 300-word passages, up to 140 per text, drawn
+by seed, a model lists the things and codes each one against the text's claimed place and time
+(simulated judging). Eighteen more texts:
+
+- **12 genuine**, each read against its own setting: the *Seven Tablets of Creation* and
+  *Gilgamish* (Babylonia), Hammurabi's laws, Budge's *Book of the Dead* and *Legends of the Gods*,
+  the *Didache*, the *Biblical Antiquities* of Pseudo-Philo, Elton's Hesiod (1815), Jones's
+  *Sacontala* (1792), Wilkins's *Bhagvat-Geeta* (1785), Legge's Chinese classics, and Rodwell's
+  Koran (1861).
+- **6 pseudepigrapha**, each read against the setting it *claims*, as the book was: Enoch twice
+  (Laurence 1821, Charles 1917), *Jubilees*, the *Testaments of the Twelve Patriarchs* (1791),
+  Hone's *Apocryphal New Testament* (1820) and *Pistis Sophia*.
+
+The Koran and Enoch come in two translations each, so we can see how much the translator alone
+moves a count. Before reading, I took out what isn't the ancient text: Budge's essays, Plutarch's
+appendix to the *Legends*, the encyclopedia essay printed with Hammurabi, the translator's own
+"Testament of Jacob" at the end of the *Twelve Patriarchs*, de Sacy's Latin extracts after
+Laurence's Enoch. One book, Budge's *Egyptian Heaven and Hell*, was left out entirely: it is
+mostly Budge describing the texts in his own words.
+
+**The check.** 20 planted anachronisms (gunpowder, printed book, clock, pistol) in these texts'
+own passages, at least 18 to be found. 19 found; the miss was a pistol in Hesiod that the lister
+never listed.
+
+In the main run, 5 of 3,682 replies were unreadable: one ran on past its answer, one had a broken
+quote. As in BOM-134, they were kept aside, not used, and the questions asked again. One needed
+three tries.
+
+**The result.** Anachronisms per 10,000 words, with BOM-134's texts alongside:
+
+| Text | Group | In the story | All | 95% range (all) |
+| --- | --- | --- | --- | --- |
+| *Didache* (only 10 passages) | genuine | 0.0 | 0.0 | – |
+| *Sacontala* | genuine | 0.0 | 0.3 | |
+| *Legends of the Gods* | genuine | 0.0 | 0.4 | |
+| Koran, Sale / Rodwell | genuine | 0.0 / 0.3 | 0.7 / 0.8 | |
+| *Seven Tablets of Creation* | genuine | 0.0 | 1.2 | |
+| *Bhagvat-Geeta* | genuine | 0.0 | 1.4 | |
+| Herodotus (BOM-134) | genuine | 0.7 | 1.7 | |
+| *Book of the Dead* | genuine | 0.5 | 2.7 | |
+| Mesoamerican texts (BOM-134) | genuine | 1.8 | 4.3 | |
+| Chinese classics (Legge) | genuine | 1.9 | 4.6 | |
+| Hammurabi | genuine | 0.0 | 7.7 | |
+| *Biblical Antiquities* | genuine | 7.9 | 7.9 | 4.4-11.6 |
+| *Gilgamish* | genuine | 2.6 | 9.4 | 5.2-13.5 |
+| King James histories (BOM-134) | genuine | 4.0 | 9.8 | |
+| Josephus (BOM-134) | genuine | 9.4 | 11.9 | |
+| Odyssey, Iliad (BOM-134) | genuine | 1.7, 2.4 | 15.2, 22.1 | |
+| Hesiod (Elton) | genuine | 12.8* | 17.4* | 8.2-28.2 |
+| Hone's *Apocryphal New Testament* | pseudepigraphon | 6.2* | 7.7* | 3.5-12.8 |
+| Enoch (Laurence, 1821) | pseudepigraphon | 18.8 | 21.6 | 15.0-29.1 |
+| Enoch (Charles, 1917) | pseudepigraphon | 31.3 | 32.0 | 23.7-40.9 |
+| *Jubilees* | pseudepigraphon | 32.9 | 33.6 | 26.2-41.9 |
+| *Twelve Patriarchs* | pseudepigraphon | 32.6 | 33.7 | 24.6-43.5 |
+| Ossian (BOM-134) | fake | 34.6 | 34.6 | 26.5-44.1 |
+| **Book of Mormon** (BOM-134) | | **52.1** | **52.1** | **43.6-61.0** |
+| *Pistis Sophia* | pseudepigraphon | 91.4 | 91.4 | 76.0-109.3 |
+| *Chronicles of Eri*, Spalding (BOM-134) | fake | 124.1, 135.6 | 124.1, 135.6 | |
+
+\* *A fault in my text preparation, found after scoring.* Elton prints long notes among Hesiod's
+verses, and passages that mix verse and note were read as Hesiod's own words. About 22 of
+Hesiod's 25 in-story items come from the notes: Babylonia, the tower of Bel, the books of Hermes,
+Humboldt's Mexican temples, a polyp of Barbados. Hone's introductions leaked the same way, about 10
+of his 25 (the Council of Nice, the Pope, the Book of Common Prayer). Taking those out by hand,
+which is my reading after the fact and not a rerun, Hesiod is about 1.5 in the story and Hone about
+3.7. The table keeps the scored numbers.
+
+Four things come out of it.
+
+**1. Genuine ancient texts stay low, wherever they're from.** Nineteen genuine texts now, from
+Babylon to China: 0 to 22 per 10,000 words in all, and, leaving out Hesiod's notes, 0 to 9.4 in
+the story. Seven have none in the story. One, the short *Didache*, has none at all. So "a real
+ancient text would have zero" is close to true for some texts, if you count only the story. The
+highest totals are still translators' words: Pope's "steel", Thompson's "mead" and "ruby" in
+*Gilgamish*, "corn" and "money" in King's Hammurabi.
+
+**2. Books that claim to be older than they are come out high.** Read against the setting they
+claim, Enoch, *Jubilees* and the *Twelve Patriarchs* sit at 22 to 34, level with Ossian. In
+Enoch, the man before the Flood has books and ink, swords, iron, horses and chariots. *Jubilees*
+has Mount Zion and "Ur of the Chaldees" in Abraham's youth. The *Twelve Patriarchs* has Jacob's sons
+quoting "the book of Enoch" and speaking of the high priest's vestments. The measure is picking up
+what it should: a text not written in the setting it claims.
+
+**3. The book is above all of them but one.** At 52, the book is above every genuine text (19 of
+19) and five of the six pseudepigrapha. Only *Pistis Sophia* is higher (91). Nearly all of
+*Pistis Sophia*'s count is its own cosmology, "the Treasury of the Light", the aeons, "the Virgin of
+Light", judged against Jesus and his disciples on the Mount of Olives, AD 30-45. That is the coder treating doctrine as things, the same
+weakness as the book's 79 religious words in BOM-134. With those words taken out, the book was
+about 33, right in the middle of Enoch, *Jubilees* and the *Twelve Patriarchs*.
+
+**4. The translator matters, sometimes.** Sale's and Rodwell's Korans, a century apart, come out
+the same (0.7 and 0.8). The two Enochs don't: Laurence's 1821 version is at 22, Charles's 1917
+version at 32. Their ranges overlap (15-29 and 24-41), so this may be partly chance. But it means a
+text's number can move by a third or more on the translation alone.
+
+**What it means, and what it doesn't.** With 19 genuine texts, the book is still above every one,
+by more than double. It sits with the books that were written later than the setting they claim,
+and with the known fakes. This measure can't tell those two apart: Enoch is truly ancient, just not
+from before the Flood, and Ossian is from the 1760s. So the result is that the book's things fit
+its claimed setting (Mesoamerica, 600 BC to AD 421, as BOM-113 set it) about as badly as the
+pseudepigrapha's things fit theirs. It says nothing about when the book was written.
+
+What it doesn't show:
+
+- Every code is one model's (simulated judging), as in BOM-134.
+- The note leak in Hesiod and Hone. It inflates two texts, one genuine and one pseudepigraphon, and
+  it doesn't change any ranking that matters here. But it's a fault, and a rerun would have to cut
+  the notes out by page layout, not by passage.
+- Doctrine counted as things inflates *Pistis Sophia* and the book alike. The figure-and-doctrine
+  rerun BOM-134 named would sharpen both.
+- The *Didache* gave only 10 passages, too few for a range.
+
+Commands: `python -m lab.ancient_anachronisms2 score` (`data/lab/setting/
+ancient_anachronisms_wave2/result.json`). Card, jobs and answers are private
+(`data/private/lab/owner/2026-11-29-ancient-anachronisms-wave2/`).

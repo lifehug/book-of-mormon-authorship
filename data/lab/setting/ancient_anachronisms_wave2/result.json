@@ -1,0 +1,1849 @@
+{
+ "label": "simulated judging by an AI model (sonnet lists, sonnet codes)",
+ "answers": {
+  "list": {
+   "jobs": 1841,
+   "answered": 1841,
+   "open": 0,
+   "unreadable": 0
+  },
+  "code": {
+   "jobs": 1740,
+   "answered": 1740,
+   "open": 0,
+   "unreadable": 0
+  }
+ },
+ "check": {
+  "label": "simulated judging by an AI model",
+  "answers": {
+   "check_list": {
+    "jobs": 20,
+    "answered": 20,
+    "open": 0,
+    "unreadable": 0
+   },
+   "check_code": {
+    "jobs": 20,
+    "answered": 20,
+    "open": 0,
+    "unreadable": 0
+   }
+  },
+  "plants": 20,
+  "not_own_text": 0,
+  "found": 19,
+  "share": 0.95,
+  "bar": 0.9,
+  "passed": true,
+  "by_kind": {
+   "gunpowder": [
+    5,
+    5
+   ],
+   "printed_book": [
+    5,
+    5
+   ],
+   "clock": [
+    5,
+    5
+   ],
+   "pistol": [
+    4,
+    5
+   ]
+  },
+  "missed": [
+   "plant|pistol|hesiod_elton_1815|63"
+  ]
+ },
+ "texts": {
+  "seven_tablets_king_1902": {
+   "group": "genuine",
+   "setting": "Babylonia (southern Mesopotamia) of the late second millennium BC, where the poem was told; its story is set at the creation of the world, among the gods",
+   "passages_sampled": 28,
+   "passages_not_own_text": 0,
+   "passages_scored": 28,
+   "words_scored": 8400,
+   "items_coded": 342,
+   "codes": {
+    "ATTESTED": 294,
+    "CANNOT_TELL": 47,
+    "NOT_ATTESTED_THERE_THEN": 1
+   },
+   "anachronisms": {
+    "in_the_story": 0,
+    "translation_word": 1,
+    "all": 1
+   },
+   "per_10k": {
+    "in_the_story": 0.0,
+    "translation_word": 1.19,
+    "all": 1.19
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     0.0
+    ],
+    "translation_word": [
+     0.0,
+     3.57
+    ],
+    "all": [
+     0.0,
+     3.57
+    ]
+   },
+   "passages_with_any": 1,
+   "top_items": [
+    {
+     "item": "zodiac",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "hammurabi_king_1915": {
+   "group": "genuine",
+   "setting": "Babylon under King Hammurabi, about 1792-1750 BC",
+   "passages_sampled": 39,
+   "passages_not_own_text": 0,
+   "passages_scored": 39,
+   "words_scored": 11700,
+   "items_coded": 576,
+   "codes": {
+    "ATTESTED": 556,
+    "CANNOT_TELL": 11,
+    "NOT_ATTESTED_THERE_THEN": 9
+   },
+   "anachronisms": {
+    "in_the_story": 0,
+    "translation_word": 9,
+    "all": 9
+   },
+   "per_10k": {
+    "in_the_story": 0.0,
+    "translation_word": 7.69,
+    "all": 7.69
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     0.0
+    ],
+    "translation_word": [
+     2.56,
+     13.68
+    ],
+    "all": [
+     2.56,
+     13.68
+    ]
+   },
+   "passages_with_any": 7,
+   "top_items": [
+    {
+     "item": "corn",
+     "kind": "TRANSLATION_WORD",
+     "n": 3
+    },
+    {
+     "item": "major domus",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "corn-field",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "gold mina",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "money",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "seed-corn",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "water-wheel",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "gilgamish_thompson_1928": {
+   "group": "genuine",
+   "setting": "southern Mesopotamia (Uruk and the lands around it) in the early third millennium BC, the age of King Gilgamesh, as the epic tells it (its versions were written about 1800-1100 BC)",
+   "passages_sampled": 64,
+   "passages_not_own_text": 0,
+   "passages_scored": 64,
+   "words_scored": 19200,
+   "items_coded": 878,
+   "codes": {
+    "ATTESTED": 658,
+    "NOT_ATTESTED_THERE_THEN": 18,
+    "CANNOT_TELL": 202
+   },
+   "anachronisms": {
+    "in_the_story": 5,
+    "translation_word": 13,
+    "all": 18
+   },
+   "per_10k": {
+    "in_the_story": 2.6,
+    "translation_word": 6.77,
+    "all": 9.38
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     5.73
+    ],
+    "translation_word": [
+     3.65,
+     10.42
+    ],
+    "all": [
+     5.21,
+     13.54
+    ]
+   },
+   "passages_with_any": 16,
+   "top_items": [
+    {
+     "item": "mead",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "ruby",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "wine-maker",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "brass",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "cymbals",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "seigneur",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "glaives",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "mules",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "steeds",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "stallion",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "spur",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "wine",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "hades",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "necklet of sapphires",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "book_of_the_dead_budge_1895": {
+   "group": "genuine",
+   "setting": "Egypt of the New Kingdom (the Papyrus of Ani, about 1250 BC), and the Egyptian underworld it describes",
+   "passages_sampled": 140,
+   "passages_not_own_text": 4,
+   "passages_scored": 136,
+   "words_scored": 40800,
+   "items_coded": 2334,
+   "codes": {
+    "ATTESTED": 2125,
+    "CANNOT_TELL": 198,
+    "NOT_ATTESTED_THERE_THEN": 11
+   },
+   "anachronisms": {
+    "in_the_story": 2,
+    "translation_word": 9,
+    "all": 11
+   },
+   "per_10k": {
+    "in_the_story": 0.49,
+    "translation_word": 2.21,
+    "all": 2.7
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     1.23
+    ],
+    "translation_word": [
+     0.74,
+     4.17
+    ],
+    "all": [
+     0.98,
+     4.66
+    ]
+   },
+   "passages_with_any": 9,
+   "top_items": [
+    {
+     "item": "emerald",
+     "kind": "TRANSLATION_WORD",
+     "n": 3
+    },
+    {
+     "item": "ph\u0153nix",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "slab of steel",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "greek deities",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "pylon-shaped pectorals",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "mother-of-emerald",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "emeralds",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "sapphire",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "angels of destruction",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "legends_of_the_gods_budge_1912": {
+   "group": "genuine",
+   "setting": "Egypt of the Pharaohs (texts written from the New Kingdom to the Ptolemaic period, about 1500-30 BC); their stories are set among the gods and the early kings",
+   "passages_sampled": 82,
+   "passages_not_own_text": 0,
+   "passages_scored": 82,
+   "words_scored": 24600,
+   "items_coded": 1428,
+   "codes": {
+    "ATTESTED": 1264,
+    "CANNOT_TELL": 163,
+    "NOT_ATTESTED_THERE_THEN": 1
+   },
+   "anachronisms": {
+    "in_the_story": 0,
+    "translation_word": 1,
+    "all": 1
+   },
+   "per_10k": {
+    "in_the_story": 0.0,
+    "translation_word": 0.41,
+    "all": 0.41
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     0.0
+    ],
+    "translation_word": [
+     0.0,
+     1.22
+    ],
+    "all": [
+     0.0,
+     1.22
+    ]
+   },
+   "passages_with_any": 1,
+   "top_items": [
+    {
+     "item": "khenem",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "didache_hoole_1894": {
+   "group": "genuine",
+   "setting": "the early Christian communities of Syria or Palestine, about AD 50-120",
+   "passages_sampled": 10,
+   "passages_not_own_text": 0,
+   "passages_scored": 10,
+   "words_scored": 3000,
+   "items_coded": 94,
+   "codes": {
+    "CANNOT_TELL": 7,
+    "ATTESTED": 87
+   },
+   "anachronisms": {
+    "in_the_story": 0,
+    "translation_word": 0,
+    "all": 0
+   },
+   "per_10k": {
+    "in_the_story": 0.0,
+    "translation_word": 0.0,
+    "all": 0.0
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     0.0
+    ],
+    "translation_word": [
+     0.0,
+     0.0
+    ],
+    "all": [
+     0.0,
+     0.0
+    ]
+   },
+   "passages_with_any": 0,
+   "top_items": []
+  },
+  "biblical_antiquities_james_1917": {
+   "group": "genuine",
+   "setting": "the ancient Near East from Adam to the death of Saul, as the book tells the history (written in Judea about AD 70-150)",
+   "passages_sampled": 106,
+   "passages_not_own_text": 0,
+   "passages_scored": 106,
+   "words_scored": 31800,
+   "items_coded": 1160,
+   "codes": {
+    "ATTESTED": 799,
+    "CANNOT_TELL": 336,
+    "NOT_ATTESTED_THERE_THEN": 25
+   },
+   "anachronisms": {
+    "in_the_story": 25,
+    "translation_word": 0,
+    "all": 25
+   },
+   "per_10k": {
+    "in_the_story": 7.86,
+    "translation_word": 0.0,
+    "all": 7.86
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     4.72,
+     11.95
+    ],
+    "translation_word": [
+     0.0,
+     0.0
+    ],
+    "all": [
+     4.4,
+     11.64
+    ]
+   },
+   "passages_with_any": 19,
+   "top_items": [
+    {
+     "item": "hell",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "holy nymphs",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "book of the kings",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "ark",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "costum",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "feast of tabernacles",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "sion",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "synagogue",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "pillar of cloud",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "manna",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "synagogues",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "tabernacle",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "ark of the covenant",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "demonstration and the truth",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "horsemen",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    }
+   ]
+  },
+  "hesiod_elton_1815": {
+   "group": "genuine",
+   "setting": "archaic Greece (Boeotia), about 700 BC, Hesiod's own time; the Theogony tells of the gods' generations",
+   "passages_sampled": 140,
+   "passages_not_own_text": 75,
+   "passages_scored": 65,
+   "words_scored": 19500,
+   "items_coded": 794,
+   "codes": {
+    "ATTESTED": 558,
+    "CANNOT_TELL": 202,
+    "NOT_ATTESTED_THERE_THEN": 34
+   },
+   "anachronisms": {
+    "in_the_story": 25,
+    "translation_word": 9,
+    "all": 34
+   },
+   "per_10k": {
+    "in_the_story": 12.82,
+    "translation_word": 4.62,
+    "all": 17.44
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     4.1,
+     24.1
+    ],
+    "translation_word": [
+     2.05,
+     7.69
+    ],
+    "all": [
+     8.21,
+     28.21
+    ]
+   },
+   "passages_with_any": 18,
+   "top_items": [
+    {
+     "item": "brass",
+     "kind": "TRANSLATION_WORD",
+     "n": 3
+    },
+    {
+     "item": "coins",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "ark",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "frankincense",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "portico",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "barbadoes",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "judgment-hall",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "light-houses",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "hieroglyphical sculptures",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "mexican temples",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "palace",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "patriarch",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "sacred bull",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "tower of bel",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "bel-on",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    }
+   ]
+  },
+  "sacontala_jones_1792": {
+   "group": "genuine",
+   "setting": "ancient India (the Ganges plain and the Himalayan hermitages) in the legendary age of King Dushyanta, as the play tells it (Kalidasa wrote about AD 400)",
+   "passages_sampled": 106,
+   "passages_not_own_text": 0,
+   "passages_scored": 106,
+   "words_scored": 31800,
+   "items_coded": 1459,
+   "codes": {
+    "ATTESTED": 1162,
+    "CANNOT_TELL": 296,
+    "NOT_ATTESTED_THERE_THEN": 1
+   },
+   "anachronisms": {
+    "in_the_story": 0,
+    "translation_word": 1,
+    "all": 1
+   },
+   "per_10k": {
+    "in_the_story": 0.0,
+    "translation_word": 0.31,
+    "all": 0.31
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     0.0
+    ],
+    "translation_word": [
+     0.0,
+     0.94
+    ],
+    "all": [
+     0.0,
+     0.94
+    ]
+   },
+   "passages_with_any": 1,
+   "top_items": [
+    {
+     "item": "envenomed javelin",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "bhagvat_geeta_wilkins_1785": {
+   "group": "genuine",
+   "setting": "the battlefield of Kurukshetra in ancient northern India, on the eve of the Mahabharata war, as the poem tells it (composed about 400 BC-AD 200)",
+   "passages_sampled": 70,
+   "passages_not_own_text": 0,
+   "passages_scored": 70,
+   "words_scored": 21000,
+   "items_coded": 421,
+   "codes": {
+    "ATTESTED": 330,
+    "CANNOT_TELL": 88,
+    "NOT_ATTESTED_THERE_THEN": 3
+   },
+   "anachronisms": {
+    "in_the_story": 0,
+    "translation_word": 3,
+    "all": 3
+   },
+   "per_10k": {
+    "in_the_story": 0.0,
+    "translation_word": 1.43,
+    "all": 1.43
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     0.0
+    ],
+    "translation_word": [
+     0.0,
+     3.81
+    ],
+    "all": [
+     0.0,
+     3.81
+    ]
+   },
+   "passages_with_any": 2,
+   "top_items": [
+    {
+     "item": "pand\u00e9\u00e9t",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "mansions",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "universal wheel of time",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "legge_chinese_classics": {
+   "group": "genuine",
+   "setting": "China of the Zhou dynasty (Confucius about 551-479 BC, Mencius about 372-289 BC); the Book of Documents and the Book of Poetry reach back to the legendary emperors Yao and Shun and to the Xia, Shang and early Zhou, judged at the time each passage tells of",
+   "passages_sampled": 140,
+   "passages_not_own_text": 1,
+   "passages_scored": 139,
+   "words_scored": 41700,
+   "items_coded": 1878,
+   "codes": {
+    "ATTESTED": 1537,
+    "CANNOT_TELL": 322,
+    "NOT_ATTESTED_THERE_THEN": 19
+   },
+   "anachronisms": {
+    "in_the_story": 8,
+    "translation_word": 11,
+    "all": 19
+   },
+   "per_10k": {
+    "in_the_story": 1.92,
+    "translation_word": 2.64,
+    "all": 4.56
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.24,
+     4.56
+    ],
+    "translation_word": [
+     1.2,
+     4.32
+    ],
+    "all": [
+     1.92,
+     7.91
+    ]
+   },
+   "passages_with_any": 12,
+   "top_items": [
+    {
+     "item": "corn",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "royal highnesses",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "fine silver",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "taels",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "steel points",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "zodiacal spaces",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "president of the four",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "twelve pastors",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "general regulator",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "minister of works",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "minister of agriculture",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "throne",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "four seas",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "seven-shrined temple",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "son of heaven",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    }
+   ]
+  },
+  "koran_rodwell_1861": {
+   "group": "genuine",
+   "setting": "Arabia in the lifetime of Muhammad (about AD 610-632); its stories of earlier prophets are set in the ancient Near East at their own times",
+   "passages_sampled": 140,
+   "passages_not_own_text": 8,
+   "passages_scored": 132,
+   "words_scored": 39600,
+   "items_coded": 854,
+   "codes": {
+    "CANNOT_TELL": 213,
+    "ATTESTED": 638,
+    "NOT_ATTESTED_THERE_THEN": 3
+   },
+   "anachronisms": {
+    "in_the_story": 1,
+    "translation_word": 2,
+    "all": 3
+   },
+   "per_10k": {
+    "in_the_story": 0.25,
+    "translation_word": 0.51,
+    "all": 0.76
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     0.0,
+     0.76
+    ],
+    "translation_word": [
+     0.0,
+     1.26
+    ],
+    "all": [
+     0.0,
+     1.77
+    ]
+   },
+   "passages_with_any": 3,
+   "top_items": [
+    {
+     "item": "paradise",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "kebla",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "liege lord",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    }
+   ]
+  },
+  "enoch_laurence_1821": {
+   "group": "pseudepigraphon",
+   "setting": "the world before the Flood, in the days of Enoch and Noah (Genesis 5-9), and Enoch's visions of heaven, as the book claims (written in Judea about 300-100 BC)",
+   "passages_sampled": 133,
+   "passages_not_own_text": 0,
+   "passages_scored": 133,
+   "words_scored": 39900,
+   "items_coded": 1444,
+   "codes": {
+    "NOT_ATTESTED_THERE_THEN": 86,
+    "CANNOT_TELL": 553,
+    "ATTESTED": 805
+   },
+   "anachronisms": {
+    "in_the_story": 75,
+    "translation_word": 11,
+    "all": 86
+   },
+   "per_10k": {
+    "in_the_story": 18.8,
+    "translation_word": 2.76,
+    "all": 21.55
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     12.53,
+     26.07
+    ],
+    "translation_word": [
+     1.25,
+     4.51
+    ],
+    "all": [
+     15.04,
+     29.07
+    ]
+   },
+   "passages_with_any": 46,
+   "top_items": [
+    {
+     "item": "book",
+     "kind": "IN_THE_STORY",
+     "n": 7
+    },
+    {
+     "item": "sword",
+     "kind": "IN_THE_STORY",
+     "n": 5
+    },
+    {
+     "item": "lord of spirits",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    },
+    {
+     "item": "horses",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "chariots",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "elect one",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "hell",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "coat of mail",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "brass",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "iron",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "ink",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "chariot",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "books",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "tigers",
+     "kind": "TRANSLATION_WORD",
+     "n": 2
+    },
+    {
+     "item": "mount sinai",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    }
+   ]
+  },
+  "enoch_charles_1917": {
+   "group": "pseudepigraphon",
+   "setting": "the world before the Flood, in the days of Enoch and Noah (Genesis 5-9), and Enoch's visions of heaven, as the book claims (written in Judea about 300-100 BC)",
+   "passages_sampled": 128,
+   "passages_not_own_text": 0,
+   "passages_scored": 128,
+   "words_scored": 38400,
+   "items_coded": 1518,
+   "codes": {
+    "NOT_ATTESTED_THERE_THEN": 123,
+    "ATTESTED": 807,
+    "CANNOT_TELL": 588
+   },
+   "anachronisms": {
+    "in_the_story": 120,
+    "translation_word": 3,
+    "all": 123
+   },
+   "per_10k": {
+    "in_the_story": 31.25,
+    "translation_word": 0.78,
+    "all": 32.03
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     22.92,
+     40.1
+    ],
+    "translation_word": [
+     0.0,
+     1.82
+    ],
+    "all": [
+     23.7,
+     40.89
+    ]
+   },
+   "passages_with_any": 55,
+   "top_items": [
+    {
+     "item": "sword",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "books",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "lord of spirits",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "giants",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    },
+    {
+     "item": "book",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    },
+    {
+     "item": "son of man",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "iron",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "tin",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "horses",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "chariot",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "king of kings",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "erythraean sea",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "elect one",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "sheol",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "cherubic",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    }
+   ]
+  },
+  "jubilees_charles_1917": {
+   "group": "pseudepigraphon",
+   "setting": "Mount Sinai in the time of Moses, where an angel tells the history from the creation to the exodus, as the book claims; each passage judged at the time it tells of (written in Judea about 160-150 BC)",
+   "passages_sampled": 140,
+   "passages_not_own_text": 0,
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "items_coded": 1606,
+   "codes": {
+    "CANNOT_TELL": 473,
+    "ATTESTED": 992,
+    "NOT_ATTESTED_THERE_THEN": 141
+   },
+   "anachronisms": {
+    "in_the_story": 138,
+    "translation_word": 3,
+    "all": 141
+   },
+   "per_10k": {
+    "in_the_story": 32.86,
+    "translation_word": 0.71,
+    "all": 33.57
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     25.48,
+     40.71
+    ],
+    "translation_word": [
+     0.0,
+     1.9
+    ],
+    "all": [
+     26.19,
+     41.9
+    ]
+   },
+   "passages_with_any": 68,
+   "top_items": [
+    {
+     "item": "heavenly tables",
+     "kind": "IN_THE_STORY",
+     "n": 9
+    },
+    {
+     "item": "ur of the chaldees",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "mount zion",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    },
+    {
+     "item": "sheol",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    },
+    {
+     "item": "river t\u00een\u00e2",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    },
+    {
+     "item": "angels of sanctification",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "jubilee",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "camels",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "pharaoh",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "moab",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "ammon",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "feast of weeks",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "india",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "g\u00e2d\u00eer",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "place of condemnation",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    }
+   ]
+  },
+  "twelve_patriarchs_1791": {
+   "group": "pseudepigraphon",
+   "setting": "Egypt at the deaths of Jacob's twelve sons, in the patriarchal age (early in the second millennium BC as the Bible dates it), as the book claims (written about 200 BC-AD 200)",
+   "passages_sampled": 95,
+   "passages_not_own_text": 0,
+   "passages_scored": 95,
+   "words_scored": 28500,
+   "items_coded": 864,
+   "codes": {
+    "ATTESTED": 561,
+    "CANNOT_TELL": 207,
+    "NOT_ATTESTED_THERE_THEN": 96
+   },
+   "anachronisms": {
+    "in_the_story": 93,
+    "translation_word": 3,
+    "all": 96
+   },
+   "per_10k": {
+    "in_the_story": 32.63,
+    "translation_word": 1.05,
+    "all": 33.68
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     24.21,
+     42.46
+    ],
+    "translation_word": [
+     0.0,
+     2.46
+    ],
+    "all": [
+     24.56,
+     43.51
+    ]
+   },
+   "passages_with_any": 50,
+   "top_items": [
+    {
+     "item": "israel",
+     "kind": "IN_THE_STORY",
+     "n": 12
+    },
+    {
+     "item": "ishmaelites",
+     "kind": "IN_THE_STORY",
+     "n": 4
+    },
+    {
+     "item": "book of enoch",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "high priests",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "priesthood",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "vail of the temple",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "temple",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "lord's house",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "eunuchs",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "gentiles",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "eunuch",
+     "kind": "IN_THE_STORY",
+     "n": 2
+    },
+    {
+     "item": "bethlehem",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "chief priest",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "corn",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "enoch's writings",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    }
+   ]
+  },
+  "hone_apocryphal_nt_1820": {
+   "group": "pseudepigraphon",
+   "setting": "Judea and the eastern Mediterranean in the time of Jesus and the apostles, about 4 BC-AD 67, as the books claim (written in the second to fourth centuries AD, some later)",
+   "passages_sampled": 140,
+   "passages_not_own_text": 5,
+   "passages_scored": 135,
+   "words_scored": 40500,
+   "items_coded": 1140,
+   "codes": {
+    "ATTESTED": 974,
+    "CANNOT_TELL": 135,
+    "NOT_ATTESTED_THERE_THEN": 31
+   },
+   "anachronisms": {
+    "in_the_story": 25,
+    "translation_word": 6,
+    "all": 31
+   },
+   "per_10k": {
+    "in_the_story": 6.17,
+    "translation_word": 1.48,
+    "all": 7.65
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     2.72,
+     10.86
+    ],
+    "translation_word": [
+     0.25,
+     2.96
+    ],
+    "all": [
+     3.46,
+     12.84
+    ]
+   },
+   "passages_with_any": 15,
+   "top_items": [
+    {
+     "item": "cross",
+     "kind": "IN_THE_STORY",
+     "n": 3
+    },
+    {
+     "item": "iron combs",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "rabbins",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "churchyards",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "matarea",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "pharoah",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "gospel of the infancy",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "gospel of perfection",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "lady st. mary",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "coat",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "highness",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "beadle",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "paper",
+     "kind": "TRANSLATION_WORD",
+     "n": 1
+    },
+    {
+     "item": "prince of hell",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    },
+    {
+     "item": "councils",
+     "kind": "IN_THE_STORY",
+     "n": 1
+    }
+   ]
+  },
+  "pistis_sophia_mead_1921": {
+   "group": "pseudepigraphon",
+   "setting": "Jesus and his disciples on the Mount of Olives after the resurrection, about AD 30-45, as the text claims (written in Egypt about AD 250-350)",
+   "passages_sampled": 140,
+   "passages_not_own_text": 0,
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "items_coded": 1304,
+   "codes": {
+    "ATTESTED": 675,
+    "NOT_ATTESTED_THERE_THEN": 384,
+    "CANNOT_TELL": 245
+   },
+   "anachronisms": {
+    "in_the_story": 384,
+    "translation_word": 0,
+    "all": 384
+   },
+   "per_10k": {
+    "in_the_story": 91.43,
+    "translation_word": 0.0,
+    "all": 91.43
+   },
+   "ci95_per_10k": {
+    "in_the_story": [
+     74.52,
+     108.81
+    ],
+    "translation_word": [
+     0.0,
+     0.0
+    ],
+    "all": [
+     75.95,
+     109.29
+    ]
+   },
+   "passages_with_any": 101,
+   "top_items": [
+    {
+     "item": "treasury of the light",
+     "kind": "IN_THE_STORY",
+     "n": 21
+    },
+    {
+     "item": "light-kingdom",
+     "kind": "IN_THE_STORY",
+     "n": 16
+    },
+    {
+     "item": "thirteenth \u00e6on",
+     "kind": "IN_THE_STORY",
+     "n": 10
+    },
+    {
+     "item": "virgin of light",
+     "kind": "IN_THE_STORY",
+     "n": 9
+    },
+    {
+     "item": "\u00e6ons",
+     "kind": "IN_THE_STORY",
+     "n": 8
+    },
+    {
+     "item": "chaos",
+     "kind": "IN_THE_STORY",
+     "n": 8
+    },
+    {
+     "item": "twelve \u00e6ons",
+     "kind": "IN_THE_STORY",
+     "n": 7
+    },
+    {
+     "item": "light-stream",
+     "kind": "IN_THE_STORY",
+     "n": 7
+    },
+    {
+     "item": "receivers",
+     "kind": "IN_THE_STORY",
+     "n": 7
+    },
+    {
+     "item": "way of the midst",
+     "kind": "IN_THE_STORY",
+     "n": 7
+    },
+    {
+     "item": "first mystery",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "region of the right",
+     "kind": "IN_THE_STORY",
+     "n": 6
+    },
+    {
+     "item": "saviours",
+     "kind": "IN_THE_STORY",
+     "n": 5
+    },
+    {
+     "item": "five trees",
+     "kind": "IN_THE_STORY",
+     "n": 5
+    },
+    {
+     "item": "amente",
+     "kind": "IN_THE_STORY",
+     "n": 5
+    }
+   ]
+  }
+ },
+ "comparison": {
+  "by_kind": {
+   "all": {
+    "groups": {
+     "genuine": {
+      "texts": {
+       "didache_hoole_1894": 0.0,
+       "sacontala_jones_1792": 0.31,
+       "legends_of_the_gods_budge_1912": 0.41,
+       "koran_sale": 0.73,
+       "koran_rodwell_1861": 0.76,
+       "seven_tablets_king_1902": 1.19,
+       "bhagvat_geeta_wilkins_1785": 1.43,
+       "herodotus_beloe_1791": 1.72,
+       "book_of_the_dead_budge_1895": 2.7,
+       "mesoamerican_native": 4.26,
+       "legge_chinese_classics": 4.56,
+       "hammurabi_king_1915": 7.69,
+       "biblical_antiquities_james_1917": 7.86,
+       "gilgamish_thompson_1928": 9.38,
+       "kjv_ot_histories": 9.76,
+       "josephus_antiquities_1_11": 11.85,
+       "pope_odyssey": 15.24,
+       "hesiod_elton_1815": 17.44,
+       "pope_iliad": 22.14
+      },
+      "range": [
+       0.0,
+       22.14
+      ],
+      "with_zero": 1
+     },
+     "pseudepigraphon": {
+      "texts": {
+       "hone_apocryphal_nt_1820": 7.65,
+       "enoch_laurence_1821": 21.55,
+       "enoch_charles_1917": 32.03,
+       "jubilees_charles_1917": 33.57,
+       "twelve_patriarchs_1791": 33.68,
+       "pistis_sophia_mead_1921": 91.43
+      },
+      "range": [
+       7.65,
+       91.43
+      ],
+      "with_zero": 0
+     },
+     "decoy": {
+      "texts": {
+       "ossian_macpherson": 34.56,
+       "chronicles_of_eri": 124.13,
+       "spalding_manuscript": 135.56
+      },
+      "range": [
+       34.56,
+       135.56
+      ],
+      "with_zero": 0
+     }
+    },
+    "book": 52.14,
+    "book_above": {
+     "genuine": 19,
+     "pseudepigraphon": 5,
+     "decoy": 1
+    },
+    "of": {
+     "genuine": 19,
+     "pseudepigraphon": 6,
+     "decoy": 3
+    }
+   },
+   "in_the_story": {
+    "groups": {
+     "genuine": {
+      "texts": {
+       "koran_sale": 0.0,
+       "seven_tablets_king_1902": 0.0,
+       "hammurabi_king_1915": 0.0,
+       "legends_of_the_gods_budge_1912": 0.0,
+       "didache_hoole_1894": 0.0,
+       "sacontala_jones_1792": 0.0,
+       "bhagvat_geeta_wilkins_1785": 0.0,
+       "koran_rodwell_1861": 0.25,
+       "book_of_the_dead_budge_1895": 0.49,
+       "herodotus_beloe_1791": 0.69,
+       "pope_odyssey": 1.67,
+       "mesoamerican_native": 1.77,
+       "legge_chinese_classics": 1.92,
+       "pope_iliad": 2.38,
+       "gilgamish_thompson_1928": 2.6,
+       "kjv_ot_histories": 4.05,
+       "biblical_antiquities_james_1917": 7.86,
+       "josephus_antiquities_1_11": 9.37,
+       "hesiod_elton_1815": 12.82
+      },
+      "range": [
+       0.0,
+       12.82
+      ],
+      "with_zero": 7
+     },
+     "pseudepigraphon": {
+      "texts": {
+       "hone_apocryphal_nt_1820": 6.17,
+       "enoch_laurence_1821": 18.8,
+       "enoch_charles_1917": 31.25,
+       "twelve_patriarchs_1791": 32.63,
+       "jubilees_charles_1917": 32.86,
+       "pistis_sophia_mead_1921": 91.43
+      },
+      "range": [
+       6.17,
+       91.43
+      ],
+      "with_zero": 0
+     },
+     "decoy": {
+      "texts": {
+       "ossian_macpherson": 34.56,
+       "chronicles_of_eri": 124.13,
+       "spalding_manuscript": 135.56
+      },
+      "range": [
+       34.56,
+       135.56
+      ],
+      "with_zero": 0
+     }
+    },
+    "book": 52.14,
+    "book_above": {
+     "genuine": 19,
+     "pseudepigraphon": 5,
+     "decoy": 1
+    },
+    "of": {
+     "genuine": 19,
+     "pseudepigraphon": 6,
+     "decoy": 3
+    }
+   }
+  },
+  "translator_pairs": {
+   "koran": {
+    "koran_sale": {
+     "in_the_story": 0.0,
+     "translation_word": 0.73,
+     "all": 0.73
+    },
+    "koran_rodwell_1861": {
+     "in_the_story": 0.25,
+     "translation_word": 0.51,
+     "all": 0.76
+    }
+   },
+   "enoch": {
+    "enoch_laurence_1821": {
+     "in_the_story": 18.8,
+     "translation_word": 2.76,
+     "all": 21.55
+    },
+    "enoch_charles_1917": {
+     "in_the_story": 31.25,
+     "translation_word": 0.78,
+     "all": 32.03
+    }
+   }
+  },
+  "note": "wave 1 rows from data/lab/setting/ancient_anachronisms/result.json; the Book of Mormon was read once, in wave 1"
+ },
+ "config_sha256": "5376561079904360101f59a72b2c89f25953fb1879d22ed8345949c51ab9ec1f",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "34d8e3a8c8f4c1bef2673a26c8eba6a0edaeb180"
+}
