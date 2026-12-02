@@ -2527,6 +2527,35 @@ I have not done that. The cheaper way to test the Joseph Smith lead is to score 
 neither encoder has seen with the snapshots I already have, no new training. Every snapshot is
 kept.
 
+**Three more writers, and the lead goes (2026-12-02).** I looked for more people who wrote in both
+voices, under BOM-99's rules unchanged: at least 5,000 words a side, the two voices separable, and
+never trained on by either encoder. Three qualified:
+
+- **Ellen G. White:** her 1858 visions, and the plain chapters of her 1860 autobiography.
+- **Andrew Jackson Davis:** the trance lectures of 1847, and *The Magic Staff* of 1857.
+- **William Blake:** *Jerusalem*, which he said was dictated to him, and his own letters.
+
+Richard Brothers missed: only 3,745 words of visions. 39 other names are listed with the reason
+each was left out. Card written first; nothing was trained, the kept snapshots just read the new
+writers.
+
+Across the voice, on the seven writers neither encoder ever saw (Joseph Smith, Wroe, Trapnel,
+Snowden, White, Davis, Blake):
+
+| Encoder | Found across the voice (95% range) |
+| --- | --- |
+| Second encoder | 0.73 (0.68 to 0.77) |
+| New, best snapshot (250 steps) | 0.70 (0.64 to 0.75) |
+| New, fully trained (1,600 steps) | 0.66 |
+| First encoder | 0.66 |
+
+The lead was four writers' worth of luck. With seven, the second encoder is ahead, and no snapshot
+of the new one beats it. The second encoder is especially good on the three new writers, 0.88. The
+earlier runs' numbers came back exactly. So BOM-101 is answered at the size I could train on the
+Mac: training against the voice doesn't help. A full-size run would need a rented GPU, which I
+haven't asked for. Commands: `python -m lab.voiceenc_more embed`, then `score`
+(`data/lab/two_voices/result_voice_encoder_more.json`).
+
 ### The 131 correspondences (BOM-112)
 
 **The claim.** In 2019 Bruce and Brian Dale took Michael Coe's textbook *The Maya* and found 131
