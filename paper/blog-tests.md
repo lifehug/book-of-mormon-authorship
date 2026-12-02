@@ -128,6 +128,7 @@ compares against.
 | BOM-113 | 174 of 226 claimed anachronisms are now confirmed | Roper 2025 | one coder, no control | place and period required; Spalding as control | **Done: holds only loosely (31% strict, 85% loose); the controls match it loosely** |
 | BOM-134 | "If it were ancient, it would have zero anachronisms" | a claim the owner met, 2026 | the book alone | 7 genuine ancient texts in period English, 3 fakes, read the same way (simulated coding) | **Done: genuine texts 0.7 to 22 per 10,000 words (in the story 0 to 9.4); all 3 fakes above all genuine; the book 52, between Ossian (35) and Eri and Spalding (124, 136); the nearest genuine case to the horses is the camels in Genesis** |
 | BOM-136 | The same, with more genuine texts and with books that claim to be older than they are | the owner, 2026 | – | 12 more genuine texts (Babylon, Egypt, India, China) and 6 pseudepigrapha read against their claimed setting (simulated coding) | **Genuine 0 to 22 (19 texts; 7 at zero in the story); Enoch, Jubilees, Twelve Patriarchs 22-34; the book (52) above all genuine and 5 of 6 pseudepigrapha; two Enoch translations 22 and 32** |
+| BOM-137 | The same, counting only things the story's own people have (not notes, quotations, visions, figures or names) | the owner, 2026 | – | every item coded as an anachronism in BOM-134/136, its use read (simulated judging; check 48/48, kappa 0.88) | **Genuine 0-16 (0-4.4 in the story); pseudepigrapha 1.4-10.7 (their anachronisms are mostly in visions); the book 29, all in the story, above all 19 genuine and all 6 pseudepigrapha, below Eri and Spalding** |
 | BOM-114 | The weights in Alma 11 match ancient systems | Welch 1999 | five systems searched | random systems as the baseline; number habits against Bible, modern and Mesoamerican texts | **Part done** |
 | BOM-115 | Its warfare is ancient, or it is mound-builder forts | Vogel 1986 and others | examples | Bible, Josephus, American wars, conquest accounts | **Done** |
 | BOM-116 | Its geography fits Mesoamerica, or the Great Lakes | Sorenson and others | argued from verses | every model against random regions; second design on real terrain | **Both designs' checks failed; not scored on fit; consistency cannot be compared (invented stories state too little geography)** |
@@ -4047,3 +4048,116 @@ What it doesn't show:
 Commands: `python -m lab.ancient_anachronisms2 score` (`data/lab/setting/
 ancient_anachronisms_wave2/result.json`). Card, jobs and answers are private
 (`data/private/lab/owner/2026-11-29-ancient-anachronisms-wave2/`).
+
+### Things the people have, or words in a vision? (BOM-137)
+
+**Why.** BOM-134 and BOM-136 counted every anachronism however the passage used it. That was too
+blunt in three ways. The vineyard of Jacob 5 is an allegory quoted from Zenos, but it counted as a
+vineyard. *Pistis Sophia*'s "Treasury of the Light" is heaven, but it counted as a thing. And the
+notes Elton prints among Hesiod's verses counted as Hesiod. Each can move a text's number, and not
+by the same amount for every text.
+
+**What I tried.** I didn't re-read everything. I took only the items already coded as
+anachronisms in the two runs (2,667 items in 1,019 passages). For each passage, a model got the
+passage, the text's claimed setting and those items, and said how the passage uses each one
+(simulated judging). It picks the first of these that applies:
+
+1. an editor's or translator's **note**, introduction or heading;
+2. **quoted** from another book;
+3. in a **vision**, prophecy, dream or heaven, or teaching about them;
+4. a **figure** of speech: metaphor, simile, parable, proverb;
+5. a bare **name** of a person, people or place;
+6. a **thing** the story's own people have, use, make or meet.
+
+Then three rates, on exactly the same passages and words as before: things only; things plus
+names; and everything but notes (the text's own words).
+
+**The check.** I wrote 12 made-up passages set in Israel about 900 BC, with 48 items, 8 of each
+use. Examples: a musket on the rack (thing), "his anger is as gunpowder" (figure), ships of iron
+in a prophet's dream (vision), pocket-watches in a scroll read aloud (quoted), a mother named
+Washington (name), Niebuhr's *Description of Arabia* cited in a note (note). The bar was 43 of 48
+right. It got 48 of 48. A second model (Opus) re-read 107 real items and agreed at kappa 0.88
+(the bar was 0.6). All 1,019 replies were readable.
+
+**The result.** Per 10,000 words:
+
+| Text | Group | Things | + names | Own words (BOM-136 "all") |
+| --- | --- | --- | --- | --- |
+| *Didache*, *Sacontala* | genuine | 0.0 | 0.0 | 0.0, 0.3 |
+| Book of the Dead, Koran (Rodwell), Herodotus, Legends, Gita, Koran (Sale) | genuine | 0.3-0.7 | 0.3-0.7 | 0.4-2.0 |
+| *Pistis Sophia* | pseudepigraphon | 1.4 | 1.9 | 91.4 |
+| *Seven Tablets*, Mesoamerican texts, Legge | genuine | 1.2-3.4 | 1.2-3.4 | 1.2-4.6 |
+| *The Late War* (1816) | own time | 2.7 | 2.7 | 3.2 |
+| Hone's *Apocryphal New Testament* | pseudepigraphon | 3.0 | 4.2 | 7.2 |
+| Enoch (Charles / Laurence) | pseudepigraphon | 3.7 / 3.8 | 4.4 / 4.3 | 31.5 / 21.3 |
+| *Biblical Antiquities*, Josephus, King James histories | genuine | 4.4-6.4 | 6.0-10.2 | 7.9-11.3 |
+| Hesiod (Elton), Hammurabi, *Gilgamish* | genuine | 7.2-7.8 | 7.7-8.7 | 7.7-9.2 |
+| *Twelve Patriarchs*, *Jubilees* | pseudepigraphon | 9.5, 10.7 | 13.7, 25.5 | 33.7, 33.6 |
+| Odyssey, Iliad (Pope) | genuine | 11.0, 15.7 | 12.6, 18.3 | 15.2, 22.1 |
+| Ossian | fake | 19.9 | 23.8 | 31.6 |
+| **Book of Mormon** | | **29.1** (22.4-36.0) | **34.1** | **52.1** |
+| *Chronicles of Eri*, Spalding | fake | 70.4, 111.6 | 118.7, 123.0 | 122.4, 133.3 |
+
+Things split the way BOM-134 split them, in the story versus a translator's word:
+
+- **Genuine texts, things in the story:** 0 to 4.4 per 10,000. Pope's Homer is high only on his
+  English: Iliad 14.3 translator's words, 1.4 in the story.
+- **Pseudepigrapha, things in the story:** 1.4 to 10.0.
+- **The book:** 29.1, all of it in the story. Not one of the book's 219 items was a translator's
+  word, a note, or a word for something else.
+
+Four things come out of it.
+
+**1. The pseudepigrapha fall a long way, and the book much less.** Enoch went from 22-32 down to
+under 4. Its horses, chariots, iron and swords are in Enoch's visions of the end, not in his
+house. *Pistis Sophia* went from 91 to 1.4: 370 of its 384 items are heaven ("the Treasury of the
+Light", the aeons). *Jubilees* kept the most, 10.7: camels, frankincense, the Levites, and the
+feasts of weeks and tabernacles kept in the patriarchs' own day. The book went from 52 to 29. Of its
+219 items, 44 are in visions (the Gentiles, the Messiah, Zion), 24 quoted (Isaiah's wine and
+sackcloth, Zenos's vineyard), 21 names (Jerusalem, the house of Israel, Zarahemla), 8 figures (the
+hen and her chickens, the anchor), and 122 things the people have.
+
+**2. On things alone, the book is now further from the pseudepigrapha, not closer.** In BOM-136
+the book (52) was in the same range as Enoch, *Jubilees* and the *Twelve Patriarchs* (22-34), about
+one and a half times the highest. On things the people have, it is 29 against their 1.4 to 10.7:
+nearly three times the highest. Ossian (19.9) is now below it too. Only Eri and Spalding are higher.
+On this rate the book is above all 19 genuine texts, all 6 pseudepigrapha and 1 of 3 fakes.
+
+**3. Form matters, and that cuts both ways.** A text that is mostly visions escapes this count, and
+the pseudepigrapha are mostly visions. The book is mostly history. So the fairer comparison is with
+genuine *histories*: the King James histories (6.4), Josephus (6.3), the *Biblical Antiquities*
+(4.4). The book is four to seven times those. The things that make up its count are swords (13),
+judges and chief judges (11), churches (10), flocks and herds (10), plates, silver and scriptures
+(5 each), synagogues (5).
+
+**4. The note leak is gone, and it was smaller than I guessed.** Hesiod has 16 items now called
+notes. That leaves him at 7.2 for things (3.1 in the story, 4.1 translator's words). My hand
+estimate in BOM-136 was 1.5 in the story. Hone has 2 notes and is at 3.0 (1.7 in the story; I
+had guessed 3.7). Neither changes where the book falls.
+
+**What it means, and what it doesn't.** Take out notes, quotations, visions, figures and names, so
+that a thing counts only when the story's own people have it in front of them. The book is still
+above every genuine ancient text, by four times the nearest history. It is also above every
+pseudepigraphon, by nearly three times. What remains of the book's count is ordinary narrative
+stuff: swords, flocks, silver, churches, judges. This doesn't say the book is modern. It says its
+things fit the setting it claims (Mesoamerica, 600 BC to AD 421, as BOM-113 set it) worse than the
+things in any ancient text here fit theirs, even the books that claim to be older than they are.
+
+What it doesn't show:
+
+- **Whether each item is really an anachronism.** This test kept BOM-134/136's coding and asked
+  only how the item is used. Swords, silver and "judges" in a Mesoamerican setting are exactly
+  what apologists argue about (a macuahuitl as a "sword", for instance). The coder judged them
+  against the setting as written. A reader who thinks those words translate real Mesoamerican
+  things would cut the book's number, and would have to cut the same way for every text.
+- **Every code is one model's** (simulated judging), though the check was perfect and the second
+  model agreed closely.
+- **The kind split was missing from the first scoring.** The card promised things split by in the
+  story versus translator's word. My first scoring didn't do it. I added it after the answers were
+  in. It used the codes already there and needed no new questions.
+- **The rates use the same words as before.** A text with lots of vision is not "corrected" for
+  being visionary. It simply has fewer things to count.
+
+Commands: `python -m lab.anachronism_use check` and `score` (`data/lab/setting/anachronism_use/
+result.json`, `check.json`). Card, check items, jobs and answers are private
+(`data/private/lab/owner/2026-12-01-anachronism-use/`).

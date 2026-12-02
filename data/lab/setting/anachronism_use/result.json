@@ -1,0 +1,3311 @@
+{
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-137).",
+ "check": {
+  "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-137).",
+  "answers": {
+   "check": {
+    "jobs": 12,
+    "answered": 12,
+    "open": 0,
+    "unreadable": 0
+   },
+   "agree": {
+    "jobs": 44,
+    "answered": 44,
+    "open": 0,
+    "unreadable": 0
+   }
+  },
+  "right": 48,
+  "of": 48,
+  "per_use": {
+   "NOTE": [
+    8,
+    8
+   ],
+   "QUOTED": [
+    8,
+    8
+   ],
+   "VISION": [
+    8,
+    8
+   ],
+   "FIGURE": [
+    8,
+    8
+   ],
+   "NAME": [
+    8,
+    8
+   ],
+   "THING": [
+    8,
+    8
+   ]
+  },
+  "misses": [],
+  "bar": 43,
+  "bar_per_use": 6,
+  "items_passed": true,
+  "agreement": {
+   "items": 107,
+   "kappa": 0.875,
+   "bar": 0.6,
+   "complete": true
+  },
+  "passed": true
+ },
+ "answers": {
+  "jobs": 1019,
+  "answered": 1019,
+  "open": 0,
+  "unreadable": 0
+ },
+ "texts": {
+  "kjv_ot_histories": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "uses": {
+    "THING": 27,
+    "NAME": 11,
+    "FIGURE": 2,
+    "VISION": 1
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 6,
+     "NAME": 11
+    },
+    "TRANSLATION_WORD": {
+     "THING": 21,
+     "FIGURE": 2,
+     "VISION": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 1.43,
+    "TRANSLATION_WORD": 5.0
+   },
+   "per_10k": {
+    "things": 6.43,
+    "with_names": 9.05,
+    "own_words": 9.76
+   },
+   "ci95_per_10k": {
+    "things": [
+     3.1,
+     10.48
+    ],
+    "with_names": [
+     4.76,
+     13.81
+    ],
+    "own_words": [
+     5.71,
+     14.52
+    ]
+   },
+   "top_items": [
+    {
+     "item": "brass",
+     "use": "THING",
+     "n": 5
+    },
+    {
+     "item": "heshbon",
+     "use": "NAME",
+     "n": 3
+    },
+    {
+     "item": "camels",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "money",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "king of the philistines",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "edom",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "philistines",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "hazel",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "chesnut tree",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "milch camels",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "colts",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "perizzites",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "hivites",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "jebusites",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "habergeon",
+     "use": "FIGURE",
+     "n": 1
+    }
+   ]
+  },
+  "josephus_antiquities_1_11": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 121,
+   "words_scored": 36300,
+   "uses": {
+    "QUOTED": 1,
+    "NAME": 14,
+    "VISION": 3,
+    "THING": 23,
+    "NOTE": 2
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "QUOTED": 1,
+     "NAME": 14,
+     "VISION": 2,
+     "THING": 16,
+     "NOTE": 1
+    },
+    "TRANSLATION_WORD": {
+     "THING": 7,
+     "NOTE": 1,
+     "VISION": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 4.41,
+    "TRANSLATION_WORD": 1.93
+   },
+   "per_10k": {
+    "things": 6.34,
+    "with_names": 10.19,
+    "own_words": 11.29
+   },
+   "ci95_per_10k": {
+    "things": [
+     3.58,
+     9.09
+    ],
+    "with_names": [
+     6.61,
+     14.33
+    ],
+    "own_words": [
+     7.44,
+     15.7
+    ]
+   },
+   "top_items": [
+    {
+     "item": "senate",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "land of the chaldeans",
+     "use": "QUOTED",
+     "n": 1
+    },
+    {
+     "item": "land of judea",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "pharaoh",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "nabatene",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "arabian nation",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "greek",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "arabia",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "troglodytis",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "saba",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "mero",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "hexameter verse",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "brass",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "camels' hair",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "bases of brass",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "pope_iliad": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "uses": {
+    "THING": 66,
+    "NAME": 11,
+    "FIGURE": 9,
+    "VISION": 7
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 6,
+     "NAME": 2,
+     "FIGURE": 2
+    },
+    "TRANSLATION_WORD": {
+     "THING": 60,
+     "NAME": 9,
+     "FIGURE": 7,
+     "VISION": 7
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 1.43,
+    "TRANSLATION_WORD": 14.29
+   },
+   "per_10k": {
+    "things": 15.71,
+    "with_names": 18.33,
+    "own_words": 22.14
+   },
+   "ci95_per_10k": {
+    "things": [
+     11.9,
+     19.76
+    ],
+    "with_names": [
+     14.05,
+     22.86
+    ],
+    "own_words": [
+     17.86,
+     26.67
+    ]
+   },
+   "top_items": [
+    {
+     "item": "steel",
+     "use": "THING",
+     "n": 12
+    },
+    {
+     "item": "brass",
+     "use": "THING",
+     "n": 8
+    },
+    {
+     "item": "greece",
+     "use": "NAME",
+     "n": 7
+    },
+    {
+     "item": "faulchion",
+     "use": "THING",
+     "n": 5
+    },
+    {
+     "item": "hell",
+     "use": "VISION",
+     "n": 4
+    },
+    {
+     "item": "tyrant",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "gorgon",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "falchion",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "spires",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "admiral",
+     "use": "FIGURE",
+     "n": 2
+    },
+    {
+     "item": "hell",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "greek",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "vassals",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "cutlace",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "silken shade",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "pope_odyssey": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "uses": {
+    "NAME": 7,
+    "THING": 46,
+    "VISION": 3,
+    "FIGURE": 8
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "NAME": 2,
+     "THING": 4,
+     "FIGURE": 1
+    },
+    "TRANSLATION_WORD": {
+     "NAME": 5,
+     "THING": 42,
+     "VISION": 3,
+     "FIGURE": 7
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 0.95,
+    "TRANSLATION_WORD": 10.0
+   },
+   "per_10k": {
+    "things": 10.95,
+    "with_names": 12.62,
+    "own_words": 15.24
+   },
+   "ci95_per_10k": {
+    "things": [
+     8.1,
+     14.29
+    ],
+    "with_names": [
+     9.52,
+     16.19
+    ],
+    "own_words": [
+     11.67,
+     19.52
+    ]
+   },
+   "top_items": [
+    {
+     "item": "brass",
+     "use": "THING",
+     "n": 6
+    },
+    {
+     "item": "dome",
+     "use": "THING",
+     "n": 4
+    },
+    {
+     "item": "steel",
+     "use": "THING",
+     "n": 4
+    },
+    {
+     "item": "hell",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "greece",
+     "use": "NAME",
+     "n": 3
+    },
+    {
+     "item": "sabre",
+     "use": "THING",
+     "n": 3
+    },
+    {
+     "item": "falchion",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "phrygian shore",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "spheres",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "brutian strand",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "globe",
+     "use": "FIGURE",
+     "n": 1
+    },
+    {
+     "item": "cask",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "marble",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "forky mace",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "divan",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "herodotus_beloe_1791": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 97,
+   "words_scored": 29100,
+   "uses": {
+    "VISION": 1,
+    "THING": 1,
+    "NOTE": 1,
+    "QUOTED": 1,
+    "NAME": 1
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "NOTE": 1,
+     "QUOTED": 1
+    },
+    "TRANSLATION_WORD": {
+     "VISION": 1,
+     "THING": 1,
+     "NAME": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 0.0,
+    "TRANSLATION_WORD": 0.34
+   },
+   "per_10k": {
+    "things": 0.34,
+    "with_names": 0.69,
+    "own_words": 1.37
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.0,
+     1.03
+    ],
+    "with_names": [
+     0.0,
+     1.72
+    ],
+    "own_words": [
+     0.34,
+     2.75
+    ]
+   },
+   "top_items": [
+    {
+     "item": "mausoleum",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "temple of venus",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "otaheite",
+     "use": "NOTE",
+     "n": 1
+    },
+    {
+     "item": "bahr youssof",
+     "use": "QUOTED",
+     "n": 1
+    },
+    {
+     "item": "jupiter",
+     "use": "NAME",
+     "n": 1
+    }
+   ]
+  },
+  "koran_sale": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 91,
+   "words_scored": 27300,
+   "uses": {
+    "THING": 2
+   },
+   "uses_by_kind": {
+    "TRANSLATION_WORD": {
+     "THING": 2
+    }
+   },
+   "things_by_kind_per_10k": {
+    "TRANSLATION_WORD": 0.73
+   },
+   "per_10k": {
+    "things": 0.73,
+    "with_names": 0.73,
+    "own_words": 0.73
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.0,
+     1.83
+    ],
+    "with_names": [
+     0.0,
+     1.83
+    ],
+    "own_words": [
+     0.0,
+     1.83
+    ]
+   },
+   "top_items": [
+    {
+     "item": "paper",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "pence",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "mesoamerican_native": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 94,
+   "words_scored": 28200,
+   "uses": {
+    "THING": 8,
+    "FIGURE": 2,
+    "NAME": 1,
+    "VISION": 1
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 5
+    },
+    "TRANSLATION_WORD": {
+     "THING": 3,
+     "FIGURE": 2,
+     "NAME": 1,
+     "VISION": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 1.77,
+    "TRANSLATION_WORD": 1.06
+   },
+   "per_10k": {
+    "things": 2.84,
+    "with_names": 3.19,
+    "own_words": 4.26
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.71,
+     5.32
+    ],
+    "with_names": [
+     1.06,
+     5.67
+    ],
+    "own_words": [
+     1.77,
+     7.45
+    ]
+   },
+   "top_items": [
+    {
+     "item": "pheasants",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "bananas",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "roses",
+     "use": "FIGURE",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "emerald",
+     "use": "FIGURE",
+     "n": 1
+    },
+    {
+     "item": "tiger",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "dragon",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "mill",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "electricity",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "buses",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "manuscript copy",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "unbound pages",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "ossian_macpherson": {
+   "wave": "w1",
+   "group": "decoy",
+   "passages_scored": 136,
+   "words_scored": 40800,
+   "uses": {
+    "THING": 81,
+    "FIGURE": 8,
+    "NOTE": 12,
+    "NAME": 16,
+    "VISION": 2,
+    "QUOTED": 22
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 81,
+     "FIGURE": 8,
+     "NOTE": 12,
+     "NAME": 16,
+     "VISION": 2,
+     "QUOTED": 22
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 19.85
+   },
+   "per_10k": {
+    "things": 19.85,
+    "with_names": 23.77,
+    "own_words": 31.62
+   },
+   "ci95_per_10k": {
+    "things": [
+     14.71,
+     25.98
+    ],
+    "with_names": [
+     17.89,
+     30.15
+    ],
+    "own_words": [
+     23.53,
+     40.44
+    ]
+   },
+   "top_items": [
+    {
+     "item": "harp",
+     "use": "THING",
+     "n": 21
+    },
+    {
+     "item": "harps",
+     "use": "THING",
+     "n": 6
+    },
+    {
+     "item": "harps",
+     "use": "FIGURE",
+     "n": 3
+    },
+    {
+     "item": "sails",
+     "use": "THING",
+     "n": 3
+    },
+    {
+     "item": "selma",
+     "use": "NAME",
+     "n": 3
+    },
+    {
+     "item": "towers",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "masts",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "harp",
+     "use": "FIGURE",
+     "n": 2
+    },
+    {
+     "item": "papers",
+     "use": "QUOTED",
+     "n": 2
+    },
+    {
+     "item": "mossy towers",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "stones of loda",
+     "use": "FIGURE",
+     "n": 1
+    },
+    {
+     "item": "culdee",
+     "use": "NOTE",
+     "n": 1
+    },
+    {
+     "item": "christian missionaries",
+     "use": "NOTE",
+     "n": 1
+    },
+    {
+     "item": "circle of loda",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "iron shield",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "chronicles_of_eri": {
+   "wave": "w1",
+   "group": "decoy",
+   "passages_scored": 134,
+   "words_scored": 40200,
+   "uses": {
+    "THING": 283,
+    "NAME": 194,
+    "NOTE": 7,
+    "VISION": 1,
+    "QUOTED": 8,
+    "FIGURE": 6
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 283,
+     "NAME": 194,
+     "NOTE": 7,
+     "VISION": 1,
+     "QUOTED": 8,
+     "FIGURE": 6
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 70.4
+   },
+   "per_10k": {
+    "things": 70.4,
+    "with_names": 118.66,
+    "own_words": 122.39
+   },
+   "ci95_per_10k": {
+    "things": [
+     59.95,
+     81.84
+    ],
+    "with_names": [
+     99.0,
+     139.8
+    ],
+    "own_words": [
+     102.49,
+     142.79
+    ]
+   },
+   "top_items": [
+    {
+     "item": "ullad",
+     "use": "NAME",
+     "n": 28
+    },
+    {
+     "item": "ardri",
+     "use": "THING",
+     "n": 25
+    },
+    {
+     "item": "throne",
+     "use": "THING",
+     "n": 22
+    },
+    {
+     "item": "olam",
+     "use": "THING",
+     "n": 18
+    },
+    {
+     "item": "eri",
+     "use": "NAME",
+     "n": 18
+    },
+    {
+     "item": "mumain",
+     "use": "NAME",
+     "n": 17
+    },
+    {
+     "item": "gaelen",
+     "use": "NAME",
+     "n": 15
+    },
+    {
+     "item": "letters",
+     "use": "THING",
+     "n": 13
+    },
+    {
+     "item": "roll of the laws",
+     "use": "THING",
+     "n": 13
+    },
+    {
+     "item": "ard olam",
+     "use": "THING",
+     "n": 12
+    },
+    {
+     "item": "bards",
+     "use": "THING",
+     "n": 12
+    },
+    {
+     "item": "oldanmact",
+     "use": "NAME",
+     "n": 11
+    },
+    {
+     "item": "book of the chronicles",
+     "use": "THING",
+     "n": 9
+    },
+    {
+     "item": "chronicles",
+     "use": "THING",
+     "n": 8
+    },
+    {
+     "item": "harps",
+     "use": "THING",
+     "n": 8
+    }
+   ]
+  },
+  "spalding_manuscript": {
+   "wave": "w1",
+   "group": "decoy",
+   "passages_scored": 135,
+   "words_scored": 40500,
+   "uses": {
+    "THING": 452,
+    "FIGURE": 24,
+    "NAME": 46,
+    "QUOTED": 11,
+    "NOTE": 9,
+    "VISION": 7
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 452,
+     "FIGURE": 24,
+     "NAME": 46,
+     "QUOTED": 11,
+     "NOTE": 9,
+     "VISION": 7
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 111.6
+   },
+   "per_10k": {
+    "things": 111.6,
+    "with_names": 122.96,
+    "own_words": 133.33
+   },
+   "ci95_per_10k": {
+    "things": [
+     97.78,
+     126.17
+    ],
+    "with_names": [
+     107.16,
+     137.78
+    ],
+    "own_words": [
+     118.27,
+     149.88
+    ]
+   },
+   "top_items": [
+    {
+     "item": "emperor",
+     "use": "THING",
+     "n": 34
+    },
+    {
+     "item": "king",
+     "use": "THING",
+     "n": 26
+    },
+    {
+     "item": "empire",
+     "use": "THING",
+     "n": 24
+    },
+    {
+     "item": "city",
+     "use": "THING",
+     "n": 18
+    },
+    {
+     "item": "sword",
+     "use": "THING",
+     "n": 15
+    },
+    {
+     "item": "swords",
+     "use": "THING",
+     "n": 11
+    },
+    {
+     "item": "kentuck",
+     "use": "NAME",
+     "n": 10
+    },
+    {
+     "item": "cities",
+     "use": "THING",
+     "n": 9
+    },
+    {
+     "item": "prince",
+     "use": "THING",
+     "n": 9
+    },
+    {
+     "item": "letter",
+     "use": "THING",
+     "n": 8
+    },
+    {
+     "item": "constitution",
+     "use": "THING",
+     "n": 7
+    },
+    {
+     "item": "empires",
+     "use": "THING",
+     "n": 7
+    },
+    {
+     "item": "kings",
+     "use": "THING",
+     "n": 6
+    },
+    {
+     "item": "emperors",
+     "use": "THING",
+     "n": 6
+    },
+    {
+     "item": "army",
+     "use": "THING",
+     "n": 6
+    }
+   ]
+  },
+  "late_war": {
+   "wave": "w1",
+   "group": "own_time",
+   "passages_scored": 135,
+   "words_scored": 40500,
+   "uses": {
+    "THING": 11,
+    "FIGURE": 2
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 11,
+     "FIGURE": 2
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 2.72
+   },
+   "per_10k": {
+    "things": 2.72,
+    "with_names": 2.72,
+    "own_words": 3.21
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.99,
+     4.69
+    ],
+    "with_names": [
+     0.99,
+     4.94
+    ],
+    "own_words": [
+     1.48,
+     5.43
+    ]
+   },
+   "top_items": [
+    {
+     "item": "great sanhedrim",
+     "use": "THING",
+     "n": 3
+    },
+    {
+     "item": "shekels",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "sanhedrim",
+     "use": "FIGURE",
+     "n": 2
+    },
+    {
+     "item": "battering-rams",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "sanctuary",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "sanhedrim",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "gopharvvood",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "cubits",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "book_of_mormon": {
+   "wave": "w1",
+   "group": "book",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "uses": {
+    "VISION": 44,
+    "THING": 122,
+    "QUOTED": 24,
+    "NAME": 21,
+    "FIGURE": 8
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "VISION": 44,
+     "THING": 122,
+     "QUOTED": 24,
+     "NAME": 21,
+     "FIGURE": 8
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 29.05
+   },
+   "per_10k": {
+    "things": 29.05,
+    "with_names": 34.05,
+    "own_words": 52.14
+   },
+   "ci95_per_10k": {
+    "things": [
+     22.38,
+     35.95
+    ],
+    "with_names": [
+     27.38,
+     41.67
+    ],
+    "own_words": [
+     43.81,
+     60.95
+    ]
+   },
+   "top_items": [
+    {
+     "item": "judges",
+     "use": "THING",
+     "n": 9
+    },
+    {
+     "item": "sword",
+     "use": "THING",
+     "n": 8
+    },
+    {
+     "item": "plates",
+     "use": "THING",
+     "n": 5
+    },
+    {
+     "item": "flocks",
+     "use": "THING",
+     "n": 5
+    },
+    {
+     "item": "herds",
+     "use": "THING",
+     "n": 5
+    },
+    {
+     "item": "silver",
+     "use": "THING",
+     "n": 5
+    },
+    {
+     "item": "scriptures",
+     "use": "THING",
+     "n": 5
+    },
+    {
+     "item": "swords",
+     "use": "THING",
+     "n": 5
+    },
+    {
+     "item": "gentiles",
+     "use": "VISION",
+     "n": 4
+    },
+    {
+     "item": "vineyard",
+     "use": "QUOTED",
+     "n": 4
+    },
+    {
+     "item": "church of god",
+     "use": "THING",
+     "n": 4
+    },
+    {
+     "item": "church",
+     "use": "THING",
+     "n": 4
+    },
+    {
+     "item": "messiah",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "house of israel",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "house of israel",
+     "use": "NAME",
+     "n": 3
+    }
+   ]
+  },
+  "seven_tablets_king_1902": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 28,
+   "words_scored": 8400,
+   "uses": {
+    "THING": 1
+   },
+   "uses_by_kind": {
+    "TRANSLATION_WORD": {
+     "THING": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "TRANSLATION_WORD": 1.19
+   },
+   "per_10k": {
+    "things": 1.19,
+    "with_names": 1.19,
+    "own_words": 1.19
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.0,
+     3.57
+    ],
+    "with_names": [
+     0.0,
+     3.57
+    ],
+    "own_words": [
+     0.0,
+     3.57
+    ]
+   },
+   "top_items": [
+    {
+     "item": "zodiac",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "hammurabi_king_1915": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 39,
+   "words_scored": 11700,
+   "uses": {
+    "THING": 9
+   },
+   "uses_by_kind": {
+    "TRANSLATION_WORD": {
+     "THING": 9
+    }
+   },
+   "things_by_kind_per_10k": {
+    "TRANSLATION_WORD": 7.69
+   },
+   "per_10k": {
+    "things": 7.69,
+    "with_names": 7.69,
+    "own_words": 7.69
+   },
+   "ci95_per_10k": {
+    "things": [
+     2.56,
+     13.68
+    ],
+    "with_names": [
+     2.56,
+     13.68
+    ],
+    "own_words": [
+     2.56,
+     13.68
+    ]
+   },
+   "top_items": [
+    {
+     "item": "corn",
+     "use": "THING",
+     "n": 3
+    },
+    {
+     "item": "major domus",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "corn-field",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "gold mina",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "money",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "seed-corn",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "water-wheel",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "gilgamish_thompson_1928": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 64,
+   "words_scored": 19200,
+   "uses": {
+    "FIGURE": 1,
+    "THING": 15,
+    "VISION": 1,
+    "NOTE": 1
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 5
+    },
+    "TRANSLATION_WORD": {
+     "FIGURE": 1,
+     "THING": 10,
+     "VISION": 1,
+     "NOTE": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 2.6,
+    "TRANSLATION_WORD": 5.21
+   },
+   "per_10k": {
+    "things": 7.81,
+    "with_names": 7.81,
+    "own_words": 8.85
+   },
+   "ci95_per_10k": {
+    "things": [
+     4.17,
+     11.98
+    ],
+    "with_names": [
+     4.17,
+     11.98
+    ],
+    "own_words": [
+     5.21,
+     13.02
+    ]
+   },
+   "top_items": [
+    {
+     "item": "mead",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "ruby",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "brass",
+     "use": "FIGURE",
+     "n": 1
+    },
+    {
+     "item": "cymbals",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "seigneur",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "glaives",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "mules",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "steeds",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "stallion",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "spur",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "wine",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "hades",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "wine-maker",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "wine-maker",
+     "use": "NOTE",
+     "n": 1
+    }
+   ]
+  },
+  "book_of_the_dead_budge_1895": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 136,
+   "words_scored": 40800,
+   "uses": {
+    "FIGURE": 1,
+    "VISION": 6,
+    "NOTE": 3,
+    "THING": 1
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 1,
+     "NOTE": 1
+    },
+    "TRANSLATION_WORD": {
+     "FIGURE": 1,
+     "VISION": 6,
+     "NOTE": 2
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 0.25,
+    "TRANSLATION_WORD": 0.0
+   },
+   "per_10k": {
+    "things": 0.25,
+    "with_names": 0.25,
+    "own_words": 1.96
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.0,
+     0.74
+    ],
+    "with_names": [
+     0.0,
+     0.74
+    ],
+    "own_words": [
+     0.74,
+     3.68
+    ]
+   },
+   "top_items": [
+    {
+     "item": "emerald",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "emerald",
+     "use": "FIGURE",
+     "n": 1
+    },
+    {
+     "item": "phœnix",
+     "use": "NOTE",
+     "n": 1
+    },
+    {
+     "item": "slab of steel",
+     "use": "NOTE",
+     "n": 1
+    },
+    {
+     "item": "greek deities",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "pylon-shaped pectorals",
+     "use": "NOTE",
+     "n": 1
+    },
+    {
+     "item": "mother-of-emerald",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "emeralds",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "sapphire",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "angels of destruction",
+     "use": "VISION",
+     "n": 1
+    }
+   ]
+  },
+  "legends_of_the_gods_budge_1912": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 82,
+   "words_scored": 24600,
+   "uses": {
+    "THING": 1
+   },
+   "uses_by_kind": {
+    "TRANSLATION_WORD": {
+     "THING": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "TRANSLATION_WORD": 0.41
+   },
+   "per_10k": {
+    "things": 0.41,
+    "with_names": 0.41,
+    "own_words": 0.41
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.0,
+     1.22
+    ],
+    "with_names": [
+     0.0,
+     1.22
+    ],
+    "own_words": [
+     0.0,
+     1.22
+    ]
+   },
+   "top_items": [
+    {
+     "item": "khenem",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "didache_hoole_1894": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 10,
+   "words_scored": 3000,
+   "uses": {},
+   "uses_by_kind": {},
+   "things_by_kind_per_10k": {},
+   "per_10k": {
+    "things": 0.0,
+    "with_names": 0.0,
+    "own_words": 0.0
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.0,
+     0.0
+    ],
+    "with_names": [
+     0.0,
+     0.0
+    ],
+    "own_words": [
+     0.0,
+     0.0
+    ]
+   },
+   "top_items": []
+  },
+  "biblical_antiquities_james_1917": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 106,
+   "words_scored": 31800,
+   "uses": {
+    "THING": 14,
+    "FIGURE": 2,
+    "NAME": 5,
+    "VISION": 1,
+    "QUOTED": 3
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 14,
+     "FIGURE": 2,
+     "NAME": 5,
+     "VISION": 1,
+     "QUOTED": 3
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 4.4
+   },
+   "per_10k": {
+    "things": 4.4,
+    "with_names": 5.97,
+    "own_words": 7.86
+   },
+   "ci95_per_10k": {
+    "things": [
+     1.89,
+     7.23
+    ],
+    "with_names": [
+     2.83,
+     9.75
+    ],
+    "own_words": [
+     4.72,
+     11.64
+    ]
+   },
+   "top_items": [
+    {
+     "item": "holy nymphs",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "book of the kings",
+     "use": "QUOTED",
+     "n": 2
+    },
+    {
+     "item": "ark",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "costum",
+     "use": "FIGURE",
+     "n": 1
+    },
+    {
+     "item": "feast of tabernacles",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "sion",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "synagogue",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "pillar of cloud",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "manna",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "hell",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "synagogues",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "tabernacle",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "ark of the covenant",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "demonstration and the truth",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "horsemen",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "hesiod_elton_1815": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 65,
+   "words_scored": 19500,
+   "uses": {
+    "THING": 14,
+    "NAME": 3,
+    "NOTE": 16,
+    "QUOTED": 1
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "NAME": 3,
+     "THING": 6,
+     "NOTE": 15,
+     "QUOTED": 1
+    },
+    "TRANSLATION_WORD": {
+     "THING": 8,
+     "NOTE": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 3.08,
+    "TRANSLATION_WORD": 4.1
+   },
+   "per_10k": {
+    "things": 7.18,
+    "with_names": 8.72,
+    "own_words": 9.23
+   },
+   "ci95_per_10k": {
+    "things": [
+     3.08,
+     12.31
+    ],
+    "with_names": [
+     4.1,
+     14.36
+    ],
+    "own_words": [
+     4.1,
+     15.9
+    ]
+   },
+   "top_items": [
+    {
+     "item": "brass",
+     "use": "THING",
+     "n": 3
+    },
+    {
+     "item": "coins",
+     "use": "NOTE",
+     "n": 2
+    },
+    {
+     "item": "ark",
+     "use": "NOTE",
+     "n": 2
+    },
+    {
+     "item": "frankincense",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "portico",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "barbadoes",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "judgment-hall",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "light-houses",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "hieroglyphical sculptures",
+     "use": "NOTE",
+     "n": 1
+    },
+    {
+     "item": "mexican temples",
+     "use": "NOTE",
+     "n": 1
+    },
+    {
+     "item": "palace",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "patriarch",
+     "use": "NOTE",
+     "n": 1
+    },
+    {
+     "item": "sacred bull",
+     "use": "NOTE",
+     "n": 1
+    },
+    {
+     "item": "tower of bel",
+     "use": "NOTE",
+     "n": 1
+    },
+    {
+     "item": "bel-on",
+     "use": "NOTE",
+     "n": 1
+    }
+   ]
+  },
+  "sacontala_jones_1792": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 106,
+   "words_scored": 31800,
+   "uses": {
+    "FIGURE": 1
+   },
+   "uses_by_kind": {
+    "TRANSLATION_WORD": {
+     "FIGURE": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "TRANSLATION_WORD": 0.0
+   },
+   "per_10k": {
+    "things": 0.0,
+    "with_names": 0.0,
+    "own_words": 0.31
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.0,
+     0.0
+    ],
+    "with_names": [
+     0.0,
+     0.0
+    ],
+    "own_words": [
+     0.0,
+     0.94
+    ]
+   },
+   "top_items": [
+    {
+     "item": "envenomed javelin",
+     "use": "FIGURE",
+     "n": 1
+    }
+   ]
+  },
+  "bhagvat_geeta_wilkins_1785": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 70,
+   "words_scored": 21000,
+   "uses": {
+    "THING": 1,
+    "VISION": 1,
+    "FIGURE": 1
+   },
+   "uses_by_kind": {
+    "TRANSLATION_WORD": {
+     "THING": 1,
+     "VISION": 1,
+     "FIGURE": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "TRANSLATION_WORD": 0.48
+   },
+   "per_10k": {
+    "things": 0.48,
+    "with_names": 0.48,
+    "own_words": 1.43
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.0,
+     1.43
+    ],
+    "with_names": [
+     0.0,
+     1.9
+    ],
+    "own_words": [
+     0.0,
+     3.81
+    ]
+   },
+   "top_items": [
+    {
+     "item": "pandéét",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "mansions",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "universal wheel of time",
+     "use": "FIGURE",
+     "n": 1
+    }
+   ]
+  },
+  "legge_chinese_classics": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 139,
+   "words_scored": 41700,
+   "uses": {
+    "FIGURE": 4,
+    "THING": 14,
+    "VISION": 1
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 8
+    },
+    "TRANSLATION_WORD": {
+     "FIGURE": 4,
+     "THING": 6,
+     "VISION": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 1.92,
+    "TRANSLATION_WORD": 1.44
+   },
+   "per_10k": {
+    "things": 3.36,
+    "with_names": 3.36,
+    "own_words": 4.56
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.96,
+     6.47
+    ],
+    "with_names": [
+     0.96,
+     6.47
+    ],
+    "own_words": [
+     1.92,
+     8.15
+    ]
+   },
+   "top_items": [
+    {
+     "item": "corn",
+     "use": "FIGURE",
+     "n": 1
+    },
+    {
+     "item": "royal highnesses",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "fine silver",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "taels",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "steel points",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "zodiacal spaces",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "president of the four",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "twelve pastors",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "general regulator",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "minister of works",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "minister of agriculture",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "throne",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "four seas",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "seven-shrined temple",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "son of heaven",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "koran_rodwell_1861": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 132,
+   "words_scored": 39600,
+   "uses": {
+    "VISION": 1,
+    "THING": 1,
+    "FIGURE": 1
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "THING": 1
+    },
+    "TRANSLATION_WORD": {
+     "VISION": 1,
+     "FIGURE": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 0.25,
+    "TRANSLATION_WORD": 0.0
+   },
+   "per_10k": {
+    "things": 0.25,
+    "with_names": 0.25,
+    "own_words": 0.76
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.0,
+     0.76
+    ],
+    "with_names": [
+     0.0,
+     0.76
+    ],
+    "own_words": [
+     0.0,
+     1.77
+    ]
+   },
+   "top_items": [
+    {
+     "item": "paradise",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "kebla",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "liege lord",
+     "use": "FIGURE",
+     "n": 1
+    }
+   ]
+  },
+  "enoch_laurence_1821": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 133,
+   "words_scored": 39900,
+   "uses": {
+    "VISION": 66,
+    "THING": 15,
+    "NAME": 2,
+    "FIGURE": 2,
+    "NOTE": 1
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "VISION": 56,
+     "THING": 14,
+     "NAME": 2,
+     "FIGURE": 2,
+     "NOTE": 1
+    },
+    "TRANSLATION_WORD": {
+     "THING": 1,
+     "VISION": 10
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 3.51,
+    "TRANSLATION_WORD": 0.25
+   },
+   "per_10k": {
+    "things": 3.76,
+    "with_names": 4.26,
+    "own_words": 21.3
+   },
+   "ci95_per_10k": {
+    "things": [
+     1.0,
+     7.77
+    ],
+    "with_names": [
+     1.25,
+     8.52
+    ],
+    "own_words": [
+     15.04,
+     28.57
+    ]
+   },
+   "top_items": [
+    {
+     "item": "book",
+     "use": "THING",
+     "n": 4
+    },
+    {
+     "item": "lord of spirits",
+     "use": "VISION",
+     "n": 4
+    },
+    {
+     "item": "sword",
+     "use": "VISION",
+     "n": 4
+    },
+    {
+     "item": "horses",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "chariots",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "book",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "erythraean sea",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "elect one",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "hell",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "brass",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "iron",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "chariot",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "tigers",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "mount sinai",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "prefects",
+     "use": "THING",
+     "n": 1
+    }
+   ]
+  },
+  "enoch_charles_1917": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 128,
+   "words_scored": 38400,
+   "uses": {
+    "VISION": 102,
+    "THING": 14,
+    "NAME": 3,
+    "NOTE": 2,
+    "FIGURE": 2
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "VISION": 99,
+     "THING": 14,
+     "NAME": 3,
+     "NOTE": 2,
+     "FIGURE": 2
+    },
+    "TRANSLATION_WORD": {
+     "VISION": 3
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 3.65,
+    "TRANSLATION_WORD": 0.0
+   },
+   "per_10k": {
+    "things": 3.65,
+    "with_names": 4.43,
+    "own_words": 31.51
+   },
+   "ci95_per_10k": {
+    "things": [
+     1.04,
+     7.29
+    ],
+    "with_names": [
+     1.04,
+     9.11
+    ],
+    "own_words": [
+     23.44,
+     40.36
+    ]
+   },
+   "top_items": [
+    {
+     "item": "lord of spirits",
+     "use": "VISION",
+     "n": 6
+    },
+    {
+     "item": "sword",
+     "use": "VISION",
+     "n": 5
+    },
+    {
+     "item": "books",
+     "use": "VISION",
+     "n": 4
+    },
+    {
+     "item": "giants",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "son of man",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "iron",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "tin",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "horses",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "chariot",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "book",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "sirens",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "erythraean sea",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "books",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "elect one",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "sheol",
+     "use": "VISION",
+     "n": 2
+    }
+   ]
+  },
+  "jubilees_charles_1917": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "uses": {
+    "VISION": 34,
+    "THING": 45,
+    "NAME": 62
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "VISION": 34,
+     "THING": 42,
+     "NAME": 62
+    },
+    "TRANSLATION_WORD": {
+     "THING": 3
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 10.0,
+    "TRANSLATION_WORD": 0.71
+   },
+   "per_10k": {
+    "things": 10.71,
+    "with_names": 25.48,
+    "own_words": 33.57
+   },
+   "ci95_per_10k": {
+    "things": [
+     6.9,
+     14.76
+    ],
+    "with_names": [
+     18.33,
+     32.86
+    ],
+    "own_words": [
+     25.71,
+     41.67
+    ]
+   },
+   "top_items": [
+    {
+     "item": "heavenly tables",
+     "use": "VISION",
+     "n": 9
+    },
+    {
+     "item": "ur of the chaldees",
+     "use": "NAME",
+     "n": 5
+    },
+    {
+     "item": "sheol",
+     "use": "VISION",
+     "n": 4
+    },
+    {
+     "item": "river tînâ",
+     "use": "NAME",
+     "n": 4
+    },
+    {
+     "item": "mount zion",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "angels of sanctification",
+     "use": "VISION",
+     "n": 3
+    },
+    {
+     "item": "jubilee",
+     "use": "THING",
+     "n": 3
+    },
+    {
+     "item": "camels",
+     "use": "THING",
+     "n": 3
+    },
+    {
+     "item": "feast of weeks",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "india",
+     "use": "NAME",
+     "n": 2
+    },
+    {
+     "item": "gâdîr",
+     "use": "NAME",
+     "n": 2
+    },
+    {
+     "item": "ai",
+     "use": "NAME",
+     "n": 2
+    },
+    {
+     "item": "feast of tabernacles",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "sanctuary",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "eunuch",
+     "use": "THING",
+     "n": 2
+    }
+   ]
+  },
+  "twelve_patriarchs_1791": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 95,
+   "words_scored": 28500,
+   "uses": {
+    "NAME": 12,
+    "VISION": 51,
+    "THING": 27,
+    "QUOTED": 6
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "NAME": 12,
+     "VISION": 51,
+     "QUOTED": 6,
+     "THING": 24
+    },
+    "TRANSLATION_WORD": {
+     "THING": 3
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 8.42,
+    "TRANSLATION_WORD": 1.05
+   },
+   "per_10k": {
+    "things": 9.47,
+    "with_names": 13.68,
+    "own_words": 33.68
+   },
+   "ci95_per_10k": {
+    "things": [
+     5.26,
+     14.39
+    ],
+    "with_names": [
+     8.42,
+     19.3
+    ],
+    "own_words": [
+     24.91,
+     43.51
+    ]
+   },
+   "top_items": [
+    {
+     "item": "israel",
+     "use": "VISION",
+     "n": 6
+    },
+    {
+     "item": "israel",
+     "use": "NAME",
+     "n": 6
+    },
+    {
+     "item": "book of enoch",
+     "use": "QUOTED",
+     "n": 3
+    },
+    {
+     "item": "ishmaelites",
+     "use": "NAME",
+     "n": 3
+    },
+    {
+     "item": "high priests",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "vail of the temple",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "temple",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "gentiles",
+     "use": "VISION",
+     "n": 2
+    },
+    {
+     "item": "eunuch",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "bethlehem",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "chief priest",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "corn",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "enoch's writings",
+     "use": "QUOTED",
+     "n": 1
+    },
+    {
+     "item": "rose",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "prince of priests",
+     "use": "VISION",
+     "n": 1
+    }
+   ]
+  },
+  "hone_apocryphal_nt_1820": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 135,
+   "words_scored": 40500,
+   "uses": {
+    "QUOTED": 9,
+    "THING": 12,
+    "NAME": 5,
+    "VISION": 3,
+    "NOTE": 2
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "QUOTED": 9,
+     "NAME": 4,
+     "THING": 7,
+     "VISION": 3,
+     "NOTE": 2
+    },
+    "TRANSLATION_WORD": {
+     "THING": 5,
+     "NAME": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 1.73,
+    "TRANSLATION_WORD": 1.23
+   },
+   "per_10k": {
+    "things": 2.96,
+    "with_names": 4.2,
+    "own_words": 7.16
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.99,
+     5.43
+    ],
+    "with_names": [
+     1.48,
+     7.9
+    ],
+    "own_words": [
+     3.46,
+     11.85
+    ]
+   },
+   "top_items": [
+    {
+     "item": "cross",
+     "use": "THING",
+     "n": 2
+    },
+    {
+     "item": "iron combs",
+     "use": "QUOTED",
+     "n": 1
+    },
+    {
+     "item": "rabbins",
+     "use": "QUOTED",
+     "n": 1
+    },
+    {
+     "item": "churchyards",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "matarea",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "pharoah",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "gospel of the infancy",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "gospel of perfection",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "lady st. mary",
+     "use": "NAME",
+     "n": 1
+    },
+    {
+     "item": "coat",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "highness",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "beadle",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "paper",
+     "use": "THING",
+     "n": 1
+    },
+    {
+     "item": "prince of hell",
+     "use": "VISION",
+     "n": 1
+    },
+    {
+     "item": "cross",
+     "use": "VISION",
+     "n": 1
+    }
+   ]
+  },
+  "pistis_sophia_mead_1921": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "uses": {
+    "VISION": 370,
+    "QUOTED": 5,
+    "NAME": 2,
+    "THING": 6,
+    "FIGURE": 1
+   },
+   "uses_by_kind": {
+    "IN_THE_STORY": {
+     "VISION": 370,
+     "QUOTED": 5,
+     "NAME": 2,
+     "THING": 6,
+     "FIGURE": 1
+    }
+   },
+   "things_by_kind_per_10k": {
+    "IN_THE_STORY": 1.43
+   },
+   "per_10k": {
+    "things": 1.43,
+    "with_names": 1.9,
+    "own_words": 91.43
+   },
+   "ci95_per_10k": {
+    "things": [
+     0.48,
+     2.62
+    ],
+    "with_names": [
+     0.71,
+     3.33
+    ],
+    "own_words": [
+     75.71,
+     109.05
+    ]
+   },
+   "top_items": [
+    {
+     "item": "treasury of the light",
+     "use": "VISION",
+     "n": 20
+    },
+    {
+     "item": "light-kingdom",
+     "use": "VISION",
+     "n": 16
+    },
+    {
+     "item": "thirteenth æon",
+     "use": "VISION",
+     "n": 10
+    },
+    {
+     "item": "virgin of light",
+     "use": "VISION",
+     "n": 9
+    },
+    {
+     "item": "æons",
+     "use": "VISION",
+     "n": 8
+    },
+    {
+     "item": "chaos",
+     "use": "VISION",
+     "n": 8
+    },
+    {
+     "item": "twelve æons",
+     "use": "VISION",
+     "n": 7
+    },
+    {
+     "item": "receivers",
+     "use": "VISION",
+     "n": 7
+    },
+    {
+     "item": "way of the midst",
+     "use": "VISION",
+     "n": 7
+    },
+    {
+     "item": "region of the right",
+     "use": "VISION",
+     "n": 6
+    },
+    {
+     "item": "light-stream",
+     "use": "VISION",
+     "n": 6
+    },
+    {
+     "item": "saviours",
+     "use": "VISION",
+     "n": 5
+    },
+    {
+     "item": "five trees",
+     "use": "VISION",
+     "n": 5
+    },
+    {
+     "item": "first mystery",
+     "use": "VISION",
+     "n": 5
+    },
+    {
+     "item": "amente",
+     "use": "VISION",
+     "n": 5
+    }
+   ]
+  }
+ },
+ "comparison": {
+  "things": {
+   "groups": {
+    "genuine": {
+     "texts": {
+      "didache_hoole_1894": 0.0,
+      "sacontala_jones_1792": 0.0,
+      "book_of_the_dead_budge_1895": 0.25,
+      "koran_rodwell_1861": 0.25,
+      "herodotus_beloe_1791": 0.34,
+      "legends_of_the_gods_budge_1912": 0.41,
+      "bhagvat_geeta_wilkins_1785": 0.48,
+      "koran_sale": 0.73,
+      "seven_tablets_king_1902": 1.19,
+      "mesoamerican_native": 2.84,
+      "legge_chinese_classics": 3.36,
+      "biblical_antiquities_james_1917": 4.4,
+      "josephus_antiquities_1_11": 6.34,
+      "kjv_ot_histories": 6.43,
+      "hesiod_elton_1815": 7.18,
+      "hammurabi_king_1915": 7.69,
+      "gilgamish_thompson_1928": 7.81,
+      "pope_odyssey": 10.95,
+      "pope_iliad": 15.71
+     },
+     "range": [
+      0.0,
+      15.71
+     ]
+    },
+    "decoy": {
+     "texts": {
+      "ossian_macpherson": 19.85,
+      "chronicles_of_eri": 70.4,
+      "spalding_manuscript": 111.6
+     },
+     "range": [
+      19.85,
+      111.6
+     ]
+    },
+    "own_time": {
+     "texts": {
+      "late_war": 2.72
+     },
+     "range": [
+      2.72,
+      2.72
+     ]
+    },
+    "book": {
+     "texts": {
+      "book_of_mormon": 29.05
+     },
+     "range": [
+      29.05,
+      29.05
+     ]
+    },
+    "pseudepigraphon": {
+     "texts": {
+      "pistis_sophia_mead_1921": 1.43,
+      "hone_apocryphal_nt_1820": 2.96,
+      "enoch_charles_1917": 3.65,
+      "enoch_laurence_1821": 3.76,
+      "twelve_patriarchs_1791": 9.47,
+      "jubilees_charles_1917": 10.71
+     },
+     "range": [
+      1.43,
+      10.71
+     ]
+    }
+   },
+   "book": 29.05,
+   "book_above": {
+    "genuine": 19,
+    "decoy": 1,
+    "own_time": 1,
+    "pseudepigraphon": 6
+   },
+   "of": {
+    "genuine": 19,
+    "decoy": 3,
+    "own_time": 1,
+    "pseudepigraphon": 6
+   }
+  },
+  "with_names": {
+   "groups": {
+    "genuine": {
+     "texts": {
+      "didache_hoole_1894": 0.0,
+      "sacontala_jones_1792": 0.0,
+      "book_of_the_dead_budge_1895": 0.25,
+      "koran_rodwell_1861": 0.25,
+      "legends_of_the_gods_budge_1912": 0.41,
+      "bhagvat_geeta_wilkins_1785": 0.48,
+      "herodotus_beloe_1791": 0.69,
+      "koran_sale": 0.73,
+      "seven_tablets_king_1902": 1.19,
+      "mesoamerican_native": 3.19,
+      "legge_chinese_classics": 3.36,
+      "biblical_antiquities_james_1917": 5.97,
+      "hammurabi_king_1915": 7.69,
+      "gilgamish_thompson_1928": 7.81,
+      "hesiod_elton_1815": 8.72,
+      "kjv_ot_histories": 9.05,
+      "josephus_antiquities_1_11": 10.19,
+      "pope_odyssey": 12.62,
+      "pope_iliad": 18.33
+     },
+     "range": [
+      0.0,
+      18.33
+     ]
+    },
+    "decoy": {
+     "texts": {
+      "ossian_macpherson": 23.77,
+      "chronicles_of_eri": 118.66,
+      "spalding_manuscript": 122.96
+     },
+     "range": [
+      23.77,
+      122.96
+     ]
+    },
+    "own_time": {
+     "texts": {
+      "late_war": 2.72
+     },
+     "range": [
+      2.72,
+      2.72
+     ]
+    },
+    "book": {
+     "texts": {
+      "book_of_mormon": 34.05
+     },
+     "range": [
+      34.05,
+      34.05
+     ]
+    },
+    "pseudepigraphon": {
+     "texts": {
+      "pistis_sophia_mead_1921": 1.9,
+      "hone_apocryphal_nt_1820": 4.2,
+      "enoch_laurence_1821": 4.26,
+      "enoch_charles_1917": 4.43,
+      "twelve_patriarchs_1791": 13.68,
+      "jubilees_charles_1917": 25.48
+     },
+     "range": [
+      1.9,
+      25.48
+     ]
+    }
+   },
+   "book": 34.05,
+   "book_above": {
+    "genuine": 19,
+    "decoy": 1,
+    "own_time": 1,
+    "pseudepigraphon": 6
+   },
+   "of": {
+    "genuine": 19,
+    "decoy": 3,
+    "own_time": 1,
+    "pseudepigraphon": 6
+   }
+  },
+  "own_words": {
+   "groups": {
+    "genuine": {
+     "texts": {
+      "didache_hoole_1894": 0.0,
+      "sacontala_jones_1792": 0.31,
+      "legends_of_the_gods_budge_1912": 0.41,
+      "koran_sale": 0.73,
+      "koran_rodwell_1861": 0.76,
+      "seven_tablets_king_1902": 1.19,
+      "herodotus_beloe_1791": 1.37,
+      "bhagvat_geeta_wilkins_1785": 1.43,
+      "book_of_the_dead_budge_1895": 1.96,
+      "mesoamerican_native": 4.26,
+      "legge_chinese_classics": 4.56,
+      "hammurabi_king_1915": 7.69,
+      "biblical_antiquities_james_1917": 7.86,
+      "gilgamish_thompson_1928": 8.85,
+      "hesiod_elton_1815": 9.23,
+      "kjv_ot_histories": 9.76,
+      "josephus_antiquities_1_11": 11.29,
+      "pope_odyssey": 15.24,
+      "pope_iliad": 22.14
+     },
+     "range": [
+      0.0,
+      22.14
+     ]
+    },
+    "decoy": {
+     "texts": {
+      "ossian_macpherson": 31.62,
+      "chronicles_of_eri": 122.39,
+      "spalding_manuscript": 133.33
+     },
+     "range": [
+      31.62,
+      133.33
+     ]
+    },
+    "own_time": {
+     "texts": {
+      "late_war": 3.21
+     },
+     "range": [
+      3.21,
+      3.21
+     ]
+    },
+    "book": {
+     "texts": {
+      "book_of_mormon": 52.14
+     },
+     "range": [
+      52.14,
+      52.14
+     ]
+    },
+    "pseudepigraphon": {
+     "texts": {
+      "hone_apocryphal_nt_1820": 7.16,
+      "enoch_laurence_1821": 21.3,
+      "enoch_charles_1917": 31.51,
+      "jubilees_charles_1917": 33.57,
+      "twelve_patriarchs_1791": 33.68,
+      "pistis_sophia_mead_1921": 91.43
+     },
+     "range": [
+      7.16,
+      91.43
+     ]
+    }
+   },
+   "book": 52.14,
+   "book_above": {
+    "genuine": 19,
+    "decoy": 1,
+    "own_time": 1,
+    "pseudepigraphon": 5
+   },
+   "of": {
+    "genuine": 19,
+    "decoy": 3,
+    "own_time": 1,
+    "pseudepigraphon": 6
+   }
+  }
+ },
+ "config_sha256": "d7b8a8a7de15da724b8460749505e50b3671ed59360cce1eff41aef045aeaa2f",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "b93bc9a9a9aed879a832a45f4a53a822ac723db3"
+}

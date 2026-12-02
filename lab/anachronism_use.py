@@ -283,19 +283,21 @@ def rates(cfg: dict) -> dict:
         ws = wave_settings(cfg, w)
         size, cap = ws["passage_words"], ws["max_items_public"]
         lst, _code = wave_answers(w)
+        kinds = {r["id"]: r["kinds"] for r in anachronisms(w)}
         rows: dict[str, dict] = {}
         for pid, job in lst["jobs"].items():
             if not pid.startswith("main|") or not lst["answers"][pid]["own_text"]:
                 continue
             name = job["text"]
             row = rows.setdefault(name, {"per": {r: [] for r in s["rates"]}, "uses": Counter(),
-                                         "items": Counter()})  # fmt: skip
+                                         "items": Counter(), "kind": Counter()})  # fmt: skip
             jid = f"use|{w}|{pid}"
             j, got = main["jobs"].get(jid), main["answers"].get(jid)
             counts = Counter()
             if j is not None:
-                for it, u in zip(j["items"], got, strict=True):
+                for it, u, kd in zip(j["items"], got, kinds[jid], strict=True):
                     counts[u] += 1
+                    row["kind"][(kd, u)] += 1
                     row["uses"][u] += 1
                     row["items"][(" ".join(it.lower().split()[:cap]), u)] += 1
             for r, us in s["rates"].items():
@@ -306,6 +308,12 @@ def rates(cfg: dict) -> dict:
             res[name] = {
                 "wave": w, "group": ws["texts"][name]["group"], "passages_scored": n,
                 "words_scored": words, "uses": dict(row["uses"]),
+                "uses_by_kind": {kd: {u: c for (k2, u), c in row["kind"].items() if k2 == kd}
+                                 for kd in sorted({k2 for k2, _ in row["kind"]})},
+                "things_by_kind_per_10k": {
+                    kd: round(sum(c for (k2, u), c in row["kind"].items()
+                                  if k2 == kd and u in s["rates"]["things"]) * 1e4 / words, 2)
+                    for kd in sorted({k2 for k2, _ in row["kind"]})},
                 "per_10k": {r: round(sum(v) * 1e4 / words, 2) for r, v in row["per"].items()},
                 "ci95_per_10k": {r: boot(v, size, s["bootstrap"], f"{name}-{r}")
                                  for r, v in row["per"].items()},

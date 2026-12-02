@@ -1,0 +1,60 @@
+{
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-137).",
+ "answers": {
+  "check": {
+   "jobs": 12,
+   "answered": 12,
+   "open": 0,
+   "unreadable": 0
+  },
+  "agree": {
+   "jobs": 44,
+   "answered": 44,
+   "open": 0,
+   "unreadable": 0
+  }
+ },
+ "right": 48,
+ "of": 48,
+ "per_use": {
+  "NOTE": [
+   8,
+   8
+  ],
+  "QUOTED": [
+   8,
+   8
+  ],
+  "VISION": [
+   8,
+   8
+  ],
+  "FIGURE": [
+   8,
+   8
+  ],
+  "NAME": [
+   8,
+   8
+  ],
+  "THING": [
+   8,
+   8
+  ]
+ },
+ "misses": [],
+ "bar": 43,
+ "bar_per_use": 6,
+ "items_passed": true,
+ "agreement": {
+  "items": 107,
+  "kappa": 0.875,
+  "bar": 0.6,
+  "complete": true
+ },
+ "passed": true,
+ "config_sha256": "d7b8a8a7de15da724b8460749505e50b3671ed59360cce1eff41aef045aeaa2f",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "b93bc9a9a9aed879a832a45f4a53a822ac723db3"
+}
