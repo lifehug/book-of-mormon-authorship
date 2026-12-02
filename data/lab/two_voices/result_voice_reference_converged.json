@@ -1,0 +1,2146 @@
+{
+ "base_model": "timelocked_lm pilot (125M)",
+ "settings": {
+  "writers": [
+   "ezra stiles",
+   "thomas reader",
+   "jacob ilive",
+   "richard brothers"
+  ],
+  "val_share": 0.1,
+  "max_epochs": 40,
+  "min_delta": 0.001,
+  "patience": 2,
+  "runs": [
+   "masked_small",
+   "masked_larger"
+  ],
+  "bench_size": "pilot",
+  "cost_tolerance": 0.05,
+  "out": "data/lab/two_voices/result_voice_reference_converged.json"
+ },
+ "book_of_mormon": "the Book of Mormon is not read, trained on or scored by this run (lesson 11)",
+ "sample": {
+  "writers": {
+   "ezra stiles": {
+    "tokens": 39242,
+    "train": 35318,
+    "validation": 3924
+   },
+   "thomas reader": {
+    "tokens": 31166,
+    "train": 28049,
+    "validation": 3117
+   },
+   "jacob ilive": {
+    "tokens": 33021,
+    "train": 29719,
+    "validation": 3302
+   },
+   "richard brothers": {
+    "tokens": 24270,
+    "train": 21843,
+    "validation": 2427
+   }
+  },
+  "train_tokens": 114929,
+  "validation_tokens": 12770
+ },
+ "training": {
+  "seed": 823972507,
+  "lr": 1e-05,
+  "sequences": 112,
+  "steps": 70,
+  "steps_per_epoch": 14,
+  "validation_windows": 23,
+  "curve": [
+   4.84797,
+   4.54066,
+   4.46854,
+   4.4445,
+   4.44554,
+   4.45852
+  ],
+  "best_epoch": 3,
+  "stopped": "converged",
+  "sec": 272.5,
+  "weights_sha256": "aaa433ef18f7fdf4d12c656eb2bd8ef9cd9871568a7ac9397e11ada2636113a7"
+ },
+ "two_voices": {
+  "runs": {
+   "masked_small": {
+    "chance": 0.167,
+    "scorings": {
+     "raw_unscaled": {
+      "cross_voice": {
+       "macro": 0.227,
+       "micro": 0.158,
+       "per_writer": {
+        "anna_trapnel": 0.893,
+        "elias_smith": 0.091,
+        "joanna_southcott": 0.2,
+        "john_wroe": 0.115,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.065
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.223,
+        "elias_smith": 0.087,
+        "joanna_southcott": 0.023,
+        "john_wroe": 0.038,
+        "joseph_smith": 0.008,
+        "richard_snowden": 0.57
+       },
+       "macro_ci": [
+        0.188,
+        0.27
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.894,
+       "micro": 0.843,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.616,
+        "joanna_southcott": 0.95,
+        "john_wroe": 1.0,
+        "joseph_smith": 0.84,
+        "richard_snowden": 0.957
+       },
+       "chunks": {
+        "anna_trapnel": 27,
+        "elias_smith": 99,
+        "joanna_southcott": 20,
+        "john_wroe": 3,
+        "joseph_smith": 25,
+        "richard_snowden": 139
+       },
+       "pull": {
+        "anna_trapnel": 0.045,
+        "elias_smith": 0.014,
+        "joanna_southcott": 0.007,
+        "john_wroe": 0.084,
+        "joseph_smith": 0.014,
+        "richard_snowden": 0.006
+       },
+       "macro_ci": [
+        0.857,
+        0.925
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.803,
+       "micro": 0.896,
+       "per_writer": {
+        "anna_trapnel": 0.286,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "john_wroe": 1.0,
+        "joseph_smith": 0.902,
+        "richard_snowden": 0.63
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.036,
+        "joanna_southcott": 0.02,
+        "john_wroe": 0.108,
+        "joseph_smith": 0.003,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.766,
+        0.839
+       ]
+      }
+     },
+     "base_unscaled": {
+      "cross_voice": {
+       "macro": 0.227,
+       "micro": 0.158,
+       "per_writer": {
+        "anna_trapnel": 0.893,
+        "elias_smith": 0.091,
+        "joanna_southcott": 0.2,
+        "john_wroe": 0.115,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.065
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.223,
+        "elias_smith": 0.087,
+        "joanna_southcott": 0.023,
+        "john_wroe": 0.038,
+        "joseph_smith": 0.008,
+        "richard_snowden": 0.57
+       },
+       "macro_ci": [
+        0.188,
+        0.27
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.894,
+       "micro": 0.843,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.616,
+        "joanna_southcott": 0.95,
+        "john_wroe": 1.0,
+        "joseph_smith": 0.84,
+        "richard_snowden": 0.957
+       },
+       "chunks": {
+        "anna_trapnel": 27,
+        "elias_smith": 99,
+        "joanna_southcott": 20,
+        "john_wroe": 3,
+        "joseph_smith": 25,
+        "richard_snowden": 139
+       },
+       "pull": {
+        "anna_trapnel": 0.045,
+        "elias_smith": 0.014,
+        "joanna_southcott": 0.007,
+        "john_wroe": 0.084,
+        "joseph_smith": 0.014,
+        "richard_snowden": 0.006
+       },
+       "macro_ci": [
+        0.857,
+        0.925
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.803,
+       "micro": 0.896,
+       "per_writer": {
+        "anna_trapnel": 0.286,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "john_wroe": 1.0,
+        "joseph_smith": 0.902,
+        "richard_snowden": 0.63
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.036,
+        "joanna_southcott": 0.02,
+        "john_wroe": 0.108,
+        "joseph_smith": 0.003,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.766,
+        0.839
+       ]
+      }
+     },
+     "voice_conv_unscaled": {
+      "cross_voice": {
+       "macro": 0.227,
+       "micro": 0.158,
+       "per_writer": {
+        "anna_trapnel": 0.893,
+        "elias_smith": 0.091,
+        "joanna_southcott": 0.2,
+        "john_wroe": 0.115,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.065
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.223,
+        "elias_smith": 0.087,
+        "joanna_southcott": 0.023,
+        "john_wroe": 0.038,
+        "joseph_smith": 0.008,
+        "richard_snowden": 0.57
+       },
+       "macro_ci": [
+        0.188,
+        0.27
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.894,
+       "micro": 0.843,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.616,
+        "joanna_southcott": 0.95,
+        "john_wroe": 1.0,
+        "joseph_smith": 0.84,
+        "richard_snowden": 0.957
+       },
+       "chunks": {
+        "anna_trapnel": 27,
+        "elias_smith": 99,
+        "joanna_southcott": 20,
+        "john_wroe": 3,
+        "joseph_smith": 25,
+        "richard_snowden": 139
+       },
+       "pull": {
+        "anna_trapnel": 0.045,
+        "elias_smith": 0.014,
+        "joanna_southcott": 0.007,
+        "john_wroe": 0.084,
+        "joseph_smith": 0.014,
+        "richard_snowden": 0.006
+       },
+       "macro_ci": [
+        0.857,
+        0.925
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.803,
+       "micro": 0.896,
+       "per_writer": {
+        "anna_trapnel": 0.286,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "john_wroe": 1.0,
+        "joseph_smith": 0.902,
+        "richard_snowden": 0.63
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.036,
+        "joanna_southcott": 0.02,
+        "john_wroe": 0.108,
+        "joseph_smith": 0.003,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.766,
+        0.839
+       ]
+      }
+     },
+     "voice_conv_chunkz_unscaled": {
+      "cross_voice": {
+       "macro": 0.227,
+       "micro": 0.158,
+       "per_writer": {
+        "anna_trapnel": 0.893,
+        "elias_smith": 0.091,
+        "joanna_southcott": 0.2,
+        "john_wroe": 0.115,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.065
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.223,
+        "elias_smith": 0.087,
+        "joanna_southcott": 0.023,
+        "john_wroe": 0.038,
+        "joseph_smith": 0.008,
+        "richard_snowden": 0.57
+       },
+       "macro_ci": [
+        0.188,
+        0.27
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.894,
+       "micro": 0.843,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.616,
+        "joanna_southcott": 0.95,
+        "john_wroe": 1.0,
+        "joseph_smith": 0.84,
+        "richard_snowden": 0.957
+       },
+       "chunks": {
+        "anna_trapnel": 27,
+        "elias_smith": 99,
+        "joanna_southcott": 20,
+        "john_wroe": 3,
+        "joseph_smith": 25,
+        "richard_snowden": 139
+       },
+       "pull": {
+        "anna_trapnel": 0.045,
+        "elias_smith": 0.014,
+        "joanna_southcott": 0.007,
+        "john_wroe": 0.084,
+        "joseph_smith": 0.014,
+        "richard_snowden": 0.006
+       },
+       "macro_ci": [
+        0.857,
+        0.925
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.803,
+       "micro": 0.896,
+       "per_writer": {
+        "anna_trapnel": 0.286,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "john_wroe": 1.0,
+        "joseph_smith": 0.902,
+        "richard_snowden": 0.63
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.036,
+        "joanna_southcott": 0.02,
+        "john_wroe": 0.108,
+        "joseph_smith": 0.003,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.766,
+        0.839
+       ]
+      }
+     },
+     "raw_scaled": {
+      "cross_voice": {
+       "macro": 0.235,
+       "micro": 0.191,
+       "per_writer": {
+        "anna_trapnel": 0.857,
+        "elias_smith": 0.0,
+        "joanna_southcott": 0.38,
+        "john_wroe": 0.151,
+        "joseph_smith": 0.02,
+        "richard_snowden": 0.0
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.141,
+        "elias_smith": 0.061,
+        "joanna_southcott": 0.079,
+        "john_wroe": 0.032,
+        "joseph_smith": 0.198,
+        "richard_snowden": 0.408
+       },
+       "macro_ci": [
+        0.202,
+        0.267
+       ],
+       "minus_base_scaled": -0.051,
+       "minus_base_scaled_ci": [
+        -0.091,
+        -0.015
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.797,
+       "micro": 0.572,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.424,
+        "joanna_southcott": 0.9,
+        "john_wroe": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.46
+       },
+       "chunks": {
+        "anna_trapnel": 27,
+        "elias_smith": 99,
+        "joanna_southcott": 20,
+        "john_wroe": 3,
+        "joseph_smith": 25,
+        "richard_snowden": 139
+       },
+       "pull": {
+        "anna_trapnel": 0.038,
+        "elias_smith": 0.037,
+        "joanna_southcott": 0.075,
+        "john_wroe": 0.026,
+        "joseph_smith": 0.295,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.765,
+        0.826
+       ],
+       "minus_base_scaled": -0.036,
+       "minus_base_scaled_ci": [
+        -0.078,
+        0.01
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.767,
+       "micro": 0.743,
+       "per_writer": {
+        "anna_trapnel": 0.5,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "john_wroe": 0.72,
+        "joseph_smith": 0.902,
+        "richard_snowden": 0.478
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.082,
+        "elias_smith": 0.099,
+        "joanna_southcott": 0.042,
+        "john_wroe": 0.016,
+        "joseph_smith": 0.028,
+        "richard_snowden": 0.017
+       },
+       "macro_ci": [
+        0.724,
+        0.806
+       ],
+       "minus_base_scaled": -0.02,
+       "minus_base_scaled_ci": [
+        -0.046,
+        0.007
+       ]
+      },
+      "placebo": {
+       "threshold": 1.7558,
+       "confident_share": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 1.0,
+        "joanna_southcott": 0.8,
+        "john_wroe": 0.945,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.978
+       },
+       "macro": 0.954
+      }
+     },
+     "base_scaled": {
+      "cross_voice": {
+       "macro": 0.285,
+       "micro": 0.24,
+       "per_writer": {
+        "anna_trapnel": 0.857,
+        "elias_smith": 0.091,
+        "joanna_southcott": 0.42,
+        "john_wroe": 0.202,
+        "joseph_smith": 0.078,
+        "richard_snowden": 0.065
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.138,
+        "elias_smith": 0.079,
+        "joanna_southcott": 0.121,
+        "john_wroe": 0.048,
+        "joseph_smith": 0.093,
+        "richard_snowden": 0.388
+       },
+       "macro_ci": [
+        0.242,
+        0.331
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.833,
+       "micro": 0.719,
+       "per_writer": {
+        "anna_trapnel": 0.852,
+        "elias_smith": 0.394,
+        "joanna_southcott": 0.95,
+        "john_wroe": 1.0,
+        "joseph_smith": 0.96,
+        "richard_snowden": 0.842
+       },
+       "chunks": {
+        "anna_trapnel": 27,
+        "elias_smith": 99,
+        "joanna_southcott": 20,
+        "john_wroe": 3,
+        "joseph_smith": 25,
+        "richard_snowden": 139
+       },
+       "pull": {
+        "anna_trapnel": 0.01,
+        "elias_smith": 0.009,
+        "joanna_southcott": 0.02,
+        "john_wroe": 0.165,
+        "joseph_smith": 0.09,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.794,
+        0.867
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.787,
+       "micro": 0.817,
+       "per_writer": {
+        "anna_trapnel": 0.393,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "john_wroe": 0.849,
+        "joseph_smith": 0.98,
+        "richard_snowden": 0.5
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.04,
+        "elias_smith": 0.064,
+        "joanna_southcott": 0.062,
+        "john_wroe": 0.011,
+        "joseph_smith": 0.02,
+        "richard_snowden": 0.008
+       },
+       "macro_ci": [
+        0.746,
+        0.825
+       ]
+      },
+      "placebo": {
+       "threshold": 2.4364,
+       "confident_share": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "john_wroe": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 1.0
+       },
+       "macro": 1.0
+      }
+     },
+     "voice_conv_scaled": {
+      "cross_voice": {
+       "macro": 0.239,
+       "micro": 0.176,
+       "per_writer": {
+        "anna_trapnel": 0.571,
+        "elias_smith": 0.364,
+        "joanna_southcott": 0.3,
+        "john_wroe": 0.156,
+        "joseph_smith": 0.02,
+        "richard_snowden": 0.022
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.149,
+        "elias_smith": 0.053,
+        "joanna_southcott": 0.085,
+        "john_wroe": 0.081,
+        "joseph_smith": 0.15,
+        "richard_snowden": 0.441
+       },
+       "macro_ci": [
+        0.181,
+        0.3
+       ],
+       "minus_base_scaled": -0.047,
+       "minus_base_scaled_ci": [
+        -0.104,
+        0.016
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.819,
+       "micro": 0.649,
+       "per_writer": {
+        "anna_trapnel": 0.926,
+        "elias_smith": 0.485,
+        "joanna_southcott": 0.9,
+        "john_wroe": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.604
+       },
+       "chunks": {
+        "anna_trapnel": 27,
+        "elias_smith": 99,
+        "joanna_southcott": 20,
+        "john_wroe": 3,
+        "joseph_smith": 25,
+        "richard_snowden": 139
+       },
+       "pull": {
+        "anna_trapnel": 0.017,
+        "elias_smith": 0.047,
+        "joanna_southcott": 0.003,
+        "john_wroe": 0.048,
+        "joseph_smith": 0.274,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.782,
+        0.852
+       ],
+       "minus_base_scaled": -0.014,
+       "minus_base_scaled_ci": [
+        -0.053,
+        0.025
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.792,
+       "micro": 0.792,
+       "per_writer": {
+        "anna_trapnel": 0.5,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "john_wroe": 0.794,
+        "joseph_smith": 0.98,
+        "richard_snowden": 0.478
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.048,
+        "elias_smith": 0.071,
+        "joanna_southcott": 0.023,
+        "john_wroe": 0.011,
+        "joseph_smith": 0.028,
+        "richard_snowden": 0.05
+       },
+       "macro_ci": [
+        0.751,
+        0.831
+       ],
+       "minus_base_scaled": 0.005,
+       "minus_base_scaled_ci": [
+        -0.022,
+        0.033
+       ]
+      },
+      "placebo": {
+       "threshold": 2.2572,
+       "confident_share": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "john_wroe": 0.995,
+        "joseph_smith": 0.961,
+        "richard_snowden": 1.0
+       },
+       "macro": 0.993
+      }
+     },
+     "voice_conv_chunkz_scaled": {
+      "cross_voice": {
+       "macro": 0.239,
+       "micro": 0.176,
+       "per_writer": {
+        "anna_trapnel": 0.571,
+        "elias_smith": 0.364,
+        "joanna_southcott": 0.3,
+        "john_wroe": 0.156,
+        "joseph_smith": 0.02,
+        "richard_snowden": 0.022
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.149,
+        "elias_smith": 0.053,
+        "joanna_southcott": 0.085,
+        "john_wroe": 0.081,
+        "joseph_smith": 0.15,
+        "richard_snowden": 0.441
+       },
+       "macro_ci": [
+        0.181,
+        0.3
+       ],
+       "minus_base_scaled": -0.047,
+       "minus_base_scaled_ci": [
+        -0.104,
+        0.016
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.819,
+       "micro": 0.649,
+       "per_writer": {
+        "anna_trapnel": 0.926,
+        "elias_smith": 0.485,
+        "joanna_southcott": 0.9,
+        "john_wroe": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.604
+       },
+       "chunks": {
+        "anna_trapnel": 27,
+        "elias_smith": 99,
+        "joanna_southcott": 20,
+        "john_wroe": 3,
+        "joseph_smith": 25,
+        "richard_snowden": 139
+       },
+       "pull": {
+        "anna_trapnel": 0.017,
+        "elias_smith": 0.047,
+        "joanna_southcott": 0.003,
+        "john_wroe": 0.048,
+        "joseph_smith": 0.274,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.782,
+        0.852
+       ],
+       "minus_base_scaled": -0.014,
+       "minus_base_scaled_ci": [
+        -0.053,
+        0.025
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.792,
+       "micro": 0.792,
+       "per_writer": {
+        "anna_trapnel": 0.5,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "john_wroe": 0.794,
+        "joseph_smith": 0.98,
+        "richard_snowden": 0.478
+       },
+       "chunks": {
+        "anna_trapnel": 28,
+        "elias_smith": 11,
+        "joanna_southcott": 50,
+        "john_wroe": 218,
+        "joseph_smith": 51,
+        "richard_snowden": 46
+       },
+       "pull": {
+        "anna_trapnel": 0.048,
+        "elias_smith": 0.071,
+        "joanna_southcott": 0.023,
+        "john_wroe": 0.011,
+        "joseph_smith": 0.028,
+        "richard_snowden": 0.05
+       },
+       "macro_ci": [
+        0.751,
+        0.831
+       ],
+       "minus_base_scaled": 0.005,
+       "minus_base_scaled_ci": [
+        -0.022,
+        0.033
+       ]
+      },
+      "placebo": {
+       "threshold": 1.6321,
+       "confident_share": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "john_wroe": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 1.0
+       },
+       "macro": 1.0
+      }
+     }
+    },
+    "unscaled_identical": {
+     "cross_voice": true,
+     "same_voice_ordinary": true,
+     "same_voice_scripture": true
+    },
+    "sequences": 2,
+    "writers": [
+     "anna_trapnel",
+     "elias_smith",
+     "joanna_southcott",
+     "john_wroe",
+     "joseph_smith",
+     "richard_snowden"
+    ],
+    "criteria": {
+     "W1_above_chance": true,
+     "W2_above_base": false,
+     "W3_same_voice_kept": true
+    },
+    "mean_loss": {
+     "base": 4.5867,
+     "voice_conv": 4.333
+    },
+    "mean_reference_minus_base": {
+     "prophetic": -0.2447,
+     "ordinary": -0.2652
+    },
+    "equal_dose_R_out": {
+     "cross_voice_scaled": 0.28,
+     "minus_base_ci": [
+      -0.054,
+      0.036
+     ]
+    }
+   },
+   "masked_larger": {
+    "chance": 0.2,
+    "scorings": {
+     "raw_unscaled": {
+      "cross_voice": {
+       "macro": 0.717,
+       "micro": 0.722,
+       "per_writer": {
+        "anna_trapnel": 0.955,
+        "elias_smith": 0.6,
+        "joanna_southcott": 0.614,
+        "joseph_smith": 0.978,
+        "richard_snowden": 0.439
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.14,
+        "elias_smith": 0.124,
+        "joanna_southcott": 0.018,
+        "joseph_smith": 0.027,
+        "richard_snowden": 0.009
+       },
+       "macro_ci": [
+        0.614,
+        0.811
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.996,
+       "micro": 0.993,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.989,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.992
+       },
+       "chunks": {
+        "anna_trapnel": 21,
+        "elias_smith": 94,
+        "joanna_southcott": 14,
+        "joseph_smith": 20,
+        "richard_snowden": 133
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.005,
+        "joanna_southcott": 0.004,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.991,
+        1.0
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.959,
+       "micro": 0.968,
+       "per_writer": {
+        "anna_trapnel": 0.818,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.976
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.0,
+        "joanna_southcott": 0.044,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.922,
+        0.991
+       ]
+      }
+     },
+     "base_unscaled": {
+      "cross_voice": {
+       "macro": 0.717,
+       "micro": 0.722,
+       "per_writer": {
+        "anna_trapnel": 0.955,
+        "elias_smith": 0.6,
+        "joanna_southcott": 0.614,
+        "joseph_smith": 0.978,
+        "richard_snowden": 0.439
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.14,
+        "elias_smith": 0.124,
+        "joanna_southcott": 0.018,
+        "joseph_smith": 0.027,
+        "richard_snowden": 0.009
+       },
+       "macro_ci": [
+        0.614,
+        0.811
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.996,
+       "micro": 0.993,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.989,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.992
+       },
+       "chunks": {
+        "anna_trapnel": 21,
+        "elias_smith": 94,
+        "joanna_southcott": 14,
+        "joseph_smith": 20,
+        "richard_snowden": 133
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.005,
+        "joanna_southcott": 0.004,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.991,
+        1.0
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.959,
+       "micro": 0.968,
+       "per_writer": {
+        "anna_trapnel": 0.818,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.976
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.0,
+        "joanna_southcott": 0.044,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.922,
+        0.991
+       ]
+      }
+     },
+     "voice_conv_unscaled": {
+      "cross_voice": {
+       "macro": 0.717,
+       "micro": 0.722,
+       "per_writer": {
+        "anna_trapnel": 0.955,
+        "elias_smith": 0.6,
+        "joanna_southcott": 0.614,
+        "joseph_smith": 0.978,
+        "richard_snowden": 0.439
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.14,
+        "elias_smith": 0.124,
+        "joanna_southcott": 0.018,
+        "joseph_smith": 0.027,
+        "richard_snowden": 0.009
+       },
+       "macro_ci": [
+        0.614,
+        0.811
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.996,
+       "micro": 0.993,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.989,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.992
+       },
+       "chunks": {
+        "anna_trapnel": 21,
+        "elias_smith": 94,
+        "joanna_southcott": 14,
+        "joseph_smith": 20,
+        "richard_snowden": 133
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.005,
+        "joanna_southcott": 0.004,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.991,
+        1.0
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.959,
+       "micro": 0.968,
+       "per_writer": {
+        "anna_trapnel": 0.818,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.976
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.0,
+        "joanna_southcott": 0.044,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.922,
+        0.991
+       ]
+      }
+     },
+     "voice_conv_chunkz_unscaled": {
+      "cross_voice": {
+       "macro": 0.717,
+       "micro": 0.722,
+       "per_writer": {
+        "anna_trapnel": 0.955,
+        "elias_smith": 0.6,
+        "joanna_southcott": 0.614,
+        "joseph_smith": 0.978,
+        "richard_snowden": 0.439
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.14,
+        "elias_smith": 0.124,
+        "joanna_southcott": 0.018,
+        "joseph_smith": 0.027,
+        "richard_snowden": 0.009
+       },
+       "macro_ci": [
+        0.614,
+        0.811
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.996,
+       "micro": 0.993,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.989,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.992
+       },
+       "chunks": {
+        "anna_trapnel": 21,
+        "elias_smith": 94,
+        "joanna_southcott": 14,
+        "joseph_smith": 20,
+        "richard_snowden": 133
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.005,
+        "joanna_southcott": 0.004,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.991,
+        1.0
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.959,
+       "micro": 0.968,
+       "per_writer": {
+        "anna_trapnel": 0.818,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.976
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.0,
+        "joanna_southcott": 0.044,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.922,
+        0.991
+       ]
+      }
+     },
+     "raw_scaled": {
+      "cross_voice": {
+       "macro": 0.579,
+       "micro": 0.633,
+       "per_writer": {
+        "anna_trapnel": 0.955,
+        "elias_smith": 0.2,
+        "joanna_southcott": 0.568,
+        "joseph_smith": 0.978,
+        "richard_snowden": 0.195
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.154,
+        "elias_smith": 0.17,
+        "joanna_southcott": 0.026,
+        "joseph_smith": 0.045,
+        "richard_snowden": 0.026
+       },
+       "macro_ci": [
+        0.506,
+        0.669
+       ],
+       "minus_base_scaled": -0.126,
+       "minus_base_scaled_ci": [
+        -0.221,
+        -0.032
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.991,
+       "micro": 0.982,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.979,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.977
+       },
+       "chunks": {
+        "anna_trapnel": 21,
+        "elias_smith": 94,
+        "joanna_southcott": 14,
+        "joseph_smith": 20,
+        "richard_snowden": 133
+       },
+       "pull": {
+        "anna_trapnel": 0.004,
+        "elias_smith": 0.011,
+        "joanna_southcott": 0.007,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.982,
+        0.998
+       ],
+       "minus_base_scaled": 0.057,
+       "minus_base_scaled_ci": [
+        0.037,
+        0.08
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.955,
+       "micro": 0.956,
+       "per_writer": {
+        "anna_trapnel": 0.864,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 0.913,
+        "richard_snowden": 1.0
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.0,
+        "joanna_southcott": 0.061,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.919,
+        0.987
+       ],
+       "minus_base_scaled": -0.004,
+       "minus_base_scaled_ci": [
+        -0.039,
+        0.032
+       ]
+      },
+      "placebo": {
+       "threshold": 1.9531,
+       "confident_share": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 1.0,
+        "joanna_southcott": 0.818,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.976
+       },
+       "macro": 0.959
+      }
+     },
+     "base_scaled": {
+      "cross_voice": {
+       "macro": 0.705,
+       "micro": 0.709,
+       "per_writer": {
+        "anna_trapnel": 0.955,
+        "elias_smith": 0.6,
+        "joanna_southcott": 0.841,
+        "joseph_smith": 0.957,
+        "richard_snowden": 0.171
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.059,
+        "elias_smith": 0.176,
+        "joanna_southcott": 0.035,
+        "joseph_smith": 0.045,
+        "richard_snowden": 0.017
+       },
+       "macro_ci": [
+        0.61,
+        0.794
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.934,
+       "micro": 0.883,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.713,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.955
+       },
+       "chunks": {
+        "anna_trapnel": 21,
+        "elias_smith": 94,
+        "joanna_southcott": 14,
+        "joseph_smith": 20,
+        "richard_snowden": 133
+       },
+       "pull": {
+        "anna_trapnel": 0.027,
+        "elias_smith": 0.027,
+        "joanna_southcott": 0.015,
+        "joseph_smith": 0.065,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.913,
+        0.952
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.959,
+       "micro": 0.968,
+       "per_writer": {
+        "anna_trapnel": 0.818,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.976
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.0,
+        "joanna_southcott": 0.044,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.922,
+        0.991
+       ]
+      },
+      "placebo": {
+       "threshold": 0.5773,
+       "confident_share": {
+        "anna_trapnel": 0.5,
+        "elias_smith": 0.8,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 0.391,
+        "richard_snowden": 0.976
+       },
+       "macro": 0.733
+      }
+     },
+     "voice_conv_scaled": {
+      "cross_voice": {
+       "macro": 0.663,
+       "micro": 0.677,
+       "per_writer": {
+        "anna_trapnel": 0.773,
+        "elias_smith": 0.6,
+        "joanna_southcott": 0.818,
+        "joseph_smith": 0.978,
+        "richard_snowden": 0.146
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.081,
+        "elias_smith": 0.196,
+        "joanna_southcott": 0.018,
+        "joseph_smith": 0.071,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.564,
+        0.761
+       ],
+       "minus_base_scaled": -0.042,
+       "minus_base_scaled_ci": [
+        -0.083,
+        0.004
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.995,
+       "micro": 0.989,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.989,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.985
+       },
+       "chunks": {
+        "anna_trapnel": 21,
+        "elias_smith": 94,
+        "joanna_southcott": 14,
+        "joseph_smith": 20,
+        "richard_snowden": 133
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.005,
+        "joanna_southcott": 0.004,
+        "joseph_smith": 0.004,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.988,
+        1.0
+       ],
+       "minus_base_scaled": 0.061,
+       "minus_base_scaled_ci": [
+        0.042,
+        0.082
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.995,
+       "micro": 0.994,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.976
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.007,
+        "joanna_southcott": 0.0,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.985,
+        1.0
+       ],
+       "minus_base_scaled": 0.036,
+       "minus_base_scaled_ci": [
+        0.009,
+        0.073
+       ]
+      },
+      "placebo": {
+       "threshold": 1.084,
+       "confident_share": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 0.848,
+        "richard_snowden": 0.927
+       },
+       "macro": 0.955
+      }
+     },
+     "voice_conv_chunkz_scaled": {
+      "cross_voice": {
+       "macro": 0.663,
+       "micro": 0.677,
+       "per_writer": {
+        "anna_trapnel": 0.773,
+        "elias_smith": 0.6,
+        "joanna_southcott": 0.818,
+        "joseph_smith": 0.978,
+        "richard_snowden": 0.146
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.081,
+        "elias_smith": 0.196,
+        "joanna_southcott": 0.018,
+        "joseph_smith": 0.071,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.564,
+        0.761
+       ],
+       "minus_base_scaled": -0.042,
+       "minus_base_scaled_ci": [
+        -0.083,
+        0.004
+       ]
+      },
+      "same_voice_ordinary": {
+       "macro": 0.995,
+       "micro": 0.989,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 0.989,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.985
+       },
+       "chunks": {
+        "anna_trapnel": 21,
+        "elias_smith": 94,
+        "joanna_southcott": 14,
+        "joseph_smith": 20,
+        "richard_snowden": 133
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.005,
+        "joanna_southcott": 0.004,
+        "joseph_smith": 0.004,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.988,
+        1.0
+       ],
+       "minus_base_scaled": 0.061,
+       "minus_base_scaled_ci": [
+        0.042,
+        0.082
+       ]
+      },
+      "same_voice_scripture": {
+       "macro": 0.995,
+       "micro": 0.994,
+       "per_writer": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 0.976
+       },
+       "chunks": {
+        "anna_trapnel": 22,
+        "elias_smith": 5,
+        "joanna_southcott": 44,
+        "joseph_smith": 46,
+        "richard_snowden": 41
+       },
+       "pull": {
+        "anna_trapnel": 0.0,
+        "elias_smith": 0.007,
+        "joanna_southcott": 0.0,
+        "joseph_smith": 0.0,
+        "richard_snowden": 0.0
+       },
+       "macro_ci": [
+        0.985,
+        1.0
+       ],
+       "minus_base_scaled": 0.036,
+       "minus_base_scaled_ci": [
+        0.009,
+        0.073
+       ]
+      },
+      "placebo": {
+       "threshold": -0.0239,
+       "confident_share": {
+        "anna_trapnel": 1.0,
+        "elias_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "joseph_smith": 1.0,
+        "richard_snowden": 1.0
+       },
+       "macro": 1.0
+      }
+     }
+    },
+    "unscaled_identical": {
+     "cross_voice": true,
+     "same_voice_ordinary": true,
+     "same_voice_scripture": true
+    },
+    "sequences": 8,
+    "writers": [
+     "anna_trapnel",
+     "elias_smith",
+     "joanna_southcott",
+     "joseph_smith",
+     "richard_snowden"
+    ],
+    "criteria": {
+     "W1_above_chance": true,
+     "W2_above_base": false,
+     "W3_same_voice_kept": true
+    },
+    "mean_loss": {
+     "base": 4.4904,
+     "voice_conv": 4.2372
+    },
+    "mean_reference_minus_base": {
+     "prophetic": -0.2263,
+     "ordinary": -0.2682
+    },
+    "equal_dose_R_out": {
+     "cross_voice_scaled": 0.703,
+     "minus_base_ci": [
+      -0.039,
+      0.031
+     ]
+    }
+   }
+  },
+  "not_attempted": {},
+  "verdict": "does not work"
+ },
+ "benchmark_55": {
+  "pool_table": "data/benchmark/alm_pilot_pool.json",
+  "authors": 55,
+  "tests": 1070,
+  "scale": "eval.list_size.scale_scores, cohort the other author group (BOM-90 strict)",
+  "mean_reference_minus_base": -0.2198,
+  "reference_minus_base_by_task": {
+   "dictated": -0.1982,
+   "federalist": -0.1366,
+   "p2_fiction_narrative": -0.1768,
+   "p2_history_chronicle": -0.2693,
+   "p2_legal_political": -0.192,
+   "p2_sermon_devotional": -0.2044,
+   "p3_fiction_narrative_1": -0.2226,
+   "p3_fiction_narrative_2": -0.2164,
+   "p3_history_chronicle_1": -0.2338,
+   "p3_history_chronicle_2": -0.2413,
+   "p3_legal_political_1": -0.2319,
+   "p3_legal_political_2": -0.1812,
+   "p3_sermon_devotional_1": -0.2402,
+   "p3_sermon_devotional_2": -0.2578,
+   "pseudo_biblical": -0.2642
+  },
+  "unscaled_identical_everywhere": true,
+  "curves": {
+   "random": [
+    {
+     "size": 2,
+     "base_unscaled": 0.9775,
+     "voice_unscaled": 0.9775,
+     "base_scaled": 0.9829,
+     "voice_scaled": 0.9812,
+     "voice_minus_base_scaled": -0.0017,
+     "interval": [
+      -0.005,
+      0.001
+     ],
+     "voice_ahead": 10,
+     "base_ahead": 8,
+     "tied": 37,
+     "sign_p": 0.8145,
+     "unscaled_identical": true
+    },
+    {
+     "size": 4,
+     "base_unscaled": 0.9539,
+     "voice_unscaled": 0.9539,
+     "base_scaled": 0.9614,
+     "voice_scaled": 0.9609,
+     "voice_minus_base_scaled": -0.0005,
+     "interval": [
+      -0.005,
+      0.004
+     ],
+     "voice_ahead": 12,
+     "base_ahead": 10,
+     "tied": 33,
+     "sign_p": 0.8318,
+     "unscaled_identical": true
+    },
+    {
+     "size": 8,
+     "base_unscaled": 0.9312,
+     "voice_unscaled": 0.9312,
+     "base_scaled": 0.9418,
+     "voice_scaled": 0.9415,
+     "voice_minus_base_scaled": -0.0003,
+     "interval": [
+      -0.006,
+      0.005
+     ],
+     "voice_ahead": 11,
+     "base_ahead": 11,
+     "tied": 33,
+     "sign_p": 1.0,
+     "unscaled_identical": true
+    },
+    {
+     "size": 12,
+     "base_unscaled": 0.9138,
+     "voice_unscaled": 0.9138,
+     "base_scaled": 0.9236,
+     "voice_scaled": 0.9271,
+     "voice_minus_base_scaled": 0.0035,
+     "interval": [
+      -0.004,
+      0.011
+     ],
+     "voice_ahead": 11,
+     "base_ahead": 10,
+     "tied": 34,
+     "sign_p": 1.0,
+     "unscaled_identical": true
+    },
+    {
+     "size": 20,
+     "base_unscaled": 0.8961,
+     "voice_unscaled": 0.8961,
+     "base_scaled": 0.9028,
+     "voice_scaled": 0.9053,
+     "voice_minus_base_scaled": 0.0025,
+     "interval": [
+      -0.007,
+      0.013
+     ],
+     "voice_ahead": 10,
+     "base_ahead": 11,
+     "tied": 34,
+     "sign_p": 1.0,
+     "unscaled_identical": true
+    },
+    {
+     "size": 30,
+     "base_unscaled": 0.8817,
+     "voice_unscaled": 0.8817,
+     "base_scaled": 0.8825,
+     "voice_scaled": 0.8825,
+     "voice_minus_base_scaled": 0.0001,
+     "interval": [
+      -0.016,
+      0.014
+     ],
+     "voice_ahead": 11,
+     "base_ahead": 9,
+     "tied": 35,
+     "sign_p": 0.8238,
+     "unscaled_identical": true
+    },
+    {
+     "size": 55,
+     "base_unscaled": 0.8573,
+     "voice_unscaled": 0.8573,
+     "base_scaled": 0.8491,
+     "voice_scaled": 0.8464,
+     "voice_minus_base_scaled": -0.0027,
+     "interval": [
+      -0.028,
+      0.019
+     ],
+     "voice_ahead": 7,
+     "base_ahead": 7,
+     "tied": 41,
+     "sign_p": 1.0,
+     "unscaled_identical": true
+    }
+   ],
+   "similar": [
+    {
+     "size": 2,
+     "base_unscaled": 0.9518,
+     "voice_unscaled": 0.9518,
+     "base_scaled": 0.9509,
+     "voice_scaled": 0.9455,
+     "voice_minus_base_scaled": -0.0055,
+     "interval": [
+      -0.024,
+      0.008
+     ],
+     "voice_ahead": 3,
+     "base_ahead": 3,
+     "tied": 49,
+     "sign_p": 1.0,
+     "unscaled_identical": true
+    },
+    {
+     "size": 4,
+     "base_unscaled": 0.9109,
+     "voice_unscaled": 0.9109,
+     "base_scaled": 0.9209,
+     "voice_scaled": 0.9118,
+     "voice_minus_base_scaled": -0.0091,
+     "interval": [
+      -0.026,
+      0.002
+     ],
+     "voice_ahead": 3,
+     "base_ahead": 5,
+     "tied": 47,
+     "sign_p": 0.7266,
+     "unscaled_identical": true
+    },
+    {
+     "size": 8,
+     "base_unscaled": 0.8955,
+     "voice_unscaled": 0.8955,
+     "base_scaled": 0.9018,
+     "voice_scaled": 0.9055,
+     "voice_minus_base_scaled": 0.0036,
+     "interval": [
+      -0.005,
+      0.012
+     ],
+     "voice_ahead": 7,
+     "base_ahead": 4,
+     "tied": 44,
+     "sign_p": 0.5488,
+     "unscaled_identical": true
+    },
+    {
+     "size": 12,
+     "base_unscaled": 0.8827,
+     "voice_unscaled": 0.8827,
+     "base_scaled": 0.8864,
+     "voice_scaled": 0.8909,
+     "voice_minus_base_scaled": 0.0045,
+     "interval": [
+      -0.005,
+      0.017
+     ],
+     "voice_ahead": 5,
+     "base_ahead": 4,
+     "tied": 46,
+     "sign_p": 1.0,
+     "unscaled_identical": true
+    },
+    {
+     "size": 20,
+     "base_unscaled": 0.8682,
+     "voice_unscaled": 0.8682,
+     "base_scaled": 0.8636,
+     "voice_scaled": 0.8645,
+     "voice_minus_base_scaled": 0.0009,
+     "interval": [
+      -0.019,
+      0.018
+     ],
+     "voice_ahead": 7,
+     "base_ahead": 6,
+     "tied": 42,
+     "sign_p": 1.0,
+     "unscaled_identical": true
+    },
+    {
+     "size": 30,
+     "base_unscaled": 0.8609,
+     "voice_unscaled": 0.8609,
+     "base_scaled": 0.8555,
+     "voice_scaled": 0.8618,
+     "voice_minus_base_scaled": 0.0064,
+     "interval": [
+      -0.014,
+      0.025
+     ],
+     "voice_ahead": 8,
+     "base_ahead": 6,
+     "tied": 41,
+     "sign_p": 0.7905,
+     "unscaled_identical": true
+    },
+    {
+     "size": 55,
+     "base_unscaled": 0.8573,
+     "voice_unscaled": 0.8573,
+     "base_scaled": 0.8491,
+     "voice_scaled": 0.8464,
+     "voice_minus_base_scaled": -0.0027,
+     "interval": [
+      -0.028,
+      0.019
+     ],
+     "voice_ahead": 7,
+     "base_ahead": 7,
+     "tied": 41,
+     "sign_p": 1.0,
+     "unscaled_identical": true
+    }
+   ]
+  },
+  "full_list": {
+   "size": 55,
+   "base_unscaled": 0.8573,
+   "voice_unscaled": 0.8573,
+   "base_scaled": 0.8491,
+   "voice_scaled": 0.8464,
+   "voice_minus_base_scaled": -0.0027,
+   "interval": [
+    -0.028,
+    0.019
+   ],
+   "voice_ahead": 7,
+   "base_ahead": 7,
+   "tied": 41,
+   "sign_p": 1.0,
+   "unscaled_identical": true
+  },
+  "decision_list": {
+   "size": 12,
+   "base_unscaled": 0.8827,
+   "voice_unscaled": 0.8827,
+   "base_scaled": 0.8864,
+   "voice_scaled": 0.8909,
+   "voice_minus_base_scaled": 0.0045,
+   "interval": [
+    -0.005,
+    0.017
+   ],
+   "voice_ahead": 5,
+   "base_ahead": 4,
+   "tied": 46,
+   "sign_p": 1.0,
+   "unscaled_identical": true
+  },
+  "reading_full_list": "keeps accuracy",
+  "reading_decision_list": "keeps accuracy",
+  "reproduction": {
+   "list_size_unscaled_max_abs_diff": 4.848484848496426e-05,
+   "normalised_one": {
+    "published_raw": 0.8573,
+    "published_scaled": 0.8491,
+    "here_raw": 0.8573,
+    "here_scaled": 0.8491
+   }
+  }
+ },
+ "config_sha256": "e21370c99b626c8790e7ec053e5bbb397d1b359789be9f9a7b533f6631648e9d",
+ "commit": "74a5c2dec1e4d52a078acb40bd6dfffda2399812"
+}

@@ -2438,7 +2438,31 @@ seed. The Book of Mormon was not touched, because the check said no.
 
 **What's left.** The dose question, in its own issue. Optionally one reference trained to the full
 on a large sample of scripture-voice writers who died before 1827, about 20 minutes on the Mac.
-The check against the 55 benchmark authors was not run.
+**The last two pieces (2026-12-02).** Two things were left: a reference trained properly rather
+than on a pinch of text, and the check against the 55 benchmark authors. If a fully trained
+reference helped, the small dose would have been the reason the first try failed.
+
+I trained one reference on the study's placebo writers who died before 1827: Stiles, Reader, Ilive
+and Brothers, about 115,000 tokens. The first references had 2,000 and 8,000. It trained until it
+stopped improving, which was at epoch 3 of a possible 40. Card written first.
+
+| | Base model | Fully trained reference | Difference |
+| --- | --- | --- | --- |
+| Across the voice, small dose | 0.285 | 0.239 | -0.047 (-0.104 to +0.016) |
+| Across the voice, larger dose | 0.705 | 0.663 | -0.042 (-0.083 to +0.004) |
+| 55 authors, full list | 0.849 | 0.846 | -0.003 (-0.028 to +0.019) |
+| 55 authors, 12 similar names | 0.886 | 0.891 | +0.005 (-0.005 to +0.017) |
+
+More training made it, if anything, slightly worse at seeing a writer across the voice. It doesn't
+cost anything on ordinary authors, so it isn't broken. It just doesn't do the job. Before the run, I
+checked the code gave back the published 55-author numbers exactly (0.857 raw, 0.849 scaled) with
+the reference switched off. One thing to know: the reference reads text in lower case with King
+James phrases dropped, like the two-voices passages. The 55-author scores were made on the original
+text, so that comparison mixes two forms of the same passages.
+
+So BOM-100 is finished: a voice reference doesn't take the voice out, at any amount of training I
+could do on the Mac. Commands: `python -m lab.voiceref_conv train`, then `run`
+(`data/lab/two_voices/result_voice_reference_converged.json`).
 
 ### Can a model be trained to ignore the voice? (BOM-101)
 
