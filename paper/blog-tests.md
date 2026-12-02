@@ -942,7 +942,7 @@ and then two thirds in. Card written first. His letters model finding his revela
 
 So I was wrong a day ago. It isn't the dose, or not mainly. At one dose, he goes from first to last
 depending on which few pages of his letters the model learns from. The others swing as much: at the
-smallest dose one writer's rate goes from 0.07 to 1.00 between slices. The reverse direction (his
+smallest dose Southcott goes from 0.20 to 1.00 between slices, and Trapnel from 0.89 to 0.11. The reverse direction (his
 revelations model finding his letters) swings too, from 0.26 to 1.00. Every run passed its check.
 
 What that means: author models this small, trained on a few thousand words, are steered by which
