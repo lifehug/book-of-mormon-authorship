@@ -114,7 +114,7 @@ compares against.
 | Test | The claim | Who | Before | Here | Status |
 | --- | --- | --- | --- | --- | --- |
 | BOM-104 | The Books of Moses and Abraham share the voice; Rigdon wrote the *Lectures on Faith* | Phipps 1977; Larsen, Rencher and Layton 1980; Reynolds 2005 | Phipps's samples (all three); rerun: Phipps and Reynolds come back, Larsen does not | the study's models and encoders | **Done, weak** |
-| BOM-105, BOM-99 | Smith's revelations and his letters look like two different writers | Holmes 1992; the first study | Smith alone | other writers with two voices (Southcott, Wroe, Trapnel, Snowden, Elias Smith) | **Done** on three measures; the author models do not give a stable answer |
+| BOM-105, BOM-99 | Smith's revelations and his letters look like two different writers | Holmes 1992; the first study | Smith alone | other writers with two voices (Southcott, Wroe, Trapnel, Snowden, Elias Smith) | **Done** on three measures; the author models' flip is the dose (his rate 0, 0.38, 0.98 at 2k, 4k, 8k tokens), typical at the dose in between |
 | BOM-100, BOM-101 | A model can be taught to see the person and not the scripture voice | this project | | the known-answer set from BOM-99 | BOM-100 **done: no gain**; BOM-101 **done: no gain at the size I could train** |
 
 ### 5. Whose world is it?
@@ -902,6 +902,38 @@ uncorrected scans. Trapnel wrote 150 years before the rest.
 **What's left.** More two-voice writers with at least 15,000 words a side, so the larger-dose run
 has enough of them for a verdict. More seeds and a dose in between. Two human readers for the voice
 labels. The larger model sizes would need a priced GPU run.
+
+**A dose in between, and the seeds that weren't (2026-12-01).** The two doses disagreed, so I ran a
+third in the middle (about 4,000 tokens, all six writers), plus two more seeds at each of the old
+doses. Card written first.
+
+The seeds were a mistake of mine, and they taught something. The new seeds gave exactly the same
+numbers as the old runs, to the third decimal. The seed is used, and the weights do differ. But at
+these doses each model sees one batch per pass: 2 or 8 sequences, in batches of 8. Shuffling inside
+a single batch changes only the rounding. So there was never any "seed luck" to find. Each model is
+fixed by the text it is trained on. I should have seen that from the recipe before spending an hour
+of the Mac on it. It was free, but it was an hour.
+
+The middle dose answers the question that was left:
+
+| Training text per model | His letters model finds his revelations | Other writers | His place |
+| --- | --- | --- | --- |
+| about 2,000 tokens | 0.00 | 0.07 to 0.89 | last of 6 |
+| about 4,000 tokens | 0.38 | 0.01 to 1.00 | 2nd of 6, "typical" |
+| about 8,000 tokens (no Wroe) | 0.98 | 0.44 to 0.96 | 1st of 5 |
+
+It is the dose. His number climbs steadily as the models get more of his letters, and so do the
+others' (Southcott 0.20, 0.38, 0.61; Elias Smith 0.09, 0.33, 0.60). His climbs faster. The middle run
+passed its check (0.86 and 0.94 against 0.80). The other direction barely moves with the dose: his
+revelations model finds his letters 0.32, 0.39, 0.35, typical each time. So the small-dose zero was too
+little training text, not something about him. At the dose in between, the author models now agree
+with the common words and both encoders: his gap between the two voices is typical. At this
+dose Wroe's letters keep only one held-out passage, so his own numbers there are thin.
+
+What's still left: other training slices, meaning the same dose taken from a different part of each
+writer's text, as the true replicate. That, and the larger sizes, more writers, and human readers.
+Commands: `python -m lab.twovoices_alm train`, then `run` (`data/lab/two_voices/
+result_author_models.json`, runs `masked_mid`, `masked_*_s2`, `masked_*_s3`).
 
 ### Warfare (BOM-115)
 
