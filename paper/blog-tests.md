@@ -114,7 +114,7 @@ compares against.
 | Test | The claim | Who | Before | Here | Status |
 | --- | --- | --- | --- | --- | --- |
 | BOM-104 | The Books of Moses and Abraham share the voice; Rigdon wrote the *Lectures on Faith* | Phipps 1977; Larsen, Rencher and Layton 1980; Reynolds 2005 | Phipps's samples (all three); rerun: Phipps and Reynolds come back, Larsen does not | the study's models and encoders | **Done, weak** |
-| BOM-105, BOM-99 | Smith's revelations and his letters look like two different writers | Holmes 1992; the first study | Smith alone | other writers with two voices (Southcott, Wroe, Trapnel, Snowden, Elias Smith) | **Done** on three measures; the author models' flip is the dose (his rate 0, 0.38, 0.98 at 2k, 4k, 8k tokens), typical at the dose in between |
+| BOM-105, BOM-99 | Smith's revelations and his letters look like two different writers | Holmes 1992; the first study | Smith alone | other writers with two voices (Southcott, Wroe, Trapnel, Snowden, Elias Smith) | **Done** on three measures, all typical; the small author models swing from first to last with which slice of text they train on, so they can't tell |
 | BOM-100, BOM-101 | A model can be taught to see the person and not the scripture voice | this project | | the known-answer set from BOM-99 | BOM-100 **done: no gain**; BOM-101 **done: no gain at the size I could train** |
 
 ### 5. Whose world is it?
@@ -930,8 +930,30 @@ little training text, not something about him. At the dose in between, the autho
 with the common words and both encoders: his gap between the two voices is typical. At this
 dose Wroe's letters keep only one held-out passage, so his own numbers there are thin.
 
-What's still left: other training slices, meaning the same dose taken from a different part of each
-writer's text, as the true replicate. That, and the larger sizes, more writers, and human readers.
+**Then the slices, which overturned that (2026-12-02).** The true replicate is the training text,
+so I trained every model again at each dose, this time starting a third of the way into each voice
+and then two thirds in. Card written first. His letters model finding his revelations:
+
+| Training text per model | From the start | A third in | Two thirds in |
+| --- | --- | --- | --- |
+| about 2,000 tokens | 0.00 (6th of 6) | 1.00 (1st) | 0.26 (4th) |
+| about 4,000 tokens | 0.38 (2nd) | 1.00 (1st) | 0.29 (4th) |
+| about 8,000 tokens | 0.98 (1st of 5) | 1.00 (1st) | 0.52 (5th of 5) |
+
+So I was wrong a day ago. It isn't the dose, or not mainly. At one dose, he goes from first to last
+depending on which few pages of his letters the model learns from. The others swing as much: at the
+smallest dose one writer's rate goes from 0.07 to 1.00 between slices. The reverse direction (his
+revelations model finding his letters) swings too, from 0.26 to 1.00. Every run passed its check.
+
+What that means: author models this small, trained on a few thousand words, are steered by which
+words they get. A single run can put any of these writers first or last. Across the nine runs his
+place is spread over the whole range, first in four, last in two, middle in three. That is no
+different from the others. So the safest reading of the author models is the one the encoders and
+common words already gave: nothing here marks his two voices out as unusual. The first study's own
+author models were trained the same way, on a few thousand tokens per model. This instability
+applies to them too, and it is worth knowing.
+
+What's still left: the larger sizes, more writers, human readers.
 Commands: `python -m lab.twovoices_alm train`, then `run` (`data/lab/two_voices/
 result_author_models.json`, runs `masked_mid`, `masked_*_s2`, `masked_*_s3`).
 

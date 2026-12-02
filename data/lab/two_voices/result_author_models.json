@@ -65,6 +65,46 @@
     "drop": [
      "john_wroe"
     ]
+   },
+   "masked_small_sl33": {
+    "kjv_dropped": true,
+    "dose": "small",
+    "drop": [],
+    "slice": 0.33
+   },
+   "masked_small_sl67": {
+    "kjv_dropped": true,
+    "dose": "small",
+    "drop": [],
+    "slice": 0.67
+   },
+   "masked_mid_sl33": {
+    "kjv_dropped": true,
+    "dose": 4,
+    "drop": [],
+    "slice": 0.33
+   },
+   "masked_mid_sl67": {
+    "kjv_dropped": true,
+    "dose": 4,
+    "drop": [],
+    "slice": 0.67
+   },
+   "masked_larger_sl33": {
+    "kjv_dropped": true,
+    "dose": "larger",
+    "drop": [
+     "john_wroe"
+    ],
+    "slice": 0.33
+   },
+   "masked_larger_sl67": {
+    "kjv_dropped": true,
+    "dose": "larger",
+    "drop": [
+     "john_wroe"
+    ],
+    "slice": 0.67
    }
   },
   "larger_min_heldout_chunks": 5,
@@ -718,6 +758,496 @@
       "words": 101722,
       "tokens": 109251,
       "train_words": 7574,
+      "heldout_chunks": 94
+     }
+    }
+   },
+   "masked_small_sl33": {
+    "sequences": 2,
+    "train_tokens": 2048,
+    "spec": {
+     "kjv_dropped": true,
+     "dose": "small",
+     "drop": [],
+     "slice": 0.33
+    },
+    "not_attempted": {},
+    "units": {
+     "joseph_smith|prophetic": {
+      "words": 53786,
+      "tokens": 57915,
+      "train_words": 1797,
+      "heldout_chunks": 51
+     },
+     "joseph_smith|ordinary": {
+      "words": 27260,
+      "tokens": 30349,
+      "train_words": 1848,
+      "heldout_chunks": 25
+     },
+     "john_wroe|prophetic": {
+      "words": 220743,
+      "tokens": 247365,
+      "train_words": 1793,
+      "heldout_chunks": 218
+     },
+     "john_wroe|ordinary": {
+      "words": 5677,
+      "tokens": 5917,
+      "train_words": 1957,
+      "heldout_chunks": 3
+     },
+     "joanna_southcott|prophetic": {
+      "words": 52260,
+      "tokens": 54619,
+      "train_words": 1957,
+      "heldout_chunks": 50
+     },
+     "joanna_southcott|ordinary": {
+      "words": 22124,
+      "tokens": 23577,
+      "train_words": 1973,
+      "heldout_chunks": 20
+     },
+     "anna_trapnel|prophetic": {
+      "words": 29986,
+      "tokens": 31451,
+      "train_words": 1958,
+      "heldout_chunks": 28
+     },
+     "anna_trapnel|ordinary": {
+      "words": 29146,
+      "tokens": 30613,
+      "train_words": 1964,
+      "heldout_chunks": 27
+     },
+     "richard_snowden|prophetic": {
+      "words": 48059,
+      "tokens": 57598,
+      "train_words": 1745,
+      "heldout_chunks": 46
+     },
+     "richard_snowden|ordinary": {
+      "words": 141116,
+      "tokens": 166615,
+      "train_words": 1732,
+      "heldout_chunks": 139
+     },
+     "elias_smith|prophetic": {
+      "words": 13343,
+      "tokens": 13961,
+      "train_words": 1945,
+      "heldout_chunks": 11
+     },
+     "elias_smith|ordinary": {
+      "words": 101722,
+      "tokens": 109251,
+      "train_words": 1958,
+      "heldout_chunks": 99
+     }
+    }
+   },
+   "masked_small_sl67": {
+    "sequences": 2,
+    "train_tokens": 2048,
+    "spec": {
+     "kjv_dropped": true,
+     "dose": "small",
+     "drop": [],
+     "slice": 0.67
+    },
+    "not_attempted": {},
+    "units": {
+     "joseph_smith|prophetic": {
+      "words": 53786,
+      "tokens": 57915,
+      "train_words": 1946,
+      "heldout_chunks": 51
+     },
+     "joseph_smith|ordinary": {
+      "words": 27260,
+      "tokens": 30347,
+      "train_words": 1856,
+      "heldout_chunks": 25
+     },
+     "john_wroe|prophetic": {
+      "words": 220743,
+      "tokens": 247365,
+      "train_words": 1811,
+      "heldout_chunks": 218
+     },
+     "john_wroe|ordinary": {
+      "words": 5677,
+      "tokens": 5917,
+      "train_words": 1969,
+      "heldout_chunks": 3
+     },
+     "joanna_southcott|prophetic": {
+      "words": 52260,
+      "tokens": 54619,
+      "train_words": 1979,
+      "heldout_chunks": 50
+     },
+     "joanna_southcott|ordinary": {
+      "words": 22124,
+      "tokens": 23577,
+      "train_words": 1917,
+      "heldout_chunks": 20
+     },
+     "anna_trapnel|prophetic": {
+      "words": 29986,
+      "tokens": 31451,
+      "train_words": 1946,
+      "heldout_chunks": 28
+     },
+     "anna_trapnel|ordinary": {
+      "words": 29146,
+      "tokens": 30614,
+      "train_words": 1955,
+      "heldout_chunks": 27
+     },
+     "richard_snowden|prophetic": {
+      "words": 48059,
+      "tokens": 57598,
+      "train_words": 1728,
+      "heldout_chunks": 46
+     },
+     "richard_snowden|ordinary": {
+      "words": 141116,
+      "tokens": 166615,
+      "train_words": 1719,
+      "heldout_chunks": 139
+     },
+     "elias_smith|prophetic": {
+      "words": 13343,
+      "tokens": 13961,
+      "train_words": 1947,
+      "heldout_chunks": 11
+     },
+     "elias_smith|ordinary": {
+      "words": 101722,
+      "tokens": 109251,
+      "train_words": 1880,
+      "heldout_chunks": 99
+     }
+    }
+   },
+   "masked_mid_sl33": {
+    "sequences": 4,
+    "train_tokens": 4096,
+    "spec": {
+     "kjv_dropped": true,
+     "dose": 4,
+     "drop": [],
+     "slice": 0.33
+    },
+    "not_attempted": {},
+    "units": {
+     "joseph_smith|prophetic": {
+      "words": 53786,
+      "tokens": 57915,
+      "train_words": 3664,
+      "heldout_chunks": 50
+     },
+     "joseph_smith|ordinary": {
+      "words": 27260,
+      "tokens": 30349,
+      "train_words": 3682,
+      "heldout_chunks": 23
+     },
+     "john_wroe|prophetic": {
+      "words": 220743,
+      "tokens": 247365,
+      "train_words": 3563,
+      "heldout_chunks": 217
+     },
+     "john_wroe|ordinary": {
+      "words": 5677,
+      "tokens": 5917,
+      "train_words": 3927,
+      "heldout_chunks": 1
+     },
+     "joanna_southcott|prophetic": {
+      "words": 52260,
+      "tokens": 54619,
+      "train_words": 3910,
+      "heldout_chunks": 48
+     },
+     "joanna_southcott|ordinary": {
+      "words": 22124,
+      "tokens": 23577,
+      "train_words": 3857,
+      "heldout_chunks": 18
+     },
+     "anna_trapnel|prophetic": {
+      "words": 29986,
+      "tokens": 31451,
+      "train_words": 3896,
+      "heldout_chunks": 26
+     },
+     "anna_trapnel|ordinary": {
+      "words": 29146,
+      "tokens": 30613,
+      "train_words": 3912,
+      "heldout_chunks": 25
+     },
+     "richard_snowden|prophetic": {
+      "words": 48059,
+      "tokens": 57598,
+      "train_words": 3447,
+      "heldout_chunks": 44
+     },
+     "richard_snowden|ordinary": {
+      "words": 141116,
+      "tokens": 166615,
+      "train_words": 3503,
+      "heldout_chunks": 137
+     },
+     "elias_smith|prophetic": {
+      "words": 13343,
+      "tokens": 13961,
+      "train_words": 3908,
+      "heldout_chunks": 9
+     },
+     "elias_smith|ordinary": {
+      "words": 101722,
+      "tokens": 109251,
+      "train_words": 3826,
+      "heldout_chunks": 97
+     }
+    }
+   },
+   "masked_mid_sl67": {
+    "sequences": 4,
+    "train_tokens": 4096,
+    "spec": {
+     "kjv_dropped": true,
+     "dose": 4,
+     "drop": [],
+     "slice": 0.67
+    },
+    "not_attempted": {},
+    "units": {
+     "joseph_smith|prophetic": {
+      "words": 53786,
+      "tokens": 57915,
+      "train_words": 3871,
+      "heldout_chunks": 49
+     },
+     "joseph_smith|ordinary": {
+      "words": 27260,
+      "tokens": 30347,
+      "train_words": 3765,
+      "heldout_chunks": 23
+     },
+     "john_wroe|prophetic": {
+      "words": 220743,
+      "tokens": 247365,
+      "train_words": 3701,
+      "heldout_chunks": 217
+     },
+     "john_wroe|ordinary": {
+      "words": 5677,
+      "tokens": 5917,
+      "train_words": 3941,
+      "heldout_chunks": 1
+     },
+     "joanna_southcott|prophetic": {
+      "words": 52260,
+      "tokens": 54619,
+      "train_words": 3932,
+      "heldout_chunks": 48
+     },
+     "joanna_southcott|ordinary": {
+      "words": 22124,
+      "tokens": 23577,
+      "train_words": 3817,
+      "heldout_chunks": 18
+     },
+     "anna_trapnel|prophetic": {
+      "words": 29986,
+      "tokens": 31451,
+      "train_words": 3909,
+      "heldout_chunks": 26
+     },
+     "anna_trapnel|ordinary": {
+      "words": 29146,
+      "tokens": 30614,
+      "train_words": 3945,
+      "heldout_chunks": 25
+     },
+     "richard_snowden|prophetic": {
+      "words": 48059,
+      "tokens": 57598,
+      "train_words": 3376,
+      "heldout_chunks": 44
+     },
+     "richard_snowden|ordinary": {
+      "words": 141116,
+      "tokens": 166615,
+      "train_words": 3279,
+      "heldout_chunks": 137
+     },
+     "elias_smith|prophetic": {
+      "words": 13343,
+      "tokens": 13961,
+      "train_words": 3931,
+      "heldout_chunks": 9
+     },
+     "elias_smith|ordinary": {
+      "words": 101722,
+      "tokens": 109251,
+      "train_words": 3801,
+      "heldout_chunks": 97
+     }
+    }
+   },
+   "masked_larger_sl33": {
+    "sequences": 8,
+    "train_tokens": 8192,
+    "spec": {
+     "kjv_dropped": true,
+     "dose": "larger",
+     "drop": [
+      "john_wroe"
+     ],
+     "slice": 0.33
+    },
+    "not_attempted": {},
+    "units": {
+     "joseph_smith|prophetic": {
+      "words": 53786,
+      "tokens": 57915,
+      "train_words": 7458,
+      "heldout_chunks": 46
+     },
+     "joseph_smith|ordinary": {
+      "words": 27260,
+      "tokens": 30349,
+      "train_words": 7408,
+      "heldout_chunks": 19
+     },
+     "joanna_southcott|prophetic": {
+      "words": 52260,
+      "tokens": 54619,
+      "train_words": 7802,
+      "heldout_chunks": 44
+     },
+     "joanna_southcott|ordinary": {
+      "words": 22124,
+      "tokens": 23577,
+      "train_words": 7746,
+      "heldout_chunks": 14
+     },
+     "anna_trapnel|prophetic": {
+      "words": 29986,
+      "tokens": 31451,
+      "train_words": 7821,
+      "heldout_chunks": 22
+     },
+     "anna_trapnel|ordinary": {
+      "words": 29146,
+      "tokens": 30613,
+      "train_words": 7811,
+      "heldout_chunks": 21
+     },
+     "richard_snowden|prophetic": {
+      "words": 48059,
+      "tokens": 57598,
+      "train_words": 6871,
+      "heldout_chunks": 41
+     },
+     "richard_snowden|ordinary": {
+      "words": 141116,
+      "tokens": 166615,
+      "train_words": 7017,
+      "heldout_chunks": 134
+     },
+     "elias_smith|prophetic": {
+      "words": 13343,
+      "tokens": 13961,
+      "train_words": 7830,
+      "heldout_chunks": 5
+     },
+     "elias_smith|ordinary": {
+      "words": 101722,
+      "tokens": 109251,
+      "train_words": 7664,
+      "heldout_chunks": 94
+     }
+    }
+   },
+   "masked_larger_sl67": {
+    "sequences": 8,
+    "train_tokens": 8192,
+    "spec": {
+     "kjv_dropped": true,
+     "dose": "larger",
+     "drop": [
+      "john_wroe"
+     ],
+     "slice": 0.67
+    },
+    "not_attempted": {},
+    "units": {
+     "joseph_smith|prophetic": {
+      "words": 53786,
+      "tokens": 57915,
+      "train_words": 7728,
+      "heldout_chunks": 46
+     },
+     "joseph_smith|ordinary": {
+      "words": 27260,
+      "tokens": 30347,
+      "train_words": 7437,
+      "heldout_chunks": 19
+     },
+     "joanna_southcott|prophetic": {
+      "words": 52260,
+      "tokens": 54619,
+      "train_words": 7871,
+      "heldout_chunks": 44
+     },
+     "joanna_southcott|ordinary": {
+      "words": 22124,
+      "tokens": 23577,
+      "train_words": 7600,
+      "heldout_chunks": 14
+     },
+     "anna_trapnel|prophetic": {
+      "words": 29986,
+      "tokens": 31451,
+      "train_words": 7802,
+      "heldout_chunks": 22
+     },
+     "anna_trapnel|ordinary": {
+      "words": 29146,
+      "tokens": 30614,
+      "train_words": 7846,
+      "heldout_chunks": 21
+     },
+     "richard_snowden|prophetic": {
+      "words": 48059,
+      "tokens": 57598,
+      "train_words": 6802,
+      "heldout_chunks": 41
+     },
+     "richard_snowden|ordinary": {
+      "words": 141116,
+      "tokens": 166615,
+      "train_words": 6579,
+      "heldout_chunks": 134
+     },
+     "elias_smith|prophetic": {
+      "words": 13343,
+      "tokens": 13961,
+      "train_words": 7837,
+      "heldout_chunks": 5
+     },
+     "elias_smith|ordinary": {
+      "words": 101722,
+      "tokens": 109251,
+      "train_words": 7585,
       "heldout_chunks": 94
      }
     }
@@ -7340,6 +7870,6028 @@
     "richard_snowden|prophetic": -0.0954,
     "richard_snowden|ordinary": -0.1161
    }
+  },
+  "masked_small_sl33": {
+   "models": {
+    "anna_trapnel|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 3040459346,
+     "weights_sha256": "ce210ea7003c2e58861bc44e43a01c707675948ef8b29542898f8c02074682af"
+    },
+    "anna_trapnel|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 522339995,
+     "weights_sha256": "e315ed401ac2db811e03505607785e62ae26852554db5a1daa12fb16f51e31e1"
+    },
+    "elias_smith|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 1437186114,
+     "weights_sha256": "2b25e1e23409874a49b34c01cf916186774392a077611326a1088c152812f4c8"
+    },
+    "elias_smith|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 4025673841,
+     "weights_sha256": "0fb120cb62497e536794daf983fa07c17bb6371f22f762dbce793bd5e82c14f3"
+    },
+    "joanna_southcott|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 2164715258,
+     "weights_sha256": "ab6c482f215bcd3d831c1c24abf4d070b767d0b9a71131b505f336746f1b6de1"
+    },
+    "joanna_southcott|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 2108274346,
+     "weights_sha256": "93d9ce5ca7066c5f9468e7e03acbec7a9b620bb0530aebdbf60480e092fa30fd"
+    },
+    "john_wroe|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 4212549871,
+     "weights_sha256": "00a43b111fc4f17fa787abc9f68d1572d2c78e5fe3bb30bca210315418e342b4"
+    },
+    "john_wroe|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 1997771041,
+     "weights_sha256": "d684883fb948635a46eeb69d7c2cf26fc2923deb3293a40670b314c93d9a0b76"
+    },
+    "joseph_smith|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 4269095948,
+     "weights_sha256": "ef246f6ffb2c127b00c7e1f5e1ec6e2f6c805f4b4dd9ec466b28da954406a9d1"
+    },
+    "joseph_smith|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 407320918,
+     "weights_sha256": "e7082a7e8c45fc6cac8a83cf048e8eaa8e913dbe11bf570ba1ef33f1e66f3a0f"
+    },
+    "richard_snowden|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 1421775627,
+     "weights_sha256": "4d700932d9e0716ff4e55429cea8db478ca3787a98d6f968659189b7603545ae"
+    },
+    "richard_snowden|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 963936755,
+     "weights_sha256": "61c981b0e0e67e140081ec880fa9c2b7dbf27b03e3f8ed0ff315d37d593002e7"
+    }
+   },
+   "raw": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 28,
+        "own": 23,
+        "rate": 0.821,
+        "rate_95": [
+         0.644,
+         0.921
+        ],
+        "mean_own_rank": 1.571,
+        "went_to": {
+         "anna_trapnel": 23,
+         "john_wroe": 5
+        }
+       },
+       "elias_smith": {
+        "chunks": 11,
+        "own": 11,
+        "rate": 1.0,
+        "rate_95": [
+         0.741,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 11
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 50,
+        "own": 50,
+        "rate": 1.0,
+        "rate_95": [
+         0.929,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 50
+        }
+       },
+       "john_wroe": {
+        "chunks": 218,
+        "own": 122,
+        "rate": 0.56,
+        "rate_95": [
+         0.493,
+         0.624
+        ],
+        "mean_own_rank": 1.927,
+        "went_to": {
+         "joseph_smith": 91,
+         "john_wroe": 122,
+         "elias_smith": 5
+        }
+       },
+       "joseph_smith": {
+        "chunks": 51,
+        "own": 51,
+        "rate": 1.0,
+        "rate_95": [
+         0.93,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 51
+        }
+       },
+       "richard_snowden": {
+        "chunks": 46,
+        "own": 45,
+        "rate": 0.978,
+        "rate_95": [
+         0.887,
+         0.996
+        ],
+        "mean_own_rank": 1.022,
+        "went_to": {
+         "richard_snowden": 45,
+         "anna_trapnel": 1
+        }
+       }
+      },
+      "macro": 0.893,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.003,
+       "elias_smith": 0.013,
+       "joanna_southcott": 0.0,
+       "john_wroe": 0.027,
+       "joseph_smith": 0.258,
+       "richard_snowden": 0.0
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 27,
+        "own": 26,
+        "rate": 0.963,
+        "rate_95": [
+         0.817,
+         0.993
+        ],
+        "mean_own_rank": 1.037,
+        "went_to": {
+         "anna_trapnel": 26,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 99,
+        "own": 94,
+        "rate": 0.949,
+        "rate_95": [
+         0.887,
+         0.978
+        ],
+        "mean_own_rank": 1.061,
+        "went_to": {
+         "elias_smith": 94,
+         "joseph_smith": 2,
+         "john_wroe": 2,
+         "anna_trapnel": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 20,
+        "own": 15,
+        "rate": 0.75,
+        "rate_95": [
+         0.531,
+         0.888
+        ],
+        "mean_own_rank": 1.4,
+        "went_to": {
+         "joanna_southcott": 15,
+         "joseph_smith": 1,
+         "john_wroe": 1,
+         "anna_trapnel": 3
+        }
+       },
+       "john_wroe": {
+        "chunks": 3,
+        "own": 3,
+        "rate": 1.0,
+        "rate_95": [
+         0.438,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 3
+        }
+       },
+       "joseph_smith": {
+        "chunks": 25,
+        "own": 24,
+        "rate": 0.96,
+        "rate_95": [
+         0.805,
+         0.993
+        ],
+        "mean_own_rank": 1.04,
+        "went_to": {
+         "joseph_smith": 24,
+         "john_wroe": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 139,
+        "own": 133,
+        "rate": 0.957,
+        "rate_95": [
+         0.909,
+         0.98
+        ],
+        "mean_own_rank": 1.058,
+        "went_to": {
+         "richard_snowden": 133,
+         "anna_trapnel": 1,
+         "elias_smith": 3,
+         "joseph_smith": 2
+        }
+       }
+      },
+      "macro": 0.93,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.017,
+       "elias_smith": 0.014,
+       "joanna_southcott": 0.0,
+       "john_wroe": 0.013,
+       "joseph_smith": 0.021,
+       "richard_snowden": 0.0
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 28,
+        "own": 19,
+        "rate": 0.679,
+        "rate_95": [
+         0.493,
+         0.821
+        ],
+        "mean_own_rank": 1.357,
+        "went_to": {
+         "anna_trapnel": 19,
+         "joseph_smith": 5,
+         "elias_smith": 3,
+         "john_wroe": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 11,
+        "own": 8,
+        "rate": 0.727,
+        "rate_95": [
+         0.434,
+         0.903
+        ],
+        "mean_own_rank": 1.364,
+        "went_to": {
+         "elias_smith": 8,
+         "joseph_smith": 2,
+         "anna_trapnel": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 50,
+        "own": 20,
+        "rate": 0.4,
+        "rate_95": [
+         0.276,
+         0.538
+        ],
+        "mean_own_rank": 2.08,
+        "went_to": {
+         "anna_trapnel": 25,
+         "joseph_smith": 4,
+         "joanna_southcott": 20,
+         "elias_smith": 1
+        }
+       },
+       "john_wroe": {
+        "chunks": 218,
+        "own": 2,
+        "rate": 0.009,
+        "rate_95": [
+         0.003,
+         0.033
+        ],
+        "mean_own_rank": 4.014,
+        "went_to": {
+         "joseph_smith": 195,
+         "anna_trapnel": 14,
+         "elias_smith": 5,
+         "john_wroe": 2,
+         "joanna_southcott": 2
+        }
+       },
+       "joseph_smith": {
+        "chunks": 51,
+        "own": 51,
+        "rate": 1.0,
+        "rate_95": [
+         0.93,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 51
+        }
+       },
+       "richard_snowden": {
+        "chunks": 46,
+        "own": 24,
+        "rate": 0.522,
+        "rate_95": [
+         0.381,
+         0.659
+        ],
+        "mean_own_rank": 2.152,
+        "went_to": {
+         "richard_snowden": 24,
+         "elias_smith": 5,
+         "joanna_southcott": 1,
+         "john_wroe": 7,
+         "joseph_smith": 9
+        }
+       }
+      },
+      "macro": 0.556,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.106,
+       "elias_smith": 0.036,
+       "joanna_southcott": 0.008,
+       "john_wroe": 0.043,
+       "joseph_smith": 0.609,
+       "richard_snowden": 0.0
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 27,
+        "own": 5,
+        "rate": 0.185,
+        "rate_95": [
+         0.082,
+         0.367
+        ],
+        "mean_own_rank": 2.37,
+        "went_to": {
+         "john_wroe": 21,
+         "anna_trapnel": 5,
+         "elias_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 99,
+        "own": 10,
+        "rate": 0.101,
+        "rate_95": [
+         0.056,
+         0.176
+        ],
+        "mean_own_rank": 2.606,
+        "went_to": {
+         "richard_snowden": 2,
+         "john_wroe": 83,
+         "elias_smith": 10,
+         "joseph_smith": 4
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 20,
+        "own": 1,
+        "rate": 0.05,
+        "rate_95": [
+         0.009,
+         0.236
+        ],
+        "mean_own_rank": 4.8,
+        "went_to": {
+         "john_wroe": 11,
+         "joseph_smith": 2,
+         "elias_smith": 6,
+         "joanna_southcott": 1
+        }
+       },
+       "john_wroe": {
+        "chunks": 3,
+        "own": 3,
+        "rate": 1.0,
+        "rate_95": [
+         0.438,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 3
+        }
+       },
+       "joseph_smith": {
+        "chunks": 25,
+        "own": 20,
+        "rate": 0.8,
+        "rate_95": [
+         0.609,
+         0.911
+        ],
+        "mean_own_rank": 1.2,
+        "went_to": {
+         "joseph_smith": 20,
+         "elias_smith": 1,
+         "john_wroe": 4
+        }
+       },
+       "richard_snowden": {
+        "chunks": 139,
+        "own": 77,
+        "rate": 0.554,
+        "rate_95": [
+         0.471,
+         0.634
+        ],
+        "mean_own_rank": 1.554,
+        "went_to": {
+         "richard_snowden": 77,
+         "elias_smith": 46,
+         "john_wroe": 16
+        }
+       }
+      },
+      "macro": 0.448,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.252,
+       "joanna_southcott": 0.0,
+       "john_wroe": 0.435,
+       "joseph_smith": 0.021,
+       "richard_snowden": 0.011
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 28,
+       "any_other_beats_own_ordinary": 0.321,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "elias_smith": {
+       "chunks": 11,
+       "any_other_beats_own_ordinary": 0.182,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joanna_southcott": {
+       "chunks": 50,
+       "any_other_beats_own_ordinary": 1.0,
+       "typical_other_beats_own_ordinary": 0.02
+      },
+      "john_wroe": {
+       "chunks": 218,
+       "any_other_beats_own_ordinary": 0.904,
+       "typical_other_beats_own_ordinary": 0.326
+      },
+      "joseph_smith": {
+       "chunks": 51,
+       "any_other_beats_own_ordinary": 0.0,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "richard_snowden": {
+       "chunks": 46,
+       "any_other_beats_own_ordinary": 0.826,
+       "typical_other_beats_own_ordinary": 0.13
+      }
+     },
+     "macro_any_other": 0.539,
+     "macro_typical_other": 0.079,
+     "joseph_smith_place_any_other": "below all"
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": true,
+      "joanna_southcott": false,
+      "john_wroe": true,
+      "joseph_smith": true,
+      "richard_snowden": true
+     },
+     "others_crossing": 4,
+     "others": 5,
+     "genre_effect": false,
+     "joseph_smith": {
+      "ordinary_models_on_scripture_chunks": {
+       "rate": "above every other writer",
+       "mean_own_rank": "better than every other writer",
+       "others_rate_range": [
+        0.009,
+        0.727
+       ]
+      },
+      "scripture_models_on_ordinary_chunks": {
+       "rate": "typical",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.05,
+        1.0
+       ]
+      }
+     }
+    }
+   },
+   "scaled": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 28,
+        "own": 23,
+        "rate": 0.821,
+        "rate_95": [
+         0.644,
+         0.921
+        ],
+        "mean_own_rank": 1.464,
+        "went_to": {
+         "anna_trapnel": 23,
+         "john_wroe": 4,
+         "richard_snowden": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 11,
+        "own": 11,
+        "rate": 1.0,
+        "rate_95": [
+         0.741,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 11
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 50,
+        "own": 44,
+        "rate": 0.88,
+        "rate_95": [
+         0.762,
+         0.944
+        ],
+        "mean_own_rank": 1.12,
+        "went_to": {
+         "joanna_southcott": 44,
+         "anna_trapnel": 6
+        }
+       },
+       "john_wroe": {
+        "chunks": 218,
+        "own": 123,
+        "rate": 0.564,
+        "rate_95": [
+         0.498,
+         0.628
+        ],
+        "mean_own_rank": 2.151,
+        "went_to": {
+         "joseph_smith": 74,
+         "john_wroe": 123,
+         "elias_smith": 13,
+         "joanna_southcott": 4,
+         "anna_trapnel": 3,
+         "richard_snowden": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 51,
+        "own": 50,
+        "rate": 0.98,
+        "rate_95": [
+         0.897,
+         0.997
+        ],
+        "mean_own_rank": 1.02,
+        "went_to": {
+         "joseph_smith": 50,
+         "joanna_southcott": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 46,
+        "own": 45,
+        "rate": 0.978,
+        "rate_95": [
+         0.887,
+         0.996
+        ],
+        "mean_own_rank": 1.022,
+        "went_to": {
+         "richard_snowden": 45,
+         "anna_trapnel": 1
+        }
+       }
+      },
+      "macro": 0.87,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.027,
+       "elias_smith": 0.033,
+       "joanna_southcott": 0.014,
+       "john_wroe": 0.022,
+       "joseph_smith": 0.21,
+       "richard_snowden": 0.006
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 27,
+        "own": 26,
+        "rate": 0.963,
+        "rate_95": [
+         0.817,
+         0.993
+        ],
+        "mean_own_rank": 1.037,
+        "went_to": {
+         "anna_trapnel": 26,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 99,
+        "own": 81,
+        "rate": 0.818,
+        "rate_95": [
+         0.731,
+         0.882
+        ],
+        "mean_own_rank": 1.242,
+        "went_to": {
+         "elias_smith": 81,
+         "joseph_smith": 2,
+         "john_wroe": 12,
+         "joanna_southcott": 3,
+         "anna_trapnel": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 20,
+        "own": 19,
+        "rate": 0.95,
+        "rate_95": [
+         0.764,
+         0.991
+        ],
+        "mean_own_rank": 1.15,
+        "went_to": {
+         "joanna_southcott": 19,
+         "anna_trapnel": 1
+        }
+       },
+       "john_wroe": {
+        "chunks": 3,
+        "own": 3,
+        "rate": 1.0,
+        "rate_95": [
+         0.438,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 3
+        }
+       },
+       "joseph_smith": {
+        "chunks": 25,
+        "own": 22,
+        "rate": 0.88,
+        "rate_95": [
+         0.7,
+         0.958
+        ],
+        "mean_own_rank": 1.12,
+        "went_to": {
+         "joseph_smith": 22,
+         "john_wroe": 3
+        }
+       },
+       "richard_snowden": {
+        "chunks": 139,
+        "own": 132,
+        "rate": 0.95,
+        "rate_95": [
+         0.9,
+         0.975
+        ],
+        "mean_own_rank": 1.079,
+        "went_to": {
+         "richard_snowden": 132,
+         "anna_trapnel": 1,
+         "elias_smith": 1,
+         "joanna_southcott": 1,
+         "joseph_smith": 2,
+         "john_wroe": 2
+        }
+       }
+      },
+      "macro": 0.927,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.01,
+       "elias_smith": 0.005,
+       "joanna_southcott": 0.014,
+       "john_wroe": 0.055,
+       "joseph_smith": 0.017,
+       "richard_snowden": 0.0
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 28,
+        "own": 21,
+        "rate": 0.75,
+        "rate_95": [
+         0.566,
+         0.873
+        ],
+        "mean_own_rank": 1.429,
+        "went_to": {
+         "anna_trapnel": 21,
+         "john_wroe": 3,
+         "elias_smith": 3,
+         "joanna_southcott": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 11,
+        "own": 7,
+        "rate": 0.636,
+        "rate_95": [
+         0.354,
+         0.848
+        ],
+        "mean_own_rank": 1.909,
+        "went_to": {
+         "elias_smith": 7,
+         "joanna_southcott": 3,
+         "anna_trapnel": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 50,
+        "own": 37,
+        "rate": 0.74,
+        "rate_95": [
+         0.604,
+         0.841
+        ],
+        "mean_own_rank": 1.28,
+        "went_to": {
+         "joanna_southcott": 37,
+         "anna_trapnel": 13
+        }
+       },
+       "john_wroe": {
+        "chunks": 218,
+        "own": 27,
+        "rate": 0.124,
+        "rate_95": [
+         0.087,
+         0.174
+        ],
+        "mean_own_rank": 3.459,
+        "went_to": {
+         "joseph_smith": 116,
+         "john_wroe": 27,
+         "anna_trapnel": 35,
+         "joanna_southcott": 22,
+         "elias_smith": 9,
+         "richard_snowden": 9
+        }
+       },
+       "joseph_smith": {
+        "chunks": 51,
+        "own": 49,
+        "rate": 0.961,
+        "rate_95": [
+         0.868,
+         0.989
+        ],
+        "mean_own_rank": 1.118,
+        "went_to": {
+         "joseph_smith": 49,
+         "john_wroe": 2
+        }
+       },
+       "richard_snowden": {
+        "chunks": 46,
+        "own": 21,
+        "rate": 0.457,
+        "rate_95": [
+         0.322,
+         0.598
+        ],
+        "mean_own_rank": 2.043,
+        "went_to": {
+         "richard_snowden": 21,
+         "joanna_southcott": 13,
+         "elias_smith": 2,
+         "john_wroe": 9,
+         "joseph_smith": 1
+        }
+       }
+      },
+      "macro": 0.611,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.13,
+       "elias_smith": 0.036,
+       "joanna_southcott": 0.11,
+       "john_wroe": 0.075,
+       "joseph_smith": 0.331,
+       "richard_snowden": 0.025
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 27,
+        "own": 14,
+        "rate": 0.519,
+        "rate_95": [
+         0.34,
+         0.693
+        ],
+        "mean_own_rank": 2.0,
+        "went_to": {
+         "john_wroe": 3,
+         "anna_trapnel": 14,
+         "richard_snowden": 8,
+         "elias_smith": 1,
+         "joanna_southcott": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 99,
+        "own": 41,
+        "rate": 0.414,
+        "rate_95": [
+         0.322,
+         0.513
+        ],
+        "mean_own_rank": 2.545,
+        "went_to": {
+         "elias_smith": 41,
+         "john_wroe": 21,
+         "richard_snowden": 37
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 20,
+        "own": 4,
+        "rate": 0.2,
+        "rate_95": [
+         0.081,
+         0.416
+        ],
+        "mean_own_rank": 2.75,
+        "went_to": {
+         "richard_snowden": 9,
+         "elias_smith": 3,
+         "joanna_southcott": 4,
+         "anna_trapnel": 1,
+         "john_wroe": 3
+        }
+       },
+       "john_wroe": {
+        "chunks": 3,
+        "own": 0,
+        "rate": 0.0,
+        "rate_95": [
+         0.0,
+         0.562
+        ],
+        "mean_own_rank": 2.0,
+        "went_to": {
+         "richard_snowden": 3
+        }
+       },
+       "joseph_smith": {
+        "chunks": 25,
+        "own": 17,
+        "rate": 0.68,
+        "rate_95": [
+         0.484,
+         0.828
+        ],
+        "mean_own_rank": 1.72,
+        "went_to": {
+         "joseph_smith": 17,
+         "elias_smith": 1,
+         "richard_snowden": 3,
+         "john_wroe": 4
+        }
+       },
+       "richard_snowden": {
+        "chunks": 139,
+        "own": 88,
+        "rate": 0.633,
+        "rate_95": [
+         0.55,
+         0.709
+        ],
+        "mean_own_rank": 1.388,
+        "went_to": {
+         "elias_smith": 51,
+         "richard_snowden": 88
+        }
+       }
+      },
+      "macro": 0.408,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.003,
+       "elias_smith": 0.262,
+       "joanna_southcott": 0.003,
+       "john_wroe": 0.1,
+       "joseph_smith": 0.0,
+       "richard_snowden": 0.345
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 28,
+       "any_other_beats_own_ordinary": 0.571,
+       "typical_other_beats_own_ordinary": 0.071
+      },
+      "elias_smith": {
+       "chunks": 11,
+       "any_other_beats_own_ordinary": 0.727,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joanna_southcott": {
+       "chunks": 50,
+       "any_other_beats_own_ordinary": 1.0,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "john_wroe": {
+       "chunks": 218,
+       "any_other_beats_own_ordinary": 0.858,
+       "typical_other_beats_own_ordinary": 0.505
+      },
+      "joseph_smith": {
+       "chunks": 51,
+       "any_other_beats_own_ordinary": 0.078,
+       "typical_other_beats_own_ordinary": 0.02
+      },
+      "richard_snowden": {
+       "chunks": 46,
+       "any_other_beats_own_ordinary": 0.826,
+       "typical_other_beats_own_ordinary": 0.043
+      }
+     },
+     "macro_any_other": 0.677,
+     "macro_typical_other": 0.106,
+     "joseph_smith_place_any_other": "below all"
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": true,
+      "joanna_southcott": true,
+      "john_wroe": false,
+      "joseph_smith": true,
+      "richard_snowden": true
+     },
+     "others_crossing": 4,
+     "others": 5,
+     "genre_effect": false,
+     "joseph_smith": {
+      "ordinary_models_on_scripture_chunks": {
+       "rate": "above every other writer",
+       "mean_own_rank": "better than every other writer",
+       "others_rate_range": [
+        0.124,
+        0.75
+       ]
+      },
+      "scripture_models_on_ordinary_chunks": {
+       "rate": "above every other writer",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.0,
+        0.633
+       ]
+      }
+     }
+    }
+   },
+   "mean_score_by_model": {
+    "anna_trapnel|prophetic": -0.0576,
+    "anna_trapnel|ordinary": -0.076,
+    "elias_smith|prophetic": -0.0719,
+    "elias_smith|ordinary": -0.0771,
+    "joanna_southcott|prophetic": -0.0432,
+    "joanna_southcott|ordinary": -0.0607,
+    "john_wroe|prophetic": -0.0783,
+    "john_wroe|ordinary": -0.0692,
+    "joseph_smith|prophetic": -0.0843,
+    "joseph_smith|ordinary": -0.0902,
+    "richard_snowden|prophetic": -0.0453,
+    "richard_snowden|ordinary": -0.0692
+   }
+  },
+  "masked_small_sl67": {
+   "models": {
+    "anna_trapnel|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 4211689925,
+     "weights_sha256": "6cf1b8100ae30632c9926b819a61f3f90ba77ba5007c374c919f08ce50c5ff04"
+    },
+    "anna_trapnel|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 837032206,
+     "weights_sha256": "7bff018556a5d79d21855e34d4b0abe8d74d01362c49d1be9f85c48109c25ba4"
+    },
+    "elias_smith|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 2096289205,
+     "weights_sha256": "7dfd050d7a319c0ea5ec6509b23938e2af0e1e04adb55d984931e687528f2db6"
+    },
+    "elias_smith|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 248047357,
+     "weights_sha256": "3979a4740be687d9ec469b0487d6b4751a28085bab13620f739cc8ce3f5515ce"
+    },
+    "joanna_southcott|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 3361840812,
+     "weights_sha256": "c75190b08934bdd957aaa3a0ad7617cf1ae5595c294d21281f3dc848f2a1eff7"
+    },
+    "joanna_southcott|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 822099844,
+     "weights_sha256": "1fac1308e3189cce4ed66bc233b619a96daf2e020bfff970f55e67f519c3a028"
+    },
+    "john_wroe|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 3574477345,
+     "weights_sha256": "ea4969acc39a7edcd00afedb769b9d59279b8f3697e8d66e78840905ebd5b48a"
+    },
+    "john_wroe|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 3724159513,
+     "weights_sha256": "a98bd3b97d4f3cf2c4050aafc4273eb25600314fb440bcea7c9f1b5423476ead"
+    },
+    "joseph_smith|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 311108720,
+     "weights_sha256": "6e07f395b356ea0fa0172a944549d8688540e05ca56c17c5d9fdd8904fce4b9f"
+    },
+    "joseph_smith|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 2804965332,
+     "weights_sha256": "200c85ab10e0265888e84df0eedb65c2b4462dfd0ced76a58c1fd1952e727c0a"
+    },
+    "richard_snowden|prophetic": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 2369211235,
+     "weights_sha256": "59f79c34cf73b63896bca9810974f58e2023142c25c9730304b050f6240957fd"
+    },
+    "richard_snowden|ordinary": {
+     "train_tokens": 2048,
+     "sequences": 2,
+     "steps": 3,
+     "seed": 844386181,
+     "weights_sha256": "f51801596366a276aa2ebd58990820250631f4eb40c1a9bc2d37785dcb1d575f"
+    }
+   },
+   "raw": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 28,
+        "own": 25,
+        "rate": 0.893,
+        "rate_95": [
+         0.728,
+         0.963
+        ],
+        "mean_own_rank": 1.107,
+        "went_to": {
+         "anna_trapnel": 25,
+         "john_wroe": 3
+        }
+       },
+       "elias_smith": {
+        "chunks": 11,
+        "own": 11,
+        "rate": 1.0,
+        "rate_95": [
+         0.741,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 11
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 50,
+        "own": 50,
+        "rate": 1.0,
+        "rate_95": [
+         0.929,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 50
+        }
+       },
+       "john_wroe": {
+        "chunks": 218,
+        "own": 157,
+        "rate": 0.72,
+        "rate_95": [
+         0.657,
+         0.776
+        ],
+        "mean_own_rank": 1.468,
+        "went_to": {
+         "john_wroe": 157,
+         "joseph_smith": 60,
+         "anna_trapnel": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 51,
+        "own": 51,
+        "rate": 1.0,
+        "rate_95": [
+         0.93,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 51
+        }
+       },
+       "richard_snowden": {
+        "chunks": 46,
+        "own": 46,
+        "rate": 1.0,
+        "rate_95": [
+         0.923,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "richard_snowden": 46
+        }
+       }
+      },
+      "macro": 0.935,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.003,
+       "elias_smith": 0.0,
+       "joanna_southcott": 0.0,
+       "john_wroe": 0.016,
+       "joseph_smith": 0.17,
+       "richard_snowden": 0.0
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 27,
+        "own": 23,
+        "rate": 0.852,
+        "rate_95": [
+         0.675,
+         0.941
+        ],
+        "mean_own_rank": 1.333,
+        "went_to": {
+         "anna_trapnel": 23,
+         "john_wroe": 1,
+         "joseph_smith": 1,
+         "joanna_southcott": 2
+        }
+       },
+       "elias_smith": {
+        "chunks": 99,
+        "own": 75,
+        "rate": 0.758,
+        "rate_95": [
+         0.665,
+         0.831
+        ],
+        "mean_own_rank": 1.283,
+        "went_to": {
+         "elias_smith": 75,
+         "john_wroe": 20,
+         "richard_snowden": 1,
+         "joanna_southcott": 2,
+         "joseph_smith": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 20,
+        "own": 19,
+        "rate": 0.95,
+        "rate_95": [
+         0.764,
+         0.991
+        ],
+        "mean_own_rank": 1.1,
+        "went_to": {
+         "joanna_southcott": 19,
+         "elias_smith": 1
+        }
+       },
+       "john_wroe": {
+        "chunks": 3,
+        "own": 3,
+        "rate": 1.0,
+        "rate_95": [
+         0.438,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 3
+        }
+       },
+       "joseph_smith": {
+        "chunks": 25,
+        "own": 25,
+        "rate": 1.0,
+        "rate_95": [
+         0.867,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 25
+        }
+       },
+       "richard_snowden": {
+        "chunks": 139,
+        "own": 137,
+        "rate": 0.986,
+        "rate_95": [
+         0.949,
+         0.996
+        ],
+        "mean_own_rank": 1.036,
+        "went_to": {
+         "richard_snowden": 137,
+         "elias_smith": 2
+        }
+       }
+      },
+      "macro": 0.924,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.014,
+       "joanna_southcott": 0.014,
+       "john_wroe": 0.068,
+       "joseph_smith": 0.007,
+       "richard_snowden": 0.006
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 28,
+        "own": 3,
+        "rate": 0.107,
+        "rate_95": [
+         0.037,
+         0.272
+        ],
+        "mean_own_rank": 4.286,
+        "went_to": {
+         "joanna_southcott": 19,
+         "richard_snowden": 3,
+         "joseph_smith": 2,
+         "john_wroe": 1,
+         "anna_trapnel": 3
+        }
+       },
+       "elias_smith": {
+        "chunks": 11,
+        "own": 5,
+        "rate": 0.455,
+        "rate_95": [
+         0.213,
+         0.72
+        ],
+        "mean_own_rank": 1.818,
+        "went_to": {
+         "richard_snowden": 4,
+         "elias_smith": 5,
+         "john_wroe": 2
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 50,
+        "own": 50,
+        "rate": 1.0,
+        "rate_95": [
+         0.929,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 50
+        }
+       },
+       "john_wroe": {
+        "chunks": 218,
+        "own": 28,
+        "rate": 0.128,
+        "rate_95": [
+         0.09,
+         0.179
+        ],
+        "mean_own_rank": 2.899,
+        "went_to": {
+         "richard_snowden": 75,
+         "joseph_smith": 44,
+         "joanna_southcott": 68,
+         "john_wroe": 28,
+         "elias_smith": 3
+        }
+       },
+       "joseph_smith": {
+        "chunks": 51,
+        "own": 13,
+        "rate": 0.255,
+        "rate_95": [
+         0.155,
+         0.389
+        ],
+        "mean_own_rank": 2.275,
+        "went_to": {
+         "richard_snowden": 33,
+         "joseph_smith": 13,
+         "joanna_southcott": 4,
+         "john_wroe": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 46,
+        "own": 12,
+        "rate": 0.261,
+        "rate_95": [
+         0.156,
+         0.403
+        ],
+        "mean_own_rank": 2.783,
+        "went_to": {
+         "richard_snowden": 12,
+         "elias_smith": 12,
+         "joseph_smith": 5,
+         "john_wroe": 10,
+         "joanna_southcott": 7
+        }
+       }
+      },
+      "macro": 0.368,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.038,
+       "joanna_southcott": 0.277,
+       "john_wroe": 0.075,
+       "joseph_smith": 0.144,
+       "richard_snowden": 0.321
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 27,
+        "own": 18,
+        "rate": 0.667,
+        "rate_95": [
+         0.478,
+         0.814
+        ],
+        "mean_own_rank": 1.444,
+        "went_to": {
+         "anna_trapnel": 18,
+         "joseph_smith": 4,
+         "elias_smith": 1,
+         "john_wroe": 4
+        }
+       },
+       "elias_smith": {
+        "chunks": 99,
+        "own": 36,
+        "rate": 0.364,
+        "rate_95": [
+         0.276,
+         0.462
+        ],
+        "mean_own_rank": 1.798,
+        "went_to": {
+         "elias_smith": 36,
+         "john_wroe": 59,
+         "richard_snowden": 4
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 20,
+        "own": 1,
+        "rate": 0.05,
+        "rate_95": [
+         0.009,
+         0.236
+        ],
+        "mean_own_rank": 4.85,
+        "went_to": {
+         "joseph_smith": 5,
+         "john_wroe": 11,
+         "joanna_southcott": 1,
+         "anna_trapnel": 1,
+         "elias_smith": 2
+        }
+       },
+       "john_wroe": {
+        "chunks": 3,
+        "own": 3,
+        "rate": 1.0,
+        "rate_95": [
+         0.438,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 3
+        }
+       },
+       "joseph_smith": {
+        "chunks": 25,
+        "own": 7,
+        "rate": 0.28,
+        "rate_95": [
+         0.143,
+         0.476
+        ],
+        "mean_own_rank": 2.64,
+        "went_to": {
+         "john_wroe": 16,
+         "anna_trapnel": 1,
+         "joseph_smith": 7,
+         "elias_smith": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 139,
+        "own": 93,
+        "rate": 0.669,
+        "rate_95": [
+         0.587,
+         0.742
+        ],
+        "mean_own_rank": 1.482,
+        "went_to": {
+         "elias_smith": 30,
+         "john_wroe": 15,
+         "richard_snowden": 93,
+         "joseph_smith": 1
+        }
+       }
+      },
+      "macro": 0.505,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.007,
+       "elias_smith": 0.159,
+       "joanna_southcott": 0.0,
+       "john_wroe": 0.339,
+       "joseph_smith": 0.035,
+       "richard_snowden": 0.023
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 28,
+       "any_other_beats_own_ordinary": 0.786,
+       "typical_other_beats_own_ordinary": 0.571
+      },
+      "elias_smith": {
+       "chunks": 11,
+       "any_other_beats_own_ordinary": 0.364,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joanna_southcott": {
+       "chunks": 50,
+       "any_other_beats_own_ordinary": 0.16,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "john_wroe": {
+       "chunks": 218,
+       "any_other_beats_own_ordinary": 0.624,
+       "typical_other_beats_own_ordinary": 0.069
+      },
+      "joseph_smith": {
+       "chunks": 51,
+       "any_other_beats_own_ordinary": 0.471,
+       "typical_other_beats_own_ordinary": 0.039
+      },
+      "richard_snowden": {
+       "chunks": 46,
+       "any_other_beats_own_ordinary": 0.804,
+       "typical_other_beats_own_ordinary": 0.022
+      }
+     },
+     "macro_any_other": 0.535,
+     "macro_typical_other": 0.117,
+     "joseph_smith_place_any_other": "typical"
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": false,
+      "joanna_southcott": true,
+      "john_wroe": true,
+      "joseph_smith": false,
+      "richard_snowden": true
+     },
+     "others_crossing": 4,
+     "others": 5,
+     "genre_effect": false,
+     "joseph_smith": {
+      "ordinary_models_on_scripture_chunks": {
+       "rate": "typical",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.107,
+        1.0
+       ]
+      },
+      "scripture_models_on_ordinary_chunks": {
+       "rate": "typical",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.05,
+        1.0
+       ]
+      }
+     }
+    }
+   },
+   "scaled": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 28,
+        "own": 28,
+        "rate": 1.0,
+        "rate_95": [
+         0.879,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "anna_trapnel": 28
+        }
+       },
+       "elias_smith": {
+        "chunks": 11,
+        "own": 11,
+        "rate": 1.0,
+        "rate_95": [
+         0.741,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 11
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 50,
+        "own": 50,
+        "rate": 1.0,
+        "rate_95": [
+         0.929,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 50
+        }
+       },
+       "john_wroe": {
+        "chunks": 218,
+        "own": 122,
+        "rate": 0.56,
+        "rate_95": [
+         0.493,
+         0.624
+        ],
+        "mean_own_rank": 1.982,
+        "went_to": {
+         "joseph_smith": 86,
+         "john_wroe": 122,
+         "richard_snowden": 1,
+         "joanna_southcott": 4,
+         "elias_smith": 2,
+         "anna_trapnel": 3
+        }
+       },
+       "joseph_smith": {
+        "chunks": 51,
+        "own": 51,
+        "rate": 1.0,
+        "rate_95": [
+         0.93,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 51
+        }
+       },
+       "richard_snowden": {
+        "chunks": 46,
+        "own": 45,
+        "rate": 0.978,
+        "rate_95": [
+         0.887,
+         0.996
+        ],
+        "mean_own_rank": 1.022,
+        "went_to": {
+         "richard_snowden": 45,
+         "elias_smith": 1
+        }
+       }
+      },
+      "macro": 0.923,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.008,
+       "elias_smith": 0.008,
+       "joanna_southcott": 0.011,
+       "john_wroe": 0.0,
+       "joseph_smith": 0.244,
+       "richard_snowden": 0.003
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 27,
+        "own": 24,
+        "rate": 0.889,
+        "rate_95": [
+         0.719,
+         0.961
+        ],
+        "mean_own_rank": 1.111,
+        "went_to": {
+         "anna_trapnel": 24,
+         "john_wroe": 1,
+         "joseph_smith": 1,
+         "joanna_southcott": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 99,
+        "own": 55,
+        "rate": 0.556,
+        "rate_95": [
+         0.457,
+         0.65
+        ],
+        "mean_own_rank": 1.545,
+        "went_to": {
+         "elias_smith": 55,
+         "john_wroe": 35,
+         "joseph_smith": 3,
+         "richard_snowden": 1,
+         "anna_trapnel": 5
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 20,
+        "own": 13,
+        "rate": 0.65,
+        "rate_95": [
+         0.433,
+         0.819
+        ],
+        "mean_own_rank": 1.6,
+        "went_to": {
+         "joanna_southcott": 13,
+         "anna_trapnel": 5,
+         "john_wroe": 1,
+         "elias_smith": 1
+        }
+       },
+       "john_wroe": {
+        "chunks": 3,
+        "own": 3,
+        "rate": 1.0,
+        "rate_95": [
+         0.438,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 3
+        }
+       },
+       "joseph_smith": {
+        "chunks": 25,
+        "own": 25,
+        "rate": 1.0,
+        "rate_95": [
+         0.867,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 25
+        }
+       },
+       "richard_snowden": {
+        "chunks": 139,
+        "own": 125,
+        "rate": 0.899,
+        "rate_95": [
+         0.838,
+         0.939
+        ],
+        "mean_own_rank": 1.158,
+        "went_to": {
+         "richard_snowden": 125,
+         "anna_trapnel": 11,
+         "joseph_smith": 1,
+         "elias_smith": 2
+        }
+       }
+      },
+      "macro": 0.832,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.073,
+       "elias_smith": 0.014,
+       "joanna_southcott": 0.003,
+       "john_wroe": 0.119,
+       "joseph_smith": 0.017,
+       "richard_snowden": 0.006
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 28,
+        "own": 20,
+        "rate": 0.714,
+        "rate_95": [
+         0.529,
+         0.847
+        ],
+        "mean_own_rank": 1.286,
+        "went_to": {
+         "anna_trapnel": 20,
+         "joanna_southcott": 6,
+         "john_wroe": 2
+        }
+       },
+       "elias_smith": {
+        "chunks": 11,
+        "own": 3,
+        "rate": 0.273,
+        "rate_95": [
+         0.097,
+         0.566
+        ],
+        "mean_own_rank": 1.909,
+        "went_to": {
+         "anna_trapnel": 7,
+         "elias_smith": 3,
+         "john_wroe": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 50,
+        "own": 50,
+        "rate": 1.0,
+        "rate_95": [
+         0.929,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 50
+        }
+       },
+       "john_wroe": {
+        "chunks": 218,
+        "own": 48,
+        "rate": 0.22,
+        "rate_95": [
+         0.17,
+         0.28
+        ],
+        "mean_own_rank": 2.885,
+        "went_to": {
+         "richard_snowden": 56,
+         "joseph_smith": 42,
+         "joanna_southcott": 41,
+         "john_wroe": 48,
+         "anna_trapnel": 19,
+         "elias_smith": 12
+        }
+       },
+       "joseph_smith": {
+        "chunks": 51,
+        "own": 18,
+        "rate": 0.353,
+        "rate_95": [
+         0.236,
+         0.49
+        ],
+        "mean_own_rank": 2.176,
+        "went_to": {
+         "richard_snowden": 29,
+         "joseph_smith": 18,
+         "joanna_southcott": 2,
+         "anna_trapnel": 1,
+         "john_wroe": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 46,
+        "own": 4,
+        "rate": 0.087,
+        "rate_95": [
+         0.034,
+         0.203
+        ],
+        "mean_own_rank": 4.196,
+        "went_to": {
+         "elias_smith": 10,
+         "anna_trapnel": 23,
+         "john_wroe": 8,
+         "joanna_southcott": 1,
+         "richard_snowden": 4
+        }
+       }
+      },
+      "macro": 0.441,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.133,
+       "elias_smith": 0.056,
+       "joanna_southcott": 0.141,
+       "john_wroe": 0.065,
+       "joseph_smith": 0.119,
+       "richard_snowden": 0.237
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 27,
+        "own": 23,
+        "rate": 0.852,
+        "rate_95": [
+         0.675,
+         0.941
+        ],
+        "mean_own_rank": 1.259,
+        "went_to": {
+         "anna_trapnel": 23,
+         "joseph_smith": 1,
+         "elias_smith": 1,
+         "richard_snowden": 2
+        }
+       },
+       "elias_smith": {
+        "chunks": 99,
+        "own": 69,
+        "rate": 0.697,
+        "rate_95": [
+         0.6,
+         0.779
+        ],
+        "mean_own_rank": 1.333,
+        "went_to": {
+         "elias_smith": 69,
+         "richard_snowden": 25,
+         "john_wroe": 4,
+         "anna_trapnel": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 20,
+        "own": 1,
+        "rate": 0.05,
+        "rate_95": [
+         0.009,
+         0.236
+        ],
+        "mean_own_rank": 3.45,
+        "went_to": {
+         "elias_smith": 5,
+         "joseph_smith": 2,
+         "joanna_southcott": 1,
+         "richard_snowden": 11,
+         "anna_trapnel": 1
+        }
+       },
+       "john_wroe": {
+        "chunks": 3,
+        "own": 1,
+        "rate": 0.333,
+        "rate_95": [
+         0.061,
+         0.792
+        ],
+        "mean_own_rank": 3.0,
+        "went_to": {
+         "richard_snowden": 2,
+         "john_wroe": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 25,
+        "own": 7,
+        "rate": 0.28,
+        "rate_95": [
+         0.143,
+         0.476
+        ],
+        "mean_own_rank": 3.32,
+        "went_to": {
+         "richard_snowden": 6,
+         "elias_smith": 5,
+         "joseph_smith": 7,
+         "john_wroe": 5,
+         "anna_trapnel": 2
+        }
+       },
+       "richard_snowden": {
+        "chunks": 139,
+        "own": 71,
+        "rate": 0.511,
+        "rate_95": [
+         0.429,
+         0.592
+        ],
+        "mean_own_rank": 1.511,
+        "went_to": {
+         "richard_snowden": 71,
+         "elias_smith": 67,
+         "joseph_smith": 1
+        }
+       }
+      },
+      "macro": 0.454,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.014,
+       "elias_smith": 0.364,
+       "joanna_southcott": 0.0,
+       "john_wroe": 0.029,
+       "joseph_smith": 0.014,
+       "richard_snowden": 0.264
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 28,
+       "any_other_beats_own_ordinary": 0.536,
+       "typical_other_beats_own_ordinary": 0.036
+      },
+      "elias_smith": {
+       "chunks": 11,
+       "any_other_beats_own_ordinary": 0.727,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joanna_southcott": {
+       "chunks": 50,
+       "any_other_beats_own_ordinary": 0.26,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "john_wroe": {
+       "chunks": 218,
+       "any_other_beats_own_ordinary": 0.812,
+       "typical_other_beats_own_ordinary": 0.44
+      },
+      "joseph_smith": {
+       "chunks": 51,
+       "any_other_beats_own_ordinary": 0.784,
+       "typical_other_beats_own_ordinary": 0.157
+      },
+      "richard_snowden": {
+       "chunks": 46,
+       "any_other_beats_own_ordinary": 0.935,
+       "typical_other_beats_own_ordinary": 0.174
+      }
+     },
+     "macro_any_other": 0.676,
+     "macro_typical_other": 0.134,
+     "joseph_smith_place_any_other": "typical"
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": true,
+      "joanna_southcott": true,
+      "john_wroe": false,
+      "joseph_smith": false,
+      "richard_snowden": true
+     },
+     "others_crossing": 4,
+     "others": 5,
+     "genre_effect": false,
+     "joseph_smith": {
+      "ordinary_models_on_scripture_chunks": {
+       "rate": "typical",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.087,
+        1.0
+       ]
+      },
+      "scripture_models_on_ordinary_chunks": {
+       "rate": "typical",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.05,
+        0.852
+       ]
+      }
+     }
+    }
+   },
+   "mean_score_by_model": {
+    "anna_trapnel|prophetic": -0.0647,
+    "anna_trapnel|ordinary": -0.0357,
+    "elias_smith|prophetic": -0.0589,
+    "elias_smith|ordinary": -0.0746,
+    "joanna_southcott|prophetic": -0.0577,
+    "joanna_southcott|ordinary": -0.0858,
+    "john_wroe|prophetic": -0.0823,
+    "john_wroe|ordinary": -0.078,
+    "joseph_smith|prophetic": -0.0718,
+    "joseph_smith|ordinary": -0.0799,
+    "richard_snowden|prophetic": -0.0347,
+    "richard_snowden|ordinary": -0.0866
+   }
+  },
+  "masked_mid_sl33": {
+   "models": {
+    "anna_trapnel|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 3361521222,
+     "weights_sha256": "2b10fad8d754f92f0cc11072b4ee56999c963fdd9b6a33b430b84df07c9900e7"
+    },
+    "anna_trapnel|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 2200313185,
+     "weights_sha256": "0a9192ee02120a5f081175930fac0714eb8fddb36b7105bc8a001bca2c43c5b0"
+    },
+    "elias_smith|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 2736813934,
+     "weights_sha256": "5935cd43324a930a018aca59cbb2a71b71603f8cfaacd1c9f5ec48f600057912"
+    },
+    "elias_smith|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 1023614817,
+     "weights_sha256": "485d24ac0b81cfa2e2490bd61cddc87df67db9710e0db9ee2e1bebc69fc042d5"
+    },
+    "joanna_southcott|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 3373509167,
+     "weights_sha256": "dbc5fd1a702b78959c22bd1caae48ab55de625b307b9d50c11a63b13fc795c10"
+    },
+    "joanna_southcott|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 3069790492,
+     "weights_sha256": "011fecd702abb223681eefabed54358d206162cfa18ba16dae5c724798c0a38e"
+    },
+    "john_wroe|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 4197361159,
+     "weights_sha256": "96ff694e76226c99385ec4c3b0d16e08f50c4c7d44da13c60d4412a9806f6634"
+    },
+    "john_wroe|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 1310429717,
+     "weights_sha256": "06cc5d0de3ba2f1643038efead212a28b0ecd09da92b2d8d4cd58f46426c3206"
+    },
+    "joseph_smith|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 4098867608,
+     "weights_sha256": "38c3ed1a415ad3bcebc9ba40b994e9fc256da2c050fe0e663ec7aa249de5cb12"
+    },
+    "joseph_smith|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 1380203971,
+     "weights_sha256": "4ce95554651786476f9acf75f7adeff9b647efa90ef3947bf7cfd2e16b313ce1"
+    },
+    "richard_snowden|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 2576038169,
+     "weights_sha256": "a0edb60d6af5a4183e58b82a56562152b4b70a41b9a9c8d730cc95f4f762ca8a"
+    },
+    "richard_snowden|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 4220342094,
+     "weights_sha256": "680405ea4698680fbb3136ac81f5cd13b913ab3ad6a062b4c3fc88f32bd3ad07"
+    }
+   },
+   "raw": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 26,
+        "own": 21,
+        "rate": 0.808,
+        "rate_95": [
+         0.621,
+         0.915
+        ],
+        "mean_own_rank": 1.538,
+        "went_to": {
+         "anna_trapnel": 21,
+         "john_wroe": 5
+        }
+       },
+       "elias_smith": {
+        "chunks": 9,
+        "own": 9,
+        "rate": 1.0,
+        "rate_95": [
+         0.701,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 9
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 48,
+        "own": 48,
+        "rate": 1.0,
+        "rate_95": [
+         0.926,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 48
+        }
+       },
+       "john_wroe": {
+        "chunks": 217,
+        "own": 183,
+        "rate": 0.843,
+        "rate_95": [
+         0.789,
+         0.886
+        ],
+        "mean_own_rank": 1.18,
+        "went_to": {
+         "john_wroe": 183,
+         "joseph_smith": 33,
+         "joanna_southcott": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 50,
+        "own": 50,
+        "rate": 1.0,
+        "rate_95": [
+         0.929,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 50
+        }
+       },
+       "richard_snowden": {
+        "chunks": 44,
+        "own": 43,
+        "rate": 0.977,
+        "rate_95": [
+         0.882,
+         0.996
+        ],
+        "mean_own_rank": 1.091,
+        "went_to": {
+         "richard_snowden": 43,
+         "anna_trapnel": 1
+        }
+       }
+      },
+      "macro": 0.938,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.003,
+       "elias_smith": 0.0,
+       "joanna_southcott": 0.003,
+       "john_wroe": 0.028,
+       "joseph_smith": 0.096,
+       "richard_snowden": 0.0
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 25,
+        "own": 24,
+        "rate": 0.96,
+        "rate_95": [
+         0.805,
+         0.993
+        ],
+        "mean_own_rank": 1.04,
+        "went_to": {
+         "anna_trapnel": 24,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 97,
+        "own": 97,
+        "rate": 1.0,
+        "rate_95": [
+         0.962,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 97
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 18,
+        "own": 18,
+        "rate": 1.0,
+        "rate_95": [
+         0.824,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 18
+        }
+       },
+       "john_wroe": {
+        "chunks": 1,
+        "own": 1,
+        "rate": 1.0,
+        "rate_95": [
+         0.207,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 23,
+        "own": 23,
+        "rate": 1.0,
+        "rate_95": [
+         0.857,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 23
+        }
+       },
+       "richard_snowden": {
+        "chunks": 137,
+        "own": 129,
+        "rate": 0.942,
+        "rate_95": [
+         0.889,
+         0.97
+        ],
+        "mean_own_rank": 1.08,
+        "went_to": {
+         "richard_snowden": 129,
+         "elias_smith": 8
+        }
+       }
+      },
+      "macro": 0.984,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.039,
+       "joanna_southcott": 0.0,
+       "john_wroe": 0.0,
+       "joseph_smith": 0.004,
+       "richard_snowden": 0.0
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 26,
+        "own": 21,
+        "rate": 0.808,
+        "rate_95": [
+         0.621,
+         0.915
+        ],
+        "mean_own_rank": 1.192,
+        "went_to": {
+         "anna_trapnel": 21,
+         "joseph_smith": 3,
+         "john_wroe": 1,
+         "elias_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 9,
+        "own": 5,
+        "rate": 0.556,
+        "rate_95": [
+         0.267,
+         0.811
+        ],
+        "mean_own_rank": 1.556,
+        "went_to": {
+         "elias_smith": 5,
+         "joseph_smith": 3,
+         "john_wroe": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 48,
+        "own": 37,
+        "rate": 0.771,
+        "rate_95": [
+         0.635,
+         0.867
+        ],
+        "mean_own_rank": 1.25,
+        "went_to": {
+         "joanna_southcott": 37,
+         "anna_trapnel": 11
+        }
+       },
+       "john_wroe": {
+        "chunks": 217,
+        "own": 4,
+        "rate": 0.018,
+        "rate_95": [
+         0.007,
+         0.046
+        ],
+        "mean_own_rank": 4.313,
+        "went_to": {
+         "joseph_smith": 170,
+         "joanna_southcott": 18,
+         "elias_smith": 12,
+         "anna_trapnel": 13,
+         "john_wroe": 4
+        }
+       },
+       "joseph_smith": {
+        "chunks": 50,
+        "own": 50,
+        "rate": 1.0,
+        "rate_95": [
+         0.929,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 50
+        }
+       },
+       "richard_snowden": {
+        "chunks": 44,
+        "own": 6,
+        "rate": 0.136,
+        "rate_95": [
+         0.064,
+         0.267
+        ],
+        "mean_own_rank": 3.341,
+        "went_to": {
+         "elias_smith": 18,
+         "john_wroe": 5,
+         "richard_snowden": 6,
+         "joseph_smith": 14,
+         "joanna_southcott": 1
+        }
+       }
+      },
+      "macro": 0.548,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.065,
+       "elias_smith": 0.081,
+       "joanna_southcott": 0.055,
+       "john_wroe": 0.04,
+       "joseph_smith": 0.552,
+       "richard_snowden": 0.0
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 25,
+        "own": 7,
+        "rate": 0.28,
+        "rate_95": [
+         0.143,
+         0.476
+        ],
+        "mean_own_rank": 2.56,
+        "went_to": {
+         "john_wroe": 16,
+         "anna_trapnel": 7,
+         "elias_smith": 2
+        }
+       },
+       "elias_smith": {
+        "chunks": 97,
+        "own": 24,
+        "rate": 0.247,
+        "rate_95": [
+         0.172,
+         0.342
+        ],
+        "mean_own_rank": 1.969,
+        "went_to": {
+         "john_wroe": 70,
+         "elias_smith": 24,
+         "richard_snowden": 3
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 18,
+        "own": 0,
+        "rate": 0.0,
+        "rate_95": [
+         0.0,
+         0.176
+        ],
+        "mean_own_rank": 4.611,
+        "went_to": {
+         "john_wroe": 11,
+         "elias_smith": 6,
+         "richard_snowden": 1
+        }
+       },
+       "john_wroe": {
+        "chunks": 1,
+        "own": 1,
+        "rate": 1.0,
+        "rate_95": [
+         0.207,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 23,
+        "own": 19,
+        "rate": 0.826,
+        "rate_95": [
+         0.629,
+         0.93
+        ],
+        "mean_own_rank": 1.261,
+        "went_to": {
+         "joseph_smith": 19,
+         "john_wroe": 4
+        }
+       },
+       "richard_snowden": {
+        "chunks": 137,
+        "own": 54,
+        "rate": 0.394,
+        "rate_95": [
+         0.316,
+         0.478
+        ],
+        "mean_own_rank": 1.788,
+        "went_to": {
+         "elias_smith": 73,
+         "richard_snowden": 54,
+         "john_wroe": 10
+        }
+       }
+      },
+      "macro": 0.458,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.397,
+       "joanna_southcott": 0.0,
+       "john_wroe": 0.37,
+       "joseph_smith": 0.0,
+       "richard_snowden": 0.024
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 26,
+       "any_other_beats_own_ordinary": 0.115,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "elias_smith": {
+       "chunks": 9,
+       "any_other_beats_own_ordinary": 0.222,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joanna_southcott": {
+       "chunks": 48,
+       "any_other_beats_own_ordinary": 1.0,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "john_wroe": {
+       "chunks": 217,
+       "any_other_beats_own_ordinary": 0.853,
+       "typical_other_beats_own_ordinary": 0.276
+      },
+      "joseph_smith": {
+       "chunks": 50,
+       "any_other_beats_own_ordinary": 0.0,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "richard_snowden": {
+       "chunks": 44,
+       "any_other_beats_own_ordinary": 0.909,
+       "typical_other_beats_own_ordinary": 0.273
+      }
+     },
+     "macro_any_other": 0.517,
+     "macro_typical_other": 0.092,
+     "joseph_smith_place_any_other": "below all"
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": true,
+      "joanna_southcott": true,
+      "john_wroe": true,
+      "joseph_smith": true,
+      "richard_snowden": false
+     },
+     "others_crossing": 4,
+     "others": 5,
+     "genre_effect": false,
+     "joseph_smith": {
+      "ordinary_models_on_scripture_chunks": {
+       "rate": "above every other writer",
+       "mean_own_rank": "better than every other writer",
+       "others_rate_range": [
+        0.018,
+        0.808
+       ]
+      },
+      "scripture_models_on_ordinary_chunks": {
+       "rate": "typical",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.0,
+        1.0
+       ]
+      }
+     }
+    }
+   },
+   "scaled": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 26,
+        "own": 23,
+        "rate": 0.885,
+        "rate_95": [
+         0.71,
+         0.96
+        ],
+        "mean_own_rank": 1.308,
+        "went_to": {
+         "anna_trapnel": 23,
+         "john_wroe": 1,
+         "richard_snowden": 2
+        }
+       },
+       "elias_smith": {
+        "chunks": 9,
+        "own": 9,
+        "rate": 1.0,
+        "rate_95": [
+         0.701,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 9
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 48,
+        "own": 46,
+        "rate": 0.958,
+        "rate_95": [
+         0.86,
+         0.988
+        ],
+        "mean_own_rank": 1.042,
+        "went_to": {
+         "joanna_southcott": 46,
+         "anna_trapnel": 2
+        }
+       },
+       "john_wroe": {
+        "chunks": 217,
+        "own": 164,
+        "rate": 0.756,
+        "rate_95": [
+         0.694,
+         0.808
+        ],
+        "mean_own_rank": 1.488,
+        "went_to": {
+         "john_wroe": 164,
+         "joseph_smith": 30,
+         "joanna_southcott": 18,
+         "anna_trapnel": 4,
+         "elias_smith": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 50,
+        "own": 49,
+        "rate": 0.98,
+        "rate_95": [
+         0.895,
+         0.996
+        ],
+        "mean_own_rank": 1.02,
+        "went_to": {
+         "joseph_smith": 49,
+         "joanna_southcott": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 44,
+        "own": 43,
+        "rate": 0.977,
+        "rate_95": [
+         0.882,
+         0.996
+        ],
+        "mean_own_rank": 1.045,
+        "went_to": {
+         "richard_snowden": 43,
+         "anna_trapnel": 1
+        }
+       }
+      },
+      "macro": 0.926,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.019,
+       "elias_smith": 0.003,
+       "joanna_southcott": 0.055,
+       "john_wroe": 0.006,
+       "joseph_smith": 0.087,
+       "richard_snowden": 0.006
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 25,
+        "own": 24,
+        "rate": 0.96,
+        "rate_95": [
+         0.805,
+         0.993
+        ],
+        "mean_own_rank": 1.08,
+        "went_to": {
+         "anna_trapnel": 24,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 97,
+        "own": 83,
+        "rate": 0.856,
+        "rate_95": [
+         0.772,
+         0.912
+        ],
+        "mean_own_rank": 1.165,
+        "went_to": {
+         "elias_smith": 83,
+         "john_wroe": 12,
+         "anna_trapnel": 2
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 18,
+        "own": 18,
+        "rate": 1.0,
+        "rate_95": [
+         0.824,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 18
+        }
+       },
+       "john_wroe": {
+        "chunks": 1,
+        "own": 1,
+        "rate": 1.0,
+        "rate_95": [
+         0.207,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 23,
+        "own": 22,
+        "rate": 0.957,
+        "rate_95": [
+         0.79,
+         0.992
+        ],
+        "mean_own_rank": 1.043,
+        "went_to": {
+         "joseph_smith": 22,
+         "john_wroe": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 137,
+        "own": 134,
+        "rate": 0.978,
+        "rate_95": [
+         0.938,
+         0.993
+        ],
+        "mean_own_rank": 1.029,
+        "went_to": {
+         "richard_snowden": 134,
+         "joanna_southcott": 2,
+         "john_wroe": 1
+        }
+       }
+      },
+      "macro": 0.958,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.007,
+       "elias_smith": 0.0,
+       "joanna_southcott": 0.007,
+       "john_wroe": 0.047,
+       "joseph_smith": 0.004,
+       "richard_snowden": 0.0
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 26,
+        "own": 25,
+        "rate": 0.962,
+        "rate_95": [
+         0.811,
+         0.993
+        ],
+        "mean_own_rank": 1.038,
+        "went_to": {
+         "anna_trapnel": 25,
+         "john_wroe": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 9,
+        "own": 2,
+        "rate": 0.222,
+        "rate_95": [
+         0.063,
+         0.547
+        ],
+        "mean_own_rank": 3.111,
+        "went_to": {
+         "elias_smith": 2,
+         "richard_snowden": 3,
+         "anna_trapnel": 1,
+         "joseph_smith": 1,
+         "john_wroe": 2
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 48,
+        "own": 40,
+        "rate": 0.833,
+        "rate_95": [
+         0.704,
+         0.913
+        ],
+        "mean_own_rank": 1.167,
+        "went_to": {
+         "joanna_southcott": 40,
+         "anna_trapnel": 8
+        }
+       },
+       "john_wroe": {
+        "chunks": 217,
+        "own": 24,
+        "rate": 0.111,
+        "rate_95": [
+         0.075,
+         0.159
+        ],
+        "mean_own_rank": 3.599,
+        "went_to": {
+         "john_wroe": 24,
+         "joseph_smith": 100,
+         "joanna_southcott": 49,
+         "anna_trapnel": 32,
+         "richard_snowden": 9,
+         "elias_smith": 3
+        }
+       },
+       "joseph_smith": {
+        "chunks": 50,
+        "own": 49,
+        "rate": 0.98,
+        "rate_95": [
+         0.895,
+         0.996
+        ],
+        "mean_own_rank": 1.02,
+        "went_to": {
+         "joseph_smith": 49,
+         "john_wroe": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 44,
+        "own": 24,
+        "rate": 0.545,
+        "rate_95": [
+         0.401,
+         0.683
+        ],
+        "mean_own_rank": 2.0,
+        "went_to": {
+         "richard_snowden": 24,
+         "john_wroe": 10,
+         "joanna_southcott": 7,
+         "joseph_smith": 3
+        }
+       }
+      },
+      "macro": 0.609,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.111,
+       "elias_smith": 0.008,
+       "joanna_southcott": 0.162,
+       "john_wroe": 0.079,
+       "joseph_smith": 0.302,
+       "richard_snowden": 0.034
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 25,
+        "own": 20,
+        "rate": 0.8,
+        "rate_95": [
+         0.609,
+         0.911
+        ],
+        "mean_own_rank": 1.28,
+        "went_to": {
+         "anna_trapnel": 20,
+         "john_wroe": 2,
+         "richard_snowden": 3
+        }
+       },
+       "elias_smith": {
+        "chunks": 97,
+        "own": 49,
+        "rate": 0.505,
+        "rate_95": [
+         0.407,
+         0.603
+        ],
+        "mean_own_rank": 1.938,
+        "went_to": {
+         "elias_smith": 49,
+         "john_wroe": 12,
+         "richard_snowden": 33,
+         "anna_trapnel": 2,
+         "joanna_southcott": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 18,
+        "own": 6,
+        "rate": 0.333,
+        "rate_95": [
+         0.163,
+         0.563
+        ],
+        "mean_own_rank": 2.222,
+        "went_to": {
+         "joanna_southcott": 6,
+         "richard_snowden": 7,
+         "elias_smith": 4,
+         "anna_trapnel": 1
+        }
+       },
+       "john_wroe": {
+        "chunks": 1,
+        "own": 0,
+        "rate": 0.0,
+        "rate_95": [
+         0.0,
+         0.793
+        ],
+        "mean_own_rank": 5.0,
+        "went_to": {
+         "richard_snowden": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 23,
+        "own": 13,
+        "rate": 0.565,
+        "rate_95": [
+         0.368,
+         0.744
+        ],
+        "mean_own_rank": 1.87,
+        "went_to": {
+         "elias_smith": 2,
+         "joseph_smith": 13,
+         "richard_snowden": 7,
+         "anna_trapnel": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 137,
+        "own": 60,
+        "rate": 0.438,
+        "rate_95": [
+         0.358,
+         0.522
+        ],
+        "mean_own_rank": 1.562,
+        "went_to": {
+         "richard_snowden": 60,
+         "elias_smith": 76,
+         "anna_trapnel": 1
+        }
+       }
+      },
+      "macro": 0.44,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.018,
+       "elias_smith": 0.402,
+       "joanna_southcott": 0.004,
+       "john_wroe": 0.047,
+       "joseph_smith": 0.0,
+       "richard_snowden": 0.311
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 26,
+       "any_other_beats_own_ordinary": 0.308,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "elias_smith": {
+       "chunks": 9,
+       "any_other_beats_own_ordinary": 0.889,
+       "typical_other_beats_own_ordinary": 0.222
+      },
+      "joanna_southcott": {
+       "chunks": 48,
+       "any_other_beats_own_ordinary": 1.0,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "john_wroe": {
+       "chunks": 217,
+       "any_other_beats_own_ordinary": 0.779,
+       "typical_other_beats_own_ordinary": 0.553
+      },
+      "joseph_smith": {
+       "chunks": 50,
+       "any_other_beats_own_ordinary": 0.06,
+       "typical_other_beats_own_ordinary": 0.02
+      },
+      "richard_snowden": {
+       "chunks": 44,
+       "any_other_beats_own_ordinary": 1.0,
+       "typical_other_beats_own_ordinary": 0.091
+      }
+     },
+     "macro_any_other": 0.673,
+     "macro_typical_other": 0.148,
+     "joseph_smith_place_any_other": "below all"
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": true,
+      "joanna_southcott": true,
+      "john_wroe": false,
+      "joseph_smith": true,
+      "richard_snowden": true
+     },
+     "others_crossing": 4,
+     "others": 5,
+     "genre_effect": false,
+     "joseph_smith": {
+      "ordinary_models_on_scripture_chunks": {
+       "rate": "above every other writer",
+       "mean_own_rank": "better than every other writer",
+       "others_rate_range": [
+        0.111,
+        0.962
+       ]
+      },
+      "scripture_models_on_ordinary_chunks": {
+       "rate": "typical",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.0,
+        0.8
+       ]
+      }
+     }
+    }
+   },
+   "mean_score_by_model": {
+    "anna_trapnel|prophetic": -0.0651,
+    "anna_trapnel|ordinary": -0.0865,
+    "elias_smith|prophetic": -0.0891,
+    "elias_smith|ordinary": -0.1034,
+    "joanna_southcott|prophetic": -0.0638,
+    "joanna_southcott|ordinary": -0.0896,
+    "john_wroe|prophetic": -0.1033,
+    "john_wroe|ordinary": -0.0862,
+    "joseph_smith|prophetic": -0.0983,
+    "joseph_smith|ordinary": -0.1056,
+    "richard_snowden|prophetic": -0.0711,
+    "richard_snowden|ordinary": -0.0805
+   }
+  },
+  "masked_mid_sl67": {
+   "models": {
+    "anna_trapnel|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 2134271648,
+     "weights_sha256": "b0599d637eafdb2ffb3125b4f4925ae844efed095255d94953ce41ee12abf8fa"
+    },
+    "anna_trapnel|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 2813077052,
+     "weights_sha256": "d83da52fd480ae750712eb04ec1a64d30d959357ba626768b0c3d8fef3da94e8"
+    },
+    "elias_smith|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 3986969576,
+     "weights_sha256": "e12a70c52b33917bc5bbb41d814d9b3ac87afeba2862d8f8f7c51ade035a3e5b"
+    },
+    "elias_smith|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 3871623657,
+     "weights_sha256": "92c3c40c64cb86532fa1e450bb34b93ab094f753c31462b840efcf88f9e23d30"
+    },
+    "joanna_southcott|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 3122740115,
+     "weights_sha256": "7763f15ed6affef9ee14e0ddda14d40e187b377cf9d8c8461af26b268c32acf4"
+    },
+    "joanna_southcott|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 1094571245,
+     "weights_sha256": "4101e82e0c38e914c99a5334ea25787f4005f539a2775a2baf85527ffb1fea49"
+    },
+    "john_wroe|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 3691895509,
+     "weights_sha256": "d5afcf25d8fefe5d2330e96e505309e9afdfa6e6dbff54477a95c442a81e7db6"
+    },
+    "john_wroe|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 768477514,
+     "weights_sha256": "e7c4b935ecd8d468e6984a928f1c2e87972e6325bf56f3e23a7a70c6b5295579"
+    },
+    "joseph_smith|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 2324580057,
+     "weights_sha256": "ccaab4f328cb5ad3b642436c2b9b2875eaeb877b4cb1753c3542dd1d4373f7f0"
+    },
+    "joseph_smith|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 1719868802,
+     "weights_sha256": "492114c22815bbda0e438c8800dbeaa9c1a2ee8460aa29e77daa85e8e3f1a4ab"
+    },
+    "richard_snowden|prophetic": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 206629907,
+     "weights_sha256": "6be4116f98cfc676444ff5c34e859d56f964c881595c457040e8b0f416ff24c1"
+    },
+    "richard_snowden|ordinary": {
+     "train_tokens": 4096,
+     "sequences": 4,
+     "steps": 3,
+     "seed": 4252994803,
+     "weights_sha256": "9375e283f35000b31f369834e56e48d4243831da265b69026015b2f3c0d2c757"
+    }
+   },
+   "raw": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 26,
+        "own": 24,
+        "rate": 0.923,
+        "rate_95": [
+         0.759,
+         0.979
+        ],
+        "mean_own_rank": 1.077,
+        "went_to": {
+         "anna_trapnel": 24,
+         "john_wroe": 2
+        }
+       },
+       "elias_smith": {
+        "chunks": 9,
+        "own": 9,
+        "rate": 1.0,
+        "rate_95": [
+         0.701,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 9
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 48,
+        "own": 48,
+        "rate": 1.0,
+        "rate_95": [
+         0.926,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 48
+        }
+       },
+       "john_wroe": {
+        "chunks": 217,
+        "own": 180,
+        "rate": 0.829,
+        "rate_95": [
+         0.774,
+         0.874
+        ],
+        "mean_own_rank": 1.171,
+        "went_to": {
+         "john_wroe": 180,
+         "joseph_smith": 37
+        }
+       },
+       "joseph_smith": {
+        "chunks": 49,
+        "own": 49,
+        "rate": 1.0,
+        "rate_95": [
+         0.927,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 49
+        }
+       },
+       "richard_snowden": {
+        "chunks": 44,
+        "own": 43,
+        "rate": 0.977,
+        "rate_95": [
+         0.882,
+         0.996
+        ],
+        "mean_own_rank": 1.023,
+        "went_to": {
+         "richard_snowden": 43,
+         "anna_trapnel": 1
+        }
+       }
+      },
+      "macro": 0.955,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.003,
+       "elias_smith": 0.0,
+       "joanna_southcott": 0.0,
+       "john_wroe": 0.011,
+       "joseph_smith": 0.108,
+       "richard_snowden": 0.0
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 25,
+        "own": 23,
+        "rate": 0.92,
+        "rate_95": [
+         0.75,
+         0.978
+        ],
+        "mean_own_rank": 1.12,
+        "went_to": {
+         "anna_trapnel": 23,
+         "joanna_southcott": 2
+        }
+       },
+       "elias_smith": {
+        "chunks": 97,
+        "own": 91,
+        "rate": 0.938,
+        "rate_95": [
+         0.872,
+         0.971
+        ],
+        "mean_own_rank": 1.062,
+        "went_to": {
+         "elias_smith": 91,
+         "joanna_southcott": 1,
+         "john_wroe": 5
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 18,
+        "own": 18,
+        "rate": 1.0,
+        "rate_95": [
+         0.824,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 18
+        }
+       },
+       "john_wroe": {
+        "chunks": 1,
+        "own": 1,
+        "rate": 1.0,
+        "rate_95": [
+         0.207,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 23,
+        "own": 23,
+        "rate": 1.0,
+        "rate_95": [
+         0.857,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 23
+        }
+       },
+       "richard_snowden": {
+        "chunks": 137,
+        "own": 134,
+        "rate": 0.978,
+        "rate_95": [
+         0.938,
+         0.993
+        ],
+        "mean_own_rank": 1.029,
+        "went_to": {
+         "richard_snowden": 134,
+         "elias_smith": 3
+        }
+       }
+      },
+      "macro": 0.973,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.015,
+       "joanna_southcott": 0.011,
+       "john_wroe": 0.017,
+       "joseph_smith": 0.0,
+       "richard_snowden": 0.0
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 26,
+        "own": 5,
+        "rate": 0.192,
+        "rate_95": [
+         0.085,
+         0.379
+        ],
+        "mean_own_rank": 2.654,
+        "went_to": {
+         "joanna_southcott": 14,
+         "richard_snowden": 4,
+         "john_wroe": 2,
+         "anna_trapnel": 5,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 9,
+        "own": 7,
+        "rate": 0.778,
+        "rate_95": [
+         0.453,
+         0.937
+        ],
+        "mean_own_rank": 1.222,
+        "went_to": {
+         "elias_smith": 7,
+         "john_wroe": 1,
+         "richard_snowden": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 48,
+        "own": 48,
+        "rate": 1.0,
+        "rate_95": [
+         0.926,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 48
+        }
+       },
+       "john_wroe": {
+        "chunks": 217,
+        "own": 10,
+        "rate": 0.046,
+        "rate_95": [
+         0.025,
+         0.083
+        ],
+        "mean_own_rank": 3.502,
+        "went_to": {
+         "joseph_smith": 26,
+         "richard_snowden": 75,
+         "joanna_southcott": 101,
+         "john_wroe": 10,
+         "elias_smith": 5
+        }
+       },
+       "joseph_smith": {
+        "chunks": 49,
+        "own": 14,
+        "rate": 0.286,
+        "rate_95": [
+         0.178,
+         0.424
+        ],
+        "mean_own_rank": 2.878,
+        "went_to": {
+         "richard_snowden": 31,
+         "joseph_smith": 14,
+         "joanna_southcott": 4
+        }
+       },
+       "richard_snowden": {
+        "chunks": 44,
+        "own": 22,
+        "rate": 0.5,
+        "rate_95": [
+         0.358,
+         0.642
+        ],
+        "mean_own_rank": 2.068,
+        "went_to": {
+         "john_wroe": 5,
+         "richard_snowden": 22,
+         "elias_smith": 7,
+         "joseph_smith": 6,
+         "joanna_southcott": 4
+        }
+       }
+      },
+      "macro": 0.467,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.031,
+       "joanna_southcott": 0.357,
+       "john_wroe": 0.045,
+       "joseph_smith": 0.096,
+       "richard_snowden": 0.318
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 25,
+        "own": 20,
+        "rate": 0.8,
+        "rate_95": [
+         0.609,
+         0.911
+        ],
+        "mean_own_rank": 1.32,
+        "went_to": {
+         "anna_trapnel": 20,
+         "john_wroe": 4,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 97,
+        "own": 36,
+        "rate": 0.371,
+        "rate_95": [
+         0.282,
+         0.47
+        ],
+        "mean_own_rank": 1.897,
+        "went_to": {
+         "elias_smith": 36,
+         "john_wroe": 52,
+         "richard_snowden": 8,
+         "anna_trapnel": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 18,
+        "own": 1,
+        "rate": 0.056,
+        "rate_95": [
+         0.01,
+         0.258
+        ],
+        "mean_own_rank": 4.833,
+        "went_to": {
+         "joseph_smith": 4,
+         "john_wroe": 9,
+         "anna_trapnel": 3,
+         "joanna_southcott": 1,
+         "elias_smith": 1
+        }
+       },
+       "john_wroe": {
+        "chunks": 1,
+        "own": 1,
+        "rate": 1.0,
+        "rate_95": [
+         0.207,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 23,
+        "own": 6,
+        "rate": 0.261,
+        "rate_95": [
+         0.125,
+         0.465
+        ],
+        "mean_own_rank": 2.435,
+        "went_to": {
+         "joseph_smith": 6,
+         "richard_snowden": 1,
+         "john_wroe": 16
+        }
+       },
+       "richard_snowden": {
+        "chunks": 137,
+        "own": 100,
+        "rate": 0.73,
+        "rate_95": [
+         0.65,
+         0.797
+        ],
+        "mean_own_rank": 1.409,
+        "went_to": {
+         "elias_smith": 26,
+         "richard_snowden": 100,
+         "john_wroe": 11
+        }
+       }
+      },
+      "macro": 0.536,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.014,
+       "elias_smith": 0.132,
+       "joanna_southcott": 0.0,
+       "john_wroe": 0.307,
+       "joseph_smith": 0.018,
+       "richard_snowden": 0.055
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 26,
+       "any_other_beats_own_ordinary": 0.731,
+       "typical_other_beats_own_ordinary": 0.192
+      },
+      "elias_smith": {
+       "chunks": 9,
+       "any_other_beats_own_ordinary": 0.333,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joanna_southcott": {
+       "chunks": 48,
+       "any_other_beats_own_ordinary": 0.125,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "john_wroe": {
+       "chunks": 217,
+       "any_other_beats_own_ordinary": 0.793,
+       "typical_other_beats_own_ordinary": 0.111
+      },
+      "joseph_smith": {
+       "chunks": 49,
+       "any_other_beats_own_ordinary": 0.673,
+       "typical_other_beats_own_ordinary": 0.306
+      },
+      "richard_snowden": {
+       "chunks": 44,
+       "any_other_beats_own_ordinary": 0.682,
+       "typical_other_beats_own_ordinary": 0.023
+      }
+     },
+     "macro_any_other": 0.556,
+     "macro_typical_other": 0.105,
+     "joseph_smith_place_any_other": "typical"
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": true,
+      "joanna_southcott": true,
+      "john_wroe": true,
+      "joseph_smith": false,
+      "richard_snowden": true
+     },
+     "others_crossing": 5,
+     "others": 5,
+     "genre_effect": false,
+     "joseph_smith": {
+      "ordinary_models_on_scripture_chunks": {
+       "rate": "typical",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.046,
+        1.0
+       ]
+      },
+      "scripture_models_on_ordinary_chunks": {
+       "rate": "typical",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.056,
+        1.0
+       ]
+      }
+     }
+    }
+   },
+   "scaled": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 26,
+        "own": 26,
+        "rate": 1.0,
+        "rate_95": [
+         0.871,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "anna_trapnel": 26
+        }
+       },
+       "elias_smith": {
+        "chunks": 9,
+        "own": 9,
+        "rate": 1.0,
+        "rate_95": [
+         0.701,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 9
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 48,
+        "own": 48,
+        "rate": 1.0,
+        "rate_95": [
+         0.926,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 48
+        }
+       },
+       "john_wroe": {
+        "chunks": 217,
+        "own": 156,
+        "rate": 0.719,
+        "rate_95": [
+         0.656,
+         0.774
+        ],
+        "mean_own_rank": 1.396,
+        "went_to": {
+         "john_wroe": 156,
+         "joseph_smith": 52,
+         "joanna_southcott": 7,
+         "elias_smith": 1,
+         "anna_trapnel": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 49,
+        "own": 47,
+        "rate": 0.959,
+        "rate_95": [
+         0.863,
+         0.989
+        ],
+        "mean_own_rank": 1.041,
+        "went_to": {
+         "joseph_smith": 47,
+         "joanna_southcott": 1,
+         "anna_trapnel": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 44,
+        "own": 44,
+        "rate": 1.0,
+        "rate_95": [
+         0.92,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "richard_snowden": 44
+        }
+       }
+      },
+      "macro": 0.946,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.005,
+       "elias_smith": 0.003,
+       "joanna_southcott": 0.023,
+       "john_wroe": 0.0,
+       "joseph_smith": 0.151,
+       "richard_snowden": 0.0
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 25,
+        "own": 24,
+        "rate": 0.96,
+        "rate_95": [
+         0.805,
+         0.993
+        ],
+        "mean_own_rank": 1.04,
+        "went_to": {
+         "anna_trapnel": 24,
+         "joanna_southcott": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 97,
+        "own": 75,
+        "rate": 0.773,
+        "rate_95": [
+         0.68,
+         0.845
+        ],
+        "mean_own_rank": 1.278,
+        "went_to": {
+         "elias_smith": 75,
+         "john_wroe": 17,
+         "anna_trapnel": 3,
+         "joseph_smith": 2
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 18,
+        "own": 18,
+        "rate": 1.0,
+        "rate_95": [
+         0.824,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 18
+        }
+       },
+       "john_wroe": {
+        "chunks": 1,
+        "own": 1,
+        "rate": 1.0,
+        "rate_95": [
+         0.207,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "john_wroe": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 23,
+        "own": 23,
+        "rate": 1.0,
+        "rate_95": [
+         0.857,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 23
+        }
+       },
+       "richard_snowden": {
+        "chunks": 137,
+        "own": 131,
+        "rate": 0.956,
+        "rate_95": [
+         0.908,
+         0.98
+        ],
+        "mean_own_rank": 1.088,
+        "went_to": {
+         "richard_snowden": 131,
+         "elias_smith": 1,
+         "anna_trapnel": 5
+        }
+       }
+      },
+      "macro": 0.948,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.029,
+       "elias_smith": 0.005,
+       "joanna_southcott": 0.004,
+       "john_wroe": 0.057,
+       "joseph_smith": 0.007,
+       "richard_snowden": 0.0
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 26,
+        "own": 23,
+        "rate": 0.885,
+        "rate_95": [
+         0.71,
+         0.96
+        ],
+        "mean_own_rank": 1.115,
+        "went_to": {
+         "anna_trapnel": 23,
+         "joanna_southcott": 1,
+         "john_wroe": 2
+        }
+       },
+       "elias_smith": {
+        "chunks": 9,
+        "own": 4,
+        "rate": 0.444,
+        "rate_95": [
+         0.189,
+         0.733
+        ],
+        "mean_own_rank": 1.778,
+        "went_to": {
+         "elias_smith": 4,
+         "john_wroe": 1,
+         "anna_trapnel": 4
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 48,
+        "own": 48,
+        "rate": 1.0,
+        "rate_95": [
+         0.926,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 48
+        }
+       },
+       "john_wroe": {
+        "chunks": 217,
+        "own": 29,
+        "rate": 0.134,
+        "rate_95": [
+         0.095,
+         0.185
+        ],
+        "mean_own_rank": 3.304,
+        "went_to": {
+         "joseph_smith": 31,
+         "richard_snowden": 58,
+         "joanna_southcott": 82,
+         "elias_smith": 1,
+         "anna_trapnel": 16,
+         "john_wroe": 29
+        }
+       },
+       "joseph_smith": {
+        "chunks": 49,
+        "own": 19,
+        "rate": 0.388,
+        "rate_95": [
+         0.264,
+         0.528
+        ],
+        "mean_own_rank": 2.592,
+        "went_to": {
+         "richard_snowden": 27,
+         "joseph_smith": 19,
+         "joanna_southcott": 2,
+         "anna_trapnel": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 44,
+        "own": 14,
+        "rate": 0.318,
+        "rate_95": [
+         0.2,
+         0.466
+        ],
+        "mean_own_rank": 3.273,
+        "went_to": {
+         "anna_trapnel": 20,
+         "joseph_smith": 5,
+         "joanna_southcott": 2,
+         "richard_snowden": 14,
+         "john_wroe": 3
+        }
+       }
+      },
+      "macro": 0.528,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.112,
+       "elias_smith": 0.003,
+       "joanna_southcott": 0.252,
+       "john_wroe": 0.034,
+       "joseph_smith": 0.105,
+       "richard_snowden": 0.244
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 25,
+        "own": 23,
+        "rate": 0.92,
+        "rate_95": [
+         0.75,
+         0.978
+        ],
+        "mean_own_rank": 1.12,
+        "went_to": {
+         "anna_trapnel": 23,
+         "richard_snowden": 1,
+         "joanna_southcott": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 97,
+        "own": 87,
+        "rate": 0.897,
+        "rate_95": [
+         0.821,
+         0.943
+        ],
+        "mean_own_rank": 1.113,
+        "went_to": {
+         "elias_smith": 87,
+         "richard_snowden": 9,
+         "anna_trapnel": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 18,
+        "own": 5,
+        "rate": 0.278,
+        "rate_95": [
+         0.125,
+         0.509
+        ],
+        "mean_own_rank": 2.611,
+        "went_to": {
+         "joseph_smith": 1,
+         "anna_trapnel": 2,
+         "elias_smith": 9,
+         "joanna_southcott": 5,
+         "richard_snowden": 1
+        }
+       },
+       "john_wroe": {
+        "chunks": 1,
+        "own": 0,
+        "rate": 0.0,
+        "rate_95": [
+         0.0,
+         0.793
+        ],
+        "mean_own_rank": 5.0,
+        "went_to": {
+         "richard_snowden": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 23,
+        "own": 5,
+        "rate": 0.217,
+        "rate_95": [
+         0.097,
+         0.419
+        ],
+        "mean_own_rank": 3.565,
+        "went_to": {
+         "joseph_smith": 5,
+         "richard_snowden": 9,
+         "john_wroe": 2,
+         "elias_smith": 5,
+         "anna_trapnel": 2
+        }
+       },
+       "richard_snowden": {
+        "chunks": 137,
+        "own": 57,
+        "rate": 0.416,
+        "rate_95": [
+         0.337,
+         0.5
+        ],
+        "mean_own_rank": 1.599,
+        "went_to": {
+         "elias_smith": 79,
+         "richard_snowden": 57,
+         "anna_trapnel": 1
+        }
+       }
+      },
+      "macro": 0.455,
+      "chance": 0.167,
+      "pull": {
+       "anna_trapnel": 0.022,
+       "elias_smith": 0.456,
+       "joanna_southcott": 0.004,
+       "john_wroe": 0.007,
+       "joseph_smith": 0.004,
+       "richard_snowden": 0.128
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 26,
+       "any_other_beats_own_ordinary": 0.423,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "elias_smith": {
+       "chunks": 9,
+       "any_other_beats_own_ordinary": 0.556,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joanna_southcott": {
+       "chunks": 48,
+       "any_other_beats_own_ordinary": 0.146,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "john_wroe": {
+       "chunks": 217,
+       "any_other_beats_own_ordinary": 0.862,
+       "typical_other_beats_own_ordinary": 0.488
+      },
+      "joseph_smith": {
+       "chunks": 49,
+       "any_other_beats_own_ordinary": 0.796,
+       "typical_other_beats_own_ordinary": 0.327
+      },
+      "richard_snowden": {
+       "chunks": 44,
+       "any_other_beats_own_ordinary": 0.932,
+       "typical_other_beats_own_ordinary": 0.136
+      }
+     },
+     "macro_any_other": 0.619,
+     "macro_typical_other": 0.159,
+     "joseph_smith_place_any_other": "typical"
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": true,
+      "joanna_southcott": true,
+      "john_wroe": false,
+      "joseph_smith": false,
+      "richard_snowden": false
+     },
+     "others_crossing": 3,
+     "others": 5,
+     "genre_effect": false,
+     "joseph_smith": {
+      "ordinary_models_on_scripture_chunks": {
+       "rate": "typical",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.134,
+        1.0
+       ]
+      },
+      "scripture_models_on_ordinary_chunks": {
+       "rate": "typical",
+       "mean_own_rank": "typical",
+       "others_rate_range": [
+        0.0,
+        0.92
+       ]
+      }
+     }
+    }
+   },
+   "mean_score_by_model": {
+    "anna_trapnel|prophetic": -0.0744,
+    "anna_trapnel|ordinary": -0.0616,
+    "elias_smith|prophetic": -0.0627,
+    "elias_smith|ordinary": -0.0921,
+    "joanna_southcott|prophetic": -0.0632,
+    "joanna_southcott|ordinary": -0.0951,
+    "john_wroe|prophetic": -0.1032,
+    "john_wroe|ordinary": -0.0847,
+    "joseph_smith|prophetic": -0.0908,
+    "joseph_smith|ordinary": -0.0834,
+    "richard_snowden|prophetic": -0.0624,
+    "richard_snowden|ordinary": -0.0959
+   }
+  },
+  "masked_larger_sl33": {
+   "models": {
+    "anna_trapnel|prophetic": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 929834857,
+     "weights_sha256": "5a212f78879c3a09a19b1fb72ac8a800da05c369da933f56a6232b7ed691e7c6"
+    },
+    "anna_trapnel|ordinary": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 4236123759,
+     "weights_sha256": "f6867d990164ca85df124df150d4430a3c3e7ba037d3fe76ef5b792d1b153d12"
+    },
+    "elias_smith|prophetic": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 3413809661,
+     "weights_sha256": "42c387b24664ddbbf5dd61718bab7b1b3e69bbfbe17e695a5f4515319c556409"
+    },
+    "elias_smith|ordinary": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 2912120778,
+     "weights_sha256": "a661ddccc39a12c5a0096ff51cc61a99740bc2d5a7ebbcb8c4572bd5b5effc94"
+    },
+    "joanna_southcott|prophetic": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 2922444584,
+     "weights_sha256": "249fcbe62894e330c7ee873760f017520c510f3681dd4f733c77a9e02f89172a"
+    },
+    "joanna_southcott|ordinary": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 3754959835,
+     "weights_sha256": "c0a1d313fa573c5cbbfa6dcff843a9898d3b4198d473fd633f05c422211ef19c"
+    },
+    "joseph_smith|prophetic": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 3516976812,
+     "weights_sha256": "53cfaa254a15a839837620d2523bd9595875ba0892fbcb6f3a6972509d4b39e1"
+    },
+    "joseph_smith|ordinary": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 223854536,
+     "weights_sha256": "c4765c4c24789728ba6c75ba43163fdf2fe86e06706702befd7c27120bf55dbb"
+    },
+    "richard_snowden|prophetic": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 1171008505,
+     "weights_sha256": "efb38c5c11b54d3f23f90d8b570d8ef5131ffae1e6b40bdf46ca2107e3de495e"
+    },
+    "richard_snowden|ordinary": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 495242608,
+     "weights_sha256": "9b019c4e52909b3f8de63bd677a28eb16de9384d65cc80ffd19e479058e01a2a"
+    }
+   },
+   "raw": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 22,
+        "own": 19,
+        "rate": 0.864,
+        "rate_95": [
+         0.667,
+         0.953
+        ],
+        "mean_own_rank": 1.318,
+        "went_to": {
+         "anna_trapnel": 19,
+         "elias_smith": 2,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 5,
+        "own": 5,
+        "rate": 1.0,
+        "rate_95": [
+         0.566,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 5
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 44,
+        "own": 44,
+        "rate": 1.0,
+        "rate_95": [
+         0.92,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 44
+        }
+       },
+       "joseph_smith": {
+        "chunks": 46,
+        "own": 46,
+        "rate": 1.0,
+        "rate_95": [
+         0.923,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 46
+        }
+       },
+       "richard_snowden": {
+        "chunks": 41,
+        "own": 40,
+        "rate": 0.976,
+        "rate_95": [
+         0.874,
+         0.996
+        ],
+        "mean_own_rank": 1.024,
+        "went_to": {
+         "richard_snowden": 40,
+         "anna_trapnel": 1
+        }
+       }
+      },
+      "macro": 0.968,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.007,
+       "elias_smith": 0.013,
+       "joanna_southcott": 0.0,
+       "joseph_smith": 0.009,
+       "richard_snowden": 0.0
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 21,
+        "own": 20,
+        "rate": 0.952,
+        "rate_95": [
+         0.773,
+         0.992
+        ],
+        "mean_own_rank": 1.048,
+        "went_to": {
+         "anna_trapnel": 20,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 94,
+        "own": 94,
+        "rate": 1.0,
+        "rate_95": [
+         0.961,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 94
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 14,
+        "own": 14,
+        "rate": 1.0,
+        "rate_95": [
+         0.785,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 14
+        }
+       },
+       "joseph_smith": {
+        "chunks": 19,
+        "own": 19,
+        "rate": 1.0,
+        "rate_95": [
+         0.832,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 19
+        }
+       },
+       "richard_snowden": {
+        "chunks": 134,
+        "own": 129,
+        "rate": 0.963,
+        "rate_95": [
+         0.916,
+         0.984
+        ],
+        "mean_own_rank": 1.06,
+        "went_to": {
+         "richard_snowden": 129,
+         "joanna_southcott": 1,
+         "elias_smith": 4
+        }
+       }
+      },
+      "macro": 0.983,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.021,
+       "joanna_southcott": 0.004,
+       "joseph_smith": 0.004,
+       "richard_snowden": 0.0
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 22,
+        "own": 20,
+        "rate": 0.909,
+        "rate_95": [
+         0.722,
+         0.975
+        ],
+        "mean_own_rank": 1.136,
+        "went_to": {
+         "anna_trapnel": 20,
+         "joseph_smith": 2
+        }
+       },
+       "elias_smith": {
+        "chunks": 5,
+        "own": 4,
+        "rate": 0.8,
+        "rate_95": [
+         0.376,
+         0.964
+        ],
+        "mean_own_rank": 1.2,
+        "went_to": {
+         "elias_smith": 4,
+         "joseph_smith": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 44,
+        "own": 42,
+        "rate": 0.955,
+        "rate_95": [
+         0.849,
+         0.987
+        ],
+        "mean_own_rank": 1.045,
+        "went_to": {
+         "joanna_southcott": 42,
+         "anna_trapnel": 2
+        }
+       },
+       "joseph_smith": {
+        "chunks": 46,
+        "own": 46,
+        "rate": 1.0,
+        "rate_95": [
+         0.923,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 46
+        }
+       },
+       "richard_snowden": {
+        "chunks": 41,
+        "own": 8,
+        "rate": 0.195,
+        "rate_95": [
+         0.102,
+         0.34
+        ],
+        "mean_own_rank": 2.927,
+        "went_to": {
+         "joseph_smith": 17,
+         "elias_smith": 10,
+         "richard_snowden": 8,
+         "joanna_southcott": 6
+        }
+       }
+      },
+      "macro": 0.772,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.015,
+       "elias_smith": 0.065,
+       "joanna_southcott": 0.053,
+       "joseph_smith": 0.179,
+       "richard_snowden": 0.0
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 21,
+        "own": 16,
+        "rate": 0.762,
+        "rate_95": [
+         0.549,
+         0.894
+        ],
+        "mean_own_rank": 1.333,
+        "went_to": {
+         "anna_trapnel": 16,
+         "elias_smith": 3,
+         "joseph_smith": 2
+        }
+       },
+       "elias_smith": {
+        "chunks": 94,
+        "own": 87,
+        "rate": 0.926,
+        "rate_95": [
+         0.854,
+         0.963
+        ],
+        "mean_own_rank": 1.096,
+        "went_to": {
+         "elias_smith": 87,
+         "richard_snowden": 6,
+         "joseph_smith": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 14,
+        "own": 2,
+        "rate": 0.143,
+        "rate_95": [
+         0.04,
+         0.399
+        ],
+        "mean_own_rank": 3.857,
+        "went_to": {
+         "joseph_smith": 2,
+         "joanna_southcott": 2,
+         "elias_smith": 6,
+         "richard_snowden": 4
+        }
+       },
+       "joseph_smith": {
+        "chunks": 19,
+        "own": 19,
+        "rate": 1.0,
+        "rate_95": [
+         0.832,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 19
+        }
+       },
+       "richard_snowden": {
+        "chunks": 134,
+        "own": 44,
+        "rate": 0.328,
+        "rate_95": [
+         0.255,
+         0.412
+        ],
+        "mean_own_rank": 1.709,
+        "went_to": {
+         "richard_snowden": 44,
+         "elias_smith": 90
+        }
+       }
+      },
+      "macro": 0.632,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.527,
+       "joanna_southcott": 0.0,
+       "joseph_smith": 0.019,
+       "richard_snowden": 0.068
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 22,
+       "any_other_beats_own_ordinary": 0.091,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "elias_smith": {
+       "chunks": 5,
+       "any_other_beats_own_ordinary": 0.2,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joanna_southcott": {
+       "chunks": 44,
+       "any_other_beats_own_ordinary": 1.0,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joseph_smith": {
+       "chunks": 46,
+       "any_other_beats_own_ordinary": 0.152,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "richard_snowden": {
+       "chunks": 41,
+       "any_other_beats_own_ordinary": 0.976,
+       "typical_other_beats_own_ordinary": 0.0
+      }
+     },
+     "macro_any_other": 0.484,
+     "macro_typical_other": 0.0
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": true,
+      "joanna_southcott": true,
+      "joseph_smith": true,
+      "richard_snowden": false
+     },
+     "others_crossing": 3,
+     "others": 4,
+     "genre_effect": false,
+     "joseph_smith": {
+      "verdict": "cannot tell (group too small)"
+     }
+    }
+   },
+   "scaled": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 22,
+        "own": 19,
+        "rate": 0.864,
+        "rate_95": [
+         0.667,
+         0.953
+        ],
+        "mean_own_rank": 1.182,
+        "went_to": {
+         "anna_trapnel": 19,
+         "elias_smith": 2,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 5,
+        "own": 5,
+        "rate": 1.0,
+        "rate_95": [
+         0.566,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 5
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 44,
+        "own": 43,
+        "rate": 0.977,
+        "rate_95": [
+         0.882,
+         0.996
+        ],
+        "mean_own_rank": 1.023,
+        "went_to": {
+         "joanna_southcott": 43,
+         "anna_trapnel": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 46,
+        "own": 46,
+        "rate": 1.0,
+        "rate_95": [
+         0.923,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 46
+        }
+       },
+       "richard_snowden": {
+        "chunks": 41,
+        "own": 40,
+        "rate": 0.976,
+        "rate_95": [
+         0.874,
+         0.996
+        ],
+        "mean_own_rank": 1.049,
+        "went_to": {
+         "richard_snowden": 40,
+         "anna_trapnel": 1
+        }
+       }
+      },
+      "macro": 0.963,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.015,
+       "elias_smith": 0.013,
+       "joanna_southcott": 0.0,
+       "joseph_smith": 0.009,
+       "richard_snowden": 0.0
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 21,
+        "own": 20,
+        "rate": 0.952,
+        "rate_95": [
+         0.773,
+         0.992
+        ],
+        "mean_own_rank": 1.095,
+        "went_to": {
+         "anna_trapnel": 20,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 94,
+        "own": 86,
+        "rate": 0.915,
+        "rate_95": [
+         0.841,
+         0.956
+        ],
+        "mean_own_rank": 1.096,
+        "went_to": {
+         "elias_smith": 86,
+         "joseph_smith": 3,
+         "joanna_southcott": 1,
+         "anna_trapnel": 3,
+         "richard_snowden": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 14,
+        "own": 14,
+        "rate": 1.0,
+        "rate_95": [
+         0.785,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 14
+        }
+       },
+       "joseph_smith": {
+        "chunks": 19,
+        "own": 19,
+        "rate": 1.0,
+        "rate_95": [
+         0.832,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 19
+        }
+       },
+       "richard_snowden": {
+        "chunks": 134,
+        "own": 131,
+        "rate": 0.978,
+        "rate_95": [
+         0.936,
+         0.992
+        ],
+        "mean_own_rank": 1.03,
+        "went_to": {
+         "richard_snowden": 131,
+         "joanna_southcott": 3
+        }
+       }
+      },
+      "macro": 0.969,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.011,
+       "elias_smith": 0.0,
+       "joanna_southcott": 0.015,
+       "joseph_smith": 0.015,
+       "richard_snowden": 0.007
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 22,
+        "own": 21,
+        "rate": 0.955,
+        "rate_95": [
+         0.782,
+         0.992
+        ],
+        "mean_own_rank": 1.045,
+        "went_to": {
+         "anna_trapnel": 21,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 5,
+        "own": 0,
+        "rate": 0.0,
+        "rate_95": [
+         0.0,
+         0.434
+        ],
+        "mean_own_rank": 2.6,
+        "went_to": {
+         "richard_snowden": 1,
+         "joseph_smith": 1,
+         "anna_trapnel": 3
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 44,
+        "own": 43,
+        "rate": 0.977,
+        "rate_95": [
+         0.882,
+         0.996
+        ],
+        "mean_own_rank": 1.023,
+        "went_to": {
+         "joanna_southcott": 43,
+         "anna_trapnel": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 46,
+        "own": 46,
+        "rate": 1.0,
+        "rate_95": [
+         0.923,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 46
+        }
+       },
+       "richard_snowden": {
+        "chunks": 41,
+        "own": 23,
+        "rate": 0.561,
+        "rate_95": [
+         0.41,
+         0.701
+        ],
+        "mean_own_rank": 1.732,
+        "went_to": {
+         "joseph_smith": 12,
+         "richard_snowden": 23,
+         "joanna_southcott": 6
+        }
+       }
+      },
+      "macro": 0.699,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.029,
+       "elias_smith": 0.0,
+       "joanna_southcott": 0.053,
+       "joseph_smith": 0.125,
+       "richard_snowden": 0.009
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 21,
+        "own": 18,
+        "rate": 0.857,
+        "rate_95": [
+         0.654,
+         0.95
+        ],
+        "mean_own_rank": 1.19,
+        "went_to": {
+         "anna_trapnel": 18,
+         "joanna_southcott": 2,
+         "joseph_smith": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 94,
+        "own": 84,
+        "rate": 0.894,
+        "rate_95": [
+         0.815,
+         0.941
+        ],
+        "mean_own_rank": 1.234,
+        "went_to": {
+         "elias_smith": 84,
+         "joseph_smith": 3,
+         "richard_snowden": 3,
+         "joanna_southcott": 4
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 14,
+        "own": 11,
+        "rate": 0.786,
+        "rate_95": [
+         0.524,
+         0.924
+        ],
+        "mean_own_rank": 1.429,
+        "went_to": {
+         "joanna_southcott": 11,
+         "anna_trapnel": 1,
+         "elias_smith": 2
+        }
+       },
+       "joseph_smith": {
+        "chunks": 19,
+        "own": 18,
+        "rate": 0.947,
+        "rate_95": [
+         0.754,
+         0.991
+        ],
+        "mean_own_rank": 1.053,
+        "went_to": {
+         "elias_smith": 1,
+         "joseph_smith": 18
+        }
+       },
+       "richard_snowden": {
+        "chunks": 134,
+        "own": 22,
+        "rate": 0.164,
+        "rate_95": [
+         0.111,
+         0.236
+        ],
+        "mean_own_rank": 1.933,
+        "went_to": {
+         "elias_smith": 102,
+         "richard_snowden": 22,
+         "joanna_southcott": 7,
+         "joseph_smith": 1,
+         "anna_trapnel": 2
+        }
+       }
+      },
+      "macro": 0.73,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.011,
+       "elias_smith": 0.559,
+       "joanna_southcott": 0.049,
+       "joseph_smith": 0.019,
+       "richard_snowden": 0.02
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 22,
+       "any_other_beats_own_ordinary": 0.227,
+       "typical_other_beats_own_ordinary": 0.045
+      },
+      "elias_smith": {
+       "chunks": 5,
+       "any_other_beats_own_ordinary": 0.6,
+       "typical_other_beats_own_ordinary": 0.4
+      },
+      "joanna_southcott": {
+       "chunks": 44,
+       "any_other_beats_own_ordinary": 1.0,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joseph_smith": {
+       "chunks": 46,
+       "any_other_beats_own_ordinary": 0.217,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "richard_snowden": {
+       "chunks": 41,
+       "any_other_beats_own_ordinary": 1.0,
+       "typical_other_beats_own_ordinary": 0.146
+      }
+     },
+     "macro_any_other": 0.609,
+     "macro_typical_other": 0.118
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": true,
+      "joanna_southcott": true,
+      "joseph_smith": true,
+      "richard_snowden": true
+     },
+     "others_crossing": 4,
+     "others": 4,
+     "genre_effect": false,
+     "joseph_smith": {
+      "verdict": "cannot tell (group too small)"
+     }
+    }
+   },
+   "mean_score_by_model": {
+    "anna_trapnel|prophetic": -0.0891,
+    "anna_trapnel|ordinary": -0.1034,
+    "elias_smith|prophetic": -0.102,
+    "elias_smith|ordinary": -0.1284,
+    "joanna_southcott|prophetic": -0.073,
+    "joanna_southcott|ordinary": -0.1118,
+    "joseph_smith|prophetic": -0.1021,
+    "joseph_smith|ordinary": -0.1161,
+    "richard_snowden|prophetic": -0.1042,
+    "richard_snowden|ordinary": -0.1084
+   }
+  },
+  "masked_larger_sl67": {
+   "models": {
+    "anna_trapnel|prophetic": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 1595522123,
+     "weights_sha256": "f4d249696f4343fb4d53c1170787ae30ce02eb404ecf58364bd66aec1412b351"
+    },
+    "anna_trapnel|ordinary": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 2483689527,
+     "weights_sha256": "5401cd6c2e4e8f28cd7050208d3c035fa3968412ec2776757393baa33cf2129d"
+    },
+    "elias_smith|prophetic": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 2834655201,
+     "weights_sha256": "c98bb9d0c21bc6b274675a205d4f210e73ddd576b69d1f6f1ebc4fa4a8fb8bf9"
+    },
+    "elias_smith|ordinary": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 2513183094,
+     "weights_sha256": "40423af3e014ead00f302915e329f7ebd27e0613eb80c39f72687bab2316444f"
+    },
+    "joanna_southcott|prophetic": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 2188280034,
+     "weights_sha256": "8e55a1a3c49625ea6cf382be04e2816e44ec0a2b1ff32249fda0da37df8b1f3a"
+    },
+    "joanna_southcott|ordinary": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 1101649368,
+     "weights_sha256": "069cb6a6cb4c11d51b4f93953ee8db13ee1111c8f2c2848b9246ed954c0c3aa0"
+    },
+    "joseph_smith|prophetic": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 1334116029,
+     "weights_sha256": "5c454acfaf15a337f3a7738f7a9772dc17d2dd0f08c5f31cb4c6c7ba10f5f6cd"
+    },
+    "joseph_smith|ordinary": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 140217452,
+     "weights_sha256": "35126ca6c07892f491ddd944fb1d618a5208c65c53691de164ba7ed96c6bc9c1"
+    },
+    "richard_snowden|prophetic": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 748163540,
+     "weights_sha256": "aa6d86c69de804cb38d2985d1b2980cb32af59b4982891a2d63b9529c93f8eff"
+    },
+    "richard_snowden|ordinary": {
+     "train_tokens": 8192,
+     "sequences": 8,
+     "steps": 3,
+     "seed": 3352821174,
+     "weights_sha256": "41c677776e30da5fa36b4db6b5f3579a89576c0ed80ee03f5ff1f4e94e2ec302"
+    }
+   },
+   "raw": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 22,
+        "own": 22,
+        "rate": 1.0,
+        "rate_95": [
+         0.851,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "anna_trapnel": 22
+        }
+       },
+       "elias_smith": {
+        "chunks": 5,
+        "own": 5,
+        "rate": 1.0,
+        "rate_95": [
+         0.566,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 5
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 44,
+        "own": 44,
+        "rate": 1.0,
+        "rate_95": [
+         0.92,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 44
+        }
+       },
+       "joseph_smith": {
+        "chunks": 46,
+        "own": 46,
+        "rate": 1.0,
+        "rate_95": [
+         0.923,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 46
+        }
+       },
+       "richard_snowden": {
+        "chunks": 41,
+        "own": 41,
+        "rate": 1.0,
+        "rate_95": [
+         0.914,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "richard_snowden": 41
+        }
+       }
+      },
+      "macro": 1.0,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.0,
+       "joanna_southcott": 0.0,
+       "joseph_smith": 0.0,
+       "richard_snowden": 0.0
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 21,
+        "own": 21,
+        "rate": 1.0,
+        "rate_95": [
+         0.845,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "anna_trapnel": 21
+        }
+       },
+       "elias_smith": {
+        "chunks": 94,
+        "own": 93,
+        "rate": 0.989,
+        "rate_95": [
+         0.942,
+         0.998
+        ],
+        "mean_own_rank": 1.021,
+        "went_to": {
+         "elias_smith": 93,
+         "richard_snowden": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 14,
+        "own": 14,
+        "rate": 1.0,
+        "rate_95": [
+         0.785,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 14
+        }
+       },
+       "joseph_smith": {
+        "chunks": 19,
+        "own": 19,
+        "rate": 1.0,
+        "rate_95": [
+         0.832,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 19
+        }
+       },
+       "richard_snowden": {
+        "chunks": 134,
+        "own": 134,
+        "rate": 1.0,
+        "rate_95": [
+         0.972,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "richard_snowden": 134
+        }
+       }
+      },
+      "macro": 0.998,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.0,
+       "joanna_southcott": 0.0,
+       "joseph_smith": 0.0,
+       "richard_snowden": 0.007
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 22,
+        "own": 22,
+        "rate": 1.0,
+        "rate_95": [
+         0.851,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "anna_trapnel": 22
+        }
+       },
+       "elias_smith": {
+        "chunks": 5,
+        "own": 5,
+        "rate": 1.0,
+        "rate_95": [
+         0.566,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 5
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 44,
+        "own": 44,
+        "rate": 1.0,
+        "rate_95": [
+         0.92,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 44
+        }
+       },
+       "joseph_smith": {
+        "chunks": 46,
+        "own": 24,
+        "rate": 0.522,
+        "rate_95": [
+         0.381,
+         0.659
+        ],
+        "mean_own_rank": 1.587,
+        "went_to": {
+         "joanna_southcott": 22,
+         "joseph_smith": 24
+        }
+       },
+       "richard_snowden": {
+        "chunks": 41,
+        "own": 26,
+        "rate": 0.634,
+        "rate_95": [
+         0.481,
+         0.764
+        ],
+        "mean_own_rank": 1.561,
+        "went_to": {
+         "elias_smith": 11,
+         "richard_snowden": 26,
+         "joanna_southcott": 3,
+         "joseph_smith": 1
+        }
+       }
+      },
+      "macro": 0.831,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.072,
+       "joanna_southcott": 0.219,
+       "joseph_smith": 0.009,
+       "richard_snowden": 0.0
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 21,
+        "own": 21,
+        "rate": 1.0,
+        "rate_95": [
+         0.845,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "anna_trapnel": 21
+        }
+       },
+       "elias_smith": {
+        "chunks": 94,
+        "own": 76,
+        "rate": 0.809,
+        "rate_95": [
+         0.717,
+         0.875
+        ],
+        "mean_own_rank": 1.202,
+        "went_to": {
+         "elias_smith": 76,
+         "richard_snowden": 15,
+         "joseph_smith": 3
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 14,
+        "own": 0,
+        "rate": 0.0,
+        "rate_95": [
+         0.0,
+         0.215
+        ],
+        "mean_own_rank": 4.786,
+        "went_to": {
+         "joseph_smith": 4,
+         "anna_trapnel": 3,
+         "richard_snowden": 1,
+         "elias_smith": 6
+        }
+       },
+       "joseph_smith": {
+        "chunks": 19,
+        "own": 13,
+        "rate": 0.684,
+        "rate_95": [
+         0.46,
+         0.846
+        ],
+        "mean_own_rank": 1.526,
+        "went_to": {
+         "elias_smith": 3,
+         "joseph_smith": 13,
+         "richard_snowden": 2,
+         "anna_trapnel": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 134,
+        "own": 88,
+        "rate": 0.657,
+        "rate_95": [
+         0.573,
+         0.732
+        ],
+        "mean_own_rank": 1.425,
+        "went_to": {
+         "richard_snowden": 88,
+         "elias_smith": 46
+        }
+       }
+      },
+      "macro": 0.63,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.015,
+       "elias_smith": 0.293,
+       "joanna_southcott": 0.0,
+       "joseph_smith": 0.027,
+       "richard_snowden": 0.122
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 22,
+       "any_other_beats_own_ordinary": 0.227,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "elias_smith": {
+       "chunks": 5,
+       "any_other_beats_own_ordinary": 0.2,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joanna_southcott": {
+       "chunks": 44,
+       "any_other_beats_own_ordinary": 0.045,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joseph_smith": {
+       "chunks": 46,
+       "any_other_beats_own_ordinary": 0.5,
+       "typical_other_beats_own_ordinary": 0.043
+      },
+      "richard_snowden": {
+       "chunks": 41,
+       "any_other_beats_own_ordinary": 0.683,
+       "typical_other_beats_own_ordinary": 0.0
+      }
+     },
+     "macro_any_other": 0.331,
+     "macro_typical_other": 0.009
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": true,
+      "joanna_southcott": true,
+      "joseph_smith": true,
+      "richard_snowden": true
+     },
+     "others_crossing": 4,
+     "others": 4,
+     "genre_effect": false,
+     "joseph_smith": {
+      "verdict": "cannot tell (group too small)"
+     }
+    }
+   },
+   "scaled": {
+    "known_answer": {
+     "prophetic": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 22,
+        "own": 22,
+        "rate": 1.0,
+        "rate_95": [
+         0.851,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "anna_trapnel": 22
+        }
+       },
+       "elias_smith": {
+        "chunks": 5,
+        "own": 5,
+        "rate": 1.0,
+        "rate_95": [
+         0.566,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 5
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 44,
+        "own": 44,
+        "rate": 1.0,
+        "rate_95": [
+         0.92,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 44
+        }
+       },
+       "joseph_smith": {
+        "chunks": 46,
+        "own": 46,
+        "rate": 1.0,
+        "rate_95": [
+         0.923,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 46
+        }
+       },
+       "richard_snowden": {
+        "chunks": 41,
+        "own": 41,
+        "rate": 1.0,
+        "rate_95": [
+         0.914,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "richard_snowden": 41
+        }
+       }
+      },
+      "macro": 1.0,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.0,
+       "elias_smith": 0.0,
+       "joanna_southcott": 0.0,
+       "joseph_smith": 0.0,
+       "richard_snowden": 0.0
+      }
+     },
+     "ordinary": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 21,
+        "own": 21,
+        "rate": 1.0,
+        "rate_95": [
+         0.845,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "anna_trapnel": 21
+        }
+       },
+       "elias_smith": {
+        "chunks": 94,
+        "own": 88,
+        "rate": 0.936,
+        "rate_95": [
+         0.868,
+         0.97
+        ],
+        "mean_own_rank": 1.074,
+        "went_to": {
+         "elias_smith": 88,
+         "joseph_smith": 3,
+         "anna_trapnel": 3
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 14,
+        "own": 13,
+        "rate": 0.929,
+        "rate_95": [
+         0.685,
+         0.987
+        ],
+        "mean_own_rank": 1.214,
+        "went_to": {
+         "joanna_southcott": 13,
+         "anna_trapnel": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 19,
+        "own": 19,
+        "rate": 1.0,
+        "rate_95": [
+         0.832,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joseph_smith": 19
+        }
+       },
+       "richard_snowden": {
+        "chunks": 134,
+        "own": 133,
+        "rate": 0.993,
+        "rate_95": [
+         0.959,
+         0.999
+        ],
+        "mean_own_rank": 1.007,
+        "went_to": {
+         "richard_snowden": 133,
+         "joanna_southcott": 1
+        }
+       }
+      },
+      "macro": 0.972,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.015,
+       "elias_smith": 0.0,
+       "joanna_southcott": 0.004,
+       "joseph_smith": 0.011,
+       "richard_snowden": 0.0
+      }
+     },
+     "bar": 0.8,
+     "passed": true
+    },
+    "cross_voice": {
+     "ordinary_models_on_scripture_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 22,
+        "own": 22,
+        "rate": 1.0,
+        "rate_95": [
+         0.851,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "anna_trapnel": 22
+        }
+       },
+       "elias_smith": {
+        "chunks": 5,
+        "own": 5,
+        "rate": 1.0,
+        "rate_95": [
+         0.566,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "elias_smith": 5
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 44,
+        "own": 44,
+        "rate": 1.0,
+        "rate_95": [
+         0.92,
+         1.0
+        ],
+        "mean_own_rank": 1.0,
+        "went_to": {
+         "joanna_southcott": 44
+        }
+       },
+       "joseph_smith": {
+        "chunks": 46,
+        "own": 28,
+        "rate": 0.609,
+        "rate_95": [
+         0.465,
+         0.736
+        ],
+        "mean_own_rank": 1.478,
+        "went_to": {
+         "joseph_smith": 28,
+         "joanna_southcott": 18
+        }
+       },
+       "richard_snowden": {
+        "chunks": 41,
+        "own": 24,
+        "rate": 0.585,
+        "rate_95": [
+         0.434,
+         0.722
+        ],
+        "mean_own_rank": 1.927,
+        "went_to": {
+         "elias_smith": 4,
+         "richard_snowden": 24,
+         "joseph_smith": 9,
+         "anna_trapnel": 2,
+         "joanna_southcott": 2
+        }
+       }
+      },
+      "macro": 0.839,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.015,
+       "elias_smith": 0.026,
+       "joanna_southcott": 0.175,
+       "joseph_smith": 0.08,
+       "richard_snowden": 0.0
+      }
+     },
+     "scripture_models_on_ordinary_chunks": {
+      "per_writer": {
+       "anna_trapnel": {
+        "chunks": 21,
+        "own": 20,
+        "rate": 0.952,
+        "rate_95": [
+         0.773,
+         0.992
+        ],
+        "mean_own_rank": 1.048,
+        "went_to": {
+         "anna_trapnel": 20,
+         "joanna_southcott": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 94,
+        "own": 82,
+        "rate": 0.872,
+        "rate_95": [
+         0.79,
+         0.925
+        ],
+        "mean_own_rank": 1.223,
+        "went_to": {
+         "elias_smith": 82,
+         "richard_snowden": 5,
+         "joanna_southcott": 6,
+         "joseph_smith": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 14,
+        "own": 10,
+        "rate": 0.714,
+        "rate_95": [
+         0.454,
+         0.883
+        ],
+        "mean_own_rank": 1.429,
+        "went_to": {
+         "joanna_southcott": 10,
+         "joseph_smith": 1,
+         "elias_smith": 2,
+         "anna_trapnel": 1
+        }
+       },
+       "joseph_smith": {
+        "chunks": 19,
+        "own": 12,
+        "rate": 0.632,
+        "rate_95": [
+         0.41,
+         0.809
+        ],
+        "mean_own_rank": 1.737,
+        "went_to": {
+         "elias_smith": 4,
+         "joseph_smith": 12,
+         "richard_snowden": 2,
+         "anna_trapnel": 1
+        }
+       },
+       "richard_snowden": {
+        "chunks": 134,
+        "own": 36,
+        "rate": 0.269,
+        "rate_95": [
+         0.201,
+         0.349
+        ],
+        "mean_own_rank": 1.828,
+        "went_to": {
+         "richard_snowden": 36,
+         "elias_smith": 96,
+         "joanna_southcott": 2
+        }
+       }
+      },
+      "macro": 0.688,
+      "chance": 0.2,
+      "pull": {
+       "anna_trapnel": 0.008,
+       "elias_smith": 0.543,
+       "joanna_southcott": 0.034,
+       "joseph_smith": 0.008,
+       "richard_snowden": 0.047
+      }
+     }
+    },
+    "voice_or_person": {
+     "per_writer": {
+      "anna_trapnel": {
+       "chunks": 22,
+       "any_other_beats_own_ordinary": 0.182,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "elias_smith": {
+       "chunks": 5,
+       "any_other_beats_own_ordinary": 0.6,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joanna_southcott": {
+       "chunks": 44,
+       "any_other_beats_own_ordinary": 0.182,
+       "typical_other_beats_own_ordinary": 0.0
+      },
+      "joseph_smith": {
+       "chunks": 46,
+       "any_other_beats_own_ordinary": 0.609,
+       "typical_other_beats_own_ordinary": 0.152
+      },
+      "richard_snowden": {
+       "chunks": 41,
+       "any_other_beats_own_ordinary": 0.878,
+       "typical_other_beats_own_ordinary": 0.073
+      }
+     },
+     "macro_any_other": 0.49,
+     "macro_typical_other": 0.045
+    },
+    "verdicts": {
+     "crosses": {
+      "anna_trapnel": true,
+      "elias_smith": true,
+      "joanna_southcott": true,
+      "joseph_smith": true,
+      "richard_snowden": true
+     },
+     "others_crossing": 4,
+     "others": 4,
+     "genre_effect": false,
+     "joseph_smith": {
+      "verdict": "cannot tell (group too small)"
+     }
+    }
+   },
+   "mean_score_by_model": {
+    "anna_trapnel|prophetic": -0.0989,
+    "anna_trapnel|ordinary": -0.102,
+    "elias_smith|prophetic": -0.0968,
+    "elias_smith|ordinary": -0.1161,
+    "joanna_southcott|prophetic": -0.0726,
+    "joanna_southcott|ordinary": -0.1169,
+    "joseph_smith|prophetic": -0.0989,
+    "joseph_smith|ordinary": -0.1058,
+    "richard_snowden|prophetic": -0.1055,
+    "richard_snowden|ordinary": -0.1157
+   }
   }
  },
  "not_attempted": {},
@@ -7524,8 +14076,140 @@
    "js": {
     "verdict": "cannot tell (group too small)"
    }
+  },
+  "author_models_masked_small_sl33": {
+   "known_answer": {
+    "prophetic": 0.893,
+    "ordinary": 0.93
+   },
+   "js_ordinary_to_scripture": 1.0,
+   "js_scripture_to_ordinary": 0.8,
+   "others_crossing": 4,
+   "js": {
+    "ordinary_models_on_scripture_chunks": {
+     "rate": "above every other writer",
+     "mean_own_rank": "better than every other writer",
+     "others_rate_range": [
+      0.009,
+      0.727
+     ]
+    },
+    "scripture_models_on_ordinary_chunks": {
+     "rate": "typical",
+     "mean_own_rank": "typical",
+     "others_rate_range": [
+      0.05,
+      1.0
+     ]
+    }
+   }
+  },
+  "author_models_masked_small_sl67": {
+   "known_answer": {
+    "prophetic": 0.935,
+    "ordinary": 0.924
+   },
+   "js_ordinary_to_scripture": 0.255,
+   "js_scripture_to_ordinary": 0.28,
+   "others_crossing": 4,
+   "js": {
+    "ordinary_models_on_scripture_chunks": {
+     "rate": "typical",
+     "mean_own_rank": "typical",
+     "others_rate_range": [
+      0.107,
+      1.0
+     ]
+    },
+    "scripture_models_on_ordinary_chunks": {
+     "rate": "typical",
+     "mean_own_rank": "typical",
+     "others_rate_range": [
+      0.05,
+      1.0
+     ]
+    }
+   }
+  },
+  "author_models_masked_mid_sl33": {
+   "known_answer": {
+    "prophetic": 0.938,
+    "ordinary": 0.984
+   },
+   "js_ordinary_to_scripture": 1.0,
+   "js_scripture_to_ordinary": 0.826,
+   "others_crossing": 4,
+   "js": {
+    "ordinary_models_on_scripture_chunks": {
+     "rate": "above every other writer",
+     "mean_own_rank": "better than every other writer",
+     "others_rate_range": [
+      0.018,
+      0.808
+     ]
+    },
+    "scripture_models_on_ordinary_chunks": {
+     "rate": "typical",
+     "mean_own_rank": "typical",
+     "others_rate_range": [
+      0.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "author_models_masked_mid_sl67": {
+   "known_answer": {
+    "prophetic": 0.955,
+    "ordinary": 0.973
+   },
+   "js_ordinary_to_scripture": 0.286,
+   "js_scripture_to_ordinary": 0.261,
+   "others_crossing": 5,
+   "js": {
+    "ordinary_models_on_scripture_chunks": {
+     "rate": "typical",
+     "mean_own_rank": "typical",
+     "others_rate_range": [
+      0.046,
+      1.0
+     ]
+    },
+    "scripture_models_on_ordinary_chunks": {
+     "rate": "typical",
+     "mean_own_rank": "typical",
+     "others_rate_range": [
+      0.056,
+      1.0
+     ]
+    }
+   }
+  },
+  "author_models_masked_larger_sl33": {
+   "known_answer": {
+    "prophetic": 0.968,
+    "ordinary": 0.983
+   },
+   "js_ordinary_to_scripture": 1.0,
+   "js_scripture_to_ordinary": 1.0,
+   "others_crossing": 3,
+   "js": {
+    "verdict": "cannot tell (group too small)"
+   }
+  },
+  "author_models_masked_larger_sl67": {
+   "known_answer": {
+    "prophetic": 1.0,
+    "ordinary": 0.998
+   },
+   "js_ordinary_to_scripture": 0.522,
+   "js_scripture_to_ordinary": 0.684,
+   "others_crossing": 4,
+   "js": {
+    "verdict": "cannot tell (group too small)"
+   }
   }
  },
- "config_sha256": "84bfcae17e1c54a1abe007274f3d77237d57c40839d79e765754ec2193349ac0",
- "commit": "27721c94508766ecba9e1d3f6c17557e5585d081"
+ "config_sha256": "e21370c99b626c8790e7ec053e5bbb397d1b359789be9f9a7b533f6631648e9d",
+ "commit": "403a95ee58832b02d84f391ce26be6a73c30990c"
 }
