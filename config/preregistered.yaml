@@ -1351,6 +1351,11 @@ lab:                              # the research lab (exploratory tooling; reads
       masked_small: {kjv_dropped: true, dose: small, drop: []}
       full_small: {kjv_dropped: false, dose: small, drop: []}
       masked_larger: {kjv_dropped: true, dose: larger, drop: [john_wroe]}
+      masked_mid: {kjv_dropped: true, dose: 4, drop: []}        # 2026-12-01 (BOM-105 seeds and dose): a dose in between, in sequences (4,096 tokens)
+      masked_small_s2: {kjv_dropped: true, dose: small, drop: []}   # 2026-12-01: the same runs again; the run name sets the seed
+      masked_small_s3: {kjv_dropped: true, dose: small, drop: []}
+      masked_larger_s2: {kjv_dropped: true, dose: larger, drop: [john_wroe]}
+      masked_larger_s3: {kjv_dropped: true, dose: larger, drop: [john_wroe]}
     larger_min_heldout_chunks: 5   # the larger dose: most sequences (<= library_pool.large_sequences) leaving this many held-out chunks everywhere
     min_heldout_chunks: 1          # a writer-voice with fewer held-out chunks than this is "not attempted"
   inventory:                       # BOM-111 (lab; exploratory): the inventory of things (animals, plants, metals, tools, buildings, clothing)

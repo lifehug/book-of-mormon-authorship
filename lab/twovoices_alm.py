@@ -136,6 +136,8 @@ def plan(cfg: dict) -> dict:
                 enc[f"{w}|{v}"] = tok.encode(" ".join(ws))
         if spec["dose"] == "small":
             s = small
+        elif isinstance(spec["dose"], int):  # a dose given in sequences (BOM-105 seeds and dose)
+            s = spec["dose"]
         else:
             s = larger_sequences(
                 {k: len(x) for k, x in words.items()}, seq,
