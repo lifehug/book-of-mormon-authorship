@@ -93,3 +93,25 @@ def test_blocks_and_parsers():
     assert parse_yes_no(" Yes.") == "YES" and parse_yes_no("maybe") is None
     assert part_b_parse("AGAINST, because", "infant_baptism") == "AGAINST"
     assert part_b_parse("KINGS", "infant_baptism") is None
+
+
+def test_precision_report_never_counts_unreadable_replies():
+    from lab.debates3 import precision_report
+
+    jobs = [{"id": f"trinity|E{e}|w|{i}"} for e in (1, 2) for i in range(5)]
+    jobs += [{"id": "fasting|E1|w|0"}]
+    answers = [{"id": f"trinity|E1|w|{i}", "reply": "YES", "model": "sonnet"} for i in range(5)]
+    answers += [{"id": "trinity|E2|w|0", "reply": "No."},
+                {"id": "trinity|E2|w|1", "reply": "I cannot tell from this passage."},
+                {"id": "fasting|E1|w|0", "reply": "**YES**"},
+                {"id": "other|E1|w|0", "reply": "NO"}]  # fmt: skip
+    res, bad = precision_report(jobs, answers, {"precision_min": 0.8})
+    assert [b["id"] for b in bad] == ["trinity|E2|w|1"]
+    assert res["counts"] == {"questions": 11, "answered": 7, "unreadable": 1, "unanswered": 3}
+    assert not res["complete"]
+    t = res["topics"]["trinity"]
+    assert (t["yes"], t["n"], t["precision"]) == (5, 6, 0.833)
+    assert t["by_era"] == {"E1": [5, 5], "E2": [0, 1]}
+    assert res["topics"]["fasting"]["precision"] == 1.0
+    assert res["below_bar"] == []
+    assert "simulated" in res["judging"]

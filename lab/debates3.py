@@ -23,6 +23,7 @@ Usage::
     python -m lab.debates3 check        # Part A known-answer check -> data/lab/debates/check_v3.json
     python -m lab.debates3 run          # check, then (if passed) the book and controls -> data/lab/debates/result_v3.json
     python -m lab.debates3 precision    # rule-precision samples and judge jobs (not run) -> private folder
+    python -m lab.debates3 precision-score  # read the judged precision answers -> data/lab/debates/precision_v3.json
     python -m lab.debates3 partb        # Part B judge jobs (only after the check passed; not run) -> private folder
     python -m lab.debates3 partb-score  # read Part B answers, if any -> data/lab/debates/partb_v3.json
 """  # noqa: E501
@@ -44,7 +45,7 @@ import numpy as np
 
 from lab import door, registry
 from lab.debates import death_year
-from lab.paths import FAST, NOTES, REGISTRY, out
+from lab.paths import FAST, LOGS, NOTES, REGISTRY, out
 from metadata import config
 
 OUT = REGISTRY / "debates"
@@ -54,6 +55,10 @@ DELUSIONS = Path("data/corpus/lab/sources/debates/delusionsanalysi00camp/text.tx
 DELUSIONS_URL = "https://archive.org/details/delusionsanalysi00camp"
 REVELATION_BOOK_1 = Path("data/private/candidates/js-1828-1829-revelations.jsonl")
 TCP = Path("data/catalog/tcp.jsonl")
+PRECISION_JOBS = CARD / "precision_jobs_v3.jsonl"
+PRECISION_ANSWERS = CARD / "precision_answers_v3.jsonl"
+PRECISION_UNPARSED = LOGS / "debates3_precision_unparsed.jsonl"  # local, untracked: raw replies
+JUDGING = "simulated judging by an AI model (lab.judge; one judge, no human reading)"
 VOGEL = "not replicated until the source is bought (Metcalfe, ed., New Approaches, 1993)"
 
 
@@ -896,6 +901,48 @@ def precision_from_answers(jobs: list[dict], answers: list[dict], d: dict) -> di
     return per
 
 
+def read_jsonl(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    return [json.loads(x) for x in path.read_text().splitlines() if x.strip()]
+
+
+def precision_report(jobs: list[dict], answers: list[dict], d: dict) -> tuple[dict, list[dict]]:
+    """The precision table (no text) and the unreadable replies (raw, for the local log).
+
+    An unreadable reply is never counted: it is left out of every precision and returned so the
+    driver can set it aside and ask again (simulated judging)."""
+    ids = {j["id"] for j in jobs}
+    last = {a["id"]: a for a in answers if a["id"] in ids}
+    bad = [a for a in last.values() if parse_yes_no(a["reply"]) is None]
+    good = [a for a in last.values() if parse_yes_no(a["reply"]) is not None]
+    per = precision_from_answers(jobs, good, d)
+    below = sorted(t for t, p in per.items() if p["below_bar"])
+    counts = {"questions": len(ids), "answered": len(good), "unreadable": len(bad),
+              "unanswered": len(ids) - len(last)}  # fmt: skip
+    res = {"judging": JUDGING, "models": dict(Counter(a.get("model") for a in good)),
+           "counts": counts, "complete": counts["answered"] == counts["questions"],
+           "precision_min": d["precision_min"], "below_bar": below,
+           "topics": dict(sorted(per.items()))}  # fmt: skip
+    return res, bad
+
+
+def precision_score(cfg: dict) -> int:
+    d = settings(cfg)
+    jobs = read_jsonl(PRECISION_JOBS)
+    res, bad = precision_report(jobs, read_jsonl(PRECISION_ANSWERS), d)
+    out(PRECISION_UNPARSED).write_text(
+        "".join(json.dumps({"id": a["id"], "reply": a["reply"]}) + "\n" for a in bad))  # fmt: skip
+    path = OUT / "precision_v3.json"
+    old = json.loads(path.read_text()) if path.exists() else {}
+    keep = {k: old[k] for k in ("samples", "hits_by_topic_era") if k in old}
+    write(path, stamp({**keep, **res}, cfg))
+    print(json.dumps({"counts": res["counts"], "below_bar": res["below_bar"],
+                      "precision": {t: p["precision"] for t, p in res["topics"].items()}},
+                     indent=1))  # fmt: skip
+    return 0 if res["complete"] else 1
+
+
 # ------------------------------------------------------------------------------------ part B
 PART_B_QUESTIONS = {
     "infant_baptism": ("Which side does this passage take on baptizing infants?",
@@ -954,10 +1001,12 @@ def scan_state(rows: list[dict], scan: dict) -> dict:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument("cmd", choices=["topics", "scan", "replicate", "check", "run", "precision",
-                                    "partb", "partb-score"])  # fmt: skip
+                                    "precision-score", "partb", "partb-score"])  # fmt: skip
     a = ap.parse_args(argv)
     cfg = config.load()
     d = settings(cfg)
+    if a.cmd == "precision-score":
+        return precision_score(cfg)
     if a.cmd == "topics":
         allt, camp = topics_file(cfg)
         write(OUT / "topics_v3.json", stamp(allt, cfg))
