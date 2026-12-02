@@ -80,6 +80,17 @@ _IA = {
             "lettersofwilliam00blak",
             "codeofhandsomela01hand",
         ],
+        # BOM-101 more writers (2026-12-02): Ellen G. White's visions (1851, 1854, 1858) and
+        # autobiography (1860); A. J. Davis's autobiography (1857; his trance book is held under
+        # "received"); Blake's Jerusalem (1904 edition; his letters are held above).
+        "BOM-101": [
+            "WhiteE.ASketchOfTheChristianExperienceAndViewsOfEllenG.White1851",
+            "WhiteEllen.SupplementToTheChristianExperienceAndViewsOfEllenG",
+            "B-001-001-873",
+            "WhiteEllen.MyChristianExperienceViewsAndLabors.SpiritualGiftsVol2",
+            "magicstaffanaut01davigoog",
+            "jerusalemeditedb00blakuoft",
+        ],
     },
     "bible_style": {
         "BOM-102 BOM-106 BOM-107": [

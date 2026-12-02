@@ -2630,6 +2630,14 @@ lab:                              # the research lab (exploratory tooling; reads
     resamples: 1000
     within_voice_tolerance: 0.03
     seed: bom101
+  voice_encoder_more:              # BOM-101 more writers (lab; exploratory, 2026-12-02): BOM-99's six plus writers never seen in training, by BOM-99's rules (lab.two_voices); the kept snapshots and both study encoders, nothing trained; card data/private/lab/owner/2026-12-02-voice-encoder-more-writers/card.md
+    footnote_min_chars: 56        # filter "narrow": an OCR line this long (spaces collapsed) is a footnote in smaller type (Blake's letters, 1906 edition); text lines run 40-54
+    snapshots: [step_00250, step_00500, step_00750, step_01000, step_01250, step_01500, step_01600]   # data/corpus/lab/voice_encoder/run/<name>.pt; style.pt is step_00250 (best by validation)
+    voice: step_00250             # the snapshot BOM-101's rule called "the new encoder"
+    never_seen: [joseph_smith, john_wroe, anna_trapnel, richard_snowden, ellen_white, andrew_jackson_davis, william_blake]   # in no encoder's training (Southcott and Elias Smith trained the second encoder)
+    resamples: 1000               # paired draws of chunks within writer and voice, the same for every encoder
+    reproduction_max_diff: 0.001  # known answer: the six writers' vectors here against the earlier runs' (largest absolute difference per encoder)
+    seed: bom101_more
   translation2:                    # BOM-102 second design (lab; exploratory): Hebrew constructions the King James Bible removed; card 2026-11-22-translation-redesign
     seed: 20261122
     verse_ngram: 4                 # step 1: a cited verse is found in the 1830 text by shared word 4-grams

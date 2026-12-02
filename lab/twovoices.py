@@ -291,6 +291,28 @@ def verse_mask(lines: list[str], cfg: dict) -> list[bool]:
     return flags
 
 
+REF_START = re.compile(r"\s*(See |For further study)")
+
+
+def drop_refs(lines: list[str]) -> list[str]:
+    """Filter "refs" (BOM-101 more writers): blank a modern editor's Bible-reference note (a line
+    starting "See " or "For further study") and the non-empty lines straight after it."""
+    res, inside = [], False
+    for x in lines:
+        if REF_START.match(x):
+            inside = True
+        elif not x.strip():
+            inside = False
+        res.append("" if inside else x)
+    return res
+
+
+def drop_wide(lines: list[str], width: int) -> list[str]:
+    """Filter "narrow" (BOM-101 more writers): blank lines at least ``width`` characters long
+    with spaces collapsed. Footnotes set in smaller type run longer per OCR line than the text."""
+    return ["" if len(" ".join(x.split())) >= width else x for x in lines]
+
+
 def read_source(src: tuple, cfg: dict) -> tuple[str, dict]:
     """(text, record) for one source; raises OSError when it cannot be read."""
     kind, where = src[0], src[1]
@@ -319,10 +341,15 @@ def read_source(src: tuple, cfg: dict) -> tuple[str, dict]:
             for i in range(a, min(b, len(lines))):
                 keep[i] = True
         lines = [x if k else "" for x, k in zip(lines, keep, strict=True)]
-    if filt:
+    parts = set(filt.split("+")) if filt else set()
+    if parts & {"verse", "prose"}:
         vm = verse_mask(lines, cfg)
-        want = filt == "verse"
+        want = "verse" in parts
         lines = [x if v == want else "" for x, v in zip(lines, vm, strict=True)]
+    if "refs" in parts:
+        lines = drop_refs(lines)
+    if "narrow" in parts:
+        lines = drop_wide(lines, cfg["lab"]["voice_encoder_more"]["footnote_min_chars"])
     text = "\n".join(lines)
     text = re.sub(r"-\s*\n\s*", "", text)  # words broken across lines
     rec = {"kind": kind, "source": where, "lines": ranges, "filter": filt}
@@ -379,14 +406,24 @@ def chunks(toks: list[str], size: int) -> list[list[str]]:
 # ------------------------------------------------------------------------------ the set
 
 
-def build_set(cfg: dict, vocab: set[str]) -> tuple[dict, dict]:
+def build_set(
+    cfg: dict,
+    vocab: set[str],
+    writers: dict | None = None,
+    hand: dict | None = None,
+    left_out: dict | None = None,
+) -> tuple[dict, dict]:
     """(set record, {writer: {voice: tokens}}); writers under ``min_words`` in a voice are moved
-    to ``too_little_text``; an unreadable source is "not attempted"."""
+    to ``too_little_text``; an unreadable source is "not attempted". ``writers``, ``hand`` and
+    ``left_out`` default to this module's ``SPEC``, ``HAND_CHECKED`` and ``LEFT_OUT`` (BOM-101's
+    extended set passes its own)."""
     t = cfg["lab"]["two_voices"]
+    writers = SPEC if writers is None else writers
+    hand = HAND_CHECKED if hand is None else hand
     record: dict = {"writers": {}, "too_little_text": {}, "not_attempted": {}}
     texts: dict[str, dict] = {}
     record["left_out_after_check"] = EXCLUDED_AFTER_CHECK
-    for name, spec in SPEC.items():
+    for name, spec in writers.items():
         if name in EXCLUDED_AFTER_CHECK:
             continue
         row = {"group": spec["group"], "scribes": spec["scribes"]}
@@ -421,11 +458,11 @@ def build_set(cfg: dict, vocab: set[str]) -> tuple[dict, dict]:
         if short:
             record["too_little_text"][name] = {v: len(toks[v]) for v in VOICES}
             continue
-        if name in HAND_CHECKED:
-            row["hand_checked"] = HAND_CHECKED[name]
+        if name in hand:
+            row["hand_checked"] = hand[name]
         record["writers"][name] = row
         texts[name] = toks
-    record["left_out"] = LEFT_OUT
+    record["left_out"] = LEFT_OUT if left_out is None else left_out
     record["with_both_voices"] = len(record["writers"])
     return record, texts
 
