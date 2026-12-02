@@ -132,6 +132,9 @@ def plan(cfg: dict) -> dict:
                 ws = texts[w][v]
                 if spec["kjv_dropped"]:
                     ws = tv.drop_kjv(ws, grams, t["kjv_ngram"])
+                if spec.get("slice"):  # train from another part of the voice: rotate the words
+                    cut = int(len(ws) * spec["slice"])
+                    ws = ws[cut:] + ws[:cut]
                 words[f"{w}|{v}"] = ws
                 enc[f"{w}|{v}"] = tok.encode(" ".join(ws))
         if spec["dose"] == "small":
