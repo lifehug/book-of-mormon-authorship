@@ -261,3 +261,35 @@ def test_sea_graded_by_water_that_way(cfg):
         g.grade_feature(f | {"dir": "E"}, pos, {}, 0, earth, s, s["their_way"], {"west sea"})
         == "fail"
     )
+
+
+# ------------------------------------------------------------------ added invented panel
+
+
+def test_gutenberg_body_and_files_source(tmp_path):
+    head = "Title: X\n\n*** START OF THE PROJECT GUTENBERG EBOOK X ***\n"
+    tail = "\n*** END OF THE PROJECT GUTENBERG EBOOK X ***\nLicence text here."
+    a, b = tmp_path / "a.txt", tmp_path / "b.txt"
+    a.write_text(head + "They went north of Zor.\n\nThen home." + tail)
+    b.write_text("no markers at all")
+    assert g.gutenberg_body(a.read_text()).strip() == "They went north of Zor.\n\nThen home."
+    assert g.gutenberg_body("plain") == "plain"
+    units = g.text_units({"source": "files", "paths": [str(a), str(b)]})
+    assert [u[0] for u in units] == ["vol 1 para 1", "vol 1 para 2", "vol 2 para 1"]
+    assert not any("Licence" in u[1] for u in units)
+    assert g.text_units({"source": "files", "paths": [str(tmp_path / "missing.txt")]}) is None
+
+
+def test_screen_rate_and_added_config(cfg):
+    ia = s_of(cfg)["invented_added"]
+    r = g.screen_rate(
+        "Zor lies north of Kel, two days' journey; the sea is to the west. " * 10,
+        ia["screen_pattern"],
+    )
+    assert r["hits"] == 30 and r["words"] == 140
+    assert g.screen_rate("", ia["screen_pattern"])["per_10k"] == 0
+    assert all(v["groups"] == ["invented"] for v in ia["texts"].values())
+    assert not set(ia["texts"]) & set(s_of(cfg)["texts"])
+    c = g.with_added(cfg)
+    assert set(g.settings(c)["texts"]) == set(s_of(cfg)["texts"]) | set(ia["texts"])
+    assert set(s_of(cfg)["texts"]).isdisjoint(ia["texts"])  # the original is not changed

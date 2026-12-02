@@ -34,11 +34,21 @@ Usage::
     python -m lab.geography2 grade        # step 2(b): each setting graded on Clark's points (seconds)
     python -m lab.geography2 check        # coded check texts: extractor, kappa, Part A, step-2 check (hours)
     python -m lab.geography2 run          # check, then (if passed) the book and Part B (hours)
+    python -m lab.geography2 windows-added  # the added invented panel: windows, screen rates (1 min)
+    python -m lab.geography2 jobs-added     # its judge jobs (private folder) (seconds)
+    python -m lab.geography2 run-added      # Part B with the added invented panel (minutes)
+
+The added invented panel (``lab.geography2.invented_added``; card
+``data/private/lab/owner/2026-12-02-geography-invented-panel/card.md``) is worlds described in
+detail by their authors, chosen by a direction-phrase screen before any reading. It is scored
+only by ``run-added``, into ``result_invented_added.json`` beside ``result.json``, never
+replacing it.
 """  # noqa: E501
 
 from __future__ import annotations
 
 import argparse
+import copy
 import csv
 import gzip
 import hashlib
@@ -74,6 +84,10 @@ TRAVELLERS = ("walker", "group_with_flocks", "army", "messenger", "unknown")
 ROLES = ("source", "bank", "mouth")
 AXES = ("N-S", "NE-SW", "E-W", "SE-NW")
 JOB_FILES = {"check": "jobs_check.jsonl", "panel": "jobs_panel.jsonl", "book": "jobs_book.jsonl"}
+CARD_ADDED = NOTES / "owner" / "2026-12-02-geography-invented-panel"
+PARSE_LOG_ADDED = LOGS / "geography2_invented_parse_failures.jsonl"
+PG_START = re.compile(r"\*\*\*\s*START OF (THE|THIS) PROJECT GUTENBERG[^\n]*\n", re.I)
+PG_END = re.compile(r"\*\*\*\s*END OF (THE|THIS) PROJECT GUTENBERG", re.I)
 
 
 def settings(cfg: dict) -> dict:
@@ -118,11 +132,25 @@ def bom_units() -> list[tuple[str, str, bool]]:
     return got
 
 
+def gutenberg_body(text: str) -> str:
+    """The text between Project Gutenberg's START and END lines (all of it if they are absent)."""
+    a, b = PG_START.search(text), PG_END.search(text)
+    return text[a.end() if a else 0 : b.start() if b and (not a or b.start() > a.end()) else None]
+
+
 def text_units(spec: dict) -> list[tuple[str, str, bool]] | None:
     """(reference, text, quoted flag) units of one text; None when it cannot be read."""
     src = spec["source"]
     if src == "bom":
         return bom_units()
+    if src == "files":  # several books of one world, each a Project Gutenberg file
+        units = []
+        for k, f in enumerate(map(Path, spec["paths"])):
+            if not f.exists():
+                return None
+            body = gutenberg_body(f.read_text(errors="replace"))
+            units += [(f"vol {k + 1} {r}", t, False) for r, t in g1.paragraph_units(body)]
+        return units
     if src == "library":
         ids = spec.get("work_ids") or [spec["work_id"]]
         units = []
@@ -188,12 +216,14 @@ def place_list(units: list[tuple[str, str, bool]], cfg: dict) -> list[str]:
     return sorted({rename.get(n, n) for n in names})
 
 
-def all_windows(cfg: dict, names: list[str] | None = None) -> tuple[dict, dict]:
+def all_windows(
+    cfg: dict, names: list[str] | None = None, texts: dict | None = None
+) -> tuple[dict, dict]:
     """({text: {"windows": [...], "places": [...]}}, {text: reason not attempted})."""
     s = settings(cfg)
     cues = [re.compile(c, re.I) for c in s["cues"]]
     got, missing = {}, {}
-    for name, spec in s["texts"].items():
+    for name, spec in (texts if texts is not None else s["texts"]).items():
         if names and name not in names:
             continue
         units = text_units(spec)
@@ -528,7 +558,9 @@ def load_answers(path: Path) -> dict[str, str]:
     return got
 
 
-def coded_tables(wins: dict, answers: dict[str, str], cfg: dict, second: bool = False) -> dict:
+def coded_tables(
+    wins: dict, answers: dict[str, str], cfg: dict, second: bool = False, log: Path = PARSE_LOG
+) -> dict:
     """Per text: the table, counts of windows answered / unparseable / open, drops. Unparseable
     replies are logged raw and their windows stay open (never counted as "no relations")."""
     generic = set(settings(cfg)["generic_places"])
@@ -544,7 +576,7 @@ def coded_tables(wins: dict, answers: dict[str, str], cfg: dict, second: bool = 
             items = (parse_reply_second if second else parse_reply)(answers[jid])
             if items is None:
                 n_bad += 1
-                with out(PARSE_LOG).open("a") as fh:
+                with out(log).open("a") as fh:
                     fh.write(json.dumps({"id": jid, "reply": answers[jid]}) + "\n")
                 continue
             n_ok += 1
@@ -1902,10 +1934,144 @@ def part_b(cfg: dict, panel: dict[str, list[dict]], book: dict[str, list[dict]])
     return res
 
 
+# --------------------------------------------------------------------------- added invented panel
+
+
+def screen_rate(text: str, pattern: str) -> dict:
+    """The selection screen: direction phrases per 10,000 words (no model, no reading)."""
+    words = len(text.split())
+    hits = len(re.findall(pattern, text, re.I))
+    return {"words": words, "hits": hits, "per_10k": round(1e4 * hits / words, 1) if words else 0}
+
+
+def added_texts(cfg: dict) -> dict:
+    return settings(cfg)["invented_added"]["texts"]
+
+
+def with_added(cfg: dict) -> dict:
+    """A copy of the config whose ``geography2.texts`` also holds the added invented panel."""
+    c = copy.deepcopy(cfg)
+    settings(c)["texts"] = settings(cfg)["texts"] | added_texts(cfg)
+    return c
+
+
+def cmd_windows_added(cfg: dict) -> dict:
+    s = settings(cfg)
+    wins, missing = all_windows(cfg, texts=added_texts(cfg))
+    res = {"texts": {}, "not_attempted": missing, "screen_bar": s["invented_added"]["screen_bar"]}
+    for name, rec in wins.items():
+        body = "\n".join(t for _r, t, _q in text_units(added_texts(cfg)[name]) or [])
+        res["texts"][name] = {
+            "groups": added_texts(cfg)[name]["groups"],
+            "words": rec["words"],
+            "windows": rec["all_windows"],
+            "coded_windows": len(rec["windows"]),
+            "fixed_place_list": len(rec["places"]),
+            "screen": screen_rate(body, s["invented_added"]["screen_pattern"]),
+        }
+    out(CACHE / "windows_added.json").write_text(json.dumps(wins))
+    return res
+
+
+def cmd_jobs_added(cfg: dict) -> dict:
+    """Judge jobs for the added panel (first reading of every coded window, blind second
+    reading of the same seeded fifth), private: they quote the passages."""
+    s = settings(cfg)
+    wins = json.loads((CACHE / "windows_added.json").read_text())
+    jobs, counts = [], {}
+    for name, rec in wins.items():
+        ids = [w["id"] for w in rec["windows"]]
+        second = second_sample(ids, s["second_share"], s["seed"])
+        jobs += [{"id": w["id"], "prompt": judge_prompt(w, rec["places"])} for w in rec["windows"]]
+        jobs += [
+            {"id": w["id"] + "#2", "prompt": judge_prompt_second(w, rec["places"])}
+            for w in rec["windows"]
+            if w["id"] in second
+        ]
+        counts[name] = {"first": len(ids), "second": len(second)}
+    out(CARD_ADDED / "jobs_invented.jsonl").write_text("".join(json.dumps(j) + "\n" for j in jobs))
+    per_hour = cfg["lab"]["judge"]["per_hour"]
+    return {
+        "per_text": counts,
+        "questions": len(jobs),
+        "hours_at_per_hour": round(len(jobs) / per_hour, 1),
+        "per_hour": per_hour,
+        "model": s["judge_model"],
+    }
+
+
+def cmd_run_added(cfg: dict) -> dict:
+    """Part B again, with the added invented panel beside the first one. Refuses while any
+    added window is unanswered or its reply unreadable (those are re-asked, never counted)."""
+    s = settings(cfg)
+    wins = json.loads((CACHE / "windows_added.json").read_text())
+    ans = load_answers(CARD_ADDED / "answers_invented.jsonl")
+    first = coded_tables(wins, ans, cfg, log=PARSE_LOG_ADDED)
+    second = coded_tables(wins, ans, cfg, second=True, log=PARSE_LOG_ADDED)
+    res: dict = {
+        "label": "coded by the model judge (simulated judging by an AI model); exploratory",
+        "texts": {},
+    }
+    sampled = {
+        n: second_sample([w["id"] for w in rec["windows"]], s["second_share"], s["seed"])
+        for n, rec in wins.items()
+    }
+    sec_ids = set().union(*sampled.values())
+    waiting = 0
+    for n, t in first.items():
+        t2 = second[n]
+        not_sampled = len(wins[n]["windows"]) - len(sampled[n])
+        res["texts"][n] = {
+            "windows_answered": t["windows_answered"],
+            "unparseable": t["unparseable"],
+            "open": t["open"],
+            "second_unparseable": t2["unparseable"],
+            "second_open": t2["open"] - not_sampled,
+            "dropped": t["dropped"],
+            "relations": len(t["table"]),
+            "agreement": kappa(
+                [r for r in t["relations"] if r["window"] in sec_ids], t2["relations"]
+            ),
+        }
+        v = res["texts"][n]
+        waiting += v["unparseable"] + v["open"] + v["second_unparseable"] + v["second_open"]
+    if waiting:
+        res["stopped"] = f"not attempted: {waiting} answers open or unreadable (to be re-asked)"
+        write(OUT / "result_invented_added.json", res)
+        return res
+    c = with_added(cfg)
+    book_first, _ = tables_from_answers(cfg, "book")
+    btab = book_first["book_of_mormon"]
+    wq = {w["id"] for w in load_windows()["book_of_mormon"]["windows"] if w["quoted"]}
+    generic = set(s["generic_places"])
+    book = {
+        "book_of_mormon": btab["table"],
+        "book_of_mormon_without_quoted": build_table(
+            [r for r in btab["relations"] if r["window"] not in wq], generic
+        ),
+    }
+    earlier = {
+        n: t["table"]
+        for which in ("check", "panel")
+        for n, t in tables_from_answers(cfg, which)[0].items()
+    }
+    added = {n: t["table"] for n, t in first.items()}
+    res["part_b_pooled"] = part_b(c, earlier | added, book)
+    res["part_b_added_only"] = part_b(
+        c,
+        {n: t for n, t in earlier.items() if "invented" not in s["texts"][n]["groups"]} | added,
+        book,
+    )
+    write(OUT / "result_invented_added.json", res)
+    return res
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument(
-        "cmd", choices=["earth", "windows", "jobs", "dev", "coverage", "grade", "check", "run"]
+        "cmd",
+        choices=["earth", "windows", "jobs", "dev", "coverage", "grade", "check", "run"]
+        + ["windows-added", "jobs-added", "run-added"],
     )
     ap.add_argument("--sizes", type=int, nargs="*")
     a = ap.parse_args(argv)
@@ -1931,6 +2097,23 @@ def main(argv: list[str] | None = None) -> int:
         res = cmd_grade(cfg)
         write(OUT / "their_way_grades.json", res)
         print(json.dumps(res["summary"], indent=1))
+    elif a.cmd == "windows-added":
+        res = cmd_windows_added(cfg)
+        write(OUT / "windows_invented_added.json", res)
+        print(json.dumps(res, indent=1))
+    elif a.cmd == "jobs-added":
+        res = cmd_jobs_added(cfg)
+        write(OUT / "jobs_invented_added.json", res)
+        print(json.dumps(res, indent=1))
+    elif a.cmd == "run-added":
+        res = cmd_run_added(cfg)
+        brief = {k: res.get(k) for k in ("stopped",)}
+        for k in ("part_b_pooled", "part_b_added_only"):
+            if k in res:
+                brief[k] = {x: res[k][x] for x in ("real_texts", "invented_texts", "auc")}
+                brief[k]["discriminates"] = res[k]["discriminates"]
+        print(json.dumps(brief, indent=1, default=str))
+        return 1 if "stopped" in res else 0
     elif a.cmd == "check":
         res = cmd_check(cfg)
         print(json.dumps({k: res.get(k) for k in ("passed", "stopped")}, indent=1, default=str))

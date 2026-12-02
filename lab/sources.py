@@ -848,6 +848,21 @@ def _sources() -> list[dict]:
         ("baum_marvelous_land_of_oz.txt", "geography2", "file", _pg(54, "-0.txt"), PD),
         ("burroughs_princess_of_mars.txt", "geography2", "file", _pg(62, "-0.txt"), PD),
         ("defoe_captain_singleton.txt", "geography2", "file", _pg(6422, ".txt"), PD),
+        # the added invented panel (2026-12-02; card 2026-12-02-geography-invented-panel):
+        # worlds described in detail, chosen by a direction-phrase screen; all printed before 1930
+        *[(f"{n}.txt", "geography2", "file", _pg(i, x), PD) for n, i, x in (
+            ("burroughs_land_that_time_forgot", 551, "-0.txt"),
+            ("burroughs_people_that_time_forgot", 552, ".txt"),
+            ("burroughs_out_of_times_abyss", 553, ".txt"),
+            ("morris_sundering_flood", 25547, "-0.txt"),
+            ("verne_off_on_a_comet", 1353, "-0.txt"),
+            ("burroughs_pellucidar", 605, "-0.txt"),
+            ("seaborn_symzonia_1820", 54485, "-0.txt"),
+            ("burroughs_gods_of_mars", 64, "-0.txt"),
+            ("burroughs_thuvia_maid_of_mars", 72, "-0.txt"),
+            ("morris_roots_of_the_mountains", 6050, "-0.txt"),
+            ("eddison_worm_ouroboros", 67090, "-0.txt"),
+        )],
         ("wp_bom_hypothetical_setting.json", "setting", "file",
          WP + "Hypothetical_setting_of_the_Book_of_Mormon", "CC BY-SA"),
     ):  # fmt: skip

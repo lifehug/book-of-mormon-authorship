@@ -614,6 +614,61 @@
   "tests": "BOM-109 BOM-111 BOM-112 BOM-114 BOM-115",
   "url": "https://aleph.pglaf.org/1/4/9/9/14993/14993.txt"
  },
+ "burroughs_gods_of_mars.txt": {
+  "bytes": 455155,
+  "date": "2026-12-02",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/burroughs_gods_of_mars.txt",
+  "sha256": "814e7a930d8283f7f74294744015eee7c17c5d6820c38fcc1588e9332a480015",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/6/64/64-0.txt"
+ },
+ "burroughs_land_that_time_forgot.txt": {
+  "bytes": 205994,
+  "date": "2026-12-02",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/burroughs_land_that_time_forgot.txt",
+  "sha256": "0f4c1c2e7186ce3ac12a626bbf4a3e17219214cf5c8a58780338827aaabb98ac",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/5/5/551/551-0.txt"
+ },
+ "burroughs_out_of_times_abyss.txt": {
+  "bytes": 224438,
+  "date": "2026-12-02",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/burroughs_out_of_times_abyss.txt",
+  "sha256": "e9b1d25f3a4415f21f8e37d42be5ce4e77bfd2c5cdb0d9f633fc561c0db57a75",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/5/5/553/553.txt"
+ },
+ "burroughs_pellucidar.txt": {
+  "bytes": 339499,
+  "date": "2026-12-02",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/burroughs_pellucidar.txt",
+  "sha256": "dee38b0880ec1f1c3317d8121ca8beb75085133b567a9e135b265ef1f19b2f86",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/6/0/605/605-0.txt"
+ },
+ "burroughs_people_that_time_forgot.txt": {
+  "bytes": 231942,
+  "date": "2026-12-02",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/burroughs_people_that_time_forgot.txt",
+  "sha256": "f339a5fffb6feba48f82a8ac12f533ce3148f567b4b7d47f5fcf061f804c08a3",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/5/5/552/552.txt"
+ },
  "burroughs_princess_of_mars.txt": {
   "bytes": 380177,
   "date": "2026-11-22",
@@ -624,6 +679,17 @@
   "terms": "public domain",
   "tests": "BOM-116",
   "url": "https://aleph.pglaf.org/6/62/62-0.txt"
+ },
+ "burroughs_thuvia_maid_of_mars.txt": {
+  "bytes": 295206,
+  "date": "2026-12-02",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/burroughs_thuvia_maid_of_mars.txt",
+  "sha256": "fdd4c8b93f776abd18a029e25b872bb3f44296a72ee71b2211c1c501a819aa94",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/7/72/72-0.txt"
  },
  "carmack2015_past_tense_syntax.pdf": {
   "bytes": 650872,
@@ -889,6 +955,17 @@
   "terms": "copyright the authors; private copy",
   "tests": "BOM-102",
   "url": "https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/parry/2019-09-18/echoes_and_evidences_of_the_book_of_mormon.pdf"
+ },
+ "eddison_worm_ouroboros.txt": {
+  "bytes": 971232,
+  "date": "2026-12-02",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/eddison_worm_ouroboros.txt",
+  "sha256": "b978d42dc871938a2a07376e3dc26d1f0dafb4bdb4a4ad4e5c4118b4c5bee636",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/6/7/0/9/67090/67090-0.txt"
  },
  "eddy_science_and_health.txt": {
   "bytes": 1371274,
@@ -2324,6 +2401,28 @@
   "tests": "BOM-102",
   "url": "https://github.com/openscriptures/morphhb"
  },
+ "morris_roots_of_the_mountains.txt": {
+  "bytes": 864278,
+  "date": "2026-12-02",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/morris_roots_of_the_mountains.txt",
+  "sha256": "059d909c8754667c3acfd62030b4aeb8db55243cfd0714bdfd81f5bf0c1042c7",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/6/0/5/6050/6050-0.txt"
+ },
+ "morris_sundering_flood.txt": {
+  "bytes": 496309,
+  "date": "2026-12-02",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/morris_sundering_flood.txt",
+  "sha256": "24cd5bc247a8f069e442cdb59842a5b345de73c1c7b9e3515c86f63af5b0c884",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/2/5/5/4/25547/25547-0.txt"
+ },
  "mrssouthcottswor01soutiala": {
   "bytes": 1546077,
   "date": "2026-11-18",
@@ -3005,6 +3104,17 @@
   "tests": "BOM-125",
   "url": "https://aleph.pglaf.org/4/7/471/471-0.txt"
  },
+ "seaborn_symzonia_1820.txt": {
+  "bytes": 264054,
+  "date": "2026-12-02",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/seaborn_symzonia_1820.txt",
+  "sha256": "ed71910bf6e7ec0e1d31a25b6d46a306b19633abc920f914e80ddd6b34fa3b40",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/5/4/4/8/54485/54485-0.txt"
+ },
  "skousen1994_hebrew_constructions.pdf": {
   "bytes": 3122976,
   "date": "2026-11-20",
@@ -3404,6 +3514,17 @@
   "terms": "public domain",
   "tests": "BOM-116",
   "url": "https://aleph.pglaf.org/1/2/6/1268/1268-0.txt"
+ },
+ "verne_off_on_a_comet.txt": {
+  "bytes": 600820,
+  "date": "2026-12-02",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/verne_off_on_a_comet.txt",
+  "sha256": "dd924b7a3e0001235102ee1ff2fb3920e3ee7377c62e792355718b4926262244",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/1/3/5/1353/1353-0.txt"
  },
  "visions_of_moses_1830": {
   "bytes": 344201,

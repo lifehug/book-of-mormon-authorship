@@ -1696,6 +1696,19 @@ lab:                              # the research lab (exploratory tooling; reads
       age_window_bp: [1000, 3000]  # uncalibrated 14C years BP counted for coverage (600 BC - AD 400 sits inside it once calibrated)
       region_km: 600               # coverage disc diameter around each setting centre and around the Levant
       levant: {lat: 31.8, lon: 35.2}
+    invented_added:                # BOM-116 added invented panel (lab; exploratory), set 2026-12-02 before any of these texts was read by the judge. Card data/private/lab/owner/2026-12-02-geography-invented-panel/card.md. Scored only by `run-added` (result_invented_added.json beside result.json, never replacing it); Part B's bars as above
+      screen_pattern: '\b(north|south|east|west)(-?(east|west))?(ward|wards|erly|ern)?\s+(side\s+)?of\b|\b(to|towards?|on)\s+the\s+(north|south|east|west)(-?(east|west))?\b|\b(days?|nights?)''?s?''?\s+(journey|march|travel|sail)\b|\b(miles?|leagues?)\s+(to\s+the\s+)?(north|south|east|west)'   # the selection screen: direction phrases, counted without any model
+      screen_bar: 3.5              # per 10,000 words, at or above = in; set between A Princess of Mars (3.3; 1 statement coded) and Gulliver (4.2; 9) of the first panel, which the screen was calibrated on
+      texts:                       # every candidate at or above the bar; books of one world joined (a world counts once)
+        caspak_1918: {source: files, paths: [data/corpus/lab/sources/geography2/burroughs_land_that_time_forgot.txt, data/corpus/lab/sources/geography2/burroughs_people_that_time_forgot.txt, data/corpus/lab/sources/geography2/burroughs_out_of_times_abyss.txt], groups: [invented]}
+        hall_discovery_new_world_1613: {source: library, work_id: "tcp:A68132", groups: [invented]}
+        sundering_flood_1897: {source: files, paths: [data/corpus/lab/sources/geography2/morris_sundering_flood.txt], groups: [invented]}
+        off_on_a_comet_1877: {source: files, paths: [data/corpus/lab/sources/geography2/verne_off_on_a_comet.txt], groups: [invented]}
+        pellucidar_1915: {source: files, paths: [data/corpus/lab/sources/geography2/burroughs_pellucidar.txt], groups: [invented]}
+        symzonia_1820: {source: files, paths: [data/corpus/lab/sources/geography2/seaborn_symzonia_1820.txt], groups: [invented]}
+        barsoom_later_1913: {source: files, paths: [data/corpus/lab/sources/geography2/burroughs_gods_of_mars.txt, data/corpus/lab/sources/geography2/burroughs_thuvia_maid_of_mars.txt], groups: [invented]}
+        roots_of_the_mountains_1889: {source: files, paths: [data/corpus/lab/sources/geography2/morris_roots_of_the_mountains.txt], groups: [invented]}
+        worm_ouroboros_1922: {source: files, paths: [data/corpus/lab/sources/geography2/eddison_worm_ouroboros.txt], groups: [invented]}
   dictated:                        # BOM-125 (lab; exploratory): complexity of the book against other long dictated or "received" texts (Hales 2019)
     seed: 20261121
     sample_sizes: [20000, 5000]    # words per window; the first is the main run, the second lets shorter texts and the Joseph Smith dictations in
