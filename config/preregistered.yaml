@@ -2130,6 +2130,16 @@ lab:                              # the research lab (exploratory tooling; reads
     interval: 0.95
     tar: 0.95                      # placebo: threshold accepting this share of true-writer pairs
     same_voice_tolerance: 0.05     # W3: same-voice ordinary macro may fall at most this far below the base-referenced rule's
+    converged:                     # BOM-100 follow-up (lab; 2026-12-02): one reference tuned to convergence on a large sample (card lab/owner/2026-12-02-voice-reference-converged)
+      writers: [ezra stiles, thomas reader, jacob ilive, richard brothers]   # data/benchmark/part2/placebo.json primary group (died before part2.placebo_primary_died_before), all their study texts, minus BOM-99's set writers (richard snowden, joanna southcott)
+      val_share: 0.1               # the tail of each writer's tokens, held out to measure convergence
+      max_epochs: 40               # cap; reached = "not converged"
+      min_delta: 0.001             # an epoch improves if its validation loss is at least this far below the best so far
+      patience: 2                  # stop after this many epochs in a row without improving; the best epoch's weights are kept
+      runs: [masked_small, masked_larger]   # lab.two_voices_alm runs whose held-out chunks it scores (the earlier card's two doses)
+      bench_size: pilot            # the 55-author check: data/benchmark/alm_<bench_size>_pool.json (125M)
+      cost_tolerance: 0.05         # 55-author check: "keeps accuracy" if the lower 95% end of scaled voice-minus-base (full 55 list) is above minus this
+      out: data/lab/two_voices/result_voice_reference_converged.json
   anachronisms:                    # BOM-113 (lab; exploratory): Roper's anachronism tally with a control; rule-based counts now, simulated AI judging prepared only
     items: data/lab/setting/anachronisms/items.json   # Roper 2025's own items, written by `python -m lab.anachronisms items` from his held chapters
     items_standin: data/lab/setting/anachronisms/items_standin.json   # the stand-in list used before his chapters were held (Wikipedia, Coe via the note, memory)
