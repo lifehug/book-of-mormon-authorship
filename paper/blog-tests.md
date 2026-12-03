@@ -131,7 +131,7 @@ compares against.
 | BOM-137 | The same, counting only things the story's own people have (not notes, quotations, visions, figures or names) | the owner, 2026 | – | every item coded as an anachronism in BOM-134/136, its use read (simulated judging; check 48/48, kappa 0.88) | **Genuine 0-16 (0-4.4 in the story); pseudepigrapha 1.4-10.7 (their anachronisms are mostly in visions); the book 29, all in the story, above all 19 genuine and all 6 pseudepigrapha, below Eri and Spalding** |
 | BOM-114 | The weights in Alma 11 match ancient systems | Welch 1999 | five systems searched | random systems as the baseline; number habits against Bible, modern and Mesoamerican texts | **Part done** |
 | BOM-115 | Its warfare is ancient, or it is mound-builder forts | Vogel 1986 and others | examples | Bible, Josephus, American wars, conquest accounts | **Done** |
-| BOM-116 | Its geography fits Mesoamerica, or the Great Lakes | Sorenson and others | argued from verses | every model against random regions; second design on real terrain | **Both designs' checks failed; not scored on fit; consistency cannot be compared (invented stories state too little geography)** |
+| BOM-116 | Its geography fits Mesoamerica, or the Great Lakes | Sorenson and others | argued from verses | every model against random regions; second design on real terrain | **Both designs' checks failed; not scored on fit; consistency cannot be compared: even nine invented worlds picked for stated directions give too little (3 with a rate, 6 needed)** |
 | BOM-117 | Uto-Aztecan languages carry Hebrew and Egyptian words | Stubbs 2015 | his pairing alone | his sets checked against his own rules and his 2011 vocabulary; his rules on 8 languages that never met; word lists against unrelated and borrowing pairs | **Yaqui-Coptic: no layer of the claimed size; his rules find Hebrew no more than unrelated languages (a Modern Hebrew lead did not survive its rerun); unchanged with the dictionary matches checked** |
 
 ## Results so far
@@ -1618,7 +1618,9 @@ asks a different question: do real maps contradict themselves less often than in
 (*Gulliver*, *Treasure Island*, *The Mysterious Island*, Spalding's manuscript)? It has its own
 check: real and invented maps have to separate cleanly before the Book of Mormon is placed between
 them. A model is reading those texts now (3,687 questions, then 467 on the book). After that,
-Sorenson's placements, once the books are bought.**The consistency half, read.** The other half of the second design asked a different question:
+Sorenson's placements, once the books are bought.
+
+**The consistency half, read.** The other half of the second design asked a different question:
 do real maps contradict themselves less than invented ones? Supporters often say the book's
 geography is remarkably consistent. That only means something if invented geographies are not.
 
@@ -1633,6 +1635,30 @@ That is the finding. Invented stories in this set barely describe their geograph
 "the Book of Mormon's geography never contradicts itself" has nothing to be compared with here. The
 book gave 29 statements, 2 chances to contradict, and 0 contradictions. A real comparison needs
 invented worlds that are described in detail, the kind built on purpose with maps.
+
+**Invented worlds chosen for their geography (2026-12-02).** So I went looking for exactly those.
+This time I picked invented worlds by how often they state directions: a plain count of phrases
+like "north of", "to the west" and "days' journey", done before any reading. Thirty works were
+screened and nine passed: Burroughs's Caspak, Pellucidar and later Barsoom books, Hall's *Discovery
+of a New World* (1613), *Symzonia* (1820), Verne's *Off on a Comet*, William Morris's *The Sundering
+Flood* and *The Roots of the Mountains*, and *The Worm Ouroboros*. Card written first. The model
+read every place passage in them (2,118 questions, simulated judging, every reply readable).
+
+They did say more. *The Worm Ouroboros* gave 70 statements, Hall 37, *The Roots of the Mountains*
+23. But most still gave a handful: *Symzonia* 1, Caspak 6, *Off on a Comet* 8. With the old and new
+together, only three invented worlds had a measurable rate, against the six needed. Real and
+invented maps didn't separate either (AUC 0.71 pooled, 0.61 for the new ones alone; the bar was
+0.8). So again, no verdict, and the Book of Mormon isn't placed.
+
+One more thing showed up. A second, blind reading of a sample of each text agreed with the first
+only weakly: kappa from 0.63 (Pellucidar) down to about zero (*The Roots of the Mountains*).
+Morris's medieval geography of dales, fords and burgs is hard even for the model to pin down. So
+"this map contradicts itself" is partly the reader's uncertainty, not the author's.
+
+That closes this half on the Mac. The book's 29 statements with no contradiction can't be called
+unusual or usual: even invented worlds chosen for their geography rarely say enough to test.
+Commands: `python -m lab.geography2 windows-added`, `jobs-added`, then `run-added`
+(`data/lab/setting/geography2/result_invented_added.json`).
 
 
 

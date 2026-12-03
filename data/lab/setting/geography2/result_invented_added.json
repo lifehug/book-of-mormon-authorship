@@ -1,0 +1,722 @@
+{
+ "label": "coded by the model judge (simulated judging by an AI model); exploratory",
+ "texts": {
+  "caspak_1918": {
+   "windows_answered": 227,
+   "unparseable": 0,
+   "open": 0,
+   "second_unparseable": 0,
+   "second_open": 0,
+   "dropped": {
+    "name not in the passage": 3
+   },
+   "relations": 18,
+   "agreement": {
+    "items": 12,
+    "observed_agreement": 0.6667,
+    "kappa": 0.5294
+   }
+  },
+  "hall_discovery_new_world_1613": {
+   "windows_answered": 85,
+   "unparseable": 0,
+   "open": 0,
+   "second_unparseable": 0,
+   "second_open": 0,
+   "dropped": {},
+   "relations": 126,
+   "agreement": {
+    "items": 42,
+    "observed_agreement": 0.6429,
+    "kappa": 0.5351
+   }
+  },
+  "sundering_flood_1897": {
+   "windows_answered": 168,
+   "unparseable": 0,
+   "open": 0,
+   "second_unparseable": 0,
+   "second_open": 0,
+   "dropped": {},
+   "relations": 39,
+   "agreement": {
+    "items": 21,
+    "observed_agreement": 0.2381,
+    "kappa": 0.1088
+   }
+  },
+  "off_on_a_comet_1877": {
+   "windows_answered": 212,
+   "unparseable": 0,
+   "open": 0,
+   "second_unparseable": 0,
+   "second_open": 0,
+   "dropped": {},
+   "relations": 58,
+   "agreement": {
+    "items": 23,
+    "observed_agreement": 0.6957,
+    "kappa": 0.5552
+   }
+  },
+  "pellucidar_1915": {
+   "windows_answered": 114,
+   "unparseable": 0,
+   "open": 0,
+   "second_unparseable": 0,
+   "second_open": 0,
+   "dropped": {
+    "name not in the passage": 1
+   },
+   "relations": 31,
+   "agreement": {
+    "items": 27,
+    "observed_agreement": 0.7037,
+    "kappa": 0.6276
+   }
+  },
+  "symzonia_1820": {
+   "windows_answered": 95,
+   "unparseable": 0,
+   "open": 0,
+   "second_unparseable": 0,
+   "second_open": 0,
+   "dropped": {},
+   "relations": 8,
+   "agreement": {
+    "items": 2,
+    "observed_agreement": 0.5,
+    "kappa": 0.3333
+   }
+  },
+  "barsoom_later_1913": {
+   "windows_answered": 217,
+   "unparseable": 0,
+   "open": 0,
+   "second_unparseable": 0,
+   "second_open": 0,
+   "dropped": {},
+   "relations": 34,
+   "agreement": {
+    "items": 22,
+    "observed_agreement": 0.5,
+    "kappa": 0.2577
+   }
+  },
+  "roots_of_the_mountains_1889": {
+   "windows_answered": 292,
+   "unparseable": 0,
+   "open": 0,
+   "second_unparseable": 0,
+   "second_open": 0,
+   "dropped": {},
+   "relations": 61,
+   "agreement": {
+    "items": 39,
+    "observed_agreement": 0.2564,
+    "kappa": -0.0107
+   }
+  },
+  "worm_ouroboros_1922": {
+   "windows_answered": 356,
+   "unparseable": 0,
+   "open": 0,
+   "second_unparseable": 0,
+   "second_open": 0,
+   "dropped": {},
+   "relations": 161,
+   "agreement": {
+    "items": 60,
+    "observed_agreement": 0.5333,
+    "kappa": 0.4568
+   }
+  }
+ },
+ "part_b_pooled": {
+  "book_statements": 28,
+  "texts": {
+   "kjv_narrative": {
+    "statements": 104,
+    "rate": 0.0,
+    "rigidity": 0.14636532739397964,
+    "opportunities": 0.035,
+    "subsampled": true,
+    "groups": [
+     "known",
+     "real"
+    ]
+   },
+   "josephus_war": {
+    "statements": 60,
+    "rate": null,
+    "rigidity": 0.08694886113725193,
+    "opportunities": 0.0,
+    "subsampled": true,
+    "groups": [
+     "known",
+     "real"
+    ]
+   },
+   "xenophon_1813": {
+    "statements": 49,
+    "rate": 0.7294117647058823,
+    "rigidity": 0.16674584184693997,
+    "opportunities": 0.815,
+    "subsampled": true,
+    "groups": [
+     "known",
+     "real"
+    ]
+   },
+   "lewis_clark_1814": {
+    "statements": 91,
+    "rate": 1.0,
+    "rigidity": 0.08918013142906585,
+    "opportunities": 0.15,
+    "subsampled": true,
+    "groups": [
+     "known",
+     "real"
+    ]
+   },
+   "hunt_late_war_1816": {
+    "statements": 22,
+    "rate": null,
+    "rigidity": 0.0781758957654723,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "known",
+     "real_bible_style"
+    ]
+   },
+   "carver_1781": {
+    "statements": 67,
+    "rate": 0.0,
+    "rigidity": 0.04738696558538709,
+    "opportunities": 0.595,
+    "subsampled": true,
+    "groups": [
+     "real"
+    ]
+   },
+   "pike_1810": {
+    "statements": 158,
+    "rate": 0.06547619047619048,
+    "rigidity": 0.0704626081140838,
+    "opportunities": 0.975,
+    "subsampled": true,
+    "groups": [
+     "real"
+    ]
+   },
+   "mackenzie_1801": {
+    "statements": 42,
+    "rate": 0.0,
+    "rigidity": 0.051947247058549265,
+    "opportunities": 0.95,
+    "subsampled": true,
+    "groups": [
+     "real"
+    ]
+   },
+   "park_1799": {
+    "statements": 308,
+    "rate": 0.0,
+    "rigidity": 0.06844560084059007,
+    "opportunities": 0.23,
+    "subsampled": true,
+    "groups": [
+     "real"
+    ]
+   },
+   "napoleon_1809": {
+    "statements": 0,
+    "rate": null,
+    "rigidity": null,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "real_bible_style"
+    ]
+   },
+   "spalding_manuscript": {
+    "statements": 4,
+    "rate": null,
+    "rigidity": 0.75,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "gulliver": {
+    "statements": 9,
+    "rate": null,
+    "rigidity": 0.15555555555555556,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "peter_wilkins_1783": {
+    "statements": 1,
+    "rate": null,
+    "rigidity": 1.0,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "niels_klim_1828": {
+    "statements": 1,
+    "rate": null,
+    "rigidity": null,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "utopia_1795": {
+    "statements": 3,
+    "rate": null,
+    "rigidity": 0.75,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "treasure_island": {
+    "statements": 2,
+    "rate": null,
+    "rigidity": 0.3333333333333333,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "mysterious_island": {
+    "statements": 16,
+    "rate": 1.0,
+    "rigidity": 0.2602739726027397,
+    "opportunities": 6,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "oz_wizard": {
+    "statements": 2,
+    "rate": null,
+    "rigidity": 1.0,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "oz_land": {
+    "statements": 1,
+    "rate": null,
+    "rigidity": 1.0,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "princess_of_mars": {
+    "statements": 1,
+    "rate": null,
+    "rigidity": 1.0,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "captain_singleton": {
+    "statements": 14,
+    "rate": null,
+    "rigidity": 0.09929078014184398,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "never_visited"
+    ]
+   },
+   "abraham_1842": {
+    "statements": 1,
+    "rate": null,
+    "rigidity": 1.0,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "control"
+    ]
+   },
+   "caspak_1918": {
+    "statements": 6,
+    "rate": null,
+    "rigidity": 0.14285714285714285,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "hall_discovery_new_world_1613": {
+    "statements": 37,
+    "rate": 1.0,
+    "rigidity": 0.18955029596244904,
+    "opportunities": 1.17,
+    "subsampled": true,
+    "groups": [
+     "invented"
+    ]
+   },
+   "sundering_flood_1897": {
+    "statements": 8,
+    "rate": 0.0,
+    "rigidity": 0.22727272727272727,
+    "opportunities": 2,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "off_on_a_comet_1877": {
+    "statements": 8,
+    "rate": null,
+    "rigidity": 0.14754098360655737,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "pellucidar_1915": {
+    "statements": 11,
+    "rate": 0.0,
+    "rigidity": 0.3333333333333333,
+    "opportunities": 4,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "symzonia_1820": {
+    "statements": 1,
+    "rate": null,
+    "rigidity": 1.0,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "barsoom_later_1913": {
+    "statements": 13,
+    "rate": 0.0,
+    "rigidity": 0.4166666666666667,
+    "opportunities": 4,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "roots_of_the_mountains_1889": {
+    "statements": 23,
+    "rate": null,
+    "rigidity": 0.21052631578947367,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "worm_ouroboros_1922": {
+    "statements": 70,
+    "rate": null,
+    "rigidity": 0.07456991291586013,
+    "opportunities": 0.0,
+    "subsampled": true,
+    "groups": [
+     "invented"
+    ]
+   }
+  },
+  "real_texts": 7,
+  "invented_texts": 3,
+  "auc": 0.7142857142857143,
+  "discriminates": false,
+  "book": {
+   "book_of_mormon": {
+    "statements": 29,
+    "opportunities": 2,
+    "contradictions": 0,
+    "rate": 0.0,
+    "rigidity": 0.13227513227513227,
+    "placed": "no verdict: Part B does not discriminate in this panel"
+   },
+   "book_of_mormon_without_quoted": {
+    "statements": 29,
+    "opportunities": 2,
+    "contradictions": 0,
+    "rate": 0.0,
+    "rigidity": 0.13227513227513227,
+    "placed": "no verdict: Part B does not discriminate in this panel"
+   }
+  }
+ },
+ "part_b_added_only": {
+  "book_statements": 28,
+  "texts": {
+   "kjv_narrative": {
+    "statements": 104,
+    "rate": 0.0,
+    "rigidity": 0.14636532739397964,
+    "opportunities": 0.035,
+    "subsampled": true,
+    "groups": [
+     "known",
+     "real"
+    ]
+   },
+   "josephus_war": {
+    "statements": 60,
+    "rate": null,
+    "rigidity": 0.08694886113725193,
+    "opportunities": 0.0,
+    "subsampled": true,
+    "groups": [
+     "known",
+     "real"
+    ]
+   },
+   "xenophon_1813": {
+    "statements": 49,
+    "rate": 0.7294117647058823,
+    "rigidity": 0.16674584184693997,
+    "opportunities": 0.815,
+    "subsampled": true,
+    "groups": [
+     "known",
+     "real"
+    ]
+   },
+   "lewis_clark_1814": {
+    "statements": 91,
+    "rate": 1.0,
+    "rigidity": 0.08918013142906585,
+    "opportunities": 0.15,
+    "subsampled": true,
+    "groups": [
+     "known",
+     "real"
+    ]
+   },
+   "hunt_late_war_1816": {
+    "statements": 22,
+    "rate": null,
+    "rigidity": 0.0781758957654723,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "known",
+     "real_bible_style"
+    ]
+   },
+   "carver_1781": {
+    "statements": 67,
+    "rate": 0.0,
+    "rigidity": 0.04738696558538709,
+    "opportunities": 0.595,
+    "subsampled": true,
+    "groups": [
+     "real"
+    ]
+   },
+   "pike_1810": {
+    "statements": 158,
+    "rate": 0.06547619047619048,
+    "rigidity": 0.0704626081140838,
+    "opportunities": 0.975,
+    "subsampled": true,
+    "groups": [
+     "real"
+    ]
+   },
+   "mackenzie_1801": {
+    "statements": 42,
+    "rate": 0.0,
+    "rigidity": 0.051947247058549265,
+    "opportunities": 0.95,
+    "subsampled": true,
+    "groups": [
+     "real"
+    ]
+   },
+   "park_1799": {
+    "statements": 308,
+    "rate": 0.0,
+    "rigidity": 0.06844560084059007,
+    "opportunities": 0.23,
+    "subsampled": true,
+    "groups": [
+     "real"
+    ]
+   },
+   "napoleon_1809": {
+    "statements": 0,
+    "rate": null,
+    "rigidity": null,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "real_bible_style"
+    ]
+   },
+   "captain_singleton": {
+    "statements": 14,
+    "rate": null,
+    "rigidity": 0.09929078014184398,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "never_visited"
+    ]
+   },
+   "abraham_1842": {
+    "statements": 1,
+    "rate": null,
+    "rigidity": 1.0,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "control"
+    ]
+   },
+   "caspak_1918": {
+    "statements": 6,
+    "rate": null,
+    "rigidity": 0.14285714285714285,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "hall_discovery_new_world_1613": {
+    "statements": 37,
+    "rate": 1.0,
+    "rigidity": 0.18955029596244904,
+    "opportunities": 1.17,
+    "subsampled": true,
+    "groups": [
+     "invented"
+    ]
+   },
+   "sundering_flood_1897": {
+    "statements": 8,
+    "rate": 0.0,
+    "rigidity": 0.22727272727272727,
+    "opportunities": 2,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "off_on_a_comet_1877": {
+    "statements": 8,
+    "rate": null,
+    "rigidity": 0.14754098360655737,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "pellucidar_1915": {
+    "statements": 11,
+    "rate": 0.0,
+    "rigidity": 0.3333333333333333,
+    "opportunities": 4,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "symzonia_1820": {
+    "statements": 1,
+    "rate": null,
+    "rigidity": 1.0,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "barsoom_later_1913": {
+    "statements": 13,
+    "rate": 0.0,
+    "rigidity": 0.4166666666666667,
+    "opportunities": 4,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "roots_of_the_mountains_1889": {
+    "statements": 23,
+    "rate": null,
+    "rigidity": 0.21052631578947367,
+    "opportunities": 0,
+    "subsampled": false,
+    "groups": [
+     "invented"
+    ]
+   },
+   "worm_ouroboros_1922": {
+    "statements": 70,
+    "rate": null,
+    "rigidity": 0.07456991291586013,
+    "opportunities": 0.0,
+    "subsampled": true,
+    "groups": [
+     "invented"
+    ]
+   }
+  },
+  "real_texts": 7,
+  "invented_texts": 2,
+  "auc": 0.6071428571428571,
+  "discriminates": false,
+  "book": {
+   "book_of_mormon": {
+    "statements": 29,
+    "opportunities": 2,
+    "contradictions": 0,
+    "rate": 0.0,
+    "rigidity": 0.13227513227513227,
+    "placed": "no verdict: Part B does not discriminate in this panel"
+   },
+   "book_of_mormon_without_quoted": {
+    "statements": 29,
+    "opportunities": 2,
+    "contradictions": 0,
+    "rate": 0.0,
+    "rigidity": 0.13227513227513227,
+    "placed": "no verdict: Part B does not discriminate in this panel"
+   }
+  }
+ },
+ "config_sha256": "e21370c99b626c8790e7ec053e5bbb397d1b359789be9f9a7b533f6631648e9d",
+ "commit": "ec9d3de85cec8acec8125a1c11d46c5e49ff3344",
+ "date": "2026-12-02"
+}
