@@ -97,7 +97,7 @@ compares against.
 | BOM-130 | 2 Nephi 28 draws on *Scripture Inquiry* (1828), a Hillsborough sermon (1809) and others | the same reader | the named books | the named books ranked among the whole library, with sermons on the same topics | **Done: none of the four stands out from ordinary Universalism writing** |
 | BOM-131 | 2 Nephi 28 reads Luke 12 the way Henry and Clarke did | the same reader | two commentaries | 13 commentaries held (simulated reading) | **Check failed (the commentaries mostly agree; the judge can't tell them apart); reported: 2 yes of 126, Henry 0 of 12, Clarke 0 of 12; at "few stripes" all ten readable say punishment fits knowledge, the book says few stripes then saved** |
 | BOM-135 | 2 Nephi 28 follows the order of argument of Chapin's 1809 farewell sermon: three reasons, then seven "improvements" | a reader on Reddit (r/mormon), 2026 | the two read side by side | ordered outlines of both (simulated reading), lined up in order, against 60 sermons of the time and *Scripture Inquiry* | no: Chapin lines up with 1 of the chapter's 12 points, 41st of 61, the group's middle |
-| BOM-103 | The book answers the religious debates of 1820s New York | Campbell 1831 | a list | the print dates of the nearest passages, topic by topic | **Check failed twice; not scored** |
+| BOM-103 | The book answers the religious debates of 1820s New York | Campbell 1831 | a list | the print dates of the nearest passages, topic by topic | **Check failed three times; not scored. The topic rules are right about half the time (2 of 39 reach 0.8; two models agree, kappa 0.90)** |
 
 ### 3. How was it produced?
 
@@ -1334,9 +1334,33 @@ the weight Campbell put on it. Neither can "these are timeless questions" be sho
 list, as a list, is not a fingerprint of the 1820s; most of it is what Protestants argued about for
 two hundred years. The one topic that really is new in the book's era is the secret societies.
 
-**What's left.** Which side the book takes on each question, read against writers whose positions
-are on record (a simulated model reading, not built yet). The prepared rule-checking readings.
-Vogel's chapter, once bought.
+**The rules, read at last (2026-12-03).** I'd said the topic rules were never checked by reading
+what they catch. So I read them. For each of the 39 topics, 20 passages a rule caught in each of
+the six eras, 4,680 in all. For each one, a model was asked one thing: is this passage really about
+the topic, or just passing through it? (Simulated judging, every reply readable.) The bar, set
+before the third design ran, was 0.8.
+
+Two rules passed: regeneration (0.84) and the trinity (0.80). The typical rule was right about half
+the time (0.51), in every era alike (0.43 to 0.53). The worst were the ones that sound most
+specific: "revelation has ceased" 0.08, who may baptize 0.10, the state of the soul after death
+0.17, and freemasonry and secret societies 0.24. "Masonry" in an old book is usually stone.
+
+Was the reader just strict? A second model (Opus) answered 300 of the same questions, drawn by
+seed. It agreed on 95% of them (kappa 0.90) and said "on topic" just as often (52% against 53%). I
+added that check after the first answers were in, and say so. So the rules really do catch the
+wrong passages about half the time.
+
+That explains the three misses better than anything I'd said before. A topic share built from rules
+that are half noise can't place a text in its era, whatever the era's real agenda was. It also
+weakens the one positive sign: the book's 14.5 per 100,000 on secret societies came from a rule
+that is right a quarter of the time in the library. The book's own hits weren't read here, so that
+number is unchecked too.
+
+**What's left.** Rewriting 37 rules and rerunning Part A, the card's own next step, would be
+decided after seeing these scores. That one is the owner's call, as is Part B: which side the book
+takes on each question, which the card made wait on Part A passing. Vogel's chapter, once bought.
+Commands: `python -m lab.debates3 precision-score`, `precision-agree`
+(`data/lab/debates/precision_v3.json`).
 
 ### Chiasmus, with something to compare it to (BOM-107)
 

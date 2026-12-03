@@ -236,8 +236,1318 @@
   "marriage_divorce:E6": 8176,
   "lay_preaching:E6": 2278
  },
- "judged": "not run",
- "settings_sha256": "9163712ca909edfe12c47d4376526c452bde6c4c8d77f24f5e8baf23f90ad53f",
- "config_sha256": "163ac09deedd6925e848ccd3b1665ba6ecd268c60494901536bcbf8b7bdfa029",
- "commit": "1c6c39edee108b6015ca2c528b9c88e35cc6ab9d"
+ "judging": "simulated judging by an AI model (lab.judge; one judge, no human reading)",
+ "models": {
+  "sonnet": 4680
+ },
+ "counts": {
+  "questions": 4680,
+  "answered": 4680,
+  "unreadable": 0,
+  "unanswered": 0
+ },
+ "complete": true,
+ "precision_min": 0.8,
+ "below_bar": [
+  "antitrinitarian",
+  "atonement",
+  "call_to_ministry",
+  "church_government",
+  "deism_infidelity",
+  "eternal_punishment",
+  "fall_of_man",
+  "fasting",
+  "free_will_predestination",
+  "freemasonry",
+  "gathering_israel",
+  "general_resurrection",
+  "infant_baptism",
+  "inner_light",
+  "justification",
+  "lay_preaching",
+  "marriage_divorce",
+  "millennium",
+  "missions_bible_societies",
+  "oaths_war",
+  "ordination",
+  "paid_clergy",
+  "penance",
+  "popery",
+  "religious_experience",
+  "repentance",
+  "republican_government",
+  "revelation_ceased",
+  "revivals",
+  "rights_of_man",
+  "sabbath",
+  "slavery",
+  "soul_state",
+  "temperance",
+  "transubstantiation",
+  "universal_salvation",
+  "who_may_baptize"
+ ],
+ "topics": {
+  "antitrinitarian": {
+   "yes": 68,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     5,
+     20
+    ],
+    "E2": [
+     10,
+     20
+    ],
+    "E3": [
+     8,
+     20
+    ],
+    "E4": [
+     15,
+     20
+    ],
+    "E5": [
+     14,
+     20
+    ],
+    "E6": [
+     16,
+     20
+    ]
+   },
+   "precision": 0.567,
+   "below_bar": true
+  },
+  "atonement": {
+   "yes": 73,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     14,
+     20
+    ],
+    "E2": [
+     11,
+     20
+    ],
+    "E3": [
+     13,
+     20
+    ],
+    "E4": [
+     12,
+     20
+    ],
+    "E5": [
+     16,
+     20
+    ],
+    "E6": [
+     7,
+     20
+    ]
+   },
+   "precision": 0.608,
+   "below_bar": true
+  },
+  "call_to_ministry": {
+   "yes": 66,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     11,
+     20
+    ],
+    "E2": [
+     8,
+     20
+    ],
+    "E3": [
+     12,
+     20
+    ],
+    "E4": [
+     14,
+     20
+    ],
+    "E5": [
+     7,
+     20
+    ],
+    "E6": [
+     14,
+     20
+    ]
+   },
+   "precision": 0.55,
+   "below_bar": true
+  },
+  "church_government": {
+   "yes": 75,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     14,
+     20
+    ],
+    "E2": [
+     14,
+     20
+    ],
+    "E3": [
+     12,
+     20
+    ],
+    "E4": [
+     12,
+     20
+    ],
+    "E5": [
+     13,
+     20
+    ],
+    "E6": [
+     10,
+     20
+    ]
+   },
+   "precision": 0.625,
+   "below_bar": true
+  },
+  "deism_infidelity": {
+   "yes": 81,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     9,
+     20
+    ],
+    "E2": [
+     10,
+     20
+    ],
+    "E3": [
+     17,
+     20
+    ],
+    "E4": [
+     15,
+     20
+    ],
+    "E5": [
+     16,
+     20
+    ],
+    "E6": [
+     14,
+     20
+    ]
+   },
+   "precision": 0.675,
+   "below_bar": true
+  },
+  "eternal_punishment": {
+   "yes": 62,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     6,
+     20
+    ],
+    "E2": [
+     10,
+     20
+    ],
+    "E3": [
+     14,
+     20
+    ],
+    "E4": [
+     11,
+     20
+    ],
+    "E5": [
+     9,
+     20
+    ],
+    "E6": [
+     12,
+     20
+    ]
+   },
+   "precision": 0.517,
+   "below_bar": true
+  },
+  "fall_of_man": {
+   "yes": 64,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     13,
+     20
+    ],
+    "E2": [
+     11,
+     20
+    ],
+    "E3": [
+     13,
+     20
+    ],
+    "E4": [
+     9,
+     20
+    ],
+    "E5": [
+     7,
+     20
+    ],
+    "E6": [
+     11,
+     20
+    ]
+   },
+   "precision": 0.533,
+   "below_bar": true
+  },
+  "fasting": {
+   "yes": 44,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     11,
+     20
+    ],
+    "E2": [
+     7,
+     20
+    ],
+    "E3": [
+     7,
+     20
+    ],
+    "E4": [
+     7,
+     20
+    ],
+    "E5": [
+     6,
+     20
+    ],
+    "E6": [
+     6,
+     20
+    ]
+   },
+   "precision": 0.367,
+   "below_bar": true
+  },
+  "free_will_predestination": {
+   "yes": 75,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     12,
+     20
+    ],
+    "E2": [
+     12,
+     20
+    ],
+    "E3": [
+     12,
+     20
+    ],
+    "E4": [
+     11,
+     20
+    ],
+    "E5": [
+     14,
+     20
+    ],
+    "E6": [
+     14,
+     20
+    ]
+   },
+   "precision": 0.625,
+   "below_bar": true
+  },
+  "freemasonry": {
+   "yes": 29,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     0,
+     20
+    ],
+    "E2": [
+     0,
+     20
+    ],
+    "E3": [
+     0,
+     20
+    ],
+    "E4": [
+     13,
+     20
+    ],
+    "E5": [
+     6,
+     20
+    ],
+    "E6": [
+     10,
+     20
+    ]
+   },
+   "precision": 0.242,
+   "below_bar": true
+  },
+  "gathering_israel": {
+   "yes": 29,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     3,
+     20
+    ],
+    "E2": [
+     2,
+     20
+    ],
+    "E3": [
+     3,
+     20
+    ],
+    "E4": [
+     4,
+     20
+    ],
+    "E5": [
+     10,
+     20
+    ],
+    "E6": [
+     7,
+     20
+    ]
+   },
+   "precision": 0.242,
+   "below_bar": true
+  },
+  "general_resurrection": {
+   "yes": 53,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     6,
+     20
+    ],
+    "E2": [
+     8,
+     20
+    ],
+    "E3": [
+     11,
+     20
+    ],
+    "E4": [
+     8,
+     20
+    ],
+    "E5": [
+     11,
+     20
+    ],
+    "E6": [
+     9,
+     20
+    ]
+   },
+   "precision": 0.442,
+   "below_bar": true
+  },
+  "infant_baptism": {
+   "yes": 87,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     13,
+     20
+    ],
+    "E2": [
+     14,
+     20
+    ],
+    "E3": [
+     18,
+     20
+    ],
+    "E4": [
+     14,
+     20
+    ],
+    "E5": [
+     14,
+     20
+    ],
+    "E6": [
+     14,
+     20
+    ]
+   },
+   "precision": 0.725,
+   "below_bar": true
+  },
+  "inner_light": {
+   "yes": 41,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     9,
+     20
+    ],
+    "E2": [
+     12,
+     20
+    ],
+    "E3": [
+     6,
+     20
+    ],
+    "E4": [
+     3,
+     20
+    ],
+    "E5": [
+     2,
+     20
+    ],
+    "E6": [
+     9,
+     20
+    ]
+   },
+   "precision": 0.342,
+   "below_bar": true
+  },
+  "justification": {
+   "yes": 82,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     16,
+     20
+    ],
+    "E2": [
+     14,
+     20
+    ],
+    "E3": [
+     17,
+     20
+    ],
+    "E4": [
+     14,
+     20
+    ],
+    "E5": [
+     11,
+     20
+    ],
+    "E6": [
+     10,
+     20
+    ]
+   },
+   "precision": 0.683,
+   "below_bar": true
+  },
+  "lay_preaching": {
+   "yes": 61,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     15,
+     20
+    ],
+    "E2": [
+     11,
+     20
+    ],
+    "E3": [
+     11,
+     20
+    ],
+    "E4": [
+     4,
+     20
+    ],
+    "E5": [
+     10,
+     20
+    ],
+    "E6": [
+     10,
+     20
+    ]
+   },
+   "precision": 0.508,
+   "below_bar": true
+  },
+  "marriage_divorce": {
+   "yes": 44,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     4,
+     20
+    ],
+    "E2": [
+     6,
+     20
+    ],
+    "E3": [
+     8,
+     20
+    ],
+    "E4": [
+     7,
+     20
+    ],
+    "E5": [
+     10,
+     20
+    ],
+    "E6": [
+     9,
+     20
+    ]
+   },
+   "precision": 0.367,
+   "below_bar": true
+  },
+  "millennium": {
+   "yes": 59,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     10,
+     20
+    ],
+    "E2": [
+     10,
+     20
+    ],
+    "E3": [
+     15,
+     20
+    ],
+    "E4": [
+     11,
+     20
+    ],
+    "E5": [
+     7,
+     20
+    ],
+    "E6": [
+     6,
+     20
+    ]
+   },
+   "precision": 0.492,
+   "below_bar": true
+  },
+  "missions_bible_societies": {
+   "yes": 48,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     2,
+     20
+    ],
+    "E2": [
+     0,
+     20
+    ],
+    "E3": [
+     6,
+     20
+    ],
+    "E4": [
+     10,
+     20
+    ],
+    "E5": [
+     13,
+     20
+    ],
+    "E6": [
+     17,
+     20
+    ]
+   },
+   "precision": 0.4,
+   "below_bar": true
+  },
+  "oaths_war": {
+   "yes": 90,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     13,
+     20
+    ],
+    "E2": [
+     15,
+     20
+    ],
+    "E3": [
+     15,
+     20
+    ],
+    "E4": [
+     11,
+     20
+    ],
+    "E5": [
+     18,
+     20
+    ],
+    "E6": [
+     18,
+     20
+    ]
+   },
+   "precision": 0.75,
+   "below_bar": true
+  },
+  "ordination": {
+   "yes": 46,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     7,
+     20
+    ],
+    "E2": [
+     9,
+     20
+    ],
+    "E3": [
+     9,
+     20
+    ],
+    "E4": [
+     7,
+     20
+    ],
+    "E5": [
+     9,
+     20
+    ],
+    "E6": [
+     5,
+     20
+    ]
+   },
+   "precision": 0.383,
+   "below_bar": true
+  },
+  "paid_clergy": {
+   "yes": 76,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     16,
+     20
+    ],
+    "E2": [
+     13,
+     20
+    ],
+    "E3": [
+     17,
+     20
+    ],
+    "E4": [
+     8,
+     20
+    ],
+    "E5": [
+     11,
+     20
+    ],
+    "E6": [
+     11,
+     20
+    ]
+   },
+   "precision": 0.633,
+   "below_bar": true
+  },
+  "penance": {
+   "yes": 37,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     6,
+     20
+    ],
+    "E2": [
+     8,
+     20
+    ],
+    "E3": [
+     4,
+     20
+    ],
+    "E4": [
+     7,
+     20
+    ],
+    "E5": [
+     3,
+     20
+    ],
+    "E6": [
+     9,
+     20
+    ]
+   },
+   "precision": 0.308,
+   "below_bar": true
+  },
+  "popery": {
+   "yes": 82,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     14,
+     20
+    ],
+    "E2": [
+     17,
+     20
+    ],
+    "E3": [
+     14,
+     20
+    ],
+    "E4": [
+     16,
+     20
+    ],
+    "E5": [
+     13,
+     20
+    ],
+    "E6": [
+     8,
+     20
+    ]
+   },
+   "precision": 0.683,
+   "below_bar": true
+  },
+  "regeneration": {
+   "yes": 101,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     15,
+     20
+    ],
+    "E2": [
+     17,
+     20
+    ],
+    "E3": [
+     15,
+     20
+    ],
+    "E4": [
+     17,
+     20
+    ],
+    "E5": [
+     19,
+     20
+    ],
+    "E6": [
+     18,
+     20
+    ]
+   },
+   "precision": 0.842,
+   "below_bar": false
+  },
+  "religious_experience": {
+   "yes": 53,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     6,
+     20
+    ],
+    "E2": [
+     6,
+     20
+    ],
+    "E3": [
+     13,
+     20
+    ],
+    "E4": [
+     11,
+     20
+    ],
+    "E5": [
+     11,
+     20
+    ],
+    "E6": [
+     6,
+     20
+    ]
+   },
+   "precision": 0.442,
+   "below_bar": true
+  },
+  "repentance": {
+   "yes": 78,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     13,
+     20
+    ],
+    "E2": [
+     11,
+     20
+    ],
+    "E3": [
+     15,
+     20
+    ],
+    "E4": [
+     14,
+     20
+    ],
+    "E5": [
+     14,
+     20
+    ],
+    "E6": [
+     11,
+     20
+    ]
+   },
+   "precision": 0.65,
+   "below_bar": true
+  },
+  "republican_government": {
+   "yes": 33,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     9,
+     20
+    ],
+    "E2": [
+     10,
+     20
+    ],
+    "E3": [
+     6,
+     20
+    ],
+    "E4": [
+     5,
+     20
+    ],
+    "E5": [
+     1,
+     20
+    ],
+    "E6": [
+     2,
+     20
+    ]
+   },
+   "precision": 0.275,
+   "below_bar": true
+  },
+  "revelation_ceased": {
+   "yes": 9,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     3,
+     20
+    ],
+    "E2": [
+     1,
+     20
+    ],
+    "E3": [
+     2,
+     20
+    ],
+    "E4": [
+     0,
+     20
+    ],
+    "E5": [
+     0,
+     20
+    ],
+    "E6": [
+     3,
+     20
+    ]
+   },
+   "precision": 0.075,
+   "below_bar": true
+  },
+  "revivals": {
+   "yes": 48,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     1,
+     20
+    ],
+    "E2": [
+     1,
+     20
+    ],
+    "E3": [
+     8,
+     20
+    ],
+    "E4": [
+     8,
+     20
+    ],
+    "E5": [
+     13,
+     20
+    ],
+    "E6": [
+     17,
+     20
+    ]
+   },
+   "precision": 0.4,
+   "below_bar": true
+  },
+  "rights_of_man": {
+   "yes": 56,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     11,
+     20
+    ],
+    "E2": [
+     10,
+     20
+    ],
+    "E3": [
+     14,
+     20
+    ],
+    "E4": [
+     7,
+     20
+    ],
+    "E5": [
+     7,
+     20
+    ],
+    "E6": [
+     7,
+     20
+    ]
+   },
+   "precision": 0.467,
+   "below_bar": true
+  },
+  "sabbath": {
+   "yes": 67,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     9,
+     20
+    ],
+    "E2": [
+     16,
+     20
+    ],
+    "E3": [
+     13,
+     20
+    ],
+    "E4": [
+     11,
+     20
+    ],
+    "E5": [
+     10,
+     20
+    ],
+    "E6": [
+     8,
+     20
+    ]
+   },
+   "precision": 0.558,
+   "below_bar": true
+  },
+  "slavery": {
+   "yes": 60,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     1,
+     20
+    ],
+    "E2": [
+     4,
+     20
+    ],
+    "E3": [
+     15,
+     20
+    ],
+    "E4": [
+     14,
+     20
+    ],
+    "E5": [
+     14,
+     20
+    ],
+    "E6": [
+     12,
+     20
+    ]
+   },
+   "precision": 0.5,
+   "below_bar": true
+  },
+  "soul_state": {
+   "yes": 20,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     3,
+     20
+    ],
+    "E2": [
+     2,
+     20
+    ],
+    "E3": [
+     4,
+     20
+    ],
+    "E4": [
+     6,
+     20
+    ],
+    "E5": [
+     4,
+     20
+    ],
+    "E6": [
+     1,
+     20
+    ]
+   },
+   "precision": 0.167,
+   "below_bar": true
+  },
+  "temperance": {
+   "yes": 68,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     8,
+     20
+    ],
+    "E2": [
+     12,
+     20
+    ],
+    "E3": [
+     16,
+     20
+    ],
+    "E4": [
+     13,
+     20
+    ],
+    "E5": [
+     9,
+     20
+    ],
+    "E6": [
+     10,
+     20
+    ]
+   },
+   "precision": 0.567,
+   "below_bar": true
+  },
+  "transubstantiation": {
+   "yes": 73,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     12,
+     20
+    ],
+    "E2": [
+     14,
+     20
+    ],
+    "E3": [
+     10,
+     20
+    ],
+    "E4": [
+     11,
+     20
+    ],
+    "E5": [
+     12,
+     20
+    ],
+    "E6": [
+     14,
+     20
+    ]
+   },
+   "precision": 0.608,
+   "below_bar": true
+  },
+  "trinity": {
+   "yes": 96,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     13,
+     20
+    ],
+    "E2": [
+     16,
+     20
+    ],
+    "E3": [
+     17,
+     20
+    ],
+    "E4": [
+     18,
+     20
+    ],
+    "E5": [
+     15,
+     20
+    ],
+    "E6": [
+     17,
+     20
+    ]
+   },
+   "precision": 0.8,
+   "below_bar": false
+  },
+  "universal_salvation": {
+   "yes": 31,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     2,
+     20
+    ],
+    "E2": [
+     2,
+     20
+    ],
+    "E3": [
+     5,
+     20
+    ],
+    "E4": [
+     7,
+     20
+    ],
+    "E5": [
+     6,
+     20
+    ],
+    "E6": [
+     9,
+     20
+    ]
+   },
+   "precision": 0.258,
+   "below_bar": true
+  },
+  "who_may_baptize": {
+   "yes": 12,
+   "n": 120,
+   "by_era": {
+    "E1": [
+     1,
+     20
+    ],
+    "E2": [
+     4,
+     20
+    ],
+    "E3": [
+     0,
+     20
+    ],
+    "E4": [
+     4,
+     20
+    ],
+    "E5": [
+     3,
+     20
+    ],
+    "E6": [
+     0,
+     20
+    ]
+   },
+   "precision": 0.1,
+   "below_bar": true
+  }
+ },
+ "agreement": {
+  "model": "opus",
+  "post_hoc": true,
+  "items": 300,
+  "unreadable": 0,
+  "observed": 0.95,
+  "kappa": 0.9,
+  "yes_first": 0.527,
+  "yes_second": 0.517
+ },
+ "settings_sha256": "8846cbed89c588b7888892f8a5aa388d0f5943cb9025d57949b3e53a26fcde73",
+ "config_sha256": "a6091d2e57c366faf67e2282c1d0babe25bbfe856d98451dae4c04b917744d52",
+ "commit": "8ceeba4f877c8c48766dc476f9296d026331080d"
 }
