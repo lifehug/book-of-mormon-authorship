@@ -115,3 +115,16 @@ def test_precision_report_never_counts_unreadable_replies():
     assert res["topics"]["fasting"]["precision"] == 1.0
     assert res["below_bar"] == []
     assert "simulated" in res["judging"]
+
+
+def test_agreement_kappa_and_unreadable():
+    from lab.debates3 import agree_jobs, agreement
+
+    jobs = [{"id": f"t|E1|w|{i}", "prompt": "p"} for i in range(10)]
+    js = agree_jobs(jobs, 4, 1)
+    assert len(js) == 4 and all(j["id"].endswith("#2") for j in js)
+    first = [{"id": f"t|E1|w|{i}", "reply": "YES" if i < 5 else "NO"} for i in range(10)]
+    second = [{"id": f"t|E1|w|{i}#2", "reply": "YES" if i < 5 else "NO"} for i in range(9)]
+    second.append({"id": "t|E1|w|9#2", "reply": "maybe"})
+    a = agreement(first, second)
+    assert a["items"] == 9 and a["unreadable"] == 1 and a["kappa"] == 1.0

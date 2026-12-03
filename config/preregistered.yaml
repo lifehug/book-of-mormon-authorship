@@ -2727,6 +2727,8 @@ lab:                              # the research lab (exploratory tooling; reads
       ocr_1815_1829: {years: [1815, 1829], not_source: tcp}
     precision_sample: 20           # rule precision: hits per topic per era drawn (seeded) for reading
     precision_min: 0.8             # a rule below this is rewritten once or dropped, recorded, and Part A rerun
+    precision_agree_n: 300         # 2026-12-03 (post hoc, after the sonnet answers): precision questions asked again of a second model (seeded sample) for agreement
+    precision_agree_model: opus
     translation_years: [1815, 1829]   # control: catalog-marked translations (lab.translation.translation_title) printed in these years
     translation_written_before: 1700  # whose catalogued author died before this year
     translations_n: 20

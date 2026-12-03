@@ -24,6 +24,7 @@ Usage::
     python -m lab.debates3 run          # check, then (if passed) the book and controls -> data/lab/debates/result_v3.json
     python -m lab.debates3 precision    # rule-precision samples and judge jobs (not run) -> private folder
     python -m lab.debates3 precision-score  # read the judged precision answers -> data/lab/debates/precision_v3.json
+    python -m lab.debates3 precision-agree  # a seeded sample of those questions for a second model (post hoc)
     python -m lab.debates3 partb        # Part B judge jobs (only after the check passed; not run) -> private folder
     python -m lab.debates3 partb-score  # read Part B answers, if any -> data/lab/debates/partb_v3.json
 """  # noqa: E501
@@ -57,6 +58,8 @@ REVELATION_BOOK_1 = Path("data/private/candidates/js-1828-1829-revelations.jsonl
 TCP = Path("data/catalog/tcp.jsonl")
 PRECISION_JOBS = CARD / "precision_jobs_v3.jsonl"
 PRECISION_ANSWERS = CARD / "precision_answers_v3.jsonl"
+AGREE_JOBS = CARD / "precision_agree_jobs_v3.jsonl"  # second model, seeded sample (post hoc)
+AGREE_ANSWERS = CARD / "precision_agree_answers_v3.jsonl"
 PRECISION_UNPARSED = LOGS / "debates3_precision_unparsed.jsonl"  # local, untracked: raw replies
 JUDGING = "simulated judging by an AI model (lab.judge; one judge, no human reading)"
 VOGEL = "not replicated until the source is bought (Metcalfe, ed., New Approaches, 1993)"
@@ -927,6 +930,35 @@ def precision_report(jobs: list[dict], answers: list[dict], d: dict) -> tuple[di
     return res, bad
 
 
+def agree_jobs(jobs: list[dict], n: int, seed: int) -> list[dict]:
+    """A seeded sample of the precision questions, asked again (id + ``#2``) of a second model."""
+    rng = np.random.default_rng(seed)
+    pick = sorted(rng.choice(len(jobs), min(n, len(jobs)), replace=False).tolist())
+    return [{**jobs[i], "id": jobs[i]["id"] + "#2"} for i in pick]
+
+
+def agreement(answers: list[dict], second: list[dict]) -> dict:
+    """Cohen's kappa between the first and second model's readable YES/NO on the same questions
+    (simulated judging); unreadable replies on either side are left out and counted."""
+    first = {a["id"]: parse_yes_no(a["reply"]) for a in answers}
+    pairs, unread = [], 0
+    for a in {b["id"]: b for b in second}.values():
+        x, y = first.get(a["id"][:-2]), parse_yes_no(a["reply"])
+        if x is None or y is None:
+            unread += 1
+            continue
+        pairs.append((x, y))
+    n = len(pairs)
+    if not n:
+        return {"items": 0, "unreadable": unread}
+    po = sum(x == y for x, y in pairs) / n
+    p1, p2 = sum(x == "YES" for x, _ in pairs) / n, sum(y == "YES" for _, y in pairs) / n
+    pe = p1 * p2 + (1 - p1) * (1 - p2)
+    k = (po - pe) / (1 - pe) if pe < 1 else 1.0
+    return {"items": n, "unreadable": unread, "observed": round(po, 3), "kappa": round(k, 3),
+            "yes_first": round(p1, 3), "yes_second": round(p2, 3)}  # fmt: skip
+
+
 def precision_score(cfg: dict) -> int:
     d = settings(cfg)
     jobs = read_jsonl(PRECISION_JOBS)
@@ -936,6 +968,9 @@ def precision_score(cfg: dict) -> int:
     path = OUT / "precision_v3.json"
     old = json.loads(path.read_text()) if path.exists() else {}
     keep = {k: old[k] for k in ("samples", "hits_by_topic_era") if k in old}
+    if AGREE_ANSWERS.exists():
+        ag = agreement(read_jsonl(PRECISION_ANSWERS), read_jsonl(AGREE_ANSWERS))
+        res["agreement"] = {"model": d["precision_agree_model"], "post_hoc": True, **ag}
     write(path, stamp({**keep, **res}, cfg))
     print(json.dumps({"counts": res["counts"], "below_bar": res["below_bar"],
                       "precision": {t: p["precision"] for t, p in res["topics"].items()}},
@@ -1000,13 +1035,20 @@ def scan_state(rows: list[dict], scan: dict) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["topics", "scan", "replicate", "check", "run", "precision",
-                                    "precision-score", "partb", "partb-score"])  # fmt: skip
+    cmds = ["topics", "scan", "replicate", "check", "run", "precision", "precision-score",
+            "precision-agree", "partb", "partb-score"]  # fmt: skip
+    ap.add_argument("cmd", choices=cmds)
     a = ap.parse_args(argv)
     cfg = config.load()
     d = settings(cfg)
     if a.cmd == "precision-score":
         return precision_score(cfg)
+    if a.cmd == "precision-agree":
+        d = settings(cfg)
+        js = agree_jobs(read_jsonl(PRECISION_JOBS), d["precision_agree_n"], d["seed"])
+        out(AGREE_JOBS).write_text("".join(json.dumps(j, ensure_ascii=False) + "\n" for j in js))
+        print(f"{len(js)} questions -> {AGREE_JOBS}")
+        return 0
     if a.cmd == "topics":
         allt, camp = topics_file(cfg)
         write(OUT / "topics_v3.json", stamp(allt, cfg))
