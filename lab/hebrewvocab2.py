@@ -323,17 +323,25 @@ def habit_list(cfg: dict, ctx: dict) -> dict:
                 habits[w] = {"forms": groups[w], "phrases": [list(x) for x in ok]}
                 row["listed"] = True
         rows.append(row)
+    head = {w: h for h, ws in groups.items() for w in ws}
     known = {
         k: {
-            "first": a.get(k),
-            "second": b.get(k),
+            "asked_as": head.get(k),
+            "first": a.get(head.get(k, k)),
+            "second": b.get(head.get(k, k)),
             "passes": all(
                 x is not None and x[0] == "PHRASE" and x[1] and _close(x[1], want)
-                for x in (a.get(k), b.get(k))
+                for x in (a.get(head.get(k, k)), b.get(head.get(k, k)))
             ),
         }
         for k, want in s["known"].items()
     }
+    # Post hoc (after the first model missed the known answers): the second model alone.
+    opus_only = {}
+    for w in both:
+        cb, pb = b[w]
+        if cb == "PHRASE" and pb and ngram_count(ot_toks, HV.tokens(pb)) >= s["min_ot_phrase"]:
+            opus_only[w] = {"forms": groups[w], "phrases": [HV.tokens(pb)]}
     return {
         "candidates": len(groups),
         "answered_by_both": len(both),
@@ -343,6 +351,7 @@ def habit_list(cfg: dict, ctx: dict) -> dict:
         "known_answers": known,
         "known_passed": all(v["passes"] for v in known.values()),
         "listed": habits,
+        "listed_second_model_only_post_hoc": opus_only,
         "rows": rows,
     }
 
@@ -581,18 +590,26 @@ def score(cfg: dict) -> dict:
         "anything",
     }
     hl = habit_list(cfg, ctx)
-    res["A_habits"] = {k: v for k, v in hl.items() if k != "listed"}
-    res["A_habits"]["listed"] = {
-        h: {"forms": v["forms"], "phrases": [" ".join(p) for p in v["phrases"]]}
-        for h, v in hl["listed"].items()
-    }
-    if hl["known_passed"] and hl["listed"]:
-        cnt = Counts(hl["listed"], ctx["w"]["min_stem"])
-        texts = texts_for_counts(cfg, ctx)
-        texts["sermons_pooled"] = sermons_pooled(cfg)
-        res["A_counts"] = {n: cnt.count(t) for n, t in texts.items() if t}
-    else:
-        res["A_counts"] = "not counted: a known answer missed (or nothing listed)"
+    res["A_habits"] = {k: v for k, v in hl.items() if not k.startswith("listed")}
+    for key in ("listed", "listed_second_model_only_post_hoc"):
+        res["A_habits"][key] = {
+            h: {"forms": v["forms"], "phrases": [" ".join(p) for p in v["phrases"]]}
+            for h, v in hl[key].items()
+        }
+    texts = texts_for_counts(cfg, ctx)
+    texts["sermons_pooled"] = sermons_pooled(cfg)
+    res["A_counts_status"] = (
+        "a result: both known answers held for both models"
+        if hl["known_passed"]
+        else "a description, not a result: a known answer missed for at least one model"
+    )
+    pairs = [
+        ("listed", "A_counts"),
+        ("listed_second_model_only_post_hoc", "A_counts_second_model_only_post_hoc"),
+    ]
+    for key, name in pairs:
+        cnt = Counts(hl[key], ctx["w"]["min_stem"]) if hl[key] else None
+        res[name] = {n: cnt.count(t) for n, t in texts.items() if t} if cnt else None
     res["design3_again"] = medians(cfg, ctx)
     tr = top_reading(cfg)
     res["B_top50"] = tr

@@ -1,0 +1,10975 @@
+{
+ "card": "data/private/lab/owner/2026-12-04-hebrew-vocabulary-whats-left/card.md",
+ "judging": "simulated judging by an AI model (sonnet, then opus blind); no person read anything",
+ "A_habits": {
+  "candidates": 420,
+  "answered_by_both": 420,
+  "kappa": 0.5306,
+  "first_counts": {
+   "SINGLE": 142,
+   "PHRASE": 16,
+   "NONE": 262
+  },
+  "second_counts": {
+   "SINGLE": 224,
+   "NONE": 164,
+   "PHRASE": 32
+  },
+  "known_answers": {
+   "parents": {
+    "asked_as": "parent",
+    "first": [
+     "NONE",
+     null
+    ],
+    "second": [
+     "PHRASE",
+     "father and mother"
+    ],
+    "passes": false
+   },
+   "grandfather": {
+    "asked_as": "grandfather",
+    "first": [
+     "NONE",
+     null
+    ],
+    "second": [
+     "PHRASE",
+     "father's father"
+    ],
+    "passes": false
+   }
+  },
+  "known_passed": false,
+  "rows": [
+   {
+    "word": "abstain",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "accusers",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "across",
+    "first": "PHRASE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "administer",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "adoption",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "affixed",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "alms",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "amazement",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "amity",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "animals",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "ans",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "anxiety",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "ap",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "apostle",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "around",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "arrive",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "assist",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "assistance",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "atone",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "attack",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "attempt",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "attitude",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "author",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "await",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "awakened",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "awful",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "baptise",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "baptism",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "barbarous",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "barges",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "beckoned",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "beforehand",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "belief",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "blasphemer",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "block",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "bloodshed",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "bodily",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "bottomless",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "breastwork",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "broke",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "c",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "carnal",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "cavity",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "cement",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "centre",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "centurion",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "captains of hundreds": 8
+    },
+    "listed": true
+   },
+   {
+    "word": "charity",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "cheerfulness",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "merry heart": 4
+    },
+    "listed": true
+   },
+   {
+    "word": "choked",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "church",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "cimeter",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "circumspectly",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "circumstances",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "citizens",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "men of the city": 14
+    },
+    "listed": true
+   },
+   {
+    "word": "claim",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "clubs",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "cock",
+    "first": "SINGLE",
+    "second": "NONE"
+   },
+   {
+    "word": "combination",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "commence",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "commencement",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "communicate",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "con",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "concupiscence",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "condemnation",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "confined",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "conflict",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "conquer",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "conscience",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "consequences",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "consigned",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "construct",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "converse",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "conversion",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "correspondence",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "corruptible",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "countrymen",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "children of thy people": 8
+    },
+    "listed": true
+   },
+   {
+    "word": "cousin",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "uncle's son": 4
+    },
+    "listed": true
+   },
+   {
+    "word": "creation",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "crew",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "cross",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "crow",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "crucify",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "cumber",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "damnation",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "damned",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "danger",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "dangerous",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "de",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "depend",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "descendant",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "descent",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "design",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "despitefully",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "dethrone",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "devlish",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "devout",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "difficult",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "difficulty",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "director",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "disbelieve",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "believed not": 5
+    },
+    "listed": true
+   },
+   {
+    "word": "discourse",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "disobedience",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "disposition",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "dissensions",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "dissented",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "dissenters",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "dissention",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "distance",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "distinguished",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "disturbance",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "dug",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "dwindle",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "earthly",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "earthy",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "easily",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "easiness",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "edifying",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "effectual",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "election",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "elements",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "elephants",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "embassy",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "enable",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "encircle",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "encompassed",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "endless",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "no end": 5
+    },
+    "listed": true
+   },
+   {
+    "word": "engraven",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "entire",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "entrusted",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "envyings",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "epistle",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "eternally",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "example",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "excess",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "exclaim",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "excuse",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "exhort",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "exhortation",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "existence",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "expedient",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "expences",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "experiment",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "explain",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "exposed",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "fables",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "faculties",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "farewell",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "fatigue",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "fellowservant",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "ferocious",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "fervent",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "final",
+    "first": "SINGLE",
+    "second": "NONE"
+   },
+   {
+    "word": "finally",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "firmness",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "firstly",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "followers",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "forever",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "fortifications",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "fragments",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "freemen",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "frightened",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "furlongs",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "future",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "gainsay",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "gentle",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "gladly",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "glance",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "glut",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "godliness",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "gospel",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "graffed",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "graft",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "grandfather",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "grasp",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "gulf",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "hall",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "happiness",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "harmless",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "harrass",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "has",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "heavenly",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "hereof",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "highly",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "hilt",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "honest",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "honestly",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "honourably",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "idolaters",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "immediately",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "immortal",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "immortality",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "impossible",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "impotent",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "incorruptible",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "incorruption",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "indebted",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "inequality",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "infested",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "inflicted",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "inquire",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "inso",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "inspired",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "instances",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "intention",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "invisible",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "journied",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "judgement",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "knowl",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "labourers",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "lake",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "lamanite",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "lasciviousness",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "lately",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "lawyers",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "licence",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "limbs",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "listeth",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "malice",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "malicious",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "management",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "manfully",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "manifestation",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "mansions",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "marvelous",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "matchless",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "mediator",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "ment",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "merits",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "ministration",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "miraculous",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "mote",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "moulten",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "murderous",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "mustard",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "mystery",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "nature",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "nearly",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "necessity",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "neglect",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "nephite",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "nobility",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "nothingness",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "nourishment",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "numberless",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "without number": 11
+    },
+    "listed": true
+   },
+   {
+    "word": "numerous",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "obedience",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "object",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "obliged",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "ofttimes",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "many times": 4
+    },
+    "listed": true
+   },
+   {
+    "word": "omnipotent",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "opportunity",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "opposition",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "ore",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "overcame",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "overpower",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "overshadowing",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "owe",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "palsy",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "paradise",
+    "first": "SINGLE",
+    "second": "NONE"
+   },
+   {
+    "word": "parent",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "partake",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "partaken",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "particular",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "particularly",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "partook",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "patience",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "slow to anger": 8,
+     "patient in spirit": 1
+    },
+    "listed": true
+   },
+   {
+    "word": "pence",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "penitent",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "penny",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "perdition",
+    "first": "SINGLE",
+    "second": "NONE"
+   },
+   {
+    "word": "performance",
+    "first": "SINGLE",
+    "second": "NONE"
+   },
+   {
+    "word": "perhaps",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "period",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "permitted",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "persist",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "pestilent",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "plainness",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "plunder",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "poisonous",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "popular",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "possible",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "preparatory",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "preservation",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "pretended",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "priestcraft",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "privately",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "privilege",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "probation",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "probationary",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "proceedings",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "profession",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "progress",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "proof",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "property",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "propitiation",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "prostrate",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "protect",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "publican",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "publick",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "purity",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "racked",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "re",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "reader",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "readiness",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "real",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "reclaim",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "regulations",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "relate",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "relief",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "religion",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "remission",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "remorse",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "representation",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "requisite",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "resolved",
+    "first": "SINGLE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "restoration",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "resurrection",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "retreat",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "revelation",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "rudeness",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "rust",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "sacred",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "salutation",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "sanctification",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "sar",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "sarea",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "scene",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "seashore",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "sea shore": 7
+    },
+    "listed": true
+   },
+   {
+    "word": "sect",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "security",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "selected",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "selves",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "senate",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "senum",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "serious",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "shamefaced",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "shameless",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "sharpness",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "shewn",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "show",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "shown",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "shrink",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "signify",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "sober",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "soberness",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "soften",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "sometimes",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "sooner",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "spacious",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "speechless",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "spiritually",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "spotless",
+    "first": "PHRASE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "sprang",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "stabbed",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "started",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "statues",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "steadfast",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "steadfastness",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "steadiness",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "stratagem",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "strict",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "strictly",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "stubborness",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "subject",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "submissive",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "sufferings",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "superscription",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "supper",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "supply",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "support",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "supreme",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "surround",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "swollen",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "tame",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "temperance",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "temporal",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "temporally",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "testament",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "tetrarch",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "threatnings",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "tight",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "tolerable",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "torment",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "tradition",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "traitor",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "transpired",
+    "first": "SINGLE",
+    "second": "NONE"
+   },
+   {
+    "word": "type",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "unable",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "unavoidably",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "unbelief",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "unbelievers",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "unbelieving",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "uncircumcision",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "undertaken",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "unfeigned",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "unfold",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "unfruitful",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "ungodliness",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "unknown",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "not known": 31,
+     "which ye have not known": 2
+    },
+    "listed": true
+   },
+   {
+    "word": "unlearned",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "unquenchable",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "shall not be quenched": 7
+    },
+    "listed": true
+   },
+   {
+    "word": "unruly",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "unshaken",
+    "first": "PHRASE",
+    "second": "PHRASE",
+    "phrases": {
+     "not be moved": 10,
+     "not moved": 1
+    },
+    "listed": true
+   },
+   {
+    "word": "unspeakable",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "unthankful",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "unworthy",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "usurp",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "utterance",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "vary",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "vehemently",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "virtue",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "visionary",
+    "first": "NONE",
+    "second": "PHRASE"
+   },
+   {
+    "word": "wade",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "weakness",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "wedding",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "whiteness",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "wo",
+    "first": "SINGLE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "worried",
+    "first": "NONE",
+    "second": "SINGLE"
+   },
+   {
+    "word": "wretch",
+    "first": "NONE",
+    "second": "NONE"
+   },
+   {
+    "word": "yourself",
+    "first": "NONE",
+    "second": "SINGLE"
+   }
+  ],
+  "listed": {
+   "centurion": {
+    "forms": [
+     "centurion"
+    ],
+    "phrases": [
+     "captains of hundreds"
+    ]
+   },
+   "cheerfulness": {
+    "forms": [
+     "cheerfulness"
+    ],
+    "phrases": [
+     "merry heart"
+    ]
+   },
+   "citizens": {
+    "forms": [
+     "citizens"
+    ],
+    "phrases": [
+     "men of the city"
+    ]
+   },
+   "countrymen": {
+    "forms": [
+     "countrymen"
+    ],
+    "phrases": [
+     "children of thy people"
+    ]
+   },
+   "cousin": {
+    "forms": [
+     "cousin"
+    ],
+    "phrases": [
+     "uncle s son"
+    ]
+   },
+   "disbelieve": {
+    "forms": [
+     "disbelieve"
+    ],
+    "phrases": [
+     "believed not"
+    ]
+   },
+   "endless": {
+    "forms": [
+     "endless"
+    ],
+    "phrases": [
+     "no end"
+    ]
+   },
+   "numberless": {
+    "forms": [
+     "numberless"
+    ],
+    "phrases": [
+     "without number"
+    ]
+   },
+   "ofttimes": {
+    "forms": [
+     "ofttimes"
+    ],
+    "phrases": [
+     "many times"
+    ]
+   },
+   "patience": {
+    "forms": [
+     "patience"
+    ],
+    "phrases": [
+     "slow to anger"
+    ]
+   },
+   "seashore": {
+    "forms": [
+     "seashore"
+    ],
+    "phrases": [
+     "sea shore"
+    ]
+   },
+   "unknown": {
+    "forms": [
+     "unknown"
+    ],
+    "phrases": [
+     "not known"
+    ]
+   },
+   "unquenchable": {
+    "forms": [
+     "unquenchable"
+    ],
+    "phrases": [
+     "shall not be quenched"
+    ]
+   },
+   "unshaken": {
+    "forms": [
+     "unshaken"
+    ],
+    "phrases": [
+     "not be moved"
+    ]
+   }
+  },
+  "listed_second_model_only_post_hoc": {
+   "centurion": {
+    "forms": [
+     "centurion"
+    ],
+    "phrases": [
+     "captains of hundreds"
+    ]
+   },
+   "cheerfulness": {
+    "forms": [
+     "cheerfulness"
+    ],
+    "phrases": [
+     "merry heart"
+    ]
+   },
+   "citizens": {
+    "forms": [
+     "citizens"
+    ],
+    "phrases": [
+     "men of the city"
+    ]
+   },
+   "countrymen": {
+    "forms": [
+     "countrymen"
+    ],
+    "phrases": [
+     "children of thy people"
+    ]
+   },
+   "cousin": {
+    "forms": [
+     "cousin"
+    ],
+    "phrases": [
+     "uncle s son"
+    ]
+   },
+   "disbelieve": {
+    "forms": [
+     "disbelieve"
+    ],
+    "phrases": [
+     "believed not"
+    ]
+   },
+   "endless": {
+    "forms": [
+     "endless"
+    ],
+    "phrases": [
+     "no end"
+    ]
+   },
+   "farewell": {
+    "forms": [
+     "farewell"
+    ],
+    "phrases": [
+     "go in peace"
+    ]
+   },
+   "followers": {
+    "forms": [
+     "followers"
+    ],
+    "phrases": [
+     "at his feet"
+    ]
+   },
+   "gladly": {
+    "forms": [
+     "gladly"
+    ],
+    "phrases": [
+     "with gladness"
+    ]
+   },
+   "godliness": {
+    "forms": [
+     "godliness"
+    ],
+    "phrases": [
+     "the fear of the lord"
+    ]
+   },
+   "heavenly": {
+    "forms": [
+     "heavenly"
+    ],
+    "phrases": [
+     "of heaven"
+    ]
+   },
+   "manfully": {
+    "forms": [
+     "manfully"
+    ],
+    "phrases": [
+     "like men"
+    ]
+   },
+   "matchless": {
+    "forms": [
+     "matchless"
+    ],
+    "phrases": [
+     "none like"
+    ]
+   },
+   "numberless": {
+    "forms": [
+     "numberless"
+    ],
+    "phrases": [
+     "without number"
+    ]
+   },
+   "ofttimes": {
+    "forms": [
+     "ofttimes"
+    ],
+    "phrases": [
+     "many times"
+    ]
+   },
+   "parent": {
+    "forms": [
+     "parent",
+     "parents"
+    ],
+    "phrases": [
+     "father and mother"
+    ]
+   },
+   "resolved": {
+    "forms": [
+     "resolved"
+    ],
+    "phrases": [
+     "set his face"
+    ]
+   },
+   "seashore": {
+    "forms": [
+     "seashore"
+    ],
+    "phrases": [
+     "sea shore"
+    ]
+   },
+   "unable": {
+    "forms": [
+     "unable"
+    ],
+    "phrases": [
+     "not able"
+    ]
+   },
+   "unquenchable": {
+    "forms": [
+     "unquenchable"
+    ],
+    "phrases": [
+     "shall not be quenched"
+    ]
+   },
+   "unshaken": {
+    "forms": [
+     "unshaken"
+    ],
+    "phrases": [
+     "not be moved"
+    ]
+   },
+   "visionary": {
+    "forms": [
+     "visionary"
+    ],
+    "phrases": [
+     "dreamer of dreams"
+    ]
+   }
+  }
+ },
+ "A_counts_status": "a description, not a result: a known answer missed for at least one model",
+ "A_counts": {
+  "kjv_ot": {
+   "words": 612571,
+   "single_total": 0,
+   "phrase_total": 126,
+   "single_share": 0.0,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 14,
+   "habits_used": 14,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 8
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 4
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 14
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 8
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 4
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 5
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 5
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 11
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 4
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 8
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 7
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 31
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 7
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 10
+    }
+   }
+  },
+  "kjv_nt": {
+   "words": 180771,
+   "single_total": 80,
+   "phrase_total": 29,
+   "single_share": 0.7339,
+   "habits_single_ahead": 8,
+   "habits_phrase_ahead": 5,
+   "habits_used": 13,
+   "by_habit": {
+    "centurion": {
+     "single": 24,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 1,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 1,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 2,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 2,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 14
+    },
+    "endless": {
+     "single": 2,
+     "phrase": 1
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 3,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 34,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unknown": {
+     "single": 9,
+     "phrase": 10
+    },
+    "unquenchable": {
+     "single": 2,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 1
+    }
+   }
+  },
+  "young_ot": {
+   "words": 606051,
+   "single_total": 1,
+   "phrase_total": 198,
+   "single_share": 0.005,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 8,
+   "habits_used": 8,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 13
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 3
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 10
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 3
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 5
+    },
+    "patience": {
+     "single": 1,
+     "phrase": 11
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 6
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 147
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "book_of_mormon_before_christ": {
+   "words": 207729,
+   "single_total": 72,
+   "phrase_total": 24,
+   "single_share": 0.75,
+   "habits_single_ahead": 7,
+   "habits_phrase_ahead": 2,
+   "habits_used": 9,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 3,
+     "phrase": 1
+    },
+    "endless": {
+     "single": 16,
+     "phrase": 4
+    },
+    "numberless": {
+     "single": 4,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 13
+    },
+    "patience": {
+     "single": 17,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 22,
+     "phrase": 2
+    },
+    "unknown": {
+     "single": 3,
+     "phrase": 4
+    },
+    "unquenchable": {
+     "single": 4,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 3,
+     "phrase": 0
+    }
+   }
+  },
+  "book_of_mormon_3_nephi": {
+   "words": 22263,
+   "single_total": 2,
+   "phrase_total": 0,
+   "single_share": 1.0,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 0,
+   "habits_used": 1,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 2,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "translations:jasher_1840": {
+   "words": 164425,
+   "single_total": 2,
+   "phrase_total": 31,
+   "single_share": 0.0606,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 6,
+   "habits_used": 7,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 2,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 5
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 2
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 6
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 1
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 10
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 7
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "translations:thomson_1808_ot": {
+   "words": 611919,
+   "single_total": 24,
+   "phrase_total": 101,
+   "single_share": 0.192,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 10,
+   "habits_used": 13,
+   "by_habit": {
+    "centurion": {
+     "single": 5,
+     "phrase": 14
+    },
+    "cheerfulness": {
+     "single": 3,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 4,
+     "phrase": 13
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 8
+    },
+    "cousin": {
+     "single": 1,
+     "phrase": 1
+    },
+    "disbelieve": {
+     "single": 3,
+     "phrase": 1
+    },
+    "endless": {
+     "single": 3,
+     "phrase": 7
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 4
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 4,
+     "phrase": 5
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 16
+    },
+    "unknown": {
+     "single": 1,
+     "phrase": 22
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 4
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 6
+    }
+   }
+  },
+  "translations:thomson_1808_nt": {
+   "words": 188335,
+   "single_total": 78,
+   "phrase_total": 13,
+   "single_share": 0.8571,
+   "habits_single_ahead": 9,
+   "habits_phrase_ahead": 3,
+   "habits_used": 13,
+   "by_habit": {
+    "centurion": {
+     "single": 23,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 2,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 5,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 2,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 2,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 9,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 2,
+     "phrase": 2
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 1
+    },
+    "patience": {
+     "single": 23,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 3
+    },
+    "unknown": {
+     "single": 8,
+     "phrase": 4
+    },
+    "unquenchable": {
+     "single": 2,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 1
+    }
+   }
+  },
+  "translations:josephus_antiquities_old_testament_times": {
+   "words": 293850,
+   "single_total": 69,
+   "phrase_total": 18,
+   "single_share": 0.7931,
+   "habits_single_ahead": 7,
+   "habits_phrase_ahead": 4,
+   "habits_used": 12,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 9
+    },
+    "cheerfulness": {
+     "single": 1,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 22,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 24,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 3,
+     "phrase": 1
+    },
+    "disbelieve": {
+     "single": 9,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 1
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 2
+    },
+    "patience": {
+     "single": 6,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unknown": {
+     "single": 3,
+     "phrase": 3
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 1,
+     "phrase": 0
+    }
+   }
+  },
+  "translations:josephus_antiquities_later_times": {
+   "words": 241140,
+   "single_total": 106,
+   "phrase_total": 12,
+   "single_share": 0.8983,
+   "habits_single_ahead": 8,
+   "habits_phrase_ahead": 4,
+   "habits_used": 12,
+   "by_habit": {
+    "centurion": {
+     "single": 10,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 1,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 61,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 15,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 6,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 2,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 4
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 2
+    },
+    "patience": {
+     "single": 6,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unknown": {
+     "single": 4,
+     "phrase": 5
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 1,
+     "phrase": 0
+    }
+   }
+  },
+  "translations:josephus_wars": {
+   "words": 234992,
+   "single_total": 109,
+   "phrase_total": 14,
+   "single_share": 0.8862,
+   "habits_single_ahead": 8,
+   "habits_phrase_ahead": 3,
+   "habits_used": 11,
+   "by_habit": {
+    "centurion": {
+     "single": 18,
+     "phrase": 1
+    },
+    "cheerfulness": {
+     "single": 1,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 46,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 27,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 4,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 2,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 4
+    },
+    "patience": {
+     "single": 8,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 4
+    },
+    "unknown": {
+     "single": 2,
+     "phrase": 3
+    },
+    "unquenchable": {
+     "single": 1,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "translations:koran_sale": {
+   "words": 422914,
+   "single_total": 124,
+   "phrase_total": 48,
+   "single_share": 0.7209,
+   "habits_single_ahead": 8,
+   "habits_phrase_ahead": 2,
+   "habits_used": 10,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 4,
+     "phrase": 1
+    },
+    "countrymen": {
+     "single": 7,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 7,
+     "phrase": 1
+    },
+    "disbelieve": {
+     "single": 39,
+     "phrase": 38
+    },
+    "endless": {
+     "single": 2,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 48,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unknown": {
+     "single": 16,
+     "phrase": 4
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 2
+    }
+   }
+  },
+  "imitations:americanrevoluti00snow": {
+   "words": 66221,
+   "single_total": 1,
+   "phrase_total": 5,
+   "single_share": 0.1667,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 2,
+   "habits_used": 2,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 1,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 3
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:bib_fict_4103140": {
+   "words": 38210,
+   "single_total": 0,
+   "phrase_total": 3,
+   "single_share": 0.0,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 3,
+   "habits_used": 3,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 1
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 1
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:bim_eighteenth-century_the-chronicle-of-the-kin_dodsley-robert_1741": {
+   "words": 7694,
+   "single_total": 0,
+   "phrase_total": 0,
+   "single_share": null,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 0,
+   "habits_used": 0,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:bookofnullificat00char": {
+   "words": 14977,
+   "single_total": 6,
+   "phrase_total": 2,
+   "single_share": 0.75,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 1,
+   "habits_used": 2,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 1,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 5,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:chroniclesoferib02ocon": {
+   "words": 129170,
+   "single_total": 9,
+   "phrase_total": 7,
+   "single_share": 0.5625,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 2,
+   "habits_used": 3,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 1
+    },
+    "ofttimes": {
+     "single": 7,
+     "phrase": 1
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 2,
+     "phrase": 5
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:firstbooknapole00gruagoog": {
+   "words": 22109,
+   "single_total": 1,
+   "phrase_total": 2,
+   "single_share": 0.3333,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 2,
+   "habits_used": 3,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 1
+    },
+    "numberless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:firstbookofameri00unse": {
+   "words": 9635,
+   "single_total": 0,
+   "phrase_total": 1,
+   "single_share": 0.0,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 1,
+   "habits_used": 1,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 1
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:A Chronicle of the Chiefs of Muttonville - White Griswold - 1830": {
+   "words": 933,
+   "single_total": 1,
+   "phrase_total": 1,
+   "single_share": 0.5,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 1,
+   "habits_used": 2,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 1
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 1,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Chapter 37th - 1782": {
+   "words": 633,
+   "single_total": 0,
+   "phrase_total": 1,
+   "single_share": 0.0,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 1,
+   "habits_used": 1,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 1
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Chronicles - Massachusetts Centinal - 1786": {
+   "words": 0,
+   "single_total": 0,
+   "phrase_total": 0,
+   "single_share": null,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 0,
+   "habits_used": 0,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Chronicles of Andrew - Jesse Denson - 1815": {
+   "words": 8219,
+   "single_total": 4,
+   "phrase_total": 1,
+   "single_share": 0.8,
+   "habits_single_ahead": 4,
+   "habits_phrase_ahead": 1,
+   "habits_used": 5,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 1,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 1,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unknown": {
+     "single": 1,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Chronicles of Nathan Ben Saddi - 1758": {
+   "words": 3095,
+   "single_total": 1,
+   "phrase_total": 0,
+   "single_share": 1.0,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 0,
+   "habits_used": 1,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 1,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Chronicles, The Maryland Journal - 1766": {
+   "words": 0,
+   "single_total": 0,
+   "phrase_total": 0,
+   "single_share": null,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 0,
+   "habits_used": 0,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:History of Anti-Christ - Elias Smith - 1811": {
+   "words": 15736,
+   "single_total": 1,
+   "phrase_total": 0,
+   "single_share": 1.0,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 0,
+   "habits_used": 1,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Parable Against Persecution - Benjamin Franklin - 1755": {
+   "words": 405,
+   "single_total": 0,
+   "phrase_total": 0,
+   "single_share": null,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 0,
+   "habits_used": 0,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Reformer Chronicles - 1832": {
+   "words": 692,
+   "single_total": 0,
+   "phrase_total": 0,
+   "single_share": null,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 0,
+   "habits_used": 0,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The Book of America - 1766": {
+   "words": 2684,
+   "single_total": 1,
+   "phrase_total": 0,
+   "single_share": 1.0,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 0,
+   "habits_used": 1,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 1,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The Book of Preferment - Horace Walpole - 1742": {
+   "words": 3021,
+   "single_total": 1,
+   "phrase_total": 2,
+   "single_share": 0.3333,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 1,
+   "habits_used": 2,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 2
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 1,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The Fall of Samuel the Squomicutite - 1763": {
+   "words": 695,
+   "single_total": 0,
+   "phrase_total": 0,
+   "single_share": null,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 0,
+   "habits_used": 0,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The First Book of the American Chronicles - John Leacock - 1775": {
+   "words": 14676,
+   "single_total": 4,
+   "phrase_total": 2,
+   "single_share": 0.6667,
+   "habits_single_ahead": 3,
+   "habits_phrase_ahead": 2,
+   "habits_used": 5,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 1
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 2,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 1,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unknown": {
+     "single": 1,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The First Book of the Chronicles of John - 1812": {
+   "words": 831,
+   "single_total": 2,
+   "phrase_total": 0,
+   "single_share": 1.0,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 0,
+   "habits_used": 2,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 1,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 1,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The French Gasconade Defeated - 1743": {
+   "words": 903,
+   "single_total": 0,
+   "phrase_total": 0,
+   "single_share": null,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 0,
+   "habits_used": 0,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "decoys:view_of_the_hebrews_1825": {
+   "words": 105336,
+   "single_total": 18,
+   "phrase_total": 1,
+   "single_share": 0.9474,
+   "habits_single_ahead": 5,
+   "habits_phrase_ahead": 1,
+   "habits_used": 6,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 1,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 1,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 1
+    },
+    "patience": {
+     "single": 1,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 14,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "decoys:late_war_1816": {
+   "words": 55517,
+   "single_total": 31,
+   "phrase_total": 9,
+   "single_share": 0.775,
+   "habits_single_ahead": 3,
+   "habits_phrase_ahead": 3,
+   "habits_used": 6,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 2
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 25,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 1,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unknown": {
+     "single": 4,
+     "phrase": 5
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "revelations:js_revelation_book_1": {
+   "words": 73190,
+   "single_total": 8,
+   "phrase_total": 15,
+   "single_share": 0.3478,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 6,
+   "habits_used": 8,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 3
+    },
+    "endless": {
+     "single": 1,
+     "phrase": 2
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 2
+    },
+    "patience": {
+     "single": 4,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 4
+    },
+    "unquenchable": {
+     "single": 3,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 3
+    }
+   }
+  },
+  "revelations:js_later_revelations": {
+   "words": 62128,
+   "single_total": 7,
+   "phrase_total": 11,
+   "single_share": 0.3889,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 5,
+   "habits_used": 7,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 1
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 2
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 2
+    },
+    "patience": {
+     "single": 4,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 3
+    },
+    "unquenchable": {
+     "single": 3,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 3
+    }
+   }
+  },
+  "book_of_moses:visions_of_moses_1830": {
+   "words": 1386,
+   "single_total": 4,
+   "phrase_total": 3,
+   "single_share": 0.5714,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 1,
+   "habits_used": 3,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 2,
+     "phrase": 1
+    },
+    "numberless": {
+     "single": 2,
+     "phrase": 1
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "book_of_moses:ot_revision_1": {
+   "words": 25520,
+   "single_total": 5,
+   "phrase_total": 11,
+   "single_share": 0.3125,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 4,
+   "habits_used": 6,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 2
+    },
+    "endless": {
+     "single": 3,
+     "phrase": 2
+    },
+    "numberless": {
+     "single": 2,
+     "phrase": 1
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "book_of_moses:ot_revision_2": {
+   "words": 41819,
+   "single_total": 5,
+   "phrase_total": 15,
+   "single_share": 0.25,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 6,
+   "habits_used": 8,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 3
+    },
+    "endless": {
+     "single": 3,
+     "phrase": 2
+    },
+    "numberless": {
+     "single": 2,
+     "phrase": 1
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "patience": {
+     "single": 0,
+     "phrase": 1
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unknown": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 2
+    }
+   }
+  },
+  "sermons_pooled": {
+   "words": 26415386,
+   "single_total": 8635,
+   "phrase_total": 1341,
+   "single_share": 0.8656,
+   "habits_single_ahead": 12,
+   "habits_phrase_ahead": 2,
+   "habits_used": 14,
+   "by_habit": {
+    "centurion": {
+     "single": 263,
+     "phrase": 8
+    },
+    "cheerfulness": {
+     "single": 250,
+     "phrase": 15
+    },
+    "citizens": {
+     "single": 532,
+     "phrase": 17
+    },
+    "countrymen": {
+     "single": 487,
+     "phrase": 7
+    },
+    "cousin": {
+     "single": 107,
+     "phrase": 3
+    },
+    "disbelieve": {
+     "single": 239,
+     "phrase": 139
+    },
+    "endless": {
+     "single": 2489,
+     "phrase": 255
+    },
+    "numberless": {
+     "single": 240,
+     "phrase": 54
+    },
+    "ofttimes": {
+     "single": 25,
+     "phrase": 216
+    },
+    "patience": {
+     "single": 2036,
+     "phrase": 79
+    },
+    "seashore": {
+     "single": 9,
+     "phrase": 58
+    },
+    "unknown": {
+     "single": 1718,
+     "phrase": 411
+    },
+    "unquenchable": {
+     "single": 106,
+     "phrase": 13
+    },
+    "unshaken": {
+     "single": 134,
+     "phrase": 66
+    }
+   }
+  }
+ },
+ "A_counts_second_model_only_post_hoc": {
+  "kjv_ot": {
+   "words": 612571,
+   "single_total": 0,
+   "phrase_total": 310,
+   "single_share": 0.0,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 23,
+   "habits_used": 23,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 8
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 4
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 14
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 8
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 4
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 5
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 5
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 8
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 8
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 10
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 26
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 110
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 5
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 19
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 11
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 4
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 3
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 4
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 7
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 27
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 7
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 10
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 3
+    }
+   }
+  },
+  "kjv_nt": {
+   "words": 180771,
+   "single_total": 117,
+   "phrase_total": 114,
+   "single_share": 0.5065,
+   "habits_single_ahead": 10,
+   "habits_phrase_ahead": 9,
+   "habits_used": 20,
+   "by_habit": {
+    "centurion": {
+     "single": 24,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 1,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 1,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 2,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 2,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 14
+    },
+    "endless": {
+     "single": 2,
+     "phrase": 1
+    },
+    "farewell": {
+     "single": 4,
+     "phrase": 5
+    },
+    "followers": {
+     "single": 8,
+     "phrase": 10
+    },
+    "gladly": {
+     "single": 8,
+     "phrase": 2
+    },
+    "godliness": {
+     "single": 15,
+     "phrase": 1
+    },
+    "heavenly": {
+     "single": 23,
+     "phrase": 59
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 1
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 3,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 21,
+     "phrase": 8
+    },
+    "resolved": {
+     "single": 1,
+     "phrase": 1
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 8
+    },
+    "unquenchable": {
+     "single": 2,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 1
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "young_ot": {
+   "words": 606051,
+   "single_total": 8,
+   "phrase_total": 192,
+   "single_share": 0.04,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 13,
+   "habits_used": 14,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 13
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 3
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 10
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 7
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 10
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 4
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 17
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 2
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 14
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 3
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 5
+    },
+    "parent": {
+     "single": 3,
+     "phrase": 1
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 6
+    },
+    "unable": {
+     "single": 5,
+     "phrase": 97
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "book_of_mormon_before_christ": {
+   "words": 207729,
+   "single_total": 103,
+   "phrase_total": 62,
+   "single_share": 0.6242,
+   "habits_single_ahead": 12,
+   "habits_phrase_ahead": 4,
+   "habits_used": 17,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 3,
+     "phrase": 1
+    },
+    "endless": {
+     "single": 16,
+     "phrase": 4
+    },
+    "farewell": {
+     "single": 7,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 5,
+     "phrase": 1
+    },
+    "gladly": {
+     "single": 3,
+     "phrase": 3
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 5
+    },
+    "heavenly": {
+     "single": 3,
+     "phrase": 31
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 8,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 4,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 13
+    },
+    "parent": {
+     "single": 20,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 2,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 22,
+     "phrase": 2
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unquenchable": {
+     "single": 4,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 3,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 3,
+     "phrase": 0
+    }
+   }
+  },
+  "book_of_mormon_3_nephi": {
+   "words": 22263,
+   "single_total": 2,
+   "phrase_total": 6,
+   "single_share": 0.25,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 3,
+   "habits_used": 4,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 2,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 1
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 4
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "translations:jasher_1840": {
+   "words": 164425,
+   "single_total": 45,
+   "phrase_total": 68,
+   "single_share": 0.3982,
+   "habits_single_ahead": 3,
+   "habits_phrase_ahead": 10,
+   "habits_used": 14,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 2,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 5
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 2
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 2
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 1
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 2
+    },
+    "heavenly": {
+     "single": 2,
+     "phrase": 19
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 1,
+     "phrase": 1
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 6
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 1
+    },
+    "parent": {
+     "single": 2,
+     "phrase": 15
+    },
+    "resolved": {
+     "single": 30,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 10
+    },
+    "unable": {
+     "single": 8,
+     "phrase": 4
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "translations:thomson_1808_ot": {
+   "words": 611919,
+   "single_total": 35,
+   "phrase_total": 275,
+   "single_share": 0.1129,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 18,
+   "habits_used": 22,
+   "by_habit": {
+    "centurion": {
+     "single": 5,
+     "phrase": 14
+    },
+    "cheerfulness": {
+     "single": 3,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 4,
+     "phrase": 13
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 8
+    },
+    "cousin": {
+     "single": 1,
+     "phrase": 1
+    },
+    "disbelieve": {
+     "single": 3,
+     "phrase": 1
+    },
+    "endless": {
+     "single": 3,
+     "phrase": 7
+    },
+    "farewell": {
+     "single": 1,
+     "phrase": 8
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 6
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 12
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 20
+    },
+    "heavenly": {
+     "single": 2,
+     "phrase": 116
+    },
+    "manfully": {
+     "single": 3,
+     "phrase": 10
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 8
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 4
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 2,
+     "phrase": 5
+    },
+    "resolved": {
+     "single": 2,
+     "phrase": 2
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 16
+    },
+    "unable": {
+     "single": 6,
+     "phrase": 12
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 4
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 6
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 2
+    }
+   }
+  },
+  "translations:thomson_1808_nt": {
+   "words": 188335,
+   "single_total": 114,
+   "phrase_total": 73,
+   "single_share": 0.6096,
+   "habits_single_ahead": 10,
+   "habits_phrase_ahead": 8,
+   "habits_used": 20,
+   "by_habit": {
+    "centurion": {
+     "single": 23,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 2,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 5,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 2,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 2,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 9,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 2,
+     "phrase": 2
+    },
+    "farewell": {
+     "single": 4,
+     "phrase": 5
+    },
+    "followers": {
+     "single": 4,
+     "phrase": 9
+    },
+    "gladly": {
+     "single": 2,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 6,
+     "phrase": 1
+    },
+    "heavenly": {
+     "single": 27,
+     "phrase": 33
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 2
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 1
+    },
+    "parent": {
+     "single": 22,
+     "phrase": 7
+    },
+    "resolved": {
+     "single": 1,
+     "phrase": 1
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 3
+    },
+    "unable": {
+     "single": 1,
+     "phrase": 6
+    },
+    "unquenchable": {
+     "single": 2,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 1
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "translations:josephus_antiquities_old_testament_times": {
+   "words": 293850,
+   "single_total": 211,
+   "phrase_total": 71,
+   "single_share": 0.7482,
+   "habits_single_ahead": 12,
+   "habits_phrase_ahead": 5,
+   "habits_used": 18,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 9
+    },
+    "cheerfulness": {
+     "single": 1,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 22,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 24,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 3,
+     "phrase": 1
+    },
+    "disbelieve": {
+     "single": 9,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 2,
+     "phrase": 1
+    },
+    "followers": {
+     "single": 10,
+     "phrase": 3
+    },
+    "gladly": {
+     "single": 12,
+     "phrase": 3
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 3,
+     "phrase": 3
+    },
+    "manfully": {
+     "single": 1,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 1
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 2
+    },
+    "parent": {
+     "single": 48,
+     "phrase": 4
+    },
+    "resolved": {
+     "single": 69,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unable": {
+     "single": 6,
+     "phrase": 42
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 1,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "translations:josephus_antiquities_later_times": {
+   "words": 241140,
+   "single_total": 191,
+   "phrase_total": 47,
+   "single_share": 0.8025,
+   "habits_single_ahead": 13,
+   "habits_phrase_ahead": 4,
+   "habits_used": 17,
+   "by_habit": {
+    "centurion": {
+     "single": 10,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 1,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 61,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 15,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 6,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 2,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 4
+    },
+    "farewell": {
+     "single": 1,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 6,
+     "phrase": 1
+    },
+    "gladly": {
+     "single": 10,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 2,
+     "phrase": 1
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 2
+    },
+    "parent": {
+     "single": 3,
+     "phrase": 1
+    },
+    "resolved": {
+     "single": 71,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unable": {
+     "single": 2,
+     "phrase": 37
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 1,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "translations:josephus_wars": {
+   "words": 234992,
+   "single_total": 169,
+   "phrase_total": 48,
+   "single_share": 0.7788,
+   "habits_single_ahead": 12,
+   "habits_phrase_ahead": 4,
+   "habits_used": 16,
+   "by_habit": {
+    "centurion": {
+     "single": 18,
+     "phrase": 1
+    },
+    "cheerfulness": {
+     "single": 1,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 46,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 27,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 4,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 2,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 9,
+     "phrase": 1
+    },
+    "gladly": {
+     "single": 2,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 2
+    },
+    "manfully": {
+     "single": 3,
+     "phrase": 2
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 4
+    },
+    "parent": {
+     "single": 2,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 52,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 4
+    },
+    "unable": {
+     "single": 2,
+     "phrase": 32
+    },
+    "unquenchable": {
+     "single": 1,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "translations:koran_sale": {
+   "words": 422914,
+   "single_total": 271,
+   "phrase_total": 156,
+   "single_share": 0.6347,
+   "habits_single_ahead": 10,
+   "habits_phrase_ahead": 5,
+   "habits_used": 15,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 4,
+     "phrase": 1
+    },
+    "countrymen": {
+     "single": 7,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 7,
+     "phrase": 1
+    },
+    "disbelieve": {
+     "single": 39,
+     "phrase": 38
+    },
+    "endless": {
+     "single": 2,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 3,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 118,
+     "phrase": 1
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 7,
+     "phrase": 80
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 1
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 55,
+     "phrase": 5
+    },
+    "resolved": {
+     "single": 16,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unable": {
+     "single": 12,
+     "phrase": 25
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 2
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:americanrevoluti00snow": {
+   "words": 66221,
+   "single_total": 14,
+   "phrase_total": 9,
+   "single_share": 0.6087,
+   "habits_single_ahead": 5,
+   "habits_phrase_ahead": 3,
+   "habits_used": 8,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 1,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 1,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 1,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 1,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 5,
+     "phrase": 2
+    },
+    "manfully": {
+     "single": 1,
+     "phrase": 4
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 4,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:bib_fict_4103140": {
+   "words": 38210,
+   "single_total": 2,
+   "phrase_total": 12,
+   "single_share": 0.1429,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 4,
+   "habits_used": 6,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 1
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 1,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 3
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 1
+    },
+    "parent": {
+     "single": 1,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 7
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:bim_eighteenth-century_the-chronicle-of-the-kin_dodsley-robert_1741": {
+   "words": 7694,
+   "single_total": 1,
+   "phrase_total": 0,
+   "single_share": 1.0,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 0,
+   "habits_used": 1,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 1,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:bookofnullificat00char": {
+   "words": 14977,
+   "single_total": 45,
+   "phrase_total": 5,
+   "single_share": 0.9,
+   "habits_single_ahead": 5,
+   "habits_phrase_ahead": 3,
+   "habits_used": 8,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 1,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 5,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 33,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 1,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 1
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 2
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 4,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 1,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:chroniclesoferib02ocon": {
+   "words": 129170,
+   "single_total": 14,
+   "phrase_total": 6,
+   "single_share": 0.7,
+   "habits_single_ahead": 4,
+   "habits_phrase_ahead": 3,
+   "habits_used": 7,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 2,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 2,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 1
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 1
+    },
+    "ofttimes": {
+     "single": 7,
+     "phrase": 1
+    },
+    "parent": {
+     "single": 3,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 3
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:firstbooknapole00gruagoog": {
+   "words": 22109,
+   "single_total": 16,
+   "phrase_total": 28,
+   "single_share": 0.3636,
+   "habits_single_ahead": 6,
+   "habits_phrase_ahead": 5,
+   "habits_used": 11,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 1
+    },
+    "farewell": {
+     "single": 1,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 3,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 2
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 2
+    },
+    "heavenly": {
+     "single": 4,
+     "phrase": 22
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 5,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unable": {
+     "single": 1,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:firstbookofameri00unse": {
+   "words": 9635,
+   "single_total": 0,
+   "phrase_total": 2,
+   "single_share": 0.0,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 2,
+   "habits_used": 2,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 1
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 1
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:A Chronicle of the Chiefs of Muttonville - White Griswold - 1830": {
+   "words": 933,
+   "single_total": 0,
+   "phrase_total": 1,
+   "single_share": 0.0,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 1,
+   "habits_used": 1,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 1
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Chapter 37th - 1782": {
+   "words": 633,
+   "single_total": 0,
+   "phrase_total": 2,
+   "single_share": 0.0,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 2,
+   "habits_used": 2,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 1
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 1
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Chronicles - Massachusetts Centinal - 1786": {
+   "words": 0,
+   "single_total": 0,
+   "phrase_total": 0,
+   "single_share": null,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 0,
+   "habits_used": 0,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Chronicles of Andrew - Jesse Denson - 1815": {
+   "words": 8219,
+   "single_total": 4,
+   "phrase_total": 4,
+   "single_share": 0.5,
+   "habits_single_ahead": 3,
+   "habits_phrase_ahead": 2,
+   "habits_used": 6,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 1,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 2
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 1,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unable": {
+     "single": 1,
+     "phrase": 1
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Chronicles of Nathan Ben Saddi - 1758": {
+   "words": 3095,
+   "single_total": 1,
+   "phrase_total": 0,
+   "single_share": 1.0,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 0,
+   "habits_used": 1,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 1,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Chronicles, The Maryland Journal - 1766": {
+   "words": 0,
+   "single_total": 0,
+   "phrase_total": 0,
+   "single_share": null,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 0,
+   "habits_used": 0,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:History of Anti-Christ - Elias Smith - 1811": {
+   "words": 15736,
+   "single_total": 14,
+   "phrase_total": 2,
+   "single_share": 0.875,
+   "habits_single_ahead": 6,
+   "habits_phrase_ahead": 0,
+   "habits_used": 7,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 5,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 1,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 2,
+     "phrase": 2
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 2,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 2,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 1,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Parable Against Persecution - Benjamin Franklin - 1755": {
+   "words": 405,
+   "single_total": 0,
+   "phrase_total": 2,
+   "single_share": 0.0,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 2,
+   "habits_used": 2,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 1
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 1
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:Reformer Chronicles - 1832": {
+   "words": 692,
+   "single_total": 0,
+   "phrase_total": 1,
+   "single_share": 0.0,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 1,
+   "habits_used": 1,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 1
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The Book of America - 1766": {
+   "words": 2684,
+   "single_total": 2,
+   "phrase_total": 0,
+   "single_share": 1.0,
+   "habits_single_ahead": 1,
+   "habits_phrase_ahead": 0,
+   "habits_used": 1,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 2,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The Book of Preferment - Horace Walpole - 1742": {
+   "words": 3021,
+   "single_total": 2,
+   "phrase_total": 2,
+   "single_share": 0.5,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 1,
+   "habits_used": 3,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 2
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 1,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 1,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The Fall of Samuel the Squomicutite - 1763": {
+   "words": 695,
+   "single_total": 0,
+   "phrase_total": 0,
+   "single_share": null,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 0,
+   "habits_used": 0,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The First Book of the American Chronicles - John Leacock - 1775": {
+   "words": 14676,
+   "single_total": 5,
+   "phrase_total": 4,
+   "single_share": 0.5556,
+   "habits_single_ahead": 4,
+   "habits_phrase_ahead": 4,
+   "habits_used": 8,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 1
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 2,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 1,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 1
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 1,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 1,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The First Book of the Chronicles of John - 1812": {
+   "words": 831,
+   "single_total": 2,
+   "phrase_total": 0,
+   "single_share": 1.0,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 0,
+   "habits_used": 2,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 1,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 1,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "imitations:The French Gasconade Defeated - 1743": {
+   "words": 903,
+   "single_total": 0,
+   "phrase_total": 0,
+   "single_share": null,
+   "habits_single_ahead": 0,
+   "habits_phrase_ahead": 0,
+   "habits_used": 0,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "decoys:view_of_the_hebrews_1825": {
+   "words": 105336,
+   "single_total": 17,
+   "phrase_total": 17,
+   "single_share": 0.5,
+   "habits_single_ahead": 8,
+   "habits_phrase_ahead": 2,
+   "habits_used": 10,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 1,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 1,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 3,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 1,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 15
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 1
+    },
+    "parent": {
+     "single": 5,
+     "phrase": 1
+    },
+    "resolved": {
+     "single": 2,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 3,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "decoys:late_war_1816": {
+   "words": 55517,
+   "single_total": 39,
+   "phrase_total": 18,
+   "single_share": 0.6842,
+   "habits_single_ahead": 6,
+   "habits_phrase_ahead": 4,
+   "habits_used": 10,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 2
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 25,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 3,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 11
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 3
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 1,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 1,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 1,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unable": {
+     "single": 8,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "revelations:js_revelation_book_1": {
+   "words": 73190,
+   "single_total": 17,
+   "phrase_total": 44,
+   "single_share": 0.2787,
+   "habits_single_ahead": 4,
+   "habits_phrase_ahead": 8,
+   "habits_used": 12,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 3
+    },
+    "endless": {
+     "single": 1,
+     "phrase": 2
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 1
+    },
+    "godliness": {
+     "single": 2,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 7,
+     "phrase": 29
+    },
+    "manfully": {
+     "single": 1,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 2
+    },
+    "parent": {
+     "single": 3,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 3
+    },
+    "unquenchable": {
+     "single": 3,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 3
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "revelations:js_later_revelations": {
+   "words": 62128,
+   "single_total": 13,
+   "phrase_total": 38,
+   "single_share": 0.2549,
+   "habits_single_ahead": 4,
+   "habits_phrase_ahead": 7,
+   "habits_used": 11,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 1
+    },
+    "endless": {
+     "single": 0,
+     "phrase": 2
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 1
+    },
+    "godliness": {
+     "single": 2,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 4,
+     "phrase": 26
+    },
+    "manfully": {
+     "single": 1,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 2
+    },
+    "parent": {
+     "single": 3,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 3
+    },
+    "unquenchable": {
+     "single": 3,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 3
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "book_of_moses:visions_of_moses_1830": {
+   "words": 1386,
+   "single_total": 4,
+   "phrase_total": 3,
+   "single_share": 0.5714,
+   "habits_single_ahead": 2,
+   "habits_phrase_ahead": 1,
+   "habits_used": 3,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 0
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 0
+    },
+    "endless": {
+     "single": 2,
+     "phrase": 1
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 0
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 2,
+     "phrase": 1
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 0,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 1
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "book_of_moses:ot_revision_1": {
+   "words": 25520,
+   "single_total": 6,
+   "phrase_total": 40,
+   "single_share": 0.1304,
+   "habits_single_ahead": 3,
+   "habits_phrase_ahead": 7,
+   "habits_used": 10,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 2
+    },
+    "endless": {
+     "single": 3,
+     "phrase": 2
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 0
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 1
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 1
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 27
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 2,
+     "phrase": 1
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 1,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 0
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "book_of_moses:ot_revision_2": {
+   "words": 41819,
+   "single_total": 6,
+   "phrase_total": 49,
+   "single_share": 0.1091,
+   "habits_single_ahead": 3,
+   "habits_phrase_ahead": 9,
+   "habits_used": 12,
+   "by_habit": {
+    "centurion": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cheerfulness": {
+     "single": 0,
+     "phrase": 0
+    },
+    "citizens": {
+     "single": 0,
+     "phrase": 2
+    },
+    "countrymen": {
+     "single": 0,
+     "phrase": 0
+    },
+    "cousin": {
+     "single": 0,
+     "phrase": 0
+    },
+    "disbelieve": {
+     "single": 0,
+     "phrase": 3
+    },
+    "endless": {
+     "single": 3,
+     "phrase": 2
+    },
+    "farewell": {
+     "single": 0,
+     "phrase": 0
+    },
+    "followers": {
+     "single": 0,
+     "phrase": 1
+    },
+    "gladly": {
+     "single": 0,
+     "phrase": 1
+    },
+    "godliness": {
+     "single": 0,
+     "phrase": 4
+    },
+    "heavenly": {
+     "single": 0,
+     "phrase": 29
+    },
+    "manfully": {
+     "single": 0,
+     "phrase": 0
+    },
+    "matchless": {
+     "single": 0,
+     "phrase": 0
+    },
+    "numberless": {
+     "single": 2,
+     "phrase": 1
+    },
+    "ofttimes": {
+     "single": 0,
+     "phrase": 0
+    },
+    "parent": {
+     "single": 1,
+     "phrase": 0
+    },
+    "resolved": {
+     "single": 0,
+     "phrase": 0
+    },
+    "seashore": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unable": {
+     "single": 0,
+     "phrase": 2
+    },
+    "unquenchable": {
+     "single": 0,
+     "phrase": 0
+    },
+    "unshaken": {
+     "single": 0,
+     "phrase": 2
+    },
+    "visionary": {
+     "single": 0,
+     "phrase": 0
+    }
+   }
+  },
+  "sermons_pooled": {
+   "words": 26415386,
+   "single_total": 19946,
+   "phrase_total": 7603,
+   "single_share": 0.724,
+   "habits_single_ahead": 20,
+   "habits_phrase_ahead": 3,
+   "habits_used": 23,
+   "by_habit": {
+    "centurion": {
+     "single": 263,
+     "phrase": 8
+    },
+    "cheerfulness": {
+     "single": 250,
+     "phrase": 15
+    },
+    "citizens": {
+     "single": 532,
+     "phrase": 17
+    },
+    "countrymen": {
+     "single": 487,
+     "phrase": 7
+    },
+    "cousin": {
+     "single": 107,
+     "phrase": 3
+    },
+    "disbelieve": {
+     "single": 239,
+     "phrase": 139
+    },
+    "endless": {
+     "single": 2489,
+     "phrase": 255
+    },
+    "farewell": {
+     "single": 377,
+     "phrase": 53
+    },
+    "followers": {
+     "single": 1310,
+     "phrase": 296
+    },
+    "gladly": {
+     "single": 478,
+     "phrase": 104
+    },
+    "godliness": {
+     "single": 988,
+     "phrase": 213
+    },
+    "heavenly": {
+     "single": 5803,
+     "phrase": 5196
+    },
+    "manfully": {
+     "single": 42,
+     "phrase": 138
+    },
+    "matchless": {
+     "single": 202,
+     "phrase": 64
+    },
+    "numberless": {
+     "single": 240,
+     "phrase": 54
+    },
+    "ofttimes": {
+     "single": 25,
+     "phrase": 216
+    },
+    "parent": {
+     "single": 3876,
+     "phrase": 145
+    },
+    "resolved": {
+     "single": 1014,
+     "phrase": 28
+    },
+    "seashore": {
+     "single": 9,
+     "phrase": 58
+    },
+    "unable": {
+     "single": 822,
+     "phrase": 509
+    },
+    "unquenchable": {
+     "single": 106,
+     "phrase": 13
+    },
+    "unshaken": {
+     "single": 134,
+     "phrase": 66
+    },
+    "visionary": {
+     "single": 153,
+     "phrase": 6
+    }
+   }
+  }
+ },
+ "design3_again": {
+  "book": {
+   "words": 200460,
+   "blocks": 36,
+   "median": 199.0,
+   "min": 112.0,
+   "max": 416.0
+  },
+  "controls": {
+   "translations:jasher_1840": {
+    "words": 152070,
+    "blocks": 30,
+    "median": 184.0,
+    "min": 100.0,
+    "max": 1706.0
+   },
+   "translations:thomson_1808_ot": {
+    "words": 577172,
+    "blocks": 113,
+    "median": 320.0,
+    "min": 190.0,
+    "max": 542.0
+   },
+   "translations:thomson_1808_nt": {
+    "words": 179976,
+    "blocks": 35,
+    "median": 450.0,
+    "min": 256.0,
+    "max": 778.0
+   },
+   "translations:josephus_antiquities_old_testament_times": {
+    "words": 280812,
+    "blocks": 56,
+    "median": 450.0,
+    "min": 248.0,
+    "max": 934.0
+   },
+   "translations:josephus_antiquities_later_times": {
+    "words": 228906,
+    "blocks": 45,
+    "median": 688.0,
+    "min": 356.0,
+    "max": 1068.0
+   },
+   "translations:josephus_wars": {
+    "words": 225110,
+    "blocks": 45,
+    "median": 614.0,
+    "min": 450.0,
+    "max": 942.0
+   },
+   "translations:koran_sale": {
+    "words": 404878,
+    "blocks": 80,
+    "median": 1034.0,
+    "min": 786.0,
+    "max": 2476.0
+   },
+   "imitations:americanrevoluti00snow": {
+    "words": 64124,
+    "blocks": 12,
+    "median": 1205.0,
+    "min": 984.0,
+    "max": 2248.0
+   },
+   "imitations:bib_fict_4103140": {
+    "words": 34811,
+    "blocks": 6,
+    "median": 950.0,
+    "min": 870.0,
+    "max": 1380.0
+   },
+   "imitations:bim_eighteenth-century_the-chronicle-of-the-kin_dodsley-robert_1741": {
+    "words": 6970,
+    "blocks": 1,
+    "median": 2392.0,
+    "min": 2392.0,
+    "max": 2392.0
+   },
+   "imitations:bookofnullificat00char": {
+    "words": 14453,
+    "blocks": 2,
+    "median": 662.0,
+    "min": 608.0,
+    "max": 716.0
+   },
+   "imitations:chroniclesoferib02ocon": {
+    "words": 117526,
+    "blocks": 23,
+    "median": 456.0,
+    "min": 360.0,
+    "max": 818.0
+   },
+   "imitations:firstbooknapole00gruagoog": {
+    "words": 21776,
+    "blocks": 4,
+    "median": 1072.0,
+    "min": 866.0,
+    "max": 1242.0
+   },
+   "imitations:firstbookofameri00unse": {
+    "words": 9205,
+    "blocks": 1,
+    "median": 860.0,
+    "min": 860.0,
+    "max": 860.0
+   },
+   "imitations:A Chronicle of the Chiefs of Muttonville - White Griswold - 1830": {
+    "words": 901,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "imitations:Chapter 37th - 1782": {
+    "words": 620,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "imitations:Chronicles - Massachusetts Centinal - 1786": {
+    "words": 0,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "imitations:Chronicles of Andrew - Jesse Denson - 1815": {
+    "words": 7930,
+    "blocks": 1,
+    "median": 1036.0,
+    "min": 1036.0,
+    "max": 1036.0
+   },
+   "imitations:Chronicles of Nathan Ben Saddi - 1758": {
+    "words": 2966,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "imitations:Chronicles, The Maryland Journal - 1766": {
+    "words": 0,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "imitations:History of Anti-Christ - Elias Smith - 1811": {
+    "words": 14725,
+    "blocks": 2,
+    "median": 569.0,
+    "min": 390.0,
+    "max": 748.0
+   },
+   "imitations:Parable Against Persecution - Benjamin Franklin - 1755": {
+    "words": 376,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "imitations:Reformer Chronicles - 1832": {
+    "words": 676,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "imitations:The Book of America - 1766": {
+    "words": 2633,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "imitations:The Book of Preferment - Horace Walpole - 1742": {
+    "words": 2831,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "imitations:The Fall of Samuel the Squomicutite - 1763": {
+    "words": 605,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "imitations:The First Book of the American Chronicles - John Leacock - 1775": {
+    "words": 14120,
+    "blocks": 2,
+    "median": 575.0,
+    "min": 348.0,
+    "max": 802.0
+   },
+   "imitations:The First Book of the Chronicles of John - 1812": {
+    "words": 797,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "imitations:The French Gasconade Defeated - 1743": {
+    "words": 873,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "decoys:view_of_the_hebrews_1825": {
+    "words": 100477,
+    "blocks": 20,
+    "median": 1397.0,
+    "min": 966.0,
+    "max": 2318.0
+   },
+   "decoys:late_war_1816": {
+    "words": 54086,
+    "blocks": 10,
+    "median": 915.0,
+    "min": 846.0,
+    "max": 1762.0
+   },
+   "revelations:js_revelation_book_1": {
+    "words": 70508,
+    "blocks": 14,
+    "median": 594.0,
+    "min": 368.0,
+    "max": 750.0
+   },
+   "revelations:js_later_revelations": {
+    "words": 59986,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "book_of_moses:visions_of_moses_1830": {
+    "words": 1301,
+    "blocks": 0,
+    "median": null,
+    "min": null,
+    "max": null
+   },
+   "book_of_moses:ot_revision_1": {
+    "words": 23747,
+    "blocks": 4,
+    "median": 190.0,
+    "min": 84.0,
+    "max": 246.0
+   },
+   "book_of_moses:ot_revision_2": {
+    "words": 38400,
+    "blocks": 7,
+    "median": 240.0,
+    "min": 174.0,
+    "max": 870.0
+   }
+  },
+  "verdict": {
+   "answer": "within their range",
+   "book_median": 199.0,
+   "bars": {
+    "jasher": {
+     "median": 184.0,
+     "p_book_greater": 0.3191283953026507
+    },
+    "thomson_ot": {
+     "median": 320.0,
+     "p_book_greater": 0.9999999999999404
+    },
+    "josephus": {
+     "median": 450.0,
+     "p_book_greater": 0.9999999999999981
+    }
+   }
+  }
+ },
+ "B_top50": {
+  "words": 50,
+  "answered_by_both": 50,
+  "kappa": 0.7122,
+  "agreed": 43,
+  "agreed_counts": {
+   "GENUINE": 31,
+   "SPELLING": 7,
+   "FORM": 4,
+   "NOISE": 1
+  },
+  "by_word": {
+   "church": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "forever": {
+    "first": "SPELLING",
+    "second": "SPELLING"
+   },
+   "judgement": {
+    "first": "SPELLING",
+    "second": "SPELLING"
+   },
+   "has": {
+    "first": "GENUINE",
+    "second": "FORM"
+   },
+   "wo": {
+    "first": "SPELLING",
+    "second": "SPELLING"
+   },
+   "resurrection": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "expedient": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "numerous": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "perhaps": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "awful": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "baptized": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "support": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "unbelief": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "judgements": {
+    "first": "SPELLING",
+    "second": "SPELLING"
+   },
+   "epistle": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "engraven": {
+    "first": "FORM",
+    "second": "FORM"
+   },
+   "happiness": {
+    "first": "FORM",
+    "second": "FORM"
+   },
+   "traditions": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "descendant": {
+    "first": "FORM",
+    "second": "GENUINE"
+   },
+   "possible": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "commencement": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "partake": {
+    "first": "FORM",
+    "second": "FORM"
+   },
+   "seashore": {
+    "first": "SPELLING",
+    "second": "SPELLING"
+   },
+   "temporal": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "churches": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "mysteries": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "cross": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "sacred": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "shewn": {
+    "first": "FORM",
+    "second": "FORM"
+   },
+   "weakness": {
+    "first": "GENUINE",
+    "second": "FORM"
+   },
+   "parents": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "surrounded": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "encircled": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "patience": {
+    "first": "GENUINE",
+    "second": "FORM"
+   },
+   "dissenters": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "gospel": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "plainness": {
+    "first": "GENUINE",
+    "second": "FORM"
+   },
+   "restoration": {
+    "first": "GENUINE",
+    "second": "FORM"
+   },
+   "endless": {
+    "first": "GENUINE",
+    "second": "FORM"
+   },
+   "combinations": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "immediately": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "remission": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "c": {
+    "first": "NOISE",
+    "second": "NOISE"
+   },
+   "tradition": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "inquire": {
+    "first": "SPELLING",
+    "second": "SPELLING"
+   },
+   "torment": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "dissentions": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "inquired": {
+    "first": "SPELLING",
+    "second": "SPELLING"
+   },
+   "charity": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   },
+   "administer": {
+    "first": "GENUINE",
+    "second": "GENUINE"
+   }
+  },
+  "read_as_inside": [
+   "c",
+   "engraven",
+   "forever",
+   "happiness",
+   "inquire",
+   "inquired",
+   "judgement",
+   "judgements",
+   "partake",
+   "seashore",
+   "shewn",
+   "wo"
+  ],
+  "medians_with_agreed_words_inside": {
+   "book": {
+    "words": 200460,
+    "blocks": 36,
+    "median": 179.0,
+    "min": 76.0,
+    "max": 362.0
+   },
+   "controls": {
+    "translations:jasher_1840": {
+     "words": 152070,
+     "blocks": 30,
+     "median": 183.0,
+     "min": 100.0,
+     "max": 1686.0
+    },
+    "translations:thomson_1808_ot": {
+     "words": 577172,
+     "blocks": 113,
+     "median": 312.0,
+     "min": 190.0,
+     "max": 542.0
+    },
+    "translations:thomson_1808_nt": {
+     "words": 179976,
+     "blocks": 35,
+     "median": 442.0,
+     "min": 250.0,
+     "max": 776.0
+    },
+    "translations:josephus_antiquities_old_testament_times": {
+     "words": 280812,
+     "blocks": 56,
+     "median": 443.0,
+     "min": 246.0,
+     "max": 918.0
+    },
+    "translations:josephus_antiquities_later_times": {
+     "words": 228906,
+     "blocks": 45,
+     "median": 660.0,
+     "min": 356.0,
+     "max": 1068.0
+    },
+    "translations:josephus_wars": {
+     "words": 225110,
+     "blocks": 45,
+     "median": 612.0,
+     "min": 450.0,
+     "max": 942.0
+    },
+    "translations:koran_sale": {
+     "words": 404878,
+     "blocks": 80,
+     "median": 1002.0,
+     "min": 762.0,
+     "max": 2438.0
+    },
+    "imitations:americanrevoluti00snow": {
+     "words": 64124,
+     "blocks": 12,
+     "median": 1199.0,
+     "min": 984.0,
+     "max": 2226.0
+    },
+    "imitations:bib_fict_4103140": {
+     "words": 34811,
+     "blocks": 6,
+     "median": 948.0,
+     "min": 870.0,
+     "max": 1370.0
+    },
+    "imitations:bim_eighteenth-century_the-chronicle-of-the-kin_dodsley-robert_1741": {
+     "words": 6970,
+     "blocks": 1,
+     "median": 2360.0,
+     "min": 2360.0,
+     "max": 2360.0
+    },
+    "imitations:bookofnullificat00char": {
+     "words": 14453,
+     "blocks": 2,
+     "median": 659.0,
+     "min": 606.0,
+     "max": 712.0
+    },
+    "imitations:chroniclesoferib02ocon": {
+     "words": 117526,
+     "blocks": 23,
+     "median": 456.0,
+     "min": 352.0,
+     "max": 786.0
+    },
+    "imitations:firstbooknapole00gruagoog": {
+     "words": 21776,
+     "blocks": 4,
+     "median": 1067.0,
+     "min": 842.0,
+     "max": 1236.0
+    },
+    "imitations:firstbookofameri00unse": {
+     "words": 9205,
+     "blocks": 1,
+     "median": 852.0,
+     "min": 852.0,
+     "max": 852.0
+    },
+    "imitations:A Chronicle of the Chiefs of Muttonville - White Griswold - 1830": {
+     "words": 901,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:Chapter 37th - 1782": {
+     "words": 620,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:Chronicles - Massachusetts Centinal - 1786": {
+     "words": 0,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:Chronicles of Andrew - Jesse Denson - 1815": {
+     "words": 7930,
+     "blocks": 1,
+     "median": 1036.0,
+     "min": 1036.0,
+     "max": 1036.0
+    },
+    "imitations:Chronicles of Nathan Ben Saddi - 1758": {
+     "words": 2966,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:Chronicles, The Maryland Journal - 1766": {
+     "words": 0,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:History of Anti-Christ - Elias Smith - 1811": {
+     "words": 14725,
+     "blocks": 2,
+     "median": 568.0,
+     "min": 388.0,
+     "max": 748.0
+    },
+    "imitations:Parable Against Persecution - Benjamin Franklin - 1755": {
+     "words": 376,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:Reformer Chronicles - 1832": {
+     "words": 676,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:The Book of America - 1766": {
+     "words": 2633,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:The Book of Preferment - Horace Walpole - 1742": {
+     "words": 2831,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:The Fall of Samuel the Squomicutite - 1763": {
+     "words": 605,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:The First Book of the American Chronicles - John Leacock - 1775": {
+     "words": 14120,
+     "blocks": 2,
+     "median": 571.0,
+     "min": 346.0,
+     "max": 796.0
+    },
+    "imitations:The First Book of the Chronicles of John - 1812": {
+     "words": 797,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:The French Gasconade Defeated - 1743": {
+     "words": 873,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "decoys:view_of_the_hebrews_1825": {
+     "words": 100477,
+     "blocks": 20,
+     "median": 1388.0,
+     "min": 960.0,
+     "max": 2314.0
+    },
+    "decoys:late_war_1816": {
+     "words": 54086,
+     "blocks": 10,
+     "median": 914.0,
+     "min": 844.0,
+     "max": 1758.0
+    },
+    "revelations:js_revelation_book_1": {
+     "words": 70508,
+     "blocks": 14,
+     "median": 563.0,
+     "min": 356.0,
+     "max": 696.0
+    },
+    "revelations:js_later_revelations": {
+     "words": 59986,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "book_of_moses:visions_of_moses_1830": {
+     "words": 1301,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "book_of_moses:ot_revision_1": {
+     "words": 23747,
+     "blocks": 4,
+     "median": 186.0,
+     "min": 72.0,
+     "max": 222.0
+    },
+    "book_of_moses:ot_revision_2": {
+     "words": 38400,
+     "blocks": 7,
+     "median": 216.0,
+     "min": 154.0,
+     "max": 862.0
+    }
+   },
+   "verdict": {
+    "answer": "within their range",
+    "book_median": 179.0,
+    "bars": {
+     "jasher": {
+      "median": 183.0,
+      "p_book_greater": 0.8024030342057913
+     },
+     "thomson_ot": {
+      "median": 312.0,
+      "p_book_greater": 0.9999999999999977
+     },
+     "josephus": {
+      "median": 443.0,
+      "p_book_greater": 0.9999999999999992
+     }
+    }
+   }
+  }
+ },
+ "C_paraphrase": {
+  "known_answer": {
+   "thomson_ot_windows": 1000,
+   "thomson_nt_windows": 1000,
+   "threshold": 0.0008,
+   "auc": 0.9957,
+   "auc_bar": 0.9,
+   "thomson_ot_flagged": 0.975,
+   "flag_bar": 0.5,
+   "thomson_nt_flagged": 0.05,
+   "passed": true
+  },
+  "model": "BAAI/bge-small-en-v1.5",
+  "set_aside": {
+   "book:1 Nephi": {
+    "windows": 585,
+    "set_aside": 431,
+    "share": 0.7368
+   },
+   "book:2 Nephi": {
+    "windows": 488,
+    "set_aside": 335,
+    "share": 0.6865
+   },
+   "book:Jacob": {
+    "windows": 230,
+    "set_aside": 143,
+    "share": 0.6217
+   },
+   "book:Enos": {
+    "windows": 30,
+    "set_aside": 21,
+    "share": 0.7
+   },
+   "book:Jarom": {
+    "windows": 19,
+    "set_aside": 11,
+    "share": 0.5789
+   },
+   "book:Omni": {
+    "windows": 36,
+    "set_aside": 29,
+    "share": 0.8056
+   },
+   "book:Words of Mormon": {
+    "windows": 22,
+    "set_aside": 17,
+    "share": 0.7727
+   },
+   "book:Mosiah": {
+    "windows": 723,
+    "set_aside": 529,
+    "share": 0.7317
+   },
+   "book:Alma": {
+    "windows": 2136,
+    "set_aside": 1466,
+    "share": 0.6863
+   },
+   "book:Helaman": {
+    "windows": 513,
+    "set_aside": 362,
+    "share": 0.7057
+   },
+   "book:Ether": {
+    "windows": 418,
+    "set_aside": 324,
+    "share": 0.7751
+   },
+   "jasher_1840": {
+    "windows": 4111,
+    "set_aside": 3768,
+    "share": 0.9166
+   },
+   "josephus_antiquities_old_testament_times": {
+    "windows": 7347,
+    "set_aside": 5907,
+    "share": 0.804
+   },
+   "josephus_antiquities_later_times": {
+    "windows": 6029,
+    "set_aside": 3555,
+    "share": 0.5897
+   },
+   "josephus_wars": {
+    "windows": 5875,
+    "set_aside": 3797,
+    "share": 0.6463
+   },
+   "koran_sale": {
+    "windows": 10573,
+    "set_aside": 6778,
+    "share": 0.6411
+   },
+   "americanrevoluti00snow": {
+    "windows": 1656,
+    "set_aside": 1331,
+    "share": 0.8037
+   },
+   "bib_fict_4103140": {
+    "windows": 956,
+    "set_aside": 872,
+    "share": 0.9121
+   },
+   "bim_eighteenth-century_the-chronicle-of-the-kin_dodsley-robert_1741": {
+    "windows": 193,
+    "set_aside": 149,
+    "share": 0.772
+   },
+   "bookofnullificat00char": {
+    "windows": 375,
+    "set_aside": 250,
+    "share": 0.6667
+   },
+   "chroniclesoferib02ocon": {
+    "windows": 3230,
+    "set_aside": 2596,
+    "share": 0.8037
+   },
+   "firstbooknapole00gruagoog": {
+    "windows": 553,
+    "set_aside": 437,
+    "share": 0.7902
+   },
+   "firstbookofameri00unse": {
+    "windows": 241,
+    "set_aside": 208,
+    "share": 0.8631
+   },
+   "A Chronicle of the Chiefs of Muttonville - White Griswold - 1830": {
+    "windows": 24,
+    "set_aside": 21,
+    "share": 0.875
+   },
+   "Chapter 37th - 1782": {
+    "windows": 16,
+    "set_aside": 13,
+    "share": 0.8125
+   },
+   "Chronicles - Massachusetts Centinal - 1786": {
+    "windows": 0,
+    "set_aside": 0,
+    "share": null
+   },
+   "Chronicles of Andrew - Jesse Denson - 1815": {
+    "windows": 206,
+    "set_aside": 181,
+    "share": 0.8786
+   },
+   "Chronicles of Nathan Ben Saddi - 1758": {
+    "windows": 78,
+    "set_aside": 61,
+    "share": 0.7821
+   },
+   "Chronicles, The Maryland Journal - 1766": {
+    "windows": 0,
+    "set_aside": 0,
+    "share": null
+   },
+   "History of Anti-Christ - Elias Smith - 1811": {
+    "windows": 394,
+    "set_aside": 142,
+    "share": 0.3604
+   },
+   "Parable Against Persecution - Benjamin Franklin - 1755": {
+    "windows": 11,
+    "set_aside": 9,
+    "share": 0.8182
+   },
+   "Reformer Chronicles - 1832": {
+    "windows": 18,
+    "set_aside": 11,
+    "share": 0.6111
+   },
+   "The Book of America - 1766": {
+    "windows": 68,
+    "set_aside": 52,
+    "share": 0.7647
+   },
+   "The Book of Preferment - Horace Walpole - 1742": {
+    "windows": 76,
+    "set_aside": 49,
+    "share": 0.6447
+   },
+   "The Fall of Samuel the Squomicutite - 1763": {
+    "windows": 18,
+    "set_aside": 16,
+    "share": 0.8889
+   },
+   "The First Book of the American Chronicles - John Leacock - 1775": {
+    "windows": 367,
+    "set_aside": 309,
+    "share": 0.842
+   },
+   "The First Book of the Chronicles of John - 1812": {
+    "windows": 21,
+    "set_aside": 14,
+    "share": 0.6667
+   },
+   "The French Gasconade Defeated - 1743": {
+    "windows": 23,
+    "set_aside": 20,
+    "share": 0.8696
+   },
+   "view_of_the_hebrews_1825": {
+    "windows": 2634,
+    "set_aside": 1823,
+    "share": 0.6921
+   },
+   "late_war_1816": {
+    "windows": 1388,
+    "set_aside": 1045,
+    "share": 0.7529
+   },
+   "js_revelation_book_1": {
+    "windows": 1830,
+    "set_aside": 1061,
+    "share": 0.5798
+   },
+   "js_later_revelations": {
+    "windows": 1599,
+    "set_aside": 989,
+    "share": 0.6185
+   },
+   "visions_of_moses_1830": {
+    "windows": 35,
+    "set_aside": 27,
+    "share": 0.7714
+   },
+   "ot_revision_1": {
+    "windows": 638,
+    "set_aside": 576,
+    "share": 0.9028
+   },
+   "ot_revision_2": {
+    "windows": 1046,
+    "set_aside": 963,
+    "share": 0.9207
+   }
+  },
+  "book_set_aside": {
+   "windows": 5200,
+   "set_aside": 3668
+  },
+  "medians_with_paraphrase_set_aside": {
+   "book": {
+    "words": 59384,
+    "blocks": 9,
+    "median": 230.0,
+    "min": 196.0,
+    "max": 320.0
+   },
+   "controls": {
+    "translations:jasher_1840": {
+     "words": 13031,
+     "blocks": 2,
+     "median": 471.0,
+     "min": 152.0,
+     "max": 790.0
+    },
+    "translations:thomson_1808_ot": {
+     "words": 577172,
+     "blocks": 113,
+     "median": 320.0,
+     "min": 190.0,
+     "max": 542.0
+    },
+    "translations:thomson_1808_nt": {
+     "words": 179976,
+     "blocks": 35,
+     "median": 450.0,
+     "min": 256.0,
+     "max": 778.0
+    },
+    "translations:josephus_antiquities_old_testament_times": {
+     "words": 56014,
+     "blocks": 11,
+     "median": 536.0,
+     "min": 466.0,
+     "max": 664.0
+    },
+    "translations:josephus_antiquities_later_times": {
+     "words": 94076,
+     "blocks": 18,
+     "median": 722.0,
+     "min": 454.0,
+     "max": 830.0
+    },
+    "translations:josephus_wars": {
+     "words": 79630,
+     "blocks": 15,
+     "median": 616.0,
+     "min": 544.0,
+     "max": 842.0
+    },
+    "translations:koran_sale": {
+     "words": 146540,
+     "blocks": 29,
+     "median": 1060.0,
+     "min": 850.0,
+     "max": 1876.0
+    },
+    "imitations:americanrevoluti00snow": {
+     "words": 12639,
+     "blocks": 2,
+     "median": 1139.0,
+     "min": 1128.0,
+     "max": 1150.0
+    },
+    "imitations:bib_fict_4103140": {
+     "words": 3103,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:bim_eighteenth-century_the-chronicle-of-the-kin_dodsley-robert_1741": {
+     "words": 1613,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:bookofnullificat00char": {
+     "words": 4801,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:chroniclesoferib02ocon": {
+     "words": 23269,
+     "blocks": 4,
+     "median": 446.0,
+     "min": 376.0,
+     "max": 538.0
+    },
+    "imitations:firstbooknapole00gruagoog": {
+     "words": 4589,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:firstbookofameri00unse": {
+     "words": 1263,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:A Chronicle of the Chiefs of Muttonville - White Griswold - 1830": {
+     "words": 120,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:Chapter 37th - 1782": {
+     "words": 110,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:Chronicles - Massachusetts Centinal - 1786": {
+     "words": 0,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:Chronicles of Andrew - Jesse Denson - 1815": {
+     "words": 966,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:Chronicles of Nathan Ben Saddi - 1758": {
+     "words": 655,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:Chronicles, The Maryland Journal - 1766": {
+     "words": 0,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:History of Anti-Christ - Elias Smith - 1811": {
+     "words": 9313,
+     "blocks": 1,
+     "median": 470.0,
+     "min": 470.0,
+     "max": 470.0
+    },
+    "imitations:Parable Against Persecution - Benjamin Franklin - 1755": {
+     "words": 78,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:Reformer Chronicles - 1832": {
+     "words": 244,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:The Book of America - 1766": {
+     "words": 594,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:The Book of Preferment - Horace Walpole - 1742": {
+     "words": 999,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:The Fall of Samuel the Squomicutite - 1763": {
+     "words": 67,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:The First Book of the American Chronicles - John Leacock - 1775": {
+     "words": 2220,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:The First Book of the Chronicles of John - 1812": {
+     "words": 257,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "imitations:The French Gasconade Defeated - 1743": {
+     "words": 115,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "decoys:view_of_the_hebrews_1825": {
+     "words": 31075,
+     "blocks": 6,
+     "median": 1462.0,
+     "min": 1258.0,
+     "max": 1604.0
+    },
+    "decoys:late_war_1816": {
+     "words": 13368,
+     "blocks": 2,
+     "median": 994.0,
+     "min": 892.0,
+     "max": 1096.0
+    },
+    "revelations:js_revelation_book_1": {
+     "words": 29694,
+     "blocks": 5,
+     "median": 586.0,
+     "min": 494.0,
+     "max": 654.0
+    },
+    "revelations:js_later_revelations": {
+     "words": 22740,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "book_of_moses:visions_of_moses_1830": {
+     "words": 297,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "book_of_moses:ot_revision_1": {
+     "words": 2368,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    },
+    "book_of_moses:ot_revision_2": {
+     "words": 3080,
+     "blocks": 0,
+     "median": null,
+     "min": null,
+     "max": null
+    }
+   },
+   "verdict": {
+    "answer": "within their range",
+    "book_median": 230.0,
+    "bars": {
+     "jasher": {
+      "median": 471.0,
+      "p_book_greater": 0.5470136681812268
+     },
+     "thomson_ot": {
+      "median": 320.0,
+      "p_book_greater": 0.9993970833801127
+     },
+     "josephus": {
+      "median": 536.0,
+      "p_book_greater": 0.9999276854541169
+     }
+    }
+   }
+  }
+ },
+ "stamp": {
+  "config_sha256": "d5fc58d9097b1f1a10722658f8073b2cc5899ddd62c4ac54e5c9c82b08afcfb2",
+  "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+  "registered": true,
+  "git_commit": "e90da60ffe6d9f23f8cbed98b1312580a282cf2c"
+ }
+}
