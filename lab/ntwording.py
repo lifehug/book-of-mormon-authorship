@@ -15,6 +15,7 @@ Usage::
 
     python -m lab.ntwording check     # known-answer checks only (leave-one-book-out; sermons)
     python -m lab.ntwording run       # -> data/lab/reruns/new_testament_wording/result.json
+    python -m lab.ntwording order     # calendar, dictation order or narrator? -> .../order.json
 """
 
 from __future__ import annotations
@@ -862,11 +863,187 @@ def run(cfg: dict) -> dict:
     return res
 
 
+# ------------------------------------------------------------------------ order (BOM-120's fit)
+
+
+def bom_paragraphs(uni: Universe, sizes: list[int], allowed: list[bool]) -> list[dict]:
+    """Every body paragraph with its labels, words and New Testament-only hits (start positions,
+    counted as ``measure`` counts them: maximal runs, none bridging two paragraphs)."""
+    labels = {
+        r["seq"]: r for r in map(json.loads, LABELS.read_text().splitlines()) if r["kind"] == "body"
+    }
+    rows = []
+    for r in map(json.loads, EDITION.read_text().splitlines()):
+        lab = labels.get(r["seq"])
+        if lab is None:
+            continue
+        w = tokens(r["text"])
+        nts = []
+        for pos, n, gid in scan(w, uni, sizes):
+            m = uni.masks[gid]
+            if allowed[gid] and m & uni.NT and not m & uni.OT:
+                nts.append((pos, pos + n, gid))
+        rows.append({
+            "seq": r["seq"], "book": r["book"], "chapter_1830": lab["chapter_1830"],
+            "quoted": (r["book"], lab["chapter_1830"]) in QUOTED, "narrator": lab["narrator"],
+            "dictation": lab["dictation_position"], "words": len(w),
+            "hits": [s for s, _e, _g in merge_runs(nts)],
+        })  # fmt: skip
+    return rows
+
+
+def hit_blocks(paras: list[dict], size: int) -> tuple[list[tuple[int, int]], list[dict]]:
+    """(hits, words without a hit) in consecutive blocks of ``size`` words, and where each block
+    starts (book, 1830 chapter). A hit belongs to the block holding its first word."""
+    rows: list[list[int]] = []
+    starts: list[dict] = []
+    pos = 0
+    for p in paras:
+        for i in range(p["words"]):
+            if (pos + i) % size == 0:
+                rows.append([0, 0])
+                starts.append({"book": p["book"], "chapter_1830": p["chapter_1830"]})
+            rows[-1][1] += 1
+        for h in p["hits"]:
+            b = (pos + h) // size
+            rows[b][0] += 1
+            rows[b][1] -= 1
+        pos += p["words"]
+    return [(a, b) for a, b in rows], starts
+
+
+def fit_order(rows: list[tuple[int, int]], starts: list[dict]) -> dict:
+    from lab.wherefore import one_break
+
+    f = one_break(rows)
+    res = {"blocks": len(rows), "hits": f["wherefore"], "bic": f["bic"],
+           "deviance": f["deviance"]}  # fmt: skip
+    if "break_block" in f:
+        k = f["break_block"]
+        res |= {"break_block": k, "break_at": starts[k],
+                "per_10k_before": round(f["share_before"] * 1e4, 1),
+                "per_10k_after": round(f["share_after"] * 1e4, 1)}  # fmt: skip
+    return res
+
+
+def fit_groups(paras: list[dict], key) -> dict:
+    from lab.wherefore import grouped
+
+    g: dict[str, list[int]] = {}
+    for p in paras:
+        c = g.setdefault(key(p), [0, 0])
+        c[0] += len(p["hits"])
+        c[1] += p["words"] - len(p["hits"])
+    res = grouped({k: (a, b) for k, (a, b) in g.items()})
+    return {"bic": res["bic"], "groups": {k: {"hits": a, "words": a + b,
+                                              "per_10k": round(1e4 * a / (a + b), 1)}
+                                          for k, (a, b) in g.items()}}  # fmt: skip
+
+
+def order(cfg: dict) -> dict:
+    """Does the rate of New Testament-only phrases follow the story's calendar (before and after
+    Christ's appearance in 3 Nephi), the order of dictation, or the narrator? BOM-120's one-break
+    fit in page and in dictation order, against one rate per calendar half and per narrator."""
+    from lab.wherefore import SMALL
+
+    w = cfg["lab"]["new_testament_wording"]
+    sizes, thr = w["ngram_sizes"], w["bg_max_share"]
+    kjv = Kjv([json.loads(line) for line in KJV.read_text().splitlines()])
+    uni = Universe(kjv, build_grams(kjv, sizes))
+    bg_rows = draw(
+        eligible(cfg, lambda r: w["bg_year_min"] <= r["year"] <= w["bg_year_max"]
+                 and (r["words"] or 0) >= w["bg_min_words"]),
+        w["bg_sample"], w["bg_seed"], _baseline_ids(cfg, w),
+    )  # fmt: skip
+    bg = scan_rows(bg_rows, uni, sizes, w["max_words_per_work"], "background")
+    df = [0] * len(uni.grams)
+    for _n, matches, _y in bg["done"].values():
+        for gid in {g for _p, _n2, g in matches}:
+            df[gid] += 1
+    n_bg = max(len(bg["done"]), 1)
+    allowed = [d / n_bg <= thr for d in df]
+    paras = bom_paragraphs(uni, sizes, allowed)
+    later = w["visit_books"] + w["after_books"]
+    res: dict = {"settings": {k: w[k] for k in ("ngram_sizes", "bg_max_share", "order_block_words",
+                                                "order_bic_gap")},
+                 "background_works": len(bg["done"])}  # fmt: skip
+    for label, keep in (("outside_quotation", lambda p: not p["quoted"]), ("all", lambda p: True)):
+        ps = [p for p in paras if keep(p)]
+        page = sorted(ps, key=lambda p: p["seq"])
+        dict_ = sorted(ps, key=lambda p: (p["dictation"], p["seq"]))
+        fits = {
+            "one_rate": fit_groups(ps, lambda p: "all"),
+            "calendar": fit_groups(ps, lambda p: "3 Nephi on" if p["book"] in later
+                                   else "before 3 Nephi"),
+            "narrator": fit_groups(ps, lambda p: "small plates writers" if p["narrator"] in SMALL
+                                   else p["narrator"]),
+            "page_order_break": fit_order(*hit_blocks(page, w["order_block_words"])),
+            "dictation_order_break": fit_order(*hit_blocks(dict_, w["order_block_words"])),
+        }  # fmt: skip
+        best = min(fits, key=lambda k: fits[k]["bic"])
+        gap = sorted(f["bic"] for f in fits.values())
+        res[label] = {"words": sum(p["words"] for p in ps), "hits": sum(len(p["hits"]) for p in ps),
+                      "fits": fits, "lowest_bic": best,
+                      "bic_gap_to_next": round(gap[1] - gap[0], 2),
+                      "decided": gap[1] - gap[0] >= w["order_bic_gap"]}  # fmt: skip
+    chap: dict[tuple, list[int]] = {}
+    for p in paras:
+        if not p["quoted"]:
+            c = chap.setdefault((p["book"], p["chapter_1830"]), [0, 0])
+            c[0] += len(p["hits"])
+            c[1] += p["words"]
+    res["_chapters"] = chap
+    return res
+
+
+def _baseline_ids(cfg: dict, w: dict) -> set[str]:
+    """The sermon and non-religious draws, kept out of the background as ``prepare`` does."""
+    ser = draw(
+        eligible(cfg, lambda r: w["sermon_year_min"] <= r["year"] <= w["sermon_year_max"]
+                 and "sermon_devotional" in (r["genre"] or "")
+                 and (r["words"] or 0) >= w["baseline_min_words"]),
+        w["sermon_sample"], w["sermon_seed"], set(),
+    )  # fmt: skip
+    non = draw(
+        eligible(cfg, lambda r: w["sermon_year_min"] <= r["year"] <= w["sermon_year_max"]
+                 and (r["genre"] or "") in ("history_chronicle", "scientific_medical")
+                 and (r["words"] or 0) >= w["baseline_min_words"]),
+        w["nonreligious_sample"], w["nonreligious_seed"], set(),
+    )  # fmt: skip
+    return {r["work_id"] for r in ser + non}
+
+
+def check_chapters(chap: dict[tuple, list[int]], saved: Path = OUT / "result.json") -> dict:
+    """Our per-chapter (hits, words) against the saved run's: the same measure must give the same
+    counts wherever the chapter's words are the same."""
+    if not saved.exists():
+        return {"state": "not attempted: result.json not held"}
+    r = json.loads(saved.read_text())
+    rows = r["results"][str(r["primary_threshold"])]["bom_by_chapter_outside_quotation"]
+    diff = [
+        {"book": x["book"], "chapter_1830": x["chapter_1830"], "saved_hits": x["nt_hits"],
+         "saved_words": x["words"], "hits": chap.get((x["book"], x["chapter_1830"]), [None])[0],
+         "words": chap.get((x["book"], x["chapter_1830"]), [None, None])[1]}
+        for x in rows
+        if chap.get((x["book"], x["chapter_1830"])) != [x["nt_hits"], x["words"]]
+    ]  # fmt: skip
+    same_words = [d for d in diff if d["words"] == d["saved_words"]]
+    return {"chapters": len(rows), "differ": len(diff), "differing": diff,
+            "differ_with_the_same_words": len(same_words), "agree": not same_words}  # fmt: skip
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["check", "run"])
+    ap.add_argument("cmd", choices=["check", "run", "order"])
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd == "order":
+        res = order(cfg)
+        res["same_counts_as_result_json"] = check_chapters(res.pop("_chapters"))
+        res |= config.stamp()
+        out(OUT / "order.json").write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps(res, indent=1)[:5000])
+        return 0
     if a.cmd == "check":
         res = known_answers(prepare(cfg))
         res["by_threshold"] = {

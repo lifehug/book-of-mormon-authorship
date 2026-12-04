@@ -66,3 +66,32 @@ def test_allowed_filter_drops_a_phrase():
 def test_auc_perfect_and_tied():
     assert auc([3, 4], [1, 2]) == 1.0
     assert auc([1, 1], [1, 1]) == 0.5
+
+
+def _para(seq, book, words, hits, narrator="Mormon", dictation=0):
+    return {"seq": seq, "book": book, "chapter_1830": 1, "quoted": False, "narrator": narrator,
+            "dictation": dictation, "words": words, "hits": hits}  # fmt: skip
+
+
+def test_hit_blocks_count_hits_and_rest():
+    from lab.ntwording import hit_blocks
+
+    paras = [_para(1, "Alma", 5, [0, 3]), _para(2, "Helaman", 4, [1])]
+    rows, starts = hit_blocks(paras, 4)
+    assert rows == [(2, 2), (1, 3), (0, 1)]  # hits by their first word; 9 words in all
+    assert sum(a + b for a, b in rows) == 9
+    assert [s["book"] for s in starts] == ["Alma", "Alma", "Helaman"]
+
+
+def test_fit_order_finds_the_switch_and_groups_beat_it_when_true():
+    from lab.ntwording import fit_groups, fit_order, hit_blocks
+
+    low = [_para(i, "Alma", 1000, list(range(0, 1000, 100)), dictation=i) for i in range(10)]
+    high = [_para(10 + i, "3 Nephi", 1000, list(range(0, 1000, 20)), dictation=10 + i)
+            for i in range(10)]  # fmt: skip
+    f = fit_order(*hit_blocks(low + high, 1000))
+    assert f["break_block"] == 10 and f["break_at"]["book"] == "3 Nephi"
+    assert f["per_10k_before"] == 100.0 and f["per_10k_after"] == 500.0
+    g = fit_groups(low + high, lambda p: p["book"])
+    assert g["groups"]["3 Nephi"]["per_10k"] == 500.0
+    assert g["bic"] < f["bic"]  # the same split with no place to choose costs less
