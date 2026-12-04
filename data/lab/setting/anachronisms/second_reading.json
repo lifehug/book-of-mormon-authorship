@@ -1,0 +1,1532 @@
+{
+ "label": "simulated judging by an AI model (first reader sonnet, second opus, blind)",
+ "known": {
+  "matched": 12,
+  "of": 12,
+  "bar": 0.9,
+  "passed": true
+ },
+ "agreement": {
+  "all": {
+   "units": 227,
+   "code": {
+    "agree": 175,
+    "kappa": 0.691
+   },
+   "strict": {
+    "agree": 207,
+    "kappa": 0.766
+   },
+   "loose": {
+    "agree": 215,
+    "kappa": 0.834
+   }
+  },
+  "first_coded_old_world_only": {
+   "units": 85,
+   "code": {
+    "agree": 68,
+    "kappa": 0.0
+   },
+   "strict": {
+    "agree": 79,
+    "kappa": 0.0
+   },
+   "loose": {
+    "agree": 85,
+    "kappa": 1.0
+   }
+  },
+  "first_coded_old_world_only_roper_confirmed": {
+   "units": 60,
+   "code": {
+    "agree": 47,
+    "kappa": 0.0
+   },
+   "strict": {
+    "agree": 56,
+    "kappa": 0.0
+   },
+   "loose": {
+    "agree": 60,
+    "kappa": 1.0
+   }
+  },
+  "first_loose_yes": {
+   "units": 181,
+   "code": {
+    "agree": 142,
+    "kappa": 0.682
+   },
+   "strict": {
+    "agree": 163,
+    "kappa": 0.767
+   },
+   "loose": {
+    "agree": 176,
+    "kappa": 0.0
+   }
+  },
+  "first_loose_yes_roper_partial_or_unconfirmed": {
+   "units": 33,
+   "code": {
+    "agree": 27,
+    "kappa": 0.608
+   },
+   "strict": {
+    "agree": 30,
+    "kappa": 0.353
+   },
+   "loose": {
+    "agree": 33,
+    "kappa": 1.0
+   }
+  }
+ },
+ "kappa_read": {
+  "good": 0.6,
+  "soft": 0.4
+ },
+ "first_old_world_only_under_second": {
+  "mesoamerica_in_period": 6,
+  "americas_other_time_or_place": 10,
+  "old_world_only": 68,
+  "not_attested": 0,
+  "not_applicable": 1
+ },
+ "first_loose_yes_kept_by_second": {
+  "first_loose_yes": 176,
+  "first_loose_yes_roper_partial_or_unconfirmed": 33
+ },
+ "headline_under_second": {
+  "roper_confirmed": {
+   "n": 175,
+   "codes": {
+    "mesoamerica_in_period": 53,
+    "americas_other_time_or_place": 27,
+    "old_world_only": 57,
+    "not_attested": 2,
+    "not_applicable": 36
+   },
+   "strict_confirmed": 53,
+   "strict_share": 0.303,
+   "loose_confirmed": 146,
+   "loose_share": 0.834
+  },
+  "bar": 0.75,
+  "verdict": "holds only under the loose rule",
+  "by_roper_status": {
+   "confirmed": {
+    "n": 175,
+    "codes": {
+     "mesoamerica_in_period": 53,
+     "americas_other_time_or_place": 27,
+     "old_world_only": 57,
+     "not_attested": 2,
+     "not_applicable": 36
+    },
+    "strict_confirmed": 53,
+    "strict_share": 0.303,
+    "loose_confirmed": 146,
+    "loose_share": 0.834
+   },
+   "partial": {
+    "n": 31,
+    "codes": {
+     "mesoamerica_in_period": 4,
+     "americas_other_time_or_place": 6,
+     "old_world_only": 10,
+     "not_attested": 2,
+     "not_applicable": 9
+    },
+    "strict_confirmed": 4,
+    "strict_share": 0.129,
+    "loose_confirmed": 21,
+    "loose_share": 0.677
+   },
+   "unconfirmed": {
+    "n": 21,
+    "codes": {
+     "mesoamerica_in_period": 1,
+     "americas_other_time_or_place": 0,
+     "old_world_only": 14,
+     "not_attested": 2,
+     "not_applicable": 4
+    },
+    "strict_confirmed": 1,
+    "strict_share": 0.048,
+    "loose_confirmed": 16,
+    "loose_share": 0.762
+   }
+  }
+ },
+ "codes": {
+  "bom|roper_001": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_002": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_003": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_004": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_005": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_006": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_007": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_008": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_009": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_010": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_011": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_012": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_013": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_014": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_015": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_016": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_017": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_018": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_019": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_020": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_021": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_022": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_023": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_024": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_025": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": true
+  },
+  "bom|roper_026": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_027": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_028": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_029": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_030": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_031": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_032": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_033": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_034": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_035": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_036": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_037": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_038": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_039": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": true
+  },
+  "bom|roper_040": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_041": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_042": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_043": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_044": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_045": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_046": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": true
+  },
+  "bom|roper_047": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_048": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_049": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_050": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_051": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_052": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_053": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_054": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_055": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_056": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_057": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": true
+  },
+  "bom|roper_058": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_059": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_060": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_061": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_062": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_063": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_064": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_065": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_066": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_067": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_068": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_069": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_070": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_071": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_072": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_073": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_074": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_075": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_076": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_077": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_078": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_079": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_080": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_081": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_082": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_083": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": true
+  },
+  "bom|roper_084": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_085": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_086": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_087": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_088": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_089": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": true
+  },
+  "bom|roper_090": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_091": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_092": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": true
+  },
+  "bom|roper_093": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_094": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_095": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_096": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_097": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_098": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_attested",
+   "second_loose": false
+  },
+  "bom|roper_099": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_100": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_101": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_102": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_103": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_104": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_105": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_106": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_107": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_108": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_109": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_110": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_111": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_112": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_113": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_114": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_115": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_116": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_117": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_118": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_119": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_120": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_121": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_122": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_123": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_124": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_125": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_126": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_127": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_128": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_129": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_130": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_131": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_132": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_133": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_134": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_135": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_136": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_137": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_138": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_139": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_140": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_141": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_142": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_143": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_144": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_145": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "not_attested",
+   "second_loose": false
+  },
+  "bom|roper_146": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "not_attested",
+   "second_loose": false
+  },
+  "bom|roper_147": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_148": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_149": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_150": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_151": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_152": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_153": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_154": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_155": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_156": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_157": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_158": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_159": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_160": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_161": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": true
+  },
+  "bom|roper_162": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_163": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_164": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_165": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "not_attested",
+   "second_loose": false
+  },
+  "bom|roper_166": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_167": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_168": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_169": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_170": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_171": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_172": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_173": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_174": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_175": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_176": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": true
+  },
+  "bom|roper_177": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_178": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_179": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_180": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_181": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_182": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_183": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_184": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_185": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_186": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_187": {
+   "first": "americas_other_time_or_place",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_188": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_189": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_190": {
+   "first": "not_attested",
+   "first_loose": true,
+   "second": "americas_other_time_or_place",
+   "second_loose": true
+  },
+  "bom|roper_191": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "not_attested",
+   "second_loose": false
+  },
+  "bom|roper_192": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_193": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_194": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_195": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_196": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_197": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_198": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_199": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_200": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_201": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_202": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_203": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_204": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_205": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_206": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_207": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_208": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_209": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "not_attested",
+   "second_loose": false
+  },
+  "bom|roper_210": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "old_world_only",
+   "second_loose": true
+  },
+  "bom|roper_211": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_212": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_213": {
+   "first": "old_world_only",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_214": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": true
+  },
+  "bom|roper_215": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_216": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": true
+  },
+  "bom|roper_217": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_218": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_219": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_220": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_221": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_222": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_223": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "not_applicable",
+   "second_loose": false
+  },
+  "bom|roper_224": {
+   "first": "mesoamerica_in_period",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_225": {
+   "first": "not_applicable",
+   "first_loose": true,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_226": {
+   "first": "not_attested",
+   "first_loose": false,
+   "second": "mesoamerica_in_period",
+   "second_loose": true
+  },
+  "bom|roper_227": {
+   "first": "not_applicable",
+   "first_loose": false,
+   "second": "not_applicable",
+   "second_loose": false
+  }
+ },
+ "first_known_matched": 12,
+ "config_sha256": "a2cdda37dac8137377d81ea1f58326211599bc23ca5ffbecf50a17d090968ed3",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "4837368c2121403f26190182a854387e7e3c8423"
+}

@@ -1,0 +1,2173 @@
+{
+ "label": "simulated judging by an AI model (sonnet)",
+ "scale": "region_in_period = attested in the claimed region (as stated above) within the claimed period; americas_other_time_or_place = attested in the Americas, but not in that region within that period; old_world_only = attested before the end of the claimed period somewhere in the Old World, not in the Americas; not_attested = not attested anywhere before the end of the claimed period; not_applicable = not a physical thing or practice that archaeology could attest.",
+ "settings": {
+  "eastern_north_america": {
+   "setting": "eastern North America: the Mississippi and Ohio valleys and the Great Lakes region (the 'heartland' setting), about 600 BC to AD 421 (the book's main narrative; the Jaredite record in Ether begins much earlier)",
+   "known": {
+    "matched": 12,
+    "of": 12,
+    "bar": 11,
+    "passed": true,
+    "misses": {}
+   },
+   "by_roper_status": {
+    "confirmed": {
+     "n": 175,
+     "codes": {
+      "region_in_period": 35,
+      "americas_other_time_or_place": 27,
+      "old_world_only": 66,
+      "not_attested": 6,
+      "not_applicable": 41
+     },
+     "strict_confirmed": 35,
+     "strict_share": 0.2,
+     "loose_confirmed": 151,
+     "loose_share": 0.863
+    },
+    "partial": {
+     "n": 31,
+     "codes": {
+      "region_in_period": 3,
+      "americas_other_time_or_place": 4,
+      "old_world_only": 10,
+      "not_attested": 5,
+      "not_applicable": 9
+     },
+     "strict_confirmed": 3,
+     "strict_share": 0.097,
+     "loose_confirmed": 18,
+     "loose_share": 0.581
+    },
+    "unconfirmed": {
+     "n": 21,
+     "codes": {
+      "region_in_period": 0,
+      "americas_other_time_or_place": 2,
+      "old_world_only": 15,
+      "not_attested": 0,
+      "not_applicable": 4
+     },
+     "strict_confirmed": 0,
+     "strict_share": 0.0,
+     "loose_confirmed": 17,
+     "loose_share": 0.81
+    }
+   },
+   "all": {
+    "n": 227,
+    "codes": {
+     "region_in_period": 38,
+     "americas_other_time_or_place": 33,
+     "old_world_only": 91,
+     "not_attested": 11,
+     "not_applicable": 54
+    },
+    "strict_confirmed": 38,
+    "strict_share": 0.167,
+    "loose_confirmed": 186,
+    "loose_share": 0.819
+   },
+   "holds": {
+    "roper_confirmed": {
+     "n": 175,
+     "codes": {
+      "mesoamerica_in_period": 35,
+      "americas_other_time_or_place": 27,
+      "old_world_only": 66,
+      "not_attested": 6,
+      "not_applicable": 41
+     },
+     "strict_confirmed": 35,
+     "strict_share": 0.2,
+     "loose_confirmed": 151,
+     "loose_share": 0.863
+    },
+    "bar": 0.75,
+    "verdict": "holds only under the loose rule"
+   },
+   "countable_items": {
+    "n": 144,
+    "codes": {
+     "region_in_period": 25,
+     "americas_other_time_or_place": 21,
+     "old_world_only": 61,
+     "not_attested": 6,
+     "not_applicable": 31
+    },
+    "strict_confirmed": 25,
+    "strict_share": 0.174,
+    "loose_confirmed": 116,
+    "loose_share": 0.806
+   },
+   "controls_same_region_own_answers": {
+    "ss-manuscript-story-1885": {
+     "strict_vs_book": {
+      "control": [
+       11,
+       37
+      ],
+      "book": [
+       25,
+       144
+      ],
+      "control_share": 0.297,
+      "book_share": 0.174,
+      "fisher_p": 0.10767290524768183,
+      "verdict": "same"
+     },
+     "loose_vs_book": {
+      "control": [
+       29,
+       37
+      ],
+      "book": [
+       116,
+       144
+      ],
+      "control_share": 0.784,
+      "book_share": 0.806,
+      "fisher_p": 0.818091596478616,
+      "verdict": "same"
+     }
+    },
+    "mathews_behemoth_1839": {
+     "strict_vs_book": {
+      "control": [
+       23,
+       57
+      ],
+      "book": [
+       25,
+       144
+      ],
+      "control_share": 0.404,
+      "book_share": 0.174,
+      "fisher_p": 0.0009115424107614181,
+      "verdict": "control higher"
+     },
+     "loose_vs_book": {
+      "control": [
+       52,
+       57
+      ],
+      "book": [
+       116,
+       144
+      ],
+      "control_share": 0.912,
+      "book_share": 0.806,
+      "fisher_p": 0.08981354466522383,
+      "verdict": "same"
+     }
+    }
+   },
+   "codes": {
+    "roper_001": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_002": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_003": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_004": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_005": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_006": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_007": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_008": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_009": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_010": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_011": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_012": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_013": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_014": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_015": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_016": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_017": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_018": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_019": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_020": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_021": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_022": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_023": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_024": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_025": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_026": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_027": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_028": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_029": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_030": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_031": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_032": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_033": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_034": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_035": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_036": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_037": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_038": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_039": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_040": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_041": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_042": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_043": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_044": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_045": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_046": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_047": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_048": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_049": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_050": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_051": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_052": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_053": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_054": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_055": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_056": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_057": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_058": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_059": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_060": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_061": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_062": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_063": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_064": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_065": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_066": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_067": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_068": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_069": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_070": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_071": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_072": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_073": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_074": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_075": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_076": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_077": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_078": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_079": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_080": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_081": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_082": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_083": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_084": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_085": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_086": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_087": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_088": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_089": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_090": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_091": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_092": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_093": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_094": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_095": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_096": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_097": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_098": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_099": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_100": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_101": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_102": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_103": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_104": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_105": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_106": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_107": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_108": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_109": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_110": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_111": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_112": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_113": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_114": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_115": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_116": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_117": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_118": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_119": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_120": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_121": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_122": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_123": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_124": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_125": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_126": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_127": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_128": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_129": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_130": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_131": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_132": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_133": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_134": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_135": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_136": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_137": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_138": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_139": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_140": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_141": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_142": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_143": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_144": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_145": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_146": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_147": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_148": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_149": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_150": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_151": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_152": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_153": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_154": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_155": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_156": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_157": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_158": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_159": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_160": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_161": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_162": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_163": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_164": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_165": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_166": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_167": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_168": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_169": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_170": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_171": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_172": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_173": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_174": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_175": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_176": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_177": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_178": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_179": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_180": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_181": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_182": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_183": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_184": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_185": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_186": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_187": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_188": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_189": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_190": {
+     "code": "not_attested",
+     "loose": true
+    },
+    "roper_191": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_192": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_193": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_194": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_195": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_196": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_197": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_198": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_199": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_200": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_201": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_202": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_203": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_204": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_205": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_206": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_207": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_208": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_209": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_210": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_211": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_212": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_213": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_214": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_215": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_216": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_217": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_218": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_219": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_220": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_221": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_222": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_223": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_224": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_225": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_226": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_227": {
+     "code": "not_applicable",
+     "loose": false
+    }
+   }
+  },
+  "great_lakes": {
+   "setting": "the Great Lakes region: the lands around the five Great Lakes, with western New York (the 'Great Lakes' setting some believers hold), about 600 BC to AD 421 (the book's main narrative; the Jaredite record in Ether begins much earlier)",
+   "known": {
+    "matched": 12,
+    "of": 12,
+    "bar": 11,
+    "passed": true,
+    "misses": {}
+   },
+   "by_roper_status": {
+    "confirmed": {
+     "n": 175,
+     "codes": {
+      "region_in_period": 23,
+      "americas_other_time_or_place": 33,
+      "old_world_only": 72,
+      "not_attested": 8,
+      "not_applicable": 39
+     },
+     "strict_confirmed": 23,
+     "strict_share": 0.131,
+     "loose_confirmed": 148,
+     "loose_share": 0.846
+    },
+    "partial": {
+     "n": 31,
+     "codes": {
+      "region_in_period": 2,
+      "americas_other_time_or_place": 3,
+      "old_world_only": 14,
+      "not_attested": 3,
+      "not_applicable": 9
+     },
+     "strict_confirmed": 2,
+     "strict_share": 0.065,
+     "loose_confirmed": 21,
+     "loose_share": 0.677
+    },
+    "unconfirmed": {
+     "n": 21,
+     "codes": {
+      "region_in_period": 0,
+      "americas_other_time_or_place": 1,
+      "old_world_only": 15,
+      "not_attested": 1,
+      "not_applicable": 4
+     },
+     "strict_confirmed": 0,
+     "strict_share": 0.0,
+     "loose_confirmed": 16,
+     "loose_share": 0.762
+    }
+   },
+   "all": {
+    "n": 227,
+    "codes": {
+     "region_in_period": 25,
+     "americas_other_time_or_place": 37,
+     "old_world_only": 101,
+     "not_attested": 12,
+     "not_applicable": 52
+    },
+    "strict_confirmed": 25,
+    "strict_share": 0.11,
+    "loose_confirmed": 185,
+    "loose_share": 0.815
+   },
+   "holds": {
+    "roper_confirmed": {
+     "n": 175,
+     "codes": {
+      "mesoamerica_in_period": 23,
+      "americas_other_time_or_place": 33,
+      "old_world_only": 72,
+      "not_attested": 8,
+      "not_applicable": 39
+     },
+     "strict_confirmed": 23,
+     "strict_share": 0.131,
+     "loose_confirmed": 148,
+     "loose_share": 0.846
+    },
+    "bar": 0.75,
+    "verdict": "holds only under the loose rule"
+   },
+   "countable_items": {
+    "n": 144,
+    "codes": {
+     "region_in_period": 13,
+     "americas_other_time_or_place": 24,
+     "old_world_only": 67,
+     "not_attested": 8,
+     "not_applicable": 32
+    },
+    "strict_confirmed": 13,
+    "strict_share": 0.09,
+    "loose_confirmed": 116,
+    "loose_share": 0.806
+   },
+   "controls_same_region_own_answers": {
+    "ss-manuscript-story-1885": {
+     "strict_vs_book": {
+      "control": [
+       11,
+       37
+      ],
+      "book": [
+       13,
+       144
+      ],
+      "control_share": 0.297,
+      "book_share": 0.09,
+      "fisher_p": 0.0022617959605411597,
+      "verdict": "control higher"
+     },
+     "loose_vs_book": {
+      "control": [
+       29,
+       37
+      ],
+      "book": [
+       116,
+       144
+      ],
+      "control_share": 0.784,
+      "book_share": 0.806,
+      "fisher_p": 0.818091596478616,
+      "verdict": "same"
+     }
+    },
+    "mathews_behemoth_1839": {
+     "strict_vs_book": {
+      "control": [
+       23,
+       57
+      ],
+      "book": [
+       13,
+       144
+      ],
+      "control_share": 0.404,
+      "book_share": 0.09,
+      "fisher_p": 8.234092007908811e-07,
+      "verdict": "control higher"
+     },
+     "loose_vs_book": {
+      "control": [
+       52,
+       57
+      ],
+      "book": [
+       116,
+       144
+      ],
+      "control_share": 0.912,
+      "book_share": 0.806,
+      "fisher_p": 0.08981354466522383,
+      "verdict": "same"
+     }
+    }
+   },
+   "codes": {
+    "roper_001": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_002": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_003": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_004": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_005": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_006": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_007": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_008": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_009": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_010": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_011": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_012": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_013": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_014": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_015": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_016": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_017": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_018": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_019": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_020": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_021": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_022": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_023": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_024": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_025": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_026": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_027": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_028": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_029": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_030": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_031": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_032": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_033": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_034": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_035": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_036": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_037": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_038": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_039": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_040": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_041": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_042": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_043": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_044": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_045": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_046": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_047": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_048": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_049": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_050": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_051": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_052": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_053": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_054": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_055": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_056": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_057": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_058": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_059": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_060": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_061": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_062": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_063": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_064": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_065": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_066": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_067": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_068": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_069": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_070": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_071": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_072": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_073": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_074": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_075": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_076": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_077": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_078": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_079": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_080": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_081": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_082": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_083": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_084": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_085": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_086": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_087": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_088": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_089": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_090": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_091": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_092": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_093": {
+     "code": "old_world_only",
+     "loose": false
+    },
+    "roper_094": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_095": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_096": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_097": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_098": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_099": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_100": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_101": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_102": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_103": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_104": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_105": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_106": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_107": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_108": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_109": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_110": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_111": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_112": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_113": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_114": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_115": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_116": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_117": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_118": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_119": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_120": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_121": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_122": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_123": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_124": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_125": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_126": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_127": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_128": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_129": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_130": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_131": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_132": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_133": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_134": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_135": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_136": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_137": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_138": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_139": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_140": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_141": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_142": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_143": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_144": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_145": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_146": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_147": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_148": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_149": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_150": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_151": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_152": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_153": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_154": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_155": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_156": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_157": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_158": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_159": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_160": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_161": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_162": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_163": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_164": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_165": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_166": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_167": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_168": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_169": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_170": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_171": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_172": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_173": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_174": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_175": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_176": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_177": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_178": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_179": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_180": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_181": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_182": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_183": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_184": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_185": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_186": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_187": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_188": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_189": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_190": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_191": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_192": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_193": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_194": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_195": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_196": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_197": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_198": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_199": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_200": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_201": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_202": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_203": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_204": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_205": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_206": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_207": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_208": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_209": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_210": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_211": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_212": {
+     "code": "not_attested",
+     "loose": false
+    },
+    "roper_213": {
+     "code": "old_world_only",
+     "loose": true
+    },
+    "roper_214": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_215": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_216": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_217": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_218": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_219": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_220": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_221": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_222": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_223": {
+     "code": "not_applicable",
+     "loose": false
+    },
+    "roper_224": {
+     "code": "region_in_period",
+     "loose": true
+    },
+    "roper_225": {
+     "code": "not_applicable",
+     "loose": true
+    },
+    "roper_226": {
+     "code": "americas_other_time_or_place",
+     "loose": true
+    },
+    "roper_227": {
+     "code": "not_applicable",
+     "loose": false
+    }
+   }
+  }
+ },
+ "mesoamerica_for_reference": {
+  "by_roper_status": {
+   "confirmed": {
+    "n": 175,
+    "strict_confirmed": 54,
+    "loose_confirmed": 148
+   },
+   "partial": {
+    "n": 31,
+    "strict_confirmed": 2,
+    "loose_confirmed": 19
+   },
+   "unconfirmed": {
+    "n": 21,
+    "strict_confirmed": 0,
+    "loose_confirmed": 14
+   }
+  }
+ },
+ "config_sha256": "a2cdda37dac8137377d81ea1f58326211599bc23ca5ffbecf50a17d090968ed3",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "4837368c2121403f26190182a854387e7e3c8423"
+}
