@@ -912,6 +912,50 @@ lab:                              # the research lab (exploratory tooling; reads
     ka_top: 100                    # known answer 1: every other Late War printing within this rank
     ka_pair_share: 0.0001          # known answer 3: the other printing's best passage beaten by at most this share of the sample
     ka_pair_bar: 0.9               # in at least this share of pairs
+    davis:                         # 2026-12-04 What's left (card lab/owner/2026-12-04-claimed-sources-davis-donofrio): Davis's fourteen elements; simulated judging by an AI model
+      versified: data/corpus/lab/sources/translation/bom_gutenberg_versified.txt   # Project Gutenberg #17, modern chapters and verses
+      abinadi: [Mosiah, 11, 18]    # modern chapters, whole (Davis's 13 and 14 are in Mosiah 18)
+      decoy: [Alma, 43, 43]        # a war chapter: must show at most ka_decoy_max elements
+      faithful: {work_id: 'tcp:A30170', start: 'they presently saw a Town before them', end: 'take their time and follow after'}   # Bunyan 1678, Vanity Fair through Hopeful
+      stephen: [[ACT, 6, 8, 8, 4], [ACT, 9, 1, 9, 22]]   # King James: book, chapter, verse, to chapter, verse (Davis: Bunyan's base)
+      foxe:
+        work_id: 'tcp:N20568'      # Wright's New and Complete Book of Martyrs, American edition, hand-keyed
+        heading: '(?i)\b(martyrdom|martyrs?|trial|examination|sufferings|condemnation|burning|burnt|burned|death of)\b'   # a narrative heading: a short line naming one of these
+        any_heading: '(?i)^(chap\.|book |the |an |a )?(account|life|martyrdom|martyrs?|trial|examination|sufferings|condemnation|burning|death|persecutions?|history)\b'   # any heading ends a section
+        max_heading_chars: 200
+        min_words: 600
+        max_words: 8000
+        sample: 30
+        seed: 20261204
+      elements:                    # Davis 2012, numbered as he numbers them
+        - "He is bound and thrown into prison."
+        - "The leader of the city assembles a group of associates to examine him."
+        - "He is brought before the leaders and put on trial."
+        - "He is accused of being mad (a madman)."
+        - "He is accused of stirring up contention among the people."
+        - "He is accused of slandering the leaders of the town or people."
+        - "He speaks boldly in his own defence."
+        - "The judge or leader condemns him to be slain, put to death."
+        - "He is scourged."
+        - "He is burned (at the stake or with fire)."
+        - "He seals his testimony with his blood (his death is called a sealing of his testimony)."
+        - "His teaching and death convert a witness, who becomes a main character of the story."
+        - "Other converts follow and depart from the city."
+        - "Converts enter into a covenant (to follow God, or with one another)."
+      model: sonnet
+      second_model: opus
+      ka_min_yes: 12               # known answer: Faithful and Abinadi each at least this many of 14
+      ka_decoy_max: 3              # the Alma war chapter at most this many
+    donofrio:                      # 2026-12-04 What's left: Donofrio's own lists scored by rarity in the library
+      page: data/private/lab/sources/papers/donofrio_early_american_influences.txt
+      part2_start: 'Compare the following parallels from Warren'   # Part II: the Book of Mormon lists
+      year_min: 1780
+      year_max: 1829
+      min_words: 2                 # phrases of fewer words are listed, not scanned
+      rare_max_works: 5            # the study's rare rule (borrowing.max_df): held by at most this many works
+      ka_found: 0.8                # known answer: source-side phrases found in a held copy of the named author for at least this share of items
+      workers: 6
+      part_size: 2000
   nephi28_sources:                 # BOM-130 (lab; exploratory): 2 Nephi 28 against the texts a reader named; card data/private/lab/owner/2026-11-27-2nephi28-sources/card.md (amendment 1)
     target: [485, 489]             # amendment 1.1: modern 2 Nephi 28 = 1830 2 Nephi XII paragraphs 485-489 (decides)
     chapter_1830: [485, 498]       # the whole 1830 chapter XII (modern 28-30), reported beside, decides nothing
@@ -974,6 +1018,27 @@ lab:                              # the research lab (exploratory tooling; reads
     deciding_variant: anchored     # 2026-11-27: whole (the owner's first choice) failed its check, a scrambled copy came out in the original order (p 0.003), so the model's list order is not the text's; anchored keeps the whole-text grain and takes order from the markers
     anchor_words: 100              # anchored variant: a numbered marker before every this many words
     reextract_blocks: 20           # blocks asked a second time to measure how often the outline repeats
+    verses:                        # 2026-12-04 What's left (card lab/owner/2026-12-04-sermon-outline-verses): verse-by-verse matching; simulated judging by an AI model
+      versified: data/corpus/lab/sources/translation/bom_gutenberg_versified.txt
+      chapter: ['2 Nephi', 28]
+      heads:                       # Chapin's ten heads, found in order in the kept sermon text (proofs 1-3, then lessons 1-7); a head runs to the next
+        - ['proof 1', '1\.\s+From other passages']
+        - ['proof 2', '2\.\s+There is an invincible']
+        - ['proof 3', '3\.\s+Facts will confirm']
+        - ['lesson 1', '1\.\s+Does error in opinion']
+        - ['lesson 2', '2\.\s+In\s*the light\s*of\s*our subject we may see,\s*why']
+        - ['lesson 3', '3\.\s+In\s*the light\s*of\s*our subject we may see the']
+        - ['lesson 4', '4\.\s+Is sentiment thus']
+        - ['lesson 5', '5\.\s+In\s*the light\s*of\s*our subject we may see the']
+        - ['lesson 6', '6\.\s+From what has been said']
+        - ['lesson 7', '7\.\s+Do erroneous sentiments']
+      proofs_end: 'IMPROVEMENT'    # proof 3 runs to here
+      models: [sonnet, opus]       # the first decides; the second is a blind second reading
+      shuffles: 1000
+      seed: 20261204
+      ka_min_in_order: 9           # the chapter's own outline: at least this many points in order ...
+      ka_bar_p: 0.01               # ... at order p at most this
+      ka_decoy_max: 3              # the Alma decoy's outline: at most this many points matched
   numbers:                         # BOM-114 (lab; exploratory): number profiles and the weights of Alma 11
     seed: 20261120
     part_numbers: 100              # numbers per part of a text
@@ -1528,6 +1593,13 @@ lab:                              # the research lab (exploratory tooling; reads
     names_exclude: ["bible"]       # capitalised in the 1830 text but not a name
     known_homophones: [["there", "their"], ["son", "sun"], ["straight", "strait"], ["to", "too"], ["to", "two"], ["too", "two"], ["know", "no"], ["knew", "new"], ["write", "right"], ["whole", "hole"], ["which", "witch"], ["our", "hour"], ["by", "buy"], ["sea", "see"], ["way", "weigh"], ["wait", "weight"], ["rain", "reign"], ["pray", "prey"], ["peace", "piece"], ["one", "won"], ["for", "four"], ["heard", "herd"], ["past", "passed"], ["through", "threw"], ["would", "wood"], ["hear", "here"], ["plain", "plane"], ["altar", "alter"], ["meet", "meat"], ["tail", "tale"], ["vain", "vein"], ["made", "maid"], ["sail", "sale"], ["steal", "steel"], ["bare", "bear"], ["hair", "hare"], ["great", "grate"], ["break", "brake"], ["fair", "fare"], ["mail", "male"], ["main", "mane"], ["pair", "pear"], ["road", "rode"], ["soul", "sole"], ["tide", "tied"], ["waste", "waist"], ["weak", "week"], ["stair", "stare"], ["flour", "flower"]]
     known_not_homophones: [["weed", "reed"], ["gave", "give"], ["come", "gone"], ["men", "man"], ["then", "than"], ["these", "this"], ["of", "off"], ["and", "an"], ["were", "was"], ["hat", "hot"], ["bit", "bat"], ["said", "sad"], ["feed", "fed"], ["hard", "heard"], ["ward", "word"], ["fear", "far"], ["form", "from"], ["hope", "hop"], ["mad", "made"], ["pin", "pine"], ["cut", "cute"], ["rid", "ride"], ["wood", "word"], ["cat", "cap"], ["sing", "sin"], ["there", "these"], ["whole", "while"], ["quite", "quiet"], ["thought", "though"], ["bread", "bead"], ["break", "bread"], ["dear", "dead"], ["sent", "send"], ["lord", "load"], ["ship", "sheep"], ["bed", "bad"], ["land", "lend"], ["fall", "fell"], ["mother", "mouth"], ["kings", "king"]]
+    more:                          # 2026-12-04 What's left (card lab/owner/2026-12-04-manuscript-errors-skousen-nt)
+      skousen_items: data/private/lab/owner/2026-12-04-manuscript-errors-skousen-nt/skousen_items.json
+      cause_class: {heard: sound_alike, seen: visual, anticipation: anticipation, name_spelled: spelling}
+      nt_copy_hand: John Whitmer   # NT Revision 2 pages in this hand up to copy_last_page copy NT Revision 1
+      copy_last_page: 54           # fixed 2026-12-04 before any count: page 54 holds the Matthew 26 heading (pages 1-54 John Whitmer; he goes on to Mark 9, dictated)
+      ratio_min: 2.0               # dictated / copied sound-alike share (the base card's bar)
+      min_sound: 5                 # fewer sound-alikes in the dictated pool: cannot tell
   two_voices:                      # BOM-105 / BOM-99 (lab; exploratory): prophets in two voices, function words only
     min_words: 5000                # per writer and voice after cleaning, or "too little text"
     chunk_words: 1000
@@ -2209,6 +2281,11 @@ lab:                              # the research lab (exploratory tooling; reads
       workers: 4                   # issues read at once
       dup_ngram: 8                 # a page is a repeat of an earlier page of its issue if this many-word sequences ...
       dup_share: 0.2               # ... at least this share of them, are on that page (one issue's PDF scans a page twice). 2026-12-04: was 0.5, set before looking; the known repeat (10 Nov 1829, pp. 2 and 3) shares 0.48 after two OCR readings, distinct pages 0.00-0.001; lowered before any labelling
+    second:                        # 2026-12-04 What's left (card lab/owner/2026-12-04-secret-combinations-second-reading): a second model's blind reading; simulated judging by an AI model
+      model: opus
+      years: [1827, 1830]          # every sampled use in these years
+      other_years: 60              # plus this many uses from the other years (seeded)
+      seed: 20261204
   isaiah:                          # BOM-122 (lab; exploratory): the Book of Mormon's Isaiah variants against every work printed before 1830
     year_max: 1829                 # library works searched: registry year up to this (works, dup_keeper, not sealed, not ocr_excluded)
     seed: 3                        # alignment: a matching run of at least this many words is an anchor

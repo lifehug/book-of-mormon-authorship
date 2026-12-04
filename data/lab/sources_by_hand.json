@@ -167,6 +167,30 @@
   "tests": "BOM-112",
   "url": "https://cdn.interpreterfoundation.org/jnlpdf/dale-v32-2019-pp77-186-PDF.pdf"
  },
+ "davis2012_hiding_in_plain_sight.html": {
+  "bytes": 128208,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "William L. Davis, 'Hiding in Plain Sight: The Origins of the Book of Mormon', Los Angeles Review of Books (2012). Fetched 2026-12-04 by the BOM-126 agent (Claude) with curl from the Wayback Machine snapshot of 2025-12-06; the live site returns 403 to programs. Whole page as served.",
+  "path": "data/private/lab/sources/papers/davis2012_hiding_in_plain_sight.html",
+  "sha256": "5df7f98419622b1cc6a564aed32f2bf3ae61676356f570270e9f33b521fcc07a",
+  "state": "fetched",
+  "terms": "copyright the author and publisher; private copy, not redistributed",
+  "tests": "BOM-126",
+  "url": "https://web.archive.org/web/20251206060710id_/https://lareviewofbooks.org/article/hiding-in-plain-sight-the-origins-of-the-book-of-mormon/"
+ },
+ "davis2012_hiding_in_plain_sight.txt": {
+  "bytes": 19346,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Text of davis2012_hiding_in_plain_sight.html (tags and scripts stripped), 2026-12-04. Holds the fourteen numbered elements (Faithful and Abinadi).",
+  "path": "data/private/lab/sources/papers/davis2012_hiding_in_plain_sight.txt",
+  "sha256": "f9dd9df4a2b0c425e986caf8b1c000ac8b721779930fed4ee03622b12cc16d2d",
+  "state": "fetched",
+  "terms": "copyright the author and publisher; private copy, not redistributed",
+  "tests": "BOM-126",
+  "url": "derived"
+ },
  "day_social_life_hebrews_1901": {
   "bytes": 473386,
   "date": "2026-12-04",
@@ -202,6 +226,42 @@
   "terms": "public domain (US; Nurho de Manhar, Sacred Texts edition); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
   "tests": "none yet",
   "url": "https://sacred-texts.com/jud/zdm/index.htm"
+ },
+ "donofrio_early_american_influences.html": {
+  "bytes": 166747,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "donofrio_early_american_influences.html.gz decompressed (gunzip), 2026-12-04.",
+  "path": "data/private/lab/sources/papers/donofrio_early_american_influences.html",
+  "sha256": "ecba387ed75887fa7376f168f29aea695e3519021fb158d99266d41a432b7f21",
+  "state": "fetched",
+  "terms": "copyright the author and publisher; private copy, not redistributed",
+  "tests": "BOM-126",
+  "url": "derived"
+ },
+ "donofrio_early_american_influences.html.gz": {
+  "bytes": 54563,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Thomas E. Donofrio, 'Early American Influences on the Book of Mormon', MormonThink (http://www.mormonthink.com/influences.htm). Fetched 2026-12-04 by the BOM-126 agent (Claude) with curl from the Wayback Machine snapshot of 2026-11-29 (the live site timed out, 504); served gzip-compressed, kept as served.",
+  "path": "data/private/lab/sources/papers/donofrio_early_american_influences.html.gz",
+  "sha256": "9d08b16f04ff30ddb45568cd91090487b19965d79c8e90a3e91664a978d4ef87",
+  "state": "fetched",
+  "terms": "copyright the author and publisher; private copy, not redistributed",
+  "tests": "BOM-126",
+  "url": "https://web.archive.org/web/20261129235153id_/http://www.mormonthink.com/influences.htm"
+ },
+ "donofrio_early_american_influences.txt": {
+  "bytes": 116107,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Text of donofrio_early_american_influences.html (tags stripped), 2026-12-04: Part I (Spalding and Warren) and Part II (Warren, Ramsay, Washington and the Book of Mormon), the lists BOM-126 scores.",
+  "path": "data/private/lab/sources/papers/donofrio_early_american_influences.txt",
+  "sha256": "807827e916986752d4b9a6e19d9b8cafe214531241a29506c1b763ef7a09a7c5",
+  "state": "fetched",
+  "terms": "copyright the author and publisher; private copy, not redistributed",
+  "tests": "BOM-126",
+  "url": "derived"
  },
  "edwards2004_chiasmus_by_chance.pdf": {
   "bytes": 366809,
@@ -622,6 +682,30 @@
   "terms": "public domain (US; Mooney 1891); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
   "tests": "none yet",
   "url": "https://sacred-texts.com/nam/cher/sfoc/index.htm"
+ },
+ "nt_revision_1": {
+  "bytes": 6605884,
+  "date": "2026-12-04",
+  "group": "dictated",
+  "note": "Joseph Smith Papers transcript of New Testament Revision 1, every page (raw page JSON in raw/, one record a page in pages.jsonl). Fetched 2026-12-04 by the BOM-127 agent (Claude) with lab.sources' own JSP fetcher (lab.sources._jsp: one stream, 5 s between pages), script logs/lab/bom127_fetch_nt.zsh. Rebuild: the same command.",
+  "path": "data/private/lab/sources/dictated/nt_revision_1",
+  "sha256": "e040ada0ddf6662c2fff8c5e6d6bb8ce5f285900e4bb095e80ece60df0d285ca",
+  "state": "fetched",
+  "terms": "copyright Intellectual Reserve; private, not redistributed",
+  "tests": "BOM-127",
+  "url": "https://www.josephsmithpapers.org/paper-summary/new-testament-revision-1/1"
+ },
+ "nt_revision_2": {
+  "bytes": 43040416,
+  "date": "2026-12-04",
+  "group": "dictated",
+  "note": "Joseph Smith Papers transcript of New Testament Revision 2, every page (raw page JSON in raw/, one record a page in pages.jsonl). Fetched 2026-12-04 by the BOM-127 agent (Claude) with lab.sources' own JSP fetcher (lab.sources._jsp: one stream, 5 s between pages), script logs/lab/bom127_fetch_nt.zsh. Rebuild: the same command.",
+  "path": "data/private/lab/sources/dictated/nt_revision_2",
+  "sha256": "6c30768b0130b5cefc98cb543acde4c57136630089fde133b3956983f381c6b4",
+  "state": "fetched",
+  "terms": "copyright Intellectual Reserve; private, not redistributed",
+  "tests": "BOM-127",
+  "url": "https://www.josephsmithpapers.org/paper-summary/new-testament-revision-2/1"
  },
  "palmyra_papers_ocr": {
   "bytes": 1761789,
