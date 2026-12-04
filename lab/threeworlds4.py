@@ -33,6 +33,7 @@ Usage::
     python -m lab.threeworlds4 d2-check     # score the D2 check; exit 1 if missed, 2 if open
     python -m lab.threeworlds4 check        # the checks and the known texts; never the book
     python -m lab.threeworlds4 run          # the checks, then (only if passed) the book
+    python -m lab.threeworlds4 held-out     # each reference text held out and scored as known
 """
 
 from __future__ import annotations
@@ -330,6 +331,14 @@ def stated(mentions: list[dict], parsed: dict[str, tuple[str, str, str]], words:
 
 def d2_letter(reply: str) -> str | None:
     return tw.parse_letter(reply, "NBK")
+
+
+def parse_job(reply: str | None, job: dict):
+    """For the judge runner (``logs/lab/judge_runner_jobs.zsh``): a D2 reply (``#d2`` ids) or a
+    first reading, parsed as the score reads it; None if unreadable."""
+    if reply is None:
+        return None
+    return d2_letter(reply) if "#d2" in job["id"] else tw.parse_first(reply)
 
 
 def recode(sample: list[dict], parsed: dict[str, tuple[str, str, str]], answers: dict[str, str],
@@ -934,6 +943,84 @@ def cmd_run(cfg: dict) -> dict:
     return res
 
 
+# ------------------------------------------------------------------------------ held-out texts
+
+
+def held_out(cfg: dict, texts: list[dict], ments: dict[str, dict], answers: dict[str, str],
+             opts: dict) -> dict:  # fmt: skip
+    """Each reference or rule-drawn text of a pooled row (card 2026-12-04-three-worlds-heldout):
+    taken out of its world's profile, the values and kept features recomputed without it, then
+    scored as a known text. Never the book."""
+    c = cfg4(cfg)
+    s, s4 = tw.settings(c), settings4(cfg)
+    h = s4["held_out"]
+    ref = [t for t in texts if t["role"] in ("reference", "rule") and t["row"]]
+    states, status, _sig = score_texts(ref, ments, answers, cfg, c, opts, log=False)
+    rows_all = tw.world_rows(texts)
+    per: dict[str, dict] = {}
+    for t in ref:
+        n = t["name"]
+        if t["role"] not in h["roles"] or t["world"] not in h["worlds"] or not t3.pooled(t, c):
+            continue
+        if n not in states:
+            per[n] = {"world": t["world"], "state": "open" if n in ments else "not held"}
+            continue
+        values = tw.world_values({k: v for k, v in states.items() if k != n},
+                                 {k: v for k, v in rows_all.items() if k != n}, c)  # fmt: skip
+        keep, _dropped = kept_features(values, opts["kept"], s4["kept_min_settled"])
+        sd = tw.side(states[n], keep, values, c)
+        sd.pop("features")
+        own = t["world"]
+        wrong = [w for w in feat3.WORLDS if w != own and sd["sides_with"] == w
+                 and sd["lead"] >= s["margin"]
+                 and sd["resample_lead_share"].get(w, 0) >= s["known_resample_share"]]  # fmt: skip
+        per[n] = {"world": own, "role": t["role"], "row": t["row"], "words": ments[n]["words"],
+                  "kept": len(keep), **sd, "passes": tw.known_passes(n, own, sd, s),
+                  "sides_with_own": sd["sides_with"] == own,
+                  "passes_for_wrong_world": wrong[0] if wrong else None}  # fmt: skip
+    by_world = {}
+    for w in h["worlds"]:
+        rs = [r for r in per.values() if r["world"] == w and "passes" in r]
+        npass = sum(r["passes"] for r in rs)
+        by_world[w] = {
+            "scored": len(rs),
+            "open_or_not_held": sum(1 for r in per.values() if r["world"] == w
+                                    and "passes" not in r),
+            "passed": npass,
+            "pass_share": round(npass / len(rs), 3) if rs else None,
+            "sides_with_own": sum(r["sides_with_own"] for r in rs),
+            "ties": sum(str(r["sides_with"]).startswith("tie") for r in rs),
+            "stated_under_3": sum(r["stated"] < 3 for r in rs),
+            "passes_for_wrong_world": sum(bool(r["passes_for_wrong_world"]) for r in rs),
+            "bar_met": bool(rs) and npass / len(rs) >= h["pass_share_bar"],
+        }  # fmt: skip
+    wrong_n = sum(v["passes_for_wrong_world"] for v in by_world.values())
+    complete = all(v["open_or_not_held"] == 0 for v in by_world.values())
+    return {"opts": opts, "by_world": by_world, "texts": per,
+            "wrong_world_passes": wrong_n, "complete": complete,
+            "bars_met": bool(complete and all(v["bar_met"] for v in by_world.values())
+                             and wrong_n <= h["wrong_world_max"])}  # fmt: skip
+
+
+def cmd_held_out(cfg: dict) -> dict:
+    texts, ments = collect(cfg)
+    answers = answers_all(cfg)
+    s4 = settings4(cfg)
+    jc4 = d2_check(meta_of(), answers, cfg, log=False)
+    variants = {}
+    for ab in s4["absence_variants"]:
+        for d2 in (True, False):
+            o = {**opts_of(cfg, ab), "d2": d2}
+            variants[f"{ab}|d2_{'on' if d2 else 'off'}"] = held_out(cfg, texts, ments, answers, o)
+    deciding = f"{s4['absence']}|d2_{'on' if jc4['passed'] else 'off'}"
+    return {"test": "BOM-109 fourth design, held-out texts (lab; exploratory)",
+            "card": str(NOTES / "owner" / "2026-12-04-three-worlds-heldout" / "card.md"),
+            "label": SIMULATED, "bars": s4["held_out"],
+            "d2_check": {k: jc4[k] for k in ("state", "bars", "passed")},
+            "deciding": deciding, "bars_met": variants[deciding]["bars_met"],
+            "variants": variants}  # fmt: skip
+
+
 # ------------------------------------------------------------------------------ command line
 
 
@@ -961,7 +1048,9 @@ def _table(res: dict) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("cmd", choices=["structural", "texts", "jobs", "d2-check", "check", "run"])
+    ap.add_argument(
+        "cmd", choices=["structural", "texts", "jobs", "d2-check", "check", "run", "held-out"]
+    )
     ap.add_argument("--dry", action="store_true", help="jobs: count the questions, write nothing")
     a = ap.parse_args(argv)
     cfg = config.load()
@@ -991,6 +1080,13 @@ def main(argv: list[str] | None = None) -> int:
             print(f"absence {ab}: kept {len(ev['features_kept'])}, known passed "
                   f"{ev['known_passed']} of {ev['known_n']}, Diaz {ev['diaz_passes']}")  # fmt: skip
         print("D2 check:", res["d2_check"]["state"], " passed:", res["passed"])
+    elif a.cmd == "held-out":
+        res = cmd_held_out(cfg)
+        write(OUT / "held_out.json", res)
+        for k, v in res["variants"].items():
+            cells = {w: f"{r['passed']}/{r['scored']}" for w, r in v["by_world"].items()}
+            print(k, "bars met:", v["bars_met"], "complete:", v["complete"], cells)
+        print("deciding:", res["deciding"], "bars met:", res["bars_met"])
     else:
         res = cmd_run(cfg)
         write(OUT / "result.json", res)

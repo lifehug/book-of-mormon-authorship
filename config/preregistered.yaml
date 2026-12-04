@@ -2663,6 +2663,19 @@ lab:                              # the research lab (exploratory tooling; reads
       check_bar: 29                # of the 32 composed item codes (16 items, each under both settings; check_items.json)
       switch_bar: 7                # of the 8 items whose answer changes with the setting, right under both
       bootstrap: 2000
+    reread:                        # card data/private/lab/owner/2026-12-04-anachronism-reread/card.md part A (2026-12-04, before any question): the book's 140 passages coded again, Mesoamerican setting, BOM-134's prompt word for word; then BOM-137's use question
+      model: sonnet
+      bootstrap: 2000              # passages resampled; also the paired heartland-minus-repeat ranges
+      named_words: [king, kings, city, cities, record, records, epistle, epistles, church, churches, tower, towers, army, armies, sea, servant, servants]   # items whose first word is one of these: coded in each reading, reported
+    heartland_words:               # same card, part B: the translation-word rule (words_prompt unchanged) on the heartland reading's THING items
+      model: sonnet
+      second_model: opus           # agreement: the same questions on real passages
+      agreement_seed: 20261204
+      agreement_items: 100         # real passages drawn by seed until at least this many items
+      kappa_bar: 0.6
+      check_bar: 14                # of the 16 composed heartland items (check_items.json in the card folder)
+      check_bar_per_answer: 7      # of 8, for YES and for NO
+      bootstrap: 2000
   dale_checklist:                  # BOM-112 first part (lab; exploratory): Dale and Dale 2019 keyed; arithmetic redone; control questions prepared (simulated AI judging, not run)
     source: "Dale and Dale 2019, Joseph Smith: The World's Greatest Guesser, Interpreter (header: 31 (2019); file name: v32), pp. 77-186; https://cdn.interpreterfoundation.org/jnlpdf/dale-v32-2019-pp77-186-PDF.pdf"
     first_pdf_page_journal: 75     # the PDF's n-th page (0-based) is journal page 75 + n (PDF page 3 carries header 78)
@@ -2749,6 +2762,13 @@ lab:                              # the research lab (exploratory tooling; reads
       category_counts: [33, 31, 19, 12, 13, 23]   # the Dales' Appendix A shape, in their category order (lab.dale_checklist.categories)
       seed: 20261204               # the sample from the merged list
       kjv_bar: 0.75                # positive control: the King James histories support at least this share of the Israel items
+    kjv_list:                      # BOM-112 What's left (card data/private/lab/owner/2026-12-04-kjv-checklist/card.md, 2026-12-04, before any question): a checklist drawn from the King James histories themselves, read with the third design
+      source_text: kjv_historical_books   # the third design's control text (Joshua to Esther); drawn in its reading sections
+      draw_model: opus             # lists features per section, then merges one category at a time
+      seed: 20261205               # the sample from the merged list
+      category_counts: [33, 31, 19, 12, 13, 23]
+      kjv_bar: 0.75                # positive control: the King James histories support at least this share
+      bootstrap: 2000              # items resampled, each list on its own: Maya lead minus this list's lead
   three_worlds:                    # BOM-109 (lab; exploratory): where the Bible's world, Mesoamerica and the 1820s picture disagree
     present_min: 3                 # a text states a feature present with at least this many marker hits
     present_rate: 0.1              # and at least this many per 10,000 words
@@ -2977,6 +2997,11 @@ lab:                              # the research lab (exploratory tooling; reads
     absence: silence_nonfiction    # D1, deciding: absent from an explicit lack (S,L) or from silence in a text of absent_min_words or more outside fiction_rows (topic_min as before); "explicit": only from a lack; both reported
     absence_variants: [explicit, silence_nonfiction]
     fiction_rows: [s_fiction, imitation, imitation_other]   # invented stories, poems and imitations: their silence is what the author chose to tell. The Book of Mormon's row ("book") is not among them: it is read in the form it presents (a history), which says nothing of whether it is one; it is scored under both absence variants
+    held_out:                      # BOM-109 What's left (card data/private/lab/owner/2026-12-04-three-worlds-heldout/card.md, 2026-12-04, before any fourth-design answer): each reference or rule-drawn text of a pooled row taken out of its world's profile and scored as a known text
+      roles: [reference, rule]
+      worlds: [near_east, mesoamerica, america_1820s]
+      pass_share_bar: 0.75         # in each world, at least this share of the held-out texts pass the known-text rule
+      wrong_world_max: 0           # held-out texts that pass for a world not their own
     kept_rule: two_of_three        # D5: kept when at least kept_min_settled of the three ancient worlds are settled and the settled worlds (the contemporary column with them when settled) do not all agree; an unsettled world gets no agreement
     kept_min_settled: 2
     marker_context:                # D6: an added word that names the feature only in a Mexican context (lab.threeworlds4_features.CONTEXT_WORDS)

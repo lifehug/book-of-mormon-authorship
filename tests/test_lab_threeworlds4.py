@@ -168,3 +168,33 @@ def test_ids_and_variants():
     assert set(t4.VARIANTS) >= {"third_recomputed", "D1_explicit", "D1_silence_nonfiction",
                                 "D4_no_newspapers", "D5_two_of_three",
                                 "D1_silence_nonfiction_D4_D5"}  # fmt: skip
+
+
+def test_held_out_scores_a_text_against_profiles_without_it(cfg, monkeypatch):
+    """BOM-109 What's left: a held-out text is scored against world values built without it."""
+    f1, f2, f3 = list(feat3.FEATURES)[:3]
+    worlds = {"near_east": ("native", ("present", "absent", "present")),
+              "mesoamerica": ("native", ("absent", "present", "absent")),
+              "america_1820s": ("s_antiquities", ("absent", "absent", "present"))}  # fmt: skip
+    texts, states = [], {}
+    for w, (row, vals) in worlds.items():
+        for k in range(3):
+            n = f"{w}_{k}"
+            texts.append({"name": n, "role": "reference", "row": row, "world": w})
+            states[n] = {**dict.fromkeys(feat3.FEATURES, "not stated"),
+                         **dict(zip((f1, f2, f3), vals, strict=True))}  # fmt: skip
+    ments = {t["name"]: {"words": 50000} for t in texts}
+    seen = []
+
+    def fake_score(ts, *_a, **_k):
+        seen.append(len(ts))
+        return {t["name"]: states[t["name"]] for t in ts}, {}, {}
+
+    monkeypatch.setattr(t4, "score_texts", fake_score)
+    res = t4.held_out(cfg, texts, ments, {}, {"absence": "silence_nonfiction",
+                                              "kept": "two_of_three", "d2": True})  # fmt: skip
+    assert seen == [9] and res["complete"]
+    assert set(res["by_world"]) == {"near_east", "mesoamerica", "america_1820s"}
+    for n, r in res["texts"].items():
+        assert r["sides_with_own"], (n, r)  # each matches its own world's other two texts
+    assert res["wrong_world_passes"] == 0

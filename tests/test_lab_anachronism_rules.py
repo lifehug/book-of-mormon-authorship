@@ -52,3 +52,27 @@ def test_check_items_balanced():
         items = [x for p in ar.setting_check_items()["passages"] for x in p["items"]]
         assert len(items) == 16 and sum(x[1] != x[2] for x in items) == 8
         assert all(x[1] in a1.CODES and x[2] in a1.CODES for x in items)
+
+
+def test_reread_and_heartland_words_settings():
+    s = ar.settings(config.load())
+    r, h = s["reread"], s["heartland_words"]
+    assert r["model"] == "sonnet" and "kings" in r["named_words"]
+    assert h["check_bar"] <= 16 and h["check_bar_per_answer"] <= 8 and h["kappa_bar"] == 0.6
+    path = ar.REREAD / "check_items.json"
+    if path.exists():  # private repository cloned
+        items = [x for p in ar.hw_check_items()["passages"] for x in p["items"]]
+        assert len(items) == 16 and sum(x[1] == "YES" for x in items) == 8
+        assert not any("horse" in x[0].lower() or x[0].lower() == "sword" for x in items)
+
+
+def test_changes_and_paired_boot():
+    x = ["ATTESTED", "ATTESTED", "CANNOT_TELL", "NOT_ATTESTED_THERE_THEN"]
+    y = ["ATTESTED", "CANNOT_TELL", "CANNOT_TELL", "NOT_ATTESTED_THERE_THEN"]
+    c = ar.changes(x, y)
+    assert c["changed"] == 1 and c["by_pair"] == {"ATTESTED->CANNOT_TELL": 1}
+    assert ar.changes(x, x)["kappa"] == 1.0
+    lo, hi = ar.paired_boot([0, 1, 2], [0, 1, 2], 300, 200, "t")
+    assert lo == hi == 0.0
+    lo, hi = ar.paired_boot([0, 0, 0], [1, 1, 1], 300, 200, "t")
+    assert lo == hi == round(1e4 / 300, 2)

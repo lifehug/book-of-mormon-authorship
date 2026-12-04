@@ -17,6 +17,13 @@ Two questions BOM-137 left open, each **simulated judging by an AI model** (``la
    settings. The check: 16 composed items coded under both settings, half of whose answers change
    with the setting.
 
+3. **A second reading** (card ``data/private/lab/owner/2026-12-04-anachronism-reread/card.md``, A).
+   The same 140 passages coded again with BOM-134's prompt and the Mesoamerican setting, word for
+   word, then the use question: how much of the heartland change is the model reading twice.
+4. **The translation-word rule under the heartland setting** (same card, B): ``words_prompt``
+   unchanged, on the heartland reading's THING items, with a 16-item heartland check and a second
+   model's agreement.
+
 Jobs and answers quote text and stay in the card folders; public files hold names, counts and short
 item names (``data/lab/setting/anachronism_rules/``).
 
@@ -27,6 +34,11 @@ Usage::
     python -m lab.anachronism_rules setting-jobs   # second setting: check and coding jobs
     python -m lab.anachronism_rules setting-uses   # use jobs for the new anachronisms
     python -m lab.anachronism_rules setting-score  # check, then rates -> .../second_setting.json
+    python -m lab.anachronism_rules reread-jobs    # second reading, Mesoamerica: coding jobs
+    python -m lab.anachronism_rules reread-uses    # use jobs for the repeat's anachronisms
+    python -m lab.anachronism_rules reread-score   # three readings side by side -> .../reread.json
+    python -m lab.anachronism_rules hlwords-jobs   # heartland rule: check, agreement, main jobs
+    python -m lab.anachronism_rules hlwords-score  # check, then rates -> .../heartland_words.json
 """
 
 from __future__ import annotations
@@ -44,6 +56,7 @@ from metadata import config
 OUT = REGISTRY / "setting" / "anachronism_rules"
 WORDS = NOTES / "owner" / "2026-12-04-translation-words"
 SETTING = NOTES / "owner" / "2026-12-04-heartland-setting"
+REREAD = NOTES / "owner" / "2026-12-04-anachronism-reread"
 SIM_WORDS = "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-137 translation words). "
 ANSWERS = ("YES", "NO")
 BOOK = "book_of_mormon"
@@ -494,15 +507,317 @@ def setting_score(cfg: dict) -> dict:
     return {"label": label, "check": chk, **res}
 
 
+# ============================================================================ 3. second reading
+
+
+def reread_read(stage: str) -> dict:
+    return read(REREAD, stage, _up if stage == "rr_use" else _cp, "anachronism_reread")
+
+
+def reread_jobs(cfg: dict) -> dict:
+    """The book's 140 passages coded again: BOM-134's prompt and setting, word for word."""
+    first = a1.setting_of(cfg, BOOK)
+    rows = [{"id": "rr|" + r["pid"], "pid": r["pid"], "items": r["items"],
+             "prompt": a1.code_prompt(first, r["passage"], r["items"])}
+            for r in book_passages() if r["items"]]  # fmt: skip
+    return {"label": a1.SIMULATED.strip() + " second reading", "setting": first,
+            "code": _write(REREAD / "jobs_rr_code.jsonl", rows)}  # fmt: skip
+
+
+def reread_uses(cfg: dict) -> dict:
+    code = reread_read("rr_code")
+    if code["open"] or code["unreadable"]:
+        raise SystemExit("repeat coding answers open or unreadable; run the coding first")
+    uses = au.settings(cfg)["uses"]
+    first = a1.setting_of(cfg, BOOK)
+    passages = {r["pid"]: r["passage"] for r in book_passages()}
+    jobs = []
+    for jid, cs in code["answers"].items():
+        job = code["jobs"][jid]
+        at = [k for k, c in enumerate(cs) if c["code"] == a1.ANACH]
+        if at:
+            items = [job["items"][k] for k in at]
+            jobs.append({"id": "rruse|" + job["pid"], "pid": job["pid"], "items": items, "at": at,
+                         "uses": uses, "prompt": au.prompt(first, passages[job["pid"]], items,
+                                                           uses)})  # fmt: skip
+    return {"use": _write(REREAD / "jobs_rr_use.jsonl", jobs)}
+
+
+def paired_boot(a: list[int], b: list[int], size: int, n: int, seed: str) -> list[float]:
+    """95% range of (sum b - sum a) per 10,000 words, resampling passages in pairs."""
+    rng = random.Random(seed)
+    m = len(a)
+    vals = []
+    for _ in range(n):
+        idx = [rng.randrange(m) for _ in range(m)]
+        vals.append(sum(b[i] - a[i] for i in idx) * 1e4 / (m * size))
+    vals.sort()
+    return [round(vals[int(0.025 * n)], 2), round(vals[min(n - 1, int(0.975 * n))], 2)]
+
+
+def changes(x: list[str], y: list[str]) -> dict:
+    moved = Counter((a, b) for a, b in zip(x, y, strict=True) if a != b)
+    k = a1.kappa(x, y)
+    return {"items": len(x), "changed": sum(moved.values()),
+            "changed_share": round(sum(moved.values()) / len(x), 4) if x else None,
+            "kappa": None if k is None else round(k, 4),
+            "by_pair": {f"{a}->{b}": c for (a, b), c in sorted(moved.items())}}  # fmt: skip
+
+
+def reread_score(cfg: dict) -> dict:
+    """The book's three readings side by side: first (BOM-134/137), repeat (same setting),
+    heartland (BOM-137 second setting); item changes, kappas and the setting's own part."""
+    s = settings(cfg)["reread"]
+    rr, rru = reread_read("rr_code"), reread_read("rr_use")
+    hl, hlu = setting_read("code"), setting_read("use")
+    for name, r in (("repeat coding", rr), ("repeat use", rru), ("heartland coding", hl),
+                    ("heartland use", hlu)):  # fmt: skip
+        if not r["jobs"] or r["open"] or r["unreadable"]:
+            return {
+                "refused": f"{name} answers missing, open or unreadable",
+                "answers": {k: state(v) for k, v in (("rr_code", rr), ("rr_use", rru))},
+            }
+    ur = au.settings(cfg)["rates"]
+    _lst, code1 = au.wave_answers("w1")
+    use1 = au.read("main", au.settings(cfg)["uses"])
+    ws = au.wave_settings(cfg, "w1")
+    size = ws["passage_words"]
+    names = ("first", "repeat", "heartland")
+    per = {w: {"all": [], **{r: [] for r in ur}} for w in names}
+    codes = {w: [] for w in names}
+    named: dict[str, Counter] = {}
+    for row in book_passages():
+        pid = row["pid"]
+        cs = {"first": code1["answers"][pid], "repeat": rr["answers"]["rr|" + pid],
+              "heartland": hl["answers"]["hl|" + pid]}  # fmt: skip
+        us = {"first": use1["answers"].get(f"use|w1|{pid}", []),
+              "repeat": rru["answers"].get(f"rruse|{pid}", []),
+              "heartland": hlu["answers"].get(f"hluse|{pid}", [])}  # fmt: skip
+        for w in names:
+            codes[w] += [c["code"] for c in cs[w]]
+            per[w]["all"].append(sum(c["code"] == a1.ANACH for c in cs[w]))
+            uc = Counter(us[w])
+            for r, keep in ur.items():
+                per[w][r].append(sum(uc[u] for u in keep))
+        for k, it in enumerate(row["items"]):
+            first_word = (it.lower().split() or [""])[0]
+            if first_word in s["named_words"]:
+                trio = "/".join(cs[w][k]["code"] for w in names)
+                named.setdefault(first_word, Counter())[trio] += 1
+    n = len(per["first"]["all"])
+    words = n * size
+    readings = {}
+    for w in names:
+        readings[w] = {
+            "setting": a1.setting_of(cfg, BOOK) if w != "heartland"
+            else settings(cfg)["second_setting"]["setting"],
+            "codes": dict(Counter(codes[w])),
+            "per_10k": {r: round(sum(v) * 1e4 / words, 2) for r, v in per[w].items()},
+            "ci95_per_10k": {r: au.boot(v, size, s["bootstrap"], f"reread-{w}-{r}")
+                             for r, v in per[w].items()},
+        }  # fmt: skip
+    pair = {
+        "first_to_repeat": changes(codes["first"], codes["repeat"]),
+        "first_to_heartland": changes(codes["first"], codes["heartland"]),
+        "repeat_to_heartland": changes(codes["repeat"], codes["heartland"]),
+    }
+    fr, fh = pair["first_to_repeat"]["by_pair"], pair["first_to_heartland"]["by_pair"]
+    setting_part = {k: fh.get(k, 0) - fr.get(k, 0) for k in sorted(set(fr) | set(fh))}
+    diff = {}
+    for r in per["first"]:
+        diff[r] = {
+            "repeat_minus_first": round((sum(per["repeat"][r]) - sum(per["first"][r])) * 1e4
+                                        / words, 2),
+            "repeat_minus_first_ci95": paired_boot(per["first"][r], per["repeat"][r], size,
+                                                   s["bootstrap"], f"rf-{r}"),
+            "heartland_minus_repeat": round((sum(per["heartland"][r]) - sum(per["repeat"][r]))
+                                            * 1e4 / words, 2),
+            "heartland_minus_repeat_ci95": paired_boot(per["repeat"][r], per["heartland"][r],
+                                                       size, s["bootstrap"], f"hr-{r}"),
+            "heartland_minus_first": round((sum(per["heartland"][r]) - sum(per["first"][r]))
+                                           * 1e4 / words, 2),
+        }  # fmt: skip
+    return {
+        "label": a1.SIMULATED.strip() + " second reading (same model, same prompt, same setting)",
+        "answers": {"rr_code": state(rr), "rr_use": state(rru)},
+        "passages_scored": n, "words_scored": words, "readings": readings, "pairs": pair,
+        "setting_part_by_pair": setting_part, "rate_differences": diff,
+        "named_words": {w: {"first/repeat/heartland": dict(c.most_common())}
+                        for w, c in sorted(named.items())},
+    }  # fmt: skip
+
+
+# ============================================================================ 4. heartland words
+
+
+def hw_read(stage: str) -> dict:
+    return read(REREAD, stage, _wp, "heartland_words")
+
+
+def hw_check_items() -> dict:
+    return json.loads((REREAD / "check_items.json").read_text())
+
+
+def hw_things(cfg: dict) -> list[dict]:
+    """One row per book passage with items the heartland reading's use question coded THING."""
+    hlu = setting_read("use")
+    if not hlu["jobs"] or hlu["open"] or hlu["unreadable"]:
+        raise SystemExit("heartland use answers missing, open or unreadable")
+    setting = settings(cfg)["second_setting"]["setting"]
+    passages = {r["pid"]: r["passage"] for r in book_passages()}
+    rows = []
+    for jid, got in sorted(hlu["answers"].items()):
+        job = hlu["jobs"][jid]
+        at = [k for k, u in enumerate(got) if u == "THING"]
+        if at:
+            rows.append({"id": "hw|" + job["pid"], "pid": job["pid"], "setting": setting,
+                         "passage": passages[job["pid"]],
+                         "items": [job["items"][k] for k in at]})  # fmt: skip
+    return rows
+
+
+def hw_jobs(cfg: dict) -> dict:
+    s = settings(cfg)["heartland_words"]
+    check = [{"id": p["id"], "items": [x[0] for x in p["items"]],
+              "prompt": words_prompt(p["setting"], p["text"], [x[0] for x in p["items"]])}
+             for p in hw_check_items()["passages"]]  # fmt: skip
+    main = [{"id": r["id"], "items": r["items"],
+             "prompt": words_prompt(r["setting"], r["passage"], r["items"])}
+            for r in hw_things(cfg)]  # fmt: skip
+    order = sorted(main, key=lambda j: j["id"])
+    random.Random(s["agreement_seed"]).shuffle(order)
+    agree, n = [], 0
+    for j in order:
+        if n >= s["agreement_items"]:
+            break
+        agree.append({**j, "id": j["id"] + "#2"})
+        n += len(j["items"])
+    sizes = {
+        st: _write(REREAD / f"jobs_{st}.jsonl", rows)
+        for st, rows in (("hw_check", check), ("hw_agree", agree), ("hw_main", main))
+    }
+    return {"label": SIM_WORDS.strip() + " heartland", "sizes": sizes}
+
+
+def hw_check(cfg: dict) -> dict:
+    s = settings(cfg)["heartland_words"]
+    chk, agr, main = hw_read("hw_check"), hw_read("hw_agree"), hw_read("hw_main")
+    st = {"check": state(chk), "agree": state(agr)}
+    if chk["open"] or chk["unreadable"]:
+        return {"state": "open", "answers": st}
+    right, of, misses = Counter(), Counter(), []
+    for p in hw_check_items()["passages"]:
+        for (item, key), g in zip(p["items"], chk["answers"][p["id"]], strict=True):
+            of[key] += 1
+            right[key] += g["answer"] == key
+            if g["answer"] != key:
+                misses.append({"item": item, "key": key, "answer": g["answer"]})
+    a, b = [], []
+    for jid, second in agr["answers"].items():
+        first = main["answers"].get(jid[: -len("#2")])
+        if first is not None:
+            a += [x["answer"] for x in first]
+            b += [x["answer"] for x in second]
+    k = a1.kappa(a, b)
+    per = {x: [right[x], of[x]] for x in ANSWERS}
+    items_ok = sum(right.values()) >= s["check_bar"] and all(
+        r >= s["check_bar_per_answer"] for r, _ in per.values()
+    )
+    agree_done = not agr["open"] and not agr["unreadable"] and len(a) >= s["agreement_items"]
+    passed = bool(items_ok and agree_done and k is not None and k >= s["kappa_bar"])
+    return {"answers": st, "right": sum(right.values()), "of": sum(of.values()),
+            "per_answer": per, "misses": misses, "bar": s["check_bar"],
+            "bar_per_answer": s["check_bar_per_answer"], "items_passed": items_ok,
+            "agreement": {"items": len(a), "kappa": None if k is None else round(k, 4),
+                          "observed": round(sum(x == y for x, y in zip(a, b, strict=True))
+                                            / len(a), 4) if a else None,
+                          "bar": s["kappa_bar"], "model": s["second_model"],
+                          "complete": agree_done},
+            "passed": passed}  # fmt: skip
+
+
+def hw_score(cfg: dict) -> dict:
+    s = settings(cfg)["heartland_words"]
+    chk = hw_check(cfg)
+    if chk.get("state") == "open":
+        return {"refused": "the check has open answers", "check": chk}
+    main = hw_read("hw_main")
+    if main["open"] or main["unreadable"]:
+        return {"refused": "answers still open or unreadable", "answers": state(main),
+                "check": chk}  # fmt: skip
+    ws = au.wave_settings(cfg, "w1")
+    size, cap = ws["passage_words"], ws["max_items_public"]
+    nat_cap = settings(cfg)["translation_words"]["native_words_public"]
+    rows = {r["pid"]: r for r in hw_things(cfg)}
+    before, after = [], []
+    items, native = Counter(), Counter()
+    for row in book_passages():
+        r = rows.get(row["pid"])
+        b = a = 0
+        if r is not None:
+            for it, g in zip(r["items"], main["answers"][r["id"]], strict=True):
+                b += 1
+                a += g["answer"] == "NO"
+                short = " ".join(it.lower().split()[:cap])
+                items[(short, g["answer"])] += 1
+                if g["native"]:
+                    native[(short, " ".join(g["native"].lower().split()[:nat_cap]))] += 1
+        before.append(b)
+        after.append(a)
+    words = len(before) * size
+    tw = json.loads((OUT / "translation_words.json").read_text())
+    meso = tw["texts"][BOOK]
+    others = {n: {"group": t["group"], "after": t["per_10k"]["after"]}
+              for n, t in tw["texts"].items() if n != BOOK}  # fmt: skip
+    hl = {"things": {"before": sum(before), "after": sum(after)},
+          "per_10k": {"before": round(sum(before) * 1e4 / words, 2),
+                      "after": round(sum(after) * 1e4 / words, 2)},
+          "ci95_per_10k": {"before": au.boot(before, size, s["bootstrap"], "hw-before"),
+                           "after": au.boot(after, size, s["bootstrap"], "hw-after")}}  # fmt: skip
+    label = (
+        SIM_WORDS.strip()
+        + " heartland"
+        + ("" if chk["passed"] else "; the check missed: reported, not interpreted")
+    )
+    return {"label": label, "check": chk, "answers": state(main), "passages_scored": len(before),
+            "words_scored": words, "heartland": hl,
+            "mesoamerica": {"things": meso["things"], "per_10k": meso["per_10k"],
+                            "ci95_per_10k": meso["ci95_per_10k"]},
+            "other_texts_after": others,
+            "book_heartland_after_above": {
+                g: sum(hl["per_10k"]["after"] > v["after"] for v in others.values()
+                       if v["group"] == g)
+                for g in sorted({v["group"] for v in others.values()})},
+            "of": dict(Counter(v["group"] for v in others.values())),
+            "top_items": [{"item": it, "answer": ans, "n": c}
+                          for (it, ans), c in items.most_common(40)],
+            "top_native": [{"item": it, "native": nat, "n": c}
+                           for (it, nat), c in native.most_common(20)]}  # fmt: skip
+
+
 # ============================================================================ command line
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("cmd", choices=["words-jobs", "words-score", "setting-jobs", "setting-uses",
-                                    "setting-score"])  # fmt: skip
+                                    "setting-score", "reread-jobs", "reread-uses", "reread-score",
+                                    "hlwords-jobs", "hlwords-score"])  # fmt: skip
     a = ap.parse_args(argv)
     cfg = config.load()
+    simple = {"reread-jobs": reread_jobs, "reread-uses": reread_uses, "hlwords-jobs": hw_jobs}
+    if a.cmd in simple:
+        print(json.dumps(simple[a.cmd](cfg), indent=1))
+        return 0
+    if a.cmd in ("reread-score", "hlwords-score"):
+        res = reread_score(cfg) if a.cmd == "reread-score" else hw_score(cfg)
+        if "refused" in res:
+            print("refused:", res["refused"], json.dumps(res.get("answers", {})))
+            return 1
+        write("reread.json" if a.cmd == "reread-score" else "heartland_words.json", res)
+        keys = ("readings", "pairs") if a.cmd == "reread-score" else ("check", "heartland")
+        print(json.dumps({k: res[k] for k in keys}, indent=1)[:4000])
+        return 0 if a.cmd == "reread-score" or res["check"]["passed"] else 1
     if a.cmd == "words-jobs":
         print(json.dumps(words_jobs(cfg), indent=1))
         return 0
