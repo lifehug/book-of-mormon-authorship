@@ -1,0 +1,530 @@
+{
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-137 translation words). heartland; the check missed: reported, not interpreted",
+ "check": {
+  "answers": {
+   "check": {
+    "jobs": 4,
+    "answered": 4,
+    "open": 0,
+    "unreadable": 0
+   },
+   "agree": {
+    "jobs": 40,
+    "answered": 40,
+    "open": 0,
+    "unreadable": 0
+   }
+  },
+  "right": 16,
+  "of": 16,
+  "per_answer": {
+   "YES": [
+    8,
+    8
+   ],
+   "NO": [
+    8,
+    8
+   ]
+  },
+  "misses": [],
+  "bar": 14,
+  "bar_per_answer": 7,
+  "items_passed": true,
+  "agreement": {
+   "items": 101,
+   "kappa": 0.4683,
+   "observed": 0.7327,
+   "bar": 0.6,
+   "model": "opus",
+   "complete": true
+  },
+  "passed": false
+ },
+ "answers": {
+  "jobs": 82,
+  "answered": 82,
+  "open": 0,
+  "unreadable": 0
+ },
+ "passages_scored": 140,
+ "words_scored": 42000,
+ "heartland": {
+  "things": {
+   "before": 202,
+   "after": 113
+  },
+  "per_10k": {
+   "before": 48.1,
+   "after": 26.9
+  },
+  "ci95_per_10k": {
+   "before": [
+    39.05,
+    57.38
+   ],
+   "after": [
+    20.95,
+    33.1
+   ]
+  }
+ },
+ "mesoamerica": {
+  "things": {
+   "before": 122,
+   "after": 39
+  },
+  "per_10k": {
+   "before": 29.05,
+   "after": 9.29
+  },
+  "ci95_per_10k": {
+   "before": [
+    22.14,
+    35.95
+   ],
+   "after": [
+    5.48,
+    13.33
+   ]
+  }
+ },
+ "other_texts_after": {
+  "kjv_ot_histories": {
+   "group": "genuine",
+   "after": 0.0
+  },
+  "josephus_antiquities_1_11": {
+   "group": "genuine",
+   "after": 0.55
+  },
+  "pope_iliad": {
+   "group": "genuine",
+   "after": 0.95
+  },
+  "pope_odyssey": {
+   "group": "genuine",
+   "after": 0.48
+  },
+  "herodotus_beloe_1791": {
+   "group": "genuine",
+   "after": 0.0
+  },
+  "koran_sale": {
+   "group": "genuine",
+   "after": 0.0
+  },
+  "mesoamerican_native": {
+   "group": "genuine",
+   "after": 1.06
+  },
+  "ossian_macpherson": {
+   "group": "decoy",
+   "after": 5.88
+  },
+  "chronicles_of_eri": {
+   "group": "decoy",
+   "after": 45.77
+  },
+  "spalding_manuscript": {
+   "group": "decoy",
+   "after": 65.68
+  },
+  "late_war": {
+   "group": "own_time",
+   "after": 0.49
+  },
+  "seven_tablets_king_1902": {
+   "group": "genuine",
+   "after": 0.0
+  },
+  "hammurabi_king_1915": {
+   "group": "genuine",
+   "after": 0.0
+  },
+  "gilgamish_thompson_1928": {
+   "group": "genuine",
+   "after": 0.52
+  },
+  "book_of_the_dead_budge_1895": {
+   "group": "genuine",
+   "after": 0.25
+  },
+  "legends_of_the_gods_budge_1912": {
+   "group": "genuine",
+   "after": 0.0
+  },
+  "didache_hoole_1894": {
+   "group": "genuine",
+   "after": 0.0
+  },
+  "biblical_antiquities_james_1917": {
+   "group": "genuine",
+   "after": 0.31
+  },
+  "hesiod_elton_1815": {
+   "group": "genuine",
+   "after": 2.56
+  },
+  "sacontala_jones_1792": {
+   "group": "genuine",
+   "after": 0.0
+  },
+  "bhagvat_geeta_wilkins_1785": {
+   "group": "genuine",
+   "after": 0.0
+  },
+  "legge_chinese_classics": {
+   "group": "genuine",
+   "after": 0.0
+  },
+  "koran_rodwell_1861": {
+   "group": "genuine",
+   "after": 0.0
+  },
+  "enoch_laurence_1821": {
+   "group": "pseudepigraphon",
+   "after": 0.0
+  },
+  "enoch_charles_1917": {
+   "group": "pseudepigraphon",
+   "after": 0.26
+  },
+  "jubilees_charles_1917": {
+   "group": "pseudepigraphon",
+   "after": 4.76
+  },
+  "twelve_patriarchs_1791": {
+   "group": "pseudepigraphon",
+   "after": 0.7
+  },
+  "hone_apocryphal_nt_1820": {
+   "group": "pseudepigraphon",
+   "after": 0.25
+  },
+  "pistis_sophia_mead_1921": {
+   "group": "pseudepigraphon",
+   "after": 0.24
+  }
+ },
+ "book_heartland_after_above": {
+  "decoy": 1,
+  "genuine": 19,
+  "own_time": 1,
+  "pseudepigraphon": 6
+ },
+ "of": {
+  "genuine": 19,
+  "decoy": 3,
+  "own_time": 1,
+  "pseudepigraphon": 6
+ },
+ "top_items": [
+  {
+   "item": "king",
+   "answer": "YES",
+   "n": 20
+  },
+  {
+   "item": "epistle",
+   "answer": "NO",
+   "n": 8
+  },
+  {
+   "item": "record",
+   "answer": "NO",
+   "n": 7
+  },
+  {
+   "item": "plates",
+   "answer": "YES",
+   "n": 6
+  },
+  {
+   "item": "records",
+   "answer": "NO",
+   "n": 6
+  },
+  {
+   "item": "flocks",
+   "answer": "NO",
+   "n": 6
+  },
+  {
+   "item": "judges",
+   "answer": "NO",
+   "n": 6
+  },
+  {
+   "item": "scriptures",
+   "answer": "NO",
+   "n": 6
+  },
+  {
+   "item": "sword",
+   "answer": "YES",
+   "n": 5
+  },
+  {
+   "item": "swords",
+   "answer": "NO",
+   "n": 5
+  },
+  {
+   "item": "herds",
+   "answer": "NO",
+   "n": 4
+  },
+  {
+   "item": "sword",
+   "answer": "NO",
+   "n": 4
+  },
+  {
+   "item": "church",
+   "answer": "NO",
+   "n": 4
+  },
+  {
+   "item": "armies",
+   "answer": "YES",
+   "n": 4
+  },
+  {
+   "item": "judgement seat",
+   "answer": "NO",
+   "n": 4
+  },
+  {
+   "item": "gold",
+   "answer": "YES",
+   "n": 3
+  },
+  {
+   "item": "church of god",
+   "answer": "NO",
+   "n": 3
+  },
+  {
+   "item": "church",
+   "answer": "YES",
+   "n": 3
+  },
+  {
+   "item": "cities",
+   "answer": "NO",
+   "n": 3
+  },
+  {
+   "item": "kingdom",
+   "answer": "YES",
+   "n": 2
+  },
+  {
+   "item": "tower",
+   "answer": "YES",
+   "n": 2
+  },
+  {
+   "item": "city",
+   "answer": "YES",
+   "n": 2
+  },
+  {
+   "item": "wine",
+   "answer": "NO",
+   "n": 2
+  },
+  {
+   "item": "high priest",
+   "answer": "YES",
+   "n": 2
+  },
+  {
+   "item": "synagogue",
+   "answer": "YES",
+   "n": 2
+  },
+  {
+   "item": "chief judge",
+   "answer": "NO",
+   "n": 2
+  },
+  {
+   "item": "church of god",
+   "answer": "YES",
+   "n": 2
+  },
+  {
+   "item": "city",
+   "answer": "NO",
+   "n": 2
+  },
+  {
+   "item": "arrows",
+   "answer": "YES",
+   "n": 2
+  },
+  {
+   "item": "cities",
+   "answer": "YES",
+   "n": 2
+  },
+  {
+   "item": "ships",
+   "answer": "YES",
+   "n": 2
+  },
+  {
+   "item": "synagogues",
+   "answer": "NO",
+   "n": 2
+  },
+  {
+   "item": "church of christ",
+   "answer": "NO",
+   "n": 2
+  },
+  {
+   "item": "disciples",
+   "answer": "NO",
+   "n": 2
+  },
+  {
+   "item": "round ball",
+   "answer": "NO",
+   "n": 1
+  },
+  {
+   "item": "ball",
+   "answer": "NO",
+   "n": 1
+  },
+  {
+   "item": "steel",
+   "answer": "NO",
+   "n": 1
+  },
+  {
+   "item": "priest-crafts",
+   "answer": "YES",
+   "n": 1
+  },
+  {
+   "item": "money",
+   "answer": "NO",
+   "n": 1
+  },
+  {
+   "item": "plates of nephi",
+   "answer": "YES",
+   "n": 1
+  }
+ ],
+ "top_native": [
+  {
+   "item": "king",
+   "native": "hopewell/adena paramount chief or elite leader",
+   "n": 2
+  },
+  {
+   "item": "king",
+   "native": "hopewell/adena chief or paramount leader",
+   "n": 2
+  },
+  {
+   "item": "plates",
+   "native": "engraved or embossed copper plates (hopewell",
+   "n": 1
+  },
+  {
+   "item": "plates",
+   "native": "hopewell engraved or embossed copper sheets",
+   "n": 1
+  },
+  {
+   "item": "priest-crafts",
+   "native": "ritual specialists or shamans/priests of hopewell",
+   "n": 1
+  },
+  {
+   "item": "plates",
+   "native": "hopewell/adena hammered copper sheets or plates",
+   "n": 1
+  },
+  {
+   "item": "plates of nephi",
+   "native": "hopewell/adena hammered copper sheets or plates",
+   "n": 1
+  },
+  {
+   "item": "kingdom",
+   "native": "chiefdom or tribal territory under a",
+   "n": 1
+  },
+  {
+   "item": "king",
+   "native": "paramount chief or hereditary leader (hopewell/adena",
+   "n": 1
+  },
+  {
+   "item": "tower",
+   "native": "earthen platform mound (adena/hopewell)",
+   "n": 1
+  },
+  {
+   "item": "king",
+   "native": "paramount chief / hereditary leader (adena-hopewell",
+   "n": 1
+  },
+  {
+   "item": "king",
+   "native": "hopewell/adena paramount chief or community leader",
+   "n": 1
+  },
+  {
+   "item": "king",
+   "native": "hopewell/adena paramount chief or ruling leader",
+   "n": 1
+  },
+  {
+   "item": "temple",
+   "native": "hopewell ceremonial earthwork enclosure or mound-top",
+   "n": 1
+  },
+  {
+   "item": "city",
+   "native": "mississippian or hopewell town or earthwork",
+   "n": 1
+  },
+  {
+   "item": "king",
+   "native": "paramount chief or chiefdom ruler",
+   "n": 1
+  },
+  {
+   "item": "city of lehi-nephi",
+   "native": "palisaded mississippian mound town",
+   "n": 1
+  },
+  {
+   "item": "city of shilom",
+   "native": "palisaded mississippian mound town",
+   "n": 1
+  },
+  {
+   "item": "barley",
+   "native": "little barley (hordeum pusillum), cultivated in",
+   "n": 1
+  },
+  {
+   "item": "king",
+   "native": "adena/hopewell chief or paramount leader (elite",
+   "n": 1
+  }
+ ],
+ "config_sha256": "28b8da0537d268d318b693bbaa3440ced54373c9d3c837850c37ce37e0a12238",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "7439b6a714c6e52de6d027813177457561cc425b"
+}

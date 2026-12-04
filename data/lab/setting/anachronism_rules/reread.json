@@ -1,0 +1,345 @@
+{
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-134). second reading (same model, same prompt, same setting)",
+ "answers": {
+  "rr_code": {
+   "jobs": 140,
+   "answered": 140,
+   "open": 0,
+   "unreadable": 0
+  },
+  "rr_use": {
+   "jobs": 98,
+   "answered": 98,
+   "open": 0,
+   "unreadable": 0
+  }
+ },
+ "passages_scored": 140,
+ "words_scored": 42000,
+ "readings": {
+  "first": {
+   "setting": "Mesoamerica, about 600 BC to AD 421 (the book's main narrative; the Jaredite record in Ether begins much earlier)",
+   "codes": {
+    "ATTESTED": 525,
+    "CANNOT_TELL": 495,
+    "NOT_ATTESTED_THERE_THEN": 219
+   },
+   "per_10k": {
+    "all": 52.14,
+    "things": 29.05,
+    "with_names": 34.05,
+    "own_words": 52.14
+   },
+   "ci95_per_10k": {
+    "all": [
+     44.05,
+     60.71
+    ],
+    "things": [
+     22.38,
+     35.95
+    ],
+    "with_names": [
+     27.38,
+     41.43
+    ],
+    "own_words": [
+     43.81,
+     61.19
+    ]
+   }
+  },
+  "repeat": {
+   "setting": "Mesoamerica, about 600 BC to AD 421 (the book's main narrative; the Jaredite record in Ether begins much earlier)",
+   "codes": {
+    "ATTESTED": 518,
+    "CANNOT_TELL": 506,
+    "NOT_ATTESTED_THERE_THEN": 215
+   },
+   "per_10k": {
+    "all": 51.19,
+    "things": 30.24,
+    "with_names": 35.48,
+    "own_words": 51.19
+   },
+   "ci95_per_10k": {
+    "all": [
+     42.86,
+     60.0
+    ],
+    "things": [
+     23.33,
+     37.62
+    ],
+    "with_names": [
+     28.1,
+     43.57
+    ],
+    "own_words": [
+     43.1,
+     60.48
+    ]
+   }
+  },
+  "heartland": {
+   "setting": "eastern North America: the Mississippi and Ohio valleys and the Great Lakes region (the 'heartland' setting), about 600 BC to AD 421 (the book's main narrative; the Jaredite record in Ether begins much earlier)",
+   "codes": {
+    "ATTESTED": 353,
+    "CANNOT_TELL": 595,
+    "NOT_ATTESTED_THERE_THEN": 291
+   },
+   "per_10k": {
+    "all": 69.29,
+    "things": 48.1,
+    "with_names": 54.52,
+    "own_words": 69.29
+   },
+   "ci95_per_10k": {
+    "all": [
+     59.52,
+     79.52
+    ],
+    "things": [
+     39.52,
+     57.14
+    ],
+    "with_names": [
+     45.48,
+     64.52
+    ],
+    "own_words": [
+     59.29,
+     79.29
+    ]
+   }
+  }
+ },
+ "pairs": {
+  "first_to_repeat": {
+   "items": 1239,
+   "changed": 199,
+   "changed_share": 0.1606,
+   "kappa": 0.7447,
+   "by_pair": {
+    "ATTESTED->CANNOT_TELL": 69,
+    "ATTESTED->NOT_ATTESTED_THERE_THEN": 3,
+    "CANNOT_TELL->ATTESTED": 58,
+    "CANNOT_TELL->NOT_ATTESTED_THERE_THEN": 31,
+    "NOT_ATTESTED_THERE_THEN->ATTESTED": 7,
+    "NOT_ATTESTED_THERE_THEN->CANNOT_TELL": 31
+   }
+  },
+  "first_to_heartland": {
+   "items": 1239,
+   "changed": 381,
+   "changed_share": 0.3075,
+   "kappa": 0.5239,
+   "by_pair": {
+    "ATTESTED->CANNOT_TELL": 165,
+    "ATTESTED->NOT_ATTESTED_THERE_THEN": 62,
+    "CANNOT_TELL->ATTESTED": 48,
+    "CANNOT_TELL->NOT_ATTESTED_THERE_THEN": 58,
+    "NOT_ATTESTED_THERE_THEN->ATTESTED": 7,
+    "NOT_ATTESTED_THERE_THEN->CANNOT_TELL": 41
+   }
+  },
+  "repeat_to_heartland": {
+   "items": 1239,
+   "changed": 387,
+   "changed_share": 0.3123,
+   "kappa": 0.515,
+   "by_pair": {
+    "ATTESTED->CANNOT_TELL": 163,
+    "ATTESTED->NOT_ATTESTED_THERE_THEN": 69,
+    "CANNOT_TELL->ATTESTED": 60,
+    "CANNOT_TELL->NOT_ATTESTED_THERE_THEN": 51,
+    "NOT_ATTESTED_THERE_THEN->ATTESTED": 7,
+    "NOT_ATTESTED_THERE_THEN->CANNOT_TELL": 37
+   }
+  }
+ },
+ "setting_part_by_pair": {
+  "ATTESTED->CANNOT_TELL": 96,
+  "ATTESTED->NOT_ATTESTED_THERE_THEN": 59,
+  "CANNOT_TELL->ATTESTED": -10,
+  "CANNOT_TELL->NOT_ATTESTED_THERE_THEN": 27,
+  "NOT_ATTESTED_THERE_THEN->ATTESTED": 0,
+  "NOT_ATTESTED_THERE_THEN->CANNOT_TELL": 10
+ },
+ "rate_differences": {
+  "all": {
+   "repeat_minus_first": -0.95,
+   "repeat_minus_first_ci95": [
+    -6.43,
+    4.29
+   ],
+   "heartland_minus_repeat": 18.1,
+   "heartland_minus_repeat_ci95": [
+    10.95,
+    25.48
+   ],
+   "heartland_minus_first": 17.14
+  },
+  "things": {
+   "repeat_minus_first": 1.19,
+   "repeat_minus_first_ci95": [
+    -1.67,
+    4.52
+   ],
+   "heartland_minus_repeat": 17.86,
+   "heartland_minus_repeat_ci95": [
+    11.67,
+    24.76
+   ],
+   "heartland_minus_first": 19.05
+  },
+  "with_names": {
+   "repeat_minus_first": 1.43,
+   "repeat_minus_first_ci95": [
+    -2.38,
+    5.48
+   ],
+   "heartland_minus_repeat": 19.05,
+   "heartland_minus_repeat_ci95": [
+    12.62,
+    25.48
+   ],
+   "heartland_minus_first": 20.48
+  },
+  "own_words": {
+   "repeat_minus_first": -0.95,
+   "repeat_minus_first_ci95": [
+    -5.95,
+    4.05
+   ],
+   "heartland_minus_repeat": 18.1,
+   "heartland_minus_repeat_ci95": [
+    10.71,
+    25.71
+   ],
+   "heartland_minus_first": 17.14
+  }
+ },
+ "named_words": {
+  "armies": {
+   "first/repeat/heartland": {
+    "ATTESTED/ATTESTED/CANNOT_TELL": 8,
+    "ATTESTED/ATTESTED/NOT_ATTESTED_THERE_THEN": 4,
+    "ATTESTED/ATTESTED/ATTESTED": 3
+   }
+  },
+  "army": {
+   "first/repeat/heartland": {
+    "ATTESTED/ATTESTED/CANNOT_TELL": 11,
+    "ATTESTED/ATTESTED/ATTESTED": 1,
+    "CANNOT_TELL/NOT_ATTESTED_THERE_THEN/CANNOT_TELL": 1
+   }
+  },
+  "church": {
+   "first/repeat/heartland": {
+    "NOT_ATTESTED_THERE_THEN/NOT_ATTESTED_THERE_THEN/NOT_ATTESTED_THERE_THEN": 11,
+    "CANNOT_TELL/NOT_ATTESTED_THERE_THEN/NOT_ATTESTED_THERE_THEN": 4,
+    "NOT_ATTESTED_THERE_THEN/NOT_ATTESTED_THERE_THEN/CANNOT_TELL": 2,
+    "CANNOT_TELL/NOT_ATTESTED_THERE_THEN/CANNOT_TELL": 1,
+    "CANNOT_TELL/CANNOT_TELL/NOT_ATTESTED_THERE_THEN": 1
+   }
+  },
+  "churches": {
+   "first/repeat/heartland": {
+    "NOT_ATTESTED_THERE_THEN/NOT_ATTESTED_THERE_THEN/NOT_ATTESTED_THERE_THEN": 2
+   }
+  },
+  "cities": {
+   "first/repeat/heartland": {
+    "ATTESTED/ATTESTED/NOT_ATTESTED_THERE_THEN": 5,
+    "ATTESTED/ATTESTED/CANNOT_TELL": 2,
+    "ATTESTED/ATTESTED/ATTESTED": 1
+   }
+  },
+  "city": {
+   "first/repeat/heartland": {
+    "CANNOT_TELL/CANNOT_TELL/CANNOT_TELL": 14,
+    "ATTESTED/ATTESTED/CANNOT_TELL": 7,
+    "CANNOT_TELL/CANNOT_TELL/NOT_ATTESTED_THERE_THEN": 7,
+    "ATTESTED/ATTESTED/NOT_ATTESTED_THERE_THEN": 5,
+    "CANNOT_TELL/ATTESTED/CANNOT_TELL": 1,
+    "ATTESTED/ATTESTED/ATTESTED": 1
+   }
+  },
+  "epistle": {
+   "first/repeat/heartland": {
+    "CANNOT_TELL/CANNOT_TELL/NOT_ATTESTED_THERE_THEN": 6,
+    "ATTESTED/ATTESTED/NOT_ATTESTED_THERE_THEN": 1,
+    "CANNOT_TELL/ATTESTED/NOT_ATTESTED_THERE_THEN": 1
+   }
+  },
+  "king": {
+   "first/repeat/heartland": {
+    "ATTESTED/ATTESTED/NOT_ATTESTED_THERE_THEN": 19,
+    "ATTESTED/ATTESTED/CANNOT_TELL": 7,
+    "ATTESTED/ATTESTED/ATTESTED": 1,
+    "CANNOT_TELL/ATTESTED/NOT_ATTESTED_THERE_THEN": 1,
+    "ATTESTED/CANNOT_TELL/NOT_ATTESTED_THERE_THEN": 1
+   }
+  },
+  "kings": {
+   "first/repeat/heartland": {
+    "ATTESTED/ATTESTED/NOT_ATTESTED_THERE_THEN": 1,
+    "ATTESTED/ATTESTED/CANNOT_TELL": 1
+   }
+  },
+  "record": {
+   "first/repeat/heartland": {
+    "ATTESTED/ATTESTED/NOT_ATTESTED_THERE_THEN": 6,
+    "ATTESTED/ATTESTED/CANNOT_TELL": 2,
+    "ATTESTED/ATTESTED/ATTESTED": 1,
+    "CANNOT_TELL/ATTESTED/NOT_ATTESTED_THERE_THEN": 1
+   }
+  },
+  "records": {
+   "first/repeat/heartland": {
+    "ATTESTED/ATTESTED/NOT_ATTESTED_THERE_THEN": 6,
+    "CANNOT_TELL/ATTESTED/NOT_ATTESTED_THERE_THEN": 1
+   }
+  },
+  "sea": {
+   "first/repeat/heartland": {
+    "ATTESTED/ATTESTED/CANNOT_TELL": 6,
+    "CANNOT_TELL/ATTESTED/CANNOT_TELL": 2,
+    "ATTESTED/CANNOT_TELL/ATTESTED": 1,
+    "ATTESTED/ATTESTED/ATTESTED": 1,
+    "ATTESTED/CANNOT_TELL/CANNOT_TELL": 1
+   }
+  },
+  "servant": {
+   "first/repeat/heartland": {
+    "ATTESTED/ATTESTED/CANNOT_TELL": 4,
+    "CANNOT_TELL/CANNOT_TELL/CANNOT_TELL": 1,
+    "ATTESTED/CANNOT_TELL/CANNOT_TELL": 1
+   }
+  },
+  "servants": {
+   "first/repeat/heartland": {
+    "CANNOT_TELL/CANNOT_TELL/CANNOT_TELL": 3,
+    "ATTESTED/ATTESTED/CANNOT_TELL": 1,
+    "CANNOT_TELL/ATTESTED/CANNOT_TELL": 1,
+    "ATTESTED/CANNOT_TELL/CANNOT_TELL": 1
+   }
+  },
+  "tower": {
+   "first/repeat/heartland": {
+    "CANNOT_TELL/CANNOT_TELL/NOT_ATTESTED_THERE_THEN": 2,
+    "CANNOT_TELL/NOT_ATTESTED_THERE_THEN/NOT_ATTESTED_THERE_THEN": 1
+   }
+  },
+  "towers": {
+   "first/repeat/heartland": {
+    "CANNOT_TELL/CANNOT_TELL/NOT_ATTESTED_THERE_THEN": 1
+   }
+  }
+ },
+ "config_sha256": "d5fc58d9097b1f1a10722658f8073b2cc5899ddd62c4ac54e5c9c82b08afcfb2",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "07c855c437588c1d68c983484c5bf2dd53fca952"
+}
