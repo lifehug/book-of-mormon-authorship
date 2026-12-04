@@ -3005,6 +3005,53 @@ lab:                              # the research lab (exploratory tooling; reads
     reading_words: 300             # blind reading: the first this many words of each hand-read chunk are shown
     reading_models: [sonnet, opus] # first and second reading (lab.judge --model)
     reading_flag_below: 3          # a writer-voice where both models put fewer than this of 5 chunks in the labelled voice is flagged
+  # >>> whats-left BOM-118/102/132 (2026-12-04)
+  archaic_more:                    # BOM-118 What's left (lab; exploratory, 2026-12-04): blind second reading, wider searches for the 11 not found, new checks for the 8 missed; card data/private/lab/owner/2026-12-04-archaic-whats-left/card.md; simulated judging
+    seed: 20261204
+    thin_max_passages: 10          # an item found on this many own-words passages or fewer is "thin"
+    thin_cap: 60                   # blind reading: at most this many claimed-sense passages per thin item
+    large_sample: 10               # ... and this many from each larger item
+    blind_model: opus
+    first_model: sonnet
+    frame_cap: 60                  # wider searches: new hits judged per item per decade
+    second_cap: 30                 # new checks: hits read by the second model per item per decade
+    wider:
+      molten: '\b(?:did|do|doth|to|will|shall|would|could|can|must|and|they|he|we|i|had|have|has)\s+molten\b|\bmolten\s+(?:out|from|it|them|the\s+ore|down|into\s+(?:a|an|the)\s+\w+\s+of)\b'
+      consigned: '\bconsigned\s+(?:that|to\s+(?:be|suffer|see|die|live|bear|endure|witness|remain|behold|perish|wander|mourn|weep))\b'
+      give: '\b(?:give|gives|gave|given|giving)\s+(?:all\s+)?the\s+(?:land|lands|country|region|territory)\s+(?:which|that|on|to\s+be|as)\b'
+      rebellion: '\brebellion\s+against\s+(?:\w+\s+){0,2}(?:people|brethren|neighbou?rs|enemies|enemy|nations?|tribes?|countrymen|indians|savages|armies|army|foes?)\b'
+      rent: '\b(?:the|a)\s+rent\s+(?:of|from)\s+(?:\w+\s+){0,2}(?:garment|coat|cloak|mantle|robe|clothes|vesture|vest|gown|shirt|banner|flag|veil|sail|cloth|dress|skirt|sleeve|apparel)\b|\b(?:waving|waved|held|holding|bore|bearing|carried|carrying|took|taking|wrote|writing)\s+(?:upon\s+)?(?:the|a)\s+rent\b'
+      views: '\b(?:heavenly|celestial|glorious|prophetic|visionary|divine|wonderful|marvell?ous|ecstatic)\s+views\b|\bviews?\s+(?:of|in)\s+(?:a\s+)?(?:vision|visions|dream|dreams|trance)\b|\bviews\s+(?:have|has|had)\s+been\s+(?:so\s+)?(?:glorious|great|marvell?ous|wonderful|heavenly|bright|clear|sublime|exalted|enlarged|extended|opened)\b'
+      welfare: '\b(?:because\s+of|by\s+reason\s+of|on\s+account\s+of|rejoic\w*\s+(?:at|in|over|for)|glad\s+(?:of|at|for)|joy\s+(?:at|of|in|for))\s+(?:the|their|his|our|my|your)\s+welfare\b|\bwelfare\s+(?:of|in)\s+(?:the|their|his|our|this|that)\s+(?:\w+\s+)?(?:undertaking|enterprise|expedition|attempt|war|battle|campaign|voyage|journey|mission|design|scheme|plan)\b'
+      whereby: '(?:^|[.?!;:]\s*|["“]\s*)whereby\b[^.?!;:]{0,100}\?'
+      somewhat_contentions: '\b(?:was|were|had|have|has|there|arose|arise|be|been)\s+somewhat\s+(?!(?:less|more|better|worse|different|similar|the|a|an|like|above|below|after|before|longer|shorter|larger|smaller|higher|lower|greater|farther|further|nearer|earlier|later|afraid|disappointed|surprised|was|is|as|of|so|this|his|its)\b)[a-z]{3,}s\b'
+      to_that: '\b(?:even|until|till|unto)\s+to\s+that\b|\bto\s+that\s+(?:they|he|she|we|ye|i|it|there)\s+(?!(?:is|was|are|were|be|which|who)\b)\w+'
+      where_unto: '\bwhere\s?unto\s+(?:thou|ye|you|he|they|we|i|it|she)\s+\w+'
+    missed: [break, mar, but, idleness, opinion, reserve, tell, search_knowledge]
+  translation3:                    # BOM-102 What's left (lab; exploratory, 2026-12-04): K3 by a blind second model, if-and rule v2, casus pendens from the ETCBC BHSA; card data/private/lab/owner/2026-12-04-translation-whats-left/card.md; simulated judging
+    seed: 20261204
+    bhsa: data/corpus/lab/sources/translation/bhsa_v1.8.1/unzipped/ETCBC/bhsa/tf/2021
+    if_and_found_min: 9            # rule v2 must find this many of the 11 located 1830 cases
+    cp_max_words: 15               # casus pendens: words before the comma or dash
+    judge_cap: 60                  # hits read per feature and text
+    precision_sample: 50           # hits read blind by the second model per feature (K3)
+    first_model: sonnet
+    second_model: opus
+  hebrew_vocabulary2:              # BOM-132 What's left (lab; exploratory, 2026-12-04): the habit list, the top-50 reading, paraphrase set aside by meaning; card data/private/lab/owner/2026-12-04-hebrew-vocabulary-whats-left/card.md; simulated judging
+    min_bom: 3
+    min_nt: 5
+    batch: 20
+    min_ot_phrase: 3
+    known: {parents: "father and mother", grandfather: "father's father"}
+    first_model: sonnet
+    second_model: opus
+    window_words: 40
+    max_words: 40000
+    known_percentile: 95
+    known_auc_bar: 0.9
+    known_flag_bar: 0.5
+    seed: 20261204
+  # <<< whats-left BOM-118/102/132
   translation2:                    # BOM-102 second design (lab; exploratory): Hebrew constructions the King James Bible removed; card 2026-11-22-translation-redesign
     seed: 20261122
     verse_ngram: 4                 # step 1: a cited verse is found in the 1830 text by shared word 4-grams
