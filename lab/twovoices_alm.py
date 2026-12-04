@@ -108,9 +108,11 @@ def larger_sequences(
     return 0
 
 
-def plan(cfg: dict) -> dict:
+def plan(cfg: dict, runs: dict | None = None, built: tuple[dict, dict] | None = None) -> dict:
     """Per run: the dose in sequences and, per writer|voice, the training ids and held-out chunk
-    ids (token ids only; licensed text in another form, so kept under ``WORK``)."""
+    ids (token ids only; licensed text in another form, so kept under ``WORK``). ``runs`` and
+    ``built`` (set record, texts) default to ``lab.two_voices_alm.runs`` and BOM-99's set
+    (BOM-105's wider set passes its own)."""
     from tokenizers import Tokenizer
 
     from eval.library_pool import small_tokens
@@ -119,12 +121,12 @@ def plan(cfg: dict) -> dict:
     t, ta, seq = cfg["lab"]["two_voices"], cfg["lab"]["two_voices_alm"], cfg["alm"]["seq"]
     tok = Tokenizer.from_file(str(TOKENIZER))
     vocab, grams = tv.kjv_vocab_and_grams(t["kjv_ngram"])
-    the_set, texts = tv.build_set(cfg, vocab)
+    the_set, texts = built if built is not None else tv.build_set(cfg, vocab)
     small_tok = small_tokens()
     small = small_tok // seq
     res: dict = {"small_dose": {"amendment45_tokens": small_tok, "sequences": small},
                  "set_not_attempted": the_set["not_attempted"], "runs": {}}  # fmt: skip
-    for run, spec in ta["runs"].items():
+    for run, spec in (ta["runs"] if runs is None else runs).items():
         writers = [w for w in texts if w not in spec["drop"]]
         words, enc = {}, {}
         for w in writers:
@@ -215,14 +217,15 @@ def tests_of(units: dict) -> list[tuple[str, str, int, list[int]]]:
     return res
 
 
-def train(cfg: dict, only: str | None, limit: int | None) -> int:
+def train(cfg: dict, only: str | None, limit: int | None, p: dict | None = None,
+          work_root=WORK) -> int:  # fmt: skip
     import torch
 
     from alm.benchmark import _base, _device, finetune, window_losses
 
     a, ta = cfg["alm"], cfg["lab"]["two_voices_alm"]
     lr = cfg["timelocked_lm"]["finetune_lr"]
-    p = plan(cfg)
+    p = plan(cfg) if p is None else p
     dev = _device()
     model = _base(ta["size"], cfg).to(dev).eval()
     state = {k: v.clone() for k, v in model.state_dict().items()}
@@ -230,7 +233,7 @@ def train(cfg: dict, only: str | None, limit: int | None) -> int:
     for run, rp in p["runs"].items():
         if only and run != only:
             continue
-        work = WORK / run
+        work = work_root / run
         out(work / "plan.json").write_text(json.dumps(plan_summary({"small_dose": p["small_dose"],
                                                     "runs": {run: rp}})["runs"][run]))  # fmt: skip
         tests = [x[3] for x in tests_of(rp["units"])]
@@ -425,10 +428,10 @@ def analyse(S: np.ndarray, meta: list, writers: list[str], cfg: dict) -> dict:
     return res
 
 
-def load_run(run: str, rp: dict) -> tuple[np.ndarray, list, list[str]]:
+def load_run(run: str, rp: dict, work_root=WORK) -> tuple[np.ndarray, list, list[str]]:
     """Scores (held-out chunks x models, model loss minus base), row meta, writers; ``OSError``
     when a model of the run has not been trained yet."""
-    work = WORK / run
+    work = work_root / run
     writers = sorted({k.split("|")[0] for k in rp["units"]})
     meta = [(w, v, i) for w, v, i, _ in tests_of(rp["units"])]
     base = np.load(work / "base.npy")
@@ -442,10 +445,10 @@ def load_run(run: str, rp: dict) -> tuple[np.ndarray, list, list[str]]:
     return np.stack(cols, axis=1), meta, writers
 
 
-def run_all(cfg: dict) -> dict:
+def run_all(cfg: dict, p: dict | None = None, work_root=WORK) -> dict:
     from eval.library_pool import scaled
 
-    p = plan(cfg)
+    p = plan(cfg) if p is None else p
     ta = cfg["lab"]["two_voices_alm"]
     a = cfg["alm"]
     res: dict = {
@@ -472,14 +475,14 @@ def run_all(cfg: dict) -> dict:
     }  # fmt: skip
     for run, rp in p["runs"].items():
         try:
-            S, meta, writers = load_run(run, rp)
+            S, meta, writers = load_run(run, rp, work_root)
         except OSError as e:
             res["not_attempted"][run] = str(e)
             continue
         info = {}
         for w in writers:
             for v in tv.VOICES:
-                j = json.loads((WORK / run / f"{w}__{v}.json").read_text())
+                j = json.loads((work_root / run / f"{w}__{v}.json").read_text())
                 info[f"{w}|{v}"] = {k: j[k] for k in ("train_tokens", "sequences", "steps",
                                                       "seed", "weights_sha256")}  # fmt: skip
         half = np.array([m[2] % 2 == 1 for m in meta])

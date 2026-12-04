@@ -313,6 +313,21 @@ def drop_wide(lines: list[str], width: int) -> list[str]:
     return ["" if len(" ".join(x.split())) >= width else x for x in lines]
 
 
+def drop_visions(lines: list[str], pattern: str) -> list[str]:
+    """Filter "novision" (BOM-105 wider set): blank every paragraph (a run of non-empty lines)
+    that matches ``pattern`` in any case: an ordinary-voice narrative keeps no vision account."""
+    rx = re.compile(pattern, re.I)
+    res, i = list(lines), 0
+    while i < len(lines):
+        j = i
+        while j < len(lines) and lines[j].strip():
+            j += 1
+        if j > i and rx.search(" ".join(lines[i:j])):
+            res[i:j] = [""] * (j - i)
+        i = j + 1
+    return res
+
+
 def read_source(src: tuple, cfg: dict) -> tuple[str, dict]:
     """(text, record) for one source; raises OSError when it cannot be read."""
     kind, where = src[0], src[1]
@@ -350,6 +365,8 @@ def read_source(src: tuple, cfg: dict) -> tuple[str, dict]:
         lines = drop_refs(lines)
     if "narrow" in parts:
         lines = drop_wide(lines, cfg["lab"]["voice_encoder_more"]["footnote_min_chars"])
+    if "novision" in parts:
+        lines = drop_visions(lines, cfg["lab"]["two_voices_wide"]["vision_pattern"])
     text = "\n".join(lines)
     text = re.sub(r"-\s*\n\s*", "", text)  # words broken across lines
     rec = {"kind": kind, "source": where, "lines": ranges, "filter": filt}
@@ -733,10 +750,12 @@ def verdicts(res: dict, groups: dict, cfg: dict) -> dict:
     }
 
 
-def run(cfg: dict, check_only: bool = False) -> dict:
+def run(cfg: dict, check_only: bool = False, built: tuple[dict, dict] | None = None) -> dict:
+    """The function-word measures on BOM-99's set, or on ``built`` = (set record, texts) when
+    given (BOM-105's wider set)."""
     t = cfg["lab"]["two_voices"]
     vocab, grams = kjv_vocab_and_grams(t["kjv_ngram"])
-    the_set, texts = build_set(cfg, vocab)
+    the_set, texts = built if built is not None else build_set(cfg, vocab)
     groups = {w: r["group"] for w, r in the_set["writers"].items()}
     res: dict = {"set": {k: v for k, v in the_set.items() if k != "left_out"}, "settings": t}
     windows = background(cfg, vocab, None)

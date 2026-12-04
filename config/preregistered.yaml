@@ -2767,6 +2767,19 @@ lab:                              # the research lab (exploratory tooling; reads
     resamples: 1000               # paired draws of chunks within writer and voice, the same for every encoder
     reproduction_max_diff: 0.001  # known answer: the six writers' vectors here against the earlier runs' (largest absolute difference per encoder)
     seed: bom101_more
+  two_voices_wide:                 # BOM-105 wider set (lab; exploratory, 2026-12-04): BOM-99's rules with at least 15,000 words in each voice; Ellen White's and A. J. Davis's ordinary voices extended by chapter; function words, both encoders and 125M author models at the larger doses; a blind second reading of the voice labels by two AI models (simulated judging); card data/private/lab/owner/2026-12-04-two-voices-wider/card.md
+    min_words: 15000               # words in each voice after cleaning (BOM-99 counts), before King James masking
+    vision_pattern: '\b(visions?|dream\w*|shown|shew\w*|angels?|i saw|taken off)\b'   # filter "novision": a paragraph matching this (any case) is blanked, in the added chapters only
+    alm_runs:                      # lab.two_voices_alm run specs on the wider set; weights in data/corpus/lab/two_voices_alm_wide/
+      wide_mid: {kjv_dropped: true, dose: 4, drop: []}
+      wide_mid_sl33: {kjv_dropped: true, dose: 4, drop: [], slice: 0.33}
+      wide_mid_sl67: {kjv_dropped: true, dose: 4, drop: [], slice: 0.67}
+      wide_larger: {kjv_dropped: true, dose: larger, drop: []}
+      wide_larger_sl33: {kjv_dropped: true, dose: larger, drop: [], slice: 0.33}
+      wide_larger_sl67: {kjv_dropped: true, dose: larger, drop: [], slice: 0.67}
+    reading_words: 300             # blind reading: the first this many words of each hand-read chunk are shown
+    reading_models: [sonnet, opus] # first and second reading (lab.judge --model)
+    reading_flag_below: 3          # a writer-voice where both models put fewer than this of 5 chunks in the labelled voice is flagged
   translation2:                    # BOM-102 second design (lab; exploratory): Hebrew constructions the King James Bible removed; card 2026-11-22-translation-redesign
     seed: 20261122
     verse_ngram: 4                 # step 1: a cited verse is found in the 1830 text by shared word 4-grams

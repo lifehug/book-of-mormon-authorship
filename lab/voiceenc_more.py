@@ -311,8 +311,9 @@ def vecdir(cfg: dict) -> Path:
     return ve.home(cfg) / "eval" / "more"
 
 
-def embed(cfg: dict, name: str, texts: dict | None = None) -> Path:
-    """Every chunk of the extended set under one encoder (``lab.twovoices_enc.embed``'s steps)."""
+def embed(cfg: dict, name: str, texts: dict | None = None, dest: Path | None = None) -> Path:
+    """Every chunk of the extended set (or of ``texts``) under one encoder
+    (``lab.twovoices_enc.embed``'s steps), written to ``dest`` (default ``vecdir/<name>.npz``)."""
     from tokenizers import Tokenizer
 
     from sweep.index import episode_vectors
@@ -334,7 +335,7 @@ def embed(cfg: dict, name: str, texts: dict | None = None) -> Path:
                 vs.append(episode_vectors(enc, ids, n, per, ve.device())[0][0])
             arrays[f"{w}|{v}"] = np.stack(vs).astype(np.float32)
             short[f"{w}|{v}"] = sum(x < n * per for x in lens)
-    p = out(vecdir(cfg) / f"{name}.npz")
+    p = out(dest if dest is not None else vecdir(cfg) / f"{name}.npz")
     np.savez(p, _short=np.array(json.dumps(short)), **arrays)
     print(f"{name}: {sum(len(a) for a in arrays.values())} chunks -> {p}", flush=True)
     return p
