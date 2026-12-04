@@ -929,12 +929,15 @@ writing in Bible style in that period reach it?
 **Their way first.** The first step was to count the way Carmack counts, and see whether his
 numbers come back.
 
+Each rate is "did" forms as a share of all past tenses. In brackets: the "did" forms, then the
+simple past tenses ("went", "preached") counted beside them.
+
 | Text | Carmack | My count |
 | --- | --- | --- |
-| King James Bible | 1.7% (515 "did" against 29,780 simple past tenses) | 1.6% (522 against 31,515) |
-| Book of Mormon, "it came to pass" left out | 27.2% (1,846 against 4,951) | 23.3% |
-| Book of Mormon, his later figure (with Skousen) | 20.2% | 19.4% (1,619 against 6,725, every past tense counted) |
-| Joseph Smith's 1832 history | none in 88 past tenses | none in 98 |
+| King James Bible | 1.7% (515 / 29,780) | 1.6% (522 / 31,515) |
+| Book of Mormon, "it came to pass" left out | 27.2% (1,846 / 4,951) | 23.3% (1,619 / 5,323) |
+| Book of Mormon, every past tense (his later figure, with Skousen) | 20.2% (counts not published) | 19.4% (1,619 / 6,725) |
+| Joseph Smith's 1832 history | 0% (0 / 88) | 0% (0 / 98) |
 
 The King James Bible and the 1832 history match. The Book of Mormon matches his later figure. His
 2015 article gives 27.2 percent because it leaves the fixed phrase "it came to pass" out of the
