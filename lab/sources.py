@@ -854,8 +854,8 @@ def _sources() -> list[dict]:
         terms = PD + (" (scan and OCR text)" if kind == "ia" else "; Project Gutenberg")
         add(name, "received", "BOM-125", kind, url, terms)
     for name, n in _LETTERS.items():  # BOM-121: plain-text files, as the cache serves them
-        add(name, "letters", "BOM-121", "file",
-            f"https://www.gutenberg.org/cache/epub/{n}/pg{n}.txt", PD + "; Project Gutenberg")  # fmt: skip
+        url = f"https://www.gutenberg.org/cache/epub/{n}/pg{n}.txt"
+        add(name, "letters", "BOM-121", "file", url, PD + "; Project Gutenberg")
     # Lorber's Great Gospel of John, volume 1, in a modern English translation posted free on the
     # Internet Archive (the translation's copyright is not stated): private copy, numbers only.
     add("ggj.01_201909", "received", "BOM-125", "ia", f"{IA}/details/ggj.01_201909",
