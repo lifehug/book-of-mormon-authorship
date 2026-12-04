@@ -21,6 +21,9 @@ Usage::
     python -m lab.emode check       # known-answer checks (b) and (c); writes hits to read (5 min)
     python -m lab.emode pass        # every library work -> data/corpus/lab/emode/part_*.jsonl
     python -m lab.emode run         # -> data/lab/reruns/emode_syntax/result.json (2 min)
+    python -m lab.emode did-kinds-jobs   # sampled "did" passages + questions -> private card folder
+    python -m lab.emode did-kinds-score  # -> did_kinds.json (+ did_kinds_examples.json)
+    python -m lab.emode carmack-features # -> carmack_features.json (+ _examples.json) (1 min)
 """
 
 from __future__ import annotations
@@ -321,7 +324,8 @@ def kjv_text() -> str:
     return "\n".join(json.loads(line)["text"] for line in KJV.read_text().splitlines())
 
 
-def bom_text(drop_quotes: bool = False) -> str:
+def bom_rows(drop_quotes: bool = False) -> list[dict]:
+    """Body paragraphs of the 1830 text (book, chapter, 1830 page, text), in order."""
     labels = {
         r["seq"]: r for r in map(json.loads, LABELS.read_text().splitlines()) if r["kind"] == "body"
     }
@@ -332,8 +336,12 @@ def bom_text(drop_quotes: bool = False) -> str:
             continue
         if drop_quotes and (r["book"], lab["chapter_1830"]) in QUOTED:
             continue
-        keep.append(r["text"])
-    return "\n".join(keep)
+        keep.append(r)
+    return keep
+
+
+def bom_text(drop_quotes: bool = False) -> str:
+    return "\n".join(r["text"] for r in bom_rows(drop_quotes))
 
 
 def _jsonl_text(path: Path) -> str:
@@ -891,11 +899,760 @@ def _at_or_above(bom: dict, rows: list[dict], f: str) -> dict:
     return {"bom": bom[f], "with_data": len(vs), "at_or_above": len(hit)}
 
 
+# ----------------------------------------------------------------------------- kinds of "did"
+# BOM-119 follow-up (2026-12-04). A word count cannot tell kinds of "did" apart; this asks a model
+# which kind each counted "did" is (simulated judging, lab.judge), after a known-answer check. The
+# card is data/private/lab/owner/2026-12-04-did-kinds/card.md; settings lab.emode.did_kinds.
+
+KINDS_CARD = NOTES / "owner" / "2026-12-04-did-kinds"
+KINDS = {
+    1: "narrative",
+    2: "emphatic",
+    3: "legal",
+    4: "verse",
+    5: "question_negation",
+    6: "not_did_verb",
+}
+KIND_PROMPT = """You are classifying uses of the word "did" in English texts printed between 1500 \
+and 1830. Each passage below has one "did" marked like this: ⟦did⟧. Decide which kind that marked \
+"did" is. Use these kinds. When more than one could apply, take the FIRST that fits in this order: \
+6, 5, 3, 4, 2, 1.
+
+6 = NOT A "DID + VERB" PAST TENSE. The marked "did" is a main verb ("did evil", "did honour to \
+them", "did as he pleased", "did it"), or the passage is too garbled to tell.
+5 = QUESTION OR NEGATION. The marked "did" is in a question ("did he go?", "why did they come?") \
+or goes with a negative ("did not go", "nor did they go", "neither did he", "never did she speak").
+3 = LEGAL OR FORMULAIC. The fixed "did" of a formal charge, indictment, deposition, deed, \
+resolution or proclamation: "that the said Warren Hastings did corruptly receive", "did then and \
+there assault".
+4 = VERSE. The passage is verse (a poem, hymn, psalm or ballad, with metre and usually rhyme), \
+and "did" fills out the metre or puts the verb at the rhyme: "the angels did sing". Line breaks \
+alone do not make verse: these are scans of printed pages, and prose is broken into lines too. \
+Judge by metre and rhyme.
+2 = EMPHATIC OR CONTRASTIVE. "Did" carries stress: it insists that something really happened, \
+against a doubt, a denial or an expectation, or sets it against what came before: "I did tell him \
+(whatever you say)", "though they warned him, he did go". A modern writer would keep "did" here \
+and stress it.
+1 = PLAIN NARRATIVE. "Did" + verb simply tells what happened, as "went" or "preached" would, \
+with no stress on "did": "and they did go forth", "he did preach unto them", "then did the elders \
+assemble". A modern writer would use the simple past ("went", "preached").
+
+Answer with one line per passage and nothing else, in the form
+<passage number>: <kind number>
+
+Passages:
+"""
+_KIND_LINE = re.compile(r"^\s*\[?(\d{1,2})\]?\s*[:.)=-]\s*\[?([1-6])\b", re.M)
+
+
+def load_named(spec: str) -> str:
+    """A text by its config name: bom, kjv, bible_style/<dir>, wordtree/<stem>, library/<work
+    id>, js/<stem>."""
+    if spec == "bom":
+        return bom_text()
+    if spec == "kjv":
+        return kjv_text()
+    kind, _, name = spec.partition("/")
+    if kind == "bible_style":
+        return (BIBLE_STYLE / name / "text.txt").read_text(errors="replace")
+    if kind == "wordtree":
+        return (BIBLE_STYLE / "wordtree_books" / "pseudo_biblical" / f"{name}.md").read_text(
+            errors="replace"
+        )
+    if kind == "library":
+        return door.text_of(door.catalog({name})[name])
+    if kind == "js":
+        return _jsonl_text(JS / f"{name}.jsonl")
+    raise ValueError(spec)
+
+
+def did_passages(text: str, lex: frozenset, window: int, before: int, after: int) -> list[dict]:
+    """Every counted "did" (not the "neither" kind, which is not in the rate): its character
+    offset, rule kind, and the passage around it as scanned, the "did" marked ⟦did⟧."""
+    norm = text.lower().replace("’", "'").replace("ſ", "s")
+    shown = text if len(norm) == len(text) else norm
+    spans = [m.span() for m in TOKEN.finditer(norm)]
+    toks = [norm[a:b] for a, b in spans]
+    got = []
+    for i, kind in did_hits(toks, lex, window):
+        if kind == "neither":
+            continue
+        a, b = spans[max(0, i - before)][0], spans[min(len(spans) - 1, i + after)][1]
+        s, e = spans[i]
+        ctx = shown[a:s] + "⟦" + shown[s:e] + "⟧" + shown[e:b]
+        ctx = re.sub(r"\n\s*\n+", "\n", re.sub(r"[ \t]+", " ", ctx)).strip()
+        got.append({"offset": s, "rule_kind": kind, "ctx": ctx})
+    return got
+
+
+def kinds_texts(cfg: dict) -> dict[str, str]:
+    """Text key -> source spec: the named texts and the later works of result.json."""
+    k = cfg["lab"]["emode"]["did_kinds"]
+    res = json.loads((OUT / "result.json").read_text())
+    got = dict(k["texts"])
+    for w in res["library"]["after_1700"]["works_reaching"]:
+        if w["title_judgment"].startswith(k["later_prefix"]):
+            got[w["work_id"]] = f"library/{w['work_id']}"
+    return got
+
+
+def _batches(items: list[dict], size: int, prefix: str, seed: str) -> list[dict]:
+    items = list(items)
+    random.Random(seed).shuffle(items)
+    jobs = []
+    for n in range(0, len(items), size):
+        chunk = items[n : n + size]
+        body = "\n\n".join(f"[{j}]\n{it['ctx']}" for j, it in enumerate(chunk, 1))
+        jobs.append(
+            {
+                "id": f"{prefix}-b{n // size + 1:03d}",
+                "prompt": KIND_PROMPT + body,
+                "items": [it["item"] for it in chunk],
+            }
+        )
+    return jobs
+
+
+def kinds_items(cfg: dict) -> list[dict]:
+    """The seeded sample of counted "did" passages (private: quotes text)."""
+    e = cfg["lab"]["emode"]
+    k = e["did_kinds"]
+    lex = load_lexicon()
+    items = []
+    for key, spec in kinds_texts(cfg).items():
+        ps = did_passages(load_named(spec), lex, e["did_window"], k["before"], k["after"])
+        n = k["per_text_more"] if key in k["more"] else k["per_text"]
+        pick = sorted(random.Random(f"{k['seed']}:{key}").sample(range(len(ps)), min(n, len(ps))))
+        items += [
+            {"item": f"{key}@{ps[j]['offset']}", "text": key, "hits": len(ps), **ps[j]}
+            for j in pick
+        ]
+    return items
+
+
+def parse_kinds(reply: str, n: int) -> dict[int, int]:
+    """Passage number -> kind, for the lines that give exactly one kind 1-6; a number given two
+    different kinds, or out of range, is left out (unreadable)."""
+    seen: dict[int, set[int]] = {}
+    for num, kind in _KIND_LINE.findall(reply):
+        if 1 <= int(num) <= n:
+            seen.setdefault(int(num), set()).add(int(kind))
+    return {num: next(iter(ks)) for num, ks in seen.items() if len(ks) == 1}
+
+
+def kinds_labels(jobs_path: Path, answers_path: Path) -> tuple[dict[str, int], int]:
+    """Item -> kind from every answered batch (first readable answer wins); and the number of
+    passage answers that were unreadable (each logged to logs/lab)."""
+    if not answers_path.exists():
+        return {}, 0
+    jobs = {j["id"]: j for j in map(json.loads, jobs_path.read_text().splitlines()) if j}
+    labels: dict[str, int] = {}
+    bad = 0
+    for line in answers_path.read_text().splitlines():
+        if not line.strip():
+            continue
+        a = json.loads(line)
+        items = jobs[a["id"]]["items"]
+        got = parse_kinds(a["reply"], len(items))
+        for j, item in enumerate(items, 1):
+            if j in got:
+                labels.setdefault(item, got[j])
+            else:
+                bad += 1
+        if len(got) < len(items):
+            with out(Path("logs/lab/did_kinds_unreadable.jsonl")).open("a") as fh:
+                fh.write(json.dumps({"id": a["id"], "reply": a["reply"]}) + "\n")
+    return labels, bad
+
+
+def did_kinds_jobs(cfg: dict) -> dict:
+    """Known-answer and main questions; on a rerun, re-ask questions for passages whose answer
+    was unreadable (new batch ids, so lab.judge asks them)."""
+    k = cfg["lab"]["emode"]["did_kinds"]
+    items_path = KINDS_CARD / "items.jsonl"
+    known = [
+        {**r, "item": r["id"], "ctx": r["text"]}
+        for r in map(json.loads, (KINDS_CARD / "known.jsonl").read_text().splitlines())
+    ]
+    if not items_path.exists():
+        items = kinds_items(cfg)
+        out(items_path).write_text("".join(json.dumps(i, ensure_ascii=False) + "\n" for i in items))
+    items = [json.loads(x) for x in items_path.read_text().splitlines() if x]
+    res = {"known": len(known), "items": len(items)}
+    for part, pool in (("known", known), ("main", items)):
+        jp, ap = KINDS_CARD / f"jobs_{part}.jsonl", KINDS_CARD / f"answers_{part}.jsonl"
+        if not jp.exists():
+            jobs = _batches(pool, k["batch"], part, f"{k['seed']}:{part}")
+            out(jp).write_text("".join(json.dumps(j, ensure_ascii=False) + "\n" for j in jobs))
+            res[f"{part}_jobs"] = len(jobs)
+            continue
+        labels, _ = kinds_labels(jp, ap)
+        jobs = [json.loads(x) for x in jp.read_text().splitlines() if x]
+        done = (
+            {json.loads(x)["id"] for x in ap.read_text().splitlines() if x}
+            if ap.exists()
+            else set()
+        )
+        asked = {j["id"] for j in jobs}
+        if not asked <= done:
+            res[f"{part}_open"] = len(asked - done)
+            continue  # answer what is open first
+        rounds = sum(1 for j in jobs if j["id"].endswith("-b001")) - 1
+        left = [it for it in pool if it["item"] not in labels]
+        if left and rounds < k["reask_rounds"]:
+            new = _batches(
+                left, k["batch"], f"{part}-reask{rounds + 1}", f"{k['seed']}:{part}:{rounds}"
+            )
+            with out(jp).open("a") as fh:
+                fh.writelines(json.dumps(j, ensure_ascii=False) + "\n" for j in new)
+            res[f"{part}_reask"] = len(left)
+    return res
+
+
+def wilson(k: int, n: int, z: float) -> list[float] | None:
+    if n == 0:
+        return None
+    p = k / n
+    d = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / d
+    h = z * (p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5 / d
+    return [round(max(0.0, c - h), 4), round(min(1.0, c + h), 4)]
+
+
+def known_check(cfg: dict) -> dict:
+    k = cfg["lab"]["emode"]["did_kinds"]
+    want = {
+        r["id"]: r["kind"]
+        for r in map(json.loads, (KINDS_CARD / "known.jsonl").read_text().splitlines())
+    }
+    labels, bad = kinds_labels(KINDS_CARD / "jobs_known.jsonl", KINDS_CARD / "answers_known.jsonl")
+    per = {}
+    for kind in KINDS:
+        ids = [i for i, w in want.items() if w == kind]
+        right = sum(labels.get(i) == kind for i in ids)
+        per[KINDS[kind]] = {
+            "n": len(ids),
+            "right": right,
+            "answered": sum(i in labels for i in ids),
+            "passed": right >= k["known_kind_bar"] * len(ids) - 1e-9,
+        }
+    right = sum(labels.get(i) == w for i, w in want.items())
+    confusion = Counter(
+        f"{KINDS[w]}->{KINDS.get(labels.get(i), 'unread')}"
+        for i, w in want.items()
+        if labels.get(i) != w
+    )
+    return {
+        "n": len(want),
+        "answered": len(labels),
+        "unreadable_answers": bad,
+        "right": right,
+        "share": round(right / len(want), 4),
+        "per_kind": per,
+        "errors": dict(confusion),
+        "passed": right >= k["known_bar"] * len(want) and all(p["passed"] for p in per.values()),
+    }
+
+
+def did_kinds_score(cfg: dict) -> dict:
+    e = cfg["lab"]["emode"]
+    k = e["did_kinds"]
+    z = k["ci_z"]
+    res: dict = {
+        "settings": k,
+        "judging": "simulated judging by an AI model (lab.judge)",
+        "model": k["model"],
+        "known_answer": known_check(cfg),
+    }
+    if not res["known_answer"]["passed"]:
+        res["stopped"] = "known-answer check not passed; nothing scored"
+        return res
+    items = [json.loads(x) for x in (KINDS_CARD / "items.jsonl").read_text().splitlines() if x]
+    labels, bad = kinds_labels(KINDS_CARD / "jobs_main.jsonl", KINDS_CARD / "answers_main.jsonl")
+    res["unreadable_answers_reasked"] = bad
+    result = json.loads((OUT / "result.json").read_text())
+    named = result["named"]
+    later = {w["work_id"]: w for w in result["library"]["after_1700"]["works_reaching"]}
+    lex = load_lexicon()
+    texts = {}
+    for key, spec in kinds_texts(cfg).items():
+        c = measure(load_named(spec), lex, e["did_window"])
+        did, past = did_n(c), c["past"]
+        if key in later:
+            ref = {"did": later[key]["did"], "past": later[key]["past"]}
+            what = later[key]["title_judgment"]
+        else:
+            ref_key = {"book_of_mormon": "book_of_mormon", "kjv": "kjv"}.get(key, spec)
+            ref_key = ref_key if ref_key in named else spec.replace("library/", "eri/")
+            rc = (named.get(ref_key) or {}).get("counts")
+            ref = {"did": did_n(rc), "past": rc["past"]} if rc else None
+            what = key
+        mine = [it for it in items if it["text"] == key]
+        got = [labels[it["item"]] for it in mine if it["item"] in labels]
+        counts = Counter(got)
+        n = len(got)
+        rate = did / (did + past) if did + past else None
+        share = counts[1] / n if n else None
+        ci = wilson(counts[1], n, z)
+        texts[key] = {
+            "what": what,
+            "year": later[key]["year"] if key in later else None,
+            "did": did,
+            "past": past,
+            "did_rate": round(rate, 4) if rate is not None else None,
+            "counts_match_result": ref == {"did": did, "past": past} if ref else None,
+            "drawn": len(mine),
+            "labelled": n,
+            "unreadable_left": len(mine) - n,
+            "kinds": {KINDS[i]: counts[i] for i in KINDS},
+            "share_narrative": round(share, 4) if share is not None else None,
+            "share_narrative_ci": ci,
+            "narrative_rate": round(share * rate, 4) if share is not None and rate else None,
+            "narrative_rate_ci": [round(x * rate, 4) for x in ci] if ci and rate else None,
+        }
+    res["texts"] = texts
+    b, r = texts["book_of_mormon"], texts["eri_vol2"]
+    pb, nb, pr, nr = b["share_narrative"], b["labelled"], r["share_narrative"], r["labelled"]
+    se = (pb * (1 - pb) / nb + pr * (1 - pr) / nr) ** 0.5
+    d = pr - pb
+    res["eri_vol2_vs_book"] = {
+        "share_narrative_difference": round(d, 4),
+        "ci": [round(d - z * se, 4), round(d + z * se, 4)],
+        "eri_inside_book_ci": b["share_narrative_ci"][0] <= pr <= b["share_narrative_ci"][1],
+        "match_in_kind": b["share_narrative_ci"][0] <= pr <= b["share_narrative_ci"][1]
+        and d - z * se <= 0 <= d + z * se,
+    }
+    res["examples"] = kinds_examples(cfg, items, labels)
+    return res
+
+
+EXAMPLE_TEXTS = {  # open copies only (no Harvard text): text key -> column label
+    "book_of_mormon": "Book of Mormon (1830)",
+    "eri_vol2": "Chronicles of Eri, vol. 2 (1822)",
+    "internet_archive:bim_eighteenth-century_articles-of-charge-of-hi_great-britain-parliamen"
+    "_1786_0": "Hastings articles of charge (1786)",
+    "internet_archive:divinesongsonmug00fros": "Divine Songs, Muggletonian hymns (1829)",
+    "internet_archive:bib_fict_4103226": "Ireland, Ballads in imitation of the antient (1801)",
+}
+
+
+def _quote(ctx: str, words: int) -> str:
+    """At most ``words`` words around the marked did, one line."""
+    toks = ctx.replace("\n", " / ").split()
+    at = next(i for i, t in enumerate(toks) if "⟦" in t)
+    lo = max(0, at - words // 2)
+    got = toks[lo : lo + words]
+    return (
+        ("... " if lo else "")
+        + " ".join(got).replace("⟦", "**").replace("⟧", "**")
+        + (" ..." if lo + words < len(toks) else "")
+    )
+
+
+def _bom_ref(offset: int) -> str:
+    pos = 0
+    for r in bom_rows():
+        if pos + len(r["text"]) >= offset:
+            return f"{r['book']}, 1830 p. {r['page_start']}"
+        pos += len(r["text"]) + 1
+    return "?"
+
+
+def kinds_examples(cfg: dict, items: list[dict], labels: dict[str, int]) -> list[dict]:
+    """One short quote per kind per example text (first in sample order), public-domain open
+    copies only; written to a separate examples file, never into the result."""
+    w = cfg["lab"]["emode"]["carmack_features"]["example_words"]
+    got = []
+    for key, label in EXAMPLE_TEXTS.items():
+        for kind in (1, 2, 3, 4):
+            hit = next(
+                (it for it in items if it["text"] == key and labels.get(it["item"]) == kind), None
+            )
+            ref = None
+            if hit:
+                ref = (
+                    _bom_ref(hit["offset"])
+                    if key == "book_of_mormon"
+                    else f"{key} @{hit['offset']}"
+                )
+            got.append(
+                {
+                    "text": key,
+                    "column": label,
+                    "kind": KINDS[kind],
+                    "quote": _quote(hit["ctx"], w) if hit else None,
+                    "ref": ref,
+                }
+            )
+    return got
+
+
+# ----------------------------------------------------------------------------- Carmack's features
+# BOM-119 follow-up (2026-12-04): his published counts beside ours, feature by feature. Figures
+# from Carmack, "Is the Book of Mormon a Pseudo-Archaic Text?", Interpreter 28 (2018), page given;
+# the did-rate and "if it so be" from Carmack, Interpreter 14 (2015); the 1832 History from
+# Interpreter 25 (2017). "pseudo_biblical" is his four texts pooled. A value is a share (0-1) or a
+# count; n is his total where he gives one. His Book of Mormon is Skousen's Earliest Text (2009),
+# ours the 1830 edition; his King James counts for "lest" include the Apocrypha, ours do not.
+
+CARMACK_2018 = {
+    "did_rate": {
+        "kjv": (0.017, 30295, "2015 p. 123"),
+        "book_of_mormon": (0.202, None, "NOL 566"),
+        "js_1832_history": (0.0, 88, "2017"),
+    },
+    "did_adjacent_rate": {
+        "kjv": (0.012, None, 201),
+        "book_of_mormon": (0.24, None, 201),
+        "leacock": (0.008, None, 201),
+        "linning": (0.0, None, 201),
+        "snowden_hunt": (0.001, None, 201),
+    },
+    "did_count": {"snowden": (11, None, 200), "linning": (1, None, 201)},
+    "personal_which_his": {
+        "kjv": (0.126, None, 196),
+        "book_of_mormon": (0.52, None, 196),
+        "leacock": (0.078, 77, 196),
+        "snowden": (0.0, 200, 196),
+        "linning": (0.049, 41, 196),
+        "hunt": (0.011, 94, 196),
+        "js_1832_history": (0.0, 12, 196),
+    },
+    "more_part": {
+        "kjv": (2, None, 202),
+        "book_of_mormon": (26, None, 202),
+        "leacock": (0, None, 202),
+        "snowden": (0, None, 202),
+        "linning": (0, None, 202),
+        "hunt": (0, None, 202),
+    },
+    "had_spake": {
+        "kjv": (0, None, 203),
+        "book_of_mormon": (12, None, 203),
+        "leacock": (0, None, 203),
+        "snowden": (0, None, 203),
+        "linning": (0, None, 203),
+        "hunt": (0, None, 203),
+    },
+    "th_after_pronoun": {
+        "book_of_mormon": (13, None, 206),
+        "leacock": (0, None, 206),
+        "snowden": (0, None, 206),
+        "linning": (0, None, 206),
+        "hunt": (0, None, 206),
+    },
+    "lest_shall": {
+        "kjv": (3, None, 191),
+        "book_of_mormon": (14, None, 192),
+        "leacock": (0, None, 191),
+        "snowden": (0, None, 191),
+        "linning": (0, None, 191),
+        "hunt": (0, None, 191),
+    },
+    "lest_should": {
+        "kjv": (63, None, 190),
+        "book_of_mormon": (44, None, 190),
+        "leacock": (0, None, 190),
+        "snowden": (14, None, 190),
+        "linning": (0, None, 190),
+        "hunt": (3, None, 191),
+    },
+    "cause_finite": {
+        "kjv": (0.01, 303, 209),
+        "book_of_mormon": (0.576, 236, 209),
+        "pseudo_biblical": (0.0, 37, 209),
+    },
+    "command_finite": {
+        "kjv": (0.255, 167, 214),
+        "book_of_mormon": (0.772, 165, 214),
+        "pseudo_biblical": (0.257, 35, 214),
+    },
+    "desire_finite": {
+        "kjv": (0.667, 18, 216),
+        "book_of_mormon": (0.931, 58, 216),
+        "pseudo_biblical": (0.5, 2, 216),
+    },
+    "make_finite": {
+        "kjv": (0.003, 291, 218),
+        "book_of_mormon": (0.556, 9, 218),
+        "pseudo_biblical": (0.0, 11, 218),
+    },
+    "suffer_finite": {
+        "kjv": (0.046, 65, 220),
+        "book_of_mormon": (0.626, 99, 220),
+        "pseudo_biblical": (0.069, 29, 220),
+    },
+    "desirous_finite": {
+        "kjv": (0.0, 3, 224),
+        "book_of_mormon": (0.431, 58, 224),
+        "pseudo_biblical": (0.0, 3, 224),
+    },
+    "if_it_so_be": {"book_of_mormon": (39, None, "2015 p. 179")},
+    "agentive_of": {
+        "kjv": (0.72, None, 188),
+        "book_of_mormon": (0.46, None, 188),
+        "leacock": (0.0, 10, 189),
+        "snowden": (0.07, 43, 189),
+        "linning": (0.15, 27, 189),
+        "hunt": (0.025, 40, 189),
+    },
+    "th_plural": {
+        "book_of_mormon": (150, None, 206),
+        "leacock": (5, None, 205),
+        "snowden": (2, None, 205),
+        "linning": (0, None, 206),
+    },
+}
+NOT_COUNTED = {
+    "agentive_of": "needs the agent judged animate by reading; no rule here",
+    "th_plural": "needs the subject of each -th verb found; only the after-pronoun part is counted",
+}
+HIS_PERSONAL = re.compile(r"\b(?:those|they|them|he|him|man|men|people)\s+(which|who|whom|that)\b")
+NARROW = {
+    "had_spake": re.compile(r"\bhad\s+spake\b"),
+    "th_after_pronoun": re.compile(r"\b(?:they|we|ye|you|i)\s+(?:[a-z]+eth|doth|hath)\b"),
+    "more_part_of": re.compile(r"\b(?:the|a)\s+more\s+parts?\s+of\b"),
+}
+VERB_RX = {
+    "desire": re.compile(r"\bdesir(?:e|es|ed|eth|est|edst|ing)\b,?\s+"),
+    "suffer": re.compile(r"\bsuffer(?:s|ed|eth|est|edst|ing)?\b,?\s+"),
+    "make": re.compile(r"\b(?:make|makes|made|maketh|makest|madest|making)\b,?\s+"),
+}
+DESIROUS = re.compile(r"\bdesirous\s+(that|to)\b")
+
+
+def narrow_counts(text: str, cfg: dict) -> dict:
+    """Counts by Carmack's narrower definitions where a rule can follow them."""
+    w = cfg["lab"]["emode"]["carmack_features"]["lest_window"]
+    toks = tokens(text)
+    flat = " ".join(t for t in toks if t not in STOPS)
+    flat_punct = " ".join(toks)
+    res = {name: len(rx.findall(flat)) for name, rx in NARROW.items()}
+    lest = Counter(re.findall(rf"\blest\s+(?:[a-z']+\s+){{0,{w}}}?(shall|should)\b", flat))
+    res["lest_shall"], res["lest_should"] = lest["shall"], lest["should"]
+    rel = Counter(m.group(1) for m in HIS_PERSONAL.finditer(flat_punct))
+    res["his_which"], res["his_that"] = rel["which"], rel["that"]
+    res["his_who"] = rel["who"] + rel["whom"]
+    for verb, rx in VERB_RX.items():
+        res[f"{verb}_fin"], res[f"{verb}_inf"] = _choice(rx, flat_punct)
+    d = Counter(DESIROUS.findall(flat))
+    res["desirous_fin"], res["desirous_inf"] = d["that"], d["to"]
+    return res
+
+
+def _ours(c: dict, nc: dict) -> dict:
+    """Our value for each of Carmack's features, as (value, n) from raw counts."""
+
+    def share(a: int, b: int) -> tuple[float | None, int]:
+        return (round(a / (a + b), 4) if a + b else None, a + b)
+
+    d = did_n(c)
+    past_no_ctp = c["past"] - c["came_to_pass"]
+    return {
+        "did_rate": share(d, c["past"]),
+        "did_rate_without_came_to_pass": share(d, past_no_ctp),
+        "did_adjacent_rate": (  # his Table 2 uses his 2015 base: "came to pass" left out
+            round(c["did_adjacent"] / (d + past_no_ctp), 4) if d + past_no_ctp else None,
+            d + past_no_ctp,
+        ),
+        "did_adjacent_rate_with_came_to_pass": (
+            round(c["did_adjacent"] / (d + c["past"]), 4) if d + c["past"] else None,
+            d + c["past"],
+        ),
+        "did_count": (d, None),
+        "personal_which_ours": share(c["rel_which"], c["rel_other"]),
+        "personal_which_his": share(nc["his_which"], nc["his_that"] + nc["his_who"]),
+        "more_part": (c["more_part"], None),
+        "more_part_of": (nc["more_part_of"], None),
+        "had_spake": (nc["had_spake"], None),
+        "leveled": (c["leveled"], None),
+        "th_after_pronoun": (nc["th_after_pronoun"], None),
+        "lest_shall": (nc["lest_shall"], None),
+        "lest_should": (nc["lest_should"], None),
+        "cause_finite": share(c["cause_fin"], c["cause_inf"]),
+        "command_finite": share(c["cmd_fin"], c["cmd_inf"]),
+        "desire_finite": share(nc["desire_fin"], nc["desire_inf"]),
+        "make_finite": share(nc["make_fin"], nc["make_inf"]),
+        "suffer_finite": share(nc["suffer_fin"], nc["suffer_inf"]),
+        "desirous_finite": share(nc["desirous_fin"], nc["desirous_inf"]),
+        "if_it_so_be": (c["if_it_so_be"], None),
+        "plural_was": (c["plural_was"], None),
+        "impersonal": (c["impersonal"], None),
+    }
+
+
+def _reproduced(pub: float, ours: float | None, kind: str, cfg: dict) -> bool | None:
+    f = cfg["lab"]["emode"]["carmack_features"]
+    if ours is None:
+        return None
+    if kind == "share":
+        return abs(pub - ours) <= f["share_tolerance"]
+    return abs(pub - ours) <= max(f["count_floor"], f["count_tolerance"] * pub)
+
+
+def carmack_features(cfg: dict) -> dict:
+    e = cfg["lab"]["emode"]
+    f = e["carmack_features"]
+    lex = load_lexicon()
+    raw, narrow = {}, {}
+    for key, spec in f["texts"].items():
+        text = load_named(spec)
+        raw[key], narrow[key] = measure(text, lex, e["did_window"]), narrow_counts(text, cfg)
+    pb = ("leacock", "snowden", "linning", "hunt")
+    for name, keys in (("pseudo_biblical", pb), ("snowden_hunt", ("snowden", "hunt"))):
+        raw[name] = {k: sum(raw[t][k] for t in keys) for k in raw["kjv"]}
+        narrow[name] = {k: sum(narrow[t][k] for t in keys) for k in narrow["kjv"]}
+    ours = {k: _ours(raw[k], narrow[k]) for k in raw}
+    result = json.loads((OUT / "result.json").read_text())["named"]
+    check = {}
+    for key, spec in f["texts"].items():
+        ref = result.get(
+            {"bom": "book_of_mormon", "kjv": "kjv"}.get(
+                spec, spec.split("/", 1)[-1] if spec.startswith("js/") else spec
+            )
+        )
+        check[key] = ref is not None and ref["counts"] == raw[key]
+    rows = []
+    for feat, pubs in CARMACK_2018.items():
+        for text, (value, n, page) in pubs.items():
+            kind = (
+                "share"
+                if isinstance(value, float)
+                and (
+                    n
+                    or "rate" in feat
+                    or "finite" in feat
+                    or "which" in feat
+                    or feat == "agentive_of"
+                )
+                else "count"
+            )
+            mine = ours[text].get(feat) if feat not in NOT_COUNTED else None
+            row = {
+                "feature": feat,
+                "text": text,
+                "published": value,
+                "published_n": n,
+                "page": page,
+                "kind": kind,
+                "ours": mine[0] if mine else None,
+                "ours_n": mine[1] if mine else None,
+                "reproduced": _reproduced(value, mine[0], kind, cfg) if mine else None,
+            }
+            if feat in NOT_COUNTED:
+                row["not_counted"] = NOT_COUNTED[feat]
+            rows.append(row)
+    return {
+        "settings": f,
+        "sources": "Carmack, Interpreter 28 (2018) unless the page says otherwise",
+        "counts_match_result_json": check,
+        "raw": {k: {**raw[k], **narrow[k]} for k in raw},
+        "rows": rows,
+        "ours": ours,
+        "reproduced": sum(r["reproduced"] is True for r in rows),
+        "not_reproduced": sum(r["reproduced"] is False for r in rows),
+        "not_counted": sum(r["reproduced"] is None for r in rows),
+    }
+
+
+_THAT_MODAL = r"(?:[a-z']+\s+){0,4}?that\s+(?:[a-z']+\s+){1,4}?(?:should|shall|might|may)\b"
+FEATURE_EXAMPLE_RX = {
+    "periphrastic did": re.compile(r"\b(?:did|didst)\s+(?!not\b)[a-z]+"),
+    "the more part": NARROW["more_part_of"],
+    "if it so be": PATTERNS["if_it_so_be"],
+    "had spake": NARROW["had_spake"],
+    "-th after a pronoun": NARROW["th_after_pronoun"],
+    "lest ... shall": re.compile(r"\blest\s+(?:[a-z']+\s+){0,3}?shall\b"),
+    "finite after cause": re.compile(r"\bcaus(?:e|ed|eth|ing)\s+" + _THAT_MODAL),
+    "finite after command": re.compile(r"\bcommand(?:ed|eth|s)?\s+" + _THAT_MODAL),
+    "plural was": PATTERNS["plural_was"],
+    "impersonal (it ... me)": PATTERNS["impersonal"],
+    "personal which": re.compile(
+        r"\b(?:man|men|people|brethren|persons?|women|children|servants|prophets|priests)\s+which\b"
+    ),
+}
+
+
+def feature_examples(cfg: dict) -> list[dict]:
+    """For each feature, the first case in the Book of Mormon and in each of Carmack's four
+    Bible-style books (public-domain texts; short quotes for the write-up, never the result)."""
+    f = cfg["lab"]["emode"]["carmack_features"]
+    w = f["example_words"]
+    lex = load_lexicon()
+    got = []
+    srcs = {
+        "book_of_mormon": None,
+        **{k: f["texts"][k] for k in ("leacock", "snowden", "linning", "hunt")},
+        "eri_vol2": cfg["lab"]["emode"]["did_kinds"]["texts"]["eri_vol2"],
+    }
+    for key, spec in srcs.items():
+        if key == "book_of_mormon":
+            paras = [(f"{r['book']}, 1830 p. {r['page_start']}", r["text"]) for r in bom_rows()]
+        else:
+            paras = [(f"{spec}", load_named(spec))]
+        for feat, rx in FEATURE_EXAMPLE_RX.items():
+            hit = None
+            for ref, text in paras:
+                flat = re.sub(r"\s+", " ", text.replace("’", "'"))
+                if feat == "periphrastic did":  # the counter itself, not a looser pattern
+                    ps = did_passages(flat, lex, cfg["lab"]["emode"]["did_window"], w // 3, w)
+                    if ps:
+                        hit = {"ref": ref, "quote": _quote(ps[0]["ctx"], w).replace("**", "")}
+                        break
+                    continue
+                m = rx.search(flat.lower())
+                if m:
+                    toks = flat.split(" ")
+                    at = len(flat[: m.start()].split(" ")) - 1
+                    lo = max(0, at - w // 3)
+                    quote = " ".join(toks[lo : lo + w])
+                    hit = {"ref": ref, "quote": ("... " if lo else "") + quote + " ..."}
+                    break
+            got.append({"feature": feat, "text": key, **(hit or {"ref": None, "quote": None})})
+    return got
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["lexicon", "check", "pass", "run"])
+    ap.add_argument(
+        "cmd",
+        choices=[
+            "lexicon",
+            "check",
+            "pass",
+            "run",
+            "did-kinds-jobs",
+            "did-kinds-score",
+            "carmack-features",
+        ],
+    )
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd == "did-kinds-jobs":
+        print(json.dumps(did_kinds_jobs(cfg), indent=1))
+        return 0
+    if a.cmd in ("did-kinds-score", "carmack-features"):
+        if a.cmd == "did-kinds-score":
+            res, name = did_kinds_score(cfg), "did_kinds"
+        else:
+            res, name = carmack_features(cfg), "carmack_features"
+            res["examples"] = feature_examples(cfg)
+        examples = res.pop("examples", None)
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        out(OUT / f"{name}.json").write_text(json.dumps(res, indent=1) + "\n")
+        if examples is not None:  # short public-domain quotes, kept apart from the result
+            out(OUT / f"{name}_examples.json").write_text(
+                json.dumps(examples, indent=1, ensure_ascii=False) + "\n"
+            )
+        print(
+            json.dumps(
+                {k: v for k, v in res.items() if k not in ("ours", "rows", "texts")}, indent=1
+            )
+        )
+        return 0
     if a.cmd == "lexicon":
         r = build_lexicon(cfg)
         print({"works_read": r["works_read"], "verbs": len(r["verbs"])})

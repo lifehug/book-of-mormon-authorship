@@ -1,0 +1,2176 @@
+{
+ "settings": {
+  "texts": {
+   "kjv": "kjv",
+   "book_of_mormon": "bom",
+   "leacock": "wordtree/The First Book of the American Chronicles - John Leacock - 1775",
+   "snowden": "wordtree/The American Revolution - Richard Snowden - 1802",
+   "snowden_scan": "bible_style/americanrevoluti00snow",
+   "linning": "bible_style/firstbooknapole00gruagoog",
+   "hunt": "wordtree/The Late War - Gilbert Hunt - 1819",
+   "js_1832_history": "js/js-1832-history"
+  },
+  "lest_window": 3,
+  "example_words": 24,
+  "share_tolerance": 0.05,
+  "count_tolerance": 0.2,
+  "count_floor": 2
+ },
+ "sources": "Carmack, Interpreter 28 (2018) unless the page says otherwise",
+ "counts_match_result_json": {
+  "kjv": true,
+  "book_of_mormon": false,
+  "leacock": true,
+  "snowden": true,
+  "snowden_scan": true,
+  "linning": true,
+  "hunt": true,
+  "js_1832_history": true
+ },
+ "raw": {
+  "kjv": {
+   "words": 932227,
+   "past": 31515,
+   "came_to_pass": 478,
+   "did_adjacent": 457,
+   "did_adverbial": 16,
+   "did_subject": 49,
+   "did_neither": 19,
+   "more_part": 2,
+   "if_it_so_be": 0,
+   "impersonal": 11,
+   "plural_was": 0,
+   "leveled": 1,
+   "cause_fin": 2,
+   "cause_inf": 254,
+   "cmd_fin": 45,
+   "cmd_inf": 130,
+   "rel_which": 646,
+   "rel_other": 3644,
+   "had_spake": 0,
+   "th_after_pronoun": 16,
+   "more_part_of": 0,
+   "lest_shall": 1,
+   "lest_should": 50,
+   "his_which": 448,
+   "his_that": 3532,
+   "his_who": 188,
+   "desire_fin": 14,
+   "desire_inf": 16,
+   "suffer_fin": 7,
+   "suffer_inf": 65,
+   "make_fin": 36,
+   "make_inf": 303,
+   "desirous_fin": 0,
+   "desirous_inf": 10
+  },
+  "book_of_mormon": {
+   "words": 268193,
+   "past": 6743,
+   "came_to_pass": 1403,
+   "did_adjacent": 1532,
+   "did_adverbial": 50,
+   "did_subject": 39,
+   "did_neither": 13,
+   "more_part": 26,
+   "if_it_so_be": 41,
+   "impersonal": 22,
+   "plural_was": 5,
+   "leveled": 40,
+   "cause_fin": 113,
+   "cause_inf": 67,
+   "cmd_fin": 105,
+   "cmd_inf": 29,
+   "rel_which": 578,
+   "rel_other": 755,
+   "had_spake": 8,
+   "th_after_pronoun": 14,
+   "more_part_of": 26,
+   "lest_shall": 10,
+   "lest_should": 33,
+   "his_which": 458,
+   "his_that": 611,
+   "his_who": 135,
+   "desire_fin": 52,
+   "desire_inf": 10,
+   "suffer_fin": 49,
+   "suffer_inf": 32,
+   "make_fin": 20,
+   "make_inf": 26,
+   "desirous_fin": 24,
+   "desirous_inf": 32
+  },
+  "leacock": {
+   "words": 14660,
+   "past": 575,
+   "came_to_pass": 16,
+   "did_adjacent": 12,
+   "did_adverbial": 0,
+   "did_subject": 0,
+   "did_neither": 0,
+   "more_part": 0,
+   "if_it_so_be": 0,
+   "impersonal": 0,
+   "plural_was": 0,
+   "leveled": 1,
+   "cause_fin": 0,
+   "cause_inf": 10,
+   "cmd_fin": 1,
+   "cmd_inf": 2,
+   "rel_which": 1,
+   "rel_other": 38,
+   "had_spake": 0,
+   "th_after_pronoun": 0,
+   "more_part_of": 0,
+   "lest_shall": 0,
+   "lest_should": 0,
+   "his_which": 0,
+   "his_that": 19,
+   "his_who": 5,
+   "desire_fin": 0,
+   "desire_inf": 0,
+   "suffer_fin": 0,
+   "suffer_inf": 4,
+   "make_fin": 0,
+   "make_inf": 5,
+   "desirous_fin": 0,
+   "desirous_inf": 0
+  },
+  "snowden": {
+   "words": 50926,
+   "past": 2329,
+   "came_to_pass": 119,
+   "did_adjacent": 1,
+   "did_adverbial": 0,
+   "did_subject": 1,
+   "did_neither": 2,
+   "more_part": 0,
+   "if_it_so_be": 0,
+   "impersonal": 0,
+   "plural_was": 0,
+   "leveled": 2,
+   "cause_fin": 0,
+   "cause_inf": 11,
+   "cmd_fin": 3,
+   "cmd_inf": 4,
+   "rel_which": 0,
+   "rel_other": 161,
+   "had_spake": 0,
+   "th_after_pronoun": 0,
+   "more_part_of": 0,
+   "lest_shall": 0,
+   "lest_should": 4,
+   "his_which": 0,
+   "his_that": 26,
+   "his_who": 115,
+   "desire_fin": 0,
+   "desire_inf": 0,
+   "suffer_fin": 1,
+   "suffer_inf": 8,
+   "make_fin": 2,
+   "make_inf": 14,
+   "desirous_fin": 0,
+   "desirous_inf": 1
+  },
+  "snowden_scan": {
+   "words": 66456,
+   "past": 2080,
+   "came_to_pass": 8,
+   "did_adjacent": 2,
+   "did_adverbial": 1,
+   "did_subject": 1,
+   "did_neither": 2,
+   "more_part": 0,
+   "if_it_so_be": 0,
+   "impersonal": 0,
+   "plural_was": 0,
+   "leveled": 3,
+   "cause_fin": 0,
+   "cause_inf": 0,
+   "cmd_fin": 1,
+   "cmd_inf": 3,
+   "rel_which": 0,
+   "rel_other": 126,
+   "had_spake": 0,
+   "th_after_pronoun": 0,
+   "more_part_of": 0,
+   "lest_shall": 0,
+   "lest_should": 0,
+   "his_which": 0,
+   "his_that": 26,
+   "his_who": 90,
+   "desire_fin": 0,
+   "desire_inf": 1,
+   "suffer_fin": 0,
+   "suffer_inf": 1,
+   "make_fin": 0,
+   "make_inf": 14,
+   "desirous_fin": 0,
+   "desirous_inf": 0
+  },
+  "linning": {
+   "words": 22563,
+   "past": 617,
+   "came_to_pass": 14,
+   "did_adjacent": 1,
+   "did_adverbial": 0,
+   "did_subject": 0,
+   "did_neither": 1,
+   "more_part": 0,
+   "if_it_so_be": 0,
+   "impersonal": 0,
+   "plural_was": 0,
+   "leveled": 0,
+   "cause_fin": 0,
+   "cause_inf": 3,
+   "cmd_fin": 0,
+   "cmd_inf": 0,
+   "rel_which": 5,
+   "rel_other": 47,
+   "had_spake": 0,
+   "th_after_pronoun": 0,
+   "more_part_of": 0,
+   "lest_shall": 0,
+   "lest_should": 0,
+   "his_which": 2,
+   "his_that": 12,
+   "his_who": 27,
+   "desire_fin": 0,
+   "desire_inf": 1,
+   "suffer_fin": 0,
+   "suffer_inf": 0,
+   "make_fin": 0,
+   "make_inf": 5,
+   "desirous_fin": 0,
+   "desirous_inf": 1
+  },
+  "hunt": {
+   "words": 49970,
+   "past": 2235,
+   "came_to_pass": 85,
+   "did_adjacent": 1,
+   "did_adverbial": 0,
+   "did_subject": 6,
+   "did_neither": 2,
+   "more_part": 0,
+   "if_it_so_be": 0,
+   "impersonal": 0,
+   "plural_was": 0,
+   "leveled": 0,
+   "cause_fin": 0,
+   "cause_inf": 8,
+   "cmd_fin": 0,
+   "cmd_inf": 5,
+   "rel_which": 7,
+   "rel_other": 84,
+   "had_spake": 0,
+   "th_after_pronoun": 0,
+   "more_part_of": 0,
+   "lest_shall": 0,
+   "lest_should": 3,
+   "his_which": 0,
+   "his_that": 18,
+   "his_who": 47,
+   "desire_fin": 0,
+   "desire_inf": 0,
+   "suffer_fin": 0,
+   "suffer_inf": 8,
+   "make_fin": 0,
+   "make_inf": 1,
+   "desirous_fin": 0,
+   "desirous_inf": 0
+  },
+  "js_1832_history": {
+   "words": 2034,
+   "past": 98,
+   "came_to_pass": 3,
+   "did_adjacent": 0,
+   "did_adverbial": 0,
+   "did_subject": 0,
+   "did_neither": 0,
+   "more_part": 0,
+   "if_it_so_be": 0,
+   "impersonal": 0,
+   "plural_was": 0,
+   "leveled": 0,
+   "cause_fin": 0,
+   "cause_inf": 0,
+   "cmd_fin": 0,
+   "cmd_inf": 0,
+   "rel_which": 0,
+   "rel_other": 2,
+   "had_spake": 0,
+   "th_after_pronoun": 0,
+   "more_part_of": 0,
+   "lest_shall": 0,
+   "lest_should": 0,
+   "his_which": 0,
+   "his_that": 1,
+   "his_who": 2,
+   "desire_fin": 0,
+   "desire_inf": 0,
+   "suffer_fin": 0,
+   "suffer_inf": 1,
+   "make_fin": 0,
+   "make_inf": 1,
+   "desirous_fin": 0,
+   "desirous_inf": 0
+  },
+  "pseudo_biblical": {
+   "words": 138119,
+   "past": 5756,
+   "came_to_pass": 234,
+   "did_adjacent": 15,
+   "did_adverbial": 0,
+   "did_subject": 7,
+   "did_neither": 5,
+   "more_part": 0,
+   "if_it_so_be": 0,
+   "impersonal": 0,
+   "plural_was": 0,
+   "leveled": 3,
+   "cause_fin": 0,
+   "cause_inf": 32,
+   "cmd_fin": 4,
+   "cmd_inf": 11,
+   "rel_which": 13,
+   "rel_other": 330,
+   "had_spake": 0,
+   "th_after_pronoun": 0,
+   "more_part_of": 0,
+   "lest_shall": 0,
+   "lest_should": 7,
+   "his_which": 2,
+   "his_that": 75,
+   "his_who": 194,
+   "desire_fin": 0,
+   "desire_inf": 1,
+   "suffer_fin": 1,
+   "suffer_inf": 20,
+   "make_fin": 2,
+   "make_inf": 25,
+   "desirous_fin": 0,
+   "desirous_inf": 2
+  },
+  "snowden_hunt": {
+   "words": 100896,
+   "past": 4564,
+   "came_to_pass": 204,
+   "did_adjacent": 2,
+   "did_adverbial": 0,
+   "did_subject": 7,
+   "did_neither": 4,
+   "more_part": 0,
+   "if_it_so_be": 0,
+   "impersonal": 0,
+   "plural_was": 0,
+   "leveled": 2,
+   "cause_fin": 0,
+   "cause_inf": 19,
+   "cmd_fin": 3,
+   "cmd_inf": 9,
+   "rel_which": 7,
+   "rel_other": 245,
+   "had_spake": 0,
+   "th_after_pronoun": 0,
+   "more_part_of": 0,
+   "lest_shall": 0,
+   "lest_should": 7,
+   "his_which": 0,
+   "his_that": 44,
+   "his_who": 162,
+   "desire_fin": 0,
+   "desire_inf": 0,
+   "suffer_fin": 1,
+   "suffer_inf": 16,
+   "make_fin": 2,
+   "make_inf": 15,
+   "desirous_fin": 0,
+   "desirous_inf": 1
+  }
+ },
+ "rows": [
+  {
+   "feature": "did_rate",
+   "text": "kjv",
+   "published": 0.017,
+   "published_n": 30295,
+   "page": "2015 p. 123",
+   "kind": "share",
+   "ours": 0.0163,
+   "ours_n": 32037,
+   "reproduced": true
+  },
+  {
+   "feature": "did_rate",
+   "text": "book_of_mormon",
+   "published": 0.202,
+   "published_n": null,
+   "page": "NOL 566",
+   "kind": "share",
+   "ours": 0.1938,
+   "ours_n": 8364,
+   "reproduced": true
+  },
+  {
+   "feature": "did_rate",
+   "text": "js_1832_history",
+   "published": 0.0,
+   "published_n": 88,
+   "page": "2017",
+   "kind": "share",
+   "ours": 0.0,
+   "ours_n": 98,
+   "reproduced": true
+  },
+  {
+   "feature": "did_adjacent_rate",
+   "text": "kjv",
+   "published": 0.012,
+   "published_n": null,
+   "page": 201,
+   "kind": "share",
+   "ours": 0.0145,
+   "ours_n": 31559,
+   "reproduced": true
+  },
+  {
+   "feature": "did_adjacent_rate",
+   "text": "book_of_mormon",
+   "published": 0.24,
+   "published_n": null,
+   "page": 201,
+   "kind": "share",
+   "ours": 0.2201,
+   "ours_n": 6961,
+   "reproduced": true
+  },
+  {
+   "feature": "did_adjacent_rate",
+   "text": "leacock",
+   "published": 0.008,
+   "published_n": null,
+   "page": 201,
+   "kind": "share",
+   "ours": 0.021,
+   "ours_n": 571,
+   "reproduced": true
+  },
+  {
+   "feature": "did_adjacent_rate",
+   "text": "linning",
+   "published": 0.0,
+   "published_n": null,
+   "page": 201,
+   "kind": "share",
+   "ours": 0.0017,
+   "ours_n": 604,
+   "reproduced": true
+  },
+  {
+   "feature": "did_adjacent_rate",
+   "text": "snowden_hunt",
+   "published": 0.001,
+   "published_n": null,
+   "page": 201,
+   "kind": "share",
+   "ours": 0.0005,
+   "ours_n": 4369,
+   "reproduced": true
+  },
+  {
+   "feature": "did_count",
+   "text": "snowden",
+   "published": 11,
+   "published_n": null,
+   "page": 200,
+   "kind": "count",
+   "ours": 2,
+   "ours_n": null,
+   "reproduced": false
+  },
+  {
+   "feature": "did_count",
+   "text": "linning",
+   "published": 1,
+   "published_n": null,
+   "page": 201,
+   "kind": "count",
+   "ours": 1,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "personal_which_his",
+   "text": "kjv",
+   "published": 0.126,
+   "published_n": null,
+   "page": 196,
+   "kind": "share",
+   "ours": 0.1075,
+   "ours_n": 4168,
+   "reproduced": true
+  },
+  {
+   "feature": "personal_which_his",
+   "text": "book_of_mormon",
+   "published": 0.52,
+   "published_n": null,
+   "page": 196,
+   "kind": "share",
+   "ours": 0.3804,
+   "ours_n": 1204,
+   "reproduced": false
+  },
+  {
+   "feature": "personal_which_his",
+   "text": "leacock",
+   "published": 0.078,
+   "published_n": 77,
+   "page": 196,
+   "kind": "share",
+   "ours": 0.0,
+   "ours_n": 24,
+   "reproduced": false
+  },
+  {
+   "feature": "personal_which_his",
+   "text": "snowden",
+   "published": 0.0,
+   "published_n": 200,
+   "page": 196,
+   "kind": "share",
+   "ours": 0.0,
+   "ours_n": 141,
+   "reproduced": true
+  },
+  {
+   "feature": "personal_which_his",
+   "text": "linning",
+   "published": 0.049,
+   "published_n": 41,
+   "page": 196,
+   "kind": "share",
+   "ours": 0.0488,
+   "ours_n": 41,
+   "reproduced": true
+  },
+  {
+   "feature": "personal_which_his",
+   "text": "hunt",
+   "published": 0.011,
+   "published_n": 94,
+   "page": 196,
+   "kind": "share",
+   "ours": 0.0,
+   "ours_n": 65,
+   "reproduced": true
+  },
+  {
+   "feature": "personal_which_his",
+   "text": "js_1832_history",
+   "published": 0.0,
+   "published_n": 12,
+   "page": 196,
+   "kind": "share",
+   "ours": 0.0,
+   "ours_n": 3,
+   "reproduced": true
+  },
+  {
+   "feature": "more_part",
+   "text": "kjv",
+   "published": 2,
+   "published_n": null,
+   "page": 202,
+   "kind": "count",
+   "ours": 2,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "more_part",
+   "text": "book_of_mormon",
+   "published": 26,
+   "published_n": null,
+   "page": 202,
+   "kind": "count",
+   "ours": 26,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "more_part",
+   "text": "leacock",
+   "published": 0,
+   "published_n": null,
+   "page": 202,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "more_part",
+   "text": "snowden",
+   "published": 0,
+   "published_n": null,
+   "page": 202,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "more_part",
+   "text": "linning",
+   "published": 0,
+   "published_n": null,
+   "page": 202,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "more_part",
+   "text": "hunt",
+   "published": 0,
+   "published_n": null,
+   "page": 202,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "had_spake",
+   "text": "kjv",
+   "published": 0,
+   "published_n": null,
+   "page": 203,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "had_spake",
+   "text": "book_of_mormon",
+   "published": 12,
+   "published_n": null,
+   "page": 203,
+   "kind": "count",
+   "ours": 8,
+   "ours_n": null,
+   "reproduced": false
+  },
+  {
+   "feature": "had_spake",
+   "text": "leacock",
+   "published": 0,
+   "published_n": null,
+   "page": 203,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "had_spake",
+   "text": "snowden",
+   "published": 0,
+   "published_n": null,
+   "page": 203,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "had_spake",
+   "text": "linning",
+   "published": 0,
+   "published_n": null,
+   "page": 203,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "had_spake",
+   "text": "hunt",
+   "published": 0,
+   "published_n": null,
+   "page": 203,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "th_after_pronoun",
+   "text": "book_of_mormon",
+   "published": 13,
+   "published_n": null,
+   "page": 206,
+   "kind": "count",
+   "ours": 14,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "th_after_pronoun",
+   "text": "leacock",
+   "published": 0,
+   "published_n": null,
+   "page": 206,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "th_after_pronoun",
+   "text": "snowden",
+   "published": 0,
+   "published_n": null,
+   "page": 206,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "th_after_pronoun",
+   "text": "linning",
+   "published": 0,
+   "published_n": null,
+   "page": 206,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "th_after_pronoun",
+   "text": "hunt",
+   "published": 0,
+   "published_n": null,
+   "page": 206,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "lest_shall",
+   "text": "kjv",
+   "published": 3,
+   "published_n": null,
+   "page": 191,
+   "kind": "count",
+   "ours": 1,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "lest_shall",
+   "text": "book_of_mormon",
+   "published": 14,
+   "published_n": null,
+   "page": 192,
+   "kind": "count",
+   "ours": 10,
+   "ours_n": null,
+   "reproduced": false
+  },
+  {
+   "feature": "lest_shall",
+   "text": "leacock",
+   "published": 0,
+   "published_n": null,
+   "page": 191,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "lest_shall",
+   "text": "snowden",
+   "published": 0,
+   "published_n": null,
+   "page": 191,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "lest_shall",
+   "text": "linning",
+   "published": 0,
+   "published_n": null,
+   "page": 191,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "lest_shall",
+   "text": "hunt",
+   "published": 0,
+   "published_n": null,
+   "page": 191,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "lest_should",
+   "text": "kjv",
+   "published": 63,
+   "published_n": null,
+   "page": 190,
+   "kind": "count",
+   "ours": 50,
+   "ours_n": null,
+   "reproduced": false
+  },
+  {
+   "feature": "lest_should",
+   "text": "book_of_mormon",
+   "published": 44,
+   "published_n": null,
+   "page": 190,
+   "kind": "count",
+   "ours": 33,
+   "ours_n": null,
+   "reproduced": false
+  },
+  {
+   "feature": "lest_should",
+   "text": "leacock",
+   "published": 0,
+   "published_n": null,
+   "page": 190,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "lest_should",
+   "text": "snowden",
+   "published": 14,
+   "published_n": null,
+   "page": 190,
+   "kind": "count",
+   "ours": 4,
+   "ours_n": null,
+   "reproduced": false
+  },
+  {
+   "feature": "lest_should",
+   "text": "linning",
+   "published": 0,
+   "published_n": null,
+   "page": 190,
+   "kind": "count",
+   "ours": 0,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "lest_should",
+   "text": "hunt",
+   "published": 3,
+   "published_n": null,
+   "page": 191,
+   "kind": "count",
+   "ours": 3,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "cause_finite",
+   "text": "kjv",
+   "published": 0.01,
+   "published_n": 303,
+   "page": 209,
+   "kind": "share",
+   "ours": 0.0078,
+   "ours_n": 256,
+   "reproduced": true
+  },
+  {
+   "feature": "cause_finite",
+   "text": "book_of_mormon",
+   "published": 0.576,
+   "published_n": 236,
+   "page": 209,
+   "kind": "share",
+   "ours": 0.6278,
+   "ours_n": 180,
+   "reproduced": false
+  },
+  {
+   "feature": "cause_finite",
+   "text": "pseudo_biblical",
+   "published": 0.0,
+   "published_n": 37,
+   "page": 209,
+   "kind": "share",
+   "ours": 0.0,
+   "ours_n": 32,
+   "reproduced": true
+  },
+  {
+   "feature": "command_finite",
+   "text": "kjv",
+   "published": 0.255,
+   "published_n": 167,
+   "page": 214,
+   "kind": "share",
+   "ours": 0.2571,
+   "ours_n": 175,
+   "reproduced": true
+  },
+  {
+   "feature": "command_finite",
+   "text": "book_of_mormon",
+   "published": 0.772,
+   "published_n": 165,
+   "page": 214,
+   "kind": "share",
+   "ours": 0.7836,
+   "ours_n": 134,
+   "reproduced": true
+  },
+  {
+   "feature": "command_finite",
+   "text": "pseudo_biblical",
+   "published": 0.257,
+   "published_n": 35,
+   "page": 214,
+   "kind": "share",
+   "ours": 0.2667,
+   "ours_n": 15,
+   "reproduced": true
+  },
+  {
+   "feature": "desire_finite",
+   "text": "kjv",
+   "published": 0.667,
+   "published_n": 18,
+   "page": 216,
+   "kind": "share",
+   "ours": 0.4667,
+   "ours_n": 30,
+   "reproduced": false
+  },
+  {
+   "feature": "desire_finite",
+   "text": "book_of_mormon",
+   "published": 0.931,
+   "published_n": 58,
+   "page": 216,
+   "kind": "share",
+   "ours": 0.8387,
+   "ours_n": 62,
+   "reproduced": false
+  },
+  {
+   "feature": "desire_finite",
+   "text": "pseudo_biblical",
+   "published": 0.5,
+   "published_n": 2,
+   "page": 216,
+   "kind": "share",
+   "ours": 0.0,
+   "ours_n": 1,
+   "reproduced": false
+  },
+  {
+   "feature": "make_finite",
+   "text": "kjv",
+   "published": 0.003,
+   "published_n": 291,
+   "page": 218,
+   "kind": "share",
+   "ours": 0.1062,
+   "ours_n": 339,
+   "reproduced": false
+  },
+  {
+   "feature": "make_finite",
+   "text": "book_of_mormon",
+   "published": 0.556,
+   "published_n": 9,
+   "page": 218,
+   "kind": "share",
+   "ours": 0.4348,
+   "ours_n": 46,
+   "reproduced": false
+  },
+  {
+   "feature": "make_finite",
+   "text": "pseudo_biblical",
+   "published": 0.0,
+   "published_n": 11,
+   "page": 218,
+   "kind": "share",
+   "ours": 0.0741,
+   "ours_n": 27,
+   "reproduced": false
+  },
+  {
+   "feature": "suffer_finite",
+   "text": "kjv",
+   "published": 0.046,
+   "published_n": 65,
+   "page": 220,
+   "kind": "share",
+   "ours": 0.0972,
+   "ours_n": 72,
+   "reproduced": false
+  },
+  {
+   "feature": "suffer_finite",
+   "text": "book_of_mormon",
+   "published": 0.626,
+   "published_n": 99,
+   "page": 220,
+   "kind": "share",
+   "ours": 0.6049,
+   "ours_n": 81,
+   "reproduced": true
+  },
+  {
+   "feature": "suffer_finite",
+   "text": "pseudo_biblical",
+   "published": 0.069,
+   "published_n": 29,
+   "page": 220,
+   "kind": "share",
+   "ours": 0.0476,
+   "ours_n": 21,
+   "reproduced": true
+  },
+  {
+   "feature": "desirous_finite",
+   "text": "kjv",
+   "published": 0.0,
+   "published_n": 3,
+   "page": 224,
+   "kind": "share",
+   "ours": 0.0,
+   "ours_n": 10,
+   "reproduced": true
+  },
+  {
+   "feature": "desirous_finite",
+   "text": "book_of_mormon",
+   "published": 0.431,
+   "published_n": 58,
+   "page": 224,
+   "kind": "share",
+   "ours": 0.4286,
+   "ours_n": 56,
+   "reproduced": true
+  },
+  {
+   "feature": "desirous_finite",
+   "text": "pseudo_biblical",
+   "published": 0.0,
+   "published_n": 3,
+   "page": 224,
+   "kind": "share",
+   "ours": 0.0,
+   "ours_n": 2,
+   "reproduced": true
+  },
+  {
+   "feature": "if_it_so_be",
+   "text": "book_of_mormon",
+   "published": 39,
+   "published_n": null,
+   "page": "2015 p. 179",
+   "kind": "count",
+   "ours": 41,
+   "ours_n": null,
+   "reproduced": true
+  },
+  {
+   "feature": "agentive_of",
+   "text": "kjv",
+   "published": 0.72,
+   "published_n": null,
+   "page": 188,
+   "kind": "share",
+   "ours": null,
+   "ours_n": null,
+   "reproduced": null,
+   "not_counted": "needs the agent judged animate by reading; no rule here"
+  },
+  {
+   "feature": "agentive_of",
+   "text": "book_of_mormon",
+   "published": 0.46,
+   "published_n": null,
+   "page": 188,
+   "kind": "share",
+   "ours": null,
+   "ours_n": null,
+   "reproduced": null,
+   "not_counted": "needs the agent judged animate by reading; no rule here"
+  },
+  {
+   "feature": "agentive_of",
+   "text": "leacock",
+   "published": 0.0,
+   "published_n": 10,
+   "page": 189,
+   "kind": "share",
+   "ours": null,
+   "ours_n": null,
+   "reproduced": null,
+   "not_counted": "needs the agent judged animate by reading; no rule here"
+  },
+  {
+   "feature": "agentive_of",
+   "text": "snowden",
+   "published": 0.07,
+   "published_n": 43,
+   "page": 189,
+   "kind": "share",
+   "ours": null,
+   "ours_n": null,
+   "reproduced": null,
+   "not_counted": "needs the agent judged animate by reading; no rule here"
+  },
+  {
+   "feature": "agentive_of",
+   "text": "linning",
+   "published": 0.15,
+   "published_n": 27,
+   "page": 189,
+   "kind": "share",
+   "ours": null,
+   "ours_n": null,
+   "reproduced": null,
+   "not_counted": "needs the agent judged animate by reading; no rule here"
+  },
+  {
+   "feature": "agentive_of",
+   "text": "hunt",
+   "published": 0.025,
+   "published_n": 40,
+   "page": 189,
+   "kind": "share",
+   "ours": null,
+   "ours_n": null,
+   "reproduced": null,
+   "not_counted": "needs the agent judged animate by reading; no rule here"
+  },
+  {
+   "feature": "th_plural",
+   "text": "book_of_mormon",
+   "published": 150,
+   "published_n": null,
+   "page": 206,
+   "kind": "count",
+   "ours": null,
+   "ours_n": null,
+   "reproduced": null,
+   "not_counted": "needs the subject of each -th verb found; only the after-pronoun part is counted"
+  },
+  {
+   "feature": "th_plural",
+   "text": "leacock",
+   "published": 5,
+   "published_n": null,
+   "page": 205,
+   "kind": "count",
+   "ours": null,
+   "ours_n": null,
+   "reproduced": null,
+   "not_counted": "needs the subject of each -th verb found; only the after-pronoun part is counted"
+  },
+  {
+   "feature": "th_plural",
+   "text": "snowden",
+   "published": 2,
+   "published_n": null,
+   "page": 205,
+   "kind": "count",
+   "ours": null,
+   "ours_n": null,
+   "reproduced": null,
+   "not_counted": "needs the subject of each -th verb found; only the after-pronoun part is counted"
+  },
+  {
+   "feature": "th_plural",
+   "text": "linning",
+   "published": 0,
+   "published_n": null,
+   "page": 206,
+   "kind": "count",
+   "ours": null,
+   "ours_n": null,
+   "reproduced": null,
+   "not_counted": "needs the subject of each -th verb found; only the after-pronoun part is counted"
+  }
+ ],
+ "ours": {
+  "kjv": {
+   "did_rate": [
+    0.0163,
+    32037
+   ],
+   "did_rate_without_came_to_pass": [
+    0.0165,
+    31559
+   ],
+   "did_adjacent_rate": [
+    0.0145,
+    31559
+   ],
+   "did_adjacent_rate_with_came_to_pass": [
+    0.0143,
+    32037
+   ],
+   "did_count": [
+    522,
+    null
+   ],
+   "personal_which_ours": [
+    0.1506,
+    4290
+   ],
+   "personal_which_his": [
+    0.1075,
+    4168
+   ],
+   "more_part": [
+    2,
+    null
+   ],
+   "more_part_of": [
+    0,
+    null
+   ],
+   "had_spake": [
+    0,
+    null
+   ],
+   "leveled": [
+    1,
+    null
+   ],
+   "th_after_pronoun": [
+    16,
+    null
+   ],
+   "lest_shall": [
+    1,
+    null
+   ],
+   "lest_should": [
+    50,
+    null
+   ],
+   "cause_finite": [
+    0.0078,
+    256
+   ],
+   "command_finite": [
+    0.2571,
+    175
+   ],
+   "desire_finite": [
+    0.4667,
+    30
+   ],
+   "make_finite": [
+    0.1062,
+    339
+   ],
+   "suffer_finite": [
+    0.0972,
+    72
+   ],
+   "desirous_finite": [
+    0.0,
+    10
+   ],
+   "if_it_so_be": [
+    0,
+    null
+   ],
+   "plural_was": [
+    0,
+    null
+   ],
+   "impersonal": [
+    11,
+    null
+   ]
+  },
+  "book_of_mormon": {
+   "did_rate": [
+    0.1938,
+    8364
+   ],
+   "did_rate_without_came_to_pass": [
+    0.2329,
+    6961
+   ],
+   "did_adjacent_rate": [
+    0.2201,
+    6961
+   ],
+   "did_adjacent_rate_with_came_to_pass": [
+    0.1832,
+    8364
+   ],
+   "did_count": [
+    1621,
+    null
+   ],
+   "personal_which_ours": [
+    0.4336,
+    1333
+   ],
+   "personal_which_his": [
+    0.3804,
+    1204
+   ],
+   "more_part": [
+    26,
+    null
+   ],
+   "more_part_of": [
+    26,
+    null
+   ],
+   "had_spake": [
+    8,
+    null
+   ],
+   "leveled": [
+    40,
+    null
+   ],
+   "th_after_pronoun": [
+    14,
+    null
+   ],
+   "lest_shall": [
+    10,
+    null
+   ],
+   "lest_should": [
+    33,
+    null
+   ],
+   "cause_finite": [
+    0.6278,
+    180
+   ],
+   "command_finite": [
+    0.7836,
+    134
+   ],
+   "desire_finite": [
+    0.8387,
+    62
+   ],
+   "make_finite": [
+    0.4348,
+    46
+   ],
+   "suffer_finite": [
+    0.6049,
+    81
+   ],
+   "desirous_finite": [
+    0.4286,
+    56
+   ],
+   "if_it_so_be": [
+    41,
+    null
+   ],
+   "plural_was": [
+    5,
+    null
+   ],
+   "impersonal": [
+    22,
+    null
+   ]
+  },
+  "leacock": {
+   "did_rate": [
+    0.0204,
+    587
+   ],
+   "did_rate_without_came_to_pass": [
+    0.021,
+    571
+   ],
+   "did_adjacent_rate": [
+    0.021,
+    571
+   ],
+   "did_adjacent_rate_with_came_to_pass": [
+    0.0204,
+    587
+   ],
+   "did_count": [
+    12,
+    null
+   ],
+   "personal_which_ours": [
+    0.0256,
+    39
+   ],
+   "personal_which_his": [
+    0.0,
+    24
+   ],
+   "more_part": [
+    0,
+    null
+   ],
+   "more_part_of": [
+    0,
+    null
+   ],
+   "had_spake": [
+    0,
+    null
+   ],
+   "leveled": [
+    1,
+    null
+   ],
+   "th_after_pronoun": [
+    0,
+    null
+   ],
+   "lest_shall": [
+    0,
+    null
+   ],
+   "lest_should": [
+    0,
+    null
+   ],
+   "cause_finite": [
+    0.0,
+    10
+   ],
+   "command_finite": [
+    0.3333,
+    3
+   ],
+   "desire_finite": [
+    null,
+    0
+   ],
+   "make_finite": [
+    0.0,
+    5
+   ],
+   "suffer_finite": [
+    0.0,
+    4
+   ],
+   "desirous_finite": [
+    null,
+    0
+   ],
+   "if_it_so_be": [
+    0,
+    null
+   ],
+   "plural_was": [
+    0,
+    null
+   ],
+   "impersonal": [
+    0,
+    null
+   ]
+  },
+  "snowden": {
+   "did_rate": [
+    0.0009,
+    2331
+   ],
+   "did_rate_without_came_to_pass": [
+    0.0009,
+    2212
+   ],
+   "did_adjacent_rate": [
+    0.0005,
+    2212
+   ],
+   "did_adjacent_rate_with_came_to_pass": [
+    0.0004,
+    2331
+   ],
+   "did_count": [
+    2,
+    null
+   ],
+   "personal_which_ours": [
+    0.0,
+    161
+   ],
+   "personal_which_his": [
+    0.0,
+    141
+   ],
+   "more_part": [
+    0,
+    null
+   ],
+   "more_part_of": [
+    0,
+    null
+   ],
+   "had_spake": [
+    0,
+    null
+   ],
+   "leveled": [
+    2,
+    null
+   ],
+   "th_after_pronoun": [
+    0,
+    null
+   ],
+   "lest_shall": [
+    0,
+    null
+   ],
+   "lest_should": [
+    4,
+    null
+   ],
+   "cause_finite": [
+    0.0,
+    11
+   ],
+   "command_finite": [
+    0.4286,
+    7
+   ],
+   "desire_finite": [
+    null,
+    0
+   ],
+   "make_finite": [
+    0.125,
+    16
+   ],
+   "suffer_finite": [
+    0.1111,
+    9
+   ],
+   "desirous_finite": [
+    0.0,
+    1
+   ],
+   "if_it_so_be": [
+    0,
+    null
+   ],
+   "plural_was": [
+    0,
+    null
+   ],
+   "impersonal": [
+    0,
+    null
+   ]
+  },
+  "snowden_scan": {
+   "did_rate": [
+    0.0019,
+    2084
+   ],
+   "did_rate_without_came_to_pass": [
+    0.0019,
+    2076
+   ],
+   "did_adjacent_rate": [
+    0.001,
+    2076
+   ],
+   "did_adjacent_rate_with_came_to_pass": [
+    0.001,
+    2084
+   ],
+   "did_count": [
+    4,
+    null
+   ],
+   "personal_which_ours": [
+    0.0,
+    126
+   ],
+   "personal_which_his": [
+    0.0,
+    116
+   ],
+   "more_part": [
+    0,
+    null
+   ],
+   "more_part_of": [
+    0,
+    null
+   ],
+   "had_spake": [
+    0,
+    null
+   ],
+   "leveled": [
+    3,
+    null
+   ],
+   "th_after_pronoun": [
+    0,
+    null
+   ],
+   "lest_shall": [
+    0,
+    null
+   ],
+   "lest_should": [
+    0,
+    null
+   ],
+   "cause_finite": [
+    null,
+    0
+   ],
+   "command_finite": [
+    0.25,
+    4
+   ],
+   "desire_finite": [
+    0.0,
+    1
+   ],
+   "make_finite": [
+    0.0,
+    14
+   ],
+   "suffer_finite": [
+    0.0,
+    1
+   ],
+   "desirous_finite": [
+    null,
+    0
+   ],
+   "if_it_so_be": [
+    0,
+    null
+   ],
+   "plural_was": [
+    0,
+    null
+   ],
+   "impersonal": [
+    0,
+    null
+   ]
+  },
+  "linning": {
+   "did_rate": [
+    0.0016,
+    618
+   ],
+   "did_rate_without_came_to_pass": [
+    0.0017,
+    604
+   ],
+   "did_adjacent_rate": [
+    0.0017,
+    604
+   ],
+   "did_adjacent_rate_with_came_to_pass": [
+    0.0016,
+    618
+   ],
+   "did_count": [
+    1,
+    null
+   ],
+   "personal_which_ours": [
+    0.0962,
+    52
+   ],
+   "personal_which_his": [
+    0.0488,
+    41
+   ],
+   "more_part": [
+    0,
+    null
+   ],
+   "more_part_of": [
+    0,
+    null
+   ],
+   "had_spake": [
+    0,
+    null
+   ],
+   "leveled": [
+    0,
+    null
+   ],
+   "th_after_pronoun": [
+    0,
+    null
+   ],
+   "lest_shall": [
+    0,
+    null
+   ],
+   "lest_should": [
+    0,
+    null
+   ],
+   "cause_finite": [
+    0.0,
+    3
+   ],
+   "command_finite": [
+    null,
+    0
+   ],
+   "desire_finite": [
+    0.0,
+    1
+   ],
+   "make_finite": [
+    0.0,
+    5
+   ],
+   "suffer_finite": [
+    null,
+    0
+   ],
+   "desirous_finite": [
+    0.0,
+    1
+   ],
+   "if_it_so_be": [
+    0,
+    null
+   ],
+   "plural_was": [
+    0,
+    null
+   ],
+   "impersonal": [
+    0,
+    null
+   ]
+  },
+  "hunt": {
+   "did_rate": [
+    0.0031,
+    2242
+   ],
+   "did_rate_without_came_to_pass": [
+    0.0032,
+    2157
+   ],
+   "did_adjacent_rate": [
+    0.0005,
+    2157
+   ],
+   "did_adjacent_rate_with_came_to_pass": [
+    0.0004,
+    2242
+   ],
+   "did_count": [
+    7,
+    null
+   ],
+   "personal_which_ours": [
+    0.0769,
+    91
+   ],
+   "personal_which_his": [
+    0.0,
+    65
+   ],
+   "more_part": [
+    0,
+    null
+   ],
+   "more_part_of": [
+    0,
+    null
+   ],
+   "had_spake": [
+    0,
+    null
+   ],
+   "leveled": [
+    0,
+    null
+   ],
+   "th_after_pronoun": [
+    0,
+    null
+   ],
+   "lest_shall": [
+    0,
+    null
+   ],
+   "lest_should": [
+    3,
+    null
+   ],
+   "cause_finite": [
+    0.0,
+    8
+   ],
+   "command_finite": [
+    0.0,
+    5
+   ],
+   "desire_finite": [
+    null,
+    0
+   ],
+   "make_finite": [
+    0.0,
+    1
+   ],
+   "suffer_finite": [
+    0.0,
+    8
+   ],
+   "desirous_finite": [
+    null,
+    0
+   ],
+   "if_it_so_be": [
+    0,
+    null
+   ],
+   "plural_was": [
+    0,
+    null
+   ],
+   "impersonal": [
+    0,
+    null
+   ]
+  },
+  "js_1832_history": {
+   "did_rate": [
+    0.0,
+    98
+   ],
+   "did_rate_without_came_to_pass": [
+    0.0,
+    95
+   ],
+   "did_adjacent_rate": [
+    0.0,
+    95
+   ],
+   "did_adjacent_rate_with_came_to_pass": [
+    0.0,
+    98
+   ],
+   "did_count": [
+    0,
+    null
+   ],
+   "personal_which_ours": [
+    0.0,
+    2
+   ],
+   "personal_which_his": [
+    0.0,
+    3
+   ],
+   "more_part": [
+    0,
+    null
+   ],
+   "more_part_of": [
+    0,
+    null
+   ],
+   "had_spake": [
+    0,
+    null
+   ],
+   "leveled": [
+    0,
+    null
+   ],
+   "th_after_pronoun": [
+    0,
+    null
+   ],
+   "lest_shall": [
+    0,
+    null
+   ],
+   "lest_should": [
+    0,
+    null
+   ],
+   "cause_finite": [
+    null,
+    0
+   ],
+   "command_finite": [
+    null,
+    0
+   ],
+   "desire_finite": [
+    null,
+    0
+   ],
+   "make_finite": [
+    0.0,
+    1
+   ],
+   "suffer_finite": [
+    0.0,
+    1
+   ],
+   "desirous_finite": [
+    null,
+    0
+   ],
+   "if_it_so_be": [
+    0,
+    null
+   ],
+   "plural_was": [
+    0,
+    null
+   ],
+   "impersonal": [
+    0,
+    null
+   ]
+  },
+  "pseudo_biblical": {
+   "did_rate": [
+    0.0038,
+    5778
+   ],
+   "did_rate_without_came_to_pass": [
+    0.004,
+    5544
+   ],
+   "did_adjacent_rate": [
+    0.0027,
+    5544
+   ],
+   "did_adjacent_rate_with_came_to_pass": [
+    0.0026,
+    5778
+   ],
+   "did_count": [
+    22,
+    null
+   ],
+   "personal_which_ours": [
+    0.0379,
+    343
+   ],
+   "personal_which_his": [
+    0.0074,
+    271
+   ],
+   "more_part": [
+    0,
+    null
+   ],
+   "more_part_of": [
+    0,
+    null
+   ],
+   "had_spake": [
+    0,
+    null
+   ],
+   "leveled": [
+    3,
+    null
+   ],
+   "th_after_pronoun": [
+    0,
+    null
+   ],
+   "lest_shall": [
+    0,
+    null
+   ],
+   "lest_should": [
+    7,
+    null
+   ],
+   "cause_finite": [
+    0.0,
+    32
+   ],
+   "command_finite": [
+    0.2667,
+    15
+   ],
+   "desire_finite": [
+    0.0,
+    1
+   ],
+   "make_finite": [
+    0.0741,
+    27
+   ],
+   "suffer_finite": [
+    0.0476,
+    21
+   ],
+   "desirous_finite": [
+    0.0,
+    2
+   ],
+   "if_it_so_be": [
+    0,
+    null
+   ],
+   "plural_was": [
+    0,
+    null
+   ],
+   "impersonal": [
+    0,
+    null
+   ]
+  },
+  "snowden_hunt": {
+   "did_rate": [
+    0.002,
+    4573
+   ],
+   "did_rate_without_came_to_pass": [
+    0.0021,
+    4369
+   ],
+   "did_adjacent_rate": [
+    0.0005,
+    4369
+   ],
+   "did_adjacent_rate_with_came_to_pass": [
+    0.0004,
+    4573
+   ],
+   "did_count": [
+    9,
+    null
+   ],
+   "personal_which_ours": [
+    0.0278,
+    252
+   ],
+   "personal_which_his": [
+    0.0,
+    206
+   ],
+   "more_part": [
+    0,
+    null
+   ],
+   "more_part_of": [
+    0,
+    null
+   ],
+   "had_spake": [
+    0,
+    null
+   ],
+   "leveled": [
+    2,
+    null
+   ],
+   "th_after_pronoun": [
+    0,
+    null
+   ],
+   "lest_shall": [
+    0,
+    null
+   ],
+   "lest_should": [
+    7,
+    null
+   ],
+   "cause_finite": [
+    0.0,
+    19
+   ],
+   "command_finite": [
+    0.25,
+    12
+   ],
+   "desire_finite": [
+    null,
+    0
+   ],
+   "make_finite": [
+    0.1176,
+    17
+   ],
+   "suffer_finite": [
+    0.0588,
+    17
+   ],
+   "desirous_finite": [
+    0.0,
+    1
+   ],
+   "if_it_so_be": [
+    0,
+    null
+   ],
+   "plural_was": [
+    0,
+    null
+   ],
+   "impersonal": [
+    0,
+    null
+   ]
+  }
+ },
+ "reproduced": 49,
+ "not_reproduced": 16,
+ "not_counted": 10,
+ "config_sha256": "453a235cad9a2c446ab7772113a800737079f4f6cdfbd21835d52ffec73946d2",
+ "commit": "6778b333972a381dddd8e5fc397cbe7621945bf7"
+}

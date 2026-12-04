@@ -1390,6 +1390,41 @@ lab:                              # the research lab (exploratory tooling; reads
     workers: 8
     part_size: 500                 # works per part file of the library pass (order shuffled by seed)
     seed: 20261120
+    did_kinds:                     # BOM-119 follow-up (2026-12-04): which kind each counted "did" is (simulated judging; card data/private/lab/owner/2026-12-04-did-kinds)
+      seed: 20261204
+      per_text: 40                 # counted "did" passages drawn from each text (all, if fewer)
+      per_text_more: 120           # for the two texts compared directly
+      more: [book_of_mormon, eri_vol2]
+      batch: 10                    # passages per question
+      before: 30                   # tokens shown before the "did"
+      after: 20                    # and after
+      model: sonnet
+      known_bar: 0.85              # known-answer check: share right overall
+      known_kind_bar: 0.667        # and in each kind (4 of 6)
+      reask_rounds: 3              # an unreadable answer is asked again at most this many times
+      ci_z: 1.96                   # Wilson interval
+      later_prefix: "later:"       # the later works of result.json (title judgment), all judged
+      texts:                       # key -> where the text comes from
+        book_of_mormon: bom
+        kjv: kjv
+        eri_vol2: bible_style/chroniclesoferib02ocon
+        eri_vol1: library/internet_archive:chronicleseri00ocogoog
+        andrew: "wordtree/Chronicles of Andrew - Jesse Denson - 1815"
+    carmack_features:              # BOM-119 follow-up (2026-12-04): Carmack 2018's features against ours, his four texts
+      texts:
+        kjv: kjv
+        book_of_mormon: bom
+        leacock: "wordtree/The First Book of the American Chronicles - John Leacock - 1775"
+        snowden: "wordtree/The American Revolution - Richard Snowden - 1802"   # post hoc (2026-12-04, after the first count): the scan below reads long s as f / l (0 "lest")
+        snowden_scan: bible_style/americanrevoluti00snow
+        linning: bible_style/firstbooknapole00gruagoog
+        hunt: "wordtree/The Late War - Gilbert Hunt - 1819"
+        js_1832_history: js/js-1832-history
+      lest_window: 3               # "lest" then up to this many words, then shall / should (his note 25)
+      example_words: 24            # longest quote in the examples file
+      share_tolerance: 0.05        # a published share counts as reproduced within 5 points (set before counting)
+      count_tolerance: 0.2         # a published count, within 20%
+      count_floor: 2               # or within 2, for small counts
   manuscript_errors:               # BOM-127 (lab; exploratory): the manuscript's corrections, heard or copied
     window: 5                      # anticipation / perseveration: the struck word recurs within this many words
     anticipation_min_len: 4        # struck word at least this many letters (short words recur by chance)
