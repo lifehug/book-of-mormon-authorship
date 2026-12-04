@@ -822,7 +822,12 @@ Defenders answer in two ways. One is about translation: a translator reaches for
 readers know, and in 1829 the familiar religious English was the King James Bible. The other is
 about content: where a prophet foresees Christ, the same subject calls up the same words. Nicholas
 Frederick, in the *Journal of Book of Mormon Studies* (2015), proposed a careful way to grade
-single cases as quotation, allusion or echo.
+single cases. He sets aside the usual terms, quotation, allusion and echo, because they assume an
+author borrowing on purpose. In their place he grades each case a *precise*, *probable* or
+*possible* interaction with the New Testament, or none at all, using five tests: how much wording
+is shared, how rare the phrase is in the New Testament, whether other phrases from the same New
+Testament passage sit close by, whether they come in the same order, and whether the subject is
+the same.
 
 Both sides argue case by case. Nobody had measured how much New Testament wording there is, or
 compared the amount with anything.
@@ -845,14 +850,27 @@ translators and with ordinary religious writers of the period? And does it rise 
 arrives?
 
 **Their way first.** There is no published number to reproduce. The claims are lists of single
-cases, and Frederick's grades are a method, not a count. His grades have not been applied to the
-cases found here; that is under "What's left".
+cases, and Frederick's grades are a method, not a count. So I applied his method to a sample of
+the cases found here (below).
 
 **What I did.** I counted every phrase of four or five words that appears in the King James New
 Testament and not in its Old Testament or Apocrypha, per 10,000 words of text. Phrases that are
 common in the period's library as a whole were dropped, so ordinary English ("and it came to pass
 that") does not count. The chapters that quote Isaiah or the Sermon on the Mount at length were
 set aside, since there the Bible's wording is expected.
+
+Which chapters those are was first set by eye. I then checked the list by rule: a chapter of the
+1830 edition counts as a quotation chapter if at least half its words sit in runs of eight or
+more words found in one book of the King James Bible. The rule had to mark 2 Nephi IX and X
+(Isaiah 6 to 14) and 3 Nephi VI (the end of the Sermon on the Mount), and not mark 1 Nephi I. It
+did.[[ref:data/lab/reruns/new_testament_wording/quotation_chapters.json]] It keeps seven of the ten chapters on the old list and adds none. It drops three:
+3 Nephi V (33 percent quotation: Jesus's arrival, then the first half of the Sermon), 3 Nephi X
+(41 percent) and Mosiah VIII (21 percent: Abinadi's sermon around Isaiah 53).[[ref:data/lab/reruns/new_testament_wording/quotation_chapters.json]] That
+showed the real problem. A chapter is too coarse a unit. Either way, some quoted Bible stays in
+and some of the book's own words go out: 7,710 words in long King James runs are left outside the
+checked quotation chapters.[[ref:data/lab/reruns/new_testament_wording/quotation_chapters.json]] So I also counted a third way, marking quotation word by
+word: every word inside such a run is set aside, wherever it stands, and nothing else is. That
+third way was added after I saw the checked list, and is labelled so.
 
 Then I placed the book's pre-Christian parts (1 Nephi to Helaman, and Ether) beside four kinds of
 comparison:
@@ -891,20 +909,34 @@ texts with each other. They are not counts of New Testament quotations.
 | Josephus on Old Testament times (Whiston's translation) | 74 |
 | **Book of Mormon before Christ** (1 Nephi to Helaman, and Ether) | **195** |
 | Book of Moses, the text added to Genesis | 220 |
-| Book of Mormon, 4 Nephi to Moroni | 234 |
+| Book of Mormon, 4 Nephi to Moroni | 236 |
 | Joseph Smith's revelations | 261 |
-| Book of Mormon, 3 Nephi | 281 |
+| Book of Mormon, 3 Nephi | 316 |
 
-The pre-Christian parts of the book carry 2.6 times the New Testament wording of Josephus and 3.4
-times that of the Koran, two real translations into the same kind of English. They carry 3.6 times
-that of the typical imitation-scripture book. Among the 300 sermons they sit at the 93rd
+The book's own rows depend on how the quotations are set aside. 3 Nephi most of all, because the
+first half of the Sermon on the Mount is New Testament wording by design:
+
+| Part of the Book of Mormon | Old list, by eye | Checked list, by chapter | Word by word (added later) |
+| --- | --- | --- | --- |
+| Before Christ (1 Nephi to Helaman, and Ether) | 195 | 195 | 193 |
+| 3 Nephi | 281 | 316 | 307 |
+| 4 Nephi to Moroni | 236 | 236 | 229 |
+| Rise from 3 Nephi on (likely range) | 1.32 (1.04 to 1.62) | 1.43 (1.12 to 1.81) | 1.39 (1.10 to 1.74) |
+| Percentile among the 300 sermons | 93 | 93 | 93 |
+
+The part before Christ hardly moves, whichever way the quotations are set aside.[[ref:data/lab/reruns/new_testament_wording/result.json]][[ref:data/lab/reruns/new_testament_wording/result_approximate_list.json]][[ref:data/lab/reruns/new_testament_wording/result_words_list.json]]
+
+The pre-Christian parts of the book carry 2.65 times the New Testament wording of Josephus and
+3.43 times that of the Koran, two real translations into the same kind of English. They carry 3.65
+times that of the typical imitation-scripture book.[[ref:data/lab/reruns/new_testament_wording/result.json]] Among the 300 sermons they sit at the 93rd
 percentile: high, but some preachers went higher, and below the 95th percentile set in advance as
 the bar for "above sermons". The nearest texts in the table are Joseph Smith's own: his addition
 to Genesis, and his revelations.
 
 Does it rise when Christ arrives? From 3 Nephi on, the rate is about a third higher than before:
-1.32 times, with a likely range from 1.04 to 1.65. The bar set in advance for a step was 1.5. So
-there is a modest rise, and the evidence cannot say whether it is a real step.
+1.43 times with the checked list, with a likely range from 1.12 to 1.81 (1.32 with the old list,
+1.39 word by word).[[ref:data/lab/reruns/new_testament_wording/result.json]] The bar set in advance for a step was 1.5. So there is a rise of a
+third or more, and on every list the evidence cannot say whether it reaches a real step.
 
 Book by book, the rates are uneven, and they do not follow the story's calendar. 1 Nephi, set six
 centuries before Christ, has a higher rate (255) than Alma or Helaman (185 and 171), which are set
@@ -923,53 +955,140 @@ order and in dictation order, and in each the best single switch point was found
 set against one rate before 3 Nephi and one after (the story's calendar), one rate per narrator
 (the small plates' writers, Mormon, Moroni), and one rate for the whole book. Each is scored by
 BIC, a measure of fit that is charged for every number the explanation gets to choose. Lower is
-better, and as in BOM-120 a gap of 10 decides.[[ref:data/lab/reruns/new_testament_wording/order.json]]
+better, and as in BOM-120 a gap of 10 decides. I ran it three times, once for each way of setting
+the quotations aside, and the answer turned on that choice.[[ref:data/lab/reruns/new_testament_wording/order.json]][[ref:data/lab/reruns/new_testament_wording/order_approximate_list.json]][[ref:data/lab/reruns/new_testament_wording/order_words_list.json]]
 
-| Explanation | New Testament-only phrases per 10,000 words | BIC above the best |
-| --- | --- | --- |
-| One switch in dictation order | 181, then 238 from early 3 Nephi on | 0 |
-| The story's calendar | 195 before 3 Nephi, 261 from 3 Nephi on | 16.8 |
-| One switch in page order | 222, then 184 from the middle of Alma | 53.5 |
-| One rate per narrator | small plates 236, Mormon 195, Moroni 205 | 64.3 |
-| One rate | 205 | 73.7 |
+| Explanation | BIC above the best: old list, by eye | Checked list, by chapter | Word by word (added later) |
+| --- | --- | --- | --- |
+| The story's calendar | 16.8 | 0 | 0 |
+| One switch in dictation order | 0 | 11.9 | 7.8 |
+| One switch in page order | 53.5 | 58.1 | 47.8 |
+| One rate per narrator | 64.3 | 120.4 | 97.7 |
+| One rate | 73.7 | 117.5 | 91.9 |
+
+The rates behind the two leaders, with the checked list: on the calendar, 195 before 3 Nephi and
+284 from 3 Nephi on; in dictation order, 182 and then 248 from early 3 Nephi.[[ref:data/lab/reruns/new_testament_wording/order.json]]
 
 The calendar and the dictation order both put the step at 3 Nephi. Where they part is the small
 plates. On the story's calendar they are six centuries before Christ and belong with the low part.
-In dictation they came last, after 3 Nephi, and their rate (236) is with the high part. Dictation
-order fits better, by 16.8. So the rate rose when the dictation reached 3 Nephi and stayed up for
-the rest of the work, including the books set earliest. Narrator explains almost nothing.
+In dictation they came last, after 3 Nephi, and their rate (236) is with the high part. With the
+old list, dictation order won by 16.8. With the checked list the calendar wins by 11.9, and word by
+word it leads by 7.8, short of the 10 that decides.[[ref:data/lab/reruns/new_testament_wording/order.json]][[ref:data/lab/reruns/new_testament_wording/order_approximate_list.json]][[ref:data/lab/reruns/new_testament_wording/order_words_list.json]] The difference is 3 Nephi
+V: the old list set the whole chapter aside, and the other two keep Jesus's arrival and, in the
+checked list, the first half of the Sermon on the Mount, which lifts 3 Nephi and so the calendar.
+So the earlier finding, that the rate follows the order of dictation, does not hold up: it rested
+on one chapter's treatment. What holds on every list is that narrator explains almost nothing,
+and that page order without a step at 3 Nephi fits badly.
 
 Two cautions. Part of the small plates' rate is Nephi's vision of the Messiah, whose subject is the
 Gospels', so subject matter pulls the same way. And with the quotation chapters left in, the
 calendar wins easily (by 62), because 3 Nephi's copy of the Sermon on the Mount is New Testament
-wording by design. That is why they are set aside.
+wording by design.[[ref:data/lab/reruns/new_testament_wording/order.json]]
 
 No single part of the New Testament dominates. The Gospels and Acts supply 62 percent of the
 phrases and make up 60 percent of the New Testament's words; Paul 22 percent against 24; Hebrews,
 the other letters and Revelation about their share too.
 
+**Quotation or shared vocabulary? Frederick's grades on a sample.** The count says how much New
+Testament wording there is, not what kind. Frederick's method asks of each case how close the tie
+to the New Testament really is. I drew 200 of the 4,104 New Testament-only phrases in the
+pre-Christian parts (with the checked list), at random, and as a comparison 100 drawn the same way
+from the 300 sermons. For each, a model saw the passage with the phrase marked, the New Testament
+verses that hold it, how many verses hold it, and the other New Testament phrases in the same
+paragraph, and graded it by Frederick's five tests. It was not told what the text was. A second,
+larger model graded the same 300 blind (simulated judging by an AI model, both times).[[ref:data/lab/reruns/new_testament_wording/grades.json]]
+
+The check came first: Frederick's own worked cases, graded the same way, had to come out as he
+graded them in at least 7 of 8. They did not. The first model matched him in 4, the second in 5.[[ref:data/lab/reruns/new_testament_wording/grades.json]]
+Both got his ends right: Mosiah 16 with 1 Corinthians 15 is precise for both, and the second
+model called his throwaway case, "hear the word of God" in Mosiah 25:20, shared vocabulary as he
+did. Where they miss, it is by one step in the middle: 1 Nephi 6:5 ("are not of the world") is
+probable for Frederick and possible for both models; Jacob 4:5 is possible for him, probable or
+precise for them. So I tried a second way, after seeing that miss: the model only marks which of
+the five tests a case meets, and the grade follows from the count, as it does in Frederick's own
+cases (four or more tests, precise; three, probable; two, possible; fewer, none). It missed too:
+4 and 5 of 8, with the middle cases still off by a step.[[ref:data/lab/reruns/new_testament_wording/grades_criteria.json]] So the models' middle grades
+are not Frederick's, and what follows is a model's grading by his tests, not his grading. (A fault in the first questions, which hid the New
+Testament verse for phrases pieced together from two verses, was found after the first answers;
+208 questions were rebuilt and asked again, and the first answers set aside.)
+
+What holds under both models is the split between shared vocabulary and close interaction:
+
+| Grade (a model's, by Frederick's tests) | Book before Christ, model 1 | Book before Christ, model 2 | Sermons, model 1 | Sermons, model 2 |
+| --- | --- | --- | --- | --- |
+| Precise | 1 of 200 | 9 of 200 | 47 of 100 | 59 of 100 |
+| Probable | 12 | 19 | 15 | 7 |
+| Possible | 38 | 25 | 7 | 7 |
+| None (shared vocabulary) | 149 (75%) | 147 (74%) | 31 (31%) | 27 (27%) |
+
+The two models agree well: kappa 0.67, and 0.82 when a one-step difference counts as half.[[ref:data/lab/reruns/new_testament_wording/grades.json]]
+In the second way, counting tests, they agree less (kappa 0.43) and are more generous: shared
+vocabulary falls to 69 of 200 (first model) and 120 of 200 (second), and "possible" rises.[[ref:data/lab/reruns/new_testament_wording/grades_criteria.json]]
+What holds in every reading, both ways and both models, is the comparison: the book's phrases are
+graded precise far less often than the sermons' (1 to 15 of 200, against 41 to 59 of 100).[[ref:data/lab/reruns/new_testament_wording/grades_criteria.json]]
+On the first way of asking, three in four of the book's New Testament phrases are ordinary New Testament
+English woven into the book's own sentences, not a passage being recalled. The sermons are the
+reverse: about half of their New Testament phrases are open quotation, a preacher citing his text.
+The book seldom quotes the New Testament before Christ; it talks like it.
+
+**Paraphrase.** Exact phrases miss New Testament ideas put in other words. So I scored meaning
+too, with the model behind the study's meaning index. Every King James verse was turned into a
+point in that model's space. Each text was cut into windows of 40 words, and each window got a
+lean: how much closer it sits to its nearest New Testament verse than to its nearest Old
+Testament or Apocrypha verse. A window that leans far enough toward the New Testament, and holds
+no exact New Testament phrase, counts as paraphrase. "Far enough" was fixed before the book was
+scored, on Charles Thomson's 1808 translations, which say the King James's things in other words:
+the line that only 5 percent of his Old Testament windows cross. The check passed easily. The lean
+told his New Testament from his Old with an AUC of 0.99, and 98 percent of his New Testament
+windows crossed the line.[[ref:data/lab/reruns/new_testament_wording/paraphrase.json]]
+
+Then the result, per 10,000 words:
+
+| Text | Paraphrase windows per 10,000 words |
+| --- | --- |
+| Book of Mormon before Christ | 51 |
+| Book of Mormon, 3 Nephi on | 44 |
+| Book of Moses (Old Testament revision 1) | 16 |
+| Joseph Smith's revelations (Revelation Book 1) | 56 |
+| Bible-style books, typical | 71 |
+| Josephus on Old Testament times | 75 |
+| Non-religious books, 1800 to 1830, typical | 117 |
+| Sermons, 1800 to 1830, typical | 122 |
+| Sale's Koran | 118 |[[ref:data/lab/reruns/new_testament_wording/paraphrase.json]]
+
+The check passed, but the table shows what the measure really sees. Non-religious books of the
+1820s score as high as sermons, and the Koran higher. The line separates Old Testament English
+from everything else, not New Testament ideas from other ideas: ordinary modern prose sits nearer
+the New Testament's plainer narrative than the Old Testament's poetry and law. The book scores low
+for the opposite reason: its English is King James English, Old Testament in flavour, and where its
+windows do lean to the New Testament they mostly hold an exact phrase already (1,507 of the 2,570
+windows that cross the line before Christ).[[ref:data/lab/reruns/new_testament_wording/paraphrase.json]] So this measure adds nothing to the exact
+count: it does not find a hidden layer of New Testament paraphrase in the book, and it could not
+have told one from modern prose if there were.
+
 **What it means, and what it doesn't.** The amount is real and large: far more than two real
 translators of ancient texts put into the same kind of English, and more than most preachers of
-the day. It does not follow the story's calendar. The rise at 3 Nephi is modest, and once it comes
-it stays for the rest of the dictation, through the small plates, which are set six centuries
-earlier. It follows the order in which the book was spoken, as "therefore" and "wherefore" do. The texts it most resembles are Joseph Smith's other
-dictated texts.
+the day. Most of it is not quotation: on a model's reading by Frederick's tests, three in four of
+the phrases are New Testament English used in the book's own sentences, where the sermons of the
+time mostly quote. A meaning-based count of paraphrase found no hidden layer beyond the exact phrases, though the measure turned out too blunt to see one. There is a rise once Christ appears in 3 Nephi, of a third or
+more, short of the step set as the bar. Whether the rate follows the story's calendar or the order
+of dictation now depends on how the Bible quotations are set aside: with the old list the
+dictation order won, with the checked list the calendar wins, and word by word neither wins
+clearly. The texts it most resembles are Joseph Smith's other dictated texts.
 
 For the composition reading, that is what one would expect from a writer whose religious English
 was the King James Bible's, and who wrote the Book of Moses and the revelations in the same years.
 For the believing reading on a loose view, it is what one would expect if Joseph Smith rendered the
 meaning in his own religious English, the same English as his other texts. The test does not
-separate those two: both say the English is his, and a habit that shifts over the weeks of
-dictation fits either. It weighs against the expectation, on either
-believing view, that the wording would rise sharply once Christ appears. On a tight view of translation the count says only that the
-given English is unusually rich in New Testament phrasing.
+separate those two: both say the English is his. The rise at 3 Nephi is smaller than either
+believing view might expect if the wording followed the subject closely, and larger than nothing.
+On a tight view of translation the count says only that the given English is unusually rich in
+New Testament phrasing, and woven in rather than quoted.
 
-It counts exact phrases only, not paraphrase. And it measures how much, not which cases are
-quotations and which are echoes.
-
-**What's left.** A sample of the 4,043 pre-Christian phrases graded by Frederick's criteria, to
-separate quotation from echo. A paraphrase count with the study's meaning index. A checked list of
-the quotation chapters; the one used is approximate.
+One limit stays: these are a model's grades by Frederick's tests, not his grades. Two models,
+asked two ways, matched his grade on only 4 or 5 of his 8 worked cases. What holds under every
+reading is the split above: the book's shared wording is mostly common vocabulary, the sermons'
+mostly precise quotation.
 
 ### The grammar of the 1500s (BOM-119)
 
@@ -3518,17 +3637,26 @@ the notes are his. I read them only at the verses the 1825 scan hides, with the 
 and the same question. The 1843 printing found 66 of the 95, the 1846 printing 7 more: 73 in all.
 Twenty new made-up readings went in at each printing, and the model said no to all 40.[[ref:data/lab/reruns/isaiah_variants/result_clarke_gap2.json]]
 
+That left 22 changes, at eight verses, unreadable in all three scans. A fourth scan turned up on
+the Internet Archive: the London printing of 1839 (Tegg), whose volume 2 holds Isaiah, scanned by
+the Digital Library of India, twice. The first of those two scans found all 22. The same question
+went to the same model, with 40 more made-up readings across the two scans; it said no to all 40,
+and no to all 22 of the book's changes.[[ref:data/lab/reruns/isaiah_variants/result_clarke_gap3.json]] So every one of the book's 523 changes has
+now been put to Clarke's note.
+
 **The result, by reading the notes.** All questions were answered.
 
 | | Notes read | Argue for the book's reading |
 | --- | --- | --- |
-| Clarke | 501 | 13 (2.6%) |
+| Clarke | 523 | 13 (2.5%) |
 | The other eleven, together | 4,754 | 93 (2.0%) |
 
-Clarke ranks third of the twelve works. A gap that size in his favour would arise by chance about
-one time in five (p = 0.21). Each time I could read more of his notes, he moved up a little: tenth
-on the first pass, with only the verses his scan prints cleanly (2 of 237); sixth with the
-repaired verse-finder (9 of 428); third with the other printings (13 of 501). He never came first.
+Clarke ranks third of the twelve works.[[ref:data/lab/reruns/isaiah_variants/result_clarke_gap3.json]] A gap that size in his favour would arise by
+chance about one time in four (p = 0.25).[[ref:data/lab/reruns/isaiah_variants/result_clarke_gap3.json]] Each time I could read more of his notes, he
+moved up a little, then stopped: tenth on the first pass, with only the verses his scan prints
+cleanly (2 of 237); sixth with the repaired verse-finder (9 of 428); third with the two later New
+York printings (13 of 501); still third with the London printing (13 of 523). He never came
+first.
 The best is the annotated Bible of 1796, at 17 of 445, and a second annotated Bible is just ahead
 of him at 12 of 423.
 
@@ -3541,24 +3669,144 @@ words dropped or added. None of those is one of Townsend's examples. At his four
 first pass missed, the model read Clarke's note and said no each time: the King James wording is
 there, but the note does not argue for the book's change.
 
+**A second reading of the yeses.** Every yes above was one model's reading. So a second, larger
+model (Opus, where the first was Sonnet) read again, blind, all 106 notes the first model had
+called yes, mixed with 106 it had called no, drawn at random. This is a check by a model, not by
+a person. The two agreed fairly well: Cohen's kappa 0.58, where 1 is full agreement and 0 is
+chance.[[ref:data/lab/reruns/isaiah_variants/result_second_reading.json]] The second model never turned a no into a yes (0 of 106), but it confirmed
+only 62 of the 106 yeses.[[ref:data/lab/reruns/isaiah_variants/result_second_reading.json]] It was stricter about small changes of form. Of Clarke's 13,
+it confirmed 7: Isaiah 9:3, and six changes of spelling or number ("briars", "honorable",
+"inhabitants", "iniquities", "astonished", "a" for "an"). It said no to "wo" for "woe is",
+"sack cloth", "shew" added, "also" added and "it is" dropped, and was unsure about "it" dropped at
+14:27.[[ref:data/lab/reruns/isaiah_variants/result_second_reading.json]] With its answers in place of the first model's on those 212 notes, Clarke has 7
+yeses of 523 and the other eleven 55 of 4,754. Clarke ranks fifth, and a gap like his would arise
+by chance about two times in five (p = 0.42).[[ref:data/lab/reruns/isaiah_variants/result_second_reading.json]] Isaiah 9:3 stands under both readings.
+
+**Against the ancient witnesses.** Clarke aside, there is a question that bears on the two
+readings more directly. If the book's Isaiah stands for an older Hebrew text, some of its changes
+should agree with the oldest witnesses to Isaiah we have: the Greek translation of the Septuagint,
+made two centuries or more before Christ, and the Great Isaiah Scroll from Qumran (1QIsa^a), copied
+about 100 BC. If the changes were made in English in the 1820s, they should agree with those
+witnesses no more than chance and the nature of English allow.
+
+I used each witness in English, since the question compares readings in English: the Septuagint
+in Sir Lancelot Brenton's translation of 1844, and the scroll in Fred P. Miller's word-for-word
+translation, which marks where the scroll differs from the standard Hebrew text. I tried Charles
+Thomson's 1808 Septuagint first, since it is older and already held, but its scan has lost most of
+its verse numbers, and a finder that placed each verse by meaning put only 83 percent of them in
+the right order, short of the 90 percent I had set. So Brenton's numbered text took its place.[[ref:data/lab/reruns/isaiah_variants/witnesses_located.json]]
+
+For each of the book's 523 changes, a model saw the King James verse, the one point where "a
+second English text" differs, and the same verse in the witness. It was never told the second text
+was the Book of Mormon. It answered whether the witness sides with the second text, with the King
+James, or with neither (simulated judging by an AI model). Beside each real change went a made-up
+one of the same kind: the same words changed, dropped or added at a verse of Isaiah the book does
+not quote. The check came first: at documented places where each witness differs from the Hebrew
+behind the King James (Isaiah 40:6 "and I said" in the Septuagint; 1:15 "and your fingers with
+iniquity" in the scroll), the model had to say the witness sides with the second text, and for the
+made-up changes it mostly had to say it does not. It did: 9 of 9 and 10 of 10 documented
+readings, and 93 and 90 percent of the made-up changes not sided with.[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]]
+
+Three of the book's changes the Septuagint sides with, as both readers below read them:
+
+| Isaiah | King James | Book of Mormon | Septuagint (Brenton) |
+| --- | --- | --- | --- |
+| 53:12 (Mosiah 14:12) | "he bare the sin of many" | "he bare the sins of many" | "he bore the sins of many" |
+| 6:11 (2 Nephi 16:11) | "And he answered, Until" | "And he said, Until" | "And he said, Until" |
+| 9:3 (2 Nephi 19:3) | "and not increased the joy" | "and increased the joy" | "which thou hast brought down in thy joy" (no "not") |
+
+At 9:3, the example that stood for Clarke, the scroll goes the other way: in Miller's English it
+keeps the "not".[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]]
+
+The witnesses did side with the book's changes more often than with made-up ones:
+
+| | The book's changes | Made-up changes | Webster's 1833 revisions |
+| --- | --- | --- | --- |
+| Septuagint (Brenton): witness sides with the change | 75 of 428 (17.5%) | 24 of 351 (6.8%) | 33 of 231 (14.3%) |
+| Great Isaiah Scroll (Miller): witness sides with the change | 82 of 493 (16.6%) | 42 of 433 (9.7%) | 85 of 272 (31.3%) |
+
+Against made-up changes the gap is clear (p = 0.000004 for the Septuagint, 0.001 for the
+scroll).[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]] But reading the yeses showed why I could not stop there. Many were changes of
+English form: "has" for "hath", "wo" for "woe is", a word like "doeth" dropped. A made-up change moves an
+edit to a place where it may not fit; a real change was chosen to read well where it stands. So
+any sensible revision of the King James English might agree with a modern English rendering of a
+witness more often than a misplaced edit does. I added a control after seeing the result, and
+label it so: Noah Webster's 1833 revision of the King James Bible, which modernises its English
+("unto" to "to", "mine" to "my", "which" to "who") with no ancient source behind it. 300 of
+Webster's Isaiah changes, spelling apart, went through the same question, mixed in blind.[[ref:data/lab/reruns/isaiah_variants/witnesses_webster.json]]
+
+On this first reading, Webster's changes do as well as the book's. The Septuagint sides with 14.3
+percent of them, against the book's 17.5; a gap that size would arise by chance about one time in
+six (p = 0.17). The scroll in Miller's English sides with 31 percent of Webster's, almost twice
+the book's share.[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]] The commonest of those yeses is "to" for "unto". The first reader was
+counting a modern translation's modern English as agreement, though it had been told to ignore
+style.
+
+**A second, stricter reader.** So a second model (Opus; the first was Sonnet) read again, blind,
+every one of the 341 questions the first had answered "sides with the change", mixed with 341 it
+had answered otherwise. This is a check by a model, not by a person. The two readers agreed only
+moderately (kappa 0.34): the second turned down two thirds of the first one's yeses, confirming
+118 of 341, and turned only 3 of the 341 others into yeses.[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]] It turned down most of the
+modern English: of Webster's 118 yeses, it kept 12. Counting only the changes both readers say the
+witness sides with:
+
+| Both readers agree the witness sides with the change | The book's changes | Made-up changes | Webster's 1833 revisions |
+| --- | --- | --- | --- |
+| Septuagint (Brenton) | 49 of 428 (11.4%) | 19 of 351 (5.4%) | 9 of 231 (3.9%) |
+| Great Isaiah Scroll (Miller) | 29 of 493 (5.9%) | 9 of 433 (2.1%) | 3 of 272 (1.1%) |
+
+Now the book's changes stand above both controls, for both witnesses (above Webster's, p = 0.0005
+for the Septuagint and 0.0006 for the scroll).[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]] What are they? Mostly two kinds of small
+change. One is number: "the sins of many" for "the sin of many" (53:12), "transgressions" (53:8),
+"iniquities" (53:6), "precepts" (29:13), "nations" (14:32, 49:7), "eyes" (13:18), found in both
+witnesses or in one. The other is "and": the book adds or keeps an "and" where the King James has
+none, as at 3:14, 29:18, 48:4 and 50:2. Hebrew joins clauses with "and" far more often than the King
+James English does, and the Septuagint follows it.[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]]
+
+How to read that is the open question, and the two readers' disagreement is part of the answer.
+On the ancient-record reading, number and "and" are just the small points where an older Hebrew
+text would show through an English rendering. On the 1820s reading, the book's own English is full
+of "and", so an English writer who added "and" and made nouns plural by habit could land on the
+same small points more often than a misplaced made-up edit does. The made-up changes
+are the same edits moved elsewhere, and they agree less, which is some evidence that the book's
+changes fall where the witnesses differ, not just that its habits are common. But the result rests
+on the stricter reader, whose reading the first reader shares only in part, and the control that
+would separate the two readings best, an English revision of Isaiah made with the book's own
+habits but no ancient source, is not one I have.
+
+<!-- fig:bom122_witnesses -->
+
 **What it means, and what it doesn't.** By wording and by reading the notes, Clarke's commentary
 is no closer to the Book of Mormon's Isaiah than other commentaries of the time, and no single book
-is a source for the changes. Townsend's case comes back as one real example, Isaiah 9:3, not a
-pattern; Jackson's reply is borne out on the examples a word-level test can line up. Most of the
-book's changes are in no earlier book at all, unlike the misquotations in 1820s sermons. For the
-1820s reading, this means that if the changes were made in English, they were not made by
-following Clarke, or any one commentary I hold. For the believing reading, nothing here points to
-a commentary; the agreement at 9:3 is with a reading that also has ancient Hebrew support, so it
-fits either account. What the test does not reach: the five passages that are about ideas rather
-than words (11:4, 2:10, 2:16, 49:1, Isaiah 29), the strong tilt of the changes toward italic words,
-which both readings explain, and whether the changes as a whole look like an older Hebrew text or
-like someone's English revision.
+is a source for the changes. Every one of the book's changes has now been put to Clarke's note, in
+one scan or another, and he still does not stand out; under a second model's reading he stands out
+even less. Townsend's case comes back as one real example, Isaiah 9:3, not a pattern; Jackson's
+reply is borne out on the examples a word-level test can line up. Most of the book's changes are
+in no earlier book at all, unlike the misquotations in 1820s sermons. For the 1820s reading, this
+means that if the changes were made in English, they were not made by following Clarke, or any
+one commentary I hold. For the believing reading, nothing here points to a commentary; the
+agreement at 9:3 is with a reading that also has support in the Septuagint and the Hebrew
+tradition, so it fits either account.
 
-**What's left.** Twenty-two changes, at eight verses, are unreadable in all three scans of
-Clarke's Isaiah volume; a fourth scan, or a look at the page by a person, would close that. A
-person's check of the model's yeses. And the question the italics raise, which would separate the two readings
-more directly: do the book's changes agree with the ancient witnesses to Isaiah (the Dead Sea
-Isaiah scroll, the Greek Septuagint) more often than made-up changes do?
+The ancient witnesses give a mixed answer. Read loosely, they side with the book's changes no more
+than with Webster's modernising of the English, and the test separates nothing. Read strictly,
+counting only changes of sense, they side with about one in nine of the book's changes (the
+Septuagint) or one in seventeen (the scroll), more than with made-up changes and more than with
+Webster's. Those agreements are small, mostly number and "and", the points where Hebrew differs
+from King James English. That is what an older text behind some changes would produce; it is also
+what an English writer with the book's own habits could produce, and this test cannot tell those
+two apart. So the strict result is the one an older text predicts and not the one plain English
+modernising predicts, but it does not rule out an English writer's own habits, and it rests on a
+reading that two models share only in part.
+
+What the test does not reach: the five passages that are about ideas rather than words (11:4,
+2:10, 2:16, 49:1, Isaiah 29), and the strong tilt of the changes toward italic words, which both
+readings explain. And the witnesses were read in English translations, by a model: a translation
+smooths over some differences, so agreements in the Greek and the Hebrew themselves that do not
+survive into English are out of its reach.
+
+**Later phase.** The scroll's changes checked against the standard scholarly list of its variants,
+in *Discoveries in the Judaean Desert* 32, which is a purchase.
 
 ### Can the scripture voice be subtracted out? (BOM-100)
 
