@@ -11,6 +11,30 @@
   "tests": "BOM-133",
   "url": "https://books.google.com/books?id=SP1PAAAAYAAJ"
  },
+ "bhsa_v1.8.1_complete": {
+  "bytes": 33963367,
+  "date": "2026-12-04",
+  "group": "translation",
+  "note": "Fetched by the AI assistant with curl on 2026-12-04 from the ETCBC GitHub release v1.8.1 (Text-Fabric data, version 2021): clause, phrase and word features of the Hebrew Bible, used for the casus pendens clauses (typ = CPen) in BOM-102's third construction. Whole archive kept.",
+  "path": "data/corpus/lab/sources/translation/bhsa_v1.8.1/complete.zip",
+  "sha256": "8104fae1151c926cfcfd01f7e8a30a09af8c607546f14482990833b624b73168",
+  "state": "fetched",
+  "terms": "CC BY-NC 4.0 (ETCBC, Biblia Hebraica Stuttgartensia Amstelodamensis); noncommercial, attribution",
+  "tests": "BOM-102",
+  "url": "https://github.com/ETCBC/bhsa/releases/download/v1.8.1/complete.zip"
+ },
+ "bhsa_v1.8.1_unzipped": {
+  "bytes": 178427610,
+  "date": "2026-12-04",
+  "group": "translation",
+  "note": "Derived from bhsa_v1.8.1_complete: the zip unpacked whole with unzip, 2026-12-04.",
+  "path": "data/corpus/lab/sources/translation/bhsa_v1.8.1/unzipped",
+  "sha256": "0d3c5aa1f1cc555c6fb88632c814afda2eacbfb7e7b44ca4b747437174321e8b",
+  "state": "fetched",
+  "terms": "CC BY-NC 4.0 (as bhsa_v1.8.1_complete)",
+  "tests": "BOM-102",
+  "url": "derived"
+ },
  "budge_book_of_the_bee_1886": {
   "bytes": 987277,
   "date": "2026-11-29",
