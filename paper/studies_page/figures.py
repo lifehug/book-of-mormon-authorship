@@ -218,7 +218,92 @@ def bom120() -> str:
     )
 
 
-FIGURES = {"bom120": bom120, "bom120b": bom120b}
+def bom120c() -> str:
+    """How sharp and how strong each text's switch is: the book against translators and authors."""
+    r = json.loads((MOSIAH / "translators.json").read_text())
+    lib = r["library"]
+    tgt = r["bom_targets"]["therefore_wherefore"]
+    w, h, x0, y0, pw, ph = 640, 300, 56, 20, 540, 230
+
+    def px(sharp: float) -> float:
+        return x0 + pw * sharp
+
+    def py(strength: float) -> float:
+        return y0 + ph * (1 - min(strength, 1.0))
+
+    out = [
+        f'<svg viewBox="0 0 {w} {h}" width="100%" role="img" aria-label="Sharpness and '
+        "strength of the therefore/wherefore switch in the Book of Mormon, ten Bible "
+        'translations, and library translations and original works">'
+    ]
+    out.append(
+        f'<rect x="{px(tgt["sharpness"]):.1f}" y="{py(1):.1f}" '
+        f'width="{px(1) - px(tgt["sharpness"]):.1f}" '
+        f'height="{py(tgt["deviance_per_occurrence"]) - py(1):.1f}" fill="var(--surface-2)"/>'
+    )
+    out.append(
+        f'<line x1="{x0}" x2="{x0 + pw}" y1="{y0 + ph}" y2="{y0 + ph}" '
+        'stroke="var(--text)"/>'
+        f'<line x1="{x0}" x2="{x0}" y1="{y0}" y2="{y0 + ph}" stroke="var(--text)"/>'
+    )
+    for v in (0, 0.25, 0.5, 0.75, 1):
+        out.append(
+            f'<text x="{px(v):.1f}" y="{y0 + ph + 15}" text-anchor="middle">{v:g}</text>'
+            f'<text x="{x0 - 6}" y="{py(v) + 4:.1f}" text-anchor="end">{v:g}</text>'
+        )
+    out.append(
+        f'<text x="{x0 + pw / 2}" y="{h - 4}" text-anchor="middle">how sharp: share '
+        "after the break minus share before</text>"
+    )
+    out.append(
+        f'<text x="14" y="{y0 + ph / 2}" text-anchor="middle" '
+        f'transform="rotate(-90 14 {y0 + ph / 2})">how strong</text>'
+    )
+    for key, fill in (("matched_originals", "none"), ("translations", "var(--neutral)")):
+        for f in lib[key]["therefore_wherefore"]["fits"]:
+            out.append(
+                f'<circle cx="{px(f["sharpness"]):.1f}" '
+                f'cy="{py(f["deviance_per_occurrence"]):.1f}" r="3" fill="{fill}" '
+                'stroke="var(--neutral)"/>'
+            )
+    for b in r["bibles"].values():
+        o = b["therefore_wherefore"]["order"]
+        out.append(
+            f'<circle cx="{px(o["sharpness"]):.1f}" cy="{py(o["deviance_per_occurrence"]):.1f}"'
+            f' r="5" fill="{T}"><title>{b["translator"]}, {b["year"]}: sharpness '
+            f"{o['sharpness']}</title></circle>"
+        )
+    bx, by = px(tgt["sharpness"]), py(tgt["deviance_per_occurrence"])
+    out.append(
+        f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="7" fill="{W}"/>'
+        f'<text x="{bx - 10:.1f}" y="{by + 4:.1f}" text-anchor="end" '
+        'font-weight="700">Book of Mormon</text>'
+    )
+    js = r["bibles"].get("julia_smith_1876", {}).get("therefore_wherefore", {}).get("order")
+    if js:
+        jx, jy = px(js["sharpness"]) + 8, py(js["deviance_per_occurrence"]) + 4
+        out.append(f'<text x="{jx:.1f}" y="{jy:.1f}">Julia Smith (Old to New Testament)</text>')
+    out.append("</svg>")
+    t = lib["translations"]["therefore_wherefore"]
+    m = lib["matched_originals"]["therefore_wherefore"]
+    return (
+        '<figure class="fig"><h4>Do translators switch like this?</h4>'
+        '<p class="sub">Each text\'s single best break between "therefore" and "wherefore". '
+        "Shaded: as sharp and as strong as the Book of Mormon, or more.</p>"
+        '<div class="legend"><span><i style="background:var(--s3)"></i>Book of Mormon</span>'
+        '<span><i style="background:var(--s1)"></i>Bible translations</span>'
+        '<span><i style="background:var(--neutral)"></i>library translations</span>'
+        '<span><i style="border:1px solid var(--neutral)"></i>library originals</span></div>'
+        + "".join(out)
+        + f"<figcaption>As sharp and strong as the book: Bible translations 0 of "
+        f"{len(r['bibles'])}, library translations {t['as_sharp_and_strong']} of "
+        f"{t['with_enough_occurrences']}, matched originals {m['as_sharp_and_strong']} of "
+        f"{m['with_enough_occurrences']}. Strength: how much better one break fits than one "
+        "rate, per use.</figcaption></figure>"
+    )
+
+
+FIGURES = {"bom120": bom120, "bom120b": bom120b, "bom120c": bom120c}
 
 
 def _figure(name: str) -> str:

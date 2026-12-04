@@ -138,105 +138,110 @@ compares against.
 
 ### "Therefore" and "wherefore" (BOM-120)
 
-**The claim.** The Book of Mormon uses "therefore" in some books and "wherefore" in others. In
-1993 Brent Metcalfe pointed out that the split follows the order the book was dictated, not the
-order of its pages, and that Joseph Smith's revelations from the same months switch the same way.
-He read it as one person's habit changing in the spring of 1829. Wunderli (2013) and Eccel (2018)
-have made the same argument since.
+**The claim.** The Book of Mormon presents itself as the work of many ancient writers: Nephi,
+Jacob, Mormon, Moroni, and the record of the Jaredites. Writers have habits. One says "therefore",
+another "wherefore". In 1993 Brent Metcalfe pointed out that in this book the choice between those
+two words does not follow the writers. It follows the order Joseph Smith dictated the book in,
+switching once, in the spring of 1829, whoever is speaking. And Joseph Smith's own revelations,
+which do not claim to be ancient, switch in the same weeks. Metcalfe read this as one man's habit
+changing as he went, which would make the book his. Wunderli (2013) and Eccel (2018) have made the
+same argument since.
 
-**The order of dictation.** It is not worked out from these two words. Joseph Smith dictated the
-first part of the book in 1828, and those 116 pages were lost that June. He started again in April
-1829, with Oliver Cowdery as scribe, and went on from Mosiah through to Moroni. The opening books,
-1 Nephi to Words of Mormon (the "small plates"), were dictated last, in June 1829, to stand in for
-the lost pages. Historians on both sides accept this order. It rests on the historical record: who
-was writing for him and when, the revelation of spring 1829 that tells him not to retranslate the
-lost part, the title page filed for copyright on 11 June 1829, and the manuscripts. Here it is
-taken as given.
+**The order of dictation.** It is not worked out from these words. Joseph Smith dictated the first
+part of the book in 1828, and those 116 pages were lost that June. He started again in April 1829,
+with Oliver Cowdery as scribe, and went on from Mosiah through to Moroni. The opening books,
+1 Nephi to Words of Mormon (the "small plates"), came last, in June 1829, to stand in for the lost
+pages. Historians on both sides accept this order. It rests on the historical record: who was
+writing for him and when, the revelation of spring 1829 that tells him not to retranslate the lost
+part, the title page filed for copyright on 11 June 1829, and the manuscripts. Here it is taken as
+given.
 
-**Their way first.** Metcalfe counted the two words book by book and printed the counts twice: in
-page order and in dictation order. In page order the "wherefore" books sit at both ends with a
-"therefore" stretch in between. In dictation order there is one change, from "therefore" to
-"wherefore", partway through Ether, in late May 1829. He set aside the 42 uses copied from the
-King James Bible, since those are the Bible's wording, not the dictator's. And he counted the
-revelations: "therefore" only, 29 times, before June 1829; "wherefore" only, 23 times, after.
+**What each reading expects.**
 
-His book counts come back. In the 1830 edition every book is within two uses of his figures, and
-the small differences are edition changes (his counts match a 1920 edition exactly). His refined
-table, with the Bible quotations out, also comes back, cell for cell but one.
+- *Written in 1829 by Joseph Smith.* One author dictating over about three months. A habit that
+  drifts in the order he spoke, and shows up in his revelations of the same weeks, is what you
+  would expect.
+- *An ancient record, translated.* Even then, the English was produced in 1829, in dictation order,
+  through Joseph Smith. On the view that he put the meaning into his own words (often called "loose"
+  translation), his English habits would drift in the order he worked, and match his revelations,
+  which came through the same person in the same weeks. On the view that the English was given to
+  him word for word ("tight" translation), the switch has to be part of the English he was given.
+- *Either way*, if the ancient writers' own habits had come through into the English, the words
+  would follow the narrators.
 
-His revelation column was counted again from the earliest surviving copy of the revelations,
-Revelation Book 1, the manuscript book in which they were first collected, with each revelation
-dated by the Joseph Smith Papers. Before June 1829, six revelations use "therefore" 11 times and
-"wherefore" not once. From June 1829 to the end of 1830, twenty-six revelations use "wherefore" 34
-times and "therefore" 6. The switch is there, in the same weeks as the book's. It is not quite
-"exclusively": a few "therefore" come back in late 1830. Metcalfe counted the printed versions
-over a shorter span, and several 1829 revelations he used are not in Revelation Book 1.
+So the test can decide one thing outright, narrators or dictation order, and then has to ask
+whether a switch like this is normal for a translator, or only for an author.
+
+**Their way first.** Metcalfe counted the two words book by book and printed the counts in page
+order and in dictation order. In page order the "wherefore" books sit at both ends, with a
+"therefore" stretch between. In dictation order there is one change, partway through Ether, in late
+May 1829. He set aside the 42 uses copied from the King James Bible, which are the Bible's wording,
+not the dictator's. His book counts come back: in the 1830 edition every book is within two uses of
+his figures (his counts match a 1920 edition exactly), and his refined table comes back cell for
+cell but one.
+
+He also counted the revelations: "therefore" only, 29 times, before June 1829; "wherefore" only, 23
+times, after. Counted again from the earliest surviving copy, Revelation Book 1, with each
+revelation dated by the Joseph Smith Papers: before June 1829, six revelations use "therefore" 11
+times and "wherefore" never. From June 1829 to the end of 1830, twenty-six revelations use
+"wherefore" 34 times and "therefore" 6. The switch is there, in the same weeks as the book's. It is
+not quite "exclusively", and several 1829 revelations he used are not in Revelation Book 1.
 
 <!-- fig:bom120 -->
 
-**What I added.** Two questions were still open. Could the book's narrators explain the split as
-well as dictation order does? Mormon, Moroni and the small-plates writers are different
-characters, and a writer might give each his own habit. And how often does any long book by one
-author change a habit this sharply?
-
-So the text was cut into blocks of 2,000 words. A program found the single break that best splits
-them into a "before" rate and an "after" rate, and three explanations were compared: one break in
-dictation order, one break in page order, and one rate for each narrator. Then the same
-break-finder ran on long books by single authors from the library.
-
-**The check.** First the break-finder had to find breaks we planted. Pairs of library books that
-favour different words were joined end to end, and it had to find the join in 90 percent of
-pairs. At first it found 74 percent. The misses were real switches inside a few of the books
-themselves: so few library books lean to "wherefore" that the same ones kept being used, and three
-of them change their own habit partway through. Shuffling each book's blocks before the join
-makes the join the only break. On that, it found the join in 186 of 200 pairs, 93 percent.
-
-**The result.** One break explains the book. Before it, "wherefore" is 2 percent of the two words;
-after it, 88 percent. The break falls partway through Ether. With the long Bible quotations taken
-out it is sharper still: 0.9 percent before, 89.9 after.
-
-Dictation order beats the narrators. On the fit score (lower is better; a gap of 10 or more
-decides), one break in dictation order scores 485, one rate per narrator 529, and one break in
-page order 902. The plainest evidence is inside a single narrator. Ether's first chapter has
-"therefore" 13 times and "wherefore" 7; its later chapters 11 and 55. Words of Mormon, written in
-Mormon's voice but dictated last, has "wherefore" 5 times and "therefore" not at all.
-
-Then the library. Of 600 long single-author books sampled, 264 use the two words at least 100
-times. None of the 264 switches as sharply and as strongly as the Book of Mormon. Five switch as
-sharply, but on very few uses. The nearest is a collection of Thomas Paine's political writings,
-and its switch is weaker on both counts.
-
-**What it means, and what it doesn't.** The habit really does change in dictation order, and a
-change this clean is rare in a long book. Joseph Smith's revelations change the same way in the
-same weeks. That part of Metcalfe's argument holds. What it cannot tell you is who was choosing the
-words. It fits one person dictating whose habit changed that spring. It fits as well any account in
-which the English wording was produced in that order, whoever or whatever produced it. The order
-of dictation comes from the historical record and is not tested here. And the library comparison
-is printed books by one author, not other dictated texts.
-
-**A second habit, earlier in the spring.** Metcalfe also printed a pair that Arthur Foster noticed
-in 1983: "whosoever" and "whoso". The book uses "whosoever" in Mosiah and Alma, and "whoso" from 3
-Nephi on. Foster's counts come back, book by book, from the same modern edition he used (Alma 34
-"whosoever", for example); in the 1830 text every book is within four.
-
-Through the same comparison, this pair switches too, in dictation order and not by narrator. The
-break falls in Helaman, among Samuel the Lamanite's chapters, a little earlier in the dictation than
-the switch in Ether. Before it, "whoso" is 1.6 percent of the two words; after it, 72 percent, and
-86 percent once the Sermon on the Mount and the other long Bible quotations are set aside (they
-carry the King James "whosoever"). Dictation order beats one rate per narrator (53 against 80 on
-the same score) and printed order (94). The switch happens inside a single narrator: Mormon's own
-narration goes from "whosoever" to "whoso" as he goes from Helaman to his own book.
+**A second habit.** Metcalfe also printed a pair Arthur Foster noticed in 1983: "whosoever" and
+"whoso". Foster's counts come back from the same modern edition. This pair switches too, in
+dictation order, a little earlier: in Helaman, among Samuel the Lamanite's chapters. Before the
+break "whoso" is 1.6 percent of the two words; after it, 72 percent, and 86 percent once the long
+Bible quotations are set aside (the Sermon on the Mount carries the King James "whosoever"). The
+change happens inside a single narrator: Mormon's own narration goes from "whosoever" to "whoso" as
+it goes from Helaman to his own book. The revelations are too sparse to show it.
 
 <!-- fig:bom120b -->
 
-The revelations are too sparse to show it: "whosoever" five times before June 1829, and after it
-"whosoever" four times and "whoso" three. Metcalfe said the same.
+**Narrators or dictation order.** The text was cut into blocks of 2,000 words, and a program found
+the single break that best splits them into a "before" rate and an "after" rate. Three explanations
+were compared: one break in dictation order, one break in page order, and one rate for each narrator.
+First the break-finder had to find breaks planted in library books joined end to end, in 90 percent
+of pairs. It found 186 of 200 (93 percent), once each book's own blocks were shuffled; without that,
+three of the few books that lean to "wherefore" contributed real switches of their own and hid the
+planted one.
 
-So two separate word habits change in the order the book was dictated, at two different points in
-the spring of 1829. Neither follows the narrators.
+One break explains the book. Before it, "wherefore" is 2 percent of the two words; after it, 88
+percent. Dictation order beats the narrators (485 against 529 on the fit score, lower is better, a
+gap of 10 deciding) and page order (902). The plainest evidence is inside single narrators. Ether's
+first chapter has "therefore" 13 times and "wherefore" 7; its later chapters 11 and 55. Words of
+Mormon, in Mormon's voice but dictated last, has "wherefore" 5 times and "therefore" not at all.
 
-**What's left.** Eccel's normalised counts in *Mormon Genesis* (2018), pages 351 to 356. They count
-the same words in the same text, so they are expected to agree; they have not been compared.
+**Is a switch like this normal?** For authors, no. Of 264 long single-author books in the library
+that use the two words at least 100 times, none switches as sharply and as strongly. For
+translators, also no. Ten English Bibles were read the same way, nine of them by single translators
+(Charles Thomson 1808, Robert Young 1862, Julia Smith 1876, Isaac Leeser 1853 and others), along
+with 83 long works the library's catalogue marks as translations. None comes close. The two real
+shifts that turned up follow something else. Julia Smith's Bible changes between the Old Testament
+and the New, so it tracks the source language. The King James Bible's habit follows the six
+companies of translators who divided the books among them, not the order of the books and not the
+original authors.
+
+<!-- fig:bom120c -->
+
+**What it means, and what it doesn't.** The habit changes in the order the book was dictated, not by
+the writers it names, and two separate word habits do it at two points in the spring of 1829. That
+rules out the ancient narrators' own habits showing through into the English. It does not decide
+between the two readings. Both expect a switch in dictation order, because on both the English came
+through Joseph Smith in that order, and his revelations switch with it. And a switch this sharp is
+rare for authors and for translators alike, so neither comparison makes it ordinary for one reading
+and odd for the other. The translations could not settle it fully, because every full Bible took
+years and none recorded the order its translator worked in. The comparison that would settle it is a
+long translation dictated in weeks with a documented order of work, beside a long original dictated
+the same way.
+
+**What's left.** That comparison, if a text like it can be found. Eccel's normalised counts in
+*Mormon Genesis* (2018), pages 351 to 356, which count the same words in the same text and are
+expected to agree.
+
+Commands: `python -m lab.wherefore run`, `metcalfe`, `revelations`, `whoso`, `translators`
+(`data/lab/reruns/mosiah_priority/`).
 
 ### Claimed sources, ranked (BOM-126)
 
