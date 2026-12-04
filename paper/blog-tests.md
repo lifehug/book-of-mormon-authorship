@@ -132,7 +132,7 @@ compares against.
 | BOM-114 | The weights in Alma 11 match ancient systems | Welch 1999 | five systems searched | random systems as the baseline; number habits against Bible, modern and Mesoamerican texts | **Part done** |
 | BOM-115 | Its warfare is ancient, or it is mound-builder forts | Vogel 1986 and others | examples | Bible, Josephus, American wars, conquest accounts | **Done** |
 | BOM-116 | Its geography fits Mesoamerica, or the Great Lakes | Sorenson and others | argued from verses | every model against random regions; second design on real terrain | **Both designs' checks failed; not scored on fit; consistency cannot be compared: even nine invented worlds picked for stated directions give too little (3 with a rate, 6 needed)** |
-| BOM-117 | Uto-Aztecan languages carry Hebrew and Egyptian words | Stubbs 2015 | his pairing alone | his sets checked against his own rules and his 2011 vocabulary; his rules on 8 languages that never met; word lists against unrelated and borrowing pairs | **Yaqui-Coptic: no layer of the claimed size; his rules find Hebrew no more than unrelated languages (a Modern Hebrew lead did not survive its rerun); unchanged with the dictionary matches checked** |
+| BOM-117 | Uto-Aztecan languages carry Hebrew and Egyptian words | Stubbs 2015 | his pairing alone | his sets checked against his own rules and his 2011 vocabulary; his rules on 8 languages that never met; word lists against unrelated and borrowing pairs | **his rules find Hebrew no more than unrelated languages (a Modern Hebrew lead did not survive its rerun); the word-list test rules out a Yaqui-Egyptian layer as big as all his Yaqui sets (161), but is blind at the 49 Egyptian loans he claims for Yaqui, and the other eleven comparisons cannot tell even when checked with real loans** |
 
 ## Results so far
 
@@ -3350,7 +3350,7 @@ quarter of his predicted size, 85, the test found them every single time.
 
 | Comparison | List size | Check at that size | Answer |
 | --- | --- | --- | --- |
-| Yaqui against Coptic | 663 | passed, barely | no layer of the size his index implies |
+| Yaqui against Coptic | 663 | passed, barely | no layer of the size his index implies (but see below: blind at the 49 Egyptian loans he claims for Yaqui) |
 | Yaqui against Biblical Hebrew | 629 | missed | cannot tell |
 | The other ten (Late Egyptian, Aramaic, Proto-Uto-Aztecan, the family together) | 26 to 115 | missed | cannot tell |
 
@@ -3381,10 +3381,95 @@ the check still passes at that size, and the answer stays the same: no layer of 
 implies (p = 0.30, against 0.49 before). The other comparisons stay "cannot tell". So the first
 result did not lean on the loose matches.
 
-**What's left.** A person's check of a sample of the model's readings of his sets,
-if wanted. The 2011 printing's reconstructions, from before the 2015 book, if I can get a copy. A
-Yaqui-only count of his sets, with fake loans planted at that size. A check that works on 40-word
-lists. *Changes in Languages* is not replicated until bought.
+**How big is the layer in Yaqui itself?** The 340 above was never really a Yaqui number. It counts
+the meanings his index gives a Near Eastern source anywhere in the family. So I counted the sets
+that actually cite a Yaqui word. 334 of his 1,522 do. Sorted by strand with the same rule as
+before: 97 Egyptian, 108 Semitic, and 129 the rule can't place. A Coptic list can only show the
+Egyptian ones. Inside the 663 meanings of the Yaqui-Coptic test, his Egyptian-strand Yaqui sets
+claim 49 meanings. All his Yaqui sets together claim 161.
+
+Then I planted a fake layer of 49 into the real Yaqui list, built as close as I could to what he
+describes. At each of his 49 meanings I swapped the Yaqui word for a loan made from the Coptic
+word, through his own Egyptian sound table. Where his table allows more than one outcome for a
+sound, a dice roll picked one. I ran the same test, unchanged, and counted a find only if it would
+have survived the correction for twelve comparisons that the real result faced (p under 0.01
+divided by 12). Five seeds, 200 plantings each.
+
+| Planted layer | Size | Found |
+| --- | --- | --- |
+| His Egyptian-strand Yaqui meanings, his table | 49 | 0 of 1,000 |
+| Sonora Yaqui only | 43 | 0 of 1,000 |
+| Every Yaqui set, as if all were Egyptian | 161 | 1,000 of 1,000 |
+| 49 at random meanings, his table | 49 | 3.7% |
+| 49 at random meanings, the old perfectly regular swap | 49 | 13.5% |
+
+Zero is a strange number, so I looked before believing it. It isn't a bug. His Egyptian table
+keeps most first consonants in the same sound class: an s stays an s, a p stays a p. So the
+planted loans really do line up with the Coptic words. But 49 words in 663 is 7% of the list. It
+lifted the test's score from 80 to about 104, where chance alone sits around 81, give or take 13.
+To clear the corrected bar it needed about 120. His meanings also bunch on the s-sounds, the
+commonest class, which makes them harder to see than 49 random ones.
+
+So the Yaqui-Coptic "no" has to be read narrowly. It rules out a layer the size of everything he
+cites for Yaqui. It does not rule out the Egyptian layer he actually claims for Yaqui. At that size
+the test is blind. I wrote above that a layer under about 85 was not addressed. The number he
+claims turns out to be 49.
+
+**A check for the short lists.** The old check asked the test to find Hebrew and Arabic, and real
+borrowing pairs, at their own natural strength. On a 30-word list that is a handful of words, and
+nothing finds it. That's a fact about short lists, not about Stubbs. A "no" on a short list needs
+something narrower. If his layer were there at the size he says, would the test see it? And does it
+stay quiet when nothing is there?
+
+I looked for longer lists first. The only long Proto-Uto-Aztecan list I hold is his own vocabulary,
+written by the man whose claim is being tested, and revised after the claim. Biblical Aramaic in
+Strong's is a few hundred words. The Late Egyptian corpus I have is glossed in German, with no
+mapping to a word list. None of those is a neutral list for the same comparison. So I measured the
+test's power on the lists the comparisons actually use.
+
+This time the known answers are real loans, not made-up ones. The World Loanword Database marks
+each borrowed word and where it came from. I took thirteen pairs where the borrower and the lender
+are unrelated: seven languages of the Americas that borrowed from Spanish (Yaqui among them), Romani
+from Hungarian, Japanese from Chinese, Sakha and Kildin Saami from Russian, Swahili and Kanuri from
+Arabic. For each comparison I built lists of the same length, with the same share of loans his sets
+claim, 50 times per pair, and ran the test. I counted his claim from the sets of the matching strand
+only: Semitic sets for Hebrew, Arabic and Aramaic, Egyptian ones for Late Egyptian and Coptic. For
+the comparisons that sum 46 varieties, I summed the seven Spanish borrowers against Spanish, the
+same shape. To pass, the test had to find the real loans in 80% of draws at the corrected bar, and
+fire on no more than 5% of draws with no loans in them. I wrote all that down before running it.
+
+| Comparison | List size | Loans he claims (matching strand) | Real loans found | No-loan draws flagged | Check |
+| --- | --- | --- | --- | --- | --- |
+| Yaqui vs Biblical Hebrew | 629 | 54 | can't be built: too few native words at 629 | 19% | missed |
+| Yaqui vs Late Egyptian | 34 | 4 | 0% | 1.6% | missed |
+| Proto-Uto-Aztecan vs Hebrew, Aramaic, Late Egyptian, Coptic | 26 to 33 | 8 to 10 | 0.2% to 1.2% | 0.9% to 2.3% | missed |
+| 46 varieties vs Hebrew, Arabic | 87, 115 | 40, 42 | 100%, 98% | 12% | missed |
+| 46 varieties vs Aramaic, Late Egyptian, Coptic | 34 to 38 | 11 to 12 | 6% to 18% | 2% to 8% | missed |
+
+None passed. All eleven stay "cannot tell", and none was scored. The misses go two ways. On the
+short lists the test stays quiet when it should, but it's blind to eight or ten loans in thirty
+words. On the longer Hebrew and Arabic frames it found the real loans almost every time, but it
+also fired on 12% of the Spanish frames with no flagged loans in them. Those languages have lived
+next to Spanish for 400 years, and maybe not every Spanish word is flagged. I didn't check. Either
+way, a test that fires one time in eight on nothing can't give a "yes" or a "no". At 629, the
+never-met pair Yaqui and Quechua fired in half the draws, the same Spanish-loan problem seen before.
+
+One more number, so nobody can say I hid it. Had I counted his claim the old way, every set in the
+family whatever its strand, the 46-variety check against Aramaic would have passed (98% found, 2%
+false). But I wrote down beforehand that the matching-strand count decides, because an Egyptian set
+says nothing about Aramaic. So that one stays "cannot tell" too. Switching counts after seeing one
+pass would be the bar-moving I said I wouldn't do.
+
+So, after all this, the word-list test can't say whether the layer he claims is there, in any of
+the twelve comparisons. Yaqui against Coptic rules out a layer as big as everything he cites for
+Yaqui, and that is all it rules out. The firmer result is still the one from his own rules: they
+find look-alikes in languages that never met Uto-Aztecan about as often as in Hebrew.
+
+**What's left.** A person's check of a sample of the model's readings of his sets and of the
+dictionary matches, if wanted. The 2011 printing's reconstructions, from before the 2015 book, if I
+can get a copy. A neutral, longer list for Proto-Uto-Aztecan, Aramaic or Late Egyptian, since the
+short open lists can't settle the claim either way, even checked with real loans. *Changes in
+Languages* is not replicated until bought.
 
 ## What I would want a reader to take from the whole set
 
