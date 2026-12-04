@@ -263,201 +263,324 @@ expected to agree.
 
 ### Claimed sources, ranked (BOM-126)
 
-**The claim.** Two claims, both for a nineteenth-century source. Thomas Donofrio says phrases in
-the war chapters come from histories of the American Revolution, Mercy Otis Warren's and David
-Ramsay's above all, with shared phrases like "the cause of liberty". William Davis, in 2012, says
-the story of Abinadi before King Noah follows the trial of Faithful in *The Pilgrim's Progress*
-point by point: arrested, tried before an assembly, accused of slandering the rulers, speaks
-boldly, condemned, burned, and a witness converted. Each was made by laying two books side by side.
-Replies say parallels like these turn up between any two long books.
+**The claim.** Two claims name a specific nineteenth-century book behind part of the Book of
+Mormon.
 
-**Their way first.** I could not rerun either one their way. Donofrio's own pages were not in hand
-when I ran this. Davis's list of parallels (14 elements, as the census later found) was not in
-hand either. So neither author's examples were scored one by one. That is not replicated yet.
+Thomas Donofrio says the war chapters (Alma 43 to 62) borrow their wording from histories of the
+American Revolution, above all Mercy Otis Warren's *History of the Rise, Progress and Termination
+of the American Revolution* (1805) and David Ramsay's histories. He points to shared phrases such
+as "the cause of liberty". His lists circulated as talks and online essays; they are best known
+through a reply published by FAIR.
 
-**What I tried.** The first study already had a fair way to ask this, and used it on *The Late
-War*: score every volume in the library the same way and see where the claimed book lands. A
-claimed source in the top handful of 200,000 volumes is a lead. One in the crowd says the
-parallels are what any book of its kind would give. So I looked up each claimed book on the
-study's two borrowing measures (rare shared phrases, and closeness in meaning), and then went down
-to the passages: for the Abinadi story and the war chapters, which works in the whole library hold
-the nearest passages? I added *Paradise Lost*, the Westminster Confession and Foxe's *Book of
-Martyrs* to the table, and *The Late War* and *The First Book of Napoleon* for scale.
+William Davis, in "Hiding in Plain Sight" (*Los Angeles Review of Books*, 2012), says the story of
+Abinadi before King Noah (Mosiah 11 to 17) follows the trial of Faithful at Vanity Fair in
+Bunyan's *The Pilgrim's Progress* (1678) point by point. He lists fourteen shared elements: both
+men are seized, examined before an assembly, called mad, accused of slandering the rulers; both
+speak boldly, are condemned and burned, seal their testimony with their death, and win over a
+witness (Hopeful in Bunyan, Alma in the Book of Mormon).
 
-**The check.** Three parts, all before I looked anything up about the Book of Mormon. First, a
-known borrower: with *The Late War* as the target, its other printings should come out at the top.
-Second, the study's own published ranks had to be reproduced exactly. Third, the passage search
-had to find the trial of Faithful in one printing of Bunyan when given the same scene from
-another printing.
+**The logic.** Both arguments run the same way. Lay two books side by side, list what they share,
+and infer that one writer had the other book open, or in memory. If that is right, the Book of
+Mormon was written by someone who had read these books, and in the 1820s they were common in
+American homes. The standard reply is that two long books on similar subjects always share
+something: phrases about liberty in any war story, an arrest and a trial in any martyr story. A
+list of parallels cannot tell those two apart. What tells them apart is a comparison: is the named
+book closer to the Book of Mormon than other books of its kind?
 
-**When it failed.** The first part failed. Of 104 "other printings" of *The Late War*, 9 came out
-at ranks 1 to 9 and the rest were scattered as far down as 201,922. The ranking was fine. My list
-was wrong. I had borrowed the study's list of volumes to keep out of the phrase counts, and that
-list holds every history of the War of 1812, not just Hunt's book: Brackenridge, Thomson, a poem
-called *The Fredoniad*. The nine that really are Hunt's book are exactly the nine at the top. I
-fixed the list to "author Hunt, 'late war' in the title" and kept the bar the same. The best-placed other history of that war came out
-66th, which is itself useful: a book on the same subject does not rank like a reprint.
+**What each reading expects.** If the war chapters or the Abinadi story were composed in the 1820s
+by someone working from these books, the named books should stand out from the library: near the
+top in shared phrasing, or with their passages among the nearest to the passages in question. A
+nineteenth-century origin does not need these particular books, though. The book could have been
+written in the 1820s from other reading, and then these two claims would fail while the wider
+reading stands.
 
-After that, all three parts passed. Hunt's nine printings ranked 1 to 9 of 204,527. The study's
-published ranks came back exactly (131 for *The Late War*, 63 for *Napoleon*, all 139 of the
-Grunder entries). And Faithful's trial found itself in another printing in 59 of 60 pairs.
+Readers who take the book as an ancient record translated have no reason to expect Warren, Ramsay
+or Bunyan to stand out. On a "tight" view of the translation, in which the English wording itself
+was given, any parallels are chance. On a "loose" view, in which Joseph Smith put what he saw into
+his own words, his English could carry phrases from books he knew. A few shared phrases would then
+fit either reading. A whole scene laid out in the order of Bunyan's would be harder to fit.
 
-**The result.**
+**Their way first.** Both claims were made by reading, not counting. Davis's fourteen elements
+have not yet been checked one by one in the Abinadi story, in Faithful's trial, and in other
+martyr stories; that is the first item under "What's left". Donofrio's phrases are known only
+through the summary in the reply, so his list was not scored item by item either. What can be
+tested is the claim behind both lists: that the named book is an unusually close neighbour.
 
-| Book | Shared rare phrases: rank of 204,520 volumes | Closeness in meaning: rank of 30,994 |
+**What I did.** The first study already has a fair way to ask that question. It scored every
+volume in a library of about 200,000 volumes printed from the 1780s to 1830 against the Book of
+Mormon, on two measures:
+
+- **Shared rare phrases:** how many phrases the volume shares with the Book of Mormon that are
+  rare in the library as a whole, for its length. Common phrases ("the cause of liberty") count
+  for little. This is the measure on which *The Late War* (1816), a borrowing candidate others have
+  proposed, ranked 131st.
+- **Closeness in meaning:** a model that reads for sense rather than wording found, for each
+  passage of the Book of Mormon, the hundred nearest passages anywhere in the library. Of 221,373
+  volumes, 30,994 hold at least one such passage, and those are ranked.
+
+So I looked up each named book, every printing the library holds, and took its best-placed copy.
+Then I went down to the passages that matter: for the war chapters and for the Abinadi story,
+which works fill the nearest places, and where do the named books' own passages fall? For the
+Abinadi story I also found the trial of Faithful itself in 21 printings of Bunyan, so the scene
+could be scored on its own.
+
+I added comparisons. Foxe's *Book of Martyrs* is the most widely read collection of martyr stories
+in English, and the natural test for a claim about a martyr's trial: if Abinadi follows Faithful,
+he should follow Faithful more closely than he follows Foxe. *Paradise Lost*, the Westminster
+Confession and the Apocrypha were scored as other widely owned books. *The Late War* and *The
+First Book of Napoleon*, both proposed elsewhere as borrowing sources, give the scale.
+
+**The check.** Before any of this was looked up for the Book of Mormon, the method had to pass
+three tests with known answers. First, with *The Late War* itself as the target, its own other
+printings should come out at the top of the library. Second, the study's published ranks had to
+come back exactly. Third, given the trial of Faithful from one printing of Bunyan, the passage
+search had to find the same scene in other printings.
+
+The first test failed at first, and the failure was in the list, not the ranking. The list of
+"other printings" had been taken from the study's list of volumes excluded from the phrase
+counts, and that list holds every history of the War of 1812, not only Hunt's book. The nine
+volumes that really are *The Late War* came out at ranks 1 to 9; the rest of that list was
+scattered far down. So the definition of "another printing" was narrowed to the author Hunt with
+"late war" in the title, and the bar was kept the same. This also gave a useful fact for scale:
+the best-placed *other* history of the same war ranked 66th. A book on the same subject does not
+rank like a reprint.
+
+With that fixed, all three tests passed. Hunt's nine printings ranked 1 to 9 of 204,527 volumes.
+The study's published ranks came back exactly: 131 for *The Late War*, 63 for *Napoleon*, 9,496
+for *View of the Hebrews*, and all 139 of the entries checked from Rick Grunder's *Mormon
+Parallels*. And Faithful's trial in one printing found itself in another in 59 of 60 tries.
+
+**The result.**[[ref:data/lab/reruns/claimed_sources/result.json]]
+
+<!-- fig:bom126_ranks -->
+
+| Book | Shared rare phrases: rank of 204,520 | Closeness in meaning: rank of 30,994 |
 | --- | --- | --- |
-| Warren's history | none shared | no near passage |
-| Ramsay's *History of the American Revolution* | none shared | 24,650 |
-| *The Pilgrim's Progress* | 1,073 | 511 |
-| Foxe's *Book of Martyrs* | 4,756 | 44 |
-| *Paradise Lost* | 6,034 | 816 |
+| Warren, *History of the Revolution* | none shared | no near passage |
+| Ramsay, *History of the American Revolution* | none shared | 24,650 |
+| Ramsay, *History of the Revolution of South Carolina* | 26,999 | 16,079 |
+| Ramsay, *Life of Washington* | none shared | no near passage |
+| Ramsay, other histories | 13,276 | 8,878 |
+| Bunyan, *The Pilgrim's Progress* | 1,073 | 511 |
+| Foxe, *Book of Martyrs* | 4,756 | 44 |
+| Milton, *Paradise Lost* | 6,034 | 816 |
+| Westminster Confession | 10,693 | 1,755 |
+| The Apocrypha | none shared | no near passage |
 | *The Late War*, for scale | 131 | 17,678 |
 | *The First Book of Napoleon*, for scale | 63 | 4,706 |
 
-Warren and Ramsay are in the crowd on every measure. Warren has no passage among the nearest
-hundred to anything in the war chapters. For the war chapters, the works with the most nearest
-passages are editions of Josephus: they take all fifteen of the top fifteen places.
+Each rank is the best of any printing the library holds. "None shared" means not one rare phrase
+in common.
 
-Bunyan is more interesting, and not in the way the claim says. The book as a whole sits closer in
-meaning than most, and its passages turn up near the war chapters about twelve times as often as
-its size would predict. But the trial of Faithful, the scene the claim is about, is not among the
-hundred nearest passages to any part of the Abinadi story. For every one of the 44 Abinadi
-passages, Foxe's martyrs have a closer passage, and Josephus and printed sermons are closer still.
-One caution on Bunyan's good meaning rank: the flag compares him with fiction of the same length,
-not with religious books, so it is weaker than it looks.
+The histories of the Revolution are in the crowd on both measures. Warren shares no rare phrase
+with the Book of Mormon and has no passage among the nearest hundred to any passage of it.
+Ramsay's best showing, among his histories of South Carolina and the United States, is 13,276th on
+phrases.
 
-**What it means, and what it doesn't.** The histories of the Revolution are not special neighbours
-of the war chapters; Josephus is. Bunyan's trial scene is not the nearest thing in print to
-Abinadi; martyr stories in general, Foxe above all, are nearer. That cuts against both claims as
-made. It does not rule out a few borrowed sentences, which whole-book ranks would not see, or a
-borrowed plot outline, which this search is not built to see.
+Going down to the war chapters makes the same point more sharply. Their 236 passages have 23,515
+nearest places between them. The fifteen works that fill the most are all editions of Josephus,
+the first-century Jewish historian of the war with Rome, widely reprinted in America. Those
+fifteen editions hold 2,033 places. Every printing of Warren together holds none; every printing
+of Ramsay together holds 8.
 
-**What's left.** Davis's 14 elements scored in the Abinadi story, in Faithful's trial and in Foxe's
-martyrs, and the study's story-order comparison run on them (it needs paid model time, so it waits
-on my yes). Donofrio's original pages found and his phrases scored by rarity.
+<!-- fig:bom126_passages -->
+
+Bunyan is more interesting, though not in the way Davis argued. On phrases, his best rank (1,073)
+rests on just three shared rare phrases in a short 1787 printing; his typical printing ranks
+44,721st. On meaning he ranks 511th, which is high, and his passages turn up near the war chapters
+about twelve times as often as their number would predict. But the scene the claim is about is
+not close. The trial of Faithful is not among the hundred nearest passages to any part of the
+Abinadi story. For every one of the 44 Abinadi passages, Foxe's martyrs have a nearer passage. The
+single works that fill most of the nearest places to Abinadi are, again, editions of Josephus; by
+kind of book, sermons and devotional writing fill nearly half of them (2,026 of 4,314). One caution on Bunyan's good meaning rank: the program judges whether a book
+stands out by comparing it with books of the same kind and length, and for Bunyan that is fiction,
+not religious writing, so his rank looks stronger than it is.
+
+**What it means, and what it doesn't.** For the war chapters, the nearest books in print are not
+histories of the American Revolution but Josephus. For the Abinadi story, the nearest are not
+Bunyan's trial scene but martyr stories in general, Foxe above all, with Josephus and sermons
+filling more of the nearest places still. Both claims, as made, single out a book that the library does not single out.
+
+That is a result about these two claims, not about where the book came from. It fits a book
+written in the 1820s by someone steeped in the Bible, Josephus and martyr literature rather than
+in Warren or Bunyan. It fits as well a translation of an ancient record whose wars and trials
+resemble ancient wars and trials, as Josephus's do. Nearness to Josephus does not separate those.
+Nor does this rule out a handful of borrowed sentences, which whole-book and passage ranks would
+not see, or a borrowed outline of events, which this search is not built to see.
+
+**What's left.** Davis's fourteen elements, each checked in the Abinadi story, in Faithful's trial
+and in Foxe's martyrs, with the study's story-order comparison run on them. That comparison needs a
+hosted model to label the events, so it waits on paid model time. Donofrio's original lists, so
+that each of his phrases can be scored by how rare it is in the library.
 
 ### Numbers, and the weights in Alma 11 (BOM-114)
 
-**The claim.** Two questions sit together here. The first has no published claimant that I found:
-nobody seems to have counted the book's numbers. But if the book is set in ancient Mesoamerica, as
-many defenders argue, it is fair to ask whether it counts the way the Maya and the Aztecs did, in
-twenties. The second is John Welch's, from 1999. Alma 11 describes a system of weights (a senine,
-a seon twice that, a shum twice that, a limnah worth all of them), and Welch matched its features
-with five ancient Near Eastern systems, nine parallels in all. Nobody had asked how often a
-made-up system would match one of them as well.
+**The claim.** Two questions about the book's numbers sit together here.
 
-**Their way first.** For the twenties there is nothing to reproduce. For Welch, I have not read the
-article itself; his nine parallels came to me from a summary page, and I did not redo his
-five-system search. So his result is not replicated yet.
+The first has no published claimant that I found. Many defenders of the book place its story in
+ancient Mesoamerica, and the Maya and the Aztecs counted in twenties, not tens. Their round numbers
+were 20, 40, 400, where ours are 10, 50, 100. Does the Book of Mormon count that way?
 
-**What I tried.** For the twenties: take the round numbers between 20 and 400 in a text and ask what
-share are multiples of twenty. Then compare the Book of Mormon with native Mesoamerican texts in
-English, the Bible and Josephus, and modern books. I also tried something more ambitious: place the
-book by its whole number profile (favourite numbers like 7, 12, 40 or 13, 20, 52, how years are
-counted, how numbers are written). For Alma 11: write its values as ratios (1/8, 1/4, 1/2, 1,
-1 1/2, 2, 4 and 7), score the fit against a list of real systems under one rule, and then do the
-same for 20,000 random systems to see how often chance does as well.
+The second is John Welch's, from 1999 ("Weighing and Measuring in the Worlds of the Book of
+Mormon"). Alma 11 sets out a system of weights and money. A senine of gold, a seon worth two
+senines, a shum worth two seons, a limnah worth all of them together. Silver has the same steps
+(senum, amnor, ezrom, onti), with smaller pieces below: a shiblon worth half a senum, a shiblum
+half of that, a leah half again. An antion of gold is worth three shiblons. Welch matched its features with five ancient Near Eastern systems, nine parallels
+in all, and read the match as a sign of ancient roots.
 
-**The check.** Two checks, one for each idea. For the twenties: the native texts had to come out
-clearly above the Bible and the modern books, or the measure cannot see base twenty through an
-English translation at all. For the whole profile: hold each known text out in turn and see whether
-the method puts it back in its own tradition, 75 percent of the time overall and at least half in
-each tradition.
+**What each reading expects.** On the twenties, believing readings differ. A reader who sets the
+book in Mesoamerica might expect some base-twenty counting to show, because the value of a number
+survives translation: 400 stays 400 whatever words carry it. Another believing reading expects none,
+since the book presents the Nephites as a people from Jerusalem who kept their fathers' language
+and records. Readers who date the book to the 1820s expect ordinary English habits, round numbers
+in tens and hundreds.
+
+On Alma 11, Welch's reading expects the system to fit ancient Near Eastern ones better than chance.
+The 1820s reading expects a made-up system, which would fit a real one only as often as any
+invented system does. That is the comparison nobody had made: how often does a made-up system match
+real ones as well as Alma 11 does?
+
+**Their way first.** For the twenties there is nothing to reproduce. Welch's nine parallels are
+checked here as a published summary gives them; his own five-system search is not redone.
+
+**What I tried.** For the twenties: take every round number between 20 and 400 in a text and ask
+what share are also multiples of twenty. Then compare the Book of Mormon with native Mesoamerican
+texts in English, the King James Bible and Josephus, and English books of the 1800s to 1830. I
+also tried something broader: place the book by its whole number profile, its favourite numbers
+(7, 12 and 40 in the Bible; 13, 20 and 52 in Mesoamerica), how it counts years, how it writes
+numbers.
+
+For Alma 11: write its values as ratios of the senine (1/8, 1/4, 1/2, 1, 1 1/2, 2, 4 and 7), score
+the fit to each real system of weights, coins or measures on one rule (values shared, divided by
+values in either), and then do the same for 20,000 made-up systems to see how often chance does as
+well.
+
+**The check.** One for each idea. For the twenties: the native texts had to come out clearly above
+the Bible and the modern books, or the measure cannot see base twenty through an English
+translation at all. For the whole profile: hold each known text out in turn and see whether the
+method puts it back in its own tradition, 75 percent of the time overall and at least half in each
+tradition.
 
 **When it failed.** The twenties check passed. The profile check did not: 71 percent against a bar
 of 75, and only 3 of 7 Mesoamerican pieces went home. The Mesoamerican side was too small, 694
-numbers in four texts, and one of them (a 1908 summary of the Popol Vuh) sorted with modern writing.
-The decoy told me something worse. *The Late War*, a modern book written in Bible style, landed with
-the Bible in 7 of 8 parts. So the profile was reading Bible style, not counting. I did not redesign
-the check after it failed, and I did not score the Book of Mormon on the profile.
+numbers in four texts, and one of them (a 1908 summary of the Popol Vuh) sorted with modern
+writing. The decoy said something worse. *The Late War*, a book of 1816 written in Bible style,
+landed with the Bible in 7 of its 8 parts. The profile was reading Bible style, not counting. So the
+Book of Mormon was not placed on the profile, and the profile was not redesigned after it failed.
 
-There was one fix before the count: the loader read almost nothing from one native text, because
-only its first hymn was headed "Translation". I fixed that on the native text alone; it did not
-change either check's outcome.
+**The result: twenties.**[[ref:data/lab/setting/numbers/result.json]]
 
-**The result.** The twenties:
+<!-- fig:bom114_twenty -->
 
-| Text | Share that are multiples of twenty |
-| --- | --- |
-| Native Mesoamerican texts in English (two of Brinton's translations) | 91% (32 of 35) |
-| Clavigero's *History of Mexico* (1787) | 66% (346 of 527) |
-| Modern English books | 60% (468 of 780) |
-| King James Bible and Josephus | 53% (643 of 1,218) |
-| Book of Mormon | 40% (19 of 47) |
+The habit survives translation. The native texts show it plainly: 32 of 35 round numbers are
+multiples of twenty, 91 percent. Clavigero's *History of Mexico*, written by a Jesuit
+born in Veracruz and read here in its 1787 English translation, carries some of it, 66 percent. Modern English books sit at 60 percent and the Bible and
+Josephus at 53. The Book of Mormon shows none of it: 19 of 47, 40 percent, below both the Bible
+and ordinary English books. These are small counts, 35 numbers on one side and 47 on the other,
+and much of the native figure comes from the translators writing time in scores ("four score
+years").
 
-The habit survives translation: the native texts show it plainly, and Clavigero, a European writing
-about Mexico, carries some of it. The Book of Mormon shows none. It sits below both the Bible and
-ordinary English books. These are small counts, 35 numbers on one side and 47 on the other, and
-much of the native figure is one turn of phrase ("four score years" for four of their twenty-year
-periods).
+**The result: Alma 11.** Against the list of real systems, the best fit is 6 of the 8 values, in
+systems of 8 units: a tie between English dry and liquid measure and Roman coins. Roman weights
+share 7 of the 8 values but spread over 15 units. Hebrew weights share 3. The best Mesoamerican
+fit, Aztec counts of cacao beans, shares 2.
 
-Alma 11. Against my list of real systems the best fit is 6 of the 8 values, a tie between English
-dry and liquid measure and Roman coins. Hebrew weights fit 2 of 8. The best Mesoamerican fit is far
-lower. Whether 6 of 8 is impressive depends entirely on what "random" means. I had fixed one rule
-to decide: random systems built from the kinds of steps real systems use. Under that rule, 10
-percent of random systems fit some real system that well, against a bar of 5 percent, so by my own
-rule it is no closer than a made-up system. Under a second rule, random steps of any small ratio,
-none of 20,000 does. The two disagree because the whole fit is the run of doublings, from 1/8 up to
-4, and doubling is what most systems of measure do. The 1 1/2 and the 7 match almost nothing.
+<!-- fig:bom114_alma -->
 
-This part is a pilot. My list of real systems was written from memory and has not been sourced.
+Whether a fit of 6 of 8 is impressive depends entirely on what "made up" means. One rule was fixed
+in advance: made-up systems built from the kinds of steps real systems use. Under that rule, 10
+percent of made-up systems fit some real system as well, against a bar of 5 percent, so by the
+rule set beforehand Alma 11 fits no better than a made-up system. Under a second rule, made-up
+systems built from any small ratios, none of 20,000 does. The two rules disagree because the
+whole fit is the run of doublings, from 1/8 up to 4, and doubling and halving is what most systems
+of measure do. The 1 1/2 and the 7 match almost nothing.
+
+The list of real systems was compiled for this test without citations, so this part is a pilot.
 
 **What it means, and what it doesn't.** The book's round numbers do not lean to twenties. That is a
-fact about its counting habit in English, on small counts. It does not show that a book from a
-base-twenty world could not come out base-ten in translation. On Alma 11, the ratios do not pick out
-one ancient system: English measures fit as well as anything Near Eastern. That says the match is
-mostly doubling. It does not test Welch's other points, like the names of the units.
+fact about its counting in English, on small counts. It is what the 1820s reading expects and what
+a believing reading with Nephites keeping an Old World reckoning expects. It sits less easily with
+the idea that a Mesoamerican way of counting would show through the translation, as it does in
+Clavigero. It cannot rule that idea out: 47 numbers is few, and a people need not take up their
+neighbours' counting.
+
+On Alma 11, the ratios do not pick out an ancient system. English measures fit as well as anything
+Near Eastern, because the match is mostly doubling, which nearly every system shares. So the
+ratios alone cannot carry Welch's argument, and they do not count against it either. The test does
+not touch his other points, such as the names of the units.
 
 **What's left.** A sourced list of weight and coin systems, each with a citation, and the Alma 11
-part run again on it. More native Mesoamerican text (Christenson's Popol Vuh, the Chilam Balam), so
-the profile check has a chance of passing.
+part run again on it, with Welch's own five systems and nine parallels taken from his article. More
+native Mesoamerican text for the profile check: Ralph Roys's 1933 translation of the Chilam Balam
+of Chumayel and Allen Christenson's Popol Vuh are both held.
 
 ### The names (BOM-108)
 
-**The claim.** The book has 163 names that are not in the Bible: Nephi, Moroni, Zarahemla,
-Coriantumr. People on one side call them Hebrew or Egyptian, name by name. Hugh Nibley paired
-Paanchi and Korihor with Egyptian names. Tvedtnes, Gee and Roper in 2000 found 16 of the names in
-ancient Hebrew inscriptions. Black and Wilcox in 2011 said the names break the habits fiction
-writers follow. And Wilcox and colleagues, in 2013 and 2019, compared the sounds of 124 names with
-100 census names, Spalding's invented names and Tolkien's, and found the book's names patterned like
-real names, not one author's inventions. On the other side, people say they are made up.
+**The claim.** The Book of Mormon has 163 names that are not in the Bible: Nephi, Moroni,
+Zarahemla, Coriantumr. On one side they are read as Hebrew or Egyptian, name by name. Hugh Nibley
+paired Paanchi and Korihor with Egyptian names. John Tvedtnes, John Gee and Matthew Roper in 2000
+found 16 of the book's names in ancient Hebrew inscriptions. Black and Wilcox in 2011
+argued the names break the habits fiction writers follow. And Wilcox and colleagues, in 2013 and
+2019, compared the sounds of 124 names with 100 census names, Solomon Spalding's invented names and
+Tolkien's, and found the book's names patterned like real names rather than one author's
+inventions. On the other side, the names are read as made up.
 
-**Their way first.** Wilcox's study cannot be rerun. It needs a hand transcription of every name
-into sounds and a particular online calculator, and the authors released no data. So I built a
-rough stand-in with letters instead of sounds, and labelled it a stand-in. It points the same way
-they did: the book's names sit closer to 1790 census names than to Spalding's. For Tvedtnes, Gee
-and Roper, I reduced names to a rough skeleton of consonants. All 7 of their 16 names that I could
-test match a Hebrew inscription name that way. But the same rule matches 26 percent of all the
-book's names, 27 percent of King James names, and 20 percent of the book's names with their
-letters shuffled. So their matches come back, and so do matches for almost anything.
+**Why it matters.** A name is a small, hard-to-fake piece of a language. If a writer in the 1820s
+invented 163 names, they should carry his habits: the sounds and spellings of the names he knew.
+If they came from Hebrew, Egyptian or an older language, they should carry the habits of those
+languages, at least as far as English spelling lets them through. Either way the names should look
+like something. The question is what.
 
-**What I tried.** I gathered lists to compare with: 4,673 King James names, 752 Hebrew names from
-inscriptions, 8,451 Egyptian names, 2,774 Native American treaty signers, Maya rulers, Aztec names,
-classical names as printed in English, the 1790 census, and names four authors invented (Spalding,
-Swift, Spenser, Macpherson's *Ossian*). For each list, a simple model of letter patterns. Then the
-question: which list does each Book of Mormon name look most like? The invented names, scored the
-same way, are the comparison the earlier work did not have at this size.
+**What each reading expects.** Latter-day Saints read the names as ancient names, brought into
+English with the rest of the book. On the "tight" view of translation (some witnesses said Joseph Smith
+spelled unfamiliar names out letter by letter, so the spellings would be as given); on a looser view
+he spelled them as an English speaker would. Either way, a Hebrew name brought into English in the
+1820s would most naturally be spelled the way the King James Bible spells Hebrew names. Readers who
+date the book to the 1820s expect invented names, and a man steeped in the King James Bible would
+invent names that look like its names.
+
+So both readings predict names that look like King James names. That is the difficulty this test
+runs into, and it is why the result needs care.
+
+**Their way first.** Wilcox's study cannot be rerun as it was. It needs a hand transcription of
+every name into sounds and a particular online calculator, and the data were not released. So I
+built a rough stand-in with letters instead of sounds, labelled as a stand-in. It points the same
+way: the book's names sit closer to names from the 1790 census than to Spalding's.
+
+For Tvedtnes, Gee and Roper, names were reduced to a skeleton of consonants. All 7 of their 16 names
+that could be tested this way match a Hebrew inscription name. But the same rule matches 26 percent
+of all the book's names, 27 percent of King James names, and 20 percent of the book's names with
+their letters shuffled. Their matches come back, and so do matches for almost anything.
+
+**What I added.** Lists to compare with: 4,673 King James names, 752 Hebrew names from inscriptions,
+8,451 Egyptian names, 2,774 Native American treaty signers, Maya rulers, Aztec names, classical names
+as printed in English, the 1790 census, and names four authors invented (Spalding, Jonathan Swift,
+Edmund Spenser, and James Macpherson's *Ossian*). For each list, a simple model of its letter
+patterns. Then the question: which list does each Book of Mormon name look most like? Invented names
+scored the same way are the comparison the earlier work lacked at this size.
 
 **The check.** Two. Names held out of each list had to be sorted back into their own list well
-above chance. And a spelling check, which turned out to matter more. I took King James names and
-wrote them the way scholars transcribe Hebrew. If the method sorts by language, they should still
-go to the King James list.
+above chance. And a spelling check, which turned out to decide what the test can say. King James
+names were rewritten the way scholars transcribe Hebrew. If the method sorts by language, they
+should still go to the King James list.
 
-**When it failed.** The held-out check missed twice on the English-spelled lists before it passed.
-The first time (49 percent against a bar of 50), census given names kept going to King James and to
-census surnames. That is fair enough: a given name in 1790 is very often a Bible name, and a surname
-is often a given name. I merged the two census lists. The second time (58 percent against 60), the
-lists had been cut to 120 names each, only to keep two tiny lists in that are not in this design;
-I let the English lists use 600. The third run passed at 68 percent.
+**When it failed, and what changed.** The held-out check missed twice on the English-spelled lists
+before it passed. First (49 percent against a bar of 50), census given names kept going to King
+James names and to census surnames. That is fair: a given name in 1790 was very often a Bible name,
+and a surname is often a given name. The two census lists were merged. Second (58 percent against
+60), every list had been cut to 120 names to fit two tiny lists that are not part of this
+comparison; the English lists were allowed 600. The third run passed, at 68 percent.
 
-The spelling check gave the same answer every time, and it decides what this test can say. Only 8
-percent of the King James names in scholarly dress were still recognised as King James names. 47
-percent went to the Hebrew-inscription list. So a model like this mostly sorts names by how they are
-spelled, not by what language they come from. Comparing "Nephi" in 1830 English spelling with a
-Hebrew name in scholarly transcription is not a fair comparison, and I draw no conclusion from it
-about Hebrew, Egyptian, Maya or Aztec. Stripping names down to consonants did not rescue it either.
+The spelling check failed every time, and that failure sets the limit. Only 8 percent of the King
+James names in scholarly dress were still recognised as King James names; 47 percent went to the
+Hebrew-inscription list. A letter model like this sorts names mostly by how they are spelled, not by
+what language they come from. Comparing "Nephi" in 1830 English spelling with a Hebrew name in
+scholarly transcription is not a fair comparison, so the test draws no conclusion about Hebrew,
+Egyptian, Maya or Aztec. Stripping names down to consonants did not rescue it.
 
-**The result.** What can be compared fairly is lists that are all in English spelling:
+**The result.** What can be compared fairly is lists that are all in English spelling.[[ref:data/lab/names/result.json]]
+
+<!-- fig:bom108_closest -->
 
 | Names | Closest to King James | Closest to classical | Closest to the 1790 census |
 | --- | --- | --- | --- |
@@ -467,157 +590,308 @@ about Hebrew, Egyptian, Maya or Aztec. Stripping names down to consonants did no
 
 The book's names look like King James names far more than three other authors' invented names do.
 The shuffled row matters: the letters alone, in any order, already send 38 percent to King James;
-their order adds the rest. Jaredite, Nephite and place names all come out the same, 52 to 56
-percent.
+their order adds the rest. Jaredite names, Nephite names and place names all come out alike, just
+over half to King James in each group.
 
-A second count: how many names are one changed letter or one splice away from a King James name?
-Nephi, Lehi and Laban are that close. Book of Mormon 58 percent. Spalding 35, Ossian 33, Spenser
-14, Swift none. For scale, real King James names held out of the list score 82.
+A second count: how many names are one changed letter, or one splice of two names, away from a King
+James name? Nephi, Lehi and Laban are that close.
 
-**What it means, and what it doesn't.** It cuts against the idea that the names are unlike anything
-a fiction writer would choose: they follow one clear habit, closeness to King James names, more
-than other inventors' names do. But that habit fits two stories equally well. Someone steeped in
-the King James Bible making up names would give this. So would Hebrew names put into King James
-spelling. The test cannot tell those apart, because King James spelling is both. It is a test of
-letters, not sounds. And the Assyrian list I thought I had turned out to be an empty download.
+<!-- fig:bom108_edits -->
+
+The Book of Mormon has 58 percent. Spalding has 35, Ossian 33, Spenser 14, Swift none. For scale,
+real King James names held out of the list score 82.
+
+**What it means, and what it doesn't.** The names follow one clear habit: closeness to King James
+names, much more than other inventors' names do. That cuts against the claim that the names are
+unlike anything a fiction writer would produce; they are not random, and they are not like
+Spalding's or Swift's.
+
+But the habit fits both readings equally well. Someone steeped in the King James Bible, inventing
+names, would produce it. So would Hebrew names brought into English in the King James way of
+spelling them. The test cannot tell those apart, because King James spelling is both the model an
+inventor would copy and the convention a translator would follow. It is a test of letters, not
+sounds, and it has nothing to say about Egyptian, Maya or Aztec, since those lists are in other
+spelling systems.
 
 **What's left.** Put every list into one spelling, or into sounds, so the ancient lists can be
-compared fairly. The made-up names in the Bible-style books I hold are a better invention baseline
-than Swift's.
+compared fairly; Wilcox's sound-based method, rebuilt with an open transcription, would do that.
+And a better invention baseline than Swift's: the made-up names in the Bible-style books of the
+1810s and 1820s, which are held.
 
 ### The Great Lakes place names (BOM-110)
 
-**The claim.** Vernal Holley drew a map in the 1980s pairing Book of Mormon place names with towns
-around the Great Lakes: Angola, Alma, Oneida and Onidah, Lehigh and Lehi, about 29 pairs. The point
-was that the names came from Joseph Smith's surroundings. The argument since has gone name by name.
-Did that town exist in 1829? Is that spelling close enough? One review judged 17 of the 29 invalid,
-mostly because the place was named after 1829. Nobody, on either side, had counted how many such
-pairs chance gives.
+**The claim.** In the 1980s Vernal Holley drew a map that set Book of Mormon place names beside
+towns in the region around the Great Lakes: Angola and Angola, Alma and Alma, Oneida and Onidah,
+Lehigh and Lehi, Tecumseh and Teancum, Monroe and Moroni, about 29 pairs in all. His point was that
+Joseph Smith took the names from the country he knew. Replies have gone through the pairs one by
+one. A response published by FAIR judged 17 of the 29 invalid, mostly because the town was named
+after 1829.
 
-**Their way first.** I did not have Holley's own booklet. His 29 pairs came to me from one web
-summary, read through an AI summary and not checked by a person. I scored them anyway under one
-fixed rule. Nine pass. Seven of the nine are Bible names spelled the same in both lists (Jerusalem,
-Jordan, Boaz, Midian). The other two are Angola and Alma, both towns named after 1830 by the dates
-on the reply page. Under a loose rule 24 pass; five fail even then, among them Tecumseh and Teancum,
-and Monroe and Moroni.
+**The logic.** If the names came from Joseph Smith's surroundings, the region around his home
+should hold more of them than other regions do. That is the whole inference, and it needs a
+number Holley's map does not give: how many pairs would a map of anywhere else give? A list of 57
+short, unusual names held against a map with tens of thousands of place names will always find
+partners. The question is whether western New York finds more than its share.
 
-**What I tried.** The missing question is simple. Take the book's 57 place names that are not in
-the Bible. Count how many match a place name within 500 km of Palmyra under one rule. Then do the
-same around a few hundred other points in the English-speaking world, each with as many place names
-to choose from. If Palmyra stands out, that means something. If it is ordinary, the map is what any
-region gives. I added control name sets too (Spalding's, Swift's, invented King James-like names)
-and the New York gazetteers printed before 1830.
+**What each reading expects.** If the book was written in the 1820s and its author drew on local
+names, the region around Palmyra should stand out against other regions. If it was written in the
+1820s from other sources, or invented, there is no reason for it to stand out.
 
-**The check.** Two parts. The matching rule had to find real variant spellings of the same place
-while almost never matching two different places. And a planted case: New York names, each with one
-letter changed, had to make the Palmyra region stand out.
+Readers who take the book as an ancient record expect no excess either. Its names would be ancient
+names. That holds whichever setting a believer prefers. On the Mesoamerican view (John Sorenson, and
+most Latter-day Saint scholars who have written on it) the events took place far from New York. On the
+"Heartland" view, which puts them in the Mississippi and Ohio valleys and around the Great Lakes,
+the land is the right one but the towns are not: almost all of them were named by settlers after
+1780, from the Bible, from Europe, from the classics or from Native words. An ancient name could
+reach a modern map only through a Native name, and the pair that is sometimes offered that way,
+Oneida and Onidah, is a single pair.
 
-**When it failed.** The planted case passed every time, 20 of 20. The spelling check failed in its
-first form. I had tested it on twelve pairs of Bible place names spelled two ways, and several of
-those were not spellings at all but different names (Hiddekel and Tigris). It found 4 of the 12.
-A much better test set was already on disk: Worcester's 1823 gazetteer prints its own variant
-spellings ("Delfino, or Delvino"), 4,365 of them. On those, the rule had a real problem. No single
-setting does both jobs. Strict enough to keep random matches under 1 in 10,000, it finds 21 percent
-of real variants. Loose enough to find 60 percent, it matches random pairs about 2 times in 1,000.
-That is a result in itself. So I report two settings, strict and loose,
-and keep the strict one as the verdict.
+So a Palmyra region that stood out would point to local borrowing. An ordinary one would remove the
+map as evidence, without telling the other readings apart.
 
-**The result.**
+**Their way first.** I scored the 29 pairs as the FAIR response lists them, read through an AI
+summary of that page; Holley's own booklet is not among the sources here, and no person has
+checked the list against his map. Every pair was scored by one fixed spelling rule. Nine pass.
+Seven of the nine are Bible names, spelled the same or nearly so in both lists: Jerusalem, Jordan, Boaz, Midian,
+Ramah, Helam and Noah. The other two are Angola and Alma, both towns named after 1830 by the dates
+the response gives. Under a looser rule 24 pass. Five fail even then: Tecumseh and Teancum, Monroe
+and Moroni, Kiskiminetas and Kishkumen, Jacobsburg and Jacobugath, Ripple Lake and Ripliancum.
+Fifteen of the 29 modern names appear in gazetteers printed before 1830, and six as New York
+entries, Oneida among them.
+
+**What I added: a count of what chance gives.** I took the book's own place names, set aside the
+147 it shares with the Bible, and kept the 57 that are its own. Then I counted how many of the 57
+match a place name within 500 km of Palmyra, under one rule. Then I did the same around a few
+hundred other points in the English-speaking world, each region holding about as many place names
+as the circle around Palmyra, and around seven named cities, Mexico City, Guatemala City and Mérida
+among them. Place names come from GeoNames, the open world gazetteer of about ten million entries.
+
+Control lists went through the same count: Swift's invented names from *Gulliver's Travels*,
+Spalding's from his manuscript, the names in Ossian and in Spenser's *Faerie Queene*, invented names built to sound like the Bible's, and real Bible
+place names. And because today's map is not the map of 1829, the period gazetteers went through it
+too: Spafford's gazetteers of New York (1813 and 1824) and three national gazetteers of the 1820s.
+
+**The check.** Two parts. The spelling rule had to find real variant spellings of the same place
+while almost never matching two different places. And a planted case: New York's own place names,
+each with one letter changed, had to make the Palmyra region stand out.
+
+The planted case passed every time, 20 of 20. The spelling rule taught me something. The best test
+set for it was in one of the period gazetteers: Worcester's 1823 gazetteer prints its own variant
+spellings ("Delfino, or Delvino"), 4,365 pairs of them. No single setting does both jobs. Strict
+enough to keep random matches under 1 in 10,000, the rule finds 21 percent of the printed
+variants. Loose enough to find 62 percent, it matches unrelated names about 2 times in 1,000. That
+trade-off is a finding in itself: spelling alone cannot tell a borrowed name from a chance
+likeness at a rate that would settle a list of 29 pairs. So both settings are reported, and the
+strict one is the verdict.
+
+**The result.**[[ref:data/lab/setting/placenames/result.json]]
 
 | Rule | Matches near Palmyra | Typical far-away region | Where Palmyra ranks |
 | --- | --- | --- | --- |
 | Strict, within 500 km | 6 of 57 | 9 of 57 | 27th percentile of 232 regions |
 | Strict, within 150 km | 2 of 57 | 2 of 57 | 63rd percentile of 374 |
-| Loose, within 500 km | 50 of 57 | 49 of 57 | 77th percentile |
+| Loose, within 500 km | 50 of 57 | 49 of 57 | 77th percentile of 232 |
 
-Palmyra is an ordinary region. Under the strict rule it does a little worse than most: 178 regions
-do as well or better. The six local matches are Alma, Ani, Gid, Josh, Corihor (against "Corridor")
-and Mormon. Under the loose rule nearly every name matches something nearly everywhere, which is the
-point: with a loose enough rule and a big enough map, any list of short names finds partners. The
-controls agree. Swift's invented names put Palmyra at the 1st percentile, Spalding's at the 22nd;
-real King James place names put it at the 86th, because the north-east is full of Bible-named towns.
+<!-- fig:bom110_regions -->
 
-Then the period sources. In the New York gazetteers of 1813 and 1824 and three national ones, none of
-the 57 names has a close match among New York entries under the strict rule. Under the loose rule
-New York leads the other states in two of three gazetteers, but control name sets put New York
-first about as often.
+Palmyra is an ordinary region. Under the strict rule it does a little worse than most: 178 of 232
+regions do as well or better. The six local matches are Alma, Ani, Gid, Josh, Corihor (against
+"Corridor") and Mormon, and none of the six appears as a New York place in any gazetteer printed
+before 1830. Under the loose rule nearly every name matches something nearly everywhere. With a
+loose enough rule and a big enough map, any list of short names finds partners.
 
-**What it means, and what it doesn't.** As a whole, the map is what chance gives; the Great Lakes
-are not special for these names. That does not hold for every pair. One or two real borrowings would
-be invisible in a count like this, and Oneida and Onidah is a single pair that no count can speak
-to. The regional comparison uses today's place names, with period gazetteers only for New York. And
-the matching is spelling reduced to sound, by one rule.
+The control lists show what the count can and cannot see. Swift's invented names put Palmyra at
+the 1st percentile and Spalding's at the 22nd. Real Bible place names put it at the 86th, because
+the north-east of the United States is full of Bible-named towns. That is the pattern a borrowed
+list would show, and the book's names do not show it.
 
-**What's left.** Holley's own list, checked by a person against his map. Period gazetteers for the
-comparison regions, not only New York.
+<!-- fig:bom110_lists -->
+
+The period gazetteers agree under the strict rule: none of the 57 names has a close match among
+the New York entries of Spafford's two gazetteers or the three national ones. Under the loose rule
+there is a lean. In two of the three national gazetteers, New York has more loose matches to the
+book's names than any other English-speaking state or country. For comparison, the four literary
+control lists (Swift, Spalding, Ossian, Spenser) put New York first in 2 of their 12 list-and-gazetteer cases, and random lists of
+Bible-sounding names in 3 to 10 draws of 100. A lean seen only under a rule that matches unrelated
+names 2 times in 1,000 is weak, and the strict rule does not show it.
+
+**What it means, and what it doesn't.** As a whole, the Great Lakes map is what chance gives: the
+book's own place names match towns near Palmyra no more often than towns anywhere else, and less
+often than real Bible names do. That removes the map as evidence that the names were taken from
+local towns. It does not show where the names did come from, and it does not separate an ancient
+origin from an 1820s one that did not draw on local names. A count of this kind cannot see one or
+two real borrowings among 57 names; Oneida and Onidah is a single pair, and no count can speak to
+it. The regional comparison uses today's map, with the period gazetteers as a check, and the
+matching is spelling reduced to sound by one rule.
+
+**What's left.** Holley's own list, checked by a person against his published map. The loose-rule
+lean toward New York in the 1820s national gazetteers, tested on its own: how often does a list of
+57 unrelated names put New York first in two of three gazetteers?
 
 ### New Testament wording before Christ (BOM-124)
 
-**The claim.** Critics point out that Nephi and Alma, centuries before Christ, use phrases from Paul
-and John. Defenders answer that a translator reaches for familiar wording. Both sides argue it case
-by case. Nicholas Frederick in 2015 and others have proposed careful ways to grade single cases:
-quotation, allusion, echo. Nobody had measured how much there is, or compared it with what a real
-translator of the period did.
+**The claim.** Most of the Book of Mormon is set before the birth of Christ. Nephi writes about 600
+BC, Alma about 80 BC. Yet these writers often use phrases that, in English, belong to the New
+Testament: words of Paul, of John, of the Gospels. Nephi speaks of "the Lamb of God"; Alma asks
+whether his hearers have "experienced a change of heart", and speaks of "faith, hope and charity".
+Critics have pointed to this since the nineteenth century.
 
-**Their way first.** There is no published number to reproduce. The claims are single cases, and the
-grading schemes are methods, not counts. I did not apply Frederick's grades here, so his part is not
-replicated yet.
+**The logic.** The critics' inference is simple. A writer of 600 BC could not quote Paul, who wrote
+six centuries later. If the English carries Paul's wording, it came from someone who had read
+Paul, in the King James Bible, which points to the person who produced the English in the 1820s.
 
-**What I tried.** Count phrases of four or five words that are in the King James New Testament and
-not in the Old Testament or the Apocrypha, per 10,000 words. Chapters that quote Isaiah or the
-Sermon on the Mount at length are set aside. Then put the book's pre-Christian parts (1 Nephi to
-Helaman, and Ether) beside four kinds of comparison: period sermons, Bible-style books on other
-subjects, real translators of ancient non-Christian texts into Bible-soaked English (Whiston's
-Josephus, Sale's Koran), and Joseph Smith's other dictated texts. And ask whether there is a jump
-when Christ arrives in 3 Nephi.
+Defenders answer in two ways. One is about translation: a translator reaches for wording his
+readers know, and in 1829 the familiar religious English was the King James Bible. The other is
+about content: where a prophet foresees Christ, the same subject calls up the same words. Nicholas
+Frederick, in the *Journal of Book of Mormon Studies* (2015), proposed a careful way to grade
+single cases as quotation, allusion or echo.
 
-**The check.** Two known answers. Each New Testament book, scored against phrase lists built without
-it, had to outscore the Old Testament books. And sermons had to outscore non-religious books.
+Both sides argue case by case. Nobody had measured how much New Testament wording there is, or
+compared the amount with anything.
 
-**When it failed.** It didn't, this time. Every New Testament book outranked every Old Testament
-book, and sermons beat non-religious books 88 percent of the time against a bar of 80. Nothing was
-changed after any result. There was one surprise in the check worth saying. I expected an Old
-Testament book held out of the lists to score near zero. It scored 66, because the measure also
-picks up ordinary biblical phrases that happen to be in the New Testament. So the numbers below are
-only good for comparing texts with each other. They are not counts of "New Testament quotations".
+**What each reading expects.** If the book was written in the 1820s by someone steeped in the
+King James Bible, New Testament wording should run through it more or less evenly, at the rate of
+that writer's other religious English. There is no reason for it to wait for Christ's arrival in 3
+Nephi.
 
-**The result.**
+On the believing reading, it depends on the view of translation. On a "loose" view, Joseph Smith
+put the meaning into his own religious English, and New Testament phrasing is the kind of English
+he would use: it could appear anywhere, at about the rate of his other religious writing. On a
+"tight" view, in which the English wording itself was given, the phrasing is part of the revealed
+text, and the question becomes why the text was given in that form; the count does not test that
+view directly. Either believing view might expect more New Testament wording once Christ himself
+appears and teaches in 3 Nephi.
+
+So the test has two questions. How much New Testament wording is there, compared with real
+translators and with ordinary religious writers of the period? And does it rise when Christ
+arrives?
+
+**Their way first.** There is no published number to reproduce. The claims are lists of single
+cases, and Frederick's grades are a method, not a count. His grades have not been applied to the
+cases found here; that is under "What's left".
+
+**What I did.** I counted every phrase of four or five words that appears in the King James New
+Testament and not in its Old Testament or Apocrypha, per 10,000 words of text. Phrases that are
+common in the period's library as a whole were dropped, so ordinary English ("and it came to pass
+that") does not count. The chapters that quote Isaiah or the Sermon on the Mount at length were
+set aside, since there the Bible's wording is expected.
+
+Then I placed the book's pre-Christian parts (1 Nephi to Helaman, and Ether) beside four kinds of
+comparison:
+
+- 300 sermons and 200 non-religious books printed from 1800 to 1830;
+- thirteen "Bible-style" books on other subjects, written in imitation scripture, *The Late War*
+  among them;
+- two real translations of ancient non-Christian texts into Bible-soaked English: Whiston's
+  Josephus, on Old Testament times, and Sale's Koran (1734);
+- Joseph Smith's other dictated texts: the Book of Moses (the material he added to Genesis in
+  his revision of the Bible) and his revelations.
+
+And I measured whether the rate steps up at 3 Nephi, with a bar set in advance: at least half
+again as much.
+
+**The check.** Two tests with known answers came first. Each New Testament book, scored against
+phrase lists built without it, had to outscore the Old Testament books. And sermons had to outscore
+non-religious books at least 80 percent of the time.
+
+Both passed. Every New Testament book outscored every Old Testament book, and sermons beat
+non-religious books 88 percent of the time. The check also showed what the measure is. An Old
+Testament book held out of the lists did not score zero: the typical one scored 66, because
+ordinary biblical phrasing turns up in the New Testament too. So these numbers are for comparing
+texts with each other. They are not counts of New Testament quotations.
+
+**The result.**[[ref:data/lab/reruns/new_testament_wording/result.json]]
+
+<!-- fig:bom124_compare -->
 
 | Text | New Testament-only phrases per 10,000 words |
 | --- | --- |
-| Ordinary non-religious books, 1800 to 1830 | 14 |
-| Bible-style books (*The Late War* and a dozen more), typical | 54 |
+| Non-religious books, 1800 to 1830, typical | 14 |
+| Bible-style books (*The Late War* and twelve more), typical | 54 |
 | Sale's Koran (1734 translation) | 57 |
 | Sermons, 1800 to 1830, typical | 64 |
 | Josephus on Old Testament times (Whiston's translation) | 74 |
 | **Book of Mormon before Christ** (1 Nephi to Helaman, and Ether) | **195** |
 | Book of Moses, the text added to Genesis | 220 |
-| Book of Mormon from 4 Nephi on | 234 |
+| Book of Mormon, 4 Nephi to Moroni | 234 |
 | Joseph Smith's revelations | 261 |
-| 3 Nephi | 281 |
+| Book of Mormon, 3 Nephi | 281 |
 
-The pre-Christian parts of the book carry about three times the New Testament wording of the two
-period translators, and of the Bible-style books. Among 300 sermons they sit at the 93rd percentile:
-high, though some preachers went higher, and under the 95th that I had set for "above sermons". The
-closest match in the table is Joseph Smith's own addition to Genesis.
+The pre-Christian parts of the book carry 2.6 times the New Testament wording of Josephus and 3.4
+times that of the Koran, two real translations into the same kind of English. They carry 3.6 times
+that of the typical imitation-scripture book. Among the 300 sermons they sit at the 93rd
+percentile: high, but some preachers went higher, and below the 95th percentile set in advance as
+the bar for "above sermons". The nearest texts in the table are Joseph Smith's own: his addition
+to Genesis, and his revelations.
 
-Is there a jump when Christ arrives? The rate rises by about a third at 3 Nephi, somewhere between 4
-and 65 percent. I had set 50 percent as the bar for calling it a step, so: cannot tell. A modest
-rise, not a clean step.
+Does it rise when Christ arrives? From 3 Nephi on, the rate is about a third higher than before:
+1.32 times, with a likely range from 1.04 to 1.65. The bar set in advance for a step was 1.5. So
+there is a modest rise, and the evidence cannot say whether it is a real step.
 
-No one New Testament book dominates. The Gospels and Acts, Paul, Hebrews and Revelation each supply
-about their share of the New Testament's words.
+Book by book, the rates are uneven, and they do not follow the story's calendar. 1 Nephi, set six
+centuries before Christ, has a higher rate (255) than Alma or Helaman (185 and 171), which are set
+in the last century before him. Part of 1 Nephi is Nephi's vision of the Messiah (1 Nephi 11 to
+14), which is about the same subject as the Gospels. The small books rest on so few words that
+their rates mean little alone.
 
-**What it means, and what it doesn't.** For critics: the amount is real and large, far more than two
-real translators of ancient texts used, in the same kind of English. For defenders: shared wording
-cannot tell a translator using familiar phrases from an author composing with them, and the rate is
-inside the range of a busy preacher. What the comparison adds is scale, and one neighbour: the text
-nearest the book here is Joseph Smith's own addition to Genesis. It counts exact phrases only, not
-paraphrase.
+<!-- fig:bom124_books -->
 
-**What's left.** A paraphrase count with the meaning index. A sample of the 4,043 pre-Christian hits
-graded by Frederick's criteria, to separate quotation from echo. A checked list of quotation
-chapters; the one used is approximate.
+**Calendar, dictation or narrator?** The book was not dictated in the order it is printed. On the
+usual reconstruction Joseph Smith began at Mosiah, went on to the end of Moroni, and dictated the
+small plates (1 Nephi to Words of Mormon) last. "Therefore" and "wherefore" switch in that order,
+not the printed one (BOM-120). So I put the New Testament counts through the same comparison. The
+text outside the quotation chapters was cut into blocks of 2,000 words and laid out twice, in page
+order and in dictation order, and in each the best single switch point was found. Those two were
+set against one rate before 3 Nephi and one after (the story's calendar), one rate per narrator
+(the small plates' writers, Mormon, Moroni), and one rate for the whole book. Each is scored by
+BIC, a measure of fit that is charged for every number the explanation gets to choose. Lower is
+better, and as in BOM-120 a gap of 10 decides.[[ref:data/lab/reruns/new_testament_wording/order.json]]
+
+| Explanation | New Testament-only phrases per 10,000 words | BIC above the best |
+| --- | --- | --- |
+| One switch in dictation order | 181, then 238 from early 3 Nephi on | 0 |
+| The story's calendar | 195 before 3 Nephi, 261 from 3 Nephi on | 16.8 |
+| One switch in page order | 222, then 184 from the middle of Alma | 53.5 |
+| One rate per narrator | small plates 236, Mormon 195, Moroni 205 | 64.3 |
+| One rate | 205 | 73.7 |
+
+The calendar and the dictation order both put the step at 3 Nephi. Where they part is the small
+plates. On the story's calendar they are six centuries before Christ and belong with the low part.
+In dictation they came last, after 3 Nephi, and their rate (236) is with the high part. Dictation
+order fits better, by 16.8. So the rate rose when the dictation reached 3 Nephi and stayed up for
+the rest of the work, including the books set earliest. Narrator explains almost nothing.
+
+Two cautions. Part of the small plates' rate is Nephi's vision of the Messiah, whose subject is the
+Gospels', so subject matter pulls the same way. And with the quotation chapters left in, the
+calendar wins easily (by 62), because 3 Nephi's copy of the Sermon on the Mount is New Testament
+wording by design. That is why they are set aside.
+
+No single part of the New Testament dominates. The Gospels and Acts supply 62 percent of the
+phrases and make up 60 percent of the New Testament's words; Paul 22 percent against 24; Hebrews,
+the other letters and Revelation about their share too.
+
+**What it means, and what it doesn't.** The amount is real and large: far more than two real
+translators of ancient texts put into the same kind of English, and more than most preachers of
+the day. It does not follow the story's calendar. The rise at 3 Nephi is modest, and once it comes
+it stays for the rest of the dictation, through the small plates, which are set six centuries
+earlier. It follows the order in which the book was spoken, as "therefore" and "wherefore" do. The texts it most resembles are Joseph Smith's other
+dictated texts.
+
+For the composition reading, that is what one would expect from a writer whose religious English
+was the King James Bible's, and who wrote the Book of Moses and the revelations in the same years.
+For the believing reading on a loose view, it is what one would expect if Joseph Smith rendered the
+meaning in his own religious English, the same English as his other texts. The test does not
+separate those two: both say the English is his, and a habit that shifts over the weeks of
+dictation fits either. It weighs against the expectation, on either
+believing view, that the wording would rise sharply once Christ appears. On a tight view of translation the count says only that the
+given English is unusually rich in New Testament phrasing.
+
+It counts exact phrases only, not paraphrase. And it measures how much, not which cases are
+quotations and which are echoes.
+
+**What's left.** A sample of the 4,043 pre-Christian phrases graded by Frederick's criteria, to
+separate quotation from echo. A paraphrase count with the study's meaning index. A checked list of
+the quotation chapters; the one used is approximate.
 
 ### The grammar of the 1500s (BOM-119)
 
@@ -755,227 +1029,278 @@ the counts he published for them.
 
 ### Heard or copied? The manuscript's corrections (BOM-127)
 
-**The claim.** Royal Skousen, the editor of the critical text, argued in 1998 ("How Joseph Smith
-Translated the Book of Mormon", *Journal of Book of Mormon Studies* 7/1) that the mistakes in the
-original manuscript are mistakes of the ear. A scribe taking dictation writes "their" for "there".
-A scribe copying from a page skips a line. If the corrections are ear mistakes, the text was
-dictated. His case is his own reading of the manuscript, one editor classifying one manuscript,
-with nothing to compare it to.
+**The claim.** Royal Skousen, editor of the critical text of the Book of Mormon, argued in 1998
+("How Joseph Smith Translated the Book of Mormon: Evidence from the Original Manuscript", *Journal
+of Book of Mormon Studies* 7/1) that the mistakes in the original manuscript are mistakes of the
+ear. His clearest example is 1 Nephi 13:29. The scribe wrote "& exceeding great many" where the
+text reads "an exceeding great many". He heard "an" as the spoken form of "and", and wrote the
+ampersand. A copyist with the page in front of him makes a different kind of mistake. In the
+printer's manuscript, which Oliver Cowdery copied from the original, Alma 30:52 reads "I also knew"
+where the original has "I always knew". The two words look alike; they do not sound alike.
 
-**Their way first.** I can't rerun Skousen's reading event by event. It is an expert's judgement,
-not a rule, and his full typology is in his 2001 facsimile volumes, which I haven't bought. So his
-way is not replicated until that book is bought. The first study did a rough version (BOM-34): a
-fixed list of sound-alike word pairs, counted in the original manuscript and in the printer's
-manuscript. It found 36 in the original against 8 in the copy, which agreed with him.
+**Why it matters.** Everyone who watched the book being produced said it was spoken aloud to a
+scribe. The mistakes are a way to check that from the paper itself. If the corrections in the
+original manuscript are ear mistakes, the scribe was writing what he heard. If they are eye
+mistakes, he was copying a page.
 
-**What I tried.** Two things the earlier count lacked. First, a written rule that sorts every
-correction into a kind: spelling, sound-alike, a slip of the eye (letters of similar shape, a
-doubled run, a line skipped between two copies of the same word), a word jumped ahead to or
-repeated from just before, grammar, other. Second, known cases from outside the Book of Mormon.
-The printer's manuscript is a copy of the original, made mostly by the same scribe, Oliver Cowdery,
-so its mistakes are copying mistakes. And the first draft of Joseph Smith's Bible revision (the
-Book of Moses and early Genesis) was dictated, while a second draft of the same chapters, in John
-Whitmer's hand, is a copy of it. That pair should be the cleanest test there is.
+**What each reading expects.** For Latter-day Saints, Joseph Smith dictated the translation
+while looking at the plates or into a seer stone, and the scribe wrote what he heard. That
+predicts ear mistakes. It does so whether the translation was "tight" (Skousen's own view: Joseph
+saw specific English words, and spelled out names) or "loose" (Joseph received ideas and put them
+into his own words). Both have a scribe writing from speech.
 
-**The check.** Four parts had to pass before the original was scored.
+For readers who take the book as written in the 1820s, the answer depends on how. If Joseph
+composed aloud, as William Davis has argued (see "Spoken or written?" below), the scribe heard the
+words, and ear mistakes are expected. If Joseph read aloud from notes or a draft, the scribe still
+heard the words, and ear mistakes are still expected. Only an account in which the scribe copied
+from a written page predicts eye mistakes.
+
+So the test can separate "the scribe heard it" from "the scribe copied it". It cannot separate
+the believing reading from the composed-aloud reading, because both have the words spoken.
+
+**Their way first.** Skousen's reading is an expert's judgement, made correction by correction
+over the whole manuscript, and published in full in his transcription volumes of 2001. It is not
+a rule anyone can rerun. The first study did a rough version (BOM-34): a fixed list of
+sound-alike word pairs, counted in the original manuscript and in the printer's manuscript. It
+found 36 in the original against 8 in the copy, which agreed with him. Checking my sorting
+against his, correction by correction, is still to do.
+
+**What I added.** Two things that count had lacked.
+
+First, a written rule that sorts every correction into one kind: spelling, sound-alike, slip of
+the eye (letters of similar shape, a doubled run, a line skipped between two copies of the same
+word), a word jumped ahead to or repeated from just before, grammar, or other. The rule reads the
+Joseph Smith Papers transcripts, which mark what was struck out and what was written in.
+
+Second, manuscripts where the answer is known. The printer's manuscript is a copy of the
+original, mostly in the same scribe's hand, so its mistakes are copying mistakes. Joseph Smith's
+Bible revision gives a second pair. Its first draft of Genesis (which includes the Book of Moses)
+was dictated. A second draft of the same chapters, in John Whitmer's hand, is a copy of the
+first.
+
+**The check.** Four parts had to pass before the original manuscript was scored.
 
 - The sound rule had to join known sound-alike pairs and not join others. It joined 45 of 49 and
   none of 40.
-- The printer's manuscript, a copy, had to come out at no more than 10% sound-alike. It came out
-  at 0.6% (5 of 854).
-- Mistakes I planted in clean King James text had to be recovered. Each kind was found 97 to 100%
-  of the time. For the eye-slip kinds that is close to circular, since the rule was written to
-  find exactly what I planted.
-- The dictated draft had to show at least twice the copied draft's share of sound-alikes.
+- The printer's manuscript, a copy, had to come out at no more than 10 percent sound-alike. It
+  came out at 0.6 percent (5 of 854).
+- Mistakes planted in clean King James text had to be found again. Each kind was found 97 to 100
+  percent of the time. For the eye-slip kinds that is close to circular, since the rule was
+  written to find exactly what was planted.
+- The dictated Bible draft had to show at least twice the copied draft's share of sound-alikes.
 
-The last one didn't work. The dictated draft has 1 sound-alike in 168 one-word corrections, the
-copy 2 in 236. That is too few to test anything. The card said in that case the run goes ahead but
-is flagged. So the one known dictated manuscript I hold doesn't show the signature at all. That
-matters for everything below.
+The last part could not be decided. The dictated draft has 1 sound-alike in 168 one-word
+corrections, the copy 2 in 236. That is too few to tell anything. The rule set in advance said
+the run would go ahead in that case, marked as unconfirmed on its own dictated reference. So the
+one manuscript known to be dictated did not show the pattern the test looks for. That limits
+everything below.
 
-**The result.**
+**The result.**[[ref:data/lab/reruns/manuscript_errors/result.json]]
 
 | Manuscript | Sound-alike corrections | One-word corrections |
 | --- | --- | --- |
-| Original manuscript (dictated, by the claim) | 28 (3.9%) | 720 |
+| Original manuscript | 28 (3.9%) | 720 |
 | Printer's manuscript (a copy) | 5 (0.6%) | 854 |
 | All copied text pooled (printer's, the copied Bible draft, a letterbook of copies) | 7 (0.6%) | 1,114 |
-| Oliver Cowdery in the original | 28 | 615 |
-| Oliver Cowdery in the printer's manuscript | 5 | 759 |
+| Oliver Cowdery in the original | 28 (4.6%) | 615 |
+| Oliver Cowdery in the printer's manuscript | 5 (0.7%) | 759 |
 
-By the rule on the card, that is "heard-like". The same scribe makes six times as many ear
-mistakes in the original as in his own copy, and that difference would turn up by chance about
-twice in a million tries.
+By the rule set in advance, the original is "heard-like". The same scribe makes about seven times
+as many ear mistakes, as a share of his corrections, in the original as in his own copy of it
+(4.6 percent against 0.7). A difference that large would turn
+up by chance about twice in a million tries.
 
-**Then I looked at what the 28 actually are.** Twenty-three of the 28 are one pair of words, "there" and "their", all in
-Cowdery's hand: 21 "there" for "their" and 2 the other way. Take that pair out and the original
-has 5 in 720, the copies 6 in 1,114. No difference. Within Cowdery alone it is 5 of 615 against 4
-of 759.
+<!-- fig:bom127_soundalike -->
 
-Two more things cut against a simple reading. The dictated Bible draft shows almost no ear
-mistakes (1 in 168). And the original has eye-type corrections too: 14 of its 720 (1.9%), against
-7 of 854 in the printer's manuscript and about the same share in the copy pool. Testing the rules
-in a different order (jumped-ahead words before sounds) changed no count.
+**What the 28 are.** Twenty-three of the 28 are one pair of words, "there" and "their", all in
+Cowdery's hand: 21 "there" written for "their", and 2 the other way. Take that pair out and the
+original has 5 sound-alikes in 720, the copies 6 in 1,114. No difference. Within Cowdery alone it
+is 5 of 615 against 4 of 759.
 
-The names gave a small, separate picture. Of 86 printed names found on the surviving pages, 69 are
-spelled the first time the way they were printed. Of the 17 that aren't, 10 differ only in a vowel.
-Names start a little less settled and then settle, but the copy shows 13 such first variants too,
-so the counts are small.
+A copyist has the right spelling in front of him. A scribe taking dictation does not. So the
+contrast shows that, for Cowdery, the words were not on a page before him when he wrote the
+original. It does not show a broad range of mishearings. It shows one habit, repeated.
 
-**What it means, and what it doesn't.** For the dictation side: there is a real signal, and it
-sits exactly where the claim says it should. One scribe makes one confusion over and over in the
-manuscript he is said to have taken by ear, and hardly at all when he copied it. Against a strong
-reading: it is one pair of words. Outside that pair the original looks like a copy, and the one
-manuscript known to be dictated doesn't show the pattern either. And a "there" for "their" shows a
-word was held as a sound at that moment. That could come from a speaker, or from a scribe reading
-a page aloud to himself. None of this says who composed the text. It is about how words reached
-the page. It reads the published transcripts, not the page photographs, so letters written over
-other letters are missed.
+**The eye.** Skousen wrote that eye mistakes like "also" for "always" do not appear in the
+original manuscript. By this rule they do, at the same rate as in the copies: 14 of 720 in the
+original (1.9 percent), 20 of 1,114 in the copied texts (1.8 percent), and 3 of 168 in the
+dictated Bible draft (1.8 percent). The last figure matters most. The rule's eye class fires as
+often in a dictated draft as in a copy, so it does not mark copying. Some of those corrections may
+be the scribe's own slips while writing fast; the rule cannot tell. Testing the rules in a
+different order (jumped-ahead words before sounds) changed no count.
 
-**What's left.** A dictated text with a scribe who wasn't copying a known page (the Doctrine and
-Covenants manuscripts in Cowdery's or Whitmer's hand), to give "dictated" a real reference.
-Skousen's facsimile volumes, to check the automatic sorting against his, event by event.
+**A later finding.** The second draft of the Bible revision does not stop where Whitmer's copy
+stops. Its later pages continue the revision in other hands, chiefly Sidney Rigdon's, and the
+editors of the 2004 edition of these manuscripts (Faulring, Jackson and Matthews, *Joseph Smith's
+New Translation of the Bible: Original Manuscripts*) describe that part as taken down from Joseph
+Smith's dictation. Those pages were not part of the plan, so this comparison was made after the
+result. There the rule finds 8 sound-alikes in 148 one-word corrections, 6 of them "there" and
+"their", against 2 in 236 on the copied pages of the same manuscript. A second scribe taking
+Joseph Smith's dictation shows the same habit as Cowdery. The other dictated draft, the first one,
+does not.
+
+**The names.** Skousen also argued that the first spelling of a new name is often phonetic, then
+corrected, as if Joseph spelled it out. Of 86 names found on the surviving pages of the original,
+69 are spelled the first time the way they were printed. Of the 17 that are not, 10 differ only
+in a vowel. In the printer's manuscript, a copy, 13 of 123 names are first spelled differently.
+Names start a little less settled in the original, but the counts are small.
+
+**What it means, and what it doesn't.** The original manuscript carries one clear mark of
+dictation: its main scribe wrote "there" for "their" over and over while taking it down, and almost
+never while copying it. Outside that one pair, its corrections look like a copy's, and the
+dictated Bible draft chosen in advance as the reference does not show the mark at all. The result fits every account in which the
+words were spoken to the scribe, and weighs only against an account in which the scribe copied
+from a written page.
+
+That covers both the believing account and an account of Joseph Smith composing aloud. It does not
+separate them. Nor does it separate a "tight" translation from a "loose" one. A "there" for
+"their" tells us how a word reached the paper. It says nothing about where the speaker's words
+came from, or whether he was reading something himself. A scribe reading a page aloud to himself
+as he copied would also hold the words as sounds, though the printer's manuscript shows Cowdery
+did not make this mistake when he copied.
+
+Limits of the evidence: the rule reads published transcripts, not the page photographs, so
+letters written over other letters are missed. Most of the signal is one scribe and one pair of
+words. And the dictated references are few: one draft that shows nothing, and one, found after the
+fact, that shows the same habit.
+
+**What's left.** Skousen's own sorting, correction by correction, set beside this rule's. More
+dictated references taken in other scribes' hands, chosen before looking: the later dictated
+pages of the Bible revision were found after the result, so they need a fresh dictated manuscript
+to confirm them.
 
 ### Prophets in two voices (BOM-105, BOM-99)
 
-**The claim.** In 1992 David Holmes measured vocabulary richness and found that Joseph Smith's
-personal writing sits apart, while his revelations, the Book of Abraham and the Book of Mormon sit
-together. He called it a "prophetic voice". The first study found the same split with far heavier
-tools: the revelations look like the Book of Mormon, the letters don't look like either.
+**The claim.** In 1992 the statistician David Holmes measured the vocabulary of Joseph Smith's
+writing. His personal writing sat apart. His revelations, the Book of Abraham and the Book of
+Mormon sat together. Holmes called what they share a "prophetic voice". The first study found the
+same thing with heavier tools: of the eight people usually proposed as authors, the writing nearest
+the Book of Mormon is Joseph Smith's revelations, and his letters and journals do not stand out the
+same way.
 
-**Their way first.** The first study reproduced Holmes (BOM-22) with all five of his measures on
+**Why that matters.** Telling authors apart by style rests on one assumption: a writer's small
+habits stay put. How often someone writes "upon" instead of "on", how long their sentences run,
+which little words they lean on. Those habits are hard to fake and hard to drop, so they follow a
+person from one piece of writing to the next.
+
+Scripture voice strains that assumption. When someone writes "thus saith the Lord", the small
+words change, the sentences change, the rhythm changes. If the change is big enough, a person
+writing as a prophet can look like a different person from the same man writing a letter. Then two
+things go wrong at once. A tool that learned a man from his letters may fail to recognise his
+scripture. And a tool may pair two scripture-voice texts because they share the voice, not
+because they share a hand.
+
+So the question here is about Joseph Smith's split, not the Book of Mormon. Is the gap between his
+revelations and his letters something peculiar to him? Or is it what happens to anyone who writes
+as a prophet one day and to a friend the next? Nobody had checked, because nobody had put other
+two-voice writers beside him.
+
+**What each reading expects.** Latter-day Saints read the revelations and the Book of Mormon as
+coming through Joseph Smith by the same gift. On the "loose" view of translation, in which he put
+what he was shown into his own words, both would carry his habits in that register. On the
+"tight" view, in which the words themselves were given to him, both would carry the voice of what
+was given. Either way the book should sit near the revelations, and his letters, written in his
+everyday voice, should sit apart. Readers who take the book as written in the 1820s expect the
+same pattern for a different reason: one man wrote both, and the scripture voice was a register
+he put on.
+
+So the pattern itself does not separate the two readings. What this test can say is whether Joseph
+Smith's gap is unusual. If it were far wider than other two-voice writers', that would be a fact
+about him that each reading would have to explain. If it is ordinary, the split is what a change
+of voice does to anyone, and it says nothing special about him either way.
+
+**Their way first.** The first study reran Holmes (BOM-22) with all five of his measures on
 10,000-word samples, and got all three of his findings back: Joseph Smith's own writing stands
-alone, the prophets don't separate from each other, and the revelations sit with the prophets. So
-the split is solid. The question is what it means. Is it something about Joseph Smith, or
-something that happens to anyone who writes as a prophet on Monday and to a friend on Tuesday?
-Nobody had checked, because nobody had put other two-voice writers beside him.
+alone, the prophets of the Book of Mormon do not separate from each other, and the revelations sit
+with them. The split is solid. What it means is the open part.
 
-**What I tried.** Find other people who did both, with enough of each to measure. I read volumes
-to choose them before measuring anything. Seven made the first cut:
+**What I added.** Other people who wrote in both voices, with enough of each to measure. I chose
+them by reading before measuring anything:
 
 | Writer | Scripture voice | Ordinary voice |
 | --- | --- | --- |
 | Joseph Smith | revelations, 65,000 words | letters, journal and histories, 30,000 |
 | John Wroe (English prophet, 1820s) | 255,000 | 6,000 |
-| Joanna Southcott (English prophet, 1790s on) | 53,000 | 24,000 |
+| Joanna Southcott (English prophet, from the 1790s) | 53,000 | 24,000 |
 | Anna Trapnel (English prophet, 1650s) | 31,000 | 31,000 |
-| Edward Burrough (Quaker, 1650s) | dropped, see below | |
-| Richard Snowden (wrote a Bible-style history) | 56,000 | 142,000 |
-| Elias Smith (wrote a Bible-style tract) | 16,000 | 108,000 |
+| Richard Snowden (a history of the Revolution in Bible style) | 56,000 | 142,000 |
+| Elias Smith (a tract in Bible style) | 16,000 | 108,000 |
 
-For each I measured how far apart the two voices are, using the 150 small common words (the, of,
-and, that) that writers use without thinking. The yardstick is the distance between two different
-people writing in the same voice. A gap of 1.0 means this writer's two voices are as far apart as
-two strangers. Before any measuring, an AI helper (not a person) read five sample passages per
-writer and voice to see the labels were right. One fix came out of that: Snowden's book had a
-poem printed with it, so verse was dropped from his scripture-style text.
+A seventh, the Quaker Edward Burrough, was dropped at the check (below). An AI model (a simulated
+reader, not a person) read five sample passages per writer and voice to confirm the labels before
+any measuring. One fix came out of that: Snowden's book was printed with a poem, so verse was taken
+out of his Bible-style text.
 
-**The check.** Within one voice, the measure had to send passages back to their own writer at
-least 80% of the time. Chance was about one in seven.
+The first measure is the 150 commonest words (the, of, and, that), which writers use without
+thinking. For each writer I measured how far the two voices sit
+apart, on a yardstick set by the distance between two different people writing in the same voice.
+A gap of 1.0 means a writer's two voices are as far apart as two strangers.
 
-**When it failed.** It missed. In the ordinary voice it came out at 0.79. All of the shortfall was
-Edward Burrough: none of his 11 ordinary-voice passages went to him. Looking at why, his
-"ordinary" sample was two unlike documents, a short spiritual autobiography and a long report on
-the sufferings of London Quakers written as "we", which he may not have written alone. If the
-method can't recognise him inside one voice, it can't say anything about him across two. I dropped
-him. The check then passed: 0.93 and 0.92. It left exactly five writers beside him, the
-minimum the card allowed.
+**The check.** Within one voice, the measure had to send passages back to their own writer at least
+80 percent of the time. With seven writers, chance is about one in seven.
 
-**The result, common words.** Joseph Smith's gap is 0.92. The other five run from 0.86 to 1.22.
-His is the second smallest. The same holds with King James phrases taken out (0.94) and with the
-thee-and-thou words taken out (0.91). On this measure the split is ordinary. Everyone who changes
-voice looks like a different person.
+It missed: 0.79 in the ordinary voice. All of the shortfall was Burrough. None of his 11
+ordinary-voice passages went to him. His "ordinary" sample was two unlike documents, a short
+spiritual autobiography and a long report on the sufferings of London Quakers written as "we",
+which he may not have written alone. A method that cannot find a writer inside one voice cannot
+say anything about him across two, so he was dropped. This changed the group after a result, and
+I mark it as such. The check then passed, at 0.93 and 0.92, with five writers beside Joseph Smith,
+the minimum the rule allowed.
 
-Can you still find the person across the gap? It wobbles. Three of the other five are found
-across it, two of five with King James phrases dropped, four of five without archaic words. And
-Joseph Smith's own perfect score is partly fake: his letters are the most scripture-like ordinary
-writing in the set, so they pulled in 36% of everybody's scripture passages.
+**The result, on common words.** Joseph Smith's gap is 0.92. The other five run from 0.86 to 1.22.
+His is the second smallest. It stays there with King James phrases taken out (0.94) and with the
+thee-and-thou words taken out (0.91). On this measure everyone who changes voice looks like a
+different person, and he is no exception.[[ref:data/lab/two_voices/result.json]][[ref:data/lab/two_voices/result_encoders.json]][[ref:data/lab/two_voices/result_author_models.json]]
+
+Can the measure still find the person across the gap? Unevenly. Three of the other five are found
+across it; two of five with King James phrases taken out; four of five without the archaic words.
+Joseph Smith's own score, perfect, is partly an accident: his letters are the most scripture-like
+ordinary writing in the group, so they attracted 36 percent of everybody's scripture passages.
 
 **Then the first study's own tools.** Common words are a blunt instrument, and the first study's
-finding came from its two style encoders. So I ran both on the same six writers, with the same
-check and the same rule. Both passed the check easily (0.93 to 0.99).
+finding came from its two style encoders, models trained to turn a passage into a fingerprint of
+its writer. Both passed the same check easily (0.93 to 0.99).
 
 | | Common words | First encoder | Second encoder |
 | --- | --- | --- | --- |
 | Joseph Smith's gap between voices | 0.92 | 0.58 | 0.64 |
 | The other five writers | 0.86 to 1.22 | 0.37 to 0.75 | 0.31 to 0.82 |
-| His rank of six (1 = largest gap) | 5th | 4th | 3rd |
+| His rank of six (1 = widest gap) | 5th | 4th | 3rd |
 | Other writers found across their two voices | 3 of 5 | 5 of 5 | 5 of 5 |
 | His letters' pull on others' scripture passages | 36% | 8% | 7% |
 
-Same answer: his gap sits in the middle of the group. The encoders also do something common words
-couldn't. Every gap is under 1.0, so each writer's two voices are closer to each other than two
-different writers are, and all five others are found across their voices. The encoders keep hold
-of the person when the voice changes. They find Joseph Smith across his too: 51 of 64 revelation
-passages go to his letters under the first encoder, 17 of 29 letter passages to his revelations.
+<!-- fig:bom105_gaps -->
 
-One detail goes the other way. Pair by pair, his revelations are a shade closer to John Wroe's
-prophecies than to his own letters (0.75 against 0.73). Scripture voice still pulls scripture
-voice together. And two writers (Southcott, Elias Smith) had text in the encoders' training, which
-pulls their two voices together. Leaving them out doesn't change where Joseph Smith falls.
+The same answer: his gap sits in the middle of the group. The encoders also do something common
+words cannot. Every gap is under 1.0, so each writer's two voices are closer to each other than two
+different writers are, and all five others are found across their voices. They find Joseph Smith
+across his too: under the first encoder, 51 of his 64 revelation passages go to his letters, and
+17 of his 29 letter passages go to his revelations.
 
-**Then the author models, which do not settle it.** The other half of the first study's finding
-came from language models tuned on one author at a time. With the owner's yes for an overnight Mac
-run, I tuned the smallest one (125M) on each writer's ordinary voice and asked whether it
-recognises the scripture voice, with King James phrases masked as the study did.
+One detail runs the other way. Pair by pair, his revelations are a shade closer to John Wroe's
+prophecies than to his own letters (a similarity of 0.75 against 0.73). Scripture voice still pulls
+scripture voice together. Two of the writers, Southcott and Elias Smith, had text in the encoders'
+training, which draws their two voices together; leaving them out does not change where Joseph
+Smith falls.
 
-| Training text per model | Joseph Smith's letters model finds his revelations | Other writers |
-| --- | --- | --- |
-| The study's small dose (about 2,000 tokens) | 0 of 51 | 7% to 89% |
-| Four times that, without Wroe | 45 of 46 | 44% to 95% |
+**Then the author models.** The first study's other tool was a language model tuned on one
+author's writing at a time, scored by how well it predicts a new passage. I tuned the smallest
+size (125 million parameters) on each writer's ordinary voice and asked whether it recognises
+that writer's scripture voice, with King James phrases masked, as the study did. Unmasked, the
+check failed (0.63): everyone's revelations drifted to Wroe's model. Masked, it passed.
 
-The small-dose run only just passed its check (0.803 against 0.80). A version without the King
-James masking failed its check outright (0.63): unmasked, everyone's revelations drifted to Wroe's
-model. In the small-dose run, Snowden's letters model soaked up 57% of everybody's scripture
-passages, including 48 of Joseph Smith's 51. With four times the text, every writer is found, and
-he is found best of all. But Wroe has too little ordinary text for that run, so it has only four
-others, one short of what the card needs for a verdict on him.
+At the study's amount of training text, about 2,000 tokens per model, Joseph Smith's letters model
+found none of his 51 revelation passages. The other writers ran from 7 to 89 percent. Richard
+Snowden's ordinary-voice model took 57 percent of everybody's scripture passages, including 48 of Joseph
+Smith's 51. At four times the text, his letters model found 45 of 46, the best of the group. At
+twice the text, in between, it found 38 percent, second of six.
 
-My reading is that the small-dose zero is an artifact of too little training text. The fair summary: the author models cannot tell,
-and they lean the same way as the encoders.
-
-**What it means, and what it doesn't.** The split the first study found, revelations one way and
-letters the other, is not peculiar to Joseph Smith. On common words and on both encoders his gap is
-typical of people who wrote in both voices. That makes "his revelations look like the Book of
-Mormon" a weaker clue about a person than it first looked, because scripture voice pulls scripture
-voice together for everyone. It doesn't say the Book of Mormon is or isn't his: the book was not
-read or scored here. Six writers is a small group, so "typical" is a weak word. Four are read from
-uncorrected scans. Trapnel wrote 150 years before the rest.
-
-**What's left.** More two-voice writers with at least 15,000 words a side, so the larger-dose run
-has enough of them for a verdict. More seeds and a dose in between. Two human readers for the voice
-labels. The larger model sizes would need a priced GPU run.
-
-**A dose in between, and the seeds that weren't (2026-12-01).** The two doses disagreed, so I ran a
-third in the middle (about 4,000 tokens, all six writers), plus two more seeds at each of the old
-doses. Card written first.
-
-The seeds were a mistake of mine, and they taught something. The new seeds gave exactly the same
-numbers as the old runs, to the third decimal. The seed is used, and the weights do differ. But at
-these doses each model sees one batch per pass: 2 or 8 sequences, in batches of 8. Shuffling inside
-a single batch changes only the rounding. So there was never any "seed luck" to find. Each model is
-fixed by the text it is trained on. I should have seen that from the recipe before spending an hour
-of the Mac on it. It was free, but it was an hour.
-
-The middle dose answers the question that was left:
-
-| Training text per model | His letters model finds his revelations | Other writers | His place |
-| --- | --- | --- | --- |
-| about 2,000 tokens | 0.00 | 0.07 to 0.89 | last of 6 |
-| about 4,000 tokens | 0.38 | 0.01 to 1.00 | 2nd of 6, "typical" |
-| about 8,000 tokens (no Wroe) | 0.98 | 0.44 to 0.96 | 1st of 5 |
-
-It is the dose. His number climbs steadily as the models get more of his letters, and so do the
-others' (Southcott 0.20, 0.38, 0.61; Elias Smith 0.09, 0.33, 0.60). His climbs faster. The middle run
-passed its check (0.86 and 0.94 against 0.80). The other direction barely moves with the dose: his
-revelations model finds his letters 0.32, 0.39, 0.35, typical each time. So the small-dose zero was too
-little training text, not something about him. At the dose in between, the author models now agree
-with the common words and both encoders: his gap between the two voices is typical. At this
-dose Wroe's letters keep only one held-out passage, so his own numbers there are thin.
-
-**Then the slices, which overturned that (2026-12-02).** The true replicate is the training text,
-so I trained every model again at each dose, this time starting a third of the way into each voice
-and then two thirds in. Card written first. His letters model finding his revelations:
+That looked like a story about the amount of text. A second look at the design showed it was not
+the whole story. At these sizes each model sees its whole training text in a single batch, so a
+different random seed changes only rounding, and repeating a run with new seeds gave the same
+numbers. The thing that actually varies from one run to the next is which passage of a writer the
+model learns from. So every model was trained twice more at each amount, starting a third of the way
+into each writer's ordinary text and then two thirds in.
 
 | Training text per model | From the start | A third in | Two thirds in |
 | --- | --- | --- | --- |
@@ -983,66 +1308,106 @@ and then two thirds in. Card written first. His letters model finding his revela
 | about 4,000 tokens | 0.38 (2nd) | 1.00 (1st) | 0.29 (4th) |
 | about 8,000 tokens | 0.98 (1st of 5) | 1.00 (1st) | 0.52 (5th of 5) |
 
-So I was wrong a day ago. It isn't the dose, or not mainly. At one dose, he goes from first to last
-depending on which few pages of his letters the model learns from. The others swing as much: at the
-smallest dose Southcott goes from 0.20 to 1.00 between slices, and Trapnel from 0.89 to 0.11. The reverse direction (his
-revelations model finding his letters) swings too, from 0.26 to 1.00. Every run passed its check.
+(John Wroe has too little ordinary text for the largest amount, so those runs have five writers.)
 
-What that means: author models this small, trained on a few thousand words, are steered by which
-words they get. A single run can put any of these writers first or last. Across the nine runs his
-place is spread over the whole range, first in four, last in two, middle in three. That is no
-different from the others. So the safest reading of the author models is the one the encoders and
-common words already gave: nothing here marks his two voices out as unusual. The first study's own
-author models were trained the same way, on a few thousand tokens per model. This instability
-applies to them too, and it is worth knowing.
+<!-- fig:bom105_slices -->
 
-What's still left: the larger sizes, more writers, human readers.
-Commands: `python -m lab.twovoices_alm train`, then `run` (`data/lab/two_voices/
-result_author_models.json`, runs `masked_mid`, `masked_*_s2`, `masked_*_s3`).
+The slice matters more than the amount. At one amount, Joseph Smith goes from first to last
+depending on which few pages of his letters the model learns from. The others swing as far. At the
+smallest amount Southcott goes from 0.20 to 1.00 between slices, and Trapnel from 0.89 to 0.11. The
+other direction, his revelations model finding his letters, swings from 0.26 to 1.00. Every run
+passed its check. Across the nine runs he comes first in four, last in two and in between in three,
+which is no different from the others.
+
+**What it means, and what it doesn't.** The split between Joseph Smith's revelations and his
+letters is not peculiar to him. On common words and on both encoders his gap is typical of people
+who wrote in both voices, and the small author models, once their instability is seen, give no
+reason to think otherwise.
+
+That changes how the first study's main finding should be read. "The book sits closest to his
+revelations" is partly a statement about voice, because scripture voice pulls scripture voice
+together for everyone: his revelations are about as close to an English prophet's as to his own
+letters. The finding fits the 1820s reading, in which one man wrote both. It fits the loose view of
+translation, in which the English of both is his. It fits the tight view as well, in which both
+carry a voice given to him. It does not choose among them. What it no longer does is point at a
+person as strongly as it first seemed to.
+
+The author-model result is a warning about the method, not about any writer. Models this small,
+tuned on a few thousand tokens, are steered by which words they get, and a single run can put any
+writer first or last. The first study's author models were tuned the same way, so this
+instability applies to them.
+
+The Book of Mormon was not read or scored here. Six writers is a small group, so "typical" is a
+weak word. Four of them are read from uncorrected scans, and Trapnel wrote 150 years before the
+rest.
+
+**What's left.** More two-voice writers with at least 15,000 words in each voice, so the larger
+training amounts have enough of them. The larger model sizes, which need a rented GPU. Two human
+readers for the voice labels.
 
 ### Warfare (BOM-115)
 
-**The claim.** About a fifth of the Book of Mormon is war, and both sides have read it as
-evidence. Dan Vogel (*Indian Origins and the Book of Mormon*, 1986) listed about 27 motifs that
-1820s Americans already believed about the mound builders, among them forts of earth walls topped
-with pickets. On the other side, the 1990 volume *Warfare in the Book of Mormon* (Ricks and
-Hamblin, editors) reads its wars as ancient. Both are lists of examples. Neither gives a rate for
-anything else.
+**The claim.** About a fifth of the Book of Mormon is war, and both sides read it as evidence. Dan
+Vogel, in *Indian Origins and the Book of Mormon* (1986), set out what Americans of the 1810s and
+1820s already believed about the mound builders: a civilised people destroyed in great wars, who
+had fought from forts of earth walls topped with pickets. The book's wars, he argued, are that
+picture. On the other side, the volume *Warfare in the Book of Mormon* (1990, edited by Stephen
+Ricks and William Hamblin) reads the same wars as ancient: their weapons, their armour, their
+seasons and their fortifications as things an ancient people would have had.
 
-**Their way first.** There is nothing to rerun. A list of parallels has no count to reproduce. So
-this is not a replication. I set the question up so that every tradition the two sides point at
-gets measured the same way: the Bible and Josephus; the American wars of 1775 to 1815, which the
-book's first readers knew; the conquest of Mexico; and the 1810s and 1820s writing about
+**The logic.** Each side lays the book's wars beside one tradition and lists the likenesses. If
+the wars came from the 1820s, they should look like the wars the 1820s knew or imagined: the
+Revolution and 1812, and the mound-builder lore. If they came from an ancient people, they should
+look like ancient warfare. A list of likenesses cannot decide this, because every long war story
+shares something with every other. What decides it is a rate: is the book closer to one tradition
+than to the others, measured the same way for all of them?
+
+**What each reading expects.** A writer of the 1820s telling an ancient story would leave out
+muskets and cannon whatever his sources, so their absence tells little. What a nineteenth-century
+origin predicts is closeness to the period's writing about ancient America, especially its
+earthwork forts, or to the Bible, which every reader of the time knew.
+
+The believing readings split by setting. On the Mesoamerican view the wars should resemble Maya and
+Aztec warfare. Its readers point to Maya sites ringed by ditches and earth walls, such as Becan,
+and read the book's "thick clothing" as the quilted cotton armour the Spaniards described. On the
+Heartland view the earthworks of the Ohio valley are the Nephites' own forts. That reading predicts
+the same match with mound-builder writing that Vogel predicts, for the opposite reason. And on any
+view the English is in King James style, whether the wording was given closely ("tight"
+translation) or put in Joseph Smith's own words ("loose"). So a Bible-like vocabulary is expected
+on every reading, and a fair test has to allow for it.
+
+**Their way first.** There is no number to rerun. Both are lists of parallels, with no rate for
+anything else. So this is not a replication. Instead every tradition the two sides point to is
+measured the same way: the Bible and Josephus; the American wars of 1775 to 1815, which the book's
+first readers knew; the Spanish conquest of Mexico; and the writing of the 1810s and 1820s about
 mound-builder forts and Indian wars.
 
-**What I tried.** Take the war passages of every text by one rule: cut it into 500-word stretches
-and keep a stretch if enough of its words are war words (battle, army, slain, siege, enemy and so
-on). Then count a fixed list of war terms in those stretches: weapons, armour,
-fortifications, how armies are organised, what happens to prisoners, months and seasons. Place
-each text with the tradition whose word profile is closest. *The Late War* (Bible style, about the
-War of 1812) and Spalding's novel ride along as controls. If Bible diction alone drags a war story
-to the Bible, they will show it.
+**What I did.** Every text was cut into 500-word stretches, and a stretch was kept as a war
+passage if enough of its words are war words (battle, army, slain, siege, enemy and so on). In
+those passages I counted a fixed list of war terms in six kinds: weapons, armour, fortifications,
+how armies are organised, what happens to prisoners, and how time is reckoned. Each text was then
+placed with the tradition whose profile of terms is closest. Two controls ride along. *The Late
+War* (1816) tells the War of 1812 in Bible style; Spalding's manuscript is a novel about ancient
+America. If Bible diction alone pulls a war story toward the Bible, *The Late War* will show it.
 
-**The check.** Two parts. The war-passage rule had to pass at most 5% of stretches from plainly
-non-war books (Job to the Song of Solomon, the New Testament) and at least half of the stretches of
-plainly war books (Josephus's *Wars*, Ramsay's history of the Revolution). Then each text, held out
-in turn, had to land with its own tradition: 75% on average and at least half in every tradition.
+**The check.** Two parts. The war-passage rule had to pass few stretches of plainly peaceful books
+(Job to the Song of Solomon, the New Testament) and many of plainly martial ones (Josephus's
+*Wars*, Ramsay's history of the Revolution). Then each comparison text, held out in turn, had to
+land with its own tradition: 75 percent on average and at least half in every tradition.
 
-**When it failed: why, and what I changed.** The first part failed. The rule passed 2.6% of non-war
-stretches, fine, but only 42.5% of war-book stretches. Looking at those books, Ramsay's first
-volume is half the political road to the war. No war-word rule can pass half of it without also
-passing the Psalms. So the bar of one half was badly set for books that aren't war from first page
-to last. I lowered it to 0.4. The threshold itself didn't move, so nothing downstream changed except
-whether the check counted as passed. Then I found a bug (short end pieces were merged into the
-wrong piece) and fixed it, and the check was rerun.
+The first part showed that the bar was wrong, not the rule. The rule passed 2.6 percent of
+peaceful stretches but only 42.5 percent of the martial books' stretches, against a bar of one
+half. Ramsay's first volume is half the political road to the war, and no war-word rule can pass
+half of it without also passing the Psalms. So the bar for the martial books was set at 0.4. The
+rule itself did not change.
 
-The second part passed: 85% of held-out pieces landed with their own tradition (American wars
-100%, conquest 95%, Bible and Josephus 84%, mound-builder writing 60%). Two weak spots. The
-mound-builder group only just formed: five texts, and their war passages are mostly Indian wars
-and travel, not descriptions of earthworks. And the native annals in English were too short to
-form a group at all.
+The second part passed: 85 percent of held-out pieces landed with their own tradition on average
+(American wars 100 percent, conquest 95, Bible and Josephus 84, mound-builder writing 60). Two weak
+spots remain. The mound-builder group only just formed: five texts large enough, and their war
+passages are mostly Indian wars and travel, not descriptions of earthworks. And the native
+Mesoamerican annals in English were too short to form a group at all.
 
-**The result.** The Book of Mormon has 103 war stretches, about 51,500 words.
+**The result.** The Book of Mormon has 103 war passages, about 51,500 words.[[ref:data/lab/setting/warfare/result.json]]
 
 | Tradition | How close the Book of Mormon's war vocabulary is (1.0 = identical) |
 | --- | --- |
@@ -1051,27 +1416,33 @@ form a group at all.
 | Conquest of Mexico | 0.62 |
 | American wars, 1775 to 1815 | 0.40 |
 
+<!-- fig:bom115_closeness -->
+
 It is nearest the Bible and Josephus, but the gap to second place (0.04) is smaller than the gap
-any held-out Bible text shows to its own runner-up (0.07 at the least). So the first three are not
-separated. What is clear is the last row. There are no muskets, cannon, guns, bayonets or
-tomahawks, and no months named.
+between any held-out Bible text and its own runner-up (0.07 at the least). So the first three are
+not separated. With the chapters quoted from the Bible left out, the order is the same (0.68,
+0.64, 0.63, 0.40). What is clear is the last row. The book's war passages have no muskets,
+cannon, guns, bayonets or tomahawks, and count months by number ("the twelfth month"), never by
+name.
 
-The controls matter here. *The Late War* lands with the American wars (0.665). Spalding's novel
-lands with the mound-builder writing (0.69, from one piece). Both sit further from the Bible
-(0.58, 0.59) than the Book of Mormon does. So Bible diction does not by itself drag a war story to
-the Bible.
+The controls matter here. *The Late War* lands with the American wars (0.66), and Spalding's novel
+with the mound-builder writing (0.69). Both sit further from the Bible (0.58, 0.59) than the Book of
+Mormon does. So Bible diction does not by itself pull a war story to the Bible.
 
-Some words are its own. "Title of liberty", "arm-shield" and "thick clothing" appear in no
+Some terms are the book's own. "Title of liberty", "arm-shield" and "thick clothing" appear in no
 comparison tradition. "Cimeter", "heap of earth", "picket" and "decoy" are in it and not in the
-Bible or Josephus. The Bible has things it lacks: spear, dagger, helmet, trench, garrison, ambush,
-tribute.
+Bible or Josephus. The Bible and Josephus have things it lacks: spear, dagger, helmet, trench,
+garrison, ambush, tribute. A word count cannot judge the one pairing the Mesoamerican reading rests
+on: the conquest histories speak of quilted or cotton armour and the book of "thick clothing", and
+the two never meet as words.
 
-**The fortifications, and a second wrong turn.** Alma describes cities fortified with a ditch, a
-bank of earth, timbers, pickets and towers, the very features Vogel pointed to in 1820s
-descriptions. I looked for those five together. The measure on the card was 500-word windows, and
-it found none anywhere: not in the Book of Mormon, not in any comparison text, not in 300 library
-books. Everything scored zero, which says nothing. So after that first run I added a second
-measure, the same for every text: the shortest stretch of words that holds all five.
+**The fortifications.** Alma describes cities fortified with a ditch, a bank of earth, timbers,
+pickets and towers: the features Vogel found in 1820s descriptions of earthworks, and the features
+Heartland readers find in the Ohio valley. I looked for the five together. The first measure,
+500-word windows, found them together nowhere: not in the Book of Mormon, not in any comparison
+text, not in 300 library books. A measure on which everything scores zero says nothing, so a
+second measure was added, the same for every text: the shortest stretch of words that holds all
+five.
 
 | Text | Shortest stretch with all five |
 | --- | --- |
@@ -1080,152 +1451,224 @@ measure, the same for every text: the shortest stretch of words that holds all f
 | John Haywood on Tennessee (1823) | 1,888 |
 | Tightest of 300 ordinary library books | 3,204 (only 14 of the 300 have all five at all) |
 
-No comparison text packs them as close. The nearest is writing about American antiquities, and the
-very nearest, Priest, was printed three years after the Book of Mormon. The nearest from before
-1830 is Haywood.
+<!-- fig:bom115_forts -->
 
-**Army sizes.** The typical army figure in the Book of Mormon is 6,000, against 1,000 in the Bible
-and Josephus, 500 in the American wars and 200 in the conquest of Mexico. Large round thousands,
-like the Bible. That rests on eleven figures.
+No comparison text packs them as close. The nearest are books about American antiquities, and the
+very nearest, Priest's, was printed three years after the Book of Mormon. The nearest from before
+1830 is Haywood's history of Tennessee. The Bible's war books and Josephus never name all five.
 
-**What it means, and what it doesn't.** It is not the American wars of its own day, and Bible-style
-writing about those wars does not look like it. Beyond that, its war vocabulary is about equally
-close to the Bible, the mound-builder writing and the conquest of Mexico. The fortification
-cluster is the one place it lines up with something unusual, and that something is American
-antiquities writing, though the comparison group for it is thin. This is words in war passages,
-not how anyone fought.
+**Army sizes.** The typical army in the Book of Mormon is 6,000 men: large round thousands, from
+eleven figures. The typical figure is 1,000 in the Bible and Josephus, 700 in the mound-builder
+writing, 500 in the American wars and 200 in the conquest of Mexico. Spalding's novel, from twenty
+figures, has a typical army of 10,000.
 
-**What's left.** Real earthwork descriptions as their own group (Atwater's full text, the Ohio
-surveys). A native war text of real size. Sorenson's 1990 seasons-of-war count, rerun against an
-even spread. The nearest library passages to the fortification chapters, with their print dates.
+**What it means, and what it doesn't.** The book's wars are not the American wars of its own day,
+and a Bible-style account of those wars does not look like it. Beyond that, its war vocabulary is
+about equally close to the Bible, the mound-builder writing and the conquest of Mexico, so this
+test does not choose among the settings its readers propose. The one place it lines up with
+something unusual is the fortification cluster, and that something is writing about American
+antiquities. That fits Vogel's reading, and it fits the Heartland reading, which takes the same
+earthworks as Nephite. It is a weaker fit for the Mesoamerican reading, though the comparison
+group behind it is thin. All of this is words in war passages, not how anyone fought.
+
+**What's left.** Descriptions of real earthworks as their own group: Atwater's full survey of the
+Ohio antiquities (1820) and the later Ohio surveys. Descriptions of Maya fortified sites as a
+matching group, so the Mesoamerican reading has its own comparison. A native war text of real
+size. Sorenson's count of the seasons of war (in *Warfare in the Book of Mormon*), rerun against an
+even spread. The library passages nearest the fortification chapters, with their print dates.
 
 ### The inventory of things (BOM-111)
 
-**The claim.** Every book set somewhere mentions the things of that place. In 1973 Michael Coe, a
-Maya archaeologist, listed the Book of Mormon's horses, chariots, wheat, barley, cattle and metal
-working as things that don't belong in ancient America. John Sorenson (*An Ancient American
-Setting*, 1985; *Mormon's Codex*, 2013) argues the book fits Mesoamerica once its words are read
-right. Both sides argue item by item.
+**The claim.** Every book set somewhere names the things of that place: its animals, crops,
+metals, tools, buildings and clothes. In 1973 the Maya archaeologist Michael Coe ("Mormons and
+Archaeology: An Outside View", *Dialogue*) listed things in the Book of Mormon that did not exist
+in the ancient Americas: horses, chariots, wheat, barley, cattle and metal working. John Sorenson
+(*An Ancient American Setting*, 1985; *Mormon's Codex*, 2013) answered that the book fits
+Mesoamerica once its words are read the way a translator would have used them. Both sides argue
+item by item.
 
-**Their way first.** Coe's is a short list, not a method; I can only say whether the words are
-there, and they are. Sorenson's correspondences are in a book I haven't bought, so his side is not
-replicated until the book is bought.
+**The logic.** A writer describes the world he knows or the world he has read about. If the book
+was written in the 1820s by someone steeped in the King James Bible, its things should be the
+Bible's things, perhaps with some of the America its author knew. If it is a translation of a
+record kept in ancient America, its things should be that world's things, though perhaps under
+familiar English names. One item proves little either way; a horse can always be argued about. A
+whole inventory, measured against each world's own books, is harder to argue around.
 
-**What I tried.** Put every item on one footing. An AI wrote, from memory, a list of about 2,000
-things in six kinds: animals, plants and foods, metals and materials, tools and weapons, buildings,
-clothing. It covers the Bible's world, Mexico and Central America, and New England. I counted them
-in each text, weighted rare things more, and asked which of four worlds the Book of Mormon's
-inventory is closest to: the Bible and Josephus; Mesoamerica (native texts in English and the
-Spanish chronicles); American writing of the 1810s and 1820s about Indians and antiquities; and
-ordinary English books of the period.
+**What each reading expects.** On the nineteenth-century reading, the inventory should sit near
+the Bible's, and it might carry some of what Americans of the 1820s wrote about Indians: maize,
+tobacco, canoes, wigwams.
 
-**The check.** Each comparison text, held out in turn, had to land in its own world: at least 75%
-overall and at least half in each world. It passed: 154 of 173 (89%). Every Mesoamerican and every
-Bible-world text landed home. *The Late War* went to the American world, Josephus to the Bible's.
-Cut into 5,000-word pieces, 79% landed home.
+On the believing reading it depends on the setting and on the translation. On the Mesoamerican
+view the things are Mesoamerican, and if the translation used familiar Old World names for
+unfamiliar things (as Sorenson and others read "horse" for a deer or tapir, and "sword" for
+an obsidian-edged club), the English could look Old World while the things were not. That is a
+"loose" view of the translation, in which the English is the translator's. On a "tight" view, in
+which the English wording itself was given, the same question arises: whether the given words name
+the Old World things or familiar stand-ins. On the Heartland view the things are those of eastern
+North America, which had New World things of its own: turkey, squash and tobacco among them. So on every believing view, things found only in the Americas would be
+expected somewhere in a long record of life there, unless every one of them was renamed.
 
-**When it failed: why, and what I changed.** Three things. First, a bug. Seven words claimed by two
-lists (jade as a horse and as a stone, among others) had been removed from both, so jade the stone
-was missing. I found it when a test file failed, not from the book's counts. I fixed it, reran
-everything, and nothing in the answer moved. The book has no jade either way.
+**Their way first.** Coe's is a short list, not a method; what can be said is whether the words
+are in the book, and they are. Sorenson's item-by-item correspondences are in his two books, which
+are not among the sources here, so his reading of particular words is not scored item by item. The
+stand-in test below asks the general form of his argument.
 
-Second, one check missed. A Mesoamerican profile built only from native texts doesn't recognise the
-Spanish chronicles: 0 of 3. Built from chronicles only, it takes in all five native texts. The
-native texts are full of feathers, flowers, maize, birds and flutes. The chronicles are full of
-horses, ships, swords, artillery and gold. So "Mesoamerica" here partly means "how Spaniards and
-their translators wrote about it", and any Mesoamerican verdict depends on which kind of text you
-compare with.
+**What I did.** Every item was put on one footing. A model wrote, from its own knowledge, a list of
+1,980 things in six kinds: animals, plants and foods, metals and materials, tools and weapons,
+buildings, clothing. It covers the Bible's world, Mexico and Central America, and North America.
+Each item was counted in each text, rare things weighted more, and I asked which of four worlds
+the Book of Mormon's inventory is closest to: the Bible and Josephus; Mesoamerica (native texts in
+English and the Spanish chronicles); American writing of the 1810s and 1820s about Indians and
+antiquities; and ordinary English books printed from 1790 to 1830. "Corn", which in King James English
+means any grain, was counted apart.
 
-Third, after I saw the book's counts, I noticed many of its commonest items aren't things in the
-book at all: church, seed, fruit, flesh, wax. So I added two runs, one dropping the book's 20 most
-frequent items everywhere and one dropping 16 words whose main sense isn't the thing. Both still put the book with the Bible.
+**The check.** Each comparison text, held out in turn, had to land in its own world: at least 75
+percent overall and at least half in each world. It passed: 154 of 173 (89 percent). Every
+Mesoamerican and every Bible-world text landed home. *The Late War* went to the American world,
+Josephus to the Bible's. Cut into 5,000-word pieces, 79 percent landed home.
 
-**The result.**
+One part of the check failed, and it shows a limit of the comparison. A Mesoamerican profile built
+only from native texts does not recognise the Spanish chronicles: 0 of 3. Built from the
+chronicles, it takes in all five native texts. The native texts are full of feathers, flowers,
+maize, birds and flutes. The chronicles are full of horses, ships, swords, artillery and gold. So
+"Mesoamerica" here partly means how Spaniards and their translators wrote about it, and a
+Mesoamerican verdict depends on which kind of text it is built from.
+
+Many of the book's commonest items turned out not to be things in the story at all: church, seed,
+fruit, flesh, wax. So two further runs were added after the first count: one leaving out the
+book's 20 most frequent items everywhere, and one leaving out 16 words whose main sense is not the
+thing. Both still put the book with the Bible (0.48 and 0.51).
+
+**The result.**[[ref:data/lab/setting/inventory/result.json]]
 
 | World | How close the Book of Mormon's inventory is (1.0 = identical) |
 | --- | --- |
 | Bible and Josephus | 0.50 |
 | Ordinary English books of the period | 0.40 |
-| American writing about Indians and antiquities | 0.28 |
+| American writing about Indians and antiquities | 0.27 |
 | Mesoamerica (native texts and Spanish chronicles) | 0.17 |
 
-The Bible's world, clearly, in at least 99.8% of resamples, with and without the chapters that
-quote the Bible. Ten of the book's twelve large pieces land there and none lands in Mesoamerica.
-By kind of thing it is clear for plants and foods, buildings and clothing, and not clear for
-animals, metals or tools and weapons.
+<!-- fig:bom111_worlds -->
 
-The plainest number: things that existed only in the Americas before Columbus, like maize, cacao,
-turkey, jaguar, jade, obsidian, maguey, tobacco and squash.
+The Bible's world, clearly: closest in at least 99.8 percent of resamples, with and without the
+chapters that quote the Bible. Ten of the book's twelve large pieces land there, one with the
+American writing, one with ordinary books, and none with Mesoamerica. By kind of thing the lead is
+clear for plants and foods, buildings and clothing, and not clear for animals, metals, or tools and
+weapons.
+
+The plainest number is the count of things that existed only in the Americas before Columbus:
+maize, cacao, turkey, jaguar, jade, obsidian, maguey, tobacco, squash and the like.
 
 | Texts | New World things per 10,000 words |
 | --- | --- |
-| Native Mesoamerican texts and Spanish chronicles | 5 to 49 |
+| Native Mesoamerican texts and Spanish chronicles | 4.6 to 49 |
 | American writing about Indians | 0.5 to 9.5 |
 | Bible and Josephus | 0 to 0.13 |
 | Book of Mormon | 0 |
 
-**What about a translator's word choices?** A translator might write "sword" for an obsidian-edged
-club or "corn" for maize. I measured what the real translators of Bernal Díaz, Clavigero and the
-native texts did. When they used an Old World word, they almost never flagged it as standing for
-something else ("a kind of sword which they call..."): 4% of the time in the chronicles, 10% in
-the native texts, about the same as in books with no translating to do (2 to 4%). The Old World
-words in the chronicles mostly mean the real Old World things: Bernal Díaz's horses are horses.
-Then the stronger test: remove every such stand-in word from the Book of Mormon (sword, wine,
-brass and seventeen others, 10% of its item words). Each closeness figure moves by one or two
-hundredths and the order doesn't change. Mesoamerica gets slightly further away, not closer.
+<!-- fig:bom111_newworld -->
 
-**What is missing.** Eighteen things appear in at least three quarters of the Mesoamerican texts
+**A translator's word choices.** Could familiar names explain the gap? A translator might write
+"sword" for an obsidian-edged club or "corn" for maize. I measured what the real translators of
+Bernal Díaz, Clavigero and the native texts did. When they used an Old World word for a thing, they
+seldom flagged it as standing for something else ("a kind of sword which they call..."): 4 percent
+of the time in the chronicles and 10 percent in the native texts, against 2 to 4 percent in books
+with nothing to translate. The Old World words in the chronicles mostly mean the real Old World
+things: Bernal Díaz's horses are horses.
+
+Then the direct test. I removed from the Book of Mormon every word a translator might have used as
+a stand-in (sword, wine, brass and seventeen others, 10 percent of its item words). Each closeness
+figure moves by one or two hundredths, and the order does not change. Mesoamerica moves slightly
+further away, not closer.
+
+**What is missing.** Eighteen things appear in at least three quarters of the Mesoamerican texts,
 often enough that their absence means something, and are nowhere in the book: birds, feathers,
-maize, flowers, drums, flutes, deer, maguey among them. But 35 things common in the Bible texts
+maize, flowers, drums, flutes, deer and maguey among them. But 35 things common in the Bible texts
 are missing too (fortress, oil, lamp, camel, incense), so the book is not simply the Bible's
-inventory either. And five words nobody can classify: cureloms, cumoms, neas, sheum and ziff.
+inventory either. And five words name things no one can classify: cureloms, cumoms, neas, sheum
+and ziff.
 
 **What it means, and what it doesn't.** The book's vocabulary of things is the Bible's, with no
-New World items at all, and a translator's habits don't explain the gap. That is Coe's point, held
-up across 2,000 items instead of six. But a word is not a thing, and this compares vocabularies,
-not archaeology. The book's Bible style is itself a reason it would use the Bible's nouns. The
-lists were written from memory by a model, not taken from a source. Only eight texts stand for
-Mesoamerica, and that group splits by register.
+New World items at all, and a translator's habit of renaming does not close the gap. That is Coe's
+point, held up across about 2,000 items instead of six, and it holds for a North American setting
+as much as a Mesoamerican one: the book names no maize, tobacco or turkey either. It is also unlike
+the American writing of its own day about Indians, which names such things often. What the test
+does not show is what the people in the story had. A word is not a thing, and this compares
+vocabularies, not archaeology. A book written in Bible style has its own reason to use the Bible's
+nouns, whatever its source, and on a translation that followed Bible usage throughout, the
+stand-in test would not catch it. The item list comes from a model's knowledge, not a published
+source. Only eight texts stand for Mesoamerica, and they split by register.
 
-**What's left.** Lists from published sources instead of memory. A third kind of Mesoamerican text
-(Landa, Sahagún) to settle the register split. The book's figurative items sorted by hand.
+**What's left.** An item list from published sources rather than a model's knowledge (Kirchhoff's
+1943 list of Mesoamerican traits is one). Landa's account of the Yucatán as a third kind of
+Mesoamerican text, between the native texts and the conquest chronicles. The book's figurative
+items sorted by hand.
 
 ### Do the speakers have their own voices? (BOM-121)
 
-**The claim.** Nephi, Alma, Mormon and the rest differ from one another, in the small common words
-nobody chooses on purpose, more than a novelist's characters do. The older form of this is Larsen,
-Rencher and Layton in 1980. The newer one is Fields, Bassist and Roper, about 2021, reported by
-Scripture Central: 28 distinct voices, and a spread of voices more than twice the average of eight
-novels by Austen, Cooper, Dickens and Twain.
+**The claim.** The Book of Mormon presents itself as the work of many writers and speakers:
+Nephi, Jacob, Alma, Mormon, Moroni and others. The claim is that they really do write
+differently, in the small common words ("and", "of", "unto", "that") that nobody chooses on
+purpose, and that they differ more than one author's characters normally do. The older form is
+Larsen, Rencher and Layton's "wordprint" study of 1980 (*BYU Studies* 20/3). The newer one is by
+Fields, Bassist and Roper, about 2021, as reported by Scripture Central: 28 distinct voices, and a
+spread among them more than twice the average of eight novels by Austen, Cooper, Dickens and
+Twain.
 
-**Their way first.** The first study reproduced Larsen (BOM-22): with the speakers relabelled, 17
-speakers differ, with odds against chance as extreme as theirs. The newer claim I could not rerun.
-Its titles, word list and values are not published. So what follows tests the same claim my way;
-it does not reproduce the paper.
+**The logic.** These small words are habits. A writer can change his subject, his plot and his
+vocabulary at will, but his rate of "and" and "of" moves much less. So if one person wrote every
+speech in the book, the speeches should share his habits, and their spread should look like a
+novelist's characters. If many people wrote them, the spread should look like many authors.
 
-**What I tried.** The question that matters is what one author writing many characters produces.
-Novels of the right age with labelled speakers aren't in the library, but plays are, and in a play
-every speech carries its speaker's name. I took 354 plays printed between 1660 and 1700. A voice is
-a stretch of one speaker's words. The spread of five voices is how far apart they sit on the 150
-most common words. Then compare the Book of Mormon's five largest speakers (Mormon, Nephi, Alma,
-Moroni and the Lord, as labelled by an AI model in the first study and checked against Larsen's
-word counts) with five characters from one play, five leads by one playwright, and five leads by
-five playwrights.
+**What each reading expects.** For Latter-day Saints, the speakers are real ancient people whose
+words were translated. If the translation kept close to each writer's words (the "tight" view),
+their habits could come through, and the speakers would differ. If Joseph Smith put revealed
+ideas into his own English (the "loose" view), his habits would sit over all of them, and the
+speakers would differ less. The book also says that Mormon abridged most of it, so many voices
+passed through one editor's hand even on the believing reading.
 
-**The check.** Before the book, the measure had to tell five different playwrights from one
-playwright's five leads: the many-author set had to spread wider at least 70% of the time across
-all plays, and 60% in comedies only. Two ways of measuring spread were on the card: the average
-distance between voices, and the "volume" of the spread, which is the published study's own
-description.
+For readers who take the book as written in the 1820s, one person wrote every voice. The speakers
+should then differ about as much as one author's characters do, or as much as one author's
+writing changes when he moves from story to sermon to prophecy.
 
-**When it failed: why, and what I changed.** At the card's setting, 1,000 words a voice, it missed:
-0.66 against 0.70 on all plays. The volume measure missed everywhere. So the book was not scored.
-A thousand words is short for this kind of measure, so I looked at longer voices on the plays only,
-with the book untouched. At 2,000 words it passed, narrowly: 0.71 on all plays, 0.68 on comedies. I didn't take 3,000 words because
-only five plays have five speakers that long. The volume measure never passed and isn't used. Even
-passing, this is a weak instrument: at best it ranks five authors above one author 71% of the time.
+So the test asks two things. Do the speakers differ more than one author's characters? And if they
+do, is the difference about who is speaking, or about what kind of passage it is?
 
-**The result.**
+**Their way first.** The first study reproduced Larsen's (BOM-22): with the speakers relabelled,
+17 speakers differ, with odds against chance as extreme as theirs. The newer claim cannot be
+rerun: its titles, word list and values are not published. What follows tests the same claim by
+a stated method; it does not reproduce that paper.
+
+**What I added.** The question that matters is what one author writing many characters produces.
+Novels of the right age with every speech labelled by speaker are not in the library. Plays are,
+and in a play every speech carries its speaker's name. So the comparison is 354 plays printed
+between 1660 and 1700, from the Text Creation Partnership.
+
+A "voice" is a stretch of one speaker's words. The "spread" of five voices is how far apart they
+sit on the 150 most common words, averaged over every pair (Burrows's Delta, the usual distance in
+authorship work). The Book of Mormon's five largest speakers, Mormon, Nephi, Alma, Moroni and the
+Lord, as labelled in the first study and checked against Larsen's word counts, are compared with
+five characters from one play, five leads from five plays by one playwright, and five leads by
+five different playwrights.
+
+**The check.** Before the book was scored, the measure had to tell five different playwrights
+from one playwright's five leads: the many-author set had to come out wider at least 70 percent
+of the time across all plays, and 60 percent in comedies. Two ways of measuring spread were set
+in advance: the average distance between voices, and the "volume" the voices fill, which is how
+the newer study describes its own measure.
+
+**What failed, and what changed.** At the planned length, 1,000 words a voice, the average
+distance missed: 65 percent against the 70 percent bar on all plays. The volume measure missed
+everywhere (64 and 58 percent at 2,000 words). So the book was not scored at 1,000 words.
+
+A thousand words is short for this kind of measure: there are too few uses of each common word to
+pin a habit down. So the voice length was raised to 2,000 words, tested on the plays only, with
+the book untouched. At 2,000 words the average distance passed, narrowly: 71 percent on all plays,
+68 percent in comedies. Longer voices were not an option: only five plays have five speakers with
+3,000 words each. The volume measure never passed and is not used. Even passing, this is a weak
+instrument: it puts five authors above one author 71 times in 100.
+
+**The result.**[[ref:data/lab/reruns/voice_diversity/result.json]]
 
 | Five voices taken from | Spread |
 | --- | --- |
@@ -1234,59 +1677,118 @@ passing, this is a weak instrument: at best it ranks five authors above one auth
 | The leads of five plays by five authors | 0.84 |
 | **The Book of Mormon's five largest speakers** | **1.07** |
 
-The book's speakers are further apart than the characters of any one playwright, and further apart
-than five different playwrights. By the card's rule, "beyond". Taken alone that would look like the
-claim confirmed. It holds with King James phrases taken out too (1.09).
+The book's speakers are further apart than one playwright's characters in 99 percent of draws,
+and further apart than five different playwrights. By the rule set in advance, that is "beyond".
+It holds with King James phrases taken out (1.09). Taken alone, that would look like the claim
+confirmed.
 
-It is not that simple, and the next table is why.
+The next table is the control that decides what it means. It measures the same spread on stretches
+chosen with no regard to who is speaking.
 
-| What | Spread |
+| Five voices taken from | Spread |
 | --- | --- |
 | Random 2,000-word stretches of the Book of Mormon, speakers ignored | 0.99 |
 | Random stretches of one play, speakers ignored | 0.67 |
+| Random stretches of Joseph Smith's other dictations | 0.80 |
 | Four Bible-style books of 1811 to 1822, by four different people | 0.97 |
 | One writer in two kinds of writing (six writers, Joseph Smith among them) | 0.94 to 1.16 |
 
+<!-- fig:bom121_spread -->
+
 Any five stretches of the book are almost as far apart as its five speakers. Knowing who is
-speaking adds 8 percent. The book is simply a varied book: sermon, war story, letter, prophecy,
-quoted scripture. And a spread of about 1.0 is what one person produces by changing the kind of
-writing, as Joseph Smith's own letters against his revelations show (0.97).
+speaking adds 8 percent. The book is a varied book: sermon, war story, letter, prophecy, quoted
+scripture. And a spread of about 1.0 is what one person produces by changing the kind of writing.
+Joseph Smith's own letters set against his revelations come out at 0.97. The English prophets
+Joanna Southcott and John Wroe, each in two kinds of writing, come out at 1.13 and 1.15.
 
-**What it means, and what it doesn't.** The speakers do differ more than a playwright's characters.
-That part of the claim survives a fairer comparison. But most of the difference is the book
-changing subject and kind, not the speaker changing. This test cannot tell several hands from one
-hand writing in several kinds. Plays are verse and dialogue, not prose narrative, and a century and
-a half older. The book's speaker labels are a model's labelling.
+**What it means, and what it doesn't.** The book's speakers do differ more than a playwright's
+characters, and that part of the claim survives a fairer comparison. But most of the difference
+belongs to the book changing subject and kind, not to the speaker changing: random stretches of
+the book are nearly as far apart as its named speakers. A spread this size is what one writer
+produces when he moves between kinds of writing, so the test cannot tell several hands from one
+hand writing in several kinds.
 
-**What's left.** Compare windows within one narrator (Mormon across books) with windows across
-narrators, to split "speaker" from "part of the book". A prose comparison with labelled speakers,
-such as letter novels. The style encoders and author models on the same sets. Hilton's speaker
-database as a second labelling.
+For the believing reading, the result neither confirms nor rules out distinct ancient writers. A
+"tight" translation predicts distinct voices, and the voices are distinct, but no more than the
+passages are. A "loose" translation, or Mormon's editing, would also produce this. For the
+1820s-composition reading, the spread is larger than one playwright's characters, but no larger
+than one writer moving between story, sermon and prophecy.
+
+Limits of the evidence: plays are dialogue, much of it in verse, and a century and a half older
+than the book. The comparison set is the best labelled one held, not an ideal one. The book's
+speaker labels are a model's labelling, checked against Larsen's counts. And the instrument
+itself only just passed its check.
+
+**What's left.** Compare one narrator with himself across parts of the book (Mormon in Helaman
+against Mormon in his own book) and with other narrators in the same parts, to split "who is
+speaking" from "which part of the book". A prose comparison with labelled speakers, such as novels
+told in letters. The style encoders and author models on the same sets. Hilton's 1990 speaker
+labelling (*BYU Studies* 30/3) as a second labelling.
 
 ### Do its debates date to the 1820s? (BOM-103)
 
-**The claim.** In February 1831 Alexander Campbell reviewed the book in the *Millennial Harbinger*.
-He said it decides "every error and almost every truth discussed in N. York for the last ten years",
-and named twenty: infant baptism, ordination, the trinity, regeneration, repentance, justification,
-the fall of man, the atonement, transubstantiation, fasting, penance, church government, religious
-experience, the call to the ministry, the general resurrection, eternal punishment, who may
-baptize, freemasonry, republican government and the rights of man. Dan Vogel (1993) made a
-narrower form of it: the book's answers to universal salvation repeat the anti-Universalist talk of
-early nineteenth-century America. The reply, from Martin Tanner and others, is that these are old
+**The claim.** In February 1831 Alexander Campbell, a leader of the movement that became the Disciples of Christ, reviewed
+the Book of Mormon in his *Millennial Harbinger*. He wrote that it decides "every error and almost
+every truth discussed in N. York for the last ten years", and named twenty: infant baptism,
+ordination, the trinity, regeneration, repentance, justification, the fall of man, the atonement,
+transubstantiation, fasting, penance, church government, religious experience, the call to the
+ministry, the general resurrection, eternal punishment, who may baptize, freemasonry, republican
+government and the rights of man. Dan Vogel made a narrower form of the argument in 1993: the
+book's answers on universal salvation repeat the anti-Universalist preaching of early
+nineteenth-century America. The reply, from Martin Tanner and others, is that these are old
 Christian questions, argued since the Reformation and before.
 
-**Their way first, except I didn't do it first.** Campbell gave no method. He read the list off the
-book and asserted it was New York's agenda, with no comparison to any other time. The honest order
-would have been: check his list his way, then build something better. I did it the other way
-round, and it took three designs to get back to him. Vogel's chapter I haven't bought, so his
-version is not replicated until the book is bought.
+**The logic.** Campbell's point was not that any one question is modern. It was the mix. A book
+written in western New York in the late 1820s would take up the arguments its writer heard around
+him, in about the proportions he heard them. If the book's agenda matches that time and place more
+closely than any other, that is a clue to when the English text was made. The reply attacks the
+middle step: if every item on the list was argued in 1650 as hotly as in 1828, the match tells you
+nothing about date.
 
-**Design one: the nearest passages, by decade.** Take the book's passages on 17 debate topics. Find
-the 100 nearest passages in meaning among 13 million from religious books printed 1640 to 1829.
-See which decade they pile up in, corrected for how much each decade printed.
+**What each reading expects.** If the book was written in the 1820s, its topics should look like
+the religious print of the 1820s more than like earlier print, and the few topics that were new in
+that decade should show up in it. On the believing reading, the book is an ancient record, but its
+writers say they wrote for a later day ("I speak unto you as if ye were present", Mormon 8:35),
+and Moroni 8 is a whole letter against baptizing little children. So a book that addresses
+questions alive in 1830 is what that reading expects too. Within it, a *tight* view of the
+translation (the English wording given word for word) would expect little of 1820s vocabulary; a
+*loose* view (ideas given, Joseph Smith putting them in his own words) would expect the wording, and
+perhaps the framing, of his own time. So the test only separates the readings if it can show
+something sharper than "it discusses these questions": that a mix of topics marks a decade, and
+that the book's mix marks the 1820s.
 
-*The check.* First the same thing on books whose date I know, 20 in each group. At least 12 of 20
-had to land within a decade of their print date, in every group.
+**Their way first.** Campbell gave no method. He read the list off the book. His way, made
+checkable: a written search rule for each of his twenty topics, a bar of 3 mentions per 100,000
+words for "it is there", and the 1830 text.
+
+Thirteen of his twenty are there. Seven are not, at that bar: infant baptism, the trinity,
+regeneration, justification, transubstantiation, penance and the call to the ministry. A rate over
+the whole book has a blind spot. Moroni 8 is entirely about infant baptism, but one short chapter
+spread over 276,143 words falls under the bar.
+
+**What I added.** The comparison Campbell didn't make. The same twenty rules, run on four bodies of
+religious print: England in the 1640s and 1650s, print of 1740 to 1769, American print of 1770 to
+1799, and American print of 1815 to 1829. The 1640s and 1650s were the years of the English Civil
+War, when every one of these questions was fought over in print.
+
+<!-- fig:bom103_campbell -->
+
+The 1640s cover Campbell's list as fully as the 1820s do: 13 of his twenty in each. Print of the
+mid-1700s covers 15, the late 1700s 11. As a list, it is not a fingerprint of the 1820s. One topic
+is different. Oath-bound secret societies, which Campbell called freemasonry, come up 14.5 times
+per 100,000 words in the book. No body of earlier print has more than 1.3. That fits the separate
+test of "secret combinations" (BOM-123), where American newspapers' use of the phrase jumps in 1828,
+in the anti-Masonic uproar that followed William Morgan's disappearance in 1826.
+
+**Can a mix of topics date a text?** That is the stronger form of Campbell's claim, and it needs a
+measuring stick that works on texts whose date is known before it is turned on the book. Three
+designs were tried. Each had to pass a known-answer check first, and the Book of Mormon was scored
+only if it did. None passed, and the book was never scored.
+
+*Design one: the nearest passages, by decade.* Take the book's passages on 17 debate topics, find
+the 100 nearest in meaning among 13 million passages of religious print from 1640 to 1829, and see
+which decade they pile up in, corrected for how much each decade printed. The check: twenty books
+from each of several decades, with at least 12 of 20 dated to within a decade of print.
 
 | Books printed in | Dated to within a decade |
 | --- | --- |
@@ -1296,21 +1798,22 @@ had to land within a decade of their print date, in every group.
 | 1820s | 5 of 20 |
 | 1780 to 1799, clean hand-typed text | 0 of 20 |
 
-Only one group made it. I did not run the Book of Mormon.
+One group of five passed. The reason is the shape of the library.
 
-*Why it failed.* The library is lopsided: 3.9 million religious passages from the 1820s, and only
-22,000 to 49,000 from each decade of the middle 1700s. Correcting for size made the thin decades
-win on a handful of neighbours. Nearly everything in modern spelling got dated to the 1750s, and
-the clean hand-typed texts were pulled there hardest. The 1830 text I hold is clean too. It would
-have landed in the 1750s whatever it says.
+<!-- fig:bom103_library -->
 
-**Design two: an even library.** Those two causes, and nothing else, got fixed. Search 1780 to 1829
-only, the issue's own scope. Use scanned text only in the library, so clean and scanned text aren't
-mixed. Give every decade exactly the same number of passages, so chance is a flat 20% per decade.
-I raised the bar (own or next-door decade at least 80%, own decade at least 40%) and said before
-running that if it missed, this way of doing it was finished.
+The 1820s hold 3.9 million religious passages; each decade from the 1710s to the 1770s holds
+22,000 to 49,000. Correcting for size let the thin decades win on a handful of neighbours. Most
+text in modern spelling was dated to the 1750s, and clean hand-typed text was pulled there hardest.
+The 1830 text of the Book of Mormon is clean text too, so it would have landed in the 1750s
+whatever it says.
 
-| Books printed in | Own or next-door decade | Chance |
+*Design two: an even library.* Those two faults were fixed and nothing else. The search was
+limited to 1780 to 1829, used scanned text only, and gave every decade the same number of passages,
+so chance is a flat one in five. The bar went up: own or next-door decade in at least 80 percent,
+own decade in at least 40.
+
+| Books printed in | Own or next-door decade | Expected by chance |
 | --- | --- | --- |
 | 1780s | 8 of 20 | 8 |
 | 1790s | 11 of 20 | 12 |
@@ -1320,90 +1823,118 @@ running that if it missed, this way of doing it was finished.
 | 1780 to 1809, clean hand-typed text | 3 of 20 | 10 |
 | Written before 1760, reprinted 1780 to 1829 | 15 of 20 land in the 1810s | |
 
-Now everything lands late instead of in the 1750s. The 1810s and 1820s books "pass" only because
-all books land there, including ones written a century earlier. Had I run the Book of Mormon it
-would have come out 1810s or 1820s, and so would a reprint of a sermon from 1700. The lean moved
-with the shape of the library; the date signal never showed up. Finding the nearest passages by
-meaning does not tell you when something was printed. I did not run the Book of Mormon, and that
-method was done.
+Everything now landed late. The 1810s and 1820s books "passed" only because all books land there,
+including works written a century earlier. A reprinted sermon from 1700 would have been dated to
+the 1810s, and so would the Book of Mormon, whatever its origin. Nearness in meaning follows the
+shape of the library, not the date of printing.
 
-One small thing did work, because it is only counting. Five of the book's doctrinal phrases, by
-decade, in 31,901 religious books:
+*Design three: the mix of topics, by era.* Back to what Campbell actually claimed: the agenda, not
+the individual questions. Thirty-nine topics, taken from surveys of sects written at the time
+(Pagitt 1645, Edwards 1646, Hannah Adams 1801 and 1817, John Evans 1807) rather than from the book.
+Six eras from 1640 to 1829 instead of decades, because the 1810s and 1820s could not be told apart.
+The check was stricter: known texts placed in their own era at least 55 percent of the time in every
+era (chance is about 17); old reprints must not land in the 1820s; the heresy catalogues of the
+1640s must land early; and Joseph Smith's own revelations of 1828 to 1835 must land late.
+
+It missed every bar. Known texts landed in their own era 20 to 50 percent of the time. The old
+reprints no longer landed late (1 of 20, against 15 of 20 in design two), but they scattered rather
+than landing in their authors' own eras. The heresy catalogues landed early 13 times in 20, short of
+the 14 the bar asked. Joseph Smith's revelations, cut into four blocks, were pulled early by their
+King James wording; one block of four landed where it should.
+
+**Do the rules catch the right passages?** A topic mix is only as good as the rules that count the
+topics. So for each of the 39 rules, 20 passages it caught in each of the six eras were read, 4,680
+in all, and for each the question was: is this passage really about the topic? The reading was done
+by an AI model, so this is simulated judging, with every answer kept. The bar, set before design
+three ran, was 0.8.
+
+<!-- fig:bom103_rules -->
+
+Two rules reach it: regeneration (0.84) and the trinity (0.80). The typical rule is right about
+half the time (0.51), in every era alike (0.43 to 0.53). The worst are the ones that sound most
+specific: "revelation has ceased" 0.08, who may baptize 0.10, the state of the soul after death
+0.17, and freemasonry and secret societies 0.24. In an old book, "masonry" is usually stone.
+
+To see whether the reader was simply strict, a second model (Opus) answered 300 of the same
+questions, drawn at random. It agreed on 95 percent (kappa 0.90) and said "on topic" just as often
+(52 percent against 53). This second reading was added after the first answers were in. The rules
+really do catch the wrong passage about half the time.
+
+That explains the three misses. A topic share built from rules that are half noise can't place a
+text in its era, whatever that era's real agenda was. It also put a question mark over the one
+positive sign. The book's 14.5 per 100,000 on secret societies comes from a rule that is right a
+quarter of the time in the library. So I read the book's own catches too.
+
+**The book's own secret-society passages, read.** The rule catches 40 passages in the 1830 text.
+Each went to the same model with the same question, word for word: is this passage about
+freemasonry or secret societies and their oaths? A passing mention that is about something else is
+no. This is simulated judging again. First a check: twelve passages I wrote for it, six about
+secret bands and their oaths (a band swearing by their heads to keep their signs, a lodge
+initiation, a sermon against secret combinations) and six that carry the same trigger words but are
+about something else (a stonemason on Solomon's temple, Moroni's open oath on the title of liberty,
+an army plundering a city in daylight, a general's secret plan of attack). The bar was 11 of 12. It
+got 12.
+
+Then the book. Twenty of the 40 are about oath-bound secret societies: Alma handing Helaman the
+Jaredite plates with the warning to keep back "these secret plans of their oaths and their
+covenants", the rise of Gadianton's band in Helaman, Giddianhi's letter as "governor of this secret
+society of Gadianton", Akish and the Jaredite combination in Ether 8 and 9. A second model (Opus)
+read the same 40 and agreed on 36 (kappa 0.80); both said yes to 18.
+
+So the rate halves: 7.2 passages per 100,000 words instead of 14.5, or 6.5 if both models must
+agree. The other 20 are not wrong in the way the library's misses were wrong. Not one is about
+stone or lodgings. Nearly all name the same secret bands, in a passage about something else: a war
+the robbers carry on, a judge who belongs to the band, a prophecy that the record will come forth
+"in a day when the blood of saints shall cry unto the lord, because of secret combinations". A few
+use "secret abominations" in a list of sins, where no society may be meant at all.
+
+The earlier print gets the same correction, though only roughly: each body's rate times the share
+of the rule's catches judged on topic in that era of the library. Print of the 1640s and 1650s and of
+1740 to 1769 stay at 0 (the rule was never right there). American print of 1770 to 1799 goes from
+1.3 to 0.85, print of 1815 to 1829 from 0.33 to 0.17. The book, at 7.2, is still more than eight
+times the highest.
+
+What each reading expects is the same as before. On the believing reading, the book warns its
+latter-day readers about secret combinations because its writers saw them destroy two peoples
+(Ether 8:21-24 says so directly). On the 1820s reading, the theme is there because Morgan's
+disappearance in 1826 put oath-bound societies at the centre of every New York argument. The
+reading settles a smaller question: whether the book really does dwell on the subject, or whether a
+loose rule only made it look that way. It really does. Half of what the rule caught is the subject
+itself, and the rest is the same subject in passing. Which reading explains it is the question
+BOM-123 takes up, by the dates of the phrase in print.
+
+**Five phrases, counted.** One small piece is plain counting and needs no rule: five of the book's
+doctrinal phrases, by decade, in 31,901 religious works.
 
 | Phrase (times in the Book of Mormon) | In print from | In the 1820s |
 | --- | --- | --- |
 | infinite atonement (3) | one book in the 1670s, then the 1730s on | a little above earlier decades |
 | plan of salvation (3) | 1740s | steady since the 1750s |
-| probationary state (3) | 1740s | steady since 1800 |
+| probationary state (3) | a few uses from the 1670s; regular from the 1740s | steady since 1800 |
 | demands of justice (4) | 1640s | commonest in the 1720s and 1740s |
 | fall of man (5) | throughout | |
 
 None of the five is new in the 1820s. That neither supports nor undoes Campbell. He said the book
 took sides in the arguments of his day, not that it coined their words.
 
-**Design three: back to the claim.** After two misses the owner asked me to go back to what
-Campbell actually said. A research pass by an AI agent read his review again and made the point I
-had skipped: he dated the book's *agenda*, the mix of questions, and every side agrees each question
-on its own is old. So two parts: first his list his way, then a test of the mix.
+**What it means, and what it doesn't.** Campbell's list, as a list, is not a mark of the 1820s:
+English print of the 1640s covers it as fully. Most of it is what Protestants argued about for two
+hundred years, so finding these questions in the book fits an 1820s writer and an ancient record
+written for a later day equally well. The one topic on his list that is new in the book's era is the
+secret society, and that is where a test can say more (BOM-123).[[ref:data/lab/debates/check.json]][[ref:data/lab/debates/check_v2.json]][[ref:data/lab/debates/replication_v3.json]][[ref:data/lab/debates/precision_v3.json]]
 
-*His list, his way.* Is each of his twenty topics in the 1830 text, by a written rule? Thirteen are.
-Seven are not there at any real rate (under 3 mentions per 100,000 words): infant baptism, the
-trinity, regeneration, justification, transubstantiation, penance and the call to the ministry.
-Then the comparison he didn't make. Of his twenty, religious print of the 1640s holds 13, the 1740s
-to 60s 15, the late 1700s 11, and American print of 1815 to 1829, 13. The 1640s cover his list as
-fully as the 1820s do. One topic is different: oath-bound secret societies, which he called
-freemasonry. The book has 14.5 per 100,000 words; no earlier body has more than 1.3. That fits the
-"secret combinations" test, where the newspapers jump in 1828.
+The stronger claim, that the book's mix of topics dates it, could not be tested, because no
+measuring stick built here could date texts whose dates are known. The failure is informative in
+one direction: if dated texts can't be placed by the doctrines they discuss, then "it discusses the
+questions of the 1820s" can't carry the weight Campbell put on it. But the same goes for the reply.
+"These are timeless questions" can't be shown this way either. Neither reading gains or loses here.
 
-*The mix.* Take 39 topics from surveys of sects written at the time (1645, 1646, 1801, 1807, 1817),
-not from the book, silences included. Ask whether a text's mix of topics places it in its era, with
-six eras from 1640 to 1829 instead of decades, because a first look showed the 1810s and 1820s
-can't be told apart. Its check was tougher than before: own era at least 55% in every era, old
-reprints must not land late, the 1640s heresy catalogues must land early, and Joseph Smith's own
-revelations of 1828 to 1835 must land late.
-
-It missed every bar. Known texts landed in their own era 20 to 50 percent of the time; chance was
-about 17%. The old reprints no longer landed late (1 of 20, against 15 of 20 before), which fixed
-the second design's fault, but they scattered instead of landing in their authors' eras. Joseph
-Smith's revelations were pulled early by their King James wording, one block of four landing where
-it should. One thing I should say plainly: the topic rules were run as written, not first checked
-by reading samples of what they catch. Those 4,680 readings are prepared and haven't been done.
-Whether checked rules would pass is unknown. I didn't score the book.
-
-**What it means, and what it doesn't.** Three designs, three misses. I think that is itself the
-finding, and it is about the claim more than about my tools. If texts whose dates I know can't be
-placed by which doctrines they discuss, then "it discusses the questions of the 1820s" can't carry
-the weight Campbell put on it. Neither can "these are timeless questions" be shown this way. His
-list, as a list, is not a fingerprint of the 1820s; most of it is what Protestants argued about for
-two hundred years. The one topic that really is new in the book's era is the secret societies.
-
-**The rules, read at last (2026-12-03).** I'd said the topic rules were never checked by reading
-what they catch. So I read them. For each of the 39 topics, 20 passages a rule caught in each of
-the six eras, 4,680 in all. For each one, a model was asked one thing: is this passage really about
-the topic, or just passing through it? (Simulated judging, every reply readable.) The bar, set
-before the third design ran, was 0.8.
-
-Two rules passed: regeneration (0.84) and the trinity (0.80). The typical rule was right about half
-the time (0.51), in every era alike (0.43 to 0.53). The worst were the ones that sound most
-specific: "revelation has ceased" 0.08, who may baptize 0.10, the state of the soul after death
-0.17, and freemasonry and secret societies 0.24. "Masonry" in an old book is usually stone.
-
-Was the reader just strict? A second model (Opus) answered 300 of the same questions, drawn by
-seed. It agreed on 95% of them (kappa 0.90) and said "on topic" just as often (52% against 53%). I
-added that check after the first answers were in, and say so. So the rules really do catch the
-wrong passages about half the time.
-
-That explains the three misses better than anything I'd said before. A topic share built from rules
-that are half noise can't place a text in its era, whatever the era's real agenda was. It also
-weakens the one positive sign: the book's 14.5 per 100,000 on secret societies came from a rule
-that is right a quarter of the time in the library. The book's own hits weren't read here, so that
-number is unchecked too.
-
-**What's left.** Rewriting 37 rules and rerunning Part A, the card's own next step, would be
-decided after seeing these scores. That one is the owner's call, as is Part B: which side the book
-takes on each question, which the card made wait on Part A passing. Vogel's chapter, once bought.
-Commands: `python -m lab.debates3 precision-score`, `precision-agree`
-(`data/lab/debates/precision_v3.json`).
+**What's left.** Rules that pass the reading bar: 37 of the 39 rewritten and read again, and the
+third design rerun. Because that would be decided after seeing these scores, it is labelled post
+hoc. Only then, which side the book takes on each question, the part of the design that waits on a
+passed check. Vogel's narrower
+form, his anti-Universalist passages in *New Approaches to the Book of Mormon* (1993), set against
+the library's Universalist and anti-Universalist writing.
 
 ### Chiasmus, with something to compare it to (BOM-107)
 
@@ -1486,17 +2017,39 @@ Nivre; Schneider and others) as a second rule.
 ### Other books that were dictated or "received" (BOM-125)
 
 **The claim.** Brian Hales made the case most fully in 2019, in *Dialogue* and again in
-*Interpreter*: the Book of Mormon is unlike other books that were dictated, channelled or said to
-be given by a spirit. It is longer, more complex, and was produced faster by a man with less
+*Interpreter*: the Book of Mormon is unlike other books that were dictated, channelled, or said to
+be given by a spirit. It is longer, more complex, and was produced faster, by a man with less
 schooling. His figures for the book: 269,528 words, a reading level of about grade 11, 5,600 to
-5,900 different words, 337 names. Scott Dunn argued the other side in 2002: automatic writing and
-trance dictation do produce long, complex books from people with little schooling, so the Book of
-Mormon is not unique in that way.
+5,900 different words, 337 names. Scott Dunn had argued the other side in 2002 ("Automaticity and
+the Dictation of the Book of Mormon", in *American Apocrypha*): automatic writing and trance
+dictation do produce long, complex books from people with little schooling, so the Book of Mormon
+is not unique in that way.
 
-**Their way first.** Hales compared sixteen channelled texts by length, by how they were produced,
-and by their makers' schooling. I could not get his table of sixteen, only his summary figures, so
-his comparison itself is not rerun. What I could do was count his numbers for the Book of Mormon
-again, on the 1830 text, with the rules written down:
+**The logic.** Many people have produced books they said came from outside themselves: Emanuel
+Swedenborg's visions, the spirit "Patience Worth" dictating novels through Pearl Curran, Andrew
+Jackson Davis's trance lectures. If the Book of Mormon is one more of these, an ordinary human
+process can explain how it was made. Hales's argument is that it stands apart from all of them, so
+that explanation falls short. Dunn's is that it falls within their range.
+
+**What each reading expects.** For Latter-day Saints, the book is a translation of an ancient
+record, made by the gift and power of God. Hales's argument expects it to stand above the other
+received books in length, complexity and richness. A believing reader need not expect rich
+English, though: the book speaks of its own "plainness" (2 Nephi 25 and 31), and a translation
+can be plain.
+
+For readers who take the book as written in the 1820s, it was dictated at speed by a young man
+with little schooling, leaning on the King James Bible. That expects a narrow vocabulary, much
+repetition and borrowed phrasing, within the range of the other received books or at its plain
+end.
+
+Hales's case rests on several legs: length, complexity of language, the plot holding together,
+speed, and the dictator's schooling. This test can measure the language. It cannot measure the
+others.
+
+**Their way first.** Hales compared sixteen channelled texts by length, by how they were produced
+and by their makers' schooling. The comparison here is not his sixteen; his list with figures for
+each would be needed to rerun his comparison itself. What can be checked is his count for the Book
+of Mormon, on the 1830 text, with the rules written down:
 
 | | Hales | Counted here |
 | --- | --- | --- |
@@ -1506,108 +2059,144 @@ again, on the 1830 text, with the rules written down:
 | Reading grade | about 11 | 15.6 |
 
 The first three come out close. The reading grade does not, and the reason is printing, not
-writing. The 1830 printer ran clauses together into very long sentences, 39.9 words on average,
-and reading-grade formulas count sentence length. Hales used a modern edition.
+writing. The 1830 printer ran clauses together into very long sentences, and reading-grade
+formulas count sentence length. Hales used a modern edition, with shorter sentences.
 
-**What I tried.** Hales's comparison is length and schooling. Dunn's is a list of cases. Neither
+**What I added.** Hales's comparison is length and schooling. Dunn's is a list of cases. Neither
 puts the books on one scale. So I collected 23 long books that were dictated or said to be
 received, and measured every one the same way, 20,000 words at a time: Milton's *Paradise Lost*
-(dictated blind), five works of Swedenborg, Andrew Jackson Davis's *Principles of Nature*, the
-first volume of *Oahspe*, the Koran in Sale's English, Mary Baker Eddy, two Patience Worth novels,
-three late novels Henry James dictated, Scott's *Bride of Lammermoor*, and the English prophets
-Southcott, Brothers and Wroe, among others. The measures: how many different words, sentence
-length, reading grade, names, how often the text repeats its own six-word phrases, and how much of
-it is in King James phrasing.
+(dictated after he went blind), five works of Swedenborg, Davis's *Principles of Nature*, the first
+volume of *Oahspe*, the Koran in Sale's English, Mary Baker Eddy's *Science and Health*, two
+Patience Worth novels, three late novels Henry James dictated to a typist, Scott's *Bride of
+Lammermoor* (dictated during an illness), and the English prophets Joanna Southcott, Richard
+Brothers and John Wroe, among others. The measures: how many different words, sentence length,
+reading grade, names, how often the text repeats its own six-word phrases, and how much of it is
+in King James phrasing.
 
 **The check.** Before the Book of Mormon was measured, each measure had to get known cases right.
 The six McGuffey readers, graded first to sixth by their compiler, plus Gibbon above them, had to
 come out in order. They did, on every vocabulary and sentence measure (rank correlation 0.93 to
-1.00, bar 0.85). The name count had to track the number of people and places a Bible
-reference database gives for each book of the King James Bible; it did (0.99). And when I planted
-repeated phrases and King James verses into Gibbon and the sixth reader, the measures had to find
-them; they recovered 97 to 101 percent.
+1.00; the bar was 0.85). The name count had to track the number of people and places a Bible
+reference database gives for each book of the King James Bible; it did (0.99). And when repeated
+phrases and King James verses were planted into Gibbon and the sixth reader, the measures had to
+find them; they recovered them in full (median 100 percent; every run between 95 and 101).
 
-**What failed, and what I did about it.** One measure missed. I had a second way of counting
-names, counting only names that turn up at least twice. It tracked the Bible database in order
-but came out at about half its totals, short of the bar I had written down. So I dropped it. I did
-not adjust it until it passed. Ten measures were left.
+**What failed, and what changed.** One measure missed. A second way of counting names, counting
+only names that turn up at least twice, tracked the Bible database in order but came out at about
+half its totals, short of the bar set in advance. It was dropped, not adjusted until it passed.
+Ten measures were left.
 
-**The result.**
+**The result.**[[ref:data/lab/reruns/dictated_texts/result.json]][[ref:data/lab/reruns/dictated_texts/check.json]]
 
-| Measure | Book of Mormon | The 23, middle | The 23, lowest to highest |
+| Measure, per 20,000 words | Book of Mormon | The 23, middle | The 23, lowest to highest |
 | --- | --- | --- | --- |
-| Different words in 20,000 | 1,679 | 2,625 | 1,672 to 4,226 |
+| Different words | 1,679 | 2,625 | 1,672 to 4,226 |
 | Words per sentence | 39.9 | 24.4 | 11.3 to 44.8 |
 | School grade needed to read it | 15.8 | 10.3 | 4.1 to 18.3 |
-| Names in 20,000 words | 75 | 106 | 30 to 442 |
+| Names | 75 | 106 | 30 to 442 |
 | Share of words in King James phrases | 24% | 2% | 0.4% to 26% |
 | Share that repeats its own earlier phrases | 7.0% | 0.9% | 0 to 4.5% |
 
-On eight of ten measures the Book of Mormon is inside the range of the other received books. On
-two it is outside, and both point the same way. Its vocabulary is the second narrowest of all 24,
-next to Swedenborg's *Divine Love and Wisdom* (1,672). On one version of the vocabulary count it
-falls below the lowest received book by two and a half words. And it repeats its own six-word
-phrases more than any of them. A typical book in the library uses 3,753 different words in 20,000.
-The Book of Mormon uses 1,679. Its King James share is second only to Richard Brothers.
+<!-- fig:bom125_measures -->
 
-For scale: two Bible-style books of the 1810s and 1820s that were long enough use 2,387 to 2,555
-different words in 20,000. Joseph Smith's other dictated texts, pooled, use 1,918, with 17 percent
-King James phrasing.
+On eight of the ten measures the Book of Mormon is inside the range of the other received books.
+On two it is outside, and both point the same way. Its vocabulary is the second narrowest of all
+24, next to Swedenborg's *Divine Love and Wisdom* (1,672 different words in 20,000), and on the
+5,000-word version of the count it falls below the lowest received book by two and a half words.
+And it repeats its own six-word phrases more than any of them. A typical book in the library uses
+3,753 different words in 20,000; the Book of Mormon uses 1,679. Its King James share is second only
+to the English prophet Richard Brothers.
 
-**What it means, and what it doesn't.** By these counts the book is not more complex than other
-dictated and received books. It is a long book made from few words, much repeated, with a quarter
-of it in the Bible's phrasing. That cuts against the part of Hales's case that rests on
-complexity of vocabulary and sentences.
+The sentence and grade measures read the 1830 punctuation, so the book's high grade belongs to
+the printer as much as to the dictation.
 
-It does not answer the rest of his case. His strongest points are things this cannot count: the
-plot holding together across 265,000 words, the flashbacks, the speed of dictation. I did not
-compute speed; no dated record was given to the test, and I won't take one from memory. Ten
-measures are also really about five families of measure, so "eight of ten" is less independent
-than it sounds. And the 23 are my list, not his sixteen. *A Course in Miracles* and the Seth books
-are under copyright and not held. *The Urantia Book* is left out until I decide about it. *Oahspe*
-is the first of seven volumes.
+For scale, the books closest to it in repeating themselves are not received books but
+imitations of the Bible. Two Bible-style books of the 1810s and 1820s that were long enough use
+2,387 to 2,555 different words in 20,000 and repeat their own phrases 5 to 8 percent of the time
+(the book: 7.0). Joseph Smith's other dictated texts, pooled, use 1,918 different words, repeat
+themselves 6.8 percent of the time, and are 17 percent King James phrasing.
 
-**One more text, added later.** *The Urantia Book* (1955) was left out at first because its copyright
-was disputed. A US court held it invalid, and the foundation that publishes it gives it away, so
-in November I added it, after the first result. It changed nothing. It is the richest vocabulary in
-the set, 3,042 different words in a 20,000-word stretch against the Book of Mormon's 1,679, so it
-widens the range on the far side. The book stays inside on the same eight measures and outside on
-the same two. The first result is kept as it was; this one sits beside it.
+*The Urantia Book* (1955) was added after the first result, once its copyright position was clear
+(a US court held the copyright invalid, and its publisher gives the text away). It is reported
+beside the first result, not merged into it. Its vocabulary, 3,042 different words in 20,000, is
+in the upper third of the set. With it, the book stays inside on the same eight measures and
+outside on the same two.
 
-**What's left.** Hales's own table of sixteen, the rest of *Oahspe*, a modern-punctuated Book of
-Mormon for the sentence measures, and the same measures on the book's own parts.
+**What it means, and what it doesn't.** By these counts the Book of Mormon is not more complex
+than other dictated and received books. It is a long book made from few words, much repeated,
+with a quarter of it in the Bible's phrasing. In how much it repeats itself, it sits with Joseph
+Smith's other dictations and with imitations of the Bible rather than with the received books. That cuts
+against the part of Hales's case that rests on the complexity of the vocabulary and sentences.
+
+It does not answer the rest of his case. His strongest points are things this test does not
+count: the plot holding together across 265,000 words, its flashbacks, and the speed
+of dictation, roughly April to June 1829. Speed is not measured here: it would need a dated
+record of how each of the 23 books was produced, set beside the book's. A believing reader can also note that a plain,
+repetitive English is what the book says of itself, and that a translation's vocabulary tells
+little about its source. A reader who takes it as an 1820s composition can note that its language
+is what a fast, Bible-steeped dictation would produce. The measures do not choose between those.
+
+Limits of the evidence: ten measures are really about five families, so "eight of ten" is less
+independent than it sounds. The 23 are a chosen list, not Hales's sixteen. Twentieth-century
+channelled books still in copyright, such as *A Course in Miracles* and the Seth books, are not
+in it. *Oahspe* is represented by its first volume.
+
+**What's left.** Hales's own list of sixteen, measured the same way. The rest of *Oahspe*. A
+modern-punctuated text of the Book of Mormon for the sentence and grade measures, to set beside
+Hales's grade 11. The same measures on the book's own parts.
 
 ### The geography (BOM-116)
 
-**The claim.** People have fitted the book's lands to southern Mexico and Guatemala (John
-Sorenson, 1985 and after, with the Isthmus of Tehuantepec as the narrow neck), to western New York,
-to the Mississippi valley (the "Heartland"), and to the whole hemisphere with Panama as the neck.
-Behind all of them sits a second claim. John Clark in 1989 and Sorenson in 2000 built a map from the
-text alone, before putting it on any real ground. Clark boiled it down to ten points: a narrow neck
-between an east sea and a west sea, the river Sidon running from a southern wilderness, Nephi
-in a highland about three weeks' travel south of Zarahemla, and so on. Their point is that hundreds
-of scattered passages in a long dictated book never contradict that map. Critics answer that a
-careful storyteller can keep an invented map straight, and that the Mexican fit needs the book's
-"north" turned by 45 to 90 degrees.
+**The claim.** The Book of Mormon describes its lands in hundreds of scattered remarks: a narrow
+neck of land between an east sea and a west sea, a river Sidon running north from a southern
+wilderness, cities "up" from other cities, journeys of so many days. People have fitted these to
+real ground in several places. John Sorenson (*An Ancient American Setting*, 1985, and later
+books) put them in southern Mexico and Guatemala, with the Isthmus of Tehuantepec as the narrow
+neck; that is the view of most Latter-day Saint scholars who have written on it. Others put them in
+western New York, in the Mississippi and Ohio valleys (the "Heartland" model, promoted since the
+2000s), or across the whole hemisphere with Panama as the neck. The Church itself takes no
+position on where the events took place.
 
-**Their way first.** There is no number to rerun here. On every side, the method is to read the
-verses, draw a map, and compare it with a region point by point. Nobody has counted how many other
-regions would fit as well. Sorenson's place-by-place placements are in books I have not bought, so
-his model is not replicated until those are bought. Clark's ten points I keyed by hand from his
-1989 article, and I come back to them below.
+Behind all of these sits a second claim. John Clark (1989) and Sorenson (*Mormon's Map*, 2000)
+built a map from the text alone before putting it on any real ground. Clark reduced it to ten
+points: the neck between two seas, the Sidon flowing from the south, the land of Nephi in a
+highland about three weeks' travel south of Zarahemla, and so on. Their point is that a long book
+dictated in about three months, with scattered remarks about places, never contradicts that map.
 
-**What I tried first.** One fixed rule pulled out every sentence that places one named place
-against another: north of, up from, by the sea, near, so many days' journey. Then, for a region, a
-program found the best real towns for each place, and I compared the region's score with about 400
-random patches of the earth. If Mexico or New York beat nearly all the random patches, that would
-mean something.
+**The logic.** There are two arguments here, and they work differently. The first is fit: if the
+book's geography matches region X much better than it matches other regions, that is evidence for
+a real setting in region X. The second is consistency: if the remarks never contradict each other,
+that is evidence that the writer had a real map in mind. Critics answer the first by noting that
+the Mexican fit needs the book's "north" turned by 45 to 90 degrees, and the second by noting that a
+careful storyteller can keep an invented map straight.
 
-**The check.** First, texts where I know the answer. Step one worked. Put the Bible's places at
-their true coordinates and 71 percent of its statements hold, against 29 percent when the same
-places are scattered at random. So the sentences do carry real geography.
+Both arguments need a comparison that has not been made. A fit means something only if other
+regions fit worse. Consistency means something only if invented geographies contradict themselves
+more often than real ones.
 
-Step two did not work. Each text had to pick out its own region ahead of 95 percent of the random
-ones.
+**What each reading expects.** On the believing reading the book describes real places, so its
+statements should fit one region much better than the rest of the earth, and should rarely
+contradict each other. The settings believers propose disagree about which region; a working test
+would separate them. On the nineteenth-century reading the map was imagined. It could still be
+consistent, if it was small or planned with care, but it should not fit one real region much
+better than others. Neither prediction can be checked until the method passes on texts whose
+setting is known.
+
+**Their way first.** On every side the method is to read the verses, draw a map, and compare it
+with a region point by point. None of it is a count, so there is no number to rerun. Clark's ten
+points were keyed by hand from his 1989 article. Sorenson's Mesoamerican placements, city by city,
+are in *An Ancient American Setting* and *Mormon's Codex*, which are not among the sources here.
+His *Mormon's Map*, which is, deliberately stays with the text and places nothing on real ground.
+
+**First design: a map of towns.** One fixed rule pulled out every sentence that places one named
+place against another: north of, up from, by the sea, near, so many days' journey. For a region, a
+program then found the best real towns for each place, and the region's score was compared with
+about 400 random patches of the earth.
+
+**The check.** Texts whose setting is known came first. Step one worked: with the Bible's places at
+their true coordinates, 71 percent of its statements hold, against 29 percent when the same places
+are scattered at random. So the sentences carry real geography. Step two was the real test. Each
+text had to pick out its own region ahead of 95 percent of the random ones.
 
 | Text | Its real region | Random regions that fit as well or better |
 | --- | --- | --- |
@@ -1617,326 +2206,390 @@ ones.
 | Clavigero's history of Mexico | Mexico | 50 |
 | Ramsay's American Revolution | Philadelphia | 327 |
 
-**Why it failed, and what I changed.** With a few hundred towns to choose from, the program could
-make almost any set of directions fit almost anywhere. The random patches scored about as well as
-the true region in every text. I didn't loosen the bar until the Bible passed; that would have been
-fitting the check to its answer. (Tests written after the first run did find a bug, "from the land
-of A" being missed, and I fixed it and reran. It missed by the same margin.) So the Book of Mormon
-was not scored against any region.
+None passed. With a few hundred towns to choose from, the program could make almost any set of
+directions fit almost anywhere. The bar was not loosened until the Bible passed; that would have
+fitted the check to its answer. So the Book of Mormon was not scored against any region.
 
-What I could still say about the book's own statements: the rule found 33 of them about 23 places,
-and none contradicts another. But they are few. The rule only reads sentences that name both
-places, so it misses the long description in Alma 22. It also took Teancum and Moroni for places.
-And the book is thin on directions to start with: 8.4 compass words per 10,000, against 23 to 37
-in Lewis and Clark, Pike and Carver.
+What the rule found in the book: 33 statements about 23 places, none contradicting another. That
+is few. The rule reads only sentences that name both places, so it misses the long description in
+Alma 22. Too few statements, read too crudely, against
+a map of towns that gave the program too much freedom.
 
-That told me what was wrong. Too few statements, read too crudely, against a map of towns that
-gave the program too much freedom. So I tried again.
+**Second design: real terrain, and a different question.** This time a model read every passage
+with a place in it (simulated reading) and turned each into a typed statement: north of, up from,
+by the sea on which side, a river running from here to there, so many days' travel. A program then
+laid the places out on real coastlines, rivers and elevation (Natural Earth and NOAA's ETOPO, both
+public), on circles of land the size the story covers. The question became: on how many circles
+on Earth can the whole map hold at once? If almost none, a fit means something. If a quarter of the
+earth, a fit is cheap. That is exactly what a "fits region X" claim needs and never reports.
 
-**A second design, on real terrain.** This time a model read every passage with a place in it
-(simulated reading) and turned each into a typed statement: north of, up from, by the sea on which
-side, a river running from here to there, so many days' travel. Then a program laid the places out
-on real coastlines, rivers and elevation (Natural Earth and NOAA's ETOPO, both public), on circles of
-land the size the text covers. The question changed slightly, and on purpose: not "which region
-fits best" but "how many circles on Earth could hold the whole map at once?" If almost none can, a
-fit means something. If a quarter of the earth can, a fit is cheap. That still answers the
-original question, because it is exactly what a "fits region X" claim needs and never reports.
-
-Before the Book of Mormon, five texts whose setting is known had to pass: the Bible's narrative
-books, Josephus, Xenophon's march, Lewis and Clark, and *The Late War*. Each had to fit its own
-region and fit at most 5 percent of the earth. And Clark's own method, tried on the Bible, had to
-rebuild three plain features of Palestine.
+Five known texts had to pass first: the Bible's narrative books, Josephus, Xenophon's march, Lewis
+and Clark, and *The Late War*. Each had to fit its own region and at most 5 percent of the earth.
+And Clark's own method, tried on the Bible, had to rebuild three plain features of Palestine.
 
 None passed.
 
-| Text | Circle size | Share of the earth's circles it fits | Its own region? |
-| --- | --- | --- | --- |
-| The Bible's narrative | 1,200 km | 58% | yes |
-| Josephus, *War* | 4,800 km | 96% | yes |
-| *The Late War* | 2,400 km | 93% | yes |
-| Xenophon | 4,800 km | 12% | no |
-| Lewis and Clark (338 statements) | 4,800 km | 0 of 25 | no |
+<!-- fig:bom116_fit -->
 
-Two more things failed. When the model read the same passages twice in different formats, the two
-readings agreed barely better than chance (kappa 0.26, against a bar of 0.7). And Clark's method on
-the Bible rebuilt one of the three Palestine features (the Jordan running south into the Salt Sea),
-not the sea to the west or the hill country up from Jericho.
+The Bible's narrative fits 58 percent of the earth's circles, Josephus 96 and *The Late War* 93.
+Xenophon fits 12 percent but not his own route. Lewis and Clark, with 338 statements, fits nowhere,
+its own country included. Two more parts failed. When the model read the same passages twice in
+different formats, the two readings agreed barely better than chance (kappa 0.26, against a bar of
+0.7). And Clark's method on the Bible rebuilt one of the three features of Palestine (the Jordan
+running south into the Salt Sea), not the sea to the west or the hill country up from Jericho.
 
-**The result.** The Book of Mormon was not scored on fit, either way. I got some side facts without
-needing the reading. On Clark's own scale for the narrow neck, about 4 days' travel at 15 to 40 km a
-day, no proposed isthmus fits across his east-west axis: Tehuantepec is 245 km across, Panama 231
-km east to west, Niagara 272. Most of Clark's points cannot be graded at all without Sorenson's
-placements. And the radiocarbon databases hold 5 dates from 1000 BC to AD 1000 within 300 km of
-Tehuantepec, 0 near Panama and 398 near the Great Lakes, so dated occupation cannot be compared
-fairly between the settings with open data.
+The two failures explain each other. The more a text says, the more chances one misread statement
+has to rule out every place, its own included; that is what happened to Lewis and Clark. The less
+it says, the more places it fits. So the count measured how much each text says and how well it
+was read, not where it is set.
 
-**What it means, and what it doesn't.** I think the two failures are the finding. The more a text
-says, the more chances one misread statement has to rule out every place, its own included. That is
-what happened to Lewis and Clark. The less it says, the more places it fits. So the count measured
-how much each text says and how well it was read, not where it is set.
+**Consistency.** The second half of the design asked the other question: do real geographies
+contradict themselves less often than invented ones? The model read every place passage in seven
+real first-hand accounts and ten invented stories. The real ones gave plenty: Park's African
+travels 308 statements, Pike 158, the Bible's narrative 104. The invented ones gave almost
+nothing: *Gulliver* 9, *Treasure Island* 2, the Oz books 2 and 1, Spalding's manuscript 4. Only
+*The Mysterious Island*, with 16, gave enough for a single chance to contradict itself.
 
-For the debate: "the geography fits region X" needs two things nobody has shown, for any region, on
-any side. One is a reading of the book's statements that two readers agree on. The other is a scale
-at which even the Bible picks out Palestine from the rest of the world. That applies equally to the
-claim that it fits nowhere.
+So invented worlds were chosen for their geography. Thirty works were screened by a plain count of
+phrases like "north of", "to the west" and "days' journey", and the nine that state directions most
+often were read: Burroughs's Caspak, Pellucidar and later Barsoom books, Joseph Hall's *Discovery
+of a New World* (1613), *Symzonia* (1820), Verne's *Off on a Comet*, William Morris's *The
+Sundering Flood* and *The Roots of the Mountains*, and *The Worm Ouroboros*. They said more: *The
+Worm Ouroboros* 70 statements, Hall 37, *The Roots of the Mountains* 23. Most still gave a
+handful: *Symzonia* 1, Caspak 6, *Off on a Comet* 8.
 
-**What's left, and in progress.** The second design has one more part, and it is running now. It
-asks a different question: do real maps contradict themselves less often than invented ones
-(*Gulliver*, *Treasure Island*, *The Mysterious Island*, Spalding's manuscript)? It has its own
-check: real and invented maps have to separate cleanly before the Book of Mormon is placed between
-them. A model is reading those texts now (3,687 questions, then 467 on the book). After that,
-Sorenson's placements, once the books are bought.
+<!-- fig:bom116_statements -->
 
-**The consistency half, read.** The other half of the second design asked a different question:
-do real maps contradict themselves less than invented ones? Supporters often say the book's
-geography is remarkably consistent. That only means something if invented geographies are not.
+The check needed six invented worlds with a measurable rate of self-contradiction, and got three.
+Real and invented maps did not separate either: an AUC of 0.71 pooled and 0.61 for the new worlds
+alone, against a bar of 0.8. A second, blind reading of a sample of each text agreed with the first
+only weakly, with kappa from 0.63 (Pellucidar) down to about zero (*The Roots of the Mountains*).
+Morris's medieval world of dales, fords and burgs is hard to pin down even for a careful reader.
+So "this map contradicts itself" is partly the reader's uncertainty, not the author's.
 
-The model read every place passage in seven real first-hand travel accounts and ten invented
-stories. The real ones gave plenty: Park's African travels 308 statements, Pike 158, the Bible
-narrative 104. The invented ones gave almost nothing. *Gulliver* 9 statements. *Treasure Island*
-2. The Oz books 2 and 1. Spalding's manuscript 4. Only *The Mysterious Island*, with 16, gave
-enough for even one chance to contradict itself. The check needed six of each with a measurable
-rate and got seven real and one invented, so it gives no verdict.
+The Book of Mormon gave 29 statements, 2 chances to contradict, and no contradictions. With no
+working comparison, that cannot be called either usual or unusual.
 
-That is the finding. Invented stories in this set barely describe their geography at all, so
-"the Book of Mormon's geography never contradicts itself" has nothing to be compared with here. The
-book gave 29 statements, 2 chances to contradict, and 0 contradictions. A real comparison needs
-invented worlds that are described in detail, the kind built on purpose with maps.
+**A side fact.** It needs no reading. The open radiocarbon
+database p3k14c holds 5 dates from about 1000 BC to AD 1000 within 300 km of Tehuantepec, none near
+Panama, 398 near the Great Lakes and 970 in the Heartland. That reflects where dating has been
+collected and shared, not where people lived; the database cannot be used to compare dated
+occupation between the settings.
 
-**Invented worlds chosen for their geography (2026-12-02).** So I went looking for exactly those.
-This time I picked invented worlds by how often they state directions: a plain count of phrases
-like "north of", "to the west" and "days' journey", done before any reading. Thirty works were
-screened and nine passed: Burroughs's Caspak, Pellucidar and later Barsoom books, Hall's *Discovery
-of a New World* (1613), *Symzonia* (1820), Verne's *Off on a Comet*, William Morris's *The Sundering
-Flood* and *The Roots of the Mountains*, and *The Worm Ouroboros*. Card written first. The model
-read every place passage in them (2,118 questions, simulated judging, every reply readable).
+**What it means, and what it doesn't.** Neither argument could be tested, and the reason applies to
+every side. "The geography fits region X" needs two things no one has shown for any region: a
+reading of the book's statements that two readers agree on, and a scale at which even the Bible
+picks out Palestine from the rest of the world. That applies equally to the claim that it fits
+nowhere, and it applies to the Mesoamerican and Heartland models alike. "The geography never
+contradicts itself" needs invented worlds that say enough to contradict themselves, and even
+invented worlds chosen for their geography rarely do. The book's 29 statements with no
+contradiction stand as a fact about the book, with nothing yet to compare them to.[[ref:data/lab/setting/geography2/check.json]][[ref:data/lab/setting/geography2/result_invented_added.json]]
 
-They did say more. *The Worm Ouroboros* gave 70 statements, Hall 37, *The Roots of the Mountains*
-23. But most still gave a handful: *Symzonia* 1, Caspak 6, *Off on a Comet* 8. With the old and new
-together, only three invented worlds had a measurable rate, against the six needed. Real and
-invented maps didn't separate either (AUC 0.71 pooled, 0.61 for the new ones alone; the bar was
-0.8). So again, no verdict, and the Book of Mormon isn't placed.
-
-One more thing showed up. A second, blind reading of a sample of each text agreed with the first
-only weakly: kappa from 0.63 (Pellucidar) down to about zero (*The Roots of the Mountains*).
-Morris's medieval geography of dales, fords and burgs is hard even for the model to pin down. So
-"this map contradicts itself" is partly the reader's uncertainty, not the author's.
-
-That closes this half on the Mac. The book's 29 statements with no contradiction can't be called
-unusual or usual: even invented worlds chosen for their geography rarely say enough to test.
-Commands: `python -m lab.geography2 windows-added`, `jobs-added`, then `run-added`
-(`data/lab/setting/geography2/result_invented_added.json`).
-
-
+**What's left.** A human reading of the book's geography to set beside the model's: *Mormon's
+Map* and Clark's key are two, and agreement with them would test the reading directly. Sorenson's
+Mesoamerican placements, city by city, so his model can be graded on its own terms. Invented worlds
+built with maps on purpose and described at length, as the consistency comparison needs.
 
 ### "Secret combinations" (BOM-123)
 
-**The claim.** The Book of Mormon calls the Gadianton robbers a "secret combination". In September
-1826 William Morgan vanished in western New York after threatening to print the Masons' secrets,
-and the anti-Masonic movement began. Dan Vogel argued in 1989 that around 1830 the phrase meant
-Freemasonry "almost exclusively", so the robbers echo the anti-Masonic years. Daniel Peterson
-(1990, 1992), Paul Mouritsen (2003) and others replied that it was an ordinary phrase for any
-conspiracy. Peterson's example: Andrew Jackson, himself a Mason, used it of Henry Clay's
-supporters in December 1826.
+**The claim.** The Book of Mormon tells of the Gadianton robbers, a band bound by secret oaths,
+signs and passwords, who murder and rob and take over governments. The book calls them, and bands
+like them, a "secret combination". It warns its latter-day readers in Ether 8 to watch for such
+combinations in their own time.
+
+In September 1826 William Morgan vanished in western New York after announcing a book that would
+reveal the Masons' secret rituals. Masons were accused of abducting and killing him, and a wave of
+anti-Masonic feeling swept western New York, the region where the Book of Mormon was dictated in
+1829. It became a political party within two years.
+
+Dan Vogel argued in 1989 ("Mormonism's 'Anti-Masonick Bible'", *John Whitmer Historical
+Association Journal*) that in the years around 1830 "secret combination" meant Freemasonry "almost
+exclusively", so the Gadianton robbers echo the anti-Masonic years. Daniel Peterson (1990, 1992),
+Paul Mouritsen (2003) and others replied that it was an ordinary phrase for any conspiracy.
+Peterson's example: Andrew Jackson, himself a Mason, used it of Henry Clay's supporters in December
+1826.
+
+**The logic.** Vogel's argument rests on one step. If a phrase meant one thing, and almost only
+that thing, at the moment a book was written, then the book's use of it points to that thing. If
+in 1829 "secret combination" was the anti-Masonic name for the Masons, then a book that builds its
+villains around secret combinations was speaking the language of the anti-Masonic movement. If the
+phrase was ordinary, used of any plot, faction or gang, then the word choice tells us nothing by
+itself.
+
+**What each reading expects.** On the reading that the book was written in 1829 by someone in
+western New York, Vogel's case expects the phrase to have become a near-synonym for Masonry by
+then, and the book to be using it in that sense.
+
+On the believing reading, the Gadianton robbers are an ancient band, and the English phrase is the
+translation's word for them. If the phrase was ordinary English for a conspiracy, it is simply the
+natural word, on either a tight or a loose view of translation. If the phrase was by then mainly
+anti-Masonic, a loose view would say the translator chose a word of his day that his readers would
+hear as topical; the tight view has no ready answer to why the given English would carry that
+charge. Believing readers also point out that Ether 8 addresses its warning to readers of the last
+days, so a fit with their time is something the text itself claims.
+
+So the test turns on a plain historical question: in 1827 to 1830, what share of the uses of
+"secret combination" were about Freemasonry?
 
 **Their way first.** Both sides argue from examples. Vogel quotes anti-Masonic newspapers using the
-phrase of the Masons. Peterson and Mouritsen quote uses that have nothing to do with Masons. Nobody
-reports a share by year, and that is the thing the dispute turns on. I have not read Vogel's article
-itself, so his examples are not rechecked here. I went straight to the count both sides needed.
+phrase of the Masons. Peterson and Mouritsen quote uses that have nothing to do with Masons. Each
+set of examples is real, and neither tells you the share. Nobody had reported a share by year,
+which is the thing the dispute turns on.
 
-**What I tried.** I counted every use in 209,467 books printed 1700 to 1830 and 114,633 newspaper
-pages from 1800 to 1830. There are 926.
+Vogel's examples sit in one footnote, the one attached to his sentence that the phrase "was used
+almost exclusively to refer to Freemasonry". There are six newspaper issues: the *Morgan
+Investigator* of Batavia, New York, 29 March 1827, which prints Washington's supposed warning,
+"BEWARE OF SECRET COMBINATIONS", and asks whether it does not point to the Freemasons; the
+*Palmyra Freeman*, which called Masonry "a secret COMBINATION to destroy liberty and Religion"
+(he dates it 17 November 1828 in his text and 17 November 1829 in the note), with two more issues
+of 2 December 1828 and 10 November 1829; the *Wayne Sentinel* of 18 July 1828; and the *Palmyra
+Reflector* of 30 September and 21 October 1829. All are anti-Masonic papers of western New York.
+Examples chosen from anti-Masonic papers will show the Masonic sense; what they cannot show is
+how often anyone else used the phrase.
+
+None of those issues was in the newspapers I first searched, which hold no Palmyra or Batavia
+paper. But the Washington line turns up in the books: *A Solemn Warning against Free-Masonry*
+(1827) uses it, and the model labelled every use of the phrase in that book Freemasonry. So where
+Vogel's kind of example is in the data, it is read the way he reads it.
+
+**What I did.** I found every use of the phrase, and close variants, in 209,467 books printed from
+1700 to 1830 and 114,633 newspaper pages from 1800 to 1830. There are 926.
 
 | Years | Uses in books, per million words | Uses in newspapers, per million words |
 | --- | --- | --- |
 | 1780 to 1799 | 0.068 | none held |
 | 1800 to 1819 | 0.036 | 0.050 |
 | 1820 to 1825 | 0.084 | 0.039 |
+| 1826 | 0.061 | (1 use) |
 | 1827 | 0.069 | (2 uses) |
 | 1828 | 0.105 | 0.59 |
 | 1829 | 0.060 | 0.54 |
 | 1830 | 0.082 | 0.15 |
 
-**The check, part one.** A counter has to see a real change when there is one. The word
-"anti-masonic" had to rise; it went from 0.001 per million words before 1826 to 3.5 in 1827 to
-1830, more than three thousand times. Steady phrases had to stay steady; "of the" and "in the course
-of" stayed within 1.2 times their middle rate. Passed.
+**The first check.** A counter has to see a real change when there is one, and see none when there
+is none. The word "anti-masonic" had to rise after Morgan: it went from 0.001 per million words
+before 1826 to 3.5 in 1827 to 1830, more than three thousand times. Steady phrases had to stay
+steady: "of the" and "in the course of" stayed within 1.2 times their middle rate across fifty
+years. Both passed.
 
-So two things are plain from the counts. The phrase was not new: it is in print through the whole
-century before. In books its rate does not move when the Morgan affair breaks. In newspapers it
-does jump, about tenfold, in 1828 and 1829.
+Two things are plain from the counts alone. The phrase was not new: it is in print through the
+whole century before. And in books its rate does not move when the Morgan affair breaks. In
+newspapers it does jump, about tenfold, in 1828 and 1829.
 
-**When it failed: the word rule.** The counts cannot say what each use is about, and that is the
-whole dispute. My first try was a rule: call a use Masonic if a word like "mason" or "lodge" stands
-within 30 words of it. I tested the rule on books whose titles settle the subject. In books about
-Freemasonry it found only 16 of 37 uses, against a bar of 75 percent.
+**Reading each use, and why a word rule failed.** Counts cannot say what each use is about, and
+that is the whole dispute. The first design was a rule: call a use Masonic if a word like "mason"
+or "lodge" stands within 30 words of it. Before it was trusted, it was tested on books whose titles
+settle the subject. In books about Freemasonry it found only 16 of 37 uses, against a bar of 75
+percent.
 
-Reading the misses showed why. Anti-Masonic writers used "secret combination" as a *name* for
-Masonry: "a powerful, secret combination", with no "Mason" anywhere near it, because the whole book
-was about Masons. So the rule undercounts exactly the uses that matter. It also turned out that one
-passage was reprinted in four or five books, so it counted four or five times. I did not use the
-rule and did not go on to the Book of Mormon.
+The misses show why. Anti-Masonic writers used "secret combination" as a *name* for Masonry ("a
+powerful, secret combination") with no "Mason" anywhere near, because the whole book was about
+Masons. So the rule undercounts exactly the uses that matter. The same test showed a second
+problem: one passage reprinted in four or five books counted four or five times. The rule was
+dropped before any use in the Book of Mormon was looked at.
 
-**What I changed, and why it still answers the question.** A model (sonnet; this
-is simulated judging) now reads 150 words each side of each use, enough to see what an epithet
-refers to. It is not told the book's title or the year, since the title is how the check sample was
-chosen and every Masonic-titled use is from 1827 on. Reprints count once. Two other changes: the
-trade-titled check group had only 20 uses, so trade and politics were pooled, and the Masonic group's
-minimum came down to 20 because counting reprints once shrinks it. I wrote all of that down before
-asking the model anything.
+In its place, an AI model reads 150 words on each side of each use, enough to see what an epithet
+refers to, and labels the referent: Freemasonry, another society, a political faction or plot,
+crime, trade, religion, or other. This is simulated judging, not a human reader. The model is not
+told the title or the year, since the title is how the check sample was chosen, and every
+Masonic-titled use is from 1827 on. A passage reprinted in several books counts once. Two
+adjustments to the check were written down before the model was asked anything: the trade and
+politics groups were pooled, since the trade group alone had only 20 uses, and the Masonic group's
+minimum came down to 20, since counting reprints once shrinks it.
 
-On the way I found a flaw in my own title list: 13 of the 20 "trade" uses came from one captivity
-memoir, there only because its title says "manners and customs". It doesn't matter for the check,
-which only asks "not Masonic", but it is the kind of thing that hides in a word list.
+**The second check.** The model called 21 of 26 passages in Masonic-titled books Freemasonry (bar:
+75 percent), and none of the passages in books on trade or politics. It passed. Then it read a
+sample of 826 uses, up to 40 a year, along with every use in the Book of Mormon and in Joseph
+Smith's other texts.
 
-**The check, part two.** The model called 21 of 26 passages in Masonic-titled books Freemasonry
-(bar 75 percent), and none of the passages in trade or politics books. Passed. Then it read a sample
-of 826 uses, up to 40 a year. That run was cut at 575 by a machine shutdown and picked up where it
-stopped.
+**The result.** The bar was set from Vogel's own words: at least 9 in 10 uses Masonic in 1827 to
+1830 would mean "almost exclusively"; half or fewer would mean no.[[ref:data/lab/reruns/secret_combinations/result_judged.json]]
 
-**The result.** Vogel's bar: at least 9 in 10 uses Masonic in
-1827 to 1830 would be a yes; half or fewer a no.
-
-| Years | Share of uses that mean Freemasonry |
+| Years | Share of uses that mean Freemasonry (books and newspapers) |
 | --- | --- |
+| 1780 to 1799 | under 1% (1 of 215) |
 | 1800 to 1825 | 0 |
 | 1826 | 14% |
 | 1827 | 19% |
 | 1828 | 33% |
 | 1829 | 50% |
 | 1830 | 45% |
-| 1827 to 1830, together | 38% (157 uses) |
+| 1827 to 1830, together | 38% (157 uses read) |
 
-The answer is a no. Before 1826 the phrase was almost always political: a faction, or a plot
-against a government. After Morgan, a Masonic meaning grows, but it never becomes most uses.
+<!-- fig:bom123_share -->
 
-Newspapers look different at first. Of 18 uses before Morgan disappeared, none are Masonic. Of 34
-after, 28 are. That would be Vogel's pattern. But when I looked at where they came from, 23 of the 28
-are from one paper, the *Pawtucket Herald and Independent Inquirer*, which we hold from September
-1828 on. It is about anti-Masonry on 202 of the 279 pages we have. So the newspaper jump in the
-table above is mostly one anti-Masonic weekly in a thin sample of seven titles. None of them is from
-New York.
+The answer is no. Before 1826 the phrase was almost always political: a faction, or a plot against
+a government. After Morgan a Masonic meaning grows, but it never becomes most uses. In books alone
+it is lower still: 24 percent of uses in 1827 to 1830.
+
+Newspapers look different. Of 18 newspaper uses before Morgan disappeared, none are Masonic. Of 34
+after, 28 are. That is Vogel's pattern. But 23 of those 28 come from one paper, the *Pawtucket
+Herald and Independent Inquirer* of Rhode Island, which is held from September 1828 on and is about
+anti-Masonry on 202 of its 279 pages. Without it, 5 of the remaining 11 uses are Masonic. The
+newspaper sample after Morgan is seven titles, and none is from New York.
+
+**Palmyra itself.** That gap mattered most for Palmyra, where the book was printed. Two of Vogel's
+three Palmyra papers, the *Wayne Sentinel* and the *Reflector*, can be read free online, but only
+by a person in a browser: the New York State newspaper site and the Old Fulton NY Post Cards site
+both turn programs away. The third, the *Palmyra Freeman*, was put online as PDFs by the public
+library in Batavia, New York. The library has since taken them down, but the Internet Archive's
+Wayback Machine kept 19 issues from 1829, February to December, including one Vogel cites
+(10 November). Their own text layer runs the columns together, so I read every page image again
+with an OCR program. One issue's file has the same page scanned twice and is missing another; the
+repeat is counted once.
+
+The *Freeman* was an anti-Masonic paper through and through. In 303,104 words its 19 issues use
+"mason" (Mason, Masonic, Masonry, anti-Masonic) 1,563 times. They use "secret combination" twice.
+On 3 February a notice of an anti-Masonic book calls for "a war of extermination against
+free-masonry and all other secret and odious combinations"; the model labelled that "other
+society", which is the phrase's literal referent there, the other societies set beside Masonry.
+On 29 October a piece reprinted from the *Orleans Telegraph* says the anti-Masons have no wish for
+privileges won "through the influence of secret combinations of demagogues and office seekers";
+the model labelled that Freemasonry. Two uses in 303,104 words is about 6.6 per million, roughly
+twelve times the rate in the other newspapers of 1829 (0.54), so the phrase was more at home here than
+anywhere else I looked. But even in the paper Vogel leaned on most, in the year the book was
+dictated, it was a rare way to name Masonry, next to the hundreds of times the paper named it
+outright. The 10 November issue Vogel cites has no use in the three pages that survive in this
+file; whether it is on the missing page, I cannot tell.[[ref:data/lab/reruns/secret_combinations/palmyra.json]]
 
 The Book of Mormon's own 20 uses read as robber bands (15), some other secret society (3) or
-political plots (2), none as Freemasonry. Joseph Smith's other texts have 4, all crime or a society.
-The Bible-style books have none at all.
+political plots (2). None reads as Freemasonry. Joseph Smith's other texts have 4, all crime or a
+society. The Bible-style imitation scriptures of the period have none.
 
 **What it means, and what it doesn't.** Peterson's side is right that the phrase was old and
-general. Vogel's side is right that a Masonic meaning rose after 1826, to about half the uses by
-1829. "Almost exclusively" does not hold in the print we have.
+general, used for a century of factions and plots. Vogel's side is right that a Masonic meaning
+rose after 1826, to about half the uses by 1829. "Almost exclusively" does not hold in the print
+examined here, so the word alone is not a fingerprint of the anti-Masonic years.
 
-What this cannot do is say what the writer of the Book of Mormon had in mind. The model reads the
-literal referent. A writer describing robber bands bound by oaths, and meaning the Masons by
-analogy, gets labelled "crime". That analogy is the actual argument, and counting cannot reach it.
-Nobody has read the model's labels by hand yet.
+That takes away one argument; it does not settle the larger question. The model labels the literal
+referent. A writer who described robber bands bound by oaths, signs and secret works, and meant the
+Masons by analogy, gets the label "crime". That analogy, the resemblance of the Gadianton bands to
+how anti-Masons described the Masons, is the heart of the 1820s reading, and counting a phrase
+cannot reach it. For the believing reading, the result removes a difficulty: the book's word was an
+ordinary word for a conspiracy. The likeness of the bands to Freemasonry as its enemies saw it is a
+separate question that this test does not touch.
 
-**What's left.** A hand check of a sample of labels. New York papers of 1827 to 1830, which we do not
-hold; the *Wayne Sentinel* and the Palmyra *Reflector* are the ones to find, and that is where the
-question really sits.
+The newspapers are the weak point. Anti-Masonry was strongest in western New York, and of its
+papers of 1827 to 1830 I could read only one, the *Palmyra Freeman*, and only for 1829. The labels are simulated judging; a sample has not yet been
+checked by hand.
+
+**What's left.** A hand check of a sample of the model's labels. The Palmyra *Wayne Sentinel*,
+published by E. B. Grandin, who printed the Book of Mormon, and the Palmyra *Reflector* of 1827 to
+1830. Both are free to read at the New York State Historic Newspapers site
+(https://www.nyshistoricnewspapers.org/) and at Old Fulton NY Post Cards (fultonhistory.com),
+but someone has to save the pages by hand; once saved, the same count runs in seconds. The
+*Freeman* of 1828, which holds two of Vogel's examples, and the *Morgan Investigator* of 1827 were
+not among what I could find online.
 
 ### Joseph Smith's other dictated texts, and the Lectures on Faith (BOM-104)
 
-**The claim.** Two questions that need the same tool. First: who wrote the
-seven Lectures on Faith, printed in 1835? Alan Phipps's 1977 master's thesis gave six of them to
-Sidney Rigdon, four of those with Joseph Smith editing, and Lecture 5 to Smith. Wayne Larsen, Alvin
-Rencher and Tim Layton in 1980 gave five to Rigdon, Lecture 2 to Smith and Lecture 5 to W. W. Phelps.
-So the "Lecture 2 or 5" puzzle I had from the summaries was really two studies giving different
-answers. Noel Reynolds in 2005 gave all seven to Rigdon. Second: do Smith's later dictated texts,
-the Book of Moses, the Book of Abraham and the revelations, sit near the Book of Mormon, near his
-ordinary writing, or near someone else?
+**The claim.** Two questions that need the same tool. The first is who wrote the seven Lectures on
+Faith. They were theology lessons for church elders in Kirtland, Ohio, in the winter of 1834 to
+1835, printed as the "Doctrine" half of the 1835 Doctrine and Covenants and dropped from it in
+1921. Three published studies have counted their words. Alan Phipps, in a 1977 master's thesis,
+gave six of the seven to Sidney Rigdon, four of those with Joseph Smith editing, and Lecture 5 to
+Smith. Wayne Larsen, Alvin Rencher and Tim Layton, in 1980, gave five to Rigdon, Lecture 2 to Smith
+and Lecture 5 to W. W. Phelps. Noel Reynolds, in 2005, gave all seven to Rigdon.
 
-**Their way first.** I now have all three studies in the original, and they are more alike than I
-thought.
+The second question is where Joseph Smith's other dictated scripture sits: the revelations, the
+Book of Moses (his revision of the opening of Genesis, 1830 to 1831) and the Book of Abraham
+(printed 1842). Near the Book of Mormon, near his ordinary writing, or near someone else?
 
-Phipps used the same five men I did: Smith, Rigdon, Oliver Cowdery, W. W. Phelps and Parley Pratt.
-A historian, Peter Crawley, had proposed them to him. He took about 12,000 words from each man (twice
-that for Smith) and cut the quotations out by hand. That left 12,006 words of lectures. He counted
-738 small words and phrases and used the 50 commonest. For each word and each pair of men, the
-question was simple: is the lectures' rate above or below the middle of the two men's 2,000-word
-blocks? Then he multiplied the odds together. Taken as one text, the lectures went to Rigdon over
-everyone: 291 to 1 over Smith, 1,694 to 1 over Cowdery, 174,883 to 1 over Pratt. Lecture by lecture
-it came apart. On Lecture 2, five of his six tests named Smith, but his final table still gives it
-to Rigdon, with Smith editing. As far as I can see, he never tried the method on writing whose
-author he already knew.
+**Why it matters.** The Lectures were printed as doctrine under Joseph Smith's name as church
+president, so who drafted them bears on how Latter-day Saints read them. They also matter beyond
+that. Sidney Rigdon is the man most often named as a hidden hand behind the Book of Mormon, in the
+Spalding-Rigdon theory first printed in 1834. A method that can find Rigdon in the Lectures, where
+most scholars give him a large part, could be asked about him elsewhere. A method that cannot find him
+there has nothing to say about him anywhere.
 
-Larsen's paper is mostly about the Book of Mormon, but a one-page appendix takes up the Lectures.
-They used Phipps's own computer disk for the five men, so the texts are his. The method was
-different: a discriminant analysis on eight words the computer picked from their list of 38. Their
-answer: Rigdon for 1, 3, 4, 6 and 7, at probabilities of .988 to 1.0. Smith for 2 at .524, with
-Rigdon second at .339. Phelps for 5 at .461, with Pratt next at .367. They put 88.9% of the men's
-own blocks back with the right man, but those were the blocks the method was built from. None was
-held back.
+**What each reading expects.** The Lectures do not divide believers from others: all three
+published studies give most of them to Rigdon. On the dictated texts, both readings expect Joseph
+Smith's scripture to resemble itself. Latter-day Saints read the revelations, Moses and Abraham as
+coming through the same prophet as the Book of Mormon; readers who date the book to the 1820s read
+them as the same man's later work. What a fair test can add is narrower: whether a measure that can
+tell these men apart on known writing puts the dictated texts with the book, with his letters, or
+with someone else.
 
-Reynolds is mostly history, but not only that. He paid a reader to go through Rigdon's essays and
-pick out his habits of phrase. The reader found 38, things like "the sacred writers" and "saints of former
-days". They come 163 times in about 77,000 words of Rigdon, 98 times in the Lectures, and never in
-about 79,000 words of Smith's letters and diaries.
+**Their way first.** All three studies, read in the original, rest on one set of texts. Phipps
+used five candidates: Smith, Rigdon, Oliver Cowdery, W. W. Phelps and Parley Pratt, proposed to him
+by the historian Peter Crawley. He took about 12,000 words from each (twice that for Smith), cut
+quotations out by hand, and kept 12,006 words of lectures. He counted 738 small words and phrases
+and used the 50 commonest. For each word and each pair of men, he asked whether the lectures' rate
+fell above or below the middle of the two men's 2,000-word blocks, and multiplied the odds
+together. As one text, the lectures went to Rigdon over everyone: 291 to 1 over Smith, 1,694 to 1
+over Cowdery, 174,883 to 1 over Pratt. Lecture by lecture it came apart. On Lecture 2, five of his
+six tests named Smith, yet his final table gives it to Rigdon with Smith editing. He did not try
+the method on writing whose author was already known.
 
-Reading them taught me two things. Pratt was never a decoy. Phipps and Larsen both had him as a
-candidate, and he is Larsen's second choice for Lecture 5. And the "Rigdon" in all three studies is
-the same unsigned 1833 to 1835 newspaper series I added in my second try: Phipps's whole Rigdon
-sample, and the core of Reynolds's. Everyone, me included, takes that attribution on trust.
+Larsen, Rencher and Layton used Phipps's own computer files for the five men, so their texts are
+his. Their method was a discriminant analysis on eight words picked by the computer from a list of
+38. Their answers: Rigdon for Lectures 1, 3, 4, 6 and 7, at probabilities of .988 to 1.0; Smith
+for 2 at .524, with Rigdon second at .339; Phelps for 5 at .461, with Pratt next at .367. They put
+88.9 percent of the men's own blocks back with the right man, but those were the blocks the method
+was built from.
 
-So did I reproduce them? I tried, and wrote down before I started what would count. First I rebuilt
-Phipps's five samples from his tables, because all three studies used them. Most of it is held. The
-church papers I took from a clean transcription of each issue online, because my scan of them runs
-the columns together. Three things I had to fudge, and I'll say so each time. Pratt's 1835 pamphlet
-on the Kirtland outrage, a quarter of his sample, I don't have, so later pages of his *Voice of
-Warning* stand in for it. Six of Smith's letters I don't have, and for the biggest, his December
-1838 letter to the church, I used his March 1839 letter to the church from the same jail. And
-Phipps cut quotations out by hand. I can only cut what matches the King James Bible or the other
-scriptures, so quotations from anywhere else stay in. That made Smith's articles a bit short: three
-2,000-word blocks instead of four.
+Reynolds paid a reader to go through Rigdon's essays and pick out his habits of phrase. The reader
+found 38, such as "the sacred writers" and "saints of former days". They come 163 times in about
+77,000 words of Rigdon, 98 times in the Lectures, and never in about 79,000 words of Smith's
+letters and diaries.
 
-Larsen's way did not come back. I gave the computer his 38 words and let it pick eight the way his
-did. It picked when, upon, unto, the, it, now, that and yea. Then I put each lecture to it. It agreed
-with Larsen on three of seven: Rigdon for 1, 3 and 4. It gave 2, 6 and 7 to Phelps, and 5 to Smith.
-The bar I set was six of seven. It also showed why their 88.9% says little. Put back on the blocks it
-was built from, mine scores 97%. Hold one block out at a time and pick the eight words again without
-it, and that drops to 67%. On new blocks of each man's writing that it never saw, it got 10 of 19
-right. Guessing gets about 4. So that kind of analysis, on samples this size, can be pushed a long
-way by which texts go in.
+Two things stand out from reading them together. Pratt was a candidate in both of the first two
+studies, and Larsen's second choice for Lecture 5. And the "Rigdon" in all three is the same
+unsigned 1833 to 1835 newspaper series, which a modern editor of Rigdon's writings gives to him:
+Phipps's whole Rigdon sample, and the core of Reynolds's. Every study, including this one, takes
+that attribution on trust.
 
-Phipps's way held up better. I could only use 24 of his 50 words; the other words he sorted by
-hand into grammar types, and I can't redo that. On the Lectures as one text, Rigdon beats Smith
-1,582 to 1. Phipps had 291 to 1. Rigdon beats everyone else too, but by far less than Phipps found:
-7 to 1 over Pratt where he had 174,883 to 1. Lecture by lecture, Smith against Rigdon comes out the
-same way as his table on six of seven. The one that flips is Lecture 4, which I give to Rigdon at
-about 5 to 1 where he gave it to Smith at 13 to 1. My odds are tens to one, not millions. Then the
-step he skipped. I gave the same test new blocks of each man's own writing, blocks it had never
-seen. The true author won 76% of his match-ups. Smith against Rigdon, it was right eight times out
-of eight.
+I rebuilt Phipps's five samples from his tables and wrote down, before rerunning anything, what
+would count as reproduced. Three substitutions were needed. Pratt's 1835 pamphlet on the Kirtland
+outrage, a quarter of his sample, is not held, so later pages of his *Voice of Warning* stand in.
+Six of Smith's letters are not held; for the longest, his December 1838 letter to the church, his
+March 1839 letter to the church from the same jail stands in. And where Phipps cut quotations by
+hand, the rebuild cuts only what matches the King James Bible or the other scriptures, so
+quotations from elsewhere stay in.
 
-Reynolds's count came back too, with one catch. His reader's phrases come to 1.6 per 1,000 words in
-Rigdon's three series (Reynolds had 2.1) and 4.1 per 1,000 in the Lectures (he had 4.1). In Smith's
-letters and diaries I don't get his zero: 28 hits in about 97,000 words, 0.29 per 1,000, which
-misses the bar I set of under 0.2. But every one of those
-comes from seven plain words and pairs that I could only search for bare, like "facts" or
-"calculated". A program can't tell when "facts" is a debating trick, as his reader could. Then I
-counted the same phrases in Cowdery,
-Phelps and Pratt, the test he never ran. With every phrase in, Cowdery reaches 94% of Rigdon's rate
-and Phelps 52%, which by my own rule would mean the list marks the 1830s sermon, not Rigdon. I had named the seven plain words before the run and said I'd report them apart. Take out the seven plain words and the
-picture flips. The other 31 phrases come to about 1.0 per
-1,000 in Rigdon, 3.0 in the Lectures, none in Smith, and only 0.1 in each of the other three men. The
-specific phrases really do mark Rigdon and the Lectures and almost no one else here. One caution:
-they were picked from Rigdon's own essays, so his count is partly built in. The Lectures and the
-other three men were not used to pick them.
+Larsen's result does not come back. Given his 38 words, the computer picked eight: when, upon,
+unto, the, it, now, that and yea. It agreed with Larsen on three lectures of seven (Rigdon for 1,
+3 and 4), gave 2, 6 and 7 to Phelps, and 5 to Smith. The bar was six of seven. It also shows why
+their 88.9 percent says little. On the blocks it was built from, the rebuilt version scores 97
+percent. Hold out one block at a time and pick the eight words again without it, and that falls to
+67 percent. On new blocks of each man's writing it never saw, it got 10 of 19 right, where
+guessing gets about 4. That kind of analysis, on samples this size, moves a long way with which
+texts go in.
 
-So, side by side: Phipps's main answer reproduces, and his method passes a check he never ran.
-Larsen's does not reproduce on rebuilt texts. Reynolds's phrases reproduce, and they pass his
-missing control once the plain words are set aside. My own lean from the second try agrees with my
-rerun of Phipps's Smith-against-Rigdon odds on five lectures (1, 2, 3, 4 and 7) and differs on 5 and
-6. All three studies, and both my tries, lean on the same unsigned Rigdon series, so that shared
-starting point is still taken on trust.
+Phipps's result holds up better. Only 24 of his 50 words can be used; he sorted the others by hand
+into grammatical types. On the Lectures as one text, Rigdon beats Smith 1,582 to 1 (Phipps had 291
+to 1). Rigdon beats everyone else too, but by far less: 20 to 1 over Pratt, where Phipps had 174,883
+to 1. Lecture by lecture, Smith against Rigdon comes out as in his table on six of seven. Lecture 4
+flips, to Rigdon at about 5 to 1 where he had Smith at 13 to 1. Then the step he skipped: the same
+test on new blocks of each man's own writing. The true author won 74 percent of his match-ups, and
+Smith against Rigdon, eight of eight.
 
-**What I tried.** Before asking who wrote the Lectures, I asked whether any measure could tell the
-candidates apart on writing I know is theirs. Five men: Smith, Rigdon, Oliver Cowdery, W. W. Phelps
-and Parley Pratt. Pratt I first called a decoy, thinking no published study named him; reading the originals later showed that Phipps and Larsen both had him as a candidate. Six measures: common words
-counted two ways, the study's two style encoders, and small author models at two training sizes.
-King James phrases were cut out of everything first.
+Reynolds's count comes back, with one catch. His reader's phrases come to 1.6 per 1,000 words in
+Rigdon (Reynolds had 2.1) and 4.1 per 1,000 in the Lectures (he had 4.1). In Smith's letters and
+diaries the rerun does not find his zero: 28 hits in about 97,000 words, 0.29 per 1,000, against a
+bar of 0.2. Every one of those hits comes from seven plain words and pairs, such as "facts" and
+"calculated", that a program can only search for bare. These seven were named before the rerun to
+be reported apart. Then the control he did not run: the same phrases in Cowdery, Phelps and Pratt.
+With all 38 in, Cowdery reaches 94 percent of Rigdon's rate and Phelps 52 percent, which would mark
+the 1830s sermon rather than Rigdon. Without the seven plain words the picture turns over: about
+1.0 per 1,000 in Rigdon, 3.0 in the Lectures, none in Smith, and about 0.1 in each of the other
+three men. The specific phrases do mark Rigdon and the Lectures. One caution: they were picked from
+Rigdon's own essays, so his count is partly built in. The Lectures and the other men were not used
+to pick them.
 
-**The check.** Ten held-back 1,000-word pieces from each man; every measure had to say whose they
-were. Guessing gets 2 in 10. The bar was 8 in 10 on average, and no one below 5.
+<!-- fig:bom104_lectures -->
+
+So: Phipps's main answer reproduces, and his method passes a check he never ran. Larsen's does not
+reproduce on rebuilt texts. Reynolds's phrases reproduce, and pass his missing control once the
+plain words are set aside.
+
+**What I added.** A check before any answer: could any measure tell the five men apart on writing
+known to be theirs? Six measures, the tools behind the first study: common words counted two ways,
+its two style encoders, and small author models at two amounts of training. King James phrases
+were cut out of everything first.
+
+**The check.** Ten held-back 1,000-word pieces from each man, and every measure had to say whose
+they were. Guessing gets 2 in 10. The bar was 8 in 10 on average, and no man below 5.
 
 | Measure | Smith | Rigdon | Cowdery | Phelps | Pratt |
 | --- | --- | --- | --- | --- | --- |
@@ -1947,105 +2600,128 @@ were. Guessing gets 2 in 10. The bar was 8 in 10 on average, and no one below 5.
 | Author models, light tuning | 6 | 1 | 7 | 1 | 2 |
 | Author models, heavier tuning | 10 | 4 | 8 | 1 | 6 |
 
-**When it failed, and why.** Nothing reached the bar. Rigdon, the man the published studies name,
-was the hardest to recognise, and Phelps was nearly invisible. So I scored neither the Lectures nor
-the dictated texts, and at that point this could neither confirm nor contradict the Rigdon
-attribution.
+**When it failed, and what changed.** Nothing reached the bar. Rigdon, the man the published
+studies name, was among the hardest to recognise, and Phelps was nearly invisible. So neither the
+Lectures nor the dictated texts were scored on this design. The scoring runs in two passes, the
+check first and the texts second, and the second pass is refused when the check fails.
 
-The likely reason was the samples. Rigdon's signed writing here came to about 20,000 words. Four of
-the five men were printed in the same two church papers, perhaps through the same editor's pen.
-Smith's known writing is letters and a history, not doctrine.
+The likely cause was too little text. Rigdon's signed writing came to about 20,000 words. Four of
+the five men printed in the same two church papers, perhaps through the same editor's hands.
+Smith's known writing is letters and history, not doctrine. So the second design added text: 18
+more of Smith's letters and notes, and the two long unsigned series from the 1833 to 1835 church
+paper that the editor of Rigdon's collected writings gives to him (the same series the published
+studies used). Phelps had too little text to meet the larger size rule and was dropped. Every man
+got 20 training pieces instead of 8. And because Rigdon's series quote the revelations, any
+eight-word run a candidate shares with the scripture texts was cut, so nobody looks close to a
+target by quoting it.
 
-I also got one thing wrong in the procedure. The author-model program scored every text in one
-pass, so numbers for the Book of Mormon and the Lectures were computed and saved before the check
-had been read. I have not looked at them, and the program now refuses to read them when the check
-fails. It should have been two passes, and in the second design it was.
+**The check, again.** One measure of six passed: common words, counted the first way, at exactly
+8 in 10 (Smith 9, Rigdon 5, Cowdery 9, Pratt 9). Moving one piece would fail it. The encoders and
+the author models missed again.
 
-**What I changed.** The change was the one the failure pointed to: more text. I added 18
-more of Smith's letters and notes, and two long series from the 1833 to 1835 church paper that the
-editor of Rigdon's collected writings gives to Rigdon. They are unsigned, so that attribution is the
-editor's, not the paper's. Phelps had too little text to meet the new size rule and was dropped.
-Every man got 20 training pieces instead of 8. And because Rigdon's series quote the revelations, I
-cut any eight-word run a candidate shares with the scripture texts, so nobody looks close to a
-target just by quoting it.
+<!-- fig:bom104_check -->
 
-**The check, again.** One measure of six passed: common words, counted the first way, at exactly 8 in
-10 (Smith 9, Rigdon 5, Cowdery 9, Pratt 9). Move one piece and it fails. The encoders and the author
-models, the tools behind the main study's findings, all missed again. So everything below rests on
-one measure that barely qualified. Read it as a lean.
+So everything below rests on one measure that only just qualified, and is read as a lean.
 
-**The result.**
-
-| Lecture | Closest | Next | Phipps 1977 | Larsen 1980 |
-| --- | --- | --- | --- | --- |
-| 1 | Rigdon | Pratt | Rigdon | Rigdon |
-| 2 | Smith | Pratt | Rigdon, Smith editing | Smith (Rigdon close) |
-| 3 | Rigdon | Pratt | Rigdon, Smith editing? | Rigdon |
-| 4 | Rigdon | Pratt | Rigdon, Smith editing? | Rigdon |
-| 5 | Pratt | Smith | Smith | Phelps, then Pratt |
-| 6 | Rigdon | Pratt | Rigdon, Smith editing | Rigdon |
-| 7 | Rigdon | Pratt | Rigdon | Rigdon |
-
-(Reynolds: Rigdon for all seven.)
-
-Five of seven go to Rigdon, as both earlier studies said. Lecture 2 going to Smith matches Larsen,
-and five of Phipps's six lecture-by-lecture tests, though not Phipps's final answer. But every margin is thin, and in Lectures 3 and 4 the 1,000-word pieces
-vote for Pratt even though the whole lecture goes to Rigdon. The runner-up is nearly always Pratt,
-whom no study chose for any lecture, and Pratt also takes Lecture 5, the shortest at 650 words.
+**The result.** Five lectures of seven go to Rigdon, as both earlier word-count studies said.
+Lecture 2 goes to Smith, as Larsen had it and as five of Phipps's six lecture-by-lecture tests did,
+though not his final answer. Lecture 5, the shortest at 650 words, goes to Pratt. Every margin is
+thin. In Lectures 3 and 4 the 1,000-word pieces vote for Pratt even though the whole lecture goes
+to Rigdon, and the runner-up is Pratt in six lectures of seven. On five lectures this lean agrees
+with the rerun of Phipps's Smith-against-Rigdon test (1, 2, 3, 4 and 7). On Lecture 6 they
+disagree.[[ref:data/lab/reruns/lectures_theirway/result.json]][[ref:data/lab/dictations/result.json]][[ref:data/lab/dictations/result_v2.json]]
 
 For the dictated texts, the same measure puts the revelations of 1828 to 1834 with Smith's own
-letters (47 of 52 pieces), the Book of Moses nearest the Book of Mormon, and the Book of Abraham
-nearest Pratt. None of these is firm enough to call by the rule I set. I see no drift away from the
-Book of Mormon over the years. Rigdon is never the closest to any of them.
+letters: among the four men, 47 of the 52 revelation pieces are nearest his letters. With the Book
+of Mormon added as a fifth reference, 40 go to his letters and 10 to the book. The Book of Moses
+goes the other way: 6 of its 7 pieces are nearest the Book of Mormon. The Book of Abraham, only 4
+pieces, is nearest Pratt. None of these is firm enough to call by the rule set beforehand. There is
+no clear drift toward or away from the Book of Mormon across the revelations' years, and Rigdon is
+never the nearest to any of them.
 
-**What it means, and what it doesn't.** A man no study chose who keeps coming second is the measure recognising a
-kind of writing, the doctrinal essay of the 1830s, more than a man. And the Rigdon text I added is
-that same kind, from those same years, which favours him on genre as much as on person. So: a lean
-toward Rigdon for most of the Lectures, on one measure that barely qualified. It neither settles the
-question nor overturns the earlier studies.
+**What it means, and what it doesn't.** A man none of the studies chose, coming second nearly
+every time, suggests the measure is recognising a kind of writing, the doctrinal essay of the
+1830s, as much as a man. The Rigdon text it learned from is that same kind, from those same years,
+which favours him on genre as much as on person. So: a lean toward Rigdon for most of the Lectures,
+on one measure that only just qualified. It neither settles the question nor overturns the earlier
+studies.
 
-On the dictated texts, the revelations sitting with Smith's letters by common words does not
-contradict the main study, which put the revelations with the Book of Mormon. That finding came
-from the encoders and author models, and those did not pass this check.
+For the dictated texts, the result does not choose between readings. The Book of Moses sitting
+nearest the Book of Mormon is what a believing reader expects of two translations by the same
+prophet, and what a reader who dates both to Joseph Smith's own pen expects of the same author a
+year apart. The revelations sitting with his letters is expected by both as well. And it does not contradict the
+first study, which put the revelations nearest the Book of Mormon among outside candidates: that
+finding came from the encoders and author models, and here those could not even tell the five men
+apart.
 
-**What's left.** An interval on each lecture's winner. Pratt's 1835 pamphlet and the missing Smith
-letters, if a free copy turns up. Phipps's other 25 words, with the grammar coding done by a simple
-tagger. And Reynolds's 31 specific phrases counted across the library's other 1830s preachers,
-not just these five men.
+**What's left.** An interval on each lecture's winner. Phipps's other 26 words, with his grammar
+coding done by a tagger. Reynolds's 31 specific phrases counted across all the library's other
+1830s preachers, not just these five men. Pratt's 1835 pamphlet and the six missing Smith letters,
+to close the gaps in the rebuilt samples.
 
 ### Does it read like a translation? (BOM-102)
 
-**The claim.** Two versions of one claim. The broad one: translated books carry marks of
-translation, and the Book of Mormon has them. The narrow one, made by John Tvedtnes (1970, 1991),
-Donald Parry (2002), Daniel Peterson (2002) and Royal Skousen (1994): it has particular Hebrew turns
-of phrase. "Plates of brass" for "brass plates", "dreamed a dream", "and it came to pass". And the
-one Skousen stresses most: "if ... and" sentences, like "if ye will ..., and ye shall ...", which he
-says the original text had and later editions removed. Tvedtnes gave a count too: "land of promise"
-22 times against "promised land" 10.
+**The claim.** The Book of Mormon presents itself as a translation. Its first writer, Nephi, says he
+writes in "the language of the Egyptians" with "the learning of the Jews" (1 Nephi 1:2), and its
+last, Moroni, says the record is in a "reformed Egyptian" and that its writers would have used
+Hebrew if their plates had had room (Mormon 9:32-33). Translations often keep traces of their
+source. A literal translation from Hebrew can keep Hebrew word order and Hebrew idioms that English
+would not produce on its own.
 
-The hard part of both versions is the same. Plenty of Americans before 1830 wrote whole books in
-Bible style on purpose: *The Late War*, the *Chronicles of Eri*, *The First Book of Napoleon*. None
-had a Hebrew original. A test that cannot tell those from real translations only detects Bible
-style.
+Two versions of the claim follow from that. The broad one: the book reads like a translation,
+whatever the source. The narrow one, made by John Tvedtnes (1970, 1991), Donald Parry (2002),
+Daniel Peterson (2002) and Royal Skousen (1994): it has particular Hebrew turns of phrase. "Plates
+of brass" for "brass plates". "Dreamed a dream". "And it came to pass". And the one Skousen stresses
+most: sentences of the shape "if ye will ..., and ye shall ...", with "and" where English puts
+"then". He found these in the earliest manuscript and showed they were edited out of later
+editions.
 
-**What I tried first.** I skipped their way at first, which was a mistake I fixed later. Two parts.
+**Why it would matter, and the difficulty.** If the English carries Hebrew constructions that an
+English writer would not produce, that points to a Hebrew-like original behind it. The difficulty
+is the King James Bible. It was translated from Hebrew quite literally, so it is full of these
+constructions already, and every American writer of 1829 knew it. In the decades before the Book of
+Mormon, several Americans wrote whole books in Bible style on purpose: *The Late War* (1816), a
+history of the War of 1812; *The First Book of Napoleon* (1809); and others. None had a Hebrew
+original. A test that cannot tell those books from real translations detects Bible style, not
+translation.
 
-The broad part: I trained a classifier on 695 books the library catalogue marks as translations and
-1,387 written in English. To pass, it had to be right on books it had not seen, call the King James
-Bible, Sale's Koran and Whiston's Josephus translations, and *not* call the Bible-style imitations
-translations.
+**What each reading expects.** For readers who take the book as an ancient record translated by the
+gift of God, it depends on how the English came about. On the "tight" view, which Skousen holds,
+Joseph Smith read off an English text given word for word. If that text rendered a Hebrew-like
+original closely, it could keep Hebrew constructions, including ones the King James translators
+smoothed away. On the "loose" view, he put the ideas into his own words, and any Hebrew would come
+through his Bible-shaped English. Then the book would look much like King James English.
 
-The narrow part: ten rules, one for each claimed construction. A rule was kept if the construction
-is at least twice as common in the King James Old Testament as in ordinary prose of the time.
+For readers who take the book as written in the 1820s, the author was writing in Bible style. He
+would have the King James constructions, perhaps more of them than the Bible, as imitators often
+do, and he would not have Hebrew constructions that the King James does not have.
 
-**The check, and the first failure.** The classifier was right 88 percent of the time on unseen
-books. But no version did all three things at once. As written, it called all the real translations
-translations but let most imitations through as well: it scored *The Late War*, a history of the War
-of 1812, as more of a translation than the King James Bible. I tried one fix: train only on the books whose catalogue record is firmest. That pushed every imitation below
-the line, but it pushed both Josephus translations below the line too. Missed again. So I did not
-score the Book of Mormon on "reads like a translation".
+So the features that could tell these apart are the ones the King James Bible does *not* carry.
+Features it does carry are expected on every reading.
 
-The narrow part did run. Seven of ten rules passed their check. Per 10,000 words:
+**First design: two parts.** The broad part was a classifier. It was trained on 695 books that the
+library catalogue marks as translations and 1,387 written in English, and it learned from common
+words and sentence shape. To pass, it had to separate unseen translations from unseen originals; it
+had to call four known translations translations (the King James Bible, Sale's Koran, Whiston's two
+Josephus books); and it had to *not* call most of the Bible-style imitations translations.
+
+The narrow part was ten rules, one for each claimed construction. A rule was kept if its
+construction is at least twice as common in the King James Old Testament as in ordinary prose of the
+period.
+
+**The check, and what failed.** The classifier separated the two kinds well: given an unseen
+translation and an unseen original, it ranked the translation higher 88 percent of the time, and at
+its cut-off it got about 80 percent of each right. But no version did all three things at once. As
+built, it called all four known translations translations, but it also let most imitations through.
+It scored *The Late War* as more of a translation than the King James Bible. Trained only on books
+whose catalogue record names the source language, it pushed every imitation below the line, but it
+pushed both Josephus translations below the line too. The check missed both ways, so the book was
+not scored on "reads like a translation". What the classifier had learned was something the
+imitators share with translations: an old, formal style.
+
+The narrow part ran. Seven of the ten rules passed. Three did not, if-and among them: the King James
+Old Testament uses if-and no more often than ordinary prose, so the rule had nothing to stand on.
+Per 10,000 words:
 
 | Construction | Book of Mormon | King James Old Testament | Highest Bible-style imitation | Other translations from Hebrew | Ordinary prose |
 | --- | --- | --- | --- | --- | --- |
@@ -2057,80 +2733,69 @@ The narrow part did run. Seven of ten rules passed their check. Per 10,000 words
 | "his ... and his ... and his" | 11.9 | 9.1 | 19.1 | 1.7 | 1.2 |
 | "because that" | 1.2 | 0.25 | 0.64 | 0.02 | 0.06 |
 
-On four of the seven, some English imitator with no Hebrew in front of him uses the construction as
-much as the Book of Mormon does, or more. On the other three ("it came to pass", the compound
-prepositions, "because that") none quite does.
+<!-- fig:bom102_constructions -->
 
-Look at the fifth column, though. Translations from Hebrew other than the King James Bible barely
-have any of these. So they are not marks of Hebrew coming through into English. They are marks of
-the King James Bible's English. The Book of Mormon overshoots the Bible on three of them: "it came to
-pass" at seven times the Old Testament's rate. Joseph Smith's Book of Moses does the same (27.8).
+On four of the seven, some imitator with no Hebrew in front of him uses the construction as much as
+the Book of Mormon does, or more. On the other three ("it came to pass", the compound prepositions,
+"because that") none quite does.
 
-And the rule Skousen cares about most, "if ... and", could not be tested at all. The King James
-Bible does not have it (it is said to have been translated away), so my check, which leaned on the
-King James rate, had nothing to stand on.
+The fifth column matters most. Nine other translations from Hebrew, made between 1783 and 1819
+(Lowth's Isaiah, Blayney's Jeremiah and others), barely use any of these. So they are not what
+happens when Hebrew is put into English. They are what happens in the King James Bible's English in
+particular. The Book of Mormon uses four of them more than the King James Old Testament does: "it
+came to pass" seven times as often, "because that" five times. Joseph Smith's Book of Moses, his
+1830 dictation of the opening of Genesis, does the same with "it came to pass" (27.8).
 
-**What that told me, and what I changed.** Two things. First, I had not gone back to the claim and
-checked their own examples, which is where every test should start. Second, any feature the King
-James Bible carries is useless for this question, because an imitator copies it straight from the
-Bible. The one route left is constructions the King James translators *removed*. An imitator of the
-King James could not have picked those up from it. That became the second design.
+**What that changed.** Any feature the King James Bible carries cannot answer the question, because
+an imitator takes it straight from the Bible. What can answer it are constructions the King James
+translators removed, which an imitator could not have learned from them. That became the second
+design. And before it, the claim's own examples had to be checked.
 
-**Their way, this time.** I keyed every verse that Tvedtnes, Parry, Peterson and Skousen cite for a
-Hebraism, 170 items, and checked each in the 1830 text.
+**Their way.** Every verse that Tvedtnes, Parry, Peterson and Skousen cite for a Hebraism was keyed,
+170 items, and checked in the 1830 text.
 
-| Source | Found as cited | Reads differently in 1830 | Not found |
+| Source | Found as cited | Reads differently in 1830 | Not as cited |
 | --- | --- | --- | --- |
 | Tvedtnes 1991 | 80 | 11 | 2 |
 | Tvedtnes 1970 | 6 | 0 | 0 |
 | Parry 2002 | 47 | 5 | 3 |
-| The if-and lists (Skousen 1994, Parry 2007) | 12 | 0 | 0 |
+| The if-and lists (Skousen 1994, Parry 2007) | 12 | 0 | 1 |
 
-So their examples are there, nearly all of them. Most of the "reads differently" are spelling
-("marvellous"). "Land of promise" is 22 times, as claimed; "promised land" is 20, not 10. Parry's
-counts of "and"s in his long verses are exact. One if-and case (Helaman 12:13) I could not locate.
-The eleven that should be in the 1830 text are there, and all eleven are in the printer's manuscript.
-Peterson's point that English Bibles do not have if-and at his Genesis verses holds: the King James
-and Young's translations read "then" or nothing. A fourteenth case needs Skousen's *Analysis of
-Textual Variants*, which I have not bought, so that one is not replicated until the book is bought.
+Their examples are there, nearly all of them. Most of the "reads differently" are spelling or a
+word or two ("marvellous"). Parry's counts of "and"s in his long verses are exact, five of five, and
+his counts of repeated "his" are exact in six of seven (Alma 44:5 has ten, not nine). Tvedtnes's
+count of "land of promise", 22, is right; "promised land" is 20, not 10. Of the if-and cases, one
+verse (Helaman 12:13) could not be located. Eleven are cases that should still read "and" in the
+1830 text, and all eleven do, as they do in the printer's manuscript. One more, 1 Nephi 17:50, has
+"and" in the original manuscript but not in the printer's copy, as Skousen says. Peterson's point
+about Genesis holds: at the ten Hebrew if-and verses he lists, neither the King James nor Young's
+literal translation of 1862 writes "and"; they write "then", or nothing. One further case Skousen
+gives from his *Analysis of Textual Variants* was not checked.
 
-**The second check.** I built the list of removed constructions from the Hebrew text itself. The
-King James keeps the doubled verb ("dying thou shalt die") in about 1 percent of the Hebrew places,
-the "in his eating" kind in none, and if-and in about 1 percent. Four parts had to pass, and two
-missed.
+**Second design: what the King James removed.** The list of removed constructions came from the
+Hebrew text itself. In a random sample of 100 places each, the King James keeps the doubled verb
+("dying thou shalt die") once, the "in his eating" construction (for "when he ate") never, and
+if-and once. These were the candidates.
 
-Very literal English translations from Hebrew were supposed to show these constructions at three
-times the King James rate. Two of three did: Ainsworth's 1627 translation has the doubled verb 35
-times as often; Young's has "in his eating" 27 times as often. The third did not, and it is the one
-that matters most to the claim. Ainsworth and Young, the two most literal English translations I
-have, use if-and no more than the King James does. English translators of Hebrew, even stubborn
-ones, just did not write it. My if-and rule also finds only 4 of the 11 cited cases in the Book of
-Mormon, so the rule is weak too.
+The check had four parts, and the book would be scored only if all passed.
 
-And books that only pretend to be translations were supposed to score like the King James. *The Late
-War* did, the hard case from the first design. But Macpherson's *Ossian* scored 3.8 times the King
-James level, and the fake *Book of Jasher* of 1751 scored 3.0. Neither came from Hebrew. One came
-from an imagined Gaelic, and one from nothing.
+- Very literal English translations from Hebrew had to show each construction at three times the
+  King James rate or more. For the doubled verb, Henry Ainsworth's 1627 translation has it 35 times
+  as often, and Young 3 times. For "in his eating", Young has it 27 times as often. If-and failed.
+  Ainsworth and Young, the two most literal translations held, use if-and no more than the King
+  James does.
+- Books that only pretend to be translations had to score like the King James. *The Late War* did.
+  *The Chronicles of Eri*, Horace Walpole's *Castle of Otranto* and Psalmanazar's invented *Formosa*
+  did. Macpherson's *Ossian*, presented as a translation from Gaelic, scored 3.8 times the King James
+  level, and the fake *Book of Jasher* of 1751 scored 3.0. This part failed.
+- In pieces of 20,000 words, literal translations had to score above imitations and pretend
+  translations. They did (0.97, on a scale where 1 is perfect separation and 0.5 is chance).
+- The rules' hits had to be the real construction. That part is next.
 
-So I did not score the Book of Mormon.
-
-**What it means, and what it doesn't.** Their examples check out, almost to the verse. Finding the
-examples is the easy half, though. The claim is that an English author would not have produced them,
-and on that the two designs say:
-
-- The features people usually cite are King James English. Imitators produce most of them, and other
-  translations from Hebrew don't. They show closeness to the King James Bible, which nobody disputes.
-- English writers reaching for an ancient sound produce some of the removed constructions on their own.
-  That is a point against using them as marks of Hebrew.
-- If-and, the star example, is so rare even in literal translation that there is nothing to compare
-  the book's eleven cases to. That cuts both ways. I cannot show an imitator would write it, and I
-  cannot show a translator would.
-
-**Checking the rules' hits.** All the second-design counts came from rules nobody had checked. So a
-model read the hits, up to 150 per feature and book, and said whether each is the real construction
-(simulated judging). First it had to pass its own check on made-up sentences with known answers. It
-did: 20 of 20 on the doubled verb, 20 of 20 on if-and, 18 of 20 on "in his eating", against a bar of
-18. Then the hits themselves:
+**Checking the rules' hits.** A model read the hits, up to 150 per feature and text, and said
+whether each is the real construction. This is simulated judging, a model reading, not a person.
+First the model had to pass its own check on sentences with known answers: 20 of 20 on the doubled
+verb, 20 of 20 on if-and, 18 of 20 on "in his eating", against a bar of 18. Then the hits:
 
 | Feature | Where the rule found it | Real, as the model read them |
 | --- | --- | --- |
@@ -2145,57 +2810,88 @@ did: 20 of 20 on the doubled verb, 20 of 20 on if-and, 18 of 20 on "in his eatin
 | If-and | Ainsworth | 0 of 4 |
 | If-and | King James | 0 of 15 |
 
-Two things come out of that. First, *Ossian*'s high score was mostly the rule's mistake: 41 of its 43
-"in his eating" hits are not the construction. So the second part of the check that failed, the fake
-translations scoring high, failed partly on false matches. The rule picked up things that look like
-the construction and aren't.
+*Ossian*'s high score was mostly the rule's error: 41 of its 43 "in his eating" hits are something
+else. So the pretend-translation part failed partly on false matches. And if-and fails again, more
+clearly. The literal translations barely have it, and even those few hits mostly are not real: 3 of
+18 in Young, none in Ainsworth. The design needs three removed constructions that literal
+translators keep, and without if-and there are two. The check fails, and the book is not scored.
+The if-and rule is weak in any case: of the eleven cited cases in the 1830 text, it finds four.
 
-Second, if-and. The literal translations barely have it, and now even the few hits mostly aren't
-real: 3 of 18 in Young, none of 4 in Ainsworth. That was the part that could not be rescued, and it
-isn't. The test needs three features that literal translators keep and the King James drops, and
-with if-and gone there are only two. So the check still fails, and the Book of Mormon is still not
-scored. The design also asked for a person to check 50 hits per feature by hand. That has not been
-done, so this is the model's reading only.
+**What it means, and what it doesn't.** Their examples check out, almost to the verse. The book does
+contain these constructions. The question is what they show.[[ref:data/lab/translation/result.json]][[ref:data/lab/translation/result_marc_only.json]][[ref:data/lab/translation/step1_v2.json]]
 
-**What's left.** A person's check of a sample of hits, if wanted. A better if-and rule, and a third
-removed construction that literal translators keep (casus pendens, the cognate split), as a new
-design.
+- The constructions people usually cite are King James English. Other translators from Hebrew rarely
+  use them, and Bible-style imitators use most of them as much as the book does. They show the book's
+  closeness to the King James Bible, which no reading disputes, and they fit every reading equally.
+- Where the book goes past the Bible, as with "it came to pass" at seven times the rate, it behaves
+  like the imitators, who also overshoot. Joseph Smith's Book of Moses does the same. On the tight
+  view this is the style of the English that was given; on the 1820s reading it is an imitator's
+  emphasis. The count does not choose between them.
+- If-and is the one construction that could separate the readings, since the King James does not
+  have it. But even the most literal English translators of Hebrew almost never wrote it, so there is
+  nothing to measure the book's eleven cases against. That cuts both ways. Nothing here shows an
+  imitator would write it, and nothing shows a translator would.
+
+So this test does not show the book reads like a translation, and it does not show it doesn't.
+With the evidence used here, the Hebraism argument cannot be separated from King James style. One
+more limit: the copy of Young's translation used is probably his revised edition of 1898, not the
+1862 first edition.
+
+**What's left.** A person's reading of a sample of the rules' hits; so far only a model has read
+them. A better if-and rule, and a third construction that literal translators keep and the King
+James drops (two candidates are the "casus pendens", a topic set first and picked up by a pronoun,
+and the split cognate). And Skousen's further if-and case.
 
 ### Spoken or written? (BOM-106)
 
-**The claim.** Everyone who was there said the book was spoken aloud to scribes. William Davis argued
-in 2020 that it shows the habits of a practised oral performer, especially "laying down heads": the
-preacher's trick of announcing an outline, then expanding each point.
+**The claim.** Everyone who was there said the Book of Mormon was spoken aloud to scribes. William
+Davis argued in 2020 (*Visions in a Seer Stone: Joseph Smith and the Making of the Book of
+Mormon*) that the text itself shows the habits of a practised oral performer. His main example is
+"laying down heads", a preacher's technique of the time: announce an outline, then expand each
+point on the spot. Davis argues that Joseph Smith learned it from the preaching and schooling
+around him.
 
-**Their way first.** Davis gives examples, not a rate. I have not bought his book, so his "heads"
-passages are not keyed and his examples are not checked. Not replicated until the book is bought. I
-could count one simple version, numbered heads like "firstly ... secondly", and I did (below). But the
-broader question, does the text itself read like speech, needed something nobody had built: speech
-from the time to compare with.
+**The logic.** Speech made up in the moment is not like writing. It repeats itself, leans on
+set phrases, uses fewer different words, restarts ("I say", "or rather"), and runs clause after
+clause together. Writing that has been composed, revised and then read aloud keeps the marks of
+writing. So if the Book of Mormon reads like speech, its words were put together as they were
+spoken. If it reads like writing, they were composed before they were spoken, whoever composed
+them.
 
-**What I tried.** The best spoken English there is from the period: a million answers given by
-witnesses at the Old Bailey in London, taken down in shorthand as they spoke; trials reported the same
-way; and sermons taken down by shorthand writers in the pews. On the other side, printed sermons and
-ordinary written prose. I counted 25 marks of speech in 1,000-word pieces (short words, few new
-words, repeated phrases, "did", "that", restarts like "I say" and "or rather") and trained a simple
-score on them. Zero is the middle of the written texts and one is the middle of the spoken ones. All
-punctuation was stripped first, since the original manuscript has none.
+**What each reading expects.** For Latter-day Saints, the source was a record written on plates,
+and Joseph Smith dictated its translation. Writers on the believing side differ on how. On a
+"tight" view, he read English words he was shown, so the English was formed before he spoke it,
+and the text could read like composed writing. On a "loose" view, he put what he received into his
+own words as he went, which would give it some marks of speech. The book also holds many speeches
+and sermons within its story, which could carry spoken features either way.
 
-**The check.** It had to tell speech from writing on texts it had not seen, at least 85 times in 100.
-It did, 96. The hard case was a sermon taken down from the pulpit against a sermon written for print.
-The bar was 75. It got 76, which just clears. I set one more rule before
-looking at the book. If the King James Bible or the Bible-style imitations scored as speech, the score
-would only be reading Bible manner, and the answer would be "cannot tell" whatever the book did.
+For readers who take the book as written in the 1820s, Davis's reading expects the marks of
+composition in the moment: formula, repetition, an outline announced and filled in. A reading in
+which Joseph worked from a written draft expects the marks of writing.
 
-**What went wrong on the way.** After the first full run I found a reading bug. The scribes wrote "&"
-for "and", and my reader was dropping it. The original manuscript came out with 4.4 "and"s per 1,000
-words, which is impossible for this text. I fixed it and reran everything, the check included. The
-check barely moved (96 and 76 both times). Only the manuscripts and Smith's revelations changed much.
+**Their way first.** Davis gives examples, not a rate. His "heads" passages have not been checked
+one by one here. One simple version can be counted: numbered heads, such as "firstly ... secondly"
+(see below). The broader question, whether the text reads like speech, needed something nobody had
+built: speech from the period to compare with.
 
-I also added two things that are extra, not part of the verdict: a scale
-set by the sermons alone, and a breakdown of which marks lift each score.
+**What I added.** The best record of spoken English from the period: witnesses' answers from
+212 sessions of the Old Bailey court in London, taken down in shorthand as they spoke (the Old
+Bailey Corpus); 139 other trials reported the same way; and 17 sermons taken down by shorthand
+writers in the pews. On the other side, printed sermons and ordinary written prose. I counted 25 marks of
+speech in 1,000-word pieces (short words, few different words, repeated phrases, "did", "that",
+restarts like "I say" and "or rather", and others) and trained a simple score on them. Zero is the
+middle of the written texts and one is the middle of the spoken ones. All punctuation was stripped
+first, since the original manuscript has virtually none. The scribes wrote "&" for "and", and the
+reader counts it as "and".
 
-**The result.**
+**The check.** The score had to tell speech from writing on pieces it had not been trained on: put
+a spoken piece above a written one at least 85 times in 100. It did, 96. The hard case was a
+sermon taken down from the pulpit against a sermon written for print. The bar was 75. It got 76,
+which just clears. One more rule was set before the book was scored: if the King James Bible or
+the Bible-style imitations scored as speech, the score would only be reading Bible manner, and the
+answer would be "cannot tell" whatever the book did.
+
+**The result.**[[ref:data/lab/spoken/result.json]]
 
 | Text | Score |
 | --- | --- |
@@ -2209,143 +2905,191 @@ set by the sermons alone, and a breakdown of which marks lift each score.
 | Joseph Smith's letters in his own hand | 0.33 |
 | Sermons taken in shorthand | 0.32 |
 | Late Henry James (dictated) | 0.26 to 0.33 |
-| Bible-style imitations | 0.17 |
+| Bible-style imitations (middle) | 0.17 |
 | Translations | 0.10 to 0.27 |
 | Printed sermons | 0.04 |
 | Scott's dictated novel | 0.02 |
 | Milton, *Paradise Lost* (dictated) | -0.43 |
 
-By the rule I set, the Book of Mormon reads like speech. It scores higher than anything except
-courtroom testimony, well above the Bible, and far above the imitations of the Bible. Every main
-narrator does (Nephi 0.98, Jacob 0.81, Mormon 0.85, Moroni 1.07), and the book's sermons score about
-the same as its narration (0.82 against 0.90). Taking the "and" marks out changes nothing (0.95).
+<!-- fig:bom106_scores -->
 
-Davis's heads, counted the simple way: the book announces numbered points 0.03 times per 1,000 words.
-Printed sermons do it 0.19 times. So on that narrow version, the book does it less than written
-sermons do. That doesn't test his fuller claim, an outline announced in plain words and then filled
-in, which needs his passages.
+By the rule set in advance, the Book of Mormon reads like speech. It scores higher than anything
+except courtroom testimony, well above the Bible, and far above the imitations of the Bible. Every
+main narrator does (Nephi 0.98, Jacob 0.81, Mormon 0.85, Moroni 1.07), and the book's sermons
+score about the same as its narration (0.82 against 0.90). The original manuscript, with its own
+spelling, scores 0.72; the printed text of the same passages 0.86. Both are on the spoken side.
+Taking the "and" marks out changes nothing (0.95).
 
-**What it means, and what it doesn't.** What lifts the score is mostly repetition: few new words, the
-same four-word phrases coming round again, "that", "did". Those are marks of speech. They are also
-marks of this particular book, as the test on dictated books showed (it has nearly the narrowest
-vocabulary of 24). The plain marks of someone talking, the restarts and "I say", are rare in it. So
-"like speech" here means "repetitive and formulaic the way speech is", not "full of slips".
+One internal comparison is telling. The chapters of Isaiah that the book quotes score 0.44, about
+where the King James Bible itself sits. The rest of the book scores twice that.
 
-And dictating does not by itself make a text score as speech. Milton dictated *Paradise Lost* and it
-scores as the most written thing on the list. Henry James and Scott dictated novels that score as
-writing. A composed work stays composed when spoken to a secretary. So the score does not measure
-whether a text was dictated. It measures whether it was put together the way people talk, in the
-moment, leaning on formulas. On that, the Book of Mormon sits with the talkers.
+Davis's heads, counted the simple way: the book announces numbered points 0.03 times per 1,000
+words. Printed sermons do it 0.19 times. On that narrow version the book does it less than
+written sermons do. That does not test his fuller claim, an outline announced in plain words and
+then filled in, which needs his passages.
 
-Bible style alone does not get a text to 0.88. The imitations copy the Bible's "and"s and its cadence
-and score 0.17. But the King James Bible itself sits at 0.46, just under the line I drew at 0.5, so
-the score does read part of the Bible's manner. And the check passed narrowly on the case that matters
-most, sermons against sermons. The score tells courtroom talk from print far better than it tells
-preached speech from print.
+**What lifts the score.** Mostly repetition and formula: few different words, the same four-word
+phrases coming round again, "that", "did", and short words. "I say" is in fact common in the
+book, as in "I say unto you": about once in every 1,000 words, and three and a half times per
+1,000 in its sermons. But the score gives it almost no weight, because the courtroom witnesses who
+anchor the spoken side hardly ever say it; it is a preacher's phrase, not a witness's.
 
-**What's left.** Refit with the repetition marks and "did" taken out, to see whether the book still
-clears the Bible. More shorthand sermons for the weak side of the check. A person to read the list of
-titles the rule sorted (nobody has yet). And Davis's heads, counted properly, once his book is bought.
+**What it means, and what it doesn't.** By this measure the Book of Mormon reads more like speech
+than anything else tested except courtroom testimony, and far more than the Bible or its
+imitators. What lifts it is mostly repetition and formula, not the slips of talk. And dictation
+alone does not produce the score: Milton, Scott and Henry James dictated books that score as
+writing.
+
+So the score does not measure whether a text was dictated; the book was dictated by every
+account. It measures whether the text was put together the way people talk, in the moment,
+leaning on formulas. On that the Book of Mormon sits with the talkers. That fits Davis's reading,
+and it fits a "loose" believing reading in which Joseph Smith voiced the translation in his own
+words as he went. It sits less easily with a reading in which a finished English text, composed
+beforehand by anyone, was read out: the dictated novels and Milton show that reading out composed
+writing keeps it sounding written.
+
+There are limits on how far that goes. The marks that lift the score are also simply marks of
+this book's style. It has nearly the narrowest vocabulary of the dictated books (see "Other books
+that were dictated or 'received'"), and its "did" and "that" ("it came to pass that", "did go")
+are features some scholars read as older English rather than as speech (see "The grammar of the
+1500s"). The King James Bible sits at 0.46, just under the line drawn at 0.5, so the score does
+read part of the Bible's manner; by the threshold that best splits speech from writing in the
+check, two-thirds of the Bible's pieces would count as spoken. And the check passed narrowly on the
+case that matters most, sermons against sermons. The score tells courtroom talk from print far
+better than it tells preached speech from print.
+
+**What's left.** A refit with the repetition marks and "did" taken out, to see whether the book
+still clears the Bible. More shorthand sermons, for the weak side of the check. A person to read
+the list of texts the score sorted. And Davis's heads, counted on his own passages.
 
 ### The Isaiah chapters and Adam Clarke (BOM-122)
 
-**The claim.** About a third of Isaiah is quoted in the Book of Mormon, mostly word for word from the
-King James Bible, but not entirely. Colby Townsend argued in 2025 that some of the changes follow Adam
-Clarke's commentary, the big Methodist Bible commentary that was coming out in the 1820s. Kent
-Jackson replied the same year that none of Townsend's cases shows dependence on Clarke. Both argued
-from about a dozen verses.
+**The claim.** The Book of Mormon quotes about a third of the book of Isaiah: 420 verses, most of
+them whole chapters (Isaiah 48 and 49 in 1 Nephi; 50, 51 and the start of 52, and 2 to 14, in
+2 Nephi; 53 in Mosiah; 54 in 3 Nephi). Most of the wording is the King James Bible's, word for word. But not all
+of it. Some words are dropped, some added, some changed.
 
-**Their way first.** I now have Townsend's article itself: "Early Nineteenth-Century Biblical
-Scholarship and the Production of The Book of Mormon", *Journal of the Bible and its Reception* 12
-(2025), pages 57 to 84. Until now I had built his list of examples from Jackson's reply. So I went
-through the article one example at a time.
+In 2025 Colby Townsend argued that some of those changes come from Adam Clarke's commentary on the
+Bible ("Early Nineteenth-Century Biblical Scholarship and the Production of The Book of Mormon",
+*Journal of the Bible and its Reception* 12, pages 57 to 84). Clarke was a Methodist scholar whose
+commentary on the whole Bible came out in parts between 1810 and 1826 and was widely reprinted in
+America. Kent Jackson replied the same year (*Interpreter* 66, pages 131 to 150) that none of
+Townsend's cases shows any dependence on Clarke.
 
-First, how strong his claim is, in his words. The summary says Smith "likely used" Clarke's
-commentary. On page 66 he says he is "convinced, based on the evidence," that Smith dictated Isaiah
-straight out of Clarke's volume. In the conclusion, Clarke's notes would have been what Smith needed
-"if he ended up using it" (p. 82). He also says Smith did not copy Clarke slavishly. So many of his
-examples are partial on purpose: Clarke's note suggests one thing, and the book does something
-related.
+**Why it would matter.** A commentary like Clarke's prints the King James text with notes under
+it. Where scholars thought the King James got a verse wrong, the note says so and offers a better
+reading, often from Bishop Robert Lowth's new translation of Isaiah (1778) or from Hebrew
+manuscripts. Townsend's argument runs like this: if the Book of Mormon's changes to Isaiah land
+where Clarke's notes propose a change, and in the direction he proposes, then the person
+dictating had Clarke open, and the changes were made in English in the 1820s. In his own words, he
+is "convinced, based on the evidence, that Smith was dictating the text of Isaiah out of Clarke's
+commentary" (p. 66). The idea that a Bible was open during the dictation of these chapters is not
+only a critics' idea. Townsend notes that Latter-day Saint scholars H. Grant Vest and Sidney Sperry
+argued for something like it in the twentieth century.
 
-His method is close reading. He gives no counts. He doesn't say how many of the book's changes he
-checked against Clarke, or how many matched, and he doesn't hold any other commentary up beside
-Clarke. He does make one claim I can test: on page 64 he says he could not find these phrases in any
-other English commentary on Isaiah before 1830. He worked from the 1825 New York printing of Clarke,
-which is the same printing I have.
+**What each reading expects.**
 
-He discusses twelve passages. He ties eleven to Clarke. The twelfth, "ships of the sea" at Isaiah
-2:16, he says Clarke does *not* explain, and he points to Wesley's notes, William Lowth, Thomas
-Scott and others instead. There's no appendix with more. Jackson's reply answers the same eleven, so
-the list I'd built from Jackson was complete.
+- *The book as an ancient record, translated.* The Isaiah chapters stand for an older copy of
+  Isaiah, on the brass plates. On a *tight* view of the translation, where the English was given
+  word for word, the changes reflect that older text. They have no reason to follow an English
+  commentary, though some might agree with the ancient manuscripts a commentary also cites. On a
+  *loose* view, where Joseph Smith put the meaning into his own words, using the familiar King
+  James wording, the changes could carry some of his own phrasing. Even then, nothing predicts that
+  they would follow Clarke more than any other commentary.
+- *The book as written in the 1820s.* The changes were made in English by someone revising the
+  King James text. If that person worked from a commentary, the changes should match that
+  commentary's notes more often than they match other commentaries. If not, the changes would be
+  his own, matching no particular book.
 
-Then I looked each one up in what I already had: my list of the book's changes, the wording search
-of the whole library, and the model's reading of twelve commentaries' notes at each change
-(simulated judging). I ran no new model. Across his twelve passages he names 25 changes, and 18 of
-them are in the set I searched.
+So the test is not whether Clarke ever agrees with the book. Any commentary will, sometimes. It is
+whether Clarke agrees more often than other commentaries of the time, and more often than chance.
+
+**Their way first.** Townsend works by close reading. He discusses twelve passages and ties eleven
+to Clarke. For the twelfth, "ships of the sea" at Isaiah 2:16, he points to Wesley's notes and
+others, not Clarke. He gives no counts: not how many of the book's changes he checked against
+Clarke, how many matched, or how another commentary would have done. He does make one testable
+claim: that he could not find these phrases "in any other commentaries for the passages in Isaiah
+of the English-speaking world prior to 1830" (p. 64). He used the 1825 New York printing of
+Clarke, the same printing I used, with two later New York printings for the verses my scan of it
+garbles (more on that below). Jackson's reply answers the same eleven passages one by one.
+
+I looked up each of his examples in the results below. Across the twelve passages he names 25
+changes. Eighteen of them are short enough to line up word by word with the King James text; the
+rest are long additions, or paraphrase too free to line up.
 
 | Isaiah | What Townsend says Clarke has | What I found | Jackson's reply |
 | --- | --- | --- | --- |
-| 11:6 (2 Ne 30:12) | "then shall the wolf" | Clarke never asked (bad scan, below); other works 0 of 10 | "then" is added in four other places too |
-| 11:4 (2 Ne 30:10) | cross-references | not in my set: a 40-word addition, and the claim is about cross-references, not a reading | it's Nephi's own comment |
-| 50:2 | "their fish is dried up" | model read Clarke's note: no. Other works 0 of 8 | in the book the waters dry up, not the fish |
-| 2:10, 19, 21 | a line Clarke restores to verse 10 | verse 10's addition is too long to search; "shall smite them" at 19 and 21: Clarke no, other works 0 of 11 each | no words in common |
+| 11:6 (2 Ne 30:12) | "then shall the wolf" | Clarke's note does not argue for it; other works 0 of 10 | "then" is added in four other places too |
+| 11:4 (2 Ne 30:10) | cross-references | a 40-word addition; outside a word-by-word test | it's Nephi's own comment |
+| 50:2 (2 Ne 7:2) | "their fish is dried up" | Clarke's note: no. Other works 0 of 8 | in the book the waters dry up, not the fish |
+| 2:10, 19, 21 | a line Clarke restores to verse 10 | verse 10's addition is too long to line up; "shall smite them" at 19 and 21: Clarke no, other works 0 of 11 each | no words in common |
 | 2:12-14 | cedars mean princes, hills mean kingdoms | "upon all the nations": Clarke no, other works 0 of 11 | no shared wording |
-| 2:16 | Townsend says not Clarke | too long to search | not discussed |
+| 2:16 | Townsend says not Clarke | too long to line up | not discussed |
 | 9:3 | "thou hast increased their joy" | **Clarke yes; the other eleven works all no** | Clarke reads "its joy", which isn't the same as dropping "not" |
-| 14:3-4 | "in that day" | Clarke never asked (bad scan). Printed at this verse by 2 older books, 1669 and 1682 | "in that day" is common in Isaiah |
-| 14:32 | "the ambassadors of nations" | Clarke never asked (bad scan). "Messengers of the nations" is printed at this verse in 16 books before 1830 | the plural is the commoner phrase |
-| 48:11 | "my name be blasphemed"; first person | Clarke never asked (bad scan); other works 0 of 6 | one shared pronoun |
+| 14:3-4 | "in that day" | Clarke's note: no. Printed at this verse in 2 older books, of 1669 and 1682 | "in that day" is common in Isaiah |
+| 14:32 | "the ambassadors of nations" | Clarke's note: no. "Messengers of the nations" is printed at this verse in 16 books before 1830 | the plural is the commoner phrase |
+| 48:11 | "my name be blasphemed"; first person | Clarke's note: no. Other works 0 of 6 | one shared pronoun |
 | 49:1 | "O ye distant lands" | the verse itself is unchanged; the new words sit before it | same point |
 | 29:11 | "I cannot read it; for it is sealed up" | 2 Nephi 27 rewrites Isaiah 29 too freely to line up | "read it" comes after a long insertion |
 
-Of the 18 changes in my set, Clarke prints none of them word for word. The model was asked about
-Clarke's note at 9 of the 18 and said yes once, at 9:3. At those same 18 changes the other eleven
-works were asked 171 times and said yes zero times. So 9:3 still stands as the one real example. At
-50:2 and at the "nations" lines of 2:12-14, the model read Clarke's notes and didn't find the book's
-reading.
+Judged by the one change Townsend ties to Clarke in each passage: Clarke's note argues for the
+book's reading in 1 (9:3); it does not in 6 (11:6, 50:2, 2:12-14, 14:3, 14:32, 48:11); 4 are outside what a word-by-word test can line up (11:4, 2:10,
+49:1, 29:11); and Townsend himself credits 1 to other books (2:16). At the 18 changes that line up,
+the other eleven commentaries were asked 171 times whether their note argues for the book's
+reading, and said yes 0 times.
 
-Townsend's page 64 claim doesn't hold for two of his examples. "In that day" at 14:3 is printed at
-that verse in Arthur Jackson's *Annotations upon Isaiah* (1682) and in a 1669 book by Increase
-Mather. "Messengers of the nations" at 14:32 is in 16 books before 1830, Catholic Douay Bibles and
-Matthew Henry among them.
+His page 64 claim does not hold for two examples. "In that day" at 14:3 is printed at that verse in
+Arthur Jackson's *Annotations upon Isaiah* (1682) and in a book of 1669 by Increase Mather.
+"Messengers of the nations" at 14:32 is in 16 books before 1830, Catholic Douay Bibles and Matthew
+Henry among them.
 
-**What I tried.** One commentary checked alone tells you nothing. The question is whether Clarke has
-more of the book's changes than any other book does, beyond chance. So I lined up every quoted verse
-against the King James text and found 552 changes in 263 of the 420 verses. One thing shows at once,
-and it is not new but it is stark: 30 percent of the King James words the book changes or drops are
-words the King James printers put in italics (words the translators supplied). Of the words it keeps,
-2 percent are italic.
+Isaiah 9:3 is the one example that stands. The King James reads "Thou hast multiplied the nation,
+and not increased the joy"; the Book of Mormon drops the "not". Clarke's note argues for exactly
+that, following Lowth and the Hebrew manuscripts collated by Kennicott and De Rossi. The Hebrew
+text itself has a well-known written-and-read pair at this word: it is written "not" but
+traditionally read "to it". So the reading without "not" is both an ancient one and one Clarke
+printed.
 
-Then I searched all 252,431 books in the library printed before 1830 for each changed reading, in its
-verse. To know what a match is worth, I also made up changes the Book of Mormon does not make, and
-searched for those too. A book that reworded Isaiah freely will "match" by accident, and the made-up
-changes measure how much.
+**What I added.** One commentary checked alone cannot answer the question. So I lined up every
+quoted verse against the King James text and listed every change: 552 of them, in 263 of the 420
+verses.
 
-**The check.** Bishop Lowth published his own translation of Isaiah in 1778. Given Lowth's changes as
-if they were the Book of Mormon's, the search had to find the other printings of Lowth at the top,
-with real changes far ahead of made-up ones, and the made-up changes had to turn up somewhere in the
-library less than 10 percent of the time.
+One thing shows at once. It is not new, but it is stark. Of the King James words the book changes
+or drops, 30 percent are words the King James translators printed in italics, the words they
+supplied to make the English read. Of the words the book keeps, 2 percent are italic. Critics,
+David Wright among them, have read this as the mark of someone revising the English text, who would naturally see the
+italic words as the weak points. Readers who take the translation as real answer that the italic
+words are exactly the ones not in the Hebrew, so they are where an older text would be expected to
+differ. The pattern fits both, and this test does not separate them.
 
-**When it failed, and what I changed.** The first two parts passed by a mile. The top six books in
-the whole library were all other printings of Lowth, and the best matched about a thousand times more
-real changes than made-up ones. The third part missed. 13.5 percent of Lowth's made-up changes turned
-up somewhere.
+Then two tests. The first asks about wording: is each change printed, at its verse, in any of the
+252,431 books in the library printed before 1830? To know what a match is worth, I also made up
+changes the Book of Mormon does not make and searched for those too. A book that rewords Isaiah
+freely will "match" made-up changes by accident, and the made-up changes measure how much. The
+second asks about ideas: does the note at that verse, in Clarke and in eleven other commentaries
+and annotated Bibles, argue for the book's reading? An AI model reads each note and answers yes or
+no (simulated judging). This is the part that fits Townsend's claim, since most of his examples are
+about what Clarke's note argues, not about shared words.
 
-Looking at which ones, the reason was plain. They were short, ordinary strings: "is born to us a"
-was in 285 books, "the leopard lie down" in 220. With a quarter of a million books, a four-word
-made-up change often matches somebody's ordinary English or a common misquotation of a famous verse.
-Four-word made-up changes matched somewhere 56 percent of the time, six-word ones about 1 percent. So
-the bar was measuring how common a phrase is, not whether the search can find a source, which parts
-one and two had already shown. I had set that bar badly.
+**The check, for the wording search.** Lowth's Isaiah was the known answer. Given Lowth's own
+changes as if they were the Book of Mormon's, the search had to put other printings of Lowth at
+the top, find real changes far more often than made-up ones, and the made-up changes had to turn
+up anywhere in the library less than 10 percent of the time.
 
-So I changed it. The changes: readings are widened to at least six words; every book is judged against its own rate of
-made-up matches, not the library's; and words merely split or joined ("for ever" and "forever") count
-as spelling, not changes. The Book of Mormon had not been searched yet when I made them.
+**When it failed, and what changed.** The first two parts passed easily: the top six books in the
+library were all printings of Lowth. The third part missed: 13.5 percent of the made-up changes
+turned up somewhere. The reason was length. Short made-up strings are ordinary English: about half
+of Lowth's made-up changes of four words were found somewhere, and almost none of six words or
+more. With a quarter of a million books, a short phrase will match
+something. So the bar was measuring how common a phrase is, not whether the search finds a source.
 
-**The check, again.** Passed. Given Lowth, the top four books were printings of Lowth, the best with
-3,533 real matches and no made-up ones, and 6 percent of made-up changes turned up anywhere.
+Three changes followed, made before the Book of Mormon was searched. Each reading was widened to at
+least six words. Each book was judged against its own rate of made-up matches, not the library's.
+And words merely split or joined ("for ever" and "forever") count as spelling, not as changes. On
+the check again, the top six books were the six printings of Lowth, the best with 3,533 real
+matches and no made-up ones, and 6 percent of made-up changes turned up anywhere. It passed.
 
-**The result.**
+**The result, by wording.**[[ref:data/lab/reruns/isaiah_variants/result_v2.json]][[ref:data/lab/reruns/isaiah_variants/result_judged_v2.json]]
 
 | | Book of Mormon's real changes (523) | Made-up changes (1,080) |
 | --- | --- | --- |
@@ -2354,242 +3098,246 @@ as spelling, not changes. The Book of Mormon had not been searched yet when I ma
 | Found in some book somewhere | 36% | 17% |
 | Found nowhere | 333 | |
 
-Clarke matches 2 of the real changes and 4 of the made-up ones. That is chance. By matches net of
-made-up ones he ranks about 3,300th among the books in the library. The two he matches are small and
-common: "in the generations of old" dropped, and "briers" spelled "briars", which is in 45 books.
+Clarke matches 2 real changes and 4 made-up ones. That is chance. Ranked by real matches net of
+made-up ones, he comes about 3,300th in the library. His two matches are small: "in the generations
+of old" dropped, and "briers" spelled "briars", which 45 books share.
 
-No other single book stands out either. The best any one book does is 16 of 523, and the books near
-the top are annotated family Bibles and old commentaries, like a *Complete Family Bible* of 1785 and
-Day on Isaiah of 1654. About two thirds of the changes are in no book I hold.
+No other single book stands out either. The best does 16 of 523: a *Complete Family Bible* of 1785
+and an annotated Bible of 1796. Old commentaries such as William Day on Isaiah (1654) follow. About
+two thirds of the changes are in no book I hold.
 
-There is a useful comparison. I put 60 sermons of the 1820s through the same steps, using their own
-Isaiah quotations. Their changes are found in print 71 percent of the time, against 36 percent for
-the Book of Mormon's. Preachers misquoting Isaiah mostly misquote it the way others already had. The
-Book of Mormon's changes mostly are not in print anywhere I can see. Clarke is at chance for the
-sermons too.
+For comparison, 60 sermons of the 1820s went through the same steps, using their own quotations
+of Isaiah. Their changes are in print 71 percent of the time, against 36 percent for the Book of
+Mormon's. Preachers who misquote Isaiah mostly misquote it the way others already had. Most of the
+Book of Mormon's changes are in no earlier book.
 
-**What it means, and what it doesn't.** By wording, Clarke is not a source of the Isaiah changes, and
-neither is any other single book. (The reading of the notes, below, came later and agrees, with one
-exception at Isaiah 9:3.) For Townsend's case, that is a no on the part that can be counted.
-For Jackson's, it agrees.
+<!-- fig:bom122_found -->
 
-One real limit, and it matters. This finds shared wording. Nearly all of Townsend's examples are a
-different kind of claim: that Clarke's note *argues* for a reading in his own words, and the Book of
-Mormon then has that reading. A word search cannot see that.
+**The check, for reading the notes.** Before any answer counted, the model had to say no to 200
+made-up readings (bar 90 percent) and yes to 76 readings that a note prints word for word (bar 80
+percent). It said no to all 200 and yes to 63 of the 76, 83 percent. It passed.
 
-**Reading the notes: the check passed.** For that kind of claim a model reads Clarke's notes, and
-those of eleven other commentaries and annotated Bibles, at each verse, and says whether the note
-proposes the book's reading (simulated judging). Before any of it counts, the model had to say no to
-200 made-up readings and yes to 76 readings that are printed word for word, with bars of 90 and 80
-percent. On 23 November it said no to all 200 made-up readings and yes to 63 of the 76 (83 percent).
-So the full reading goes ahead.
+**A design problem in the notes, and the fix.** The questions are asked where a work prints the
+verse, found by its King James wording. Clarke's scan garbles that wording at many verses: "lorp"
+for "lord", page-margin dates dropped into the middle of a line, "zt" for "it". So on the first
+pass Clarke was asked about only 237 of the book's changes, while the other works were asked about
+397 to 484 each. Four of Townsend's main examples (11:6, 14:3, 14:32, 48:11) were among those
+missed. To fix it, Clarke's verse is found by overlapping runs of three words, so one broken word
+does not hide it. That found 191 of the 286 missing places. The same question went to the same
+model at those places, with 20 made-up readings mixed in; it said no to all 20.
 
-**The result of reading the notes.** All 4,680 questions were answered, and none were left open. For
-each of the book's Isaiah changes, the model read the note in each of twelve commentaries and
-annotated Bibles at that verse and said whether the note proposes the book's reading (simulated
-judging). It said yes to none of the 60 made-up readings mixed in among Clarke's questions.
+That still left 95 changes at verses the 1825 scan prints too badly to find, and no other copy of
+that volume is in the library. So I went looking for another scan. The Internet Archive has the
+same commentary's Isaiah volume in two later New York printings by the Methodist publishers, of
+1843 and 1846, both with clean text. Clarke died in 1832, so these printings came after him, but
+the notes are his. I read them only at the verses the 1825 scan hides, with the same verse-finder
+and the same question. The 1843 printing found 66 of the 95, the 1846 printing 7 more: 73 in all.
+Twenty new made-up readings went in at each printing, and the model said no to all 40.[[ref:data/lab/reruns/isaiah_variants/result_clarke_gap2.json]]
 
-| | Notes read | Propose the book's reading |
+**The result, by reading the notes.** All questions were answered.
+
+| | Notes read | Argue for the book's reading |
 | --- | --- | --- |
-| Clarke | 237 | 2 (0.8%) |
+| Clarke | 501 | 13 (2.6%) |
 | The other eleven, together | 4,754 | 93 (2.0%) |
 
-Clarke ranks tenth of the twelve. The best is an annotated family Bible of 1796, at 17 of 445. By the
-rule I wrote down first, Clarke does not stand out. If anything his notes propose the book's
-readings less often than the others do.
+Clarke ranks third of the twelve works. A gap that size in his favour would arise by chance about
+one time in five (p = 0.21). Each time I could read more of his notes, he moved up a little: tenth
+on the first pass, with only the verses his scan prints cleanly (2 of 237); sixth with the
+repaired verse-finder (9 of 428); third with the other printings (13 of 501). He never came first.
+The best is the annotated Bible of 1796, at 17 of 445, and a second annotated Bible is just ahead
+of him at 12 of 423.
 
-But one of his two yeses is the one Townsend names. At Isaiah 9:3 the King James says "and not
-increased the joy", and the Book of Mormon drops the "not". Clarke's note, following Lowth and the
-manuscript collations, argues for exactly that reading. None of the other eleven works says so at
-that verse in the passages read. His second named example, Isaiah 50:2, finds no support in Clarke
-or anywhere else. Clarke's other yes is a spelling, "briars" at 5:6, which 45 books share.
+<!-- fig:bom122_notes -->
 
-So Townsend's case comes back as one real example, not a pattern. Clarke's commentary did contain
-an argument for one of the book's readings that the others lacked. Across the hundreds of other
-changes, his notes are no closer to the book than other commentaries of the time, and most of the
-changes are argued for in none of them.
+Of Clarke's thirteen yeses, one is 9:3. The rest are small: "briars" for "briers", "honorable" for
+"honourable", "inhabitants" for "inhabitant", "iniquities" for "iniquity", "astonished" for
+"astonied", "wo" for "woe is", "sack cloth" for "sackcloth and", "a" for "an", and four little
+words dropped or added. None of those is one of Townsend's examples. At his four examples that the
+first pass missed, the model read Clarke's note and said no each time: the King James wording is
+there, but the note does not argue for the book's change.
 
-**When it failed: a hole in my own test.** At 9 of the 18 changes, Clarke was never asked at all.
-That surprised me, so I looked. The question list only asks about a book where it can find that book
-printing the verse, and Clarke's scan mangles exactly those lines: "lorp" for "lord" at 14:3 and
-14:32, page-margin dates dropped into the middle of 11:5-6, "zt" for "it" at 48:11. Every time
-Clarke was asked, the King James line was clean in his scan. Every time he wasn't, it wasn't. A
-plain word search of his scan shows his notes do carry several of the readings Townsend quotes, like
-"then shall the wolf" and "I cannot read it". So for four of Townsend's main examples (11:6, 14:3,
-14:32, 48:11), my reading of the notes tells you nothing about Clarke either way.
+**What it means, and what it doesn't.** By wording and by reading the notes, Clarke's commentary
+is no closer to the Book of Mormon's Isaiah than other commentaries of the time, and no single book
+is a source for the changes. Townsend's case comes back as one real example, Isaiah 9:3, not a
+pattern; Jackson's reply is borne out on the examples a word-level test can line up. Most of the
+book's changes are in no earlier book at all, unlike the misquotations in 1820s sermons. For the
+1820s reading, this means that if the changes were made in English, they were not made by
+following Clarke, or any one commentary I hold. For the believing reading, nothing here points to
+a commentary; the agreement at 9:3 is with a reading that also has ancient Hebrew support, so it
+fits either account. What the test does not reach: the five passages that are about ideas rather
+than words (11:4, 2:10, 2:16, 49:1, Isaiah 29), the strong tilt of the changes toward italic words,
+which both readings explain, and whether the changes as a whole look like an older Hebrew text or
+like someone's English revision.
 
-The hole is bigger than Townsend's list. Clarke's scan has the King James wording for only 239 of
-the book's 523 changes, and he was asked about 237 of them. Every other work was asked about between
-397 and 484. Each work is scored on the share of yeses among the questions it was asked, so the
-comparison isn't simply wrong. But Clarke was read at fewer than half the changes, and I can't tell
-whether the ones his scan lost would have gone his way.
-
-I changed one more thing after the first output. I'd written down that
-each example would be classed by whichever of its changes came out best. But at 14:32 and 48:11 a
-small change next door ("one" dropped, "to" added) was asked about and got a no, while the change
-Townsend actually ties to Clarke was never asked. Under my first rule, those examples would have
-read "not supported". So beside that rule I also class each example by the one change Townsend ties
-to Clarke. By that change: by Clarke's note, 1 (9:3); not supported, 2 (50:2, 2:12-14); Clarke never
-asked, 4; outside what a word-by-word test can line up, 4 (11:4, 2:10, 49:1, 29:11); credited by
-Townsend himself to other books, 1 (2:16). Under the rule as I first wrote it, the counts are 1, 5,
-2, 3 and 1.
-
-**Filling the hole.** Where Clarke's scan garbles the King James line, I now find his verse by
-matching overlapping three-word runs, so one broken word doesn't hide it. That found 191 of the 286
-changes he was never asked about; 95 still can't be found in his scan. Those 191 went to the same
-model with the same question (simulated judging), with 20 made-up readings mixed in as a check.
-The check passed: the model said no to all 20 (bar 90 percent).
-
-**The result, with the hole filled.** Clarke now answers at 428 of the book's changes instead of
-237. He supports 9 of them, 2.1 percent. The other commentaries together support 1.96 percent.
-That puts Clarke 6th among the works, not first, and the chance of a gap that size with nothing
-behind it is about one in two (p = 0.47). So the answer is the same as before: Clarke does not
-stand out.
-
-The seven new yeses are small: "honorable" for "honourable", "inhabitants" for "inhabitant",
-"iniquities" for "iniquity", "astonished" for "astonied", and three dropped or added little words.
-None is one of Townsend's examples. All four of his lost examples (11:6, 14:3, 14:32, 48:11) were
-found this time, and at every one the model read Clarke's note and said no: the note does not
-argue for the book's reading.
-
-| Townsend's example | Clarke's note, read this time |
-| --- | --- |
-| 11:5-6 "and then shall" | no |
-| 14:3 "that day" | no |
-| 14:32 "nations" | no |
-| 48:11 "I will not suffer" | no |
-
-**What it means, and what it doesn't, with the hole filled.** On Townsend's case: one real example
-(9:3), not a pattern. Clarke's notes carry the King James wording near several of the book's
-readings, but at the places Townsend names they don't argue for the change. Nine changes of 428 is
-the same rate as any commentary of the time. The five passages a word-by-word test can't line up
-(11:4, 2:10, 2:16, 49:1, Isaiah 29) are arguments about ideas, and this test doesn't settle them.
-
-**What's left.** The 95 changes still not found in Clarke's scan, if a cleaner scan turns up. A
-person's check of the model's yeses.
+**What's left.** Twenty-two changes, at eight verses, are unreadable in all three scans of
+Clarke's Isaiah volume; a fourth scan, or a look at the page by a person, would close that. A
+person's check of the model's yeses. And the question the italics raise, which would separate the two readings
+more directly: do the book's changes agree with the ancient witnesses to Isaiah (the Dead Sea
+Isaiah scroll, the Greek Septuagint) more often than made-up changes do?
 
 ### Can the scripture voice be subtracted out? (BOM-100)
 
-**The claim.** This one is ours, not anybody's published argument. The two-voices test (BOM-99)
-had shown the weak spot in the first study's main tool. An author model learns a person from their
-ordinary writing and is then asked about a text in scripture voice. The voice is so strong that it
-can swamp the person. My idea, raised on 18 November: measure each author model not against the
-plain, untuned model, as the study did, but against a model of scripture voice in general,
-learned from Bible-style books by other people. Whatever is left over should be the person.
+**The claim.** This one is not anybody's published argument. It is a question about the tools the
+first study used, and it decides how much weight its main finding can bear.
 
-**Their way first.** Here "their way" is the study's own rule. Before changing anything I reran
-the study's scoring on the same six writers, the same passages and the same author models from the
+**Why it matters.** The first study found that, of the eight people usually proposed, the writing
+nearest the Book of Mormon is Joseph Smith's revelations. One of its main tools was the author
+model: a language model tuned on one person's writing, which then scores how naturally a new
+passage reads to it. A passage that reads easily to Joseph Smith's model and less easily to the
+others counts toward him.
+
+The two-voices test (BOM-105) showed the weak spot. Scripture voice is so strong that it can swamp
+the person. A model tuned on someone's letters can fail to recognise their scripture, and two
+scripture-voice texts can look alike just because they share the voice. If the book is close to
+the revelations partly because both are in that voice, the closeness says less about a person than
+it seems to.
+
+The idea tested here: score each author model not against the plain, untuned model, as the study
+did, but against a model of scripture voice in general, tuned on Bible-style books by other people.
+Whatever an author model adds beyond the voice should be the person.
+
+**What each reading expects.** Neither reading predicts anything about this test, because it does
+not touch the Book of Mormon. It asks whether a tool can do a job. Its stakes are for the first
+study's finding, which both readings can accept: Latter-day Saints because the revelations and the
+book came through the same prophet, others because one man wrote both. If subtracting the voice
+worked, the finding could be tested again with the voice taken out, and a closeness that survived
+would point at a person rather than a register. If it does not work, the finding stays as it is:
+real, and not able to tell voice from person.
+
+**Their way first.** Here "their way" is the study's own scoring. Before changing anything, I ran
+the study's rule on the same six writers, the same passages and the same author models as the
 two-voices test, with the plain model in the slot where the new reference would go. It gave back
 the earlier numbers exactly. So any difference below comes from the reference and nothing else.
 
-**What I tried.** I tuned a scripture-voice reference on equal shares of nine Bible-style books
+**What I tried.** A scripture-voice reference, tuned on equal shares of nine Bible-style books
 printed before 1827 by people outside the six writers: *The Late War*, *The First Book of
 Napoleon*, the *Chronicles of Andrew*, Dodsley's *Chronicle of the Kings of England* and others.
-It got exactly as much training as each author model, at both training sizes the two-voices test
-had used. A second version left out only the writer being tested and used everyone else's
-scripture voice. Thirteen reference models in all, 15 minutes on the Mac.
+It got exactly as much training as each author model, at both amounts the two-voices test used. A
+second version left out only the writer being tested and used everyone else's scripture voice.
+Thirteen reference models in all.
 
-**The check.** The test is the check here, because the answers are known. Each writer's
-scripture-voice passages go to the six ordinary-voice author models, and the right writer has to
-win. Chance is 17 to 20 percent. To count as working, the new scoring had to beat the study's rule
-at both training sizes, with the gap clear of zero, and not lose ground on ordinary passages. I
-wrote that down before training anything.
+**The check.** Here the test is its own check, because the answers are known. Each writer's
+scripture passages go to the six models of ordinary writing, and the right writer has to come out
+on top. Chance is 17 to 20 percent. To count as working, the new scoring had to beat the study's
+rule at both amounts, with the gap clear of zero, and not lose ground on passages in the same voice.
+That was written down before anything was trained.
 
-**What went wrong on the way.** Nothing broke. But part of the answer is arithmetic I should have
-seen sooner. The study's rule asks "which of six author
-models fits this passage best". Subtracting the same reference from all six cannot change which
-one wins. So for the study's own pick-the-best rule, the reference could never matter. It can only
-matter where scores are compared from one passage to another, which the study does when it puts
-each model on its own scale. That is where I measured it.
+**One thing the arithmetic decides.** The study's rule asks which author model fits a passage
+best. Subtracting the same reference from all of them cannot change which one wins. So for that
+rule, the reference could never matter. It can only matter where scores are compared from one
+passage to another, which the study does when it puts each model on its own scale. That is where it
+was measured.
 
-**The result.** It does not help.
+**The result.** It does not help.[[ref:data/lab/two_voices/result_voice_reference.json]][[ref:data/lab/two_voices/result_voice_reference_converged.json]]
 
-| Training size | Study's rule, right writer picked across voices | With the voice subtracted | Leaving out only the writer tested |
+| Amount of training | Study's rule: right writer found across the voice | With the voice subtracted | Leaving out only the writer tested |
 | --- | --- | --- | --- |
 | Small | 28.5% | 28.0% | 29.0% |
 | Four times larger | 70.5% | 70.3% | 72.7% |
 
 Every difference sits inside its own range of error, which runs across zero. Writer by writer the
 reference moved people both ways: Joanna Southcott's scripture passages found her more often,
-Richard Snowden's less. Ordinary passages were not harmed.
+Richard Snowden's less. Passages in the same voice were not harmed.
 
 There was also a decoy step. Take a writer's own model out of the line-up and see whether the
-other models still "confidently" claim that writer's passages. They did, 73 to 100 percent of the
-time, under every scoring. So the tool still accepts a writer who is not on the list at all, which
-is the first study's "none of these" problem again. It did not separate the scorings.
+other models still confidently claim that writer's passages. They did, 73 to 100 percent of the
+time, under every scoring. The tool still accepts a writer who is not on the list at all, which is
+the first study's "none of these" problem again.
 
-**What it means, and what it doesn't.** Two things stand. The tool does carry a person across
-voices better than chance: 70 percent at the larger training size. And how much each model is
-trained matters far more than anything I did to the reference: 28 percent against 70. That
-instability, found in the two-voices test, is what needs fixing. The reference was a fix for the
-wrong part.
+**A reference trained in full.** The first references were tuned on a pinch of text, the same
+small amount as the author models. If the pinch was the reason they failed, a reference trained
+properly should do better. So one more was tuned on the study's placebo writers who died before
+1827 (Ezra Stiles, Thomas Reader, Jacob Ilive and Richard Brothers), about 115,000 tokens against
+the 2,000 and 8,000 of the first ones, until it stopped improving, at the third pass through the
+text. It was also run on the first study's 55-author benchmark, to see whether it costs anything on
+ordinary authors. Before that run, the code gave back the published 55-author numbers exactly (0.857
+raw, 0.849 scaled) with the reference switched off.
 
-It does not show that no reference could work. Mine was tuned lightly, at the same small dose as
-the author models, and its scores were only a little below the plain model's. Its books are mostly
-eighteenth-century political satire in Bible style, not revelation. Smallest model size only, one
-seed. The Book of Mormon was not touched, because the check said no.
-
-**What's left.** The dose question, in its own issue. Optionally one reference trained to the full
-on a large sample of scripture-voice writers who died before 1827, about 20 minutes on the Mac.
-**The last two pieces (2026-12-02).** Two things were left: a reference trained properly rather
-than on a pinch of text, and the check against the 55 benchmark authors. If a fully trained
-reference helped, the small dose would have been the reason the first try failed.
-
-I trained one reference on the study's placebo writers who died before 1827: Stiles, Reader, Ilive
-and Brothers, about 115,000 tokens. The first references had 2,000 and 8,000. It trained until it
-stopped improving, which was at epoch 3 of a possible 40. Card written first.
-
-| | Base model | Fully trained reference | Difference |
+| | Study's rule | Fully trained reference | Difference (95% range) |
 | --- | --- | --- | --- |
-| Across the voice, small dose | 0.285 | 0.239 | -0.047 (-0.104 to +0.016) |
-| Across the voice, larger dose | 0.705 | 0.663 | -0.042 (-0.083 to +0.004) |
+| Across the voice, small amount | 0.285 | 0.239 | -0.047 (-0.104 to +0.016) |
+| Across the voice, larger amount | 0.705 | 0.663 | -0.042 (-0.083 to +0.004) |
 | 55 authors, full list | 0.849 | 0.846 | -0.003 (-0.028 to +0.019) |
 | 55 authors, 12 similar names | 0.886 | 0.891 | +0.005 (-0.005 to +0.017) |
 
-More training made it, if anything, slightly worse at seeing a writer across the voice. It doesn't
-cost anything on ordinary authors, so it isn't broken. It just doesn't do the job. Before the run, I
-checked the code gave back the published 55-author numbers exactly (0.857 raw, 0.849 scaled) with
-the reference switched off. One thing to know: the reference reads text in lower case with King
-James phrases dropped, like the two-voices passages. The 55-author scores were made on the original
-text, so that comparison mixes two forms of the same passages.
+<!-- fig:bom100_reference -->
 
-So BOM-100 is finished: a voice reference doesn't take the voice out, at any amount of training I
-could do on the Mac. Commands: `python -m lab.voiceref_conv train`, then `run`
-(`data/lab/two_voices/result_voice_reference_converged.json`).
+More training made it, if anything, slightly worse at seeing a writer across the voice. It costs
+nothing on ordinary authors, so it is not broken; it just does not do the job. (The reference reads
+text in lower case with King James phrases dropped, like the two-voices passages, while the
+55-author scores were made on the original text, so that comparison mixes two forms of the same
+passages.)
+
+**What it means, and what it doesn't.** A scripture-voice reference does not take the voice out,
+at any amount of training tried. Two other things stand. The author models do carry a person
+across voices far better than chance, about 70 percent at the larger amount. And how much each
+model is trained matters far more than anything done to the reference: 28 percent against 70.
+That instability, also seen in the two-voices test, is the part that needs fixing.
+
+For the first study's finding, this leaves things where they were. The book's closeness to the
+revelations cannot be cleaned of the voice by this method, so it remains what BOM-105 found it to
+be: a real closeness that the tools cannot split into voice and person. It neither strengthens nor
+weakens any reading of where the book came from.
+
+It does not show that no reference could work. These references were built mostly from
+eighteenth-century political satire in Bible style, not from revelation. Only the smallest model
+size was tried. The Book of Mormon was not touched, because the check said no.
+
+**What's left.** A reference built from writers in revelation voice rather than satire, at a larger
+model size.
 
 ### Can a model be trained to ignore the voice? (BOM-101)
 
-**The claim.** Also ours, the other half of the same idea. The style encoder is the tool that
-turns a passage into a fingerprint of its writer. Train it on pairs where the same person writes in
-two registers, a sermon and a letter, a history and a poem, and tell it those are the same. Pair
-different people writing in the same register and tell it those are different. It should learn to
-keep the person and drop the register.
+**The claim.** Like BOM-100, this is a question about the first study's tools, not a published
+argument. It is the other half of the same idea.
 
-**Their way first.** The baseline is the two encoders the study already has. Before training I
-reran both on the same six writers from the two-voices test and on the study's "none of these"
-check. The second encoder gave 0.955 on "none of these", the number already published for it, so
-the measuring stick was the same one.
+**Why it matters.** The first study's other main tool was the style encoder: a model that turns a
+passage into a fingerprint of its writer, so that passages by the same person land close together.
+It found the Book of Mormon's nearest writing among the usual candidates to be Joseph Smith's
+revelations, and in a search of 23,872 authors it put those revelations first or second at every
+setting. The two-voices test (BOM-105) showed why that is hard to read: scripture voice pulls
+scripture voice together, for every writer measured. An encoder that partly fingerprints the voice
+will pair the book with any text in that voice.
 
-**What I tried.** First I had to find the pairs. The library gave 50,968 candidate pairs of one
-author's books in two different registers. Then I threw out every pair where one book contains the
-other. The first rule I planned, the library's own list of duplicates, removed none. A text check
-that looks for long runs of shared words removed 4,343, 8.7 percent. They were mostly collected
-"Works" volumes holding another of the author's books, and extracts and reprints under new titles:
-Hopkins's *Exposition of the Ten Commandments* against his *Works*, for example. I had set a bar of
-5 percent for what the duplicate rule could miss, so the plan's rule alone failed that bar. The text
-check was part of the plan from the start and catches all of them, so I kept going with the three
-rules together.
+The idea: train the encoder against the voice. Show it pairs where one person writes in two
+registers, a sermon and a letter, a history and a poem, and teach it those are the same. Show it
+pairs where different people write in the same register, and teach it those are different. It
+should learn to keep the person and drop the register.
 
-That left 45,364 pairs from about 4,500 authors. I trained on the Mac for eleven hours, starting
-from the second encoder. Southcott and Elias Smith were kept out of the new training so they
-could be tested on.
+**What each reading expects.** As with BOM-100, neither reading predicts anything here, because the
+Book of Mormon is not scored. The stakes are for the first study's finding. If an encoder that
+ignores the voice still put the book beside the revelations, the closeness would point at a person:
+the person who produced the English of both, which the 1820s reading and the "loose" view of
+translation both take to be Joseph Smith, and the "tight" view does not. If such an encoder put
+the book elsewhere, the closeness would have been the voice. The first step is to build an encoder
+that can do the job, shown on writers whose answer is known.
 
-**The check.** Three conditions. The new encoder had to
-find the six writers across their two voices better than both old encoders, with the difference
-clear of zero. It had to keep finding writers within one voice. And on library authors it had never
-seen, it had to match people across registers at least as well as the second encoder.
+**Their way first.** The baseline is the two encoders the study already has. Before training, I
+reran both on the six writers of the two-voices test and on the study's "none of these" check. The
+second encoder gave 0.955 on "none of these", the number already published for it, so the measuring
+stick was the same one.
 
-**The result.**
+**What I tried.** First, the pairs. The library gave 50,968 candidate pairs of one author's books in
+two different registers. Every pair where one book contains the other had to go, or the encoder
+would learn to match copied text rather than a person. The library's own list of duplicates removed
+none; a rule on titles removed 1,261; a check for long runs of shared words removed 4,343, mostly
+collected "Works" volumes holding another of the author's books, and extracts and reprints under new
+titles (Hopkins's *Exposition of the Ten Commandments* against his *Works*, for example). The plan
+set a bar of 5 percent for what the list and the title rule could miss; they missed 8.7 percent, so
+they would not have been enough alone. The text check was part of the plan from the start and
+catches them, so all three rules were used together.
+
+That left 45,364 pairs from about 4,500 authors. Training started from the second encoder and ran
+for eleven hours on the Mac. Joanna Southcott and Elias Smith were kept out of the new training so
+they could be tested on.
+
+**The check.** Three conditions, written before training. The new encoder had to find the six
+writers across their two voices better than both old encoders, with the difference clear of zero.
+It had to keep finding writers within one voice. And on library authors it had never seen, it had
+to match people across registers at least as well as the second encoder.
+
+**The result.**[[ref:data/lab/two_voices/result_voice_encoder.json]][[ref:data/lab/two_voices/result_voice_encoder_more.json]][[ref:data/lab/two_voices/voice_encoder_727/coverage_episodes_voice.json]]
 
 | Measure | First encoder | Second | New |
 | --- | --- | --- | --- |
@@ -2597,189 +3345,180 @@ seen, it had to match people across registers at least as well as the second enc
 | Held-out library authors, across registers | 0.801 | 0.809 | 0.796 |
 | "None of these", all books | 0.954 | 0.955 | 0.954 |
 
-It met none of the three. So I did not point it at the Book of Mormon. Worse, it got slightly worse
-on its own practice set from the very first snapshot and never recovered. The best snapshot was
-the least trained one, after 250 of 1,600 steps.
+It met none of the three, so it was not pointed at the Book of Mormon. It also got slightly worse on
+its own practice set from the first saved snapshot and never recovered. The best snapshot was the
+least trained one, after 250 of 1,600 steps.
 
-**The leads, and why they are only leads.** Two things leaned the other way. I looked at both
-after the rule had already failed. On the four writers no encoder had ever
-trained on, the new one does a little better, 0.71 against 0.66, mostly because Joseph Smith's
-revelations now find his letters (0.93 against 0.69). And on 62 known books written across genres,
-it accepts fewer false matches, 43 percent against 67. Against that, Joanna Southcott got worse:
-her scripture passages found her ordinary writing half the time, down from 0.83.
+**Two leads, and a test of them.** Two things leaned the other way, both noticed after the rule had
+already said no. On the four writers no encoder had trained on, the new one did a little better,
+0.71 against 0.66, mostly through Joseph Smith: his letter passages matched against everyone's
+revelation-voice writing went to his own revelations 93 percent of the time, against 69. And on 62
+known books written across genres, it accepted fewer false matches, 43 percent against 67. Against
+that, Southcott got worse: her letter passages went to her own scripture half the time, down from
+0.83.
 
-**What it means, and what it doesn't.** At the size I could afford, training against the voice
-did not help. It does not show that it cannot. Eleven hours on the Mac is about 2 percent of the
-training the second encoder had, with 15 decoy writers in each batch instead of 63. And
-"religious" in the library's labels means sermons: the library has almost no writers with a
-scripture-voice book and an ordinary one, which is the exact case in point. Only three of the
-pairs had a Bible-style book in them.
+Four writers is too few to trust a lead, so I looked for more people who wrote in both voices,
+under the two-voices test's rules unchanged: at least 5,000 words in each voice, the two voices
+separable, and never trained on by either encoder. Three qualified:
 
-**What's left.** A full-size run needs a rented GPU for about five hours, roughly 15 to 20 dollars.
-I have not done that. The cheaper way to test the Joseph Smith lead is to score more writers
-neither encoder has seen with the snapshots I already have, no new training. Every snapshot is
-kept.
-
-**Three more writers, and the lead goes (2026-12-02).** I looked for more people who wrote in both
-voices, under BOM-99's rules unchanged: at least 5,000 words a side, the two voices separable, and
-never trained on by either encoder. Three qualified:
-
-- **Ellen G. White:** her 1858 visions, and the plain chapters of her 1860 autobiography.
-- **Andrew Jackson Davis:** the trance lectures of 1847, and *The Magic Staff* of 1857.
+- **Ellen G. White:** her visions of 1858, and the plain chapters of her 1860 autobiography.
+- **Andrew Jackson Davis:** his trance lectures of 1847, and *The Magic Staff* of 1857.
 - **William Blake:** *Jerusalem*, which he said was dictated to him, and his own letters.
 
-Richard Brothers missed: only 3,745 words of visions. 39 other names are listed with the reason
-each was left out. Card written first; nothing was trained, the kept snapshots just read the new
-writers.
+Richard Brothers missed, with only 3,745 words of visions; 39 other names are listed with the
+reason each was left out. Nothing was retrained; the saved snapshots simply read the new writers.
 
-Across the voice, on the seven writers neither encoder ever saw (Joseph Smith, Wroe, Trapnel,
-Snowden, White, Davis, Blake):
+On the seven writers neither encoder had seen (Joseph Smith, Wroe, Trapnel, Snowden, White, Davis,
+Blake):
 
 | Encoder | Found across the voice (95% range) |
 | --- | --- |
 | Second encoder | 0.73 (0.68 to 0.77) |
 | New, best snapshot (250 steps) | 0.70 (0.64 to 0.75) |
-| New, fully trained (1,600 steps) | 0.66 |
-| First encoder | 0.66 |
+| New, fully trained (1,600 steps) | 0.67 (0.60 to 0.73) |
+| First encoder | 0.66 (0.60 to 0.72) |
+
+<!-- fig:bom101_steps -->
 
 The lead was four writers' worth of luck. With seven, the second encoder is ahead, and no snapshot
-of the new one beats it. The second encoder is especially good on the three new writers, 0.88. The
-earlier runs' numbers came back exactly. So BOM-101 is answered at the size I could train on the
-Mac: training against the voice doesn't help. A full-size run would need a rented GPU, which I
-haven't asked for. Commands: `python -m lab.voiceenc_more embed`, then `score`
-(`data/lab/two_voices/result_voice_encoder_more.json`).
+of the new one beats it. The second encoder is especially good on the three new writers, 0.88.
 
-**The 727 known books (2026-12-03).** The card held one more row back: the whole library search
-with the new encoder, on the 727 known books, about a day on the Mac. It would only run if the rule
-said better and the owner wanted it. The rule had already said no, but the owner said to finish
-everything, so it ran. Every one of the library's 26,505 swept units was read again with the new
-encoder. The question is how often each book's true author comes first, or in the top 10, out of
-23,872 authors:
+**The whole library.** One last row was held back: the full library search, on the 727 books whose
+authors are known, with the new encoder in place of the second. Every unit of the library was read again
+with the new encoder. The question is how often each book's true author comes first, or in
+the top ten, out of 23,872 authors:
 
-| Books | Author first: second encoder → new | In the top 10 |
+| Books | Author first: second encoder → new | In the top ten |
 | --- | --- | --- |
 | All 727 | 27.4% → 26.5% | 54.9% → 53.2% |
 | Author's other writing in another genre (212) | 11.8% → 11.8% | 36.8% → 34.4% |
 | Same genre (403) | 38.0% → 37.5% | 67.7% → 67.0% |
 | Sermons and devotional books (98) | 28.6% → 27.6% | 54.1% → 52.0% |
 
-Training against the voice was meant to help exactly the cross-genre row. It didn't move first
-place at all, and it lost a little in the top 10. Across almost every row the new encoder is level
-or slightly behind. That settles BOM-101 at the size I could train: no gain, on six writers, on
-seven, and on the whole library. Results:
-`data/lab/two_voices/voice_encoder_727/coverage_episodes_voice*.json`, beside the second encoder's
-in `data/sweep/`. One slip: my script passed the two smaller profile sizes wrongly. They were rerun
-from the kept vectors, so nothing was lost but a few minutes.
+<!-- fig:bom101_library -->
+
+Training against the voice was meant to help the cross-genre row above all. It did not move first
+place at all, and lost a little in the top ten. Across almost every row the new encoder is level or
+slightly behind.
+
+**What it means, and what it doesn't.** At the size trained here, teaching an encoder to ignore the
+voice did not help: not on six writers, not on seven, and not on the whole library. So there is
+still no tool, in this project or the first study, that can separate a person from the voice they
+write in. The first study's finding that the book sits nearest the revelations stands as found,
+and stays unable to say whether that closeness belongs to a person or to the voice. It favours
+neither reading of the book.
+
+It does not show that such training cannot work. Eleven hours on the Mac is about 2 percent of the
+training the second encoder had, with 15 decoy writers in each batch instead of 63. And the
+library's labels hardly hold the case in point. "Religious" there means sermons; almost no author
+has both a Bible-style book and an ordinary one. Only three of the 45,364 pairs had a Bible-style
+book in them.
+
+**What's left.** A full-size run, about five hours on a rented GPU (roughly 15 to 20 dollars),
+with training pairs built around writers who wrote in scripture voice and in an ordinary one.
+Every snapshot is kept.
 
 ### The 131 correspondences (BOM-112)
 
-**The claim.** In 2019 Bruce and Brian Dale took Michael Coe's textbook *The Maya* and found 131
-statements in it that they judged the Book of Mormon gets right. They also found 18 things Coe
-says the Maya lacked that the book has. They gave each hit a weight of 2, 10 or 50 to one, by how
-specific it was and how unknown in 1830, and each miss 50 to one the other way. Then they
-multiplied them all together. With a starting assumption of a billion to one against, they
-reported odds against the book being fiction of a number with 111 zeros. They also scored two
-control books themselves: Spalding's manuscript (19 hits, 21 misses) and *View of the Hebrews*
-(15, 9). Critics answered that the weights are arbitrary and that 131 items are not 131 separate
-pieces of evidence.
+**The claim.** In 2019 Bruce and Brian Dale ("Joseph Smith: The World's Greatest Guesser",
+*Interpreter*) went through Michael Coe's textbook *The Maya* and found 131 statements about the
+ancient Maya that, in their judgement, the Book of Mormon gets right. They also found 18 things Coe
+says the Maya lacked that the book has. Each match got a weight of 2, 10 or 50 to one, by how
+specific it was and how little was known of it in 1830; each miss got 50 to one the other way.
+Then they multiplied them all. Starting from odds of a billion to one in favour of fiction, they
+reported odds against fiction of a number with 111 zeros. They also scored two control books
+themselves: Spalding's manuscript (19 matches, 21 misses) and *View of the Hebrews* (15 matches, 9
+misses).
 
-**Their way first.** The paper is open access, so I keyed all 149 items from their appendices,
-with each item's weight, category and page. I don't hold Coe's book, so every Coe statement is as
-they quote it. Then I redid their sum. My first check asked for an exact match, and it missed
-twice. Both misses were theirs, not the parser's. In the military category their summary counts
-3, 5 and 4 items at the three weights, but their own list of twelve items has 3, 4 and 5. And
-their headline rounds a middle step before the last multiplication. I changed the check to follow
-their printed tallies and their rounding.
-Then it comes out as they printed it: 1 in 10^111. From their items as listed, it is about five
-times stronger. So the arithmetic is honest. The question is what it rests on.
+**The logic.** If Joseph Smith made the book up in 1829, every detail that matches the Maya is a
+lucky guess, and lucky guesses multiply: a hundred of them in a row would be very unlikely. So the
+more matches, and the more specific, the less likely fiction becomes. The argument has two weak
+joints, and critics have pressed both. The weights are a matter of judgement. And the items are not
+separate guesses: "had kings", "kings were hereditary" and "some kings were wicked" are not three
+independent pieces of luck. A third question was never asked: how many of the 131 would a book
+known to be fiction get?
 
-**What I tried.** It rests on two things: that the weights are right, and that the items are
-independent. So I changed one assumption at a time and watched the headline. The column is the
-odds that the book is fiction: a tiny number favours an ancient origin, a number above 1 favours
-fiction.
+**What each reading expects.** If the book is an ancient Mesoamerican record, it should match the
+Maya list far better than other books do, including other books about ancient kingdoms. On the
+Heartland reading, which puts the book in North America, the Maya are the wrong comparison, and
+many matches would be expected to be general features of any ancient kingdom rather than Maya ones.
+On the nineteenth-century reading, most matches should be things common to any long story of
+kings, wars and cities, and comparable books of the 1800s should score close to the Book of Mormon
+once they are read as carefully.
+
+There is one more expectation, shared by believers. The book says its people came from Jerusalem,
+so a believer expects some Near Eastern features in it. A Bible-like score on the list fits that
+reading as well as it fits an author who knew the Bible.
+
+**Their way first.** The paper is open access, so all 149 items were keyed from its appendices,
+with each item's weight, category and page. Coe's book is not among the sources here, so every Coe
+statement is as the Dales quote it. Their sum comes back as printed, 1 in 10^111, once two small
+features of the paper are followed. In the military category their summary counts 3, 5 and 4 items
+at the three weights, where their own list of twelve has 3, 4 and 5. And the headline rounds a
+middle step before the last multiplication. From their items exactly as listed, the result is about
+five times stronger. The arithmetic is honest. The question is what it rests on.
+
+**What I tried first: one assumption at a time.** It rests on the weights and on independence. So
+I changed one assumption at a time and watched the headline. The column is the odds that the book
+is fiction: a tiny number favours an ancient origin, a number above one favours fiction.
 
 | Change | Odds of fiction |
 | --- | --- |
 | As they published | 1 in 10^111 |
-| Every weight capped at 2 to one, for and against | 1 in 10^25 |
-| Hits capped at 2 to one, misses left at their 50 | about even |
+| Every weight capped at 2 to 1, for and against | 1 in 10^25 |
+| Matches capped at 2 to 1, misses left at 50 | about even |
 | Drop the items also true of the Bible's world (39 of 131 left) | 1 in 10^11 |
-| Drop the items true of most farming kingdoms anywhere (75 left) | 1 in 10^59 |
+| Drop the items true of most farming kingdoms anywhere (75 left) | 1 in 10^58 |
 | Drop both, and the unclear ones (8 left) | 10^29 the other way |
 | Count each of their six categories once | 400,000 the other way |
 
-The answer swings across 140 orders of magnitude, in both directions, on choices no one can settle
-by arithmetic. If "had kings", "kings were hereditary" and "some kings were wicked" are one
-observation and not three, the result shrinks fast. It crosses even odds at about ten truly
-independent items. By the rule I had set, that makes the headline fragile.
+<!-- fig:bom112_swing -->
 
-Which items are "also true of the Bible's world" was coded by the AI assistant from memory, with no
-second reader: 92 of the 131 marked yes. That is the weakest part, and I would not lean on the
-exact rows. The swing is the finding.
+The answer swings across 140 powers of ten, in both directions, on choices arithmetic cannot
+settle. If the items are treated as fewer independent observations, the result shrinks fast, and
+it crosses even odds at about ten truly independent items. Which items are "also true of the Bible's
+world" was coded by a model from its own knowledge, with no second reader (92 of the 131 marked
+yes), so the exact rows are soft. The swing is the finding.
 
-**The check.** The real test is the comparison the Dales did only for their own two controls.
-Apply the same 131 items, by the same standard, to books we know were written in the 1800s: *View
-of the Hebrews*, Spalding, *The Late War*, Snowden's Bible-style history, *Chronicles of Eri*, and
-the Bible's own histories. Before a model judges any of those, it has to reproduce the Dales on
-the Book of Mormon itself: say "the book plainly states this" for at least three quarters of
-their 131 hits and three quarters of their 18 misses. All judging here is simulated: a model
-reads, not a person.
+**What I added: the same list, applied to other books.** The real test is the one the Dales did
+only for their own two controls. Apply the same 131 items, by the same standard, to books known to
+come from the 1800s: *View of the Hebrews*, Spalding's manuscript, *The Late War*, Snowden's
+Bible-style history of the Revolution, *Chronicles of Eri*, and the Bible's own histories (Joshua
+to Esther). All reading here is simulated: a model reads, not a person.
 
-**When it failed, the first time.** It missed. For each item the model saw three passages my
-keyword search had pulled from the book. It said yes to 70 of the 131 hits, 53 percent. It said
-yes to 17 of the 18 misses. So the control books were not judged.
+**The check.** Before a model judges any control, it has to reproduce the Dales on the Book of
+Mormon itself: find at least three quarters of their 131 matches, and three quarters of their 18
+misses.
 
-Was it my search finding the wrong passages, or the Dales counting things the book only hints at?
-The AI assistant read 15 of the 61 "no" items against the whole book, drawn at random. For 9 of
-the 10 it looked up closely, the book does state the thing, and the passage was not among the three
-my search had pulled. The king-men. Benjamin consecrating his son king. Reformed Egyptian. "Little
-timber upon the face of the land." So the miss was mainly the search, not the reader.
+The first design gave the reader three passages per item, found by keyword. It found 70 of the 131
+matches, 53 percent. A sample of the items it missed, read against the whole book, showed why: for
+9 of the 10 looked at closely, the book does state the thing, and the passage was not among the
+three found. The king-men. Benjamin consecrating his son king. Reformed Egyptian. "Little timber
+upon the face of the land." The miss was the search, not the reader.
 
-**When it failed, the second time.** So I changed only how passages are found. Keep the three keyword passages and add the five passages closest to the item by meaning,
-using the same "search by meaning" model the lab already uses. Same bars. Before asking any
-questions, a smaller check: of the 8 items where the stating passage was known, the new search
-had to show it for at least 6.
+The second design added the five passages closest to each item in meaning. On eight items whose
+stating passage was known, it had to show the passage for at least six. It showed four. The rest
+were far down the list of the book's 4,536 passages by meaning. That says something about the Dales' list. Many of its items are not stated in any one
+sentence. They are shown through names and events, and no passage search reaches them.
 
-It showed 4. It found the king-men, "save it be upon plates", the little timber and the language
-of Nephi taught among the Lamanites. It missed the rest by a long way: the coronation ranked 310th
-of 4,536 passages by meaning, reformed Egyptian 866th, the list of tribal names 1,426th. That told
-me something about the Dales' list. Many of their items are not stated in a sentence. They are
-shown through names and events, and no passage search reaches those. The 149 questions of this
-design were never asked.
+So the third design reads every book whole. Each text is cut into sections of at most 12,000
+words, 23 for the Book of Mormon, and the model reads every section against every item. The
+standard says plainly that a feature can be described through named people, places or events, not
+only by a general statement. Two guards were added, because 23 sections give each item 23 chances
+to be accepted. Twenty made-up items in the same style, which the book does not contain (blowguns,
+llamas, hammocks, a sign for zero, knotted-cord records), are mixed in unmarked, and at most 2 may
+be accepted anywhere. And a second, stronger model rereads three sections, and the two readers have
+to agree well beyond chance.
 
-**The third design: reading the whole book.** I asked whether to stop or to read the whole book,
-and on 23 November the answer was to read it. Every text is cut into
-equal sections of at most 12,000 words, 23 for the Book of Mormon, and the model reads every
-section against every item. One sentence was added to the standard, because of what the diagnosis
-found: a feature can be plainly described by the story, through named people, places or events,
-and not only by a general statement.
+It passed. The reader found 107 of the Dales' 131 matches (82 percent, against a bar of 75) and
+all 18 of their misses, the things Coe says the Maya lacked that the book has. It accepted none of the 20 made-up items. The two
+readers agreed on 421 of 447 section-and-item pairs, a kappa of 0.73 against a bar of 0.6.
 
-Two guards were added, because reading 23 sections gives each item 23 chances to be accepted. I
-wrote 20 made-up items in the same style that the book does not contain: blowguns, llamas,
-hammocks, a sign for zero, knotted-cord records. The reader is not told which items are real. It
-may accept at most 2 of the 20, anywhere. And a second, stronger model rereads three sections, and
-the two readers have to agree well beyond chance. The bars for the Book of Mormon are unchanged.
-The controls are read only if all of that passes.
+**The result.** Six books, read the same way by the same reader, with the same made-up items mixed
+in. Every one rejected all 20 made-up items, so every one is compared. The score is the Dales' own:
+multiply their odds for every item a book has.[[ref:data/lab/setting/dale_checklist/result.json]]
 
-**The check, third time: passed.** The model read the whole book, all 23 sections, against every
-item (simulated judging; a second, stronger model reread three sections). It found 107 of the Dales'
-131 items, 82 percent, against a bar of 75. It found all 18 of the items Coe and the Dales agree are
-absent as absent, which here means the reader saw the book's own statements that they are not there.
-It accepted none of the 20 made-up items, against an allowance of 2. And the two readers agreed on
-421 of 447 section-and-item pairs, a kappa of 0.73 against a bar of 0.6. Neither reader accepted a
-made-up item in any of the 60 places it was asked.
-
-One item, A:2.13, is read as supported in one section and
-contradicted in another; by the rule the support stands and the contradiction is
-reported beside it.
-
-**The result: the controls.** Six books, read the same way, by the same reader, with the same
-made-up items mixed in. Every one of them rejected all 20 made-up items, so every one is compared.
-Two models were asked to reread three sections of each control, and they agreed well (kappa 0.65
-to 0.83) everywhere but the King James historical books, where agreement was just under the check's
-bar (0.59). The score is the Dales' own: multiply their odds for every item a book has.
-
-| Book | The Dales' 131 items it has | Their rarest items (odds 1 in 50) | Dales' odds, as a power of ten |
+| Book | The Dales' 131 items it has | Their rarest items (1 in 50) | Dales' odds, as a power of ten |
 | --- | --- | --- | --- |
 | Book of Mormon | 107 | 44 | -125 |
 | King James historical books (Joshua to Esther) | 88 | 31 | -95 |
@@ -2789,82 +3528,105 @@ bar (0.59). The score is the Dales' own: multiply their odds for every item a bo
 | *The Late War* (1816) | 29 | 9 | -32 |
 | Snowden, *American Revolution* (Bible style) | 29 | 9 | -30 |
 
-By the rule, no control reaches the Book of Mormon. The book
-has more of the Dales' items than any other text, and the gap in their arithmetic is 30 powers of
-ten to the nearest one. Leaving out the chapters that quote the Bible changes almost nothing (105
-items, -123).
+<!-- fig:bom112_counts -->
 
-Two things sit beside that. The Dales scored two of these books themselves: Spalding at 19 items and
-*View of the Hebrews* at 15. Read the same way as the Book of Mormon, they have 51 and 56. So the
-controls were undercounted by about three times in the original. And the King James historical
-books, which are not about the Americas at all, have 88 of the 131 "Maya" items, and 31 of the 58
-the Dales rate rarest. The card said that if the Bible matched the rare items at a rate near the
-Book of Mormon's, the "rare" label carries little. It matches about 70 percent as many.
+No control reaches the Book of Mormon. It has more of the Dales' items than any other text, and
+the gap in their arithmetic is 30 powers of ten to the nearest. Leaving out the chapters that quote
+the Bible changes almost nothing (105 items, -123). The second reader agreed well on every control
+(kappa 0.65 to 0.83) but the King James histories, where agreement fell just under the bar (0.59).
 
-**What it means, and what it doesn't.** The Dales' list does pick out something about this book:
-no other text read here comes close to it, by their own arithmetic. That is the part of their claim
-that survives a fair control. Three things limit it. Most of what the list measures is shared with
-the Bible: the King James histories have two thirds of it, so a long book in Bible style about
-kings, wars and cities starts far up the scale. The controls the Dales used were scored about three
-times too low. And multiplying odds treats the items as independent, which they are not (a book
-with kings has courts and taxes), so the powers of ten overstate every book, the Book of Mormon
-included. What remains is a ranking, not a probability: on this list the Book of Mormon is first,
-the Bible second. All of it is a model's reading, checked against made-up items and a second model,
-not a person's. Coe's book itself was not read, so whether each item is a fair reading of Coe is
-untested.
+Two things sit beside that. The Dales scored two of these books themselves: Spalding at 19 items
+and *View of the Hebrews* at 15. Read the same way as the Book of Mormon, they have 51 and 56, about
+three times as many. And the King James histories, which are not about the Americas at all, have 88
+of the 131 "Maya" items, and 31 of the 52 the Dales rate rarest, against the Book of Mormon's 44. Before the reading, the
+rule was set that if the Bible matched the rare items at a rate near the Book of Mormon's, the
+"rare" label carries little weight. It matches about 70 percent as many.
 
-**What's left.** A second coder for the Bible-world field. A checklist drawn from ancient Israel, run the same way.
+**What it means, and what it doesn't.** On the Dales' own list, read fairly, the Book of Mormon is
+first and the Bible's histories second. No other book read here comes close. That part of their
+claim survives a fair control, and it is the part a Mesoamerican reading predicts. Three things
+limit what it can show. Most of what the list measures is shared with the Bible: a long book in
+Bible style about kings, wars and cities starts far up the scale, and that fits both an author
+steeped in the Bible and a people who came from Jerusalem. The controls the Dales used were scored
+about three times too low. And multiplying odds treats the items as independent, which they are
+not (a book with kings has courts and taxes), so the powers of ten overstate every book, the Book
+of Mormon included. What remains is a ranking, not a probability. All of it is a model's reading,
+checked against made-up items and a second model, not a person's. Whether each item is a fair
+reading of Coe is untested here.
+
+**What's left.** A second, independent coding of which items are also true of the Bible's world. A
+checklist drawn the same way from a book on ancient Israel, run on the same books, to see whether
+the Book of Mormon leads there too.
 
 ### The anachronism tally (BOM-113)
 
-**The claim.** Matthew Roper's 2025 study lists everything critics have called out of place in
-the Book of Mormon since 1830: horses, steel, wheat, silk, chariots, and about 220 more. He reports
-that 174 of 226 have since been confirmed, 31 partly, and 21 not. And he reports the trend: of the
-items raised by 1844, 7 confirmed; by 1965, 36; by 2024, 174. The list of problems shrinks as
-archaeology goes on. It is one coder's tally, with no control.
+**The claim.** Since 1830, critics have pointed to things in the Book of Mormon that seem out of
+place in the ancient Americas: horses, steel, wheat, silk, chariots, and over two hundred more.
+Matthew Roper's 2025 study (*Interpreter*) gathers every such criticism and gives each a status. He
+reports that 174 of 226 have since been confirmed, 31 partly confirmed, and 21 not. He also reports
+a trend: of the items raised by 1844, 7 were confirmed by then; by 1965, 36; by 2024, 174. The list
+of problems shrinks as archaeology goes on.
 
-**Their way first.** I did not hold his paper when I started. So the first run used a stand-in
-list from Wikipedia, Coe and a few items from memory, with no statuses, just to build the counter.
-That was a detour, and the stand-in is kept apart. Then I fetched his introduction and nine
-chapters, which are open access, and keyed his own list.
+**The logic.** If the book is an ancient record, things that looked wrong in 1830 should keep
+turning up as knowledge grows, and the list of problems should shrink. If it was written in the
+1820s, the problems should stay. Roper's tally and trend are offered as evidence of the first. The
+argument depends on what "confirmed" means. A thing can be attested in Mesoamerica in the book's
+own centuries, or somewhere in the Americas at another time, or only in the Old World, or by
+reading the word as something else (the "horse" that may have been a deer or a tapir). Those are
+very different kinds of confirmation. And a tally means little without a control: how would books
+known to come from the 1800s, set in antiquity, do on the same list?
 
-I count 227 items in his headings, not 226, with 175 confirmed. The extra one is a "confirmed", and
-the paper does not show which. His own charts do not agree with each other either. The chart for
-2024 has only 213 labels. The 1844 chart, as the AI keyed it from the images, gives 101 of his 102;
-the 1965 one gives 164 of 168, and three items sit in both the confirmed and unconfirmed columns. I
-changed nothing to make it fit. It does not alter the picture.
+**What each reading expects.** On the believing reading, many of the book's things should be
+attested in its own setting and period. For a reader who places the book in Mesoamerica, that means
+Mesoamerica between about 600 BC and AD 421, the span of the book's main story. For a Heartland reader it means eastern North America
+in the same centuries, which this test does not ask about. How a confirmation is counted also
+depends on the view of the translation. On a "loose" view, in which the English is the translator's
+own, a familiar word standing for an unfamiliar thing is expected, and confirming "horse" by a deer
+is fair. On a "tight" view, in which the words themselves were given, it is harder to accept.
 
-**What I tried.** Two things his tally never had. First: is "confirmed" just "is in the Bible"? A
-sword is easy to confirm. My guess going in was yes. Second: a control. How would books known to
-be from the 1800s, set in antiquity, do on the same list?
+On the nineteenth-century reading, the book's things come from the Bible and the writer's own
+world. They would be attested somewhere, in some sense, as easily as the things in any other book
+of the 1800s set in antiquity. But they should rarely be attested in the book's own setting and
+period.
 
-**The check.** Before counting anything, the counter had to find words I planted: 113 of 113 found.
-It had to find horses and chariots in the King James Old Testament (138 and 172), maize in the
+So the useful comparison is two-sided: confirmation in the strict sense against confirmation in
+the loose sense, and the Book of Mormon against books of the 1800s read the same way.
+
+**Their way first.** Roper's introduction and nine chapters are open access, and his list was keyed
+from them. His headings hold 227 items, not 226, with 175 confirmed. The extra item is a
+"confirmed", and the paper does not show which. His charts by date do not quite match his headings
+either: the chart for 2024 has 213 labels, and the charts for 1844 and 1965, read from the images,
+give 101 of his 102 items and 164 of his 168, with three items in both the confirmed and
+unconfirmed columns. None of this changes the picture, and nothing was altered to make it fit.
+
+**What I did.** Two questions his tally never asked. First: is "confirmed" just "is in the Bible"?
+A sword is easy to confirm. Second: a control. How do books of the 1800s set in antiquity do on the
+same list?
+
+**The check.** Before counting anything, the counter had to find words planted in text: 113 of
+113. It had to find horses and chariots in the King James Old Testament (138 and 172), maize in the
 Mexican native texts (168), and no New World word anywhere in the King James Bible (none). All
-passed.
+passed. The counter reads the 1830 spellings ("firy darts", "breast-plates", "bellowses"), and no
+form was added or removed because of a control book's count.
 
-**A slip, and the fix.** On the first count, five items came out zero in the Book of Mormon though
-the book names them. The 1830 spellings were missing: "firy darts", "breast-plates", "bellowses",
-"leprous". I added those forms and reran. No form was added or removed because of a control book's count.
-
-**The result, part one: the Bible guess was wrong.**
+**Is "confirmed" just "in the Bible"? No.**
 
 | | Confirmed by his count | Not confirmed |
 | --- | --- | --- |
 | Item is named in the King James Bible | 86 | 21 |
 | Item is not | 26 | 11 |
 
-Bible things are confirmed 80 percent of the time and the rest 70. That difference is what chance
-gives (p = 0.25). Being biblical does not explain his confirmations.
+Bible things are confirmed 80 percent of the time and the rest 70 percent. That difference is what
+chance gives (p = 0.25). Being biblical does not explain his confirmations.
 
-What his own headings do show is where the confirmations are thin. For 59 items the heading says
-what kind of evidence he means. The ones he ties to the New World are confirmed less often than the
-rest: 2 of 6 that he places "in Book of Mormon times", and 20 of 34 where he names the New World
-but no period. Against that, 9 of 10 Old World items are confirmed, and all 8 he confirms by reading
-the word as something else (the "horse" that may be a tapir or deer). For the other 168 the kind
-is not in the heading. Those go to a reader.
+What his own headings do show is where confirmations are thin. For 59 items the heading says what
+kind of evidence he means. Those he ties to the New World are confirmed less often than the rest:
+2 of 6 that he places "in Book of Mormon times", and 20 of 34 where he names the New World but no
+period. Against that, 9 of 10 Old World items are confirmed, and all 8 he confirms by reading the
+word as something else. For the other 168 the heading does not say, and that needs a reader.
 
-**The result, part two: the control.** I could count 144 of his items as words.
+**The controls, as words.** 144 of his items can be counted as words. A nineteenth-century book set
+in antiquity uses 30 to 60 percent of them.
 
 | Book | Share of his items that appear in it |
 | --- | --- |
@@ -2875,37 +3637,31 @@ is not in the heading. Those go to a reader.
 | *Book of Jasher* (1751) | 42% |
 | Snowden (Bible style, the Revolution) | 39% |
 | Spalding's manuscript | 38% |
-| Hale, *Genius of Oblivion* | 31% |
+| Hale, *Genius of Oblivion* (1823) | 31% |
 
-So a nineteenth-century book set in antiquity uses 30 to 60 percent of the same things. The two
-Bible-style books about their own day were put in as decoys. If they scored as high as the antiquity
-books, the count would be following Bible diction, not setting. They do. That is only words in a
-text. Whether those books' horses and steel would count as "confirmed" by Roper's standard is a
-judgment about evidence, and that needs a reader.
+The two Bible-style books about their own day are decoys. If they scored as high as the books set
+in antiquity, the count would be following Bible diction, not setting. They do. So word counts
+alone cannot answer the question; whether those books' horses and steel would count as "confirmed"
+by Roper's standard is a judgment about evidence, and that needs a reader.
 
-**The reader's check passed.** Before a model reads Roper's items, it had to code 12 things whose
-answer is not in dispute. Maize, cacao, turkey and jaguar in ancient Mesoamerica. Llama and potato
-in the Americas but elsewhere. Wheat, war chariots and silk in the Old World only. Gunpowder, the
-telescope and movable type nowhere before AD 421. It got all 12. That is simulated judging, a model
-reading, not a person.
+**The reader.** A model (simulated judging) read every item in the passages where the book uses it
+and said where and when that thing is attested: in Mesoamerica in the book's period, in the
+Americas at another time or place, only in the Old World, nowhere, or that the question does not
+apply. It also answered a looser question: is it attested anywhere before the book's period ends,
+in any sense of the word? Before it read Roper's items it had to code 12 things whose answer is not
+in dispute: maize, cacao, turkey and jaguar in ancient Mesoamerica; llama and potato in the
+Americas but elsewhere; wheat, war chariots and silk in the Old World only; gunpowder, the
+telescope and movable type nowhere before AD 421. It got all 12.
 
-**A flaw found before the answers, and the change.** Before any answer came back I wrote how they
-would be scored. Roper's tally "holds strictly" if at least three quarters of his 175 confirmed
-items are coded as found in Mesoamerica in the book's period. Writing that showed me a flaw. The
-control questions asked about Mesoamerica for every book, but Spalding and *Behemoth* are set in
-Ohio country, and *Eri* and *Jasher* in the Old World. Asking whether Spalding's things are
-confirmed in Mesoamerica is a harsh test for a book that never claims to be there. I asked whether
-to rewrite the questions. The answer on 23 November was "can we do both?" So the controls are now
-asked twice: once against Mesoamerica, as first written, and once against each book's own claimed
-region and period. Both are reported side by side, and neither replaces the other.
+Writing down the scoring rule before any answers came back showed a flaw in the control questions.
+They asked about Mesoamerica for every book, but Spalding's manuscript and *Behemoth* are set in
+the Ohio country, and *Eri* and *Jasher* in the Old World. Asking whether Spalding's things are
+attested in Mesoamerica is a harsh test for a book that never claims to be there. So the controls
+were asked twice: once against Mesoamerica, and once against each book's own claimed region and
+period. Both are reported, and neither replaces the other.
 
-**The result, part three: the reading.** A model (sonnet) read every item in the passages where
-the book uses it, and said where and when that thing is attested: in Mesoamerica in the book's
-period, in the Americas at another time or place, only in the Old World, nowhere, or that the
-question does not apply. It also said yes or no to a looser question: is it attested anywhere
-before the book's period ends, in any sense of the word? That is simulated judging, all 227 items,
-and every answer was read. One control answer gave two different codes in the same reply, so I
-threw it out and asked again before scoring.
+**The result: Roper's items.** Roper's tally "holds strictly" if at least three quarters of his
+confirmed items are coded as attested in Mesoamerica in the book's period.[[ref:data/lab/setting/anachronisms/judged.json]]
 
 | Roper's items | Mesoamerica, in period (strict) | Attested somewhere, some sense (loose) |
 | --- | --- | --- |
@@ -2913,22 +3669,21 @@ threw it out and asked again before scoring.
 | The 31 he calls partly confirmed | 2 (6%) | 19 (61%) |
 | The 21 he calls not confirmed | 0 | 14 (67%) |
 
-By the rule I wrote down, his tally **holds only under the loose rule**: 85 percent of his
-confirmed items pass that, but only 31 percent pass the strict one, far below the three quarters I
-set. The most common code for his confirmed items is "Old World only" (60 of 175), and 39 more are
-coded as not that kind of thing at all, mostly names and phrases. And the loose rule is generous: it passes two thirds of the items Roper himself calls not
+His tally holds only under the loose rule: 85 percent of his confirmed items pass it, but only 31
+percent pass the strict one, far below three quarters. The most common code for his confirmed items
+is "Old World only" (60 of 175), and 39 more are coded as not things at all, mostly names and
+phrases. The loose rule is generous: it passes two thirds of the items Roper himself calls not
 confirmed.
 
-By topic the pattern is plain. Animals: 28 of 28 pass loosely, 3 strictly. Metals: 16 of 16
-loosely, none strictly. Customs and "other" things do best on the strict rule (41 and 33 percent).
-By when the criticism was first raised, the newest ones are confirmed most, as Roper says: 93
-percent loosely and 37 percent strictly for items first raised after 1965, against 72 and 24
-percent for those raised by 1844. (The newest group is found by elimination from his charts, so
-take its edges loosely.)
+By topic: animals, 28 of 28 pass loosely and 3 strictly; metals, 16 of 16 loosely and none
+strictly. Customs and "other" things do best on the strict rule (41 and 33 percent). By when the
+criticism was first raised, the newest are confirmed most, as Roper says.
 
-**The result, part four: the controls, read the same way.** The same reader coded 209 things from
-five books of the 1800s set in antiquity. Each is compared with the book's 144 countable items:
-20 percent strict, 82 percent loose.
+<!-- fig:bom113_era -->
+
+**The result: the controls, read the same way.** The same reader coded 209 things from five books
+of the 1800s set in antiquity. Each is compared with the book's 144 countable items, of which 20
+percent pass strictly and 82 percent loosely.
 
 | Control book | Loose, book's scale | Strict, Mesoamerica | Strict, its own claimed region |
 | --- | --- | --- | --- |
@@ -2938,55 +3693,71 @@ five books of the 1800s set in antiquity. Each is compared with the book's 144 c
 | *Chronicles of Eri* | 91%, same | (not set in the Americas) | 61%, higher |
 | *Book of Jasher* | 83%, same | (not set in the Americas) | 76%, higher |
 
-"Same" means Fisher's test finds no difference at the 0.05 level. Under the loose rule every control
-book is confirmed as often as the Book of Mormon. Spalding, the control I named first, comes
-out at 89 percent against the book's 82. On the strict rules the controls are as good or better:
-the two Old World books do much better on their own region, because swords, kings and goats really
-are attested in ancient Ireland and Israel. Asking the controls both ways, as Dave chose, made no
-difference to the answer on Spalding.
+"Same" means Fisher's test finds no difference at the 0.05 level. Under the loose rule every
+control is confirmed as often as the Book of Mormon; Spalding's story comes out at 89 percent
+against the book's 82. On the strict rules the controls do as well or better. The two Old World
+books do much better on their own region, because swords, kings and goats really are attested in
+ancient Ireland and Israel.
 
-**What it means, and what it doesn't.** Roper's list is real, and his trend is real in this
-reading too: the later criticisms are the ones most often met. But "confirmed" in his sense is
-mostly the loose kind: a thing attested somewhere, or in some sense of the word. Only about a third
-of his confirmed items are attested in Mesoamerica in the book's period. And the loose kind of
-confirmation comes just as easily to books written in the 1800s and set in antiquity: Spalding's
-story gets it as often as the Book of Mormon does. So a high confirmation rate of that kind does
-not tell an ancient record from a modern one. It cuts both ways. It does not count against the
-book either: by the same reading, the Book of Mormon has no more out-of-place things than the
-controls, and 54 of Roper's items do meet the strict test. What this test removes is the tally as
-evidence either way. A model read every item; a person has not checked them.
+<!-- fig:bom113_controls -->
 
-**What's left.** A person's check of a sample of the codes, especially the "Old World only" ones and
-the generous loose yeses. The strict rule against other proposed settings for the book (the Great
-Lakes, Baja), which would need their own questions.
+**What it means, and what it doesn't.** Roper's list is real, and his trend is real in this reading
+too: the later criticisms are the ones most often met. But "confirmed" in his sense is mostly the
+loose kind, a thing attested somewhere or in some sense of the word. Only about a third of his
+confirmed items are attested in Mesoamerica in the book's period. And the loose kind comes just as
+easily to books of the 1800s set in antiquity: Spalding's story gets it as often as the Book of
+Mormon does. So a high rate of loose confirmation does not tell an ancient record from a modern
+one. It cuts both ways. By the same reading, the Book of Mormon has no more out-of-place things than
+the controls, and 54 of Roper's items do meet the strict test. What this removes is the tally as
+evidence either way. For a reader who places the book in North America, the strict test here is
+the wrong one, and it has not been run for that setting. A model read every item; a person has not
+checked the codes.
+
+**What's left.** A person's check of a sample of the codes, especially the "Old World only" ones
+and the generous loose yeses. The strict rule asked again for the other proposed settings (eastern
+North America, the Great Lakes), with questions of their own.
 
 ### Where the three worlds disagree (BOM-109)
 
-**The claim.** This one is my own pulling-together of several claims, each of which looks at one
-world. The Dales and Sorenson count matches with ancient Mesoamerica. Roper counts confirmations.
-Vogel in 1986 argued the book's picture of ancient America is the one Americans of the 1820s already
-had in print: mounds, forts, a fallen civilised race, Hebrew Indians. A match all three worlds share
-tells nothing. Horses, coins and counting in tens are where the worlds disagree. So: take only those
-features, and see which world each text sides with. The Bible's Near East, ancient Mexico as its
-own texts and the Spanish chroniclers describe it, or ancient America as an 1820s American pictured
-it.
+**The claim.** This test pulls together several claims that each look at one world. Bruce and
+Brian Dale, and John Sorenson, count the book's matches with ancient Mesoamerica. Matthew Roper
+counts confirmations of things once called out of place. Dan Vogel (*Indian Origins and the Book
+of Mormon*, 1986) argued the other way: that the book's picture of ancient America is the one
+Americans of the 1820s already had in print, with its mounds and forts, its fallen civilised
+race, and its Indians descended from Hebrews.
 
-**Their way first.** Each published list credits an item when the word or idea is in the book. None
-asks whose it is. The plan is to rerun each list its author's way first. The Dales' and Roper's lists
-are being read in BOM-112 and BOM-113. Vogel prints no list of motifs, so his way cannot be rerun as
-he did it. With a yes on 22 November, we keyed 42 of his ideas from his chapters. That is our coding
-of his prose, not his list, and it is labelled so. 66 of the 81 earlier sources he cites are in the
-library. 1,301 questions for that are prepared, not run.
+**The logic.** A match that all three worlds share tells nothing. Kings, cities, wars and temples
+belong to the Bible's Near East, to ancient Mexico and to the 1820s picture alike, so a list built
+from such matches will "confirm" any of them. The features that can decide are the ones where the
+worlds disagree: horses, coins, iron, maize, pyramids, counting in tens. So the test takes only
+those features and asks which world each text sides with: the Bible's Near East; ancient Mexico, as
+its own texts and the Spanish chroniclers describe it; or ancient America as an American of the
+1820s pictured it.
 
-**What I tried first.** Count words. I built 56 features that can be counted, with each world's
-value measured from its own books. After dropping the ones the worlds agree on or are split on, 31
-were left. Before testing anything, the source texts made Mesoamerica "have" horses and wheat.
-Those hits were Clavigero comparing Mexican animals with European ones, and he says plainly that
-horses and wheat came from Europe in the 1500s. So I coded those two as absent from his own
-sentence. I made that change after measuring the source books.
+**What each reading expects.** On the Mesoamerican reading, the book should side with ancient
+Mexico, perhaps with some Near Eastern features carried by a people who, by its own account, came
+from Jerusalem. On the Heartland reading the book's world is ancient North America, which none of
+the three profiles describes directly; the nearest is the 1820s picture, which was a picture of
+North America, though an imagined one. On the nineteenth-century reading, the book should side with
+the 1820s picture, as Vogel argued, or with the Bible, which its author would have known best.
 
-**The check.** Eight texts whose world I know, none used to build the worlds. All eight had to side
-with their own world.
+So a clear lean toward Mexico would favour the Mesoamerican reading, and a clear lean toward the
+1820s picture would favour Vogel, though a Heartland reader could claim it too. That is what the
+test was built to show, if it could first place texts whose world is known.
+
+**Their way first.** Each published list credits an item when the word or idea is in the book.
+None asks whose it is. The Dales' and Roper's lists are rerun their own way in BOM-112 and BOM-113.
+Vogel prints no list of motifs, so his way cannot be rerun as he did it. Forty-two of his ideas
+were keyed from his chapters; that is a coding of his prose, not his list, and it is labelled so.
+
+**First design: counting words.** I built 56 features that can be counted, with each world's value
+measured from its own books, and kept the 31 on which the worlds disagree and their books agree.
+One correction was made after the source books were measured: Clavigero, comparing Mexican animals
+with European ones, says plainly that horses and wheat came from Europe in the 1500s, so those
+mentions were coded as absent from ancient Mexico.
+
+**The check.** Eight texts whose world is known, none used to build the worlds, had to side with
+their own world. All eight.
 
 | Text | Sides with | Agreements (Near East / Mexico / 1820s) |
 | --- | --- | --- |
@@ -2999,90 +3770,49 @@ with their own world.
 | *View of the Hebrews* | 1820s | 11 / 9 / 21 |
 | Mathews, *Behemoth* | 1820s | 15 / 11 / 18 |
 
-Seven of eight. I had said eight, so I did not count the Book of Mormon.
+Seven of eight, so the Book of Mormon was not scored. Bernal Díaz was a Spanish soldier writing
+about Mexico, and his book is full of his own side's things: guns, coins, horses. On a word count he
+looks like the 1820s picture, which mixes Old World and New World things the same way. A
+Mesoamerican text and a text about Mesoamerica are not the same thing. There was a setting under
+which all eight pass (read "absent" only from texts over 50,000 words), but Díaz then passes by a
+single feature. An instrument that flips on one setting is not ready to be pointed at the
+question, so it was not adopted.
 
-**Why it failed, and what I changed.** Bernal Díaz was a Spanish soldier writing about Mexico. His
-book is full of his own side's things: guns, coins, horses. He also mentions copper, canoes and
-cotton, which are Mexican things the short native poems and myths never happen to name. On a word
-count he looks like the 1820s picture, which mixes Old World and New World things the same way. A
-Mesoamerican text and a text about Mesoamerica are not the same thing. The inventory test hit the
-same wall.
+**Second design: whose is it?** The word count gave a horse to whoever's book it was in, and in
+Díaz most horses are the Spaniards'. A rule based on nearby words could not tell them apart: of 87
+firearm mentions in Díaz, 30 could not be placed either way. So a model reads each mention and says
+whose it is (the book's own people, outsiders, the author's own world, a figure of speech, a
+prophecy) and what the passage says (they have it, lack it, it was brought). The features were
+rebuilt, 45 of them, each from a published source: the Dales, Roper, Coe, Vogel, and a world
+ethnographic database. Before any real reading, the model had to pass 150 made-up passages with
+known answers, and two readings of the same real mentions had to agree.
 
-There was a setting under which all eight pass: only read "absent" from texts over 50,000 words.
-But then Díaz passes by a single feature. An instrument
-that flips on one setting is not ready to be pointed at the question. I did not adopt it.
+It missed, in two ways. On "whose", the made-up passages were perfect, 150 of 150. On "what" it
+got 109 of 150, under the bar of 85 percent; every miss was a passage where the answer key itself
+was arguable, and where the score actually uses the answer it was 60 of 60. The other miss was
+real. Two readings of the same 98 real mentions agreed on whose only 76 percent of the time (bar
+80). Most of the disagreement fell between "the people the book is about" and "the author's own
+world", largely in *View of the Hebrews*, an essay where the author talks about the Indians in his
+own voice. That line is the one the test turns on.
 
-**The second design: whose is it?** The word count gave a horse to whoever's book it was in. In
-Díaz most horses are the Spaniards'. Could a simple rule tell them apart, by looking at nearby
-words? I tried. Of 87 firearm mentions in Díaz, 30 could not be placed either way. Nearness is not
-ownership. So this time a model reads each mention and says whose it is (the book's own people,
-outsiders, the author's own world, a figure of speech, a prophecy) and what the passage says (they
-have it, lack it, it was brought). The features were rebuilt, 45 of them, each from a published
-source: the Dales, Roper, Coe, Vogel, a world ethnographic database. Díaz had to pass this time, or
-the run stopped. Before any real reading, the model had to pass a check on 150 made-up passages with
-known answers. And two readings of 100 real mentions had to agree.
+**Third design: aimed at the two misses.** The reader is graded the way the score uses it (is this
+the book's own people, yes or no), with a key that accepts every fair answer. A written rule with
+worked examples draws the line between the book's own people and the author's own world, tested on
+130 new made-up passages aimed at that line. The real mentions are read by two different models,
+not one model twice. And two Mesoamerican sources were added: Paul Kirchhoff's 1943 list of the
+traits that define Mesoamerica, which maps onto 18 of the features and adds the ball game and
+raised-field farming; and Ralph Roys's 1933 translation of the Chilam Balam of Chumayel.
 
-**It missed, in two ways.** On "whose", the made-up passages were perfect: 150 of 150. On "what" it
-got 109 of 150, under the bar of 85 percent. When I looked, every miss was a passage where my answer
-key was arguable. "Strangers would bring horses into the land" I had keyed as saying nothing; the
-model said "brought from outside", which is fair. Where the thing belongs to the book's own people,
-which is the only place the score uses it, it was 60 of 60. That is my key's fault, not the
-reader's, but I found it after the result.
+The reader's check passed. On the 130 made-up passages it said whose correctly every time and got
+"what" and "where" right on all 80 that have an answer. On 100 real mentions read by two models,
+they agreed on whose 89 times in 100 (kappa 0.77, against bars of 80 percent and 0.6). Where both
+said the book's own people, they agreed on what the thing was 53 times in 54. So the long reading
+went ahead, about 16,000 questions (simulated judging), with every answer made readable before
+scoring.
 
-The other miss is real. Two readings of the same 98 real mentions agreed on whose it is only 76
-percent of the time (bar 80). Most of the disagreement is between "the people the book is about"
-and "the author's own world". Much of it comes from *View of the Hebrews*, an essay where the author
-talks about the Indians in his own voice. That line is hard to draw, and it is the line the test
-turns on. So the Book of Mormon was not scored, and I did not spend the 45 hours of reading behind
-it.
-
-**The third design, being built.** On 23 November the choice was to try again rather than stop.
-What changes, aimed straight at the two misses:
-
-- The reader is graded the way the score uses it: is this the book's own people, yes or no. And on
-  "what" only where the answer is yes. The key accepts every fair answer.
-- A sharper written rule, with worked examples, for the line between the book's own people and the
-  author's own world. 130 new made-up passages aimed at that line, none reused.
-- The real mentions are read by two different models, not one model twice. They must agree on 80
-  percent and well beyond chance.
-- Two Mesoamerican sources that were out of reach before are in. Kirchhoff's 1943 list of
-  Mesoamerican traits is now held. Roys's 1933 translation of the Chilam Balam of Chumayel is in too,
-  since the copyright renewal records show it was never renewed. Kirchhoff's list maps onto 18 of
-  our features; two of his traits nobody else listed, the ball game and raised-field farming
-  (chinampas), are added, though they are so rarely mentioned they may not count for much.
-- A new first step, the published readings their own way: for each feature, what the Dales, Coe,
-  Roper, Vogel (as I keyed his prose) and Kirchhoff say, beside what our reading finds, so the
-  places where we part ways are visible one by one.
-
-It was built on 23 November.
-
-**The check, third time: passed.** On the 130 made-up passages the reader said whose correctly
-every time, 130 of 130, and got "what" and "where" right on all 80 that have an answer. The bars
-were 85 percent. On 100 real mentions, read by sonnet and again by opus (simulated judging, two
-models), the two agreed on whose 89 times in 100, a kappa of 0.77, against bars of 80 percent and
-0.6. Where both said the book's own people, they agreed on what the thing was 53 times in 54. The
-line between the book's own people and the author's own world, the one that sank the second design,
-held this time: of the 13 places where the two readers named different worlds, 2 were on that line.
-
-So the long reading went ahead: about 16,000 questions over four days, queued behind the other
-tests (the model reading every mention is simulated judging).
-
-**Getting every answer readable.** When the reading ended, the score refused to run: every
-question had a reply, but 78 replies were in a form the code can't read. The usual slip was the
-model putting its "used in another sense" letter in the slot for whose it is. A text with even one
-unreadable reply counts as incomplete, so I set those 78 aside (kept, not deleted) and asked again.
-Each asking fixed about two-thirds. After six rounds, six were left that came back exactly the same
-every time, all saying "used in another sense, states nothing". A reply that says the passage
-states nothing can't change any score, whoever the thing belongs to, so I wrote that reading into
-the code and moved on.
-
-One thing showed up while the gaps were filling. Halfway through, with some reference books still
-incomplete, Díaz passed. With every answer in, he missed. The world values move as the reference
-books fill in, and Díaz's lead was never large.
-
-**The check, with every answer in: missed.** Four of the eight known texts pass. The rule for a pass
-is that the text's own world leads the next one by at least two agreements, and stays alone in the
-lead in at least 90 percent of 2,000 resamples of the features.
+**The check, with every answer in: missed.** A text passes if its own world leads the next one by at
+least two agreements and stays alone in the lead in at least 90 percent of 2,000 resamples of the
+features.
 
 | Known text | Its world | Sides with | Lead | Alone in the lead | Pass |
 | --- | --- | --- | --- | --- | --- |
@@ -3095,157 +3825,195 @@ lead in at least 90 percent of 2,000 resamples of the features.
 | Mathews, *Behemoth* | 1820s | 1820s | 1 | 32% | no |
 | Annals of the Cakchiquels | Mexico | Mexico | 1 | 69% | no |
 
-Every one of the eight leans the right way. But four lean too lightly to count, and Díaz is one of
-them. Díaz had to pass or the run stopped. So the Book of Mormon is not scored, in the third design
-as in the first two.
+<!-- fig:bom109_known -->
 
-**Why it missed.** Look at which features survived. A feature stays in the comparison only if the
-worlds disagree on it and each world's own books settle it. Twenty survived: chariots, camels and
-asses, cattle, sheep, swine, vine and olive, iron, silk and linen, the plough, tents, maize, cacao,
-maguey, feathers, turkeys, dogs eaten, pyramids, causeways, canoes, printing. The famous ones fell
-out as unsettled: horses, wheat, coins, brass, metal plates, mounds, forts, a vanished race, Hebrew
-descent, Hebrew language, Egyptian script. Unsettled means the world's own books, read by the model
-for whose they are, don't agree among themselves often enough to give a value. The features the
-debate is about are the ones the sources themselves are split on. What's left is mostly farming and
-animals, and a book that mentions only a few of those (the Cakchiquel annals state three) can't lead
-by much.
+Every one of the eight leans the right way, but four lean too lightly to count, and Díaz, which had
+to pass, is one of them. While the reading was still filling in, Díaz passed; with every answer in,
+he missed. His lead was never large. So the Book of Mormon was not scored, in the third design as
+in the first two.
 
-**A fourth design, built and not run.** I looked at every wrong call behind the four misses. Half
-were "absent" read from silence: Díaz never matches a "turkeys" or "pyramids" marker in 239,000
-words, because he writes "fowls" and "temples". Others were native animals under Old World names:
-Díaz's "hogs of the country, with the navel on the back" are peccaries, and the "cattle" of Cíbola
-are bison. And the Mexico world had too few books, so horses, coins and metal plates dropped out
-for everyone. A fourth design was built for all of that: eight more Mexico sources found by a
-research agent (Clavigero's second volume, Prescott, Bancroft, Joyce, three codex translations),
-period words, a question about native kinds, and silence counted only in non-fiction.
+**Why it missed.** A feature stays in the comparison only if the worlds disagree on it and each
+world's own books settle it. Twenty survived: chariots, camels and asses, cattle, sheep, swine,
+vine and olive, iron, silk and linen, the plough, tents, maize, cacao, maguey, feathers, turkeys,
+dogs eaten, pyramids, causeways, canoes, printing. The famous ones fell out as unsettled: horses,
+wheat, coins, brass, metal plates, mounds, forts, a vanished race, Hebrew descent, Hebrew language,
+Egyptian script. Unsettled means that each world's own books, read for whose the thing is, do not
+agree among themselves often enough to give a value. The features the debate is about are the ones
+the sources themselves are split on. What is left is mostly farming and animals, and a short text
+that mentions few of them (the Cakchiquel annals state three) cannot lead by much.
 
-Before spending any reading, I scored the old answers with just the rule changes. The best mix got
-5 of 8. And the fiction rule had a cost I hadn't seen: with silence no longer counted in novels,
-Spalding and *Behemoth* state only three or four features each, too few for any lead. The
-Cakchiquel annals fail under every rule for the same reason. So two of the three 1820s known texts
-could never pass, however good the method got, and dropping them from the check would leave the
-world the debate is about barely tested.
+**A fourth design, built and not run.** Every wrong call behind the four misses was examined. Half
+were "absent" read from silence: Díaz never matches "turkeys" or "pyramids" in 239,000 words,
+because he writes "fowls" and "temples". Others were native animals under Old World names: Díaz's
+"hogs of the country, with the navel on the back" are peccaries, and the "cattle" of Cíbola are
+bison. And the Mexico world had too few books, so horses, coins and metal plates dropped out for
+everyone. A fourth design addressed all of that, with eight more Mexico sources (Clavigero's second
+volume, Prescott, Bancroft, Joyce, three codex translations), period words, a question about native
+kinds, and silence counted only in non-fiction.
 
-That is where Dave and I stopped. Each fix was reasonable, but four designs bending toward a check
-is the method fitting the check, not the question.
+Before any new reading, the old answers were scored under the new rules. The best mix passed 5 of
+8. And counting silence only in non-fiction had a cost: Spalding and *Behemoth* then state only
+three or four features each, too few for any lead, and the Cakchiquel annals fail under every rule
+for the same reason. Two of the three 1820s known texts could never pass, however good the method,
+and dropping them would leave the world the debate is about barely tested. The test stops there.
+Each fix was reasonable, but four designs bending toward a check is the method being fitted to the
+check rather than to the question.
 
-**What it means, and what it doesn't.** This test can't say which world the book's picture
-belongs to. Not because the book is unclear, but because the method can't place texts whose world
-we already know. Two things came out of it that stand. Every list on both sides counts a word as a
-thing its people had, without asking whose it is; Díaz shows how wrong that goes. And each world's
-own books disagree among themselves on horses, coins and metal plates, the very features the
-argument is about.
+**One row reported apart.** One more group was read the same way: 32 works of 1780 to 1829 about the
+Native Americans of the writers' own day, kept out of the 1820s profile from the start because they
+describe real people, not an imagined past. It states 19 of the 20 kept features and sides with the
+1820s picture: agreements Near East 8, Mexico 11, 1820s 16, a lead of 5, alone in the lead in 95
+percent of resamples. Its picture is the frontier's: cattle, iron, tents, maize, canoes, feathers
+and dogs eaten present; chariots, camels, vines, silk, pyramids and causeways absent. Since the
+check missed, this is reported, not scored, and it is no surprise: 1820s books, judged against a
+profile drawn from other 1820s books. One of the 32 works is left out, its last answer unreadable.
 
-**What's left.** The sharper question, "does the book contain things that can't belong to the
-ancient Americas?", goes to the anachronism tests: BOM-113 counts the published lists, and BOM-134
+**What it means, and what it doesn't.** This test cannot say which world the book's picture belongs
+to, for the Mesoamerican, Heartland or nineteenth-century reading. That is not because the book is
+unclear; the method cannot reliably place texts whose world is already known. Two findings stand,
+and both bear on every side's lists. Every published list counts a word as a thing its people had,
+without asking whose it is, and Díaz shows how wrong that can go. And each world's own books
+disagree among themselves on horses, coins and metal plates, the very features the argument is
+about, so a confident answer on those features from any list is ahead of its sources.[[ref:data/lab/setting/three_worlds3/result.json]]
+
+**What's left.** The narrower question, whether the book contains things that cannot belong to the
+ancient Americas, goes to the anachronism tests: BOM-113 reads the published lists, and BOM-134
 reads genuine ancient texts the same way as the book, to see how many such slips a real ancient
-text carries.
-
-**The last row (2026-12-01).** One row was queued last, at Dave's word: 32 works of 1780-1829
-about the Native Americans of the writers' own day, 4,721 questions. They were kept out of the
-1820s profile from the start, because they describe real people, not an imagined past. Read the
-same way as the known texts (simulated judging), the row states 19 of the 20 kept features and
-sides with the 1820s: agreements Near East 8, Mexico 11, 1820s 16, a lead of 5, alone in the lead
-in 95% of resamples. Its own picture is the frontier's: cattle, iron, tents, maize, canoes,
-feathers and dogs eaten present; chariots, camels, vines, silk, pyramids and causeways absent.
-Since the check missed, this is reported, not scored. And it's no surprise: these are 1820s books,
-judged against an 1820s profile drawn from other 1820s books. Nine replies came back in a form the
-reader couldn't parse. They were kept aside and asked again, and eight came back readable. One
-question gave the same odd reply four times, so one work of the 32 stays open and is left out.
+text carries. Vogel's way, as near as it can be followed: 66 of the 81 earlier works he cites are
+in the library, and the 1,301 questions for reading them for his ideas are prepared. The fourth
+design is built, and its rules can be tried on new known texts before any
+reading of the Book of Mormon.
 
 ### Words that were supposed to be dead (BOM-118)
 
-**The claim.** Royal Skousen and Stanford Carmack list word uses and phrases in the Book of Mormon
-that, by the dictionary's citations, had dropped out of English before the 1740s. "Arrive to" a
-place. "It was desirous" for it was desirable. "Depressed" for weakened in body. Skousen's 2018
-summary article puts it at 64 such items, 39 words and 25 phrases. If that holds, the vocabulary was
-out of a man's reach in 1829. Their own 2020 recount, after wider searches, already moved some of
-them later.
+**The claim.** Royal Skousen and Stanford Carmack list words and phrases in the Book of Mormon used
+in senses that, by the Oxford English Dictionary's dated citations, had dropped out of English long
+before 1829. "Arrive to" a place, for arrive at. "It was desirous" for it was desirable.
+"Depressed" for made weaker. "Hurl away" for drag away. Skousen's 2018 summary article in *BYU
+Studies Quarterly* puts the list at 64 items, 39 words and 25 phrases, which he says disappeared from
+English before the mid-1700s and are not in the King James Bible.
 
-**Their way first.** Their evidence is the Oxford dictionary's dated citations, collected by its
-readers, plus their own searches. The full list with their dates is in Skousen's book *The Nature
-of the Original Language*, which I have not bought. So their dated citations are not replicated
-until the book is bought. What I had was the open 2018 article: 48 of the 64 items, each with its
-claimed sense and the verse it cites.
+**Why it would matter.** If these senses really had died out a century or more before 1829, Joseph
+Smith could not have learned them from the people around him, from the books of his day, or from the
+Bible. That is
+the inference Skousen and Carmack draw: the vocabulary, like the book's grammar, points to an English
+that was not his own, and so to a text given to him rather than composed by him.
 
-What I could check their way was the verses themselves. Four of the items rest on Skousen's
-reconstruction of the original text, not on what the 1830 edition prints. Where he reads "sermon",
-"depart", "great" and "raigned", the 1830 printing has "ceremony", "parted", "the governor" and
-"arraigned". So those four, and two more that no search can separate from the ordinary sense ("about
-to" and "but if"), could not be tested.
+The weak point is the dictionary. Its dates come from the quotations its volunteer readers happened
+to collect, and the last quotation for a sense is not the last time anyone used it. So the test is
+simple to state. Search a large library of books printed between 1740 and 1830 for each sense.
 
-**What I tried.** The dictionary works from the citations its readers happened to collect. I have a
-quarter of a million books. So: for each item, search the books of 1740 to 1830 and have a model read
-the hits and say whether each carries the claimed old sense or the ordinary one. That is simulated
+**What each reading expects.** For readers who take the book as an ancient record translated by the
+gift of God, on the "tight" view that Skousen and Carmack hold, the English was given word for word
+and could include senses no one used any more. That view expects at least some of the list to be
+truly absent from the period. On the "loose" view, Joseph Smith put the meaning into his own words,
+so his vocabulary should be the vocabulary of his time, and the items should turn up in it.
+
+For readers who take the book as written in the 1820s, the author used the words he knew. That
+reading expects the items to be found in the period's writing, or at least in the kinds of books an
+author in Bible style would read.
+
+What the test can say: how many of the items were still in use in print between 1740 and 1830.
+What it cannot say: anything about the spoken English of rural New York, which was never printed.
+Finding a sense in print shows it was available. Not finding it in print is weaker, because the
+search can miss.
+
+**Their way first.** Their evidence is the dictionary's dated citations plus their own searches. The
+full list with every date is in Skousen's book *The Nature of the Original Language of the Book of
+Mormon*. This test used the open 2018 article, which gives 48 of the 64 items, each with its claimed
+sense and the verse it cites. The dated citations themselves were not re-checked.
+
+What could be checked their way was the verses. Four items rest on Skousen's reconstruction of the
+original text, not on what the 1830 edition prints. Where he reads "sermon", "depart", "great" and
+"raigned", the 1830 printing has "ceremony", "parted", "the governor" and "arraigned". Those four are
+not in the text as printed, so they were set aside. Two more, "about to" and "but if", have old and
+ordinary senses that share every construction, so no search can pull them apart. That leaves 42.
+
+**The method.** For each item, search the books of 1740 to 1830 and have a model read each passage
+found and say whether it carries the claimed old sense or the ordinary one. This is simulated
 judging, a model reading, not a person.
 
-**When it failed: the pilot.** I tried ten items first. The check was that the model read each item's
-own verse in the claimed sense, and ordinary uses as ordinary. With a small model and 60 words of
-context it read 7 of the 10 verses right, under my bar of 8. With a stronger model and the whole
-paragraph it read 8. The bars were not changed. The pilot had a second, bigger lesson. Five random hits a decade never once
-showed the old sense for five of the items. A rare sense does not turn up by chance. So the full run
-had to aim.
+**The pilot, and what it changed.** Ten items went first, on a sample of 300 books a decade. Before
+reading any library passage, the model had to read each item's own verse in the claimed sense; the
+bar was 8 of 10. With a small model and 60 words of context, it read 7. With a stronger model and
+the whole paragraph, it read 8, and that set-up was kept for the full run. The pilot taught a bigger
+lesson too. Five random hits a decade never once showed the old sense for five of the ten items. A
+rare sense does not turn up by chance, so a full run had to aim at it.
 
-**What I changed.** I cut each search down to the construction of the cited verse ("arrived to"
-followed by a place, not every "to"), tested the patterns on a sample, widened the ten that found
-nothing and narrowed the one that found too much. Then I scanned all 207,082 works printed 1740 to
-1830 and had the model read up to 60 hits per item per decade: 8,444 passages.
+So each search was cut down to the construction of the cited verse: "arrived to" followed by a
+place, not every "to". The patterns were tested on the pilot's sample, the ten that found nothing
+were widened, and the one that found far too much was narrowed. Then all 207,082 books printed 1740
+to 1830 in the library were scanned, along with Bible-style books and Joseph Smith's other texts,
+and the model read up to 60 passages per item per decade: 8,444 library passages in all.
 
-**The check.** Per item, before any library passage was read: the model had to read the Book of
-Mormon's own verse in the claimed sense and two ordinary uses as ordinary. 34 of 42 items passed.
-Eight did not, "break" and "mar" among them, and are out.
+**The check.** Per item, before any library passage counted: the model had to read the Book of
+Mormon's own verse in the claimed sense, and ordinary uses of the word as ordinary. 34 of the 42
+items passed. Eight did not, "break" and "mar" among them; the model could not see the claimed sense
+even in the book's own verse, so its reading of the library could not be trusted for them, and they
+are counted as not tested.
 
-**When the checking fell short.** The model said "claimed sense" 2,509 times. I had planned for a
-person to check every one of those. Nobody has. I decided after the answers were in that a second,
-stronger model would read each and sort it: the writer's own words, a quotation or reprint of
-something older, or not the sense after all. Then the AI assistant, not Dave, read about 130 of the
-deciding passages. That was every one for the items resting on a handful of books, and four from each
-larger item.
+**Checking the answers.** The model said "claimed sense" 2,509 times. Each of those was put to a
+second, stronger model with a three-way question: the writer's own words, a quotation or reprint of
+something older, or not the sense after all. Then the passages were read by the AI assistant: every
+one behind an item resting on ten books or fewer, and four at random from each of 15 larger items.
+That is three readings, all by AI, none by a person.
 
-That last step mattered. Three finds for "to that" meaning until were all the old long s: the
-scanner read "so that" as "to that". Seven finds for "molten" as a verb were one speech by the Irish
-lawyer Curran in seven editions, and it is the ordinary participle anyway. Every find for "give"
-meaning describe was somebody who "gave the land the name of" something. Three of five "into a
-effect" were smudged "into effect". That reading changed 71 verdicts. After it I also decided to
-count a passage once however many editions reprint it, so "still in use" needs two separate
-passages, not two books.
+The last reading mattered. Three finds for "to that" meaning "until" were the old long s: the
+scanner had read "so that" as "to that". Seven finds for "molten" as a verb were one speech by the
+Irish lawyer John Philpot Curran, printed in seven editions, and it is the ordinary participle
+anyway. Every find for "give" meaning describe was someone who "gave the land the name of"
+something. Three of five "into a effect" were smudged "into effect". That reading changed 71
+verdicts. In the random sample of 60 from the larger items, the second model had been right on 52.
 
-**The result.**
+It also led to one rule: a passage reprinted in several books counts once. An item counts as "still
+in use" only with two separate passages in a writer's own words, not two printings of one.
+
+**The result.**[[ref:data/lab/reruns/archaic_vocabulary/full.json]][[ref:data/lab/reruns/archaic_vocabulary/pilot.json]]
+
+<!-- fig:bom118_items -->
 
 | Outcome | Items | Which |
 | --- | --- | --- |
 | Still in use 1740-1830, in the writer's own words, two or more separate passages | 21 | arrive to (316 passages), flatter into (120), on the Nth month (73), strong hold (55), do away (52), in the favor of (34), devour (24), extinct (23), be aware (18), hail (18), depressed (17), course (11), belief on (10), in the Nth day (10), desirous (7), for the cause of (5), begin to (3), call (3), hurl away (3), belove (2), into an effect (2) |
 | Found once | 2 | counsel (1813), cross (1789) |
 | Not found | 11 | molten as a verb, consigned, give, rebellion, rent, views, welfare, whereby, somewhat contentions, to that, where unto |
-| Could not test | 14 | 6 with no workable search, 8 where the model missed the item's check |
+| Not tested | 14 | 6 with no workable search, 8 where the model missed the item's check |
 
 Some of the 21 are everywhere. People "arrived to" an age or a height all through the period. A
-senator in 1827 said "it was desirous they should be performed". Basil Hall in 1829 saw houses in
-Rochester, New York, built on wheels "for the avowed purpose of being hurled away when the land
-should be sold". All but one of the 21 are found as late as the 1820s.
+senator in 1827 said "it was desirous they should be performed". Basil Hall, travelling in 1827
+and 1828, saw houses in Rochester, New York, built on wheels "for the avowed purpose of being hurled
+away when the land should be sold". All but one of the 21 are found as late as the 1820s; the
+exception, "call", is last found in the 1790s.
 
-The control books were thin. Only 10 items had any hits in the Bible-style books or Joseph Smith's
-other texts. "In the fourth day" turns up 22 times in the Bible-style books, almost all quoting
-scripture. By the two models' reading, Joseph Smith's own texts use "be aware" in the claimed sense
-six times.
+The Bible-style books and Joseph Smith's other texts were thin ground: only 10 items had any hits in
+them. "In the fourth day" turns up 22 times in the Bible-style books, almost all quoting scripture.
+By the two models' reading, Joseph Smith's own other texts use "be aware" in the claimed sense six
+times.
 
-**What it means, and what it doesn't.** Of the 34 items I could test, about three in five had not
-died. The dictionary's last citation is not the last use. That is the plain result, and it will not
-surprise anyone who has used a big library against a citation dictionary. For the argument, it
-means the list as a whole does not show vocabulary out of reach in 1829. It does not mean every
-item was common.
+**What it means, and what it doesn't.** Of the 34 items that could be tested, 21 were still in
+written use between 1740 and 1830, in the writers' own words, and two more turn up once. The
+dictionary's last citation is not the last use. For the argument, that means the list as a whole
+does not show a vocabulary out of reach in 1829. On the tight view, the claim was never that every
+item must be unknown to Joseph Smith, only that the English was given; this result removes most of
+the list as evidence for that, without touching the view itself. On the loose view and on the 1820s
+reading, these items are what they expected: words of the period.
 
-Eleven items were not found, and that is real. But "not found" means not found by one construction,
-with a cap of 60 passages a decade. The 14 I could not test are simply open, and there are 16 more
-items I do not have. Five of the 21 rest on two or three passages (belove, into an effect, begin to,
-call, hurl away), and for some the sense is a judgment call. Is "the call of its stomach" a need or
-a demand? No person has checked any of it. The second model was wrong on about a third of the
-passages the assistant read in the thin items, and on 8 of the 60 sampled in the larger ones. So the
-passage counts in the table are too high by some margin, though not by enough to move a large item.
-The list of all 2,509 is kept for anyone who wants to read them.
+Eleven items were not found, and that is real. It is also limited. "Not found" means not found by one
+construction, read up to 60 passages a decade, in printed books. Those eleven are the part of the
+list still standing, and they are what either reading would have to account for: on the tight view
+as words given from an older English, on the 1820s reading as uses that print did not record or the
+search did not catch.
 
-**What's left.** A person's check from the list. The 16 items and the dated citations, when the book
-is bought. Wider searches for the 11 not found, and new checks for the 8 the model missed.
+Several limits apply to the 21 as well. Five rest on two or three passages (belove, into an effect,
+begin to, call, hurl away), and for some the sense is a judgment call. Is "the call of its stomach"
+a need or a demand? No person has checked any of it. The passage counts in the table come from two
+models' reading and are somewhat too high, though the sample suggests not by enough to change a large
+item. The full list of 2,509 passages is kept for anyone who wants to read them. And the 14 items not
+tested, and the 16 items of the full list not in the 2018 article, are open.
+
+**What's left.** A person's reading of the passages, starting with the thin items. The other 16
+items and the dictionary dates from Skousen's book. Wider searches for the eleven not found, and new
+checks for the eight the model missed.
 
 ### Hebrew and Egyptian in the Uto-Aztecan languages (BOM-117)
 
@@ -3529,57 +4297,84 @@ obtain them are in `docs/replication.md`.
 ### Hebrew words, and "parents" (BOM-132)
 
 **The claim.** A reader of the first paper, in November 2026, pointed at 2 Nephi 28 and at the
-phrase "our first parents". Ancient Hebrew, he wrote, had no word for "parents". It said "father and
-mother", as in the Ten Commandments. So a line about "parents" could not have stood in Nephi's
-Hebrew, and English words like it show an English author. It is an old kind of argument, usually
-made one word at a time.
+phrase "our first parents" in the Book of Mormon. Biblical Hebrew, he wrote, had no word for "parents". It said
+"father and mother", as in the commandment "Honour thy father and thy mother". So a line about
+"parents" could not have stood in the Hebrew of Nephi, a writer from Jerusalem around 600 BC, and
+English words like it show an English author. It is an old kind of argument, usually made one word at
+a time.
 
-**Their way first.** His one example checks out in King James English. "Parents" is in the 39 books
-of the King James Old Testament 0 times. It is in the New Testament 13 times and in the Apocrypha 8,
-all translated from Greek. "Father and mother" is in the Old Testament 20 times. I first guessed that
-Genesis 49:26, "the blessings of my progenitors", hid a Hebrew word for parents. It doesn't. That
-word is a verb meaning "conceive", and the King James gives it as "conceived" 32 times and
-"progenitors" once. Neither of the two standard Hebrew dictionaries I have glosses it "parents". Two
-Hebrew verbs do have "parent" in their definitions: "to bear or beget", and one Strong's gives as "to
-bring up, as a parent". So Hebrew comes at the idea through verbs, not a noun, and his example holds.
+**Why it would matter, and what it assumes.** The argument assumes that the English follows the
+original closely, word for word. A translator is always free to put "father and mother" into English
+as "parents"; English has the word. So one word proves little on its own. What could matter is a
+pattern: whether the book's English, taken as a whole, stays close to the English that translators of
+Hebrew actually wrote, or drifts towards the ordinary English of the 1820s.
 
-**What I tried.** One word proves little either way, so I counted all of them. For any English text,
-how many of its words per 10,000 never appear in the King James Old Testament? The Old Testament is
-the only part of the King James translated from Hebrew. A writer working from Hebrew into Bible
-English should stay close to it. Names are left out, and so are the chapters that quote Isaiah or
-the Sermon on the Mount at length. I put the book's parts set before Christ beside real translations
-(the Book of Jasher, from Hebrew; Thomson's Old Testament of 1808, from Greek; Whiston's Josephus),
-beside imitations written in Bible style (*The Late War*, *View of the Hebrews* and others), beside
-300 sermons of 1800 to 1829, and beside Joseph Smith's other texts. Then, word by word, I asked what
-Hebrew sits under each word in the King James, using a King James text tagged with Strong's numbers
-lined up against the Hebrew Bible. That alignment finds 99.3 percent of 211,336 tags in the right
-Hebrew verse.
+**What each reading expects.** For readers who take the book as an ancient record translated by the
+gift of God, there are two main views of how the English came about. On the "tight" view, Joseph
+Smith read off an English text given word for word. That text might be expected to read like a
+translation from Hebrew, close to the Old Testament's English, but nothing requires it to copy a
+Hebrew phrase word for word where English has a single word. On the "loose" view, he put the meaning
+into his own words, and "parents" would be his word, whatever the plates said.
 
-**The check.** Before the book could be scored, the measure had to tell Bible English from Hebrew
-apart from Bible English from Greek: each Old Testament book, measured against the rest of the Old
-Testament, had to score below every New Testament and every Apocrypha book.
+For readers who take the book as written in the 1820s, the author wrote in Bible style but in his
+own vocabulary. That reading expects the book to use words the Old Testament never uses, more of
+them than a real translation would, and "parents" would be one of them.
 
-**When it failed: why, and what I changed.** It missed. As groups the two sides separated well, but
-book by book they overlapped. Proverbs, Job and the prophets have rare words of their own, and the
-lowest Greek-side scores were tiny books like 2 John, 285 words, too short for a steady rate.
+So two counts: how far the book's whole vocabulary sits from the King James Old Testament, against
+real translations and against imitators; and, for the reader's own word, what translators of Hebrew
+in the period actually wrote.
 
-So I compared equal blocks of 5,000 words instead of whole books. That missed too, but only on the
-Apocrypha: 0.938 against a bar of 0.95, while the New Testament side passed easily. Looking at which
-Apocrypha blocks scored low, they were 1 Maccabees, Judith, 1 Esdras: books first written in Hebrew
-or Aramaic and only later in Greek. The measure was right about them and my bar was wrong. The
-Apocrypha is not a clean Greek-side group.
+**Their way first: the one word.** The reader's example checks out in King James English. "Parents"
+is in the 39 books of the King James Old Testament 0 times. It is in the New Testament 21 times and
+in the Apocrypha 8, all translated from Greek. "Father and mother" is in the Old Testament 20 times.
 
-The third design drops the Apocrypha from the bar and keeps the New Testament. Since the New
-Testament side had already been seen to pass, I added a second known answer nobody had measured:
-Young's Literal Translation of 1862, a different translator working from the same Hebrew and Greek.
-If the measure tracks the source language, Young's Old Testament has to score low and his New
-Testament high. It did. King James: 0.97, and every Old Testament block below the New Testament
-median. Young: 0.96, and again every Old Testament block below. The Apocrypha, split by the language
-each book was first written in, came out the way the miss suggested: Hebrew or Aramaic originals
-around 86, Greek originals around 216.
+The one place a reader might look for a Hebrew noun is Genesis 49:26, "the blessings of my
+progenitors". The Hebrew word there comes from a verb meaning "to conceive"; elsewhere the King James
+gives that verb as "conceived" 32 times and as "progenitors" only here. Neither of the two standard
+dictionaries of biblical Hebrew used here (Brown-Driver-Briggs and Strong's) glosses it "parents".
+Two Hebrew verbs do have "parent" in their definitions: *yalad*, "to bear or beget", and *aman*, which
+Strong's gives as "to bring up, as a parent". So biblical Hebrew comes at the idea through verbs, not
+a noun. His example holds.
 
-**The result.** Words outside the King James Old Testament, per 10,000, median over 5,000-word
-blocks:
+**What I added: every word.** For any English text, count how many of its words per 10,000 never
+appear in the King James Old Testament, the only part of the King James Bible translated from Hebrew.
+A writer turning Hebrew into Bible English should stay close to it. Names are left out, and so are the
+chapters where the book quotes Isaiah or the Sermon on the Mount at length.
+
+The parts of the book set before Christ were put beside real translations (the Book of Jasher, a
+medieval Hebrew book translated in 1840; Charles Thomson's 1808 Old Testament, translated from the
+Greek; Whiston's Josephus, also from Greek), beside imitations written in Bible style (*The Late War*,
+Ethan Smith's *View of the Hebrews* and others), beside 300 sermons of 1800 to 1829, and beside Joseph
+Smith's other texts. Then, word by word, the Hebrew under each word was looked up, using a King James
+text tagged with Strong's numbers and lined up against the Hebrew Bible. That alignment puts 99.3
+percent of 211,336 tags in the right Hebrew verse.
+
+**The check.** Before the book could be scored, the count had to tell Bible English from Hebrew from
+Bible English from Greek. Each Old Testament book, measured against the rest of the Old Testament, had
+to score below every New Testament and Apocrypha book.
+
+**When it failed, why, and what changed.** It missed. As groups the two sides separated well, but book
+by book they overlapped. Proverbs, Job and the prophets have rare words of their own, and the lowest
+Greek-side scores were tiny books like 2 John, 285 words, too short for a steady rate.
+
+So the second design compared equal blocks of 5,000 words instead of whole books. That missed too, but
+only on the Apocrypha (0.938 against a bar of 0.95, where 1 is perfect separation), while the New
+Testament side passed easily. The Apocrypha blocks that scored low were 1 Maccabees, Judith and 1
+Esdras: books first written in Hebrew or Aramaic and only later in Greek. The count was right about
+them, and the Apocrypha is not a clean Greek-side group.
+
+The third design dropped the Apocrypha from the bar. Since the New Testament side had already been seen
+to pass, it added a second known answer not yet measured: Young's Literal Translation (1862), a
+different translator working from the same Hebrew and Greek. If the count tracks the source language,
+Young's Old Testament has to score low and his New Testament high. It did. King James: 0.97, and every
+Old Testament block below the New Testament median. Young: 0.96, and again every Old Testament block
+below. Split by the language each was first written in, the Apocrypha came out as the miss suggested:
+books first written in Hebrew or Aramaic around 86, books first written in Greek around 216.
+
+**The result: the whole vocabulary.** Words outside the King James Old Testament, per 10,000, median
+over 5,000-word blocks:[[ref:data/lab/translation/hebrew_vocabulary/result3.json]][[ref:data/lab/translation/hebrew_translators/result.json]][[ref:data/lab/translation/hebrew_vocabulary/check3.json]][[ref:data/lab/translation/hebrew_translators/check.json]]
+
+<!-- fig:bom132_vocabulary -->
 
 | Text | Median |
 | --- | --- |
@@ -3597,32 +4392,32 @@ blocks:
 | Sermons of 1800 to 1829, median of 300 | 1,389 |
 | *View of the Hebrews* (1825) | 1,397 |
 
-The book sits among the translations, just above Jasher (not a real difference: p = 0.32) and below
-the two from Greek. Every imitation is more than twice as far out, and 298 of 300 sermons are
-further out than the book.
+The book sits among the translations, just above Jasher (not a real difference: p = 0.32) and below the
+two from Greek. Every imitation is more than twice as far out, and 298 of the 300 sermons are further
+out than the book.
 
-But the reader's own word goes the other way. Count the pairs against the collective:
+**The result: "parents".** The reader's own word goes the other way. Count "father and mother" against
+"parent(s)":
 
 | Text | "father and mother" | "parents" |
 | --- | --- | --- |
 | King James Old Testament | 20 | 0 |
 | Jasher (from Hebrew) | 16 | 2 |
-| Thomson's Old Testament | 21 | 2 |
+| Thomson's Old Testament (from Greek) | 21 | 2 |
 | **Book of Mormon before Christ** | **2** | **20** |
 | Josephus (from Greek) | 5 | 48 |
 | King James New Testament | 12 | 21 |
 | Sermons, pooled | 331 | 4,726 |
 
-On this one habit the book sits with the Greek-sourced texts and the sermons, not with the Hebrew
-ones.
+On this habit the book sits with the Greek-sourced texts and the sermons, not with the Old Testament.
 
-**Then the obvious follow-up: what did other translators from Hebrew actually do?** Dave asked
-whether a translator facing Hebrew's "father and mother", or its "those who bore him", ever writes
-"parents". So I took every place in the Hebrew Bible where a person's two parents are named, 72 of
-them: 49 verses saying "father and mother", 9 lines setting them in parallel, and 14 uses of the verb
-"to bear" for a parent. Then I found each place in twelve English translations made from the Hebrew
-between 1778 and 1876 (thirteen, with Bellamy's, which Dave downloaded by hand), and sorted what each translator wrote. The check: the sorting rule had to
-match my own reading of all 72 King James places, and it did.
+That raises a fair question. Did translators of Hebrew in the period ever write "parents", when the
+Hebrew had "father and mother" or "those who bore him"? Every place in the Hebrew Bible where a
+person's two parents are named was collected, 72 of them: 49 verses saying "father and mother", 9 lines
+setting the two in parallel, and 14 uses of the verb "to bear" for a parent. Each place was then found
+in English translations made from the Hebrew between 1778 and 1876, and what each translator wrote was
+sorted. The check: the sorting rule had to agree with a reading by hand of all 72 King James places,
+and it did, 72 of 72.
 
 | Translator, from Hebrew | Places found | Wrote "parents" |
 | --- | --- | --- |
@@ -3636,380 +4431,536 @@ match my own reading of all 72 King James places, and it did.
 | Thomson (1808, from the Greek) | 60 of 72 | 1 (Esther 2:7, where the Greek has its own word for parents) |
 
 At Zechariah 13:3, where the Hebrew says "his father and his mother, those who bore him", everyone but
-Young writes "that begat him" or close to it. Young's literal translation is the one place a
-translator of the Hebrew Bible reaches for "parents".
+Young writes "that begat him" or close to it. Young's literal translation is the one place a translator
+of the Hebrew Bible reaches for "parents": 1 in 397 places found. Bellamy, at Genesis 49:26, keeps the
+King James "my progenitors".
 
-Translators of later Hebrew are different. By about the third century the rabbis had a noun for
-parents, *horim*, and their English translators use the word freely: Townley's Maimonides (1827),
-21 "parent" to 1 "father and mother"; Wotton's Mishnah (1718), 10 to 5; Levi's prayer book (1795),
-16 each. Jasher, a medieval book in biblical style, goes the Bible's way, 2 to 16.
+Translators of later Hebrew are different. The Hebrew of the rabbis, written centuries after the Bible,
+has a noun for parents, *horim*, made from the same verb "to conceive" as Genesis 49:26. Its English
+translators use "parents" freely: Townley's Maimonides (1827), 21 "parents" to 1 "father and mother";
+Wotton's Mishnah (1718), 10 to 5; Levi's prayer book (1794-96), 16 each. Jasher, a medieval book written
+in biblical style, goes the Bible's way, 2 to 16.
 
-So the translators of the Bible's Hebrew kept "father and mother", 1 "parents" in about 400 places
-found. Bellamy, at Genesis 49:26, keeps the King James "my progenitors". The Book of Mormon, presenting a record of Hebrew-speaking people of Jeremiah's time,
-reverses it, 20 to 2, the way translators of much later Hebrew, and English writers, do. The words it uses most that the Old Testament never does are church, forever, judgement,
-resurrection, expedient, baptized: several are spelling ("forever", "judgement", "wo"), and the
-rest are New Testament and church words. For "church", "resurrection", "baptized", "gospel" and
-"charity" no Hebrew word carries that gloss at all.
+<!-- fig:bom132_parents -->
 
-**What it means, and what it doesn't.** For defenders: on the whole vocabulary, the parts set before
-Christ stay as close to Hebrew-sourced Bible English as a real translation from Hebrew does, much
-closer than anyone imitating the Bible in the period managed. That is not what "an 1820s writer in
-Bible costume" predicts by default; *The Late War* and *View of the Hebrews* are four to seven times
-further out. For critics: the exceptions are pointed. "Parents" where the Hebrew Bible says "father
-and mother", and a run of church words with no Hebrew behind them, are exactly the reader's point.
-And a writer who knew the King James Old Testament deeply would score low too: the measure can't
-tell a translator from Hebrew from an author steeped in the Old Testament's English. Some short
-Bible paraphrase also stays in the book's count, which pulls it toward the King James. Jasher is
-itself an 1840 translation done in King James style.
+The words the book uses most that the Old Testament never does show the same thing. They are church,
+forever, judgement, resurrection, expedient, baptized. Several are spelling ("forever", "judgement",
+"wo"). The rest are New Testament and church words. For "church", "resurrection", "baptized", "gospel"
+and "charity", no Hebrew word carries that meaning in the dictionaries at all.
 
-**What's left.** A list of every pair-versus-collective habit, not just two. The word table read by
-hand (several entries are spelling or dictionary noise). The same count on the Book of Mormon's
-King James paraphrases set aside by meaning, not only by long quotation.
+**What it means, and what it doesn't.** The two results point in different directions, and both are
+real.
+
+On the whole vocabulary, the parts set before Christ stay as close to the Old Testament's English as a
+real translation from Hebrew does, and far closer than anyone imitating the Bible in the period
+managed: *The Late War* and *View of the Hebrews* are about five and seven times further out. That is what the
+believing reading expects of a translation. It is not what the 1820s reading predicts by default. But
+the count cannot tell a translator from an author who knew the Old Testament's English very well;
+both would score low. It also does not catch short Bible paraphrase that stays in the book's count and
+pulls it towards the King James. And Jasher, the nearest translation, was itself made in 1840 in King
+James style.
+
+On "parents" and the church words, the book does what the English of its own day does. Translators of
+the Hebrew Bible in the period kept "father and mother", with one exception in about 400 places; the
+book reverses it, 20 to 2, the way English writers and translators of much later Hebrew do. On the
+loose view and on the 1820s reading, that is simply the English speaker's word. On the tight view, it
+means the English given was freer than the period's translators of Hebrew were, which the view allows
+but does not predict. What the count cannot settle is the reader's own premise: whether Nephi's
+original, in Hebrew or "reformed Egyptian", had a noun or a phrase there is not something the English
+can show.
+
+**What's left.** A list of every habit of this kind, a phrase in the Hebrew Bible against a single
+English word, not just two. A reading by hand of the top-50 word table, since several entries are
+spelling or dictionary noise. And the same count with the book's shorter Bible paraphrases set aside
+by meaning, not only its long quotations.
 
 ### 2 Nephi 28 and the books a reader named (BOM-130)
 
-**The claim.** The same reader argued that 2 Nephi 28 is an anti-Universalist tract in King James
-dress, and named books to set it beside: *Scripture Inquiry into the State and Condition of
-Mankind* (1828), a farewell sermon called *The Immoral Tendency of Error in Sentiment* (Hillsborough,
-New Hampshire, 1809), the narrative of George Richard Casse, a war prisoner who quotes "let us eat,
-drink, and be merry, for tomorrow we die", and a book on Epicurus (Joseph Smith later gave one to the
-Nauvoo library).
+**The setting.** In the 1820s one of the loudest religious arguments in New England and New York
+was over Universalism: the teaching that God will in the end save everyone. Some Universalists
+held that the wicked are punished for a time after death and then saved. Others, led by the Boston
+preacher Hosea Ballou, came to deny any punishment after death. Their opponents answered that
+such a doctrine took away the reason to live a good life. Joseph Smith's family knew the argument
+at first hand: his father and grandfather joined a Universalist society formed in Tunbridge,
+Vermont, in 1797 (Richard Bushman, *Joseph Smith: Rough Stone Rolling*, 2005).
 
-**Their way first.** He gave the books, not a method: read them side by side and the likeness shows.
-That is a reading, and I can't reproduce a reading. What I can do is ask whether the books he named
-sit closer to the chapter than the rest of the library does.
+2 Nephi 28 reads like an answer to that argument. Nephi foretells people who "shall say, eat,
+drink, and be merry; nevertheless, fear God, he will justify in committing a little sin", and "if
+it so be that we are guilty, God will beat us with a few stripes, and at last we shall be saved in
+the Kingdom of God" (verses 7 and 8, in the 1830 wording). A little later the devil tells them "there is no hell".
 
-**What I tried.** The method from the claimed-sources test (BOM-126), pointed at one chapter: modern
-2 Nephi 28, 1,186 words once the King James quotation is set aside. Two searches. One counts rare
-four-word phrases shared with every work in the library, 204,520 of them. The other finds the
-passages nearest in meaning, across 221,327 works. Each named book gets a rank in both, and so does
-every work whose title names universal salvation or endless punishment: 911 of them from 1780 to
-1829, and 41 from 1640 to 1779. As a decoy, a war chapter of Alma goes through the same searches.
+**The claim.** A reader of the first paper (2026) argued that the chapter is an anti-Universalist
+tract in King James dress, and named four books to set beside it:
 
-**The check.** Plant ten passages from known books into the chapter: does each planted book rise to
-the top 1 percent? All ten did, on both searches, ranks 1 to 33 on rare phrases and 95 to 954 on
-meaning. A window of *The Late War* put Hunt's other nine printings at ranks 1 to 9.
+- *Scripture Inquiry into the State and Condition of Mankind* (1828), a book from the debate;
+- Stephen Chapin's farewell sermon, *The Immoral Tendency of Error in Sentiment* (Hillsborough,
+  New Hampshire, 1809);
+- the memoir of George Richard Casse, a sailor held prisoner in France, printed in London in 1828,
+  which quotes "Let us eat, drink, and be merry, for tomorrow we die";
+- *The Life and Morals of Epicurus*, a copy of which, the reader noted, Joseph Smith later gave to
+  the Nauvoo library.
 
-**When it failed.** Two of the four books could not be had at first. The Hillsborough sermon and
-Casse's narrative are on Google Books only, and both Google and HathiTrust answered with a check meant
-to stop programs. I don't get around those. Dave opened them in his own browser and passed me the
-download links: Stephen Chapin's sermon (Amherst, 1809) and Casse's narrative (London, 1828).
+**What the claim would mean.** "This chapter sounds like the debate" and "this chapter was written
+from these books" are two different claims. The first is about subject. The second is about
+sources, and it makes a prediction: a book that was used should sit closer to the chapter than
+other books on the same subject do. It might share wording, or at least come out nearer in
+meaning than its neighbours in the debate.
 
-**The result.**
+**What each reading expects.** Here the two readings agree more than usual. For believing readers
+the chapter is Nephi's prophecy, about 550 BC, of the churches of the last days, the time when the
+book would come forth. A prophecy aimed at 1830 is expected to name the errors of 1830. Readers who
+take the book as written in the 1820s expect the same thing for a different reason. So a chapter
+near the Universalism debate is what both readings predict. They part on the named books. If the
+author worked from them, they should stand out. If the chapter answers the debate without them,
+whether as prophecy or as one man's reply to the arguments around him, they should look like any
+other book in it.
 
-| Book | Rare phrases shared with the chapter | Nearest in meaning |
-| --- | --- | --- |
-| *Scripture Inquiry* (1828) | none of the chapter's 128 | top 1.15 percent, rank 2,548 |
-| *Life and Morals of Epicurus* (1822) | none | top 16 percent |
-| Chapin, Hillsborough farewell sermon (1809) | none | top 15 percent, below 58 percent of the Universalism works |
-| Casse, *Authentic Narrative* (London, 1828) | none | top 28 percent, below 92 percent of them |
+**Their way first.** The reader gave the books, not a method: read them side by side and the
+likeness shows. A side-by-side reading can't be rerun. What can be done is to ask his question of
+the whole library.
 
-*Scripture Inquiry* is close in meaning, closer than 97 percent of the 911 Universalism works of its
-own time. But 22 of those works are in the top 1 percent too, and the Alma war chapter, which is not
-about Universalism at all, also puts it in its top 3 percent. So its closeness is to the book's
-religious voice in general, not to this chapter. The chapter's nearest writing is the Universalism
-debate as a kind, and *Scripture Inquiry* is an ordinary member of it.
+**What I did.** The method of the claimed-sources test (BOM-126), pointed at one chapter: modern
+2 Nephi 28, 1,186 words once its King James quotation is set aside. Two measures:
 
-**What it means, and what it doesn't.** For the reader's broader point it is support of a sort: the
-chapter's nearest neighbours in the whole library are works arguing about universal salvation. For
-his specific books, no: none of the four stands out from that crowd, and none shares a single rare
-phrase with the chapter. Casse does print the joined saying, "Let us eat, drink, and be merry, for
-tomorrow we die", but that one line is all he has in common with it. Being close to a debate is not the same as copying a book in it.
+1. **Rare phrases.** The chapter has 128 four-word runs that are rare in the library. How many does
+   each of 204,520 works share with it?
+2. **Meaning.** Which passages, among 221,327 works, are nearest the chapter in meaning?
 
-**What's left.** Nothing for these four. The *Universalist* magazine issues of 1824 to 1827 that share
-rare phrases with the chapter probably quote the Book of Mormon; that would be its own question.
+Each named book gets a place on both. So does every work whose title names universal salvation or
+endless punishment: 911 from 1780 to 1829, and 41 from 1640 to 1779. They are the yardstick: a
+named book has to beat its own crowd, not just the library. As a decoy, a war chapter of Alma,
+which has nothing to do with Universalism, goes through the same searches.
+
+**The check.** Ten passages from ten known books were planted in the chapter. Each planted book had
+to rise into the top 1 percent. All ten did, on both measures: ranks 1 to 33 on rare phrases, 95 to
+954 on meaning. And a chapter-length window of *The Late War* (1816) put the library's nine other
+printings of that book in places 1 to 9.
+
+**The result.**[[ref:data/lab/reruns/nephi28_sources/result.json]][[ref:data/lab/reruns/nephi28_sources/check.json]]
+
+| Book | Rare phrases shared (of 128) | Nearest in meaning | Against the Universalism works |
+| --- | --- | --- | --- |
+| *Scripture Inquiry* (1828) | 0 | top 1.15 percent (rank 2,548) | closer than 97 percent of them |
+| Chapin's farewell sermon (1809) | 0 | top 15 percent | closer than 42 percent |
+| *Life and Morals of Epicurus* (1822) | 0 | top 16 percent | closer than 36 percent |
+| Casse's memoir (1828) | 0 | top 28 percent | closer than 8 percent |
+
+None of the four shares a single rare phrase with the chapter. Casse does print the joined saying
+("My motto now was, 'Let us eat, drink, and be merry, for tomorrow we die'"), but that one line is
+all he has in common with it.
+
+*Scripture Inquiry* is the one that looks close. But the decoy gives it away. The Alma war chapter
+also puts *Scripture Inquiry* in its top 3 percent, ahead of 96 percent of the Universalism works.
+A book that is near a chapter about battles is near the Book of Mormon's religious voice in
+general, not near this chapter.
+
+The debate as a whole does sit near the chapter. The middle Universalism work is in the chapter's
+top 13 percent; for the decoy it is in the top 22. And 22 of them reach the chapter's top 1
+percent, against 4 for the decoy.
+
+<!-- fig:bom130_closeness -->
+
+**What it means, and what it doesn't.** The chapter's subject is the Universalism debate, and the
+library confirms it: writing from that debate sits nearer this chapter than to an unrelated one.
+Both readings expected that. The reader's specific books do not stand out from that writing. None
+shares a rare phrase, and none is closer than ordinary works on the same question once the decoy is
+taken into account. On this evidence they are not sources.
+
+What it can't do is separate the two readings. A chapter that sits in the debate without borrowing
+from any one book of it fits a prophecy addressed to that debate. It fits as well a writer who knew
+the arguments from sermons, conversation and family, and wrote his own answer. And a book can be
+used without leaving shared phrases or close passages; these measures would miss borrowing of a
+single idea.
+
+**What's left.** Nothing for these four books. A verse-by-verse comparison with Chapin's sermon, a
+different question, is the next test (BOM-135).
 
 ### 2 Nephi 28 and a farewell sermon's outline (BOM-135)
 
-**The claim.** A reader on Reddit argued that 2 Nephi 28 follows the same order of argument as
-Stephen Chapin's farewell sermon, *The Immoral Tendency of Error in Sentiment* (Hillsborough, New
-Hampshire, 1809): a doctrine proved three ways, then seven numbered "improvements". The
-wording-and-meaning test above (BOM-130) did not single the sermon out. But order is a different
-thing. Two texts can share no rare phrase and still make the same moves in the same sequence. Dave
-said he would run this and post the result either way.
+**The setting.** In the 1820s one of the loudest religious arguments in New England and New York
+was over Universalism: the teaching that God will in the end save everyone, so that punishment
+after death is short or nothing. Its opponents answered that such a belief took away the reason to
+live a good life. 2 Nephi 28 reads like a reply to it. Nephi foretells people who will say "God
+will beat us with a few stripes, and at last we shall be saved", and a devil who tells them "there
+is no hell".
 
-**Their way first.** The reader read the two side by side. Chapin's half of the shape is plain in
-the sermon: "This is evident, 1. From other passages of scripture", "2. There is an invincible
-proneness in man", "3. Facts will confirm our doctrine", then a heading, "IMPROVEMENT", with points
-1 to 7. I don't have the reader's matching of those points to verses of the chapter, so this run
-asks the broader question: does the chapter's order of argument match the sermon's more than it
-matches other sermons of the time? If the verse-by-verse mapping turns up, it gets its own check.
+**The claim.** A reader on Reddit (r/mormon, 2026) argued that 2 Nephi 28 follows the order of
+argument of one particular sermon: Stephen Chapin's farewell sermon, *The Immoral Tendency of
+Error in Sentiment*, preached at Hillsborough, New Hampshire, on 30 July 1809. Chapin's shape is
+plain on the page: a doctrine, proved three ways ("This is evident, 1. From other passages of
+scripture", "2. There is an invincible proneness in man", "3. Facts will confirm our doctrine"),
+then a heading, "IMPROVEMENT", with seven numbered lessons.
 
-**What I tried.** An AI model writes an ordered outline of each text (simulated reading): at most
-12 argument points, names swapped for roles, no titles, and nothing in the prompt about the claim,
-the sermon or the Book of Mormon. The points are compared by meaning and lined up in order, the way
-the story-skeleton test lines up events, and a shuffle test asks how often the order would match
-that well by chance. Chapin goes in a group with 60 sermons of the time, half of them from the
-Universalism debate, and with *Scripture Inquiry* (1828). The sermon stands out only if it comes
-first in that group and the chance of its order is at most 1 in 100; it is a "no" if it falls
-outside the top tenth. As a decoy, a war chapter of Alma goes through the same steps.
+**What the claim would mean.** A shared subject proves little; many people wrote against
+Universalism. A shared order is a stronger sign. Two writers can each choose to argue that error
+leads to sin, but making the same moves in the same sequence suggests one followed the other. The
+wording test (BOM-130) found no shared rare phrase between the chapter and this sermon. Order is a
+separate question: two texts can share no wording and still follow the same plan.
 
-There were two versions at the start. One outline per whole text, which is nearer the "three plus
-seven" shape of the claim; Dave chose that one to decide. And one outline per 2,000-word block,
-reported beside it.
+**What each reading expects.** If the chapter was composed in the 1820s by someone who knew this
+sermon, its outline might follow Chapin's more closely than other sermons of the time. If the
+chapter is a translation of Nephi's prophecy, there is no reason for it to follow an 1809 New
+Hampshire sermon at all. Under a looser view of translation, in which Joseph Smith put revealed
+ideas into his own words, the form of his English could follow the sermons he heard, but there is
+still no reason for it to follow this sermon in particular. So the test separates "this sermon" from
+"no particular sermon". It cannot separate composition from translation if the answer is "no
+particular sermon".
 
-One thing is plain before any number. "Doctrine, then numbered reasons, then numbered uses" is how
-New England sermons were built. Many of the comparison sermons have that shape too, which is why
-they are there.
+One thing should be said before any number. "Doctrine, then numbered reasons, then numbered uses"
+was the standard plan of a New England sermon from the Puritans on; the "uses" were often headed
+"improvement". Many sermons of the time have Chapin's shape. That is why the comparison group
+below is made of them.
 
-**The check.** One comparison sermon (a Massachusetts address of the period, drawn at random) is
-reworded by the model block by block, in the same order. The reworded copy must find its original
-first among the 60, with the chance of its order at 1 in 100 or better. The same copy with its
-paragraphs scrambled must not get there. A method that passes can see order; one that fails
-can't.
+**Their way first.** The reader read the two side by side. I put his question in a form that can be
+checked: does the chapter's order of argument match Chapin's more than it matches other sermons of
+the time?
 
-**When it failed: why, and what I changed.** The block version passed cleanly: the reworded copy
-found its original first (p 0.001, 33 points lined up), and the scrambled copy got nowhere (p 1.0).
-The whole-text version, the one meant to decide, failed. The reworded copy found its original
-first, fine, but the scrambled copy *also* matched its original's order, at p 0.003. Asked to
+**What I did.** An AI model wrote an ordered outline of each text (simulated reading): at most 12
+points, names replaced by roles, no titles, and nothing in the instructions about the claim, the
+sermon or the Book of Mormon. The points of two outlines are matched by meaning and lined up in
+order. A shuffle test asks how often a random order would line up as well.
+
+Chapin's sermon went into a group of 60 pieces printed 1780 to 1829: 30 sermons, and 30 pieces
+from the Universalism debate. *Scripture Inquiry* (1828), another book a reader named, went in too. The rule, set
+before scoring: Chapin stands out only if he comes first in the group and the chance of his order
+is 1 in 100 or less; he is a "no" if he falls outside the top tenth. As a decoy, a war chapter of
+Alma goes through the same steps.
+
+Two grains were planned. One outline per whole text, which is closest to the "three plus seven"
+shape of the claim, decides. One outline per 2,000-word block is reported beside it.
+
+**The check.** A method that claims to see order has to be shown to see it. One sermon from the
+group was reworded by the model, block by block, keeping its order. The reworded copy had to find
+its original first among the 60, with the chance of its order at 1 in 100 or less. The same copy
+with its paragraphs scrambled had to fail.
+
+**When it failed, why, and what changed.** The block version passed cleanly. The whole-text version
+did not: the scrambled copy also matched its original's order (a chance of 3 in 1,000). Asked to
 outline a whole text at once, the model lists the argument in its logical order, not in the order
-the paragraphs stand on the page. Shuffle the paragraphs and you get much the same outline back. So
-that version can't see order at all, and I scored nothing with it.
+the paragraphs stand on the page. Shuffle the paragraphs and much the same outline comes back. That
+version could not see order, so it was not used for anything.
 
-The fix keeps the whole-text grain and takes the order from the page. The text goes to the model
-with a numbered marker every 100 words, [1], [2], [3], and each point has to end with the marker
-where the passage makes it. The points are then put in marker order, whatever order the model
-listed them in. A scrambled copy has its paragraphs under different markers, so its order changes.
-Same check, same group, same rule for yes and no. That cost 75 more calls.
+The fix kept the whole-text grain and took the order from the page. Each text went to the model
+with a numbered marker every 100 words, and each point had to end with the marker of the place
+where the text makes it. The points were then put in marker order, whatever order the model listed
+them in. A scrambled copy has its paragraphs under different markers, so its order changes. Same
+group, same rule. This version passed: the reworded copy found its original first of 60 (chance 3
+in 1,000, 9 of 12 points lined up), and the scrambled copy did not (chance 0.83).
 
-One more wrong turn, mine this time. The first scoring of the new version said "no" with Chapin
-matching nothing. But 56 of the 802 points had been thrown out: the model often names more than one
-section, as in "[3, 4]", and my code only read a single number. I fixed the reader to place such a
-point at its first section and scored again; no new calls, and nothing dropped. The numbers below
-are from the fixed reader.
+<!-- fig:bom135_order -->
 
-The new version passed its check: the reworded copy found its original first of 60 (p 0.003, 9 of
-12 points lined up), and the scrambled copy did not (p 0.83).
+**The result.** In the deciding version, Chapin's outline lines up with 1 of the chapter's 12
+points. That puts him 41st of 61, at the middle of the group. No sermon comes near the bar.[[ref:data/lab/reruns/sermon_outline/result.json]][[ref:data/lab/reruns/sermon_outline/check.json]]
 
-**The result.** In the deciding version, Chapin's outline lines up with 1 of 2 Nephi 28's 12
-points. That puts him 41st of 61, right at the group's middle. No sermon in the group comes near
-the order bar.
-
-| 2 Nephi 28 against | Points lined up | Place of 61 | Order p | Verdict |
+| 2 Nephi 28 against | Points lined up | Place of 61 | Chance of the order | Verdict |
 | --- | --- | --- | --- | --- |
 | Chapin, whole text with markers (decides) | 1 of 12 | 41 | 1.0 | no |
-| Chapin, 2,000-word blocks (reported) | 3 of 12 | 4 (three others tie) | 0.17 | cannot tell |
-| *Scripture Inquiry*, with markers | 1 of 12 | 41 | 1.0 | no |
-| Best comparison sermon, with markers | 2 of 12 | 1 | 0.46 | |
+| Chapin, 2,000-word blocks (reported) | 3 of 12 | 4, tied with three others | 0.17 | cannot tell |
+| *Scripture Inquiry*, whole text with markers | 1 of 12 | 41 | 1.0 | no |
+| Best of the other 60, whole text with markers | 2 of 12 | 1, two tied | about 0.5 | |
 
-The decoy behaves: in the deciding version Chapin comes 5th of 61 for the Alma war chapter, which
-is better than he does for 2 Nephi 28. That tells you how little a placing near the top means at
-this grain. In the block version he is 4th for 2 Nephi 28, tied with three ordinary sermons, and
-three lined-up points can't push the chance below about 1 in 6. When the model outlined the same
-20 blocks a second time, the two outlines agreed on a median of 92% of points.
+The decoy puts these places in proportion. Chapin comes 5th of 61 for the Alma war chapter, higher
+than he comes for 2 Nephi 28. A place near the top at this grain means little. In the block
+version he is 4th, tied with three ordinary sermons, and three points lined up can't bring the
+chance below about 1 in 6. When the model outlined the same 20 blocks a second time, the two
+outlines agreed on a median of 92 percent of points.
 
 **What it means, and what it doesn't.** On this measure, 2 Nephi 28 does not follow Chapin's order
-of argument any more than it follows an ordinary sermon of the time. The two make different moves:
-Chapin argues that wrong belief leads to wrong living and proves it from scripture, human nature
-and history; the chapter is a prophecy of proud churches and false teachers, with woes. They share
-a theme, error in doctrine, and that shows up as a point or two in common, as it does with half the
-group.
+of argument any more than it follows an ordinary sermon of the time. The two make different moves.
+Chapin argues that wrong belief leads to wrong living and proves it from scripture, from human
+nature and from history. The chapter is a prophecy of proud churches and false teachers, with woes.
+They share a theme, error in doctrine, and that shows up as a point in common, as it does with half
+the group.
 
-It does not rule out the general sermon form as a model. "Doctrine, reasons, uses" was everywhere,
-and this test only says Chapin is no closer to the chapter than that common form is. The model has
-surely read 2 Nephi 28 and commentary on it; its outline of the chapter may be tidier than its
-outline of an obscure sermon. And the reader's own verse-by-verse mapping hasn't been tested,
-because I don't have it.
+For the two readings, this removes one specific link. It leaves both where they were: a chapter
+that matches no particular sermon fits a prophecy, and fits as well an 1820s writer who had heard
+many sermons and followed none. The common sermon form itself is not tested here: Chapin is no
+closer to the chapter than that common form is, and that is all. The outlines are one model's
+reading, and the model has surely read 2 Nephi 28 and commentary on it, so its outline of the
+chapter may be tidier than its outline of an obscure sermon.
 
-**What's left.** If the reader posts the mapping of Chapin's three proofs and seven improvements to
-verses, it can be checked point by point against the same group.
+**What's left.** A verse-by-verse matching of Chapin's three proofs and seven lessons to the
+chapter, if the reader sets one out, can be checked point by point against the same group.
 
 ### Joined Bible phrases (BOM-128)
 
-**The claim.** The reader's sharpest example from 2 Nephi 28: "Eat, drink, and be merry, for tomorrow
-we die." The King James Bible keeps those apart. "Eat, drink, and be merry" is the rich fool in Luke
-12. "Let us eat and drink; for to morrow we die" is Isaiah 22 and 1 Corinthians 15. By Joseph
-Smith's day, he wrote, people had already fused them into one saying, and he quoted a war prisoner's
-memoir of the 1810s doing exactly that. So the book is using an English idiom of its own time, not
-the Bible.
+**The setting.** In the 1820s one of the loudest religious arguments in New England and New York
+was over Universalism: the teaching that God will in the end save everyone, so that punishment
+after death is short or nothing. Its opponents said it let people sin without fear. 2 Nephi 28
+reads like a reply. Nephi foretells people who "shall say, eat, drink, and be merry, for to-morrow
+we die; and it shall be well with us", and others who add that "God will beat us with a few
+stripes, and at last we shall be saved" (verses 7 and 8, in the 1830 wording).
 
-**Their way first.** One example, from one book. I couldn't get that book (Google Books stopped my
-download), but the claim is easy to put to the whole library: who joined the two phrases, and when?
+**The claim.** A reader of the first paper (2026) picked out that first saying. In the King James
+Bible its two halves are apart. "Eat, drink, and be merry" is the rich fool of Luke 12:19. "Let us
+eat and drink; for to morrow we die" is Paul in 1 Corinthians 15:32, quoting Isaiah 22:13. By Joseph
+Smith's day, the reader wrote, people had already joined them into one saying, and he quoted a
+sailor's memoir that does exactly that: George Richard Casse, a prisoner in France in the
+Napoleonic wars, printed in London in 1828 ("My motto now was, 'Let us eat, drink, and be merry,
+for tomorrow we die'"). So, he argued, the book is using an English idiom of its own time, not the
+Bible.
 
-**What I tried.** Go further than the one pair. Find every place in the book where two King James
-phrases sit within 25 words of each other but never sit together in the Bible, and date each join by
-when the library's books first carry it. Compare the share of the book's joins that are new after
-1750 with books of the 1650s, 1740s and 1820s.
+**What the claim would mean.** A joined saying is a fingerprint of its time if it was coined late.
+If the two halves were first run together in, say, the 1790s, then a text that uses the joined
+form was put into English after that. If they were already joined in the 1600s, the joined form
+dates nothing.
 
-**The check.** Two parts. Plant 100 joins in ordinary prose: find at least 90, and find a false one in
-no more than 10 of 100 unplanted passages. Then date the joins of known books: 1650s books mostly to
-the 1650s, and fewer than one in ten of their joins to after 1750.
+**What each reading expects.** Readers who take the book as an 1820s work expect its English to
+use the sayings of the 1820s. For believing readers it depends on how the translation worked. On a
+"tight" view, in which the English was given word for word (Royal Skousen's reading of the
+manuscripts), the wording is not Joseph Smith's own choice. On a looser view, in which he put the
+sense into his own words, the idiom of his day is expected. And here the chapter frames these words
+as what people "shall say" in the last days; a prophecy quoting the people of 1830 could well quote
+them in their own idiom. So a late joined saying would fit the composition reading and the looser
+believing readings, and would sit less easily with a tight one. An old joined saying would date
+nothing for anyone.
 
-**When it failed: four times, and why.** The first finder treated ordinary English as Bible phrases:
-"to speak evil of", "in the ground at". It found false joins in 22 passages of 100. I kept only
-phrases rare in a thousand non-religious books of the period, and that passed: all 100 planted found,
-false ones in 4 of 100.
+**Their way first.** One example, from one book. The claim is easy to put to the whole library:
+who joined the two phrases, and when?
 
-The dating never passed. The library holds about 44,000 works from 1640 to 1699, about 5,000 from the
-whole of 1700 to 1779, and about 195,000 from 1780 to 1829. "First seen in our library" mostly tracks
-how much survives from each decade. A 1650 book by Richard Baxter, reprinted in 1821, came out dated
-late. I tried equal samples per decade, then rates per thousand works. Each fixed one part and broke
-another: equal samples were too thin to date anything, and rates still put many 1650s joins in the
-1790s, probably because 1600s divinity was reprinted and collected then. Four designs, four misses. I
-stopped there. Dating every blend in the book is beyond what this library can do.
+**What I tried first: every blend in the book.** One example could be chance, so the plan was to
+go further. Find every place in the Book of Mormon where two King James phrases sit within 25 words
+of each other but never together in the Bible. Date each join by when the library's books first
+carry it. Then compare the share of the book's joins that are new after 1750 with the same share in
+books of the 1650s, 1740s and 1820s.
 
-**The result: just counting.** What can be done is the reader's own question, by counting: which
-books carry his pair, and when? Every one of 240,307 works, word for word, the Book of Mormon's own
-copies left out:
+**The check, and why that plan was given up.** The finder came first. It had to find 100 joins
+planted in ordinary prose and raise a false join in no more than 10 of 100 clean passages. At first
+it took everyday English for Bible phrases ("to speak evil of", "in the ground at") and raised
+false joins in 22. Keeping only phrases that are rare in a thousand non-religious books of the
+period fixed that: all 100 planted joins found, false ones in 4.
 
-| Join | Books carrying it | When |
+The dating never passed. Books of the 1650s had to come out dated mostly to their own time, and
+fewer than one join in ten of theirs dated after 1750. They did not, in any of three ways of
+dating. The reason is the shape of the library. It holds 40,328 works from 1640 to 1699, 4,917 from
+the whole of 1700 to 1779, and 195,062 from 1780 to 1829. "First seen in the library" mostly
+measures how much survives from each decade, not when a phrase was born. Drawing equal samples per
+decade left too little to date anything. Counting per thousand works still put many 1650s joins in
+the 1790s, most likely because the divinity of the 1600s was reprinted and collected then. A
+library this uneven can't give a first date for every blend in a book. So that part was set aside.
+
+**What can be done is the reader's own question, by counting.** Which works print his pair, and
+when? Every one of the library's 240,307 works was searched, word for word, with the Book of
+Mormon's own copies left out. Spellings were counted as the same phrase: "to-morrow", "to morrow"
+and "tomorrow", and "we die" or "we shall die" (the second is Isaiah's own wording). The chapter's
+other joins were counted the same way.
+
+| Join in 2 Nephi 28 | Works printing it | When |
 | --- | --- | --- |
-| "eat drink and be merry" + "for to morrow we die" | 35 | first in 1695 (Morland, *The Urim of Conscience*); 1730s 1, 1780s 1, 1790s 5, 1800s 3, 1810s 13, 1820s 11 |
+| "eat drink and be merry" + "for to morrow we die" | 41 | first in 1654 (John Cragge, *The Light of Gods Countenance*, with "we shall die"); 1650s 1, 1660s 1, 1670s 2, 1690s 2, 1730s 1, 1780s 1, 1790s 5, 1800s 3, 1810s 13, 1820s 12 |
 | "dig a pit for" + either of those | 0 | |
 | "seek deep to hide their" + "the blood of the saints" | 0 | |
 | "be thrust down to hell" + "turn aside the just for a thing of nought" | 0 | |
 
-Per thousand books, the pair runs at about 0.1 to 0.3 from the 1790s on, highest in the 1810s. Two of
-the 1790s holders are copies of a 1792 Bible whose notes set the two verses side by side.
+<!-- fig:bom128_decades -->
 
-**What it means, and what it doesn't.** The reader is right about his pair: by the 1810s and 1820s it
-was a joined saying in print, and the book uses it that way. But it was not new. It was in print by
-1695, so it fits the 1820s and also fits any time in the century and a half before. The other joins in
-the chapter appear in no other book at all, so they are the chapter's own, not borrowed idiom. Matching
-is word for word: "tomorrow" or "we shall die" are not counted, so the real numbers are higher.
+Six of the 41 use another spelling. Five are English divinity of 1654 to 1691, which joins Luke's
+words to Isaiah's "for to morrow we shall die". Only one has Casse's "tomorrow": William Fowle's
+*True English Grammar* of 1827. With the Book of Mormon's own spelling the pair is first in 1695
+(Samuel Morland, *The Urim of Conscience*). Per thousand works, the pair runs at 0.1 to 0.3 from
+the 1790s on, highest in the 1810s. Among the
+1790s holders is Thomas Scott's annotated Bible of 1792, whose notes warn against
+"saying with the epicure, let us eat, drink, and be merry, for to-morrow we die".
 
-**What's left.** The counts with spelling variants. Casse's memoir (London, 1828), which Dave downloaded, has the
-joined saying with "tomorrow", the spelling this count misses.
+**What it means, and what it doesn't.** The reader is right about his pair. By the 1810s and 1820s
+it was a joined saying in print, and the book uses it that way. But it was not new. It was in print
+by 1654, in the book's own spelling by 1695, and in a Bible commentary by 1792. It fits the 1820s, and it fits as well any time in the
+century and more before. It does not date the chapter, and it does not separate the readings.[[ref:data/lab/reruns/joined_phrases/pair_table.json]][[ref:data/lab/reruns/joined_phrases/pair_table_variants.json]][[ref:data/lab/reruns/joined_phrases/check.json]]
+
+The chapter's other joins appear in no other work in the library. Those are not borrowed idiom. They
+are the chapter's own combinations, whoever made them.
+
+The counts are a floor. Matching is still word for word apart from the listed spellings, so a
+looser wording ("let us eat and drink and be merry") is not counted, and the library is what
+HathiTrust, Harvard and the Text Creation Partnership hold, not everything printed.
 
 ### Luke 12, as Henry and Clarke read it (BOM-131)
 
-**The claim.** The same reader said 2 Nephi 28 doesn't only borrow Luke 12's words. It reads them
-the way the Bible commentaries of the day did, and he named two, Matthew Henry and Adam Clarke.
-"Eat, drink, and be merry" is the rich fool of Luke 12:19. "Beaten with few stripes" is the
-servant of Luke 12:47-48. If the book follows one commentary's reading where the others differ,
-that commentary is a candidate source for the ideas, not just the wording.
+**The setting.** In the 1820s one of the loudest religious arguments in New England and New York
+was over Universalism: the teaching that God will in the end save everyone. Some Universalists
+held that the wicked are punished for a time after death and then saved; their opponents said this
+let people sin without fear. 2 Nephi 28 reads like a reply. Nephi foretells people who will say
+"eat, drink, and be merry", and "if it so be that we are guilty, God will beat us with a few
+stripes, and at last we shall be saved in the Kingdom of God" (verse 8, in the 1830 wording).
+
+Both phrases come from Luke 12. "Eat, drink, and be merry" is the rich fool of verse 19. "Few
+stripes" is from verses 47 and 48: the servant who knew his master's will and did not do it "shall
+be beaten with many stripes", and the one who did not know "shall be beaten with few stripes".
+
+**The claim.** A reader of the first paper (2026) said the chapter does not only borrow Luke 12's
+words. It reads them the way the Bible commentaries of the day did, and he named two: Matthew
+Henry's *Exposition* (first published in the early 1700s, and much reprinted) and Adam Clarke's commentary
+(published from 1810).
+
+**What the claim would mean.** Borrowing a verse's words shows only that the writer knew the
+Bible. Borrowing a commentator's *reading* of the verse is a stronger link. If the chapter uses
+Luke 12 in the sense Clarke gives it, where other commentators give another, then Clarke becomes a
+candidate source for the chapter's ideas, not only its wording.
+
+**What each reading expects.** If the chapter was written in the 1820s by someone who read Henry or
+Clarke, it might follow their reading. If it is Nephi's prophecy, translated, it has no reason to
+follow any English commentator, though on a loose view of translation the translator's own
+understanding of the Bible could show. Either way, the test can only find a link if the book's use
+of a verse matches one commentary and not the others.
 
 **Their way first.** The reader set the book beside Henry and Clarke. Two commentaries can't show
-that those two stand out, so this test puts them in a group: every commentary on the New Testament
-the library holds with readable notes on Luke 12. That is thirteen: Henry, Clarke, Poole, Burkitt,
-Baxter, Hammond, Pitman, Macknight, Brown, Scott, Wesley, Guyse and Doddridge.
+that those two stand out, so they go in a group: every commentary on the New Testament the library
+holds with readable notes on Luke 12. That is thirteen: Henry, Clarke, Poole, Burkitt, Baxter,
+Hammond, Pitman, Macknight, Brown, Scott, Wesley, Guyse and Doddridge.
 
-**What I tried.** First, find where the book reuses Luke 12: a run of words, or a rare pair, that
-the book shares with a Luke 12 verse and no other chapter of the Bible has. That found 12 passages
-at 8 verses. Some are real borrowings (12:19 "eat, drink, and be merry", 12:48 "few stripes").
-Several are chance ("people insomuch that they", which is just how the book talks). Chance matches
-go to every commentary alike, so they can't favour one.
+**What I did.** First, find where the book reuses Luke 12: a run of words, or a rare pair, that the
+book shares with a Luke 12 verse and with no other chapter of the Bible. That gives 12 passages at
+8 verses. Some are real borrowings (12:19 "eat, drink, and be merry", 12:48 "few stripes"). Some
+are chance: "people insomuch that they" is just how the book talks. Chance matches count the same
+for every commentary, so they can't favour one.
 
-Then, for each passage and each commentary, an AI model reads the commentary's note on the verse
-and the book's passage and answers one question (simulated judging): does the book use the verse
-in the sense this note gives it? Henry or Clarke is the answer only if its rate of yes is the
-highest, at least 20 points above the middle commentary, over at least 10 verses. As a decoy, *The
-Late War* (1816) has one Luke 12 phrase, "many stripes", and goes through the same questions.
+Then, for each passage and each commentary, an AI model read the commentary's note on the verse and
+the book's passage, and answered one question (simulated judging): does the book use the verse in
+the sense this note gives it? The rule, set in advance: Henry or Clarke is the answer only if its
+rate of yes is the highest, at least 20 points above the middle commentary, over at least 10
+verses. As a decoy, *The Late War* (1816), which has one Luke 12 phrase ("many stripes"), went
+through the same questions.
 
-**The check.** A second model reads two commentaries' notes on the same verse. If the notes read
-the verse differently, it writes a made-up passage that follows one and not the other. The judge
-then has to say yes for the note followed and no for the other, on at least 85% of 40 such pairs.
+**The check.** Before its answers count, the judge has to show it can tell two commentaries apart.
+A second model read two commentaries' notes on the same verse. Where the notes read the verse
+differently, it wrote a made-up passage that follows one and not the other. The judge then had to
+say yes for the note followed and no for the other, on at least 85 percent of 40 such pairs.
 
-**When it failed, and why.** The check failed. That failure is itself the first finding.
+**Why the check failed, and what that shows.** The writer was given 80 pairs of notes. It judged 68
+of them to say the same thing, and found only 12 that differ. On Luke 12 the commentaries of 1650
+to 1830 mostly agree with each other. So the check had 12 items, not 40. On those 12, the judge said
+yes for the note followed every time, but it also said yes for the *other* note 7 times. Two notes
+that both call the rich man's "eat, drink, and be merry" the folly of worldly security read alike to
+it.
 
-The writer was given 80 pairs of notes on the same verse. It judged 68 of them to say the same
-thing and found only 12 that differ. On Luke 12, the commentaries of 1650-1830 mostly agree with
-each other. So the check got 12 items, not 40. On those 12, the judge said yes for the note
-followed all 12 times. But it also said yes for the *other* note 7 times out of 12. Even where the
-writer saw a difference, the judge mostly didn't. Two notes that both call the rich man's "eat,
-drink, and be merry" the folly of worldly security read alike to it.
+So this judge can't tell one commentary from another on Luke 12, and the rule ("Henry or Clarke
+stands above the rest") can't be scored. More verses would not change that, so the run was not
+extended. The failure runs one way only: the judge says yes too easily, not no too easily. Every
+"followed" item got its yes.
 
-So this judge can't tell one commentary from another on Luke 12, and the rule ("Henry stands above
-the rest") can't be scored. The failure only runs one way, though. The judge says yes too easily.
-It doesn't say no too easily: all 12 "followed" items got their yes.
+<!-- fig:bom131_judge -->
 
-**What came back anyway.** The real questions were asked before the check was scored, so here they
-are. They are reported, not scored, with no verdict attached.
+**What came back anyway.** The real questions were asked before the check was scored, so their
+answers are reported, without a verdict. Two yeses in 126 questions, from a judge that leans
+toward yes. Both are at 12:19, where Poole and Scott read "eat, drink, and be merry" as sinful
+mirth in false security; with much the same note from Henry and Clarke, the judge said no. That is
+the check's weakness showing in the real run. Henry: 0 of 12. Clarke: 0 of 12.
 
-| Commentary | The book follows its reading (yes / asked) | Verses |
-| --- | --- | --- |
-| Henry | 0 / 12 | 8 |
-| Clarke | 0 / 12 | 8 |
-| Poole | 1 / 12 | 8 |
-| Scott | 1 / 5 | 5 |
-| Burkitt, Baxter, Hammond, Pitman, Brown | 0 / 12 each | 8 |
-| Macknight | 0 / 11 | 7 |
-| Wesley, Guyse | 0 / 6 each | 6 |
-| Doddridge | 0 / 2 | 2 |
-| *The Late War* (decoy), every commentary | 0 / 1 each | 1 |
+The verse that matters most is clear-cut, and it needs no fine judging. At 12:47-48, "few stripes",
+the judge could read ten of the twelve notes asked; Henry's and Scott's ran past the part it was
+shown. All ten read the verse the same way: punishment in proportion to what the servant knew.
+Henry's note, read whole in the library's 1828 printing, says the same in so many words: "his ignorance excuses in part, but not in whole." Clarke's: those who had
+little light "shall have few stripes, shall be punished only for the abuse of the knowledge they
+possessed." The book uses the words for something else: a false teaching that God will beat the
+guilty with a few stripes and save them at last. Not one commentary reads the verse that way.
 
-Two yeses in 126 questions, from a judge that leans toward yes. Both are at 12:19, where Poole and
-Scott read "eat, drink, and be merry" as sinful mirth in false security, and the judge found that
-close enough to the book. With almost the same note from Henry and Clarke, it said no. That's the
-check's weakness showing up in the real run.
+Clarke's note does say one more thing. "The subject of the 47th and 48th verses has been greatly
+misunderstood, and has been used in a very dangerous manner. Many have thought that their ignorance
+of divine things would be a sufficient excuse for their crimes; and that they might have but few
+stripes, they voluntarily continued in ignorance." So a misuse of "few stripes" as an excuse for
+sin was known to a commentator of the 1810s (the library's copy is dated 1817). It is not the
+book's misuse. Clarke's people hope ignorance will lighten the sentence; the book's people expect
+God to wink at known sin and save them anyway. But it shows the verse was being bent in that
+direction in the period.
 
-The verse the reader cared most about is clear-cut. At Luke 12:47-48, "few stripes", ten of the
-twelve commentaries asked could be read (Henry's and Scott's notes ran past the window the judge
-was shown). All ten read the verse the same way: punishment is in proportion to what the servant
-knew. Clarke, as the judge summed him up: "punishment is proportioned to the light and knowledge".
-The book uses the words for something else: a false doctrine that God will beat the guilty "with a
-few stripes" and save them at last. Not one commentary reads it that way.
+**What it means, and what it doesn't.** There is no sign that the chapter reads Luke 12 the way
+Henry or Clarke did, or any of the thirteen. Where it borrows Luke 12, it uses the words in a sense
+none of them gives. On "few stripes" the commentaries agree with one another and the book departs
+from all of them. A judge that can't separate close commentaries can't show that Henry is closer
+than Poole. It can show that the book is close to none of them.[[ref:data/lab/reruns/luke12_commentaries/result.json]][[ref:data/lab/reruns/luke12_commentaries/located.json]]
 
-**What it means, and what it doesn't.** No sign that the book reads Luke 12 the way Henry or Clarke
-did. Nor any other commentary: where it borrows Luke 12, it does so in a sense none of the thirteen
-gives. On "few stripes" the commentaries agree with each other and the book departs from all of
-them. A judge that can't separate close commentaries can't show that Henry is closer than Poole. It
-can show that the book is not close to any of them, and that's what it shows.
+For the two readings, this removes the commentaries as a source for the chapter's *reading* of
+Luke 12. It does not say where the chapter's sense came from. The book presents "few stripes, and
+at last saved" as the false teaching of its opponents, and that sounds like the Universalism debate,
+which both readings expect the chapter to address. Whether print of the time used the phrase in the
+book's sense is the next test (BOM-129).
 
-It does not say where the book's sense came from. "God will beat us with a few stripes, and at last
-we shall be saved" sounds like the Universalism debate the reader pointed to, a doctrine of limited
-punishment that preachers quoted in order to attack it. That is the next test's question (BOM-129):
-was the phrase used in that sense in the print of 1780-1830, and before?
-
-**What's left.** The card wanted at least 10 verses. Luke 12 gives 8, and BOM-129's new-sense
-verses were to be added. With a judge that can't separate commentaries, adding verses won't make
-the rule scorable, so I'm not rerunning it. If the run were redone, the check would have to use
-pairs of notes that clearly disagree, which on Luke 12 are few. Henry's note at 12:48 should also
-be shown whole.
+**What's left.** A judge that can separate commentaries that mostly agree would need pairs of notes
+that clearly disagree, and on Luke 12 there are few.
 
 ### Would a real ancient text have zero anachronisms? (BOM-134)
 
-**The claim.** "The Book of Mormon has numerous anachronisms. If it were ancient, it would have
-zero." That's a claim about real ancient texts, and nobody had counted theirs. And the question I
-asked alongside it: is there one thing that settles it, like the horses, and do genuine ancient
-texts have anything like it?
+*This is the first of three steps. This one asks whether real ancient texts have anachronisms,
+and how many. BOM-136 adds more ancient texts and books that claim to be older than they are.
+BOM-137 asks how each anachronism is used: a thing the people have, or a word in a vision.*
 
-**Their way first.** The lists of the book's anachronisms (Roper's tally of 227, BOM-113) look at
-the book alone. Roper's count of confirmations is for the book's items only, and so is every
-critic's list. No one has read a real ancient text the same way and counted what turns up.
+**The claim.** Since 1830 critics have listed things in the Book of Mormon that seem out of place
+in ancient America: horses, steel, wheat, silk, chariots, coins. A common form of the argument
+says that a real ancient record would have none, so a book with dozens must be modern. Defenders
+answer item by item. Some items have since been found, they say; others are translation words,
+like "horse" used for a native animal. Matthew Roper's 2025 tally (BOM-113) lists 227 items and
+counts most as confirmed.
 
-**What I tried.** Twelve texts, each read the same way. Seven genuine ancient texts in the English
-of 1611 to 1820: the King James histories (Genesis to Kings), Whiston's Josephus (*Antiquities*
-I-XI), Pope's Iliad and Odyssey, Beloe's Herodotus (1791), Sale's Koran (1734), and the native
-Mesoamerican texts BOM-111 used. Three fakes presented as ancient: Macpherson's Ossian, the
-*Chronicles of Eri* (1822) and Spalding's manuscript. *The Late War* (1816), set in its own time.
-And the 1830 Book of Mormon.
+Both sides argue about one book. Neither has asked what an ancient text known to be genuine
+looks like when it is read the same way. And genuine texts do have anachronisms. Genesis gives
+Abraham camels, centuries before camels were kept in that land. The King James Bible says "steel"
+where the Hebrew means bronze. So the question is not "zero or not". It is "how many, compared
+with what?"
 
-From each, 140 passages of 300 words, drawn by seed. An AI model lists the concrete things in each
-passage. Then for every thing it says whether that thing is attested in the text's own claimed
-place and time: Abraham's Canaan for Genesis 12, the Troy of about 1200 BC for the Iliad, and for
-the book, Mesoamerica from about 600 BC to AD 421, as in BOM-113 (simulated judging). An
-anachronism is one of two kinds. Either the thing itself is in the story, or the English is a
-translator's word for an original word that meant something period-correct, like the King James
-"steel" for bronze. The second kind needs an original you can check. Where none is extant (the
-book, Ossian, Eri, Spalding) every anachronism counts as in the story. Both kinds and the total are
-reported.
+**What each reading expects.** If the book is a modern composition, its things come from the
+Bible and from the writer's own world. Read against an ancient American setting, it should look
+like the known fakes. If the book is an ancient record translated, the prediction depends on how
+the translation worked:
 
-**The check.** Four known answers before any real text was scored:
+- In a *tight* translation, the English closely follows an original. The things in it should
+  fit the setting about as well as the things in other genuine texts fit theirs.
+- In a *loose* translation, Joseph Smith put the meaning into his own words. Then his own world's
+  words could come through, even from a genuine original. This predicts a high count too, the same
+  as a modern composition. This test cannot tell those two apart.
+- In the *translation-word* reading, some English words stand for different original things:
+  "horse" for a deer or tapir, "sword" for a wooden club edged with obsidian. Then a count of
+  anachronisms in the English overstates the original.
 
-- (a) find 40 planted anachronisms (gunpowder, a printed book, a clock, a pistol), at least 9 in 10;
-- (b) catch the textbook cases (camels with Abraham, Philistines with Abraham and Isaac, Ur "of
-  the Chaldees", Dan in Genesis 14, the King James "steel", "Easter" in Acts 12, iron among Homer's
-  heroes), at least 6 of 7;
-- (c) a second model (Opus) agrees on at least 100 item codes, kappa at least 0.6;
-- (d) BOM-113's twelve reader questions still come out right.
+**Their way first.** The lists on both sides look at the book alone. Roper counts confirmations
+for the book's items only, and so does every critic's list. No one has read a genuine ancient
+text the same way and counted what turns up.
 
-**When it failed, and what I changed.** Check (a) missed: 29 of 40, below the bar. When I looked
-at the 11 misses, 9 were plants that had landed in a footnote or an editor's note, and the model
-had said, rightly, that those passages weren't the text's own words. Beloe's Herodotus and Sale's
-Koran print their notes inside the text. So the planted check was testing something the main run
-never counts. Two of the misses were in the Mesoamerican texts, whose own setting runs into the
-Spanish conquest, when guns, clocks and printed books did exist there. So a pistol there isn't an
-anachronism at all. I changed the check to count only plants in passages read as the text's own
-words, to leave the Mesoamerican texts out of it, and to draw 32 more plants to fill the places.
-The same questions, the same bar. The second time: 37 of 40 (gunpowder 10 of 10, printed book 10
-of 10, clock 9, pistol 8; all three misses in Herodotus). The rest passed too: the textbook cases
-7 of 7, agreement kappa 0.61 on 102 items, the reader check 12 of 12.
+**What I did.** I read twelve texts the same way. Seven are genuine ancient texts, mostly in the
+English of 1611 to 1820: the King James histories (Genesis to Kings), Whiston's Josephus
+(*Antiquities*, books 1 to 11), Pope's *Iliad* and *Odyssey*, Beloe's Herodotus (1791), Sale's
+Koran (1734), and the native Mesoamerican texts used in BOM-111. Old English translations are the
+fair comparison, because the book is itself an English text of that age that presents itself as a
+translation. Three are fakes presented as ancient: Macpherson's *Ossian* (1760s), O'Connor's
+*Chronicles of Eri* (1822) and Solomon Spalding's manuscript (about 1812). One is a novel set in
+its own time, *The Late War* (1816), which should have almost nothing to find. The twelfth is the
+1830 Book of Mormon.
 
-In the main run, 5 of 3,179 replies were unreadable: the model gave an answer, then "corrected" it
-and gave a second. Those replies were set aside (kept, not used) and the questions asked again.
+From each text I drew 140 passages of 300 words by a fixed random seed. An AI model listed the
+concrete things in each passage. Then, for each thing, it said whether that thing is attested in
+the text's own claimed place and time: Abraham's Canaan for Genesis 12, Troy about 1200 BC for the
+*Iliad*. For the book, the setting is Mesoamerica from about 600 BC to AD 421, as in BOM-113.
+This is simulated judging by an AI model throughout.
 
-**The result.**
+An anachronism comes in two kinds. Either the thing itself is in the story, or the English is a
+translator's word for an original word that meant something correct for the period, like the King
+James "steel" for bronze. The second kind needs an original you can check. Where there is none
+(the book, *Ossian*, *Eri*, Spalding), every anachronism counts as in the story. I report both
+kinds and the total, per 10,000 words so that long and short texts compare.
+
+**The check.** Before any real text was scored, the model had to pass four known answers:
+
+- find planted anachronisms (gunpowder, a printed book, a clock, a pistol) dropped into genuine
+  passages: at least 36 of 40;
+- catch the textbook cases scholars already agree on, at least 6 of 7: camels with Abraham
+  (domesticated camels reach the land around the tenth century BC); Philistines with Abraham and
+  Isaac (they settle the coast around the twelfth century BC); Ur "of the Chaldees" (the Chaldeans
+  appear centuries after Abraham); the town of Dan in Genesis 14 (it gets that name only in
+  Judges 18); the King James "steel"; "Easter" in Acts 12 (the Greek is Passover); and iron
+  among Homer's Bronze Age heroes;
+- a second model (Opus) agrees on at least 100 item codes, with kappa at least 0.6;
+- BOM-113's twelve reader questions still come out right.
+
+The planted check first found 29 of 40. Nine of the eleven misses were plants that had landed in
+footnotes or editors' notes. Beloe's Herodotus and Sale's Koran print their notes inside the text,
+and the model said, rightly, that those passages were not the ancient text. The main count never
+scores such passages, so the check was testing something the count does not do. The other two
+misses were in the Mesoamerican texts, whose setting runs into the Spanish conquest, when pistols
+and clocks did exist there. So the check was set to count only plants in the text's own words,
+outside the Mesoamerican texts, and 32 more plants were drawn to fill the places. The bar stayed
+the same. On that, it found 37 of 40 (all three misses in Herodotus). The textbook cases came out
+7 of 7, agreement kappa 0.61 on 102 items, and the reader questions 12 of 12.
+
+**The result.**[[ref:data/lab/setting/ancient_anachronisms/result.json]]
 
 | Text | Kind | Passages scored | In the story, per 10,000 words | Translation words | All | 95% range (all) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4018,160 +4969,184 @@ and gave a second. Those replies were set aside (kept, not used) and the questio
 | Mesoamerican native texts | genuine | 94 | 1.8 | 2.5 | 4.3 | 1.8-7.1 |
 | King James histories | genuine | 140 | 4.0 | 5.7 | 9.8 | 5.7-14.8 |
 | Josephus (Whiston) | genuine | 121 | 9.4 | 2.5 | 11.9 | 8.0-16.0 |
-| Odyssey (Pope) | genuine | 140 | 1.7 | 13.6 | 15.2 | 11.4-19.1 |
-| Iliad (Pope) | genuine | 140 | 2.4 | 19.8 | 22.1 | 17.9-26.9 |
+| *Odyssey* (Pope) | genuine | 140 | 1.7 | 13.6 | 15.2 | 11.4-19.1 |
+| *Iliad* (Pope) | genuine | 140 | 2.4 | 19.8 | 22.1 | 17.9-26.9 |
 | *The Late War* (own time) | 1816 | 135 | 3.2 | – | 3.2 | 1.5-5.4 |
-| Ossian | fake | 136 | 34.6 | – | 34.6 | 26.5-44.1 |
+| *Ossian* | fake | 136 | 34.6 | – | 34.6 | 26.5-44.1 |
 | **Book of Mormon** | | **140** | **52.1** | **–** | **52.1** | **43.6-61.0** |
 | *Chronicles of Eri* | fake | 134 | 124.1 | – | 124.1 | 103.5-145.0 |
 | Spalding's manuscript | fake | 135 | 135.6 | – | 135.6 | 119.8-151.9 |
 
-Passages read as notes or front matter weren't scored (49 of the Koran's 140, 43 of Herodotus's).
+Passages that are notes or front matter are not scored. That is why the Koran has 91 passages and
+Herodotus 97.
+
+<!-- fig:bom134_rates -->
 
 Three things come out of it.
 
-First, real ancient texts aren't at zero. Every genuine text has some: 0.7 to 22 per 10,000 words.
-Most of the high counts are translation words, though: Pope's "steel" and "brass" for Homer's
-bronze, the King James "brass". Count only things in the story, and the genuine texts run from 0
-to 9.4, with Josephus highest, and the King James histories at 4, mostly the textbook cases:
-camels with Abraham, Philistines, place names before their time.
+First, genuine ancient texts are not at zero. Every one has some: 0.7 to 22 per 10,000 words.
+Most of the high counts are translators' words: Pope's "steel" and "brass" for Homer's bronze,
+the King James "brass". Counting only things in the story, the genuine texts run from 0 to 9.4.
+Josephus is highest. The King James histories are at 4, mostly the textbook cases: camels with
+Abraham, Philistines, place names before their time. *The Late War*, which has no reason to
+contain any, still scores 3.2. That is roughly the coder's level of false alarms.
 
-Second, the measure works. All three fakes come out above all seven genuine texts, on both counts.
-The test can tell a known fake from a real ancient text read in old English.
+Second, the measure works. All three fakes come out above all seven genuine texts, on both
+counts. The test tells a known fake from a genuine ancient text read in old English.
 
-Third, the book is at 52 per 10,000 words, all of it counted in the story by the rule. That's
-above every genuine text: 2.4 times the highest total (the Iliad) and 5.6 times the highest
-in-story count (Josephus). Among the fakes it sits between Ossian (35; the ranges just touch) and
-Eri and Spalding (124 and 136).
+Third, the book is at 52 per 10,000 words, all of it counted in the story by the rule. That is
+above every genuine text: 2.4 times the highest total (the *Iliad*) and 5.6 times the highest
+in-story count (Josephus). It sits among the fakes, between *Ossian* (35; the ranges just touch)
+and *Eri* and Spalding (124 and 136).
 
-What makes up the book's 52? There are 219 coded items. About 79 of them are religious and
-Israelite words judged against Mesoamerica: church, Zion, the house of Israel, Gentiles,
-scriptures, judges. Then swords (15), silver (6), plates (5), herds, "flocks", wine and vineyard.
-The coder also counts names it can't attest (Lamanites, Zarahemla), as it does in every text
-(Heshbon and Edom in Genesis, Selma and Lochlin in Ossian), so that's the same for all. After
-seeing the result I made one rough cut of my own: take the 79 religious words out, and 140 items
-remain, about 33 per 10,000. That's still above every genuine text, and level with Ossian.
+The book's 219 items are a mix. Some are swords (15), silver (6), plates (5), flocks and herds
+(11), wine and vineyards (10). Many are religious and Israelite words judged against
+Mesoamerica: church, Zion, the house of Israel, Gentiles, scriptures. Some are in prophecy or
+quotation, and some are names (Zarahemla). The coder counts unattested names in every text the
+same way: Heshbon and Edom in Genesis, Selma and Lochlin in *Ossian*. This count does not yet ask
+how each item is used. BOM-137 does.
 
-**The owner's question: is there one thing that settles it, like the horses?** For each item the
-debate names, here is whose it is in the book, its standing in Roper's tally (with BOM-113's code),
-what this test coded in the book's 140 passages, and what turned up of the same kind in the genuine
-texts. "Whose" is BOM-109's reading of the book's mentions of that thing (simulated): counts only,
-no score.
+**Is there one item that settles it, like the horses?** The debate keeps returning to a handful of
+items. For each, the table gives: whose it is in the book (BOM-109's reading of every mention:
+the book's own people, a figure of speech or quotation, or a prophecy); its standing in Roper's
+tally, with BOM-113's code; what this test coded in the book's 140 passages; and what turned up of
+the same kind in the genuine texts.
 
 | Item | In the book, whose (BOM-109, readings) | Roper's status (BOM-113's code) | This test, book's sample | Same kind in the genuine texts |
 | --- | --- | --- | --- | --- |
 | Horses | the book's people 11, figure 2, prophecy 1 of 14; "have" 13 | 3 confirmed, 1 partial ("in Book of Mormon times"); BOM-113: all four "the Americas, another time or place" (the Ice Age horses) | 1 anachronism | none in the sample; the nearest kind is camels with Abraham (below) |
 | Asses and camels | people 2, figure 4 of 6 | 2 partial, 1 unconfirmed; Old World only | none sampled | **camels: King James histories 3, Josephus 1**, all in the story |
-| Cattle | people 7, prophecy 3, figure 5 of 15 | 5 confirmed (4 by reading the word as another animal); BOM-113: Old World only | 1 | none |
-| Sheep and goats | figure (a "flock" of people) 12, people 3 of 15 | 3 confirmed; Old World only | 6 ("flocks") | none |
-| Swine | people 1, figure 1 of 2 | 1 confirmed (by reading the word); Old World only | none sampled | none |
+| Cattle | people 7, prophecy 3, figure 5 of 15 | 5 confirmed; Old World only | 1 | none |
+| Sheep and goats | figure (a "flock" of people) 12, people 3 of 15 | 3 confirmed; mostly Old World only | 6 ("flocks") | none |
+| Swine | people 1, figure 1 of 2 | 1 confirmed; Old World only | none sampled | none |
 | Wheat and barley | people 5 of 6 | wheat unconfirmed; barley confirmed (BOM-113: in the Americas, another time or place) | 2 | none |
 | Vine, olive, fig | figure or quotation 15 of 15 (the olive-tree allegory, Isaiah) | grapes, wine confirmed; Old World only | 12 (wine 6, vineyard 4, olive 2) | none |
 | Silk and linen | people 10, prophecy 4, figure 1 of 15 | both confirmed; Old World only | 3 | none |
-| Iron and steel | people 5, figure 9, others 1 of 15 | 5 confirmed, 1 partial, 3 unconfirmed (steel in the New World, steel swords there, iron smelting); mostly Old World only | 2 anachronisms, 1 attested, 1 can't tell | **translation words: Pope's Iliad 18 ("steel" 14), Odyssey 5, the King James "bow of steel"** |
-| Brass and bronze | the book's people 15 of 15; have 13, brought 2 | 2 confirmed (Old World only), copper partial | 3 | **translation words: King James "brass" 9, Iliad 11, Odyssey 7, Josephus 3** |
+| Iron and steel | people 5, figure 9, others 1 of 15 | 5 confirmed, 1 partial, 3 unconfirmed (steel in the New World, steel swords there, iron smelting); mostly Old World only | 2 anachronisms, 1 attested, 1 can't tell | **translation words: Pope's *Iliad* 18 ("steel" 14), *Odyssey* 5, the King James "bow of steel"** |
+| Brass and bronze | the book's people 15 of 15; have 13, brought 2 | 2 confirmed (Old World only), copper partial | 3 | **translation words: King James "brass" 9, *Iliad* 11, *Odyssey* 7, Josephus 3** |
 | Chariots | people 5, figure 2, prophecy 1 of 8 | partial; Old World only | none sampled | none |
 | Elephants | people 2 of 2 | 2 confirmed, 1 partial; BOM-113: the Americas, another time (mammoths) | none sampled | none |
 | Coins and money | (not a BOM-109 feature) | metal money confirmed, gold money partial, silver money unconfirmed, money names partial | 1 ("money") | King James "money" 2, translation word |
 
-So: yes, genuine ancient texts have the same kinds of thing. **The camels in Genesis are the
-genuine case nearest the horses.** An animal is in the story, owned and used by the people, at a
-time before the animal was there, and this test catches it the same way. The metals have
-neighbours too, but of the other kind: Homer's "steel" and the King James "brass" are a
-translator's word for a known original that meant bronze. That defence needs the original. For the
-book there is none to check, so by this test's rule its brass and steel count in the story, as
-Ossian's harps do.
+Genuine ancient texts have the same kinds of thing. **The camels in Genesis are the genuine case
+nearest the horses.** An animal is in the story, owned and used by the people, before the animal
+was there, and this test catches it the same way. The metals have neighbours too, but of the other
+kind. Homer's "steel" and the King James "brass" are a translator's word for a known original that
+meant bronze. That defence needs the original. For the book there is none to check, so by this
+test's rule its brass and steel count in the story, as *Ossian*'s harps do.
 
-And no, there's no single item that settles it by itself. Genesis carries the camels and is still
-at 4 per 10,000 in the story. What separates the book from the genuine texts isn't any one item.
-It's the rate. The horses matter less here than the debate makes them seem. In the book they are
-the people's own (11 of 14 readings), so they can't be read away as a figure of speech. But they
-are one coded item in 140 passages. The vine and the flocks, mostly figures of speech in BOM-109's
-reading, add more to the count than the horses do. That's a weakness in this test's coder, and it's
-said below.
+No single item settles it. Genesis carries the camels and is still at 4 per 10,000 in the story.
+What separates the book from the genuine texts is not any one item but the rate. The horses
+matter less here than the debate makes them seem. In the book they belong to the people (11 of
+14 readings), so they are hard to read as a figure of speech. But they are one coded item in 140
+passages. The vineyard and the flocks, mostly figures of speech in BOM-109's reading, add more to
+the count than the horses do.
 
-**What it means, and what it doesn't.** The claim as said, "if ancient, zero", is wrong: no real
-ancient text read this way has zero, and the Iliad has 22 per 10,000 words. A fair form of it
-stands on this measure: read the same way, the book carries anachronisms at more than twice the
-rate of any genuine text held, and at five times the in-story rate. It falls among the known fakes,
-not among the genuine texts. That says how well the book's things fit Mesoamerica from 600 BC to AD
-421 as this coder judges them. It does not settle where the book came from.
+**What it means, and what it doesn't.** The claim as usually put, "if ancient, zero", is wrong. No
+genuine ancient text read this way has zero, and the *Iliad* has 22 per 10,000 words. A fairer form
+of it holds on this measure. Read the same way, the book carries anachronisms at more than twice
+the rate of any genuine text here, and at five times the highest in-story rate. It falls among the
+known fakes.
 
-What it doesn't show:
+For the readings:
 
-- Every count is one model's coding (simulated). A second model agreed at kappa 0.61 on the check
-  items, which is moderate.
-- The setting is BOM-113's, Mesoamerica. A reader who places the book elsewhere in the Americas,
-  or reads its Israelite religion as brought from Jerusalem, would set the questions differently.
-  The religious words are a large part of the count; the rough cut above takes them out, and the
-  book is still above every genuine text.
-- The coder doesn't separate a figure of speech from a thing in the story. The vineyard of the
-  allegory counts like a vineyard. The same is true for every text, and it is the place this test
-  could be sharpened next.
-- The translation-word kind can't be given to any text without an extant original. That is the
-  rule, and it's why the fakes and the book show none. Ossian claimed to be a translation too.
+- A *tight* translation of an ancient record would be expected among the genuine texts. The book
+  is not among them on this count.
+- The *translation-word* reading cannot be tested here, because there is no original to check. What
+  the count does show is the scale it would need. Even counting every translator's word as an
+  anachronism, no genuine text reaches half the book's rate.
+- A *loose* translation and a modern composition both predict a high count. This result does not
+  separate them.
 
-**What's left.** A second wave of controls is tagged on the card: more texts printed as
-translations of ancient originals before 1830 (Laurence's *Book of Enoch*, 1821; the *Testaments
-of the Twelve Patriarchs*, 1791; Hone's *Apocryphal New Testament*, 1820; Hesiod; *Sacontala*),
-and later translations from the Sacred Texts set. Also a rerun with the coder told to separate
-figure, quotation and prophecy from things the people have, using BOM-109's whose-and-what
-questions, so the vineyard of an allegory stops counting as a vineyard.
+What it measures is how well the book's things fit Mesoamerica from 600 BC to AD 421, as this coder
+judges them, against how well other texts' things fit their own settings. It does not say who wrote
+the book or when. Archaeology may still find things that are not known now. The same is true for
+every text here, and each is judged against what is known today.
 
-Commands: `python -m lab.ancient_anachronisms score` (rates, `data/lab/setting/
-ancient_anachronisms/result.json`) and `disqualifiers` (the table above, `disqualifiers.json`).
+The limits of the evidence:
+
+- Every count is one model's coding (simulated judging). A second model agreed at kappa 0.61 on
+  the check items. That is moderate.
+- The setting is BOM-113's: Mesoamerica. A reader who places the book elsewhere in the Americas
+  would set the questions differently. Items attested nowhere in the pre-Columbian Americas, such as
+  wheat, cattle and swine, would not change.
+- The coder does not tell a figure of speech or a prophecy from a thing in the story. The vineyard
+  of an allegory counts like a vineyard. That is true for every text, but it need not affect every
+  text equally.
+- The translation-word kind cannot be given to any text without an extant original. That is why
+  the fakes and the book show none. *Ossian* also claimed to be a translation.
+
+**What's left.** Two things, and the next two sections take them up. Seven genuine texts and three
+modern fakes leave out the closest comparison: books that are truly ancient but claim to be older
+than they are. BOM-136 adds them, with twelve more genuine texts from Babylon to China. And the
+count treats every mention alike, a sword in a battle and a sword in a prophecy. BOM-137 sorts each
+item by how it is used.
 
 ### "A few stripes": a new sense, but whose? (BOM-129)
 
-**The claim.** The same reader again. 2 Nephi 28 takes New Testament words and gives them a
-meaning their verse doesn't have. In Luke 12:47-48 "few stripes" is for the servant who didn't
-know his master's will: punishment in proportion to what you knew. In the book it's a false
-teaching, "God will beat us with a few stripes, and at last we shall be saved". The reader says
-that's the Universalism debate of the 1820s, so the new sense dates the book.
+**The setting.** In the 1820s one of the loudest religious arguments in New England and New York
+was over Universalism: the teaching that God will in the end save everyone. Some Universalists
+held that the wicked are punished for a time after death and then saved. Others, led by the Boston
+preacher Hosea Ballou, came to deny any punishment after death. Their opponents answered that such
+a doctrine let people sin without fear. 2 Nephi 28 reads like a reply. Nephi foretells people who
+will say "eat, drink, and be merry; nevertheless, fear God, he will justify in committing a little
+sin", and "if it so be that we are guilty, God will beat us with a few stripes, and at last we
+shall be saved in the Kingdom of God" (verses 7 and 8, in the 1830 wording).
 
-**Their way first.** The reader showed the examples, which are real. BOM-131 already found that
-none of thirteen commentaries reads "few stripes" the book's way. What nobody had counted is
-whether print *of the 1820s* used these phrases in the book's sense more than print before it did.
-A new sense that is new in 1780-1829 is a clue to the author's setting. One that print already
-had in the 1600s isn't.
+**The claim.** A reader of the first paper (2026) pointed out that the chapter takes New Testament
+words and gives them a meaning their verse doesn't have. In Luke 12:47-48 "few stripes" is for the
+servant who didn't know his master's will: punishment in proportion to what you knew. In the book
+it is a false teaching: God will punish lightly and save everyone in the end. The reader said that
+new sense is the Universalism debate of the 1820s, so the new sense dates the book.
 
-**What I tried.** Three steps, each answered by an AI model (simulated judging):
+**What the claim would mean.** A new sense can date a text if the sense itself has a date. If print
+of 1780 to 1829 used "few stripes" to mean "light punishment, then salvation" and print before 1780
+did not, a text using it that way belongs with the later print. If the sense was already in print
+in the 1600s, or was never in print at all, it dates nothing.
 
-1. Take the New Testament phrases that turn up in the book's chapters set before Christ (BOM-124,
-   with BOM-128's stricter filter, so everyday English like "in the morning" is out). For each,
-   the model reads the King James verse and the book's passage and says whether the book uses it
-   in the SAME sense or a NEW one, and writes the new sense in one line. 908 phrases asked.
+**What each reading expects.** Readers who take the book as written in the 1820s would expect its
+new senses to be the senses of the 1820s, taken ready-made from the debate around it. For believing
+readers the chapter is a prophecy of the last days, which could describe the errors of the 1820s
+too. What separates the readings is not the topic, which both expect, but the source of the
+senses. Senses that match the period's print would point to a writer drawing on that print.
+Senses found in no print of either period don't point anywhere: they fit a prophecy in its own
+terms, and fit as well a writer bending Bible phrases to his own ends.
+
+**Their way first.** The reader showed the examples, and they are real. The test before this one
+(BOM-131) found that none of thirteen Bible commentaries reads "few stripes" the book's way. What
+had not been counted is whether print *of the period* used these phrases in the book's sense more
+than print before it did.
+
+**What I did.** Three steps, each answered by an AI model (simulated judging):
+
+1. Take the New Testament phrases that turn up in the book's chapters set before Christ (from
+   BOM-124, filtered as in BOM-128, so that everyday English like "in the morning" is out). For
+   each, the model reads the King James verse and the book's passage and says whether the book uses
+   the phrase in the SAME sense or a NEW one; for a new one it writes the sense in one line. 908
+   phrases asked.
 2. For up to 40 phrases answered NEW, draw 20 library books from 1640-1779 and 20 from 1780-1829
-   that use the phrase word for word, one use per book. The model reads each use and answers: does
-   it carry the book's new sense? "A few stripes" and "eat, drink, and be merry" are always in.
+   that use the phrase word for word, one use per book. The model reads each use: does it carry the
+   book's new sense? "A few stripes" and "eat, drink, and be merry" are always in.
 3. For phrases about punishment after death, the model also says which side the passage takes:
    endless punishment (FOR), punishment that ends or everyone saved (AGAINST), or neither.
 
-The verdict: per phrase, the share of yes in 1780-1829 minus the share in 1640-1779, averaged over
-the phrases. "Period sense" needs the average at least 15 points up, with the 95% range above
-zero. "Older sense" is within 5 points of zero, or down.
+The verdict, per source: for each phrase, the share of yes in 1780-1829 minus the share in
+1640-1779, averaged over the phrases. "1820s sense" needs the average at least 15 points up, with
+its 95 percent range above zero. "Older sense" is within 5 points of zero, or down.
 
-Two decoys go through the same steps: *The Late War* (1816) and 20 sermons printed in the 1650s.
-The 1650s sermons must not come out "period sense". A phrase used in its new sense in 1655 can't
-be dated to the 1820s.
+Two decoys went through the same steps. *The Late War* (1816), a book of the period written in imitation
+Bible English, shows what a book of the 1810s looks like on this measure. Twenty sermons printed in
+the 1650s must not come out "1820s sense": a sense in print in 1655 can't be an 1820s invention.
 
-**The check.** 60 made-up items with known answers: 20 verses against themselves (must be SAME),
-20 passages that use a verse's phrase in a plainly other sense (must be NEW), and 20 period-style
-uses with a stated sense (yes or no). At least 90% right on each, and a second model (Opus)
-agreeing on 100 real step-1 items with kappa at least 0.6. It passed: SAME 20 of 20, NEW 18 of
-20, uses 19 of 20, kappa 0.64.
+**The check.** 60 made-up items with known answers: 20 verses set against themselves (must be
+SAME), 20 passages using a verse's phrase in a plainly other sense (must be NEW), and 20
+period-style uses with a stated sense (yes or no). At least 90 percent right on each, and a second
+model agreeing with the first on 100 real step-1 items, with kappa (agreement beyond chance) at
+least 0.6. It passed: SAME 20 of 20, NEW 18 of 20, uses 19 of 20, kappa 0.64.
 
-**What changed on the way, and why.** The first build used BOM-124's phrase list as it stood. BOM-128
-then showed that list keeps almost every King James phrase, plain English included, and a judge
-could call an ordinary phrase a "new sense". So the phrases went through BOM-128's stricter filter
-first: the book's 2,746 fell to 1,089. The first plan also ran to about 120,000 questions. I cut
-it to about 6,700: the sermons' step-1 questions drawn down to the book's count, 40 phrases per
-source in step 2, 20 uses per era instead of 40. The verdict rule didn't change. And the Mac
-restarted halfway through step 2. The answers file was whole, and the run picked up where it
-stopped.
-
-**The result.** In step 1 the model called 346 of the book's 908 phrases a new sense (38%),
-*The Late War*'s 46 of 108 (43%), the 1650s sermons' 216 of 908 (24%). Then step 2:
+**The result.** In step 1 the model called 346 of the book's 908 phrases a new sense (38 percent),
+46 of *The Late War*'s 108 (43 percent), and 216 of the 1650s sermons' 908 (24 percent). Then step
+2:[[ref:data/lab/reruns/new_senses/result.json]][[ref:data/lab/reruns/new_senses/phrases.json]]
 
 | Source | Phrases | Yes share, 1640-1779 | Yes share, 1780-1829 | Late minus early (95% range) | Verdict |
 | --- | --- | --- | --- | --- | --- |
@@ -4179,182 +5154,213 @@ stopped.
 | *The Late War* (decoy) | 40 | 5.1% | 5.4% | +0.3 points (-1.9 to +2.5) | older sense |
 | 1650s sermons (decoy) | 40 | 7.9% | 3.7% | -4.2 points (-7.5 to -1.3) | older sense |
 
-(The shares are means over the 40 phrases read; the verdict column is over the phrases step 1
-called NEW, which leaves out "eat, drink, and be merry".)
+The shares are over the 40 phrases read for each source; the verdict leaves out the phrases step 1
+called SAME, which for the book is "eat, drink, and be merry".
 
-Two things stand out.
+<!-- fig:bom129_eras -->
 
-First, the book's new senses are rare in print in *either* era. About one use in sixteen to twenty
-carries the book's sense, before 1780 or after. Half its phrases (21 of 40) got no yes at all. Where the
-book bends a New Testament phrase, it mostly bends it its own way.
+Two things stand out. First, the book's new senses are rare in print in *either* period. About one
+use in sixteen to twenty carries the book's sense, before 1780 or after, and 21 of its 40 phrases
+got no yes at all. Where the book bends a New Testament phrase, it mostly bends it its own way.
 
-Second, there is no move toward the 1820s. If anything the shares go slightly down, as they do for
-the sermons. The decoy did what it should: the 1650s sermons' new senses are *more* common in the
-earlier era, which holds their own decade. The test can see a lean toward an era, and the book
-shows none toward the 1820s.
+Second, there is no move toward the 1820s. If anything the shares go down slightly, as they do for
+the 1650s sermons. That decoy shows the test can see a lean: the sermons' own senses are more
+common in the earlier period, which holds their decade. The book shows no lean toward the 1820s.
 
 **The two phrases the reader named.**
 
-*A few stripes.* Not one of the 40 library uses read carries the book's sense, in either era. They
-all quote Luke for what Luke says: degrees of punishment, the servant who didn't know punished less.
-On the side question, 8 of the 20 early uses and 6 of the 20 late ones argue for endless punishment
-using the verse, 2 late ones argue against it, and the rest take no side. So "few stripes" was in
-the debate over punishment, but print used it to say punishment is fair and graded. Not one use is
-the book's light-punishment-then-saved teaching. That fits BOM-131's thirteen commentaries.
+*A few stripes.* Not one of the 40 library uses carries the book's sense, in either period. They
+quote Luke for what Luke says: degrees of punishment. On the side question, 8 of the 20 early uses
+and 6 of the 20 late ones use the verse to argue for endless punishment, 2 late ones argue against
+it, and the rest take no side. Even those two do not use it the book's way. One sets out the view
+that the wicked are finally destroyed; the other is by a universalist who expects all to be saved.
+Both read "few stripes" as graded, deserved punishment, as Luke does, not as an excuse for sin. So
+the phrase was in the debate over punishment, but in print it was used to say that punishment is
+fair and graded. The book's version, light punishment for known sin and then salvation, is how the
+book's speakers put it, and no use in the library puts it that way.
 
-*Eat, drink, and be merry.* Here step 1 said SAME: the book uses it as Luke does, for living at
-ease. So it isn't in the verdict. Read anyway, the book's sense (at ease, with God excusing sin)
-turns up in 6 of 20 early uses and 12 of 20 late ones. That's a rise of 30 points, on one phrase,
-20 uses an era, and it's close to Luke's own sense. On its own, that's suggestive and doesn't settle
-anything. It does match BOM-128: the pairing with "for tomorrow we die" is in print from 1695,
-mostly 1790-1829.
+*Eat, drink, and be merry.* Here step 1 said SAME: the book uses it as Luke does, for living at ease. So it is not in the verdict. Read anyway, the book's sense turns up in 6 of
+20 early uses and 12 of 20 late ones. That rise of 30 points rests on one phrase and 20 uses a
+period, and the sense is close to Luke's own; it suggests the saying was more common in that sense
+later, and settles nothing on its own. It matches BOM-128: the pairing with "for to-morrow we die"
+is in print from 1695, mostly from 1790 on.
 
-**What it means, and what it doesn't.** The book's new senses don't date it to the 1820s on this
-measure. They aren't the period's usage, and they aren't the earlier period's either. Most of them
-appear in neither era's print. That fits a writer bending Bible phrases to their own ends. It
-doesn't fit one taking ready-made senses from the debate of the day. It does not say the book
-isn't of its time. BOM-130 and BOM-135 found 2 Nephi 28's ideas in ordinary Universalism writing.
-This test only finds that the *phrases* weren't carried over in those senses.
+**What it means, and what it doesn't.** On this measure the book's new senses do not date it to the
+1820s. They are not the period's usage, and they are not the earlier period's either: most appear
+in neither period's print. That fits a writer bending Bible phrases to his own ends; it does not fit
+one taking ready-made senses from the debate of the day.
 
-What it doesn't show:
+For the two readings, this removes one specific argument for an 1820s date: the phrases were not
+carried over in the debate's senses. It does not remove the chapter's subject. BOM-130 found that
+writing from the Universalism debate sits nearer this chapter than an unrelated one, which both
+readings expect. A prophecy of the last days and an 1820s writer answering his neighbours would
+both describe the doctrine in their own words, and this test cannot tell those apart.
 
-- Every reading is one model's (simulated). The check passed, but step 1's SAME/NEW line has only
-  moderate agreement between two models (kappa 0.64), and a phrase can be called NEW for a small
-  shift.
+The limits:
+
+- Every reading is one model's (simulated). The check passed, but the line between SAME and NEW
+  has only moderate agreement between two models (kappa 0.64), and a phrase can be called NEW for
+  a small shift.
 - The "book's sense" in step 2 is the one line step 1 wrote. A narrow line ("everyone is saved in
   the end") gets few yeses anywhere. That keeps the shares low for every source alike, but it means
-  the test asks for the book's exact sense, not a family resemblance.
-- 20 uses per era is small for any one phrase. The verdict rests on the average over about 40.
-- The library is what HathiTrust, Harvard and TCP hold. It is heavier on sermons and theology in
-  the earlier era.
-
-Commands: `python -m lab.newsenses score` (`data/lab/reruns/new_senses/result.json`). Jobs and
-answers are in the private repo (`data/private/lab/owner/2026-11-27-new-senses/`).
+  the test asks for the book's exact sense, not a family likeness.
+- Twenty uses a period is few for any one phrase. The verdict rests on the average over about 40.
+- The library is what HathiTrust, Harvard and the Text Creation Partnership hold. It is heavier on
+  sermons and theology in the earlier period.
 
 ### More ancient texts, and books that claim to be older than they are (BOM-136)
 
-**Why a second wave.** BOM-134 read seven genuine ancient texts, mostly Greek and Hebrew in old
-English, and three fakes. Two questions were left. Would texts from other places (Babylon, Egypt,
-India, China) look the same? And what about the closest real comparison to the book: ancient books
-that claim a setting older than when they were written? Enoch claims to be by the man before the
-Flood. It was written in the last centuries BC. If those books come out high when read against the
-setting they claim, the measure picks up "not written when and where it says", not "modern".
+*The second of three steps. BOM-134 found that genuine ancient texts do have anachronisms, but
+few, and that the Book of Mormon has many more, about as many as known fakes. This step widens
+the comparison. BOM-137 then asks how each anachronism is used.*
 
-**What I tried.** BOM-134's exact method, unchanged: 300-word passages, up to 140 per text, drawn
-by seed, a model lists the things and codes each one against the text's claimed place and time
-(simulated judging). Eighteen more texts:
+**Why a second step.** BOM-134 read every text the same way. An AI model listed the concrete
+things in 300-word passages and judged each one against the place and time the text claims. Seven
+genuine ancient texts, mostly Greek and Hebrew in old English translations, came out at 0.7 to 22
+anachronisms per 10,000 words. Three modern fakes came out at 35 to 136. The book came out at 52.
+
+That leaves two questions, and both matter for what a high score means.
+
+First, were the seven genuine texts typical? Texts from Babylon, Egypt, India or China might
+behave differently.
+
+Second, the fakes were all modern. So a high score might mean "written in modern times", or it
+might mean only "not written in the time and place it claims". There is a group of texts that
+separates those two: the *pseudepigrapha*. These are truly ancient books that claim to be older
+than they are, or to be by someone who did not write them. *1 Enoch* claims to be by Enoch,
+before the Flood. Scholars date it to the last centuries BC. If such books also score high when
+read against the setting they claim, then a high score cannot by itself date a text to modern
+times.
+
+**What each reading expects.** Neither main reading of the Book of Mormon expects it to behave
+like a pseudepigraphon, so this step is mostly a test of the instrument. (Some believers read the
+book as inspired scripture written in the 19th century in ancient dress. On this measure that view
+predicts the same as a modern composition.) If the book is an ancient record
+translated tightly, it should sit with the genuine texts, however many are added. If it is a
+modern composition, it should sit with the fakes. The pseudepigrapha decide what "sitting with
+the fakes" can be taken to mean.
+
+**What I did.** The same method as BOM-134, unchanged: 300-word passages, up to 140 a text, drawn
+by the same seed, the same questions (simulated judging by an AI model). Eighteen more texts:
 
 - **12 genuine**, each read against its own setting: the *Seven Tablets of Creation* and
-  *Gilgamish* (Babylonia), Hammurabi's laws, Budge's *Book of the Dead* and *Legends of the Gods*,
-  the *Didache*, the *Biblical Antiquities* of Pseudo-Philo, Elton's Hesiod (1815), Jones's
-  *Sacontala* (1792), Wilkins's *Bhagvat-Geeta* (1785), Legge's Chinese classics, and Rodwell's
-  Koran (1861).
-- **6 pseudepigrapha**, each read against the setting it *claims*, as the book was: Enoch twice
-  (Laurence 1821, Charles 1917), *Jubilees*, the *Testaments of the Twelve Patriarchs* (1791),
-  Hone's *Apocryphal New Testament* (1820) and *Pistis Sophia*.
+  *Gilgamish* (Babylonia), Hammurabi's laws, Budge's *Book of the Dead* and *Legends of the Gods*
+  (Egypt), the *Didache*, the *Biblical Antiquities* (a retelling of Bible history from the first
+  or second century AD), Elton's Hesiod (1815), Jones's *Sacontala* (1792) and Wilkins's *Bhagvat-Geeta*
+  (1785) from India, Legge's Chinese classics, and Rodwell's Koran (1861).
+- **6 pseudepigrapha**, each read against the setting it *claims*, as the book is: *Enoch* twice
+  (Laurence's 1821 translation and Charles's of 1917), *Jubilees* (it claims to be told to Moses at
+  Sinai; written in the second century BC), the *Testaments of the Twelve Patriarchs* (1791
+  English), Hone's *Apocryphal New Testament* (1820), and *Pistis Sophia* (it claims to record
+  Jesus teaching after the resurrection; written in Egypt in the third or fourth century AD).
 
-The Koran and Enoch come in two translations each, so we can see how much the translator alone
-moves a count. Before reading, I took out what isn't the ancient text: Budge's essays, Plutarch's
-appendix to the *Legends*, the encyclopedia essay printed with Hammurabi, the translator's own
-"Testament of Jacob" at the end of the *Twelve Patriarchs*, de Sacy's Latin extracts after
-Laurence's Enoch. One book, Budge's *Egyptian Heaven and Hell*, was left out entirely: it is
-mostly Budge describing the texts in his own words.
+The Koran and *Enoch* each come in two translations. That shows how much the translator alone
+moves a count.
 
-**The check.** 20 planted anachronisms (gunpowder, printed book, clock, pistol) in these texts'
-own passages, at least 18 to be found. 19 found; the miss was a pistol in Hesiod that the lister
-never listed.
+Some of these books carry long modern material that is not the ancient text: Budge's essays,
+Plutarch's appendix to the *Legends*, the encyclopedia essay printed with Hammurabi, the
+translator's own "Testament of Jacob" at the end of the *Twelve Patriarchs*, de Sacy's Latin
+extracts after Laurence's *Enoch*. Those were taken out before reading. Budge's *Egyptian Heaven
+and Hell* was left out entirely, because it is mostly Budge describing the texts in his own words.
 
-In the main run, 5 of 3,682 replies were unreadable: one ran on past its answer, one had a broken
-quote. As in BOM-134, they were kept aside, not used, and the questions asked again. One needed
-three tries.
+Two books mix editor and ancient text too closely for that. Elton prints long notes among Hesiod's
+verses, and Hone introduces each book with his own preface. A passage that mixes verse and note was
+read as Hesiod's own words, so some of Elton's notes counted as Hesiod: Babylonia, the tower of
+Bel, Humboldt's Mexican temples. Cutting by passage cannot separate them. They have to be separated
+item by item, which BOM-137 does. Here the scored numbers stand, marked with an asterisk.
 
-**The result.** Anachronisms per 10,000 words, with BOM-134's texts alongside:
+**The check.** Twenty planted anachronisms (gunpowder, a printed book, a clock, a pistol) in these
+texts' own passages, at least 18 to be found. It found 19. The miss was a pistol in Hesiod that the
+model never listed.
+
+**The result.** Anachronisms per 10,000 words, with BOM-134's texts alongside:[[ref:data/lab/setting/ancient_anachronisms/result.json]][[ref:data/lab/setting/ancient_anachronisms_wave2/result.json]]
 
 | Text | Group | In the story | All | 95% range (all) |
 | --- | --- | --- | --- | --- |
-| *Didache* (only 10 passages) | genuine | 0.0 | 0.0 | – |
-| *Sacontala* | genuine | 0.0 | 0.3 | |
-| *Legends of the Gods* | genuine | 0.0 | 0.4 | |
-| Koran, Sale / Rodwell | genuine | 0.0 / 0.3 | 0.7 / 0.8 | |
-| *Seven Tablets of Creation* | genuine | 0.0 | 1.2 | |
-| *Bhagvat-Geeta* | genuine | 0.0 | 1.4 | |
-| Herodotus (BOM-134) | genuine | 0.7 | 1.7 | |
-| *Book of the Dead* | genuine | 0.5 | 2.7 | |
-| Mesoamerican texts (BOM-134) | genuine | 1.8 | 4.3 | |
-| Chinese classics (Legge) | genuine | 1.9 | 4.6 | |
-| Hammurabi | genuine | 0.0 | 7.7 | |
+| *Didache* (10 passages, the whole text) | genuine | 0.0 | 0.0 | – |
+| *Sacontala* | genuine | 0.0 | 0.3 | 0.0-0.9 |
+| *Legends of the Gods* | genuine | 0.0 | 0.4 | 0.0-1.2 |
+| Koran, Sale / Rodwell | genuine | 0.0 / 0.3 | 0.7 / 0.8 | 0.0-1.8 / 0.0-1.8 |
+| *Seven Tablets of Creation* | genuine | 0.0 | 1.2 | 0.0-3.6 |
+| *Bhagvat-Geeta* | genuine | 0.0 | 1.4 | 0.0-3.8 |
+| Herodotus (BOM-134) | genuine | 0.7 | 1.7 | 0.3-3.4 |
+| *Book of the Dead* | genuine | 0.5 | 2.7 | 1.0-4.7 |
+| Mesoamerican texts (BOM-134) | genuine | 1.8 | 4.3 | 1.8-7.1 |
+| Chinese classics (Legge) | genuine | 1.9 | 4.6 | 1.9-7.9 |
+| Hammurabi | genuine | 0.0 | 7.7 | 2.6-13.7 |
 | *Biblical Antiquities* | genuine | 7.9 | 7.9 | 4.4-11.6 |
 | *Gilgamish* | genuine | 2.6 | 9.4 | 5.2-13.5 |
-| King James histories (BOM-134) | genuine | 4.0 | 9.8 | |
-| Josephus (BOM-134) | genuine | 9.4 | 11.9 | |
-| Odyssey, Iliad (BOM-134) | genuine | 1.7, 2.4 | 15.2, 22.1 | |
+| King James histories (BOM-134) | genuine | 4.0 | 9.8 | 5.7-14.8 |
+| Josephus (BOM-134) | genuine | 9.4 | 11.9 | 8.0-16.0 |
+| *Odyssey*, *Iliad* (BOM-134) | genuine | 1.7, 2.4 | 15.2, 22.1 | 11.4-19.1, 17.9-26.9 |
 | Hesiod (Elton) | genuine | 12.8* | 17.4* | 8.2-28.2 |
 | Hone's *Apocryphal New Testament* | pseudepigraphon | 6.2* | 7.7* | 3.5-12.8 |
-| Enoch (Laurence, 1821) | pseudepigraphon | 18.8 | 21.6 | 15.0-29.1 |
-| Enoch (Charles, 1917) | pseudepigraphon | 31.3 | 32.0 | 23.7-40.9 |
+| *Enoch* (Laurence, 1821) | pseudepigraphon | 18.8 | 21.6 | 15.0-29.1 |
+| *Enoch* (Charles, 1917) | pseudepigraphon | 31.3 | 32.0 | 23.7-40.9 |
 | *Jubilees* | pseudepigraphon | 32.9 | 33.6 | 26.2-41.9 |
 | *Twelve Patriarchs* | pseudepigraphon | 32.6 | 33.7 | 24.6-43.5 |
-| Ossian (BOM-134) | fake | 34.6 | 34.6 | 26.5-44.1 |
+| *Ossian* (BOM-134) | fake | 34.6 | 34.6 | 26.5-44.1 |
 | **Book of Mormon** (BOM-134) | | **52.1** | **52.1** | **43.6-61.0** |
 | *Pistis Sophia* | pseudepigraphon | 91.4 | 91.4 | 76.0-109.3 |
-| *Chronicles of Eri*, Spalding (BOM-134) | fake | 124.1, 135.6 | 124.1, 135.6 | |
+| *Chronicles of Eri*, Spalding (BOM-134) | fake | 124.1, 135.6 | 124.1, 135.6 | 103.5-145.0, 119.8-151.9 |
 
-\* *A fault in my text preparation, found after scoring.* Elton prints long notes among Hesiod's
-verses, and passages that mix verse and note were read as Hesiod's own words. About 22 of
-Hesiod's 25 in-story items come from the notes: Babylonia, the tower of Bel, the books of Hermes,
-Humboldt's Mexican temples, a polyp of Barbados. Hone's introductions leaked the same way, about 10
-of his 25 (the Council of Nice, the Pope, the Book of Common Prayer). Taking those out by hand,
-which is my reading after the fact and not a rerun, Hesiod is about 1.5 in the story and Hone about
-3.7. The table keeps the scored numbers.
+\* Includes some of the editor's notes, as described above. BOM-137 finds 16 of Hesiod's 34 items
+and 2 of Hone's 31 in the notes.
+
+<!-- fig:bom136_rates -->
 
 Four things come out of it.
 
-**1. Genuine ancient texts stay low, wherever they're from.** Nineteen genuine texts now, from
-Babylon to China: 0 to 22 per 10,000 words in all, and, leaving out Hesiod's notes, 0 to 9.4 in
-the story. Seven have none in the story. One, the short *Didache*, has none at all. So "a real
-ancient text would have zero" is close to true for some texts, if you count only the story. The
-highest totals are still translators' words: Pope's "steel", Thompson's "mead" and "ruby" in
-*Gilgamish*, "corn" and "money" in King's Hammurabi.
+**1. Genuine ancient texts stay low, wherever they are from.** There are now 19 genuine texts,
+from Babylon to China. In all, they run from 0 to 22 per 10,000 words. In the story, leaving aside
+Hesiod's notes, they run from 0 to 9.4. Seven have none in the story. The *Didache* has none at all.
+So for some texts, "a real ancient text would have zero" is close to true, if only the story is
+counted. The highest totals are still translators' words: Pope's "steel", Thompson's "mead" and
+"ruby" in *Gilgamish*, "corn" and "money" in King's Hammurabi.
 
 **2. Books that claim to be older than they are come out high.** Read against the setting they
-claim, Enoch, *Jubilees* and the *Twelve Patriarchs* sit at 22 to 34, level with Ossian. In
-Enoch, the man before the Flood has books and ink, swords, iron, horses and chariots. *Jubilees*
-has Mount Zion and "Ur of the Chaldees" in Abraham's youth. The *Twelve Patriarchs* has Jacob's sons
-quoting "the book of Enoch" and speaking of the high priest's vestments. The measure is picking up
-what it should: a text not written in the setting it claims.
+claim, *Enoch*, *Jubilees* and the *Twelve Patriarchs* sit at 22 to 34, level with *Ossian*. In
+*Enoch*, the man before the Flood meets books and ink, swords, iron, horses and chariots.
+*Jubilees* has "Ur of the Chaldees" and camels in the patriarchs' day. The *Twelve Patriarchs* has
+Jacob's sons quoting "the book of Enoch" and speaking of the temple and its high priests. The
+measure picks up what it should: a text not written in the setting it claims.
 
-**3. The book is above all of them but one.** At 52, the book is above every genuine text (19 of
-19) and five of the six pseudepigrapha. Only *Pistis Sophia* is higher (91). Nearly all of
-*Pistis Sophia*'s count is its own cosmology, "the Treasury of the Light", the aeons, "the Virgin of
-Light", judged against Jesus and his disciples on the Mount of Olives, AD 30-45. That is the coder treating doctrine as things, the same
-weakness as the book's 79 religious words in BOM-134. With those words taken out, the book was
-about 33, right in the middle of Enoch, *Jubilees* and the *Twelve Patriarchs*.
+**3. The book is above all of them but one.** At 52, the book is above all 19 genuine texts and 5
+of the 6 pseudepigrapha. Only *Pistis Sophia* is higher, at 91. Nearly all of its count is its own
+picture of heaven: "the Treasury of the Light", the aeons, "the Virgin of Light", judged as if they
+were things on the Mount of Olives. That is the coder treating doctrine as objects. The book's
+count has some of the same, in its religious words and prophecies. BOM-137 separates them.
 
 **4. The translator matters, sometimes.** Sale's and Rodwell's Korans, a century apart, come out
-the same (0.7 and 0.8). The two Enochs don't: Laurence's 1821 version is at 22, Charles's 1917
-version at 32. Their ranges overlap (15-29 and 24-41), so this may be partly chance. But it means a
-text's number can move by a third or more on the translation alone.
+the same (0.7 and 0.8). The two *Enochs* do not: Laurence's is at 22, Charles's at 32. Their ranges
+overlap (15 to 29 and 24 to 41), so part of the gap may be chance. But a text's number can move by
+a third on the translation alone.
 
 **What it means, and what it doesn't.** With 19 genuine texts, the book is still above every one,
 by more than double. It sits with the books that were written later than the setting they claim,
-and with the known fakes. This measure can't tell those two apart: Enoch is truly ancient, just not
-from before the Flood, and Ossian is from the 1760s. So the result is that the book's things fit
-its claimed setting (Mesoamerica, 600 BC to AD 421, as BOM-113 set it) about as badly as the
-pseudepigrapha's things fit theirs. It says nothing about when the book was written.
+and with the known fakes. This measure cannot tell those two apart. *Enoch* is truly ancient, just
+not from before the Flood, and *Ossian* is from the 1760s. Both score high.
 
-What it doesn't show:
+So a high score here does not mean "modern". It means the book's things fit the setting it claims
+(Mesoamerica, 600 BC to AD 421, as BOM-113 set it) about as badly as the pseudepigrapha's things
+fit theirs. For a reader who takes the book as an ancient record, that is the question to answer:
+why its things fit its setting worse than any genuine text's do. The usual answers are a different
+setting, translation words for native things, or a loose translation in Joseph Smith's own words.
+For a reader who takes the book as written in the 1820s, the result is what that reading predicts,
+but it is not proof of it. The pseudepigrapha show that a high score arises without modern
+authorship.
+
+The limits of the evidence:
 
 - Every code is one model's (simulated judging), as in BOM-134.
-- The note leak in Hesiod and Hone. It inflates two texts, one genuine and one pseudepigraphon, and
-  it doesn't change any ranking that matters here. But it's a fault, and a rerun would have to cut
-  the notes out by page layout, not by passage.
-- Doctrine counted as things inflates *Pistis Sophia* and the book alike. The figure-and-doctrine
-  rerun BOM-134 named would sharpen both.
-- The *Didache* gave only 10 passages, too few for a range.
+- Hesiod and Hone carry some of their editors' notes in these numbers. That raises one genuine text
+  and one pseudepigraphon. It does not change where the book falls.
+- Doctrine and prophecy counted as things raise *Pistis Sophia*, the visionary pseudepigrapha and
+  the book. They need not raise them equally.
+- The *Didache* is too short for a range.
 
-Commands: `python -m lab.ancient_anachronisms2 score` (`data/lab/setting/
-ancient_anachronisms_wave2/result.json`). Card, jobs and answers are private
-(`data/private/lab/owner/2026-11-29-ancient-anachronisms-wave2/`).
+**What's left.** Both of the last two points are about *how* an item is used: in a note, in a
+vision, or in the story's own world. BOM-137 sorts every item on that question and counts again.
 
 ### Things the people have, or words in a vision? (BOM-137)
 
