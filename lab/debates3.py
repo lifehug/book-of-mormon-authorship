@@ -27,8 +27,13 @@ Usage::
     python -m lab.debates3 precision-agree  # a seeded sample of those questions for a second model (post hoc)
     python -m lab.debates3 secret-jobs  # the book's own secret-society catches, check and second model (private)
     python -m lab.debates3 secret-score # read them -> data/lab/debates/book_secret_v3.json
-    python -m lab.debates3 partb        # Part B judge jobs (only after the check passed; not run) -> private folder
-    python -m lab.debates3 partb-score  # read Part B answers, if any -> data/lab/debates/partb_v3.json
+    python -m lab.debates3 scan-v4 [--passing]  # rescan with the rewritten rules (all, or those that pass) -> data/corpus/lab/debates3/
+    python -m lab.debates3 precision-v4         # fresh precision questions for the rewritten rules (private) -> data/lab/debates/precision_v4.json
+    python -m lab.debates3 precision-v4-score   # read them: which rules pass -> data/lab/debates/precision_v4.json
+    python -m lab.debates3 check-v4 [--all]     # Part A rerun with the passing rules (or all 39) -> data/lab/debates/check_v4.json, result_v4.json
+    python -m lab.debates3 partb        # Part B questions: reference writers, the book, the eras (private folder)
+    python -m lab.debates3 partb-score  # read Part B answers -> data/lab/debates/partb_v4.json
+    python -m lab.debates3 vogel        # Vogel 1993's anti-Universalist markers in the book and five bodies -> data/lab/debates/vogel_v4.json
 """  # noqa: E501
 
 from __future__ import annotations
@@ -64,7 +69,7 @@ AGREE_JOBS = CARD / "precision_agree_jobs_v3.jsonl"  # second model, seeded samp
 AGREE_ANSWERS = CARD / "precision_agree_answers_v3.jsonl"
 PRECISION_UNPARSED = LOGS / "debates3_precision_unparsed.jsonl"  # local, untracked: raw replies
 JUDGING = "simulated judging by an AI model (lab.judge; one judge, no human reading)"
-VOGEL = "not replicated until the source is bought (Metcalfe, ed., New Approaches, 1993)"
+VOGEL = "replicated in vogel_v4.json (python -m lab.debates3 vogel; Metcalfe, ed., 1993, held)"
 
 
 def settings(cfg: dict) -> dict:
@@ -87,8 +92,11 @@ def rules_hash(cfg: dict) -> str:
 
 
 # ------------------------------------------------------------------------------------ topics
-def compile_topics(topics: dict) -> list[tuple[str, list[re.Pattern]]]:
-    return [(t, [re.compile(g) for g in groups]) for t, groups in topics.items()]
+def compile_topics(topics: dict) -> list[tuple[str, list[tuple[re.Pattern, int]]]]:
+    """Each group is a pattern (must match once) or ``[pattern, n]`` (at least n times; the
+    rewritten rules of ``lab.debates3_v4``)."""
+    return [(t, [(re.compile(g), 1) if isinstance(g, str) else (re.compile(g[0]), int(g[1]))
+                 for g in groups]) for t, groups in topics.items()]  # fmt: skip
 
 
 def norm(text: str) -> str:
@@ -96,14 +104,14 @@ def norm(text: str) -> str:
 
 
 def topics_of(low: str, compiled: list, min_hits: int) -> list[int]:
-    """Indices of the topics a normalised passage is on: every term group matches, and the terms
-    match ``min_hits`` times in all."""
+    """Indices of the topics a normalised passage is on: every term group matches (at least its
+    own minimum), and the terms match ``min_hits`` times in all."""
     found = []
     for i, (_, groups) in enumerate(compiled):
         total = 0
-        for g in groups:
-            c = len(g.findall(low))
-            if c == 0:
+        for g, least in groups:
+            c = sum(1 for _ in g.finditer(low))
+            if c < least:
                 break
             total += c
         else:
@@ -594,20 +602,25 @@ def present_count(rec: dict, idx: list[int], k: int, present_min: float) -> int:
     return sum(c[i] / words * 1e5 >= present_min for i in idx)
 
 
-def pools(rows: list[dict], scan: dict, d: dict, k: int, names: list[str]) -> dict:
-    """Candidate texts per known-answer group, seeded order, before drawing."""
+def pools(rows: list[dict], scan: dict, d: dict, k: int, names: list[str],
+          decoy2: list[dict] | None = None) -> dict:  # fmt: skip
+    """Candidate texts per known-answer group, seeded order, before drawing. ``decoy2`` fixes
+    the heresy-catalogue group from elsewhere (the v4 rerun keeps the third design's group, chosen
+    by step 1's rules)."""
     ok = [r for r in rows if scan.get(r["work_id"], {}).get("state") == "done"
           and len(scan[r["work_id"]]["hits"]) >= d["unit_passages"]]  # fmt: skip
-    camp = [names.index(t) for t in d["campbell"].values()]
     out_pools: dict[str, list[dict]] = {}
-    named = [r for r in rows if r["work_id"] in d["decoy2_named"]]
-    named.sort(key=lambda r: d["decoy2_named"].index(r["work_id"]))
-    rest = [r for r in ok if r["era"] == "E1" and r["work_id"] not in d["decoy2_named"]
-            and not r["reprint"]
-            and present_count(scan[r["work_id"]], camp, k, d["present_min"])
-            >= d["decoy2_min_campbell"]]  # fmt: skip
-    _shuffle(rest, d, "decoy2")
-    out_pools["decoy2_heresy_catalogues"] = named + rest
+    if decoy2 is None:
+        camp = [names.index(t) for t in d["campbell"].values()]
+        named = [r for r in rows if r["work_id"] in d["decoy2_named"]]
+        named.sort(key=lambda r: d["decoy2_named"].index(r["work_id"]))
+        rest = [r for r in ok if r["era"] == "E1" and r["work_id"] not in d["decoy2_named"]
+                and not r["reprint"]
+                and present_count(scan[r["work_id"]], camp, k, d["present_min"])
+                >= d["decoy2_min_campbell"]]  # fmt: skip
+        _shuffle(rest, d, "decoy2")
+        decoy2 = named + rest
+    out_pools["decoy2_heresy_catalogues"] = decoy2
     taken = {r["work_id"] for r in out_pools["decoy2_heresy_catalogues"][: d["group_works"]]}
     for e in d["eras"]:
         p = [r for r in ok if r["era"] == e and not r["reprint"] and r["work_id"] not in taken]
@@ -627,7 +640,8 @@ def _shuffle(rows: list, d: dict, name: str) -> None:
     rows[:] = [rows[i] for i in perm]
 
 
-def run_check(cfg: dict, rows: list[dict], scan: dict, eras: Eras, compiled: list) -> dict:
+def run_check(cfg: dict, rows: list[dict], scan: dict, eras: Eras, compiled: list,
+              decoy2: list[dict] | None = None) -> dict:  # fmt: skip
     d = settings(cfg)
     names, order = list(d["topics"]), eras.order
     by_author: dict[str, set[str]] = {}
@@ -636,7 +650,7 @@ def run_check(cfg: dict, rows: list[dict], scan: dict, eras: Eras, compiled: lis
             by_author.setdefault(r["author_norm"], set()).add(r["work_id"])
     groups = {}
     own_dist: list[float] = []
-    for gname, pool in pools(rows, scan, d, len(names), names).items():
+    for gname, pool in pools(rows, scan, d, len(names), names, decoy2).items():
         texts = []
         for r in pool[: d["group_works"]]:
             rec = scan.get(r["work_id"], {})
@@ -733,7 +747,7 @@ def run_book(cfg: dict, rows: list[dict], scan: dict, eras: Eras, compiled: list
         and min(pl["median_distance"].values()) > chk["fits_no_era_distance"]
     )
     ans = verdict(pl["nearest_share"], pl["gap_e6_share"], pl["rank_e6"], fits_none, d)
-    midx = {m: names.index(m) for m in d["markers"]}
+    midx = {m: names.index(m) for m in d["markers"] if m in names}
     e6 = [t for t in chk["groups"]["E6"]["texts"] if "placed" in t]
     e6_rates = []
     for t in e6:
@@ -1127,6 +1141,472 @@ def part_b_parse(reply: str, topic: str) -> str | None:
     return m.group(1) if m and m.group(1) in first else None
 
 
+# ---------------------------------------------------------------------------- v4: What's left
+# Card: data/private/lab/owner/2026-12-04-debates-whats-left/card.md. Settings: lab.debates3_v4.
+V4 = NOTES / "owner" / "2026-12-04-debates-whats-left"
+V4_JOBS = V4 / "precision_jobs_v4.jsonl"
+V4_ANSWERS = V4 / "precision_answers_v4.jsonl"
+PB_JOBS = V4 / "partb_jobs.jsonl"
+PB_ANSWERS = V4 / "partb_answers.jsonl"
+PB_META = V4 / "partb_meta.jsonl"  # side and opponent flag per job (no text)
+POST_HOC = ("post hoc: rules rewritten once after reading the 2026-12-03 precision answers "
+            "(card 2026-12-04-debates-whats-left)")  # fmt: skip
+PB_NO_GATE = ("Part B ran without Part A's gate (Part A's check missed); owner's instruction "
+              "2026-12-04 to do every open item; post hoc")  # fmt: skip
+
+
+def v4(cfg: dict) -> dict:
+    return cfg["lab"]["debates3_v4"]
+
+
+def cfg_v4(cfg: dict, names: list[str] | None = None) -> dict:
+    """The config with ``lab.debates3``'s topics replaced by the v4 rules (all, or the named
+    ones in list order); every other Part A setting unchanged."""
+    import copy
+
+    c = copy.deepcopy(cfg)
+    t = v4(cfg)["topics"]
+    c["lab"]["debates3"]["topics"] = {k: t[k] for k in t if names is None or k in names}
+    return c
+
+
+def rewritten(cfg: dict) -> list[str]:
+    """Topics whose v4 rule differs from the third design's."""
+    old = settings(cfg)["topics"]
+    return [t for t, g in v4(cfg)["topics"].items() if g != old[t]]
+
+
+def fresh_samples(cfg4: dict, rows: list[dict], scan: dict, only: list[str], seed: int,
+                  exclude: set[str]) -> tuple[list[dict], dict]:  # fmt: skip
+    """Like ``precision_samples``: for the ``only`` topics, ``precision_sample`` hits per era with a
+    new seed, leaving out passages already read (ids in ``exclude``); hit counts for every topic."""
+    d, s = settings(cfg4), cfg4["semantic"]
+    names = list(d["topics"])
+    by_id = {r["work_id"]: r for r in rows}
+    want: dict[str, list[tuple[str, int, str]]] = {}
+    counts = {}
+    for e in d["eras"]:
+        works = [r["work_id"] for r in rows if r["era"] == e and not r["reprint"]
+                 and scan.get(r["work_id"], {}).get("state") == "done"]  # fmt: skip
+        for ti, t in enumerate(names):
+            hits = [(w, h[0]) for w in works for h in scan[w]["hits"] if ti in h[1:]]
+            counts[f"{t}:{e}"] = len(hits)
+            if t not in only:
+                continue
+            hits = [x for x in hits if f"{t}|{e}|{x[0]}|{x[1]}" not in exclude]
+            rng = np.random.default_rng([seed, key_seed(f"{t}:{e}")])
+            pick = rng.choice(len(hits), min(d["precision_sample"], len(hits)), replace=False) \
+                if hits else []  # fmt: skip
+            for i in pick:
+                w, pos = hits[int(i)]
+                want.setdefault(w, []).append((t, pos, e))
+    samples = []
+    for w, items in want.items():
+        try:
+            ps = passages(door.text_of(by_id[w]), s["passage_words"], s["min_passage_words"])
+        except OSError:
+            continue
+        for t, pos, e in items:
+            samples.append({"id": f"{t}|{e}|{w}|{pos}", "topic": t, "era": e, "work_id": w,
+                            "passage": pos, "text": ps[pos]})  # fmt: skip
+    return samples, counts
+
+
+def hits_total(counts: dict, topic: str) -> int:
+    return sum(v for k, v in counts.items() if k.split(":")[0] == topic)
+
+
+def precision_v4_table(cfg: dict, v3: dict, new: dict, counts3: dict, counts4: dict) -> dict:
+    """Per topic: old and new precision, hits before and after, and whether the rule passes
+    (precision at least ``precision_min`` and at least ``min_rule_hits`` hits)."""
+    d, k = settings(cfg), v4(cfg)
+    redo = set(rewritten(cfg))
+    rows, passing = {}, []
+    for t in k["topics"]:
+        old = v3["topics"].get(t, {})
+        cur = new.get(t) if t in redo else old
+        prec = cur.get("precision") if cur else None
+        h4 = hits_total(counts4, t)
+        ok = prec is not None and prec >= d["precision_min"] and h4 >= k["min_rule_hits"]
+        rows[t] = {"rewritten": t in redo, "precision_v3": old.get("precision"),
+                   "precision_v4": prec, "by_era_v4": cur.get("by_era") if cur else None,
+                   "judged_v4": cur.get("n") if cur else 0,
+                   "hits_v3": hits_total(counts3, t), "hits_v4": h4, "passes": ok}  # fmt: skip
+        if ok:
+            passing.append(t)
+    return {"topics": rows, "passing": passing, "dropped": [t for t in rows if t not in passing]}
+
+
+def precision_v4_score(cfg: dict) -> int:
+    d = settings(cfg)
+    jobs = read_jsonl(V4_JOBS)
+    res, bad = precision_report(jobs, read_jsonl(V4_ANSWERS), d)
+    out(LOGS / "debates3_precision_v4_unparsed.jsonl").write_text(
+        "".join(json.dumps({"id": a["id"], "reply": a["reply"]}) + "\n" for a in bad))  # fmt: skip
+    path = OUT / "precision_v4.json"
+    old = json.loads(path.read_text()) if path.exists() else {}
+    v3 = json.loads((OUT / "precision_v3.json").read_text())
+    tab = precision_v4_table(cfg, v3, res["topics"], v3["hits_by_topic_era"],
+                             old.get("hits_by_topic_era", {}))  # fmt: skip
+    keep = {k: old[k] for k in ("samples", "hits_by_topic_era", "rules_hash") if k in old}
+    full = {"post_hoc": POST_HOC, **keep, "judging": res["judging"], "models": res["models"],
+            "counts": res["counts"], "complete": res["complete"],
+            "precision_min": d["precision_min"], "min_rule_hits": v4(cfg)["min_rule_hits"],
+            **tab}  # fmt: skip
+    write(path, stamp(full, cfg))
+    print(json.dumps({"counts": res["counts"], "passing": tab["passing"],
+                      "precision": {t: r["precision_v4"] for t, r in tab["topics"].items()}},
+                     indent=1))  # fmt: skip
+    return 0 if res["complete"] else 1
+
+
+def check_v4(cfg: dict, rows: list[dict], which: str) -> dict:
+    """Part A's known-answer check rerun with the v4 rules that pass (``which`` = passing) or with
+    all 39 (``all``, descriptive). Every bar and setting is the third design's; the heresy-catalogue
+    group is the third design's own (chosen by step 1's rules)."""
+    pv = json.loads((OUT / "precision_v4.json").read_text())
+    if not pv.get("complete"):
+        raise SystemExit("the v4 precision reading is not complete")
+    names = pv["passing"] if which == "passing" else list(v4(cfg)["topics"])
+    c4 = cfg_v4(cfg, names)
+    scan = load_scan(c4)
+    st = scan_state(rows, scan)
+    if st.get("done", 0) < len(rows) - st.get("unreadable", 0):
+        flag = " --passing" if which == "passing" else ""
+        raise SystemExit(f"the v4 scan is not finished ({st}); run `scan-v4{flag}`")
+    d3, scan3 = settings(cfg), load_scan(cfg)
+    n3 = list(d3["topics"])
+    dec = pools(rows, scan3, d3, len(n3), n3)["decoy2_heresy_catalogues"]
+    d = settings(c4)
+    eras = Eras(rows, scan, d, len(names))
+    compiled = compile_topics(d["topics"])
+    chk = run_check(c4, rows, scan, eras, compiled, dec)
+    res = {"post_hoc": POST_HOC, "which": which, "topics": names, "scan": st,
+           "known_answer": chk}  # fmt: skip
+    write(OUT / ("check_v4.json" if which == "passing" else "check_v4_all.json"), stamp(res, c4))
+    print(json.dumps({g: {k: v for k, v in x.items() if k not in ("texts", "blocks")}
+                      for g, x in chk["groups"].items()}, indent=1))  # fmt: skip
+    print("passed" if chk["passed"] else "MISSED: the Book of Mormon is not scored")
+    if which == "passing":
+        rb = {"post_hoc": POST_HOC, "topics": names, "known_answer_passed": chk["passed"],
+              "reference": chk["reference"]}  # fmt: skip
+        if chk["passed"]:
+            rb |= run_book(c4, rows, scan, eras, compiled, chk)
+        else:
+            rb["stopped"] = (
+                "the known-answer check missed its bar; the Book of Mormon was not scored"
+            )
+        write(OUT / "result_v4.json", stamp(rb, c4))
+    return res
+
+
+# ------------------------------------------------------------------------------------ v4: Part B
+def work_rows(ids: set[str]) -> dict[str, dict]:
+    reg = {r["work_id"]: r for r in registry.load().to_pylist() if r["work_id"] in ids}
+    cat = door.catalog(ids)
+    return {i: {**cat[i], **reg[i]} for i in ids if i in cat and i in reg}
+
+
+def topic_positions(ps: list[str], compiled: list, ti: int, min_hits: int) -> list[int]:
+    return [i for i, p in enumerate(ps) if ti in topics_of(p, compiled, min_hits)]
+
+
+def pick_reference(v4_pos: list[int], v3_pos: list[int], is_opp: list[bool], n: int, n_opp: int,
+                   rng: np.random.Generator) -> list[int]:  # fmt: skip
+    """Up to ``n`` positions: v4-rule passages first (v3-rule ones fill a short pool), of which at
+    most ``n_opp`` from the opponent-reporting ones, the rest from the others, then any left."""
+    pool = list(v4_pos)
+    if len(pool) < n:
+        extra = [p for p in v3_pos if p not in set(pool)]
+        rng.shuffle(extra)
+        pool += extra[: n - len(pool)]
+    opp = [p for p in pool if is_opp[p]]
+    rest = [p for p in pool if not is_opp[p]]
+    rng.shuffle(opp)
+    rng.shuffle(rest)
+    take = opp[:n_opp]
+    take += rest[: n - len(take)]
+    if len(take) < n:
+        take += [p for p in opp[n_opp:]][: n - len(take)]
+    return sorted(take)
+
+
+def partb_jobs(cfg: dict, rows: list[dict]) -> dict:
+    """Part B's questions: reference works, the book, and each era (private; quotes passages)."""
+    from semantic.search import bom_queries
+
+    pb, d, s = v4(cfg)["part_b"], settings(cfg), cfg["semantic"]
+    seed = v4(cfg)["seed"]
+    c4 = compile_topics(v4(cfg)["topics"])
+    c3 = compile_topics(d["topics"])
+    names = list(d["topics"])
+    opp_re = re.compile(pb["opponent"])
+    qs = d["part_b"]["controversies"]
+    jobs, meta = [], []
+
+    def add(jid: str, topic: str, text: str, **m) -> None:
+        jobs.append({"id": jid, "prompt": part_b_prompt(topic, text)})
+        meta.append({"id": jid, "topic": topic, **m})
+
+    ids = {w for q in qs for ws in pb["references"][q].values() for w in ws}
+    wr = work_rows(ids)
+    for q in qs:
+        ti = names.index(q)
+        for side, ws in pb["references"][q].items():
+            for w in ws:
+                if w not in wr:
+                    meta.append({"id": f"ref|{q}|{side}|{w}", "topic": q, "unreadable": True})
+                    continue
+                ps = passages(door.text_of(wr[w]), s["passage_words"], s["min_passage_words"])
+                p4 = topic_positions(ps, c4, ti, d["min_hits"])
+                p3 = topic_positions(ps, c3, ti, d["min_hits"])
+                is_opp = [bool(opp_re.search(p)) for p in ps]
+                rng = np.random.default_rng([seed, key_seed(f"ref:{q}:{w}")])
+                for pos in pick_reference(p4, p3, is_opp, pb["reference_passages"],
+                                          pb["opponent_passages"], rng):  # fmt: skip
+                    add(
+                        f"ref|{q}|{side}|{w}|{pos}",
+                        q,
+                        ps[pos],
+                        kind="ref",
+                        side=side,
+                        work_id=w,
+                        opponent=is_opp[pos],
+                        rule="v4" if pos in p4 else "v3",
+                    )
+    bq = [x for x in bom_queries(s["passage_words"]) if x["words"] >= s["min_passage_words"]
+          and x["kjv_share"] <= s["max_query_kjv_share"]]  # fmt: skip
+    for q in qs:
+        ti = names.index(q)
+        pos = [i for i, x in enumerate(bq) if ti in topics_of(norm(x["text"]), c4, d["min_hits"])]
+        rng = np.random.default_rng([seed, key_seed(f"book:{q}")])
+        take = sorted(rng.choice(pos, min(pb["book_passages"], len(pos)), replace=False).tolist()) \
+            if pos else []  # fmt: skip
+        meta.append({"id": f"book|{q}", "topic": q, "kind": "book_pool", "caught": len(pos)})
+        for i in take:
+            add(f"book|{q}|{i}", q, norm(bq[i]["text"]), kind="book")
+    scan = load_scan(cfg_v4(cfg))
+    by_id = {r["work_id"]: r for r in rows}
+    want: dict[str, list[tuple[str, str, int]]] = {}
+    for e in d["eras"]:
+        works = [r["work_id"] for r in rows if r["era"] == e and not r["reprint"]
+                 and scan.get(r["work_id"], {}).get("state") == "done"]  # fmt: skip
+        for q in qs:
+            ti = names.index(q)
+            hits = [(w, h[0]) for w in works for h in scan[w]["hits"] if ti in h[1:]]
+            rng = np.random.default_rng([seed, key_seed(f"era:{q}:{e}")])
+            pick = rng.choice(len(hits), min(pb["era_passages"], len(hits)), replace=False) \
+                if hits else []  # fmt: skip
+            for i in pick:
+                w, pos = hits[int(i)]
+                want.setdefault(w, []).append((q, e, pos))
+    for w, items in want.items():
+        ps = passages(door.text_of(by_id[w]), s["passage_words"], s["min_passage_words"])
+        for q, e, pos in items:
+            add(f"era|{q}|{e}|{w}|{pos}", q, ps[pos], kind="era", era=e, work_id=w)
+    out(PB_JOBS).write_text("".join(json.dumps(j, ensure_ascii=False) + "\n" for j in jobs))
+    out(PB_META).write_text("".join(json.dumps(m) + "\n" for m in meta))
+    return dict(Counter(m.get("kind", "other") for m in meta))
+
+
+def majority(c: Counter) -> str | None:
+    sided = {k: v for k, v in c.items() if k != "NONE"}
+    if not sided:
+        return None
+    top = max(sided.values())
+    best = sorted(k for k, v in sided.items() if v == top)
+    return best[0] if len(best) == 1 else "TIE"
+
+
+def partb_report(cfg: dict, meta: list[dict], answers: list[dict]) -> tuple[dict, list[dict]]:
+    """Part B's tables (no text): the judge's agreement with reference writers per question
+    (bar on all and on opponent-reporting passages), the book's sides, each era's sides."""
+    pb, d = v4(cfg)["part_b"], settings(cfg)
+    m = {x["id"]: x for x in meta if x.get("kind") in ("ref", "book", "era")}
+    last = {a["id"]: a for a in answers if a["id"] in m}
+    got, bad = {}, []
+    for i, a in last.items():
+        v = part_b_parse(a["reply"], m[i]["topic"])
+        if v is None:
+            bad.append(a)
+        else:
+            got[i] = v
+    res: dict = {}
+    for q in d["part_b"]["controversies"]:
+        ref = [(x, got[i]) for i, x in m.items() if x["topic"] == q and x["kind"] == "ref"
+               and i in got]  # fmt: skip
+        opp = [(x, v) for x, v in ref if x["opponent"]]
+        agree = sum(v == x["side"] for x, v in ref)
+        agree_o = sum(v == x["side"] for x, v in opp)
+        by_side = {}
+        for side in pb["references"][q]:
+            xs = [(x, v) for x, v in ref if x["side"] == side]
+            by_side[side] = {"n": len(xs), "agree": sum(v == side for _, v in xs),
+                             "answers": dict(Counter(v for _, v in xs))}  # fmt: skip
+        rate = round(agree / len(ref), 3) if ref else None
+        rate_o = round(agree_o / len(opp), 3) if opp else None
+        passed = bool(ref and opp and rate >= pb["judge_bar"] and rate_o >= pb["judge_bar"])
+        book = Counter(got[i] for i, x in m.items() if x["topic"] == q and x["kind"] == "book"
+                       and i in got)  # fmt: skip
+        pool = next((x["caught"] for x in meta if x["id"] == f"book|{q}"), None)
+        eras = {}
+        for e in d["eras"]:
+            c = Counter(got[i] for i, x in m.items() if x["topic"] == q and x["kind"] == "era"
+                        and x["era"] == e and i in got)  # fmt: skip
+            eras[e] = {"answers": dict(c), "n": sum(c.values()), "majority": majority(c)}
+        bm = majority(book)
+        res[q] = {"reference": {"n": len(ref), "agree": agree, "rate": rate,
+                                "opponent_n": len(opp), "opponent_agree": agree_o,
+                                "opponent_rate": rate_o, "by_side": by_side,
+                                "passed": passed},
+                  "book": {"caught_by_rule": pool, "read": sum(book.values()),
+                           "answers": dict(book), "majority": bm},
+                  "eras": eras,
+                  "book_matches_era": {e: (bm is not None and bm == x["majority"])
+                                       for e, x in eras.items()}}  # fmt: skip
+    readable = [q for q, x in res.items() if x["reference"]["passed"]]
+    match = {
+        e: sum(
+            res[q]["book_matches_era"][e]
+            for q in readable
+            if res[q]["book"]["majority"] not in (None, "TIE")
+        )
+        for e in d["eras"]
+    }
+    counts = {"questions": len(m), "answered": len(got), "unreadable": len(bad),
+              "unanswered": len(m) - len(last)}  # fmt: skip
+    ref_all = [(x, got[i]) for i, x in m.items() if x["kind"] == "ref" and i in got]
+    pooled = round(sum(v == x["side"] for x, v in ref_all) / len(ref_all), 3) if ref_all else None
+    return {"judging": JUDGING, "counts": counts, "complete": counts["answered"] ==
+            counts["questions"], "judge_bar": pb["judge_bar"], "pooled_reference_rate": pooled,
+            "readable_questions": readable, "book_matches_era_on_readable": match,
+            "questions": res}, bad  # fmt: skip
+
+
+def partb_score(cfg: dict) -> int:
+    meta = read_jsonl(PB_META)
+    res, bad = partb_report(cfg, meta, read_jsonl(PB_ANSWERS))
+    out(LOGS / "debates3_partb_unparsed.jsonl").write_text(
+        "".join(json.dumps({"id": a["id"], "reply": a["reply"]}) + "\n" for a in bad))  # fmt: skip
+    chk = OUT / "check_v4.json"
+    gate = json.loads(chk.read_text())["known_answer"]["passed"] if chk.exists() else None
+    res = {
+        "part_a_passed": gate,
+        **({"gate": PB_NO_GATE} if gate is False else {}),
+        "unreadable_works": [x["id"] for x in meta if x.get("unreadable")],
+        **res,
+    }
+    write(OUT / "partb_v4.json", stamp(res, cfg))
+    print(json.dumps({"counts": res["counts"], "readable": res["readable_questions"],
+                      "match": res["book_matches_era_on_readable"],
+                      "ref": {q: x["reference"]["rate"] for q, x in res["questions"].items()},
+                      "book": {q: x["book"]["answers"] for q, x in res["questions"].items()}},
+                     indent=1))  # fmt: skip
+    return 0 if res["complete"] else 1
+
+
+# ------------------------------------------------------------------------------------ v4: Vogel
+def marker_counts(low: str, compiled: dict[str, re.Pattern]) -> dict[str, int]:
+    return {m: sum(1 for _ in p.finditer(low)) for m, p in compiled.items()}
+
+
+def rate_of(counts: dict[str, int], words: int) -> dict[str, float]:
+    return {m: round(c / max(words, 1) * 1e5, 3) for m, c in counts.items()}
+
+
+def body_jsd(a: dict[str, int], b: dict[str, int], alpha: float) -> float:
+    keys = sorted(a)
+    return jsd(shares(np.array([a[k] for k in keys], dtype=float), alpha),
+               shares(np.array([b[k] for k in keys], dtype=float), alpha))  # fmt: skip
+
+
+def vogel_outcome(dist: dict[str, dict[str, float]], check: bool) -> str:
+    """The card's reading: the old orthodox case (B1 as near B3 as B2), period-specific (B1 apart
+    from B3 and the book nearest B1), or neither."""
+    if not check:
+        return "not readable: the markers do not pick out the debate"
+    b1 = "b1_anti_universalist_1775_1829"
+    b2, b3 = "b2_universalist_1783_1824", "b3_eternal_punishment_1665_1740"
+    if dist[b1][b3] <= dist[b1][b2]:
+        return (
+            "old case: American anti-Universalist writing carries the markers like "
+            "1665-1740 writing"
+        )
+    near = min((k for k in dist["book"] if k != "book"), key=lambda k: dist["book"][k])
+    if near == b1:
+        return "period-specific: B1 stands apart from B3 and the book is nearest B1"
+    return f"neither: B1 stands apart from B3 but the book is nearest {near}"
+
+
+def vogel(cfg: dict, rows: list[dict]) -> dict:
+    from semantic.search import bom_queries
+
+    vg, d, s = v4(cfg)["vogel"], settings(cfg), cfg["semantic"]
+    comp = {m: re.compile(x["re"]) for m, x in vg["markers"].items()}
+    book_text = norm(" ".join(q["text"] for q in bom_queries(s["passage_words"])))
+    bodies: dict[str, dict] = {}
+    bc = marker_counts(book_text, comp)
+    bw = len(book_text.split())
+    bodies["book"] = {"works": 1, "words": bw, "counts": bc, "per_100k": rate_of(bc, bw)}
+    wr = work_rows({w for ws in vg["bodies"].values() for w in ws})
+    for name, ws in vg["bodies"].items():
+        tot, words, per = Counter(), 0, {}
+        for w in ws:
+            if w not in wr:
+                per[w] = {"state": "unreadable"}
+                continue
+            low = norm(door.text_of(wr[w]))
+            c, n = marker_counts(low, comp), len(low.split())
+            tot.update(c)
+            words += n
+            per[w] = {"year": wr[w]["year"], "words": n, "markers": sum(c.values()),
+                      "present": sum(v > 0 for v in c.values())}  # fmt: skip
+        cc = {m: tot[m] for m in comp}
+        bodies[name] = {"works": len(ws), "words": words, "counts": cc,
+                        "per_100k": rate_of(cc, words), "per_work": per}  # fmt: skip
+    for name, era in vg["general"].items():
+        pool = [r for r in rows if r["era"] == era and not r["reprint"]]
+        _shuffle(pool, {"seed": v4(cfg)["seed"]}, f"vogel:{name}")
+        tot, words, used = Counter(), 0, []
+        for r in pool:
+            if len(used) >= vg["general_works"]:
+                break
+            try:
+                low = " ".join(norm(door.text_of(r)).split()[: vg["general_words"]])
+            except OSError:
+                continue
+            tot.update(marker_counts(low, comp))
+            words += len(low.split())
+            used.append(r["work_id"])
+        cc = {m: tot[m] for m in comp}
+        bodies[name] = {"works": len(used), "words": words, "counts": cc,
+                        "per_100k": rate_of(cc, words), "work_ids": used}  # fmt: skip
+    for b in bodies.values():
+        b["combined_per_100k"] = round(sum(b["counts"].values()) / max(b["words"], 1) * 1e5, 2)
+        b["markers_present"] = sum(v > 0 for v in b["counts"].values())
+    b1, b5 = bodies["b1_anti_universalist_1775_1829"], bodies["b5_print_1815_1829"]
+    ratio = b1["combined_per_100k"] / b5["combined_per_100k"] if b5["combined_per_100k"] else None
+    check = ratio is not None and ratio >= vg["check_ratio"]
+    names = list(bodies)
+    dist = {a: {b: round(body_jsd(bodies[a]["counts"], bodies[b]["counts"], d["alpha"]), 4)
+                for b in names} for a in names}  # fmt: skip
+    b3 = bodies["b3_eternal_punishment_1665_1740"]
+    return {
+        "source": "Vogel, 'Anti-Universalist Rhetoric in the Book of Mormon', in Metcalfe, ed., "
+                  "New Approaches to the Book of Mormon (1993), 21-52",
+        "markers": {m: {"page": x["page"]} for m, x in vg["markers"].items()},
+        "replication": {"in_book": sum(v > 0 for v in bc.values()), "of": len(comp),
+                        "absent_in_book": [m for m, v in bc.items() if v == 0]},
+        "bodies": bodies,
+        "check": {"b1_over_b5": round(ratio, 2) if ratio else None, "bar": vg["check_ratio"],
+                  "passed": bool(check)},
+        "distance": dist,
+        "book_nearest": min((k for k in names if k != "book"), key=lambda k: dist["book"][k]),
+        "book_has_b3_lacks": [m for m in comp if bc[m] > 0 and b3["counts"][m] == 0],
+        "outcome": vogel_outcome(dist, check),
+    }  # fmt: skip
+
+
 # ------------------------------------------------------------------------------------ driver
 def stamp(res: dict, cfg: dict) -> dict:
     res["settings_sha256"] = settings_hash(cfg)
@@ -1150,11 +1630,18 @@ def scan_state(rows: list[dict], scan: dict) -> dict:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     cmds = ["topics", "scan", "replicate", "check", "run", "precision", "precision-score",
-            "precision-agree", "partb", "partb-score", "secret-jobs", "secret-score"]  # fmt: skip
+            "precision-agree", "partb", "partb-score", "secret-jobs", "secret-score", "scan-v4",
+            "precision-v4", "precision-v4-score", "check-v4", "vogel"]  # fmt: skip
     ap.add_argument("cmd", choices=cmds)
+    ap.add_argument("--passing", action="store_true", help="scan-v4: only the rules that pass")
+    ap.add_argument("--all", action="store_true", help="check-v4: all 39 v4 rules (descriptive)")
     a = ap.parse_args(argv)
     cfg = config.load()
     d = settings(cfg)
+    if a.cmd == "precision-v4-score":
+        return precision_v4_score(cfg)
+    if a.cmd == "partb-score":
+        return partb_score(cfg)
     if a.cmd == "precision-score":
         return precision_score(cfg)
     if a.cmd == "precision-agree":
@@ -1180,6 +1667,51 @@ def main(argv: list[str] | None = None) -> int:
         write(OUT / "campbell_topics_v3.json", stamp(camp, cfg))
         return 0
     rows = library_rows(cfg)
+    if a.cmd == "scan-v4":
+        names = None
+        if a.passing:
+            names = json.loads((OUT / "precision_v4.json").read_text())["passing"]
+        scan = scan_library(cfg_v4(cfg, names), rows)
+        print(json.dumps(scan_state(rows, scan)))
+        return 0
+    if a.cmd == "precision-v4":
+        c4 = cfg_v4(cfg)
+        scan4 = load_scan(c4)
+        seen = {j["id"] for j in read_jsonl(PRECISION_JOBS)}
+        samples, counts = fresh_samples(c4, rows, scan4, rewritten(cfg), v4(cfg)["seed"], seen)
+        out(V4 / "precision_samples_v4.jsonl").write_text(
+            "".join(json.dumps(x) + "\n" for x in samples))  # fmt: skip
+        jobs = [{"id": x["id"], "prompt": judge_prompt(x["topic"], x["text"])} for x in samples]
+        out(V4_JOBS).write_text("".join(json.dumps(j) + "\n" for j in jobs))
+        write(OUT / "precision_v4.json", stamp({"post_hoc": POST_HOC, "samples": len(samples),
+              "rules_hash": rules_hash(c4), "hits_by_topic_era": counts,
+              "judged": "not run"}, cfg))  # fmt: skip
+        return 0
+    if a.cmd == "check-v4":
+        check_v4(cfg, rows, "all" if a.all else "passing")
+        return 0
+    if a.cmd == "partb":
+        print(json.dumps(partb_jobs(cfg, rows)))
+        return 0
+    if a.cmd == "vogel":
+        res = vogel(cfg, rows)
+        write(OUT / "vogel_v4.json", stamp(res, cfg))
+        print(
+            json.dumps(
+                {
+                    k: res[k]
+                    for k in (
+                        "replication",
+                        "check",
+                        "book_nearest",
+                        "book_has_b3_lacks",
+                        "outcome",
+                    )
+                },
+                indent=1,
+            )
+        )
+        return 0
     if a.cmd == "scan":
         scan = scan_library(cfg, rows)
         print(json.dumps(scan_state(rows, scan)))
@@ -1202,11 +1734,6 @@ def main(argv: list[str] | None = None) -> int:
         write(OUT / "precision_v3.json", stamp({"samples": len(samples), "hits_by_topic_era":
                                                 counts, "judged": "not run"}, cfg))  # fmt: skip
         return 0
-    if a.cmd in ("partb", "partb-score"):
-        chk_path = OUT / "check_v3.json"
-        if not chk_path.exists() or not json.loads(chk_path.read_text())["known_answer"]["passed"]:
-            raise SystemExit("Part B waits for Part A's known-answer check to pass")
-        raise SystemExit("Part B's reference writers are fixed on its own card first")
     eras = Eras(rows, scan, d, len(d["topics"]))
     path = OUT / "check_v3.json"
     chk = None

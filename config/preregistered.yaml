@@ -3279,6 +3279,116 @@ lab:                              # the research lab (exploratory tooling; reads
       judge_bar: 0.85              # the judge's own check: agreement with positions on record, on reference passages
       reference_passages: 15       # reference passages per writer and controversy at most (seeded)
       book_passages: 40            # book passages per controversy at most (seeded)
+  debates3_v4:                     # BOM-103 What's left (2026-12-04; lab; POST HOC: rules rewritten after reading precision_v3): card data/private/lab/owner/2026-12-04-debates-whats-left/card.md; every other Part A setting is lab.debates3's, unchanged
+    seed: 20261204                 # fresh precision sample, Part B and Vogel draws
+    min_rule_hits: 60              # a rule with fewer hits in the whole library is dropped from Part A (too rare for a profile)
+    # Topic rules, rewritten once (37) or kept (trinity, regeneration). A group is a pattern (must match once)
+    # or [pattern, n] (must match at least n times in the 128-word passage). min_hits (2) still applies.
+    topics:
+      infant_baptism: [['\bbapti[sz]|\bpa?edobapt', 2], '\binfan(t|ts|cy)\b|little children|young children|\bpa?edobapt']
+      ordination: [['\bordain(ed|ing)? (him|them|elders|priests|ministers|deacons|bishops|teachers|pastors|presbyters)|\bordination|(laying|lay|imposition) (on )?of (the )?hands|holy orders', 2], '\bpriests?\b|\belders?\b|\bministers?\b|\bdeacons?\b|\bbishops?\b|\bpastors?\b|presbyter|\bministry\b']
+      trinity: ['godhead|trinity|three persons|\bone god\b|eternal father|father and (the )?son|son of the (eternal )?father|three in one|unity of (the )?god']
+      regeneration: ['born again|born of (god|the spirit|water)|new creatures?|mighty change|regenerat|change of heart|new birth|new heart']
+      repentance: [['\brepent', 2], '\bsins?\b|\bforgive|\bremission|\bpardon|\bsorrow|\bturn(ed|eth)? (from|unto|to the lord)|reform']
+      justification: [['\bjustif(y|ied|ieth|ication)|antinomian|imputed righteousness', 2], '\bfaith\b|\bworks\b|\bgrace\b|righteousness|\blaw\b|imput|\bmerit']
+      fall_of_man: [['fall of (man|adam|our first parents|mankind)|\bfallen (state|nature|man|men|condition|race|creatures?)|original sin|first parents|\bthe fall\b|adam.?s (sin|transgression|fall|disobedience)|in adam (all )?die|sin of adam|transgression of (our|adam)', 2], '\bsin\b|\bdeath\b|transgress|corrupt|deprav|guilt|nature']
+      atonement: [['aton(e|ed|ement|ing)\b|propitiat|expiat|satisfaction (for|to|of) (sin|divine|justice|god)|vicarious', 2], 'sacrific|\bsins?\b|\bdeath\b|\bblood\b|justice|redeem|redemption']
+      transubstantiation: [['transubstantiat|real presence|sacrament|lord.?s supper|eucharist|bread and (the )?wine|\bthe mass\b', 2], '\bbread\b|\bwine\b|\bbody\b|\bblood\b|\bcup\b|altar|elements|consecrat']
+      fasting: [['\bfast(ing|ed|s)\b|\bto fast\b|fast and pray|\bfast.?days?\b|days? of (fasting|humiliation)', 2], '\bpray|humbl|humiliation|abstain|abstinence|\bfood\b|\beat\b']
+      penance: [['\bpenances?\b|purgatory|\babsolution|auricular|confess(ion|ed|ing)? (to|of) (a |the )?priest|(sale of|papal|plenary) indulgences?|indulgences? (granted|sold)', 2], '\bsins?\b|priest|church|penitent|\bpope|popish|romish|pardon|satisf']
+      church_government: [['episcopa|presbyter|prelac|prelate|congregational|independen(cy|ts)|synod|classis|church.government|government of the church|church discipline|discipline of the church|excommunicat', 2], 'govern|discipline|authority|\bpower\b|\boffice|officers|\bruling|\brule\b|elders|bishops']
+      religious_experience: [['experimental religion|religious experience|christian experience|experience of (grace|religion|the (love|power|mercy) of god)|\bconver(sion|ted)\b|born again|felt (the|his|my|our|their) (love|power|spirit|pardon|joy)|sins? (were|was) forgiven|joy unspeakable|filled with (joy|the holy (spirit|ghost)|love)|overcome (with|by) (the )?(spirit|joy)|ecsta|\btrance\b|found peace|peace (in|with) (god|believing)', 2], '\bfelt\b|\bfeel|\bjoy\b|\bpeace\b|\bheart\b|\bsoul\b|distress|convict']
+      call_to_ministry: [['call(ed|ing)? (of god )?(to|unto) (the ministry|preach|the work|the office|the holy)|called of god|inward call|sent (forth )?to preach|call to preach|called (to be|unto) (a |an )?(minister|preacher|priest|apostle|teacher)', 2], '\bminist|\bpreach|\bgospel|\bpulpit']
+      general_resurrection: [['resurrection|the dead (shall|will|must) (be raised|rise|arise|come forth)|bod(y|ies) (shall|will|must) (be raised|rise|arise)', 2], 'resurrection of (the )?(dead|body|bodies|just|unjust|flesh|wicked|righteous|all|mankind)|general resurrection|the dead (shall|will|must)|bod(y|ies) (shall|will|must) (be raised|rise|arise)|\bgraves?\b|last day|judgment']
+      eternal_punishment: [['(endless|eternal|everlasting|never.?ending|unquenchable) (torments?|punishments?|misery|fire|burnings?|damnation|destruction|woe|wrath)|\bhell\b|damnation|lake of fire|worm (that )?dieth not|fire (that )?(is not|never shall be|shall never be) quenched', 2], 'torment|punish|misery|\bfire\b|damn|\bhell\b|wicked|sinners']
+      who_may_baptize: [['(authority|power|right|commission|lawful|authori[sz]ed|ordained|qualified|empowered|called) (\w+ ){0,3}to bapti[sz]|(lay(men|man)?|deacons?|women|midwives|private persons|unordained) (\w+ ){0,3}bapti[sz]|bapti[sz](ed|ing|m)? by (a |an )?(lay|layman|laymen|women|midwife|heretic|unordained|deacon|private)|valid(ity)? (of |\w+ ){0,3}bapti|administrators? of bapti|proper administrator', 1], ['\bbapti[sz]', 2]]
+      freemasonry: [['free.?mason|\bmason(ry|ic|s)\b|secret societ|secret combination|anti.?mason', 2], '\boaths?\b|\bsecret|lodge|initiat|sworn|\bsigns?\b|brethren|fraternity|\border\b']
+      republican_government: [['republic|monarch(y|ies|ical)|form of government|(civil|free|arbitrary|despotic|regal|kingly) government|tyran|despot|absolute power|voice of the people|consent of the (people|governed)|elective|elected (by|of) the people|hereditary', 2], '\bkings?\b|\bpeople\b|\brights\b|liberty|freedom|govern|\brulers?\b|constitution']
+      rights_of_man: [['\brights\b|\bliberty\b|\bliberties\b|\bfreedom\b|\bequality\b|tolerat|inalienable|unalienable|liberty of conscience|natural rights', 2], '\bcivil\b|religious liberty|conscience|\bpeople\b|government|magistrat|\blaws?\b|constitution|oppress|tyran|persecut|\bnatural\b']
+      universal_salvation: [['universalis(m|ts?)\b|universal (salvation|restoration|redemption)|(restoration|restitution) of all|all (men|mankind) (shall|will|must|should) (finally )?be saved|final (restoration|salvation of all)|no hell\b|endless (torment|misery|punishment)|future punishment|salvation of all (men|mankind)', 2], '\bsaved?\b|salvation|\bhell\b|damn|punish|torment|misery']
+      free_will_predestination: [['free.?(will|agency|agents?)\b|predestinat|\belection\b|reprobat|eternal decrees?|decrees? of (god|election|reprobation)|foreordain|particular redemption|irresistible grace|arminian|calvinis|sovereign grace|absolute decree|unconditional', 2]]
+      paid_clergy: [['priestcraft|hireling|for hire\b|for (filthy )?lucre|for gain\b|for money|\bsalar(y|ies)\b|\btithes?\b|maintenance of (the )?(ministers|ministry|clergy)|stipend|(support|maintain)(ed|ing)? (\w+ ){0,2}(ministers|ministry|clergy|preachers)|preach(ing)? for (hire|money|gain)', 2], '\bpriests?\b|\bpreach|\bministers?\b|\bministry\b|clergy|parson']
+      revelation_ceased: [['(revelations?|miracles?|gifts?|prophec(y|ies)|tongues|visions?|inspiration)( \w+){0,4} (have|has|had|are|is|were|was) (now )?(ceased|done away|at an end|no more)|(ceased|cessation of|done away)( \w+){0,3} (miracles|revelation|gifts|prophecy|tongues|inspiration)|age of miracles|new revelations?|immediate revelation|continuation of (miracles|gifts|revelation)|extraordinary gifts|miraculous gifts', 1], ['revelation|miracle|\bgifts?\b|prophe|inspir|tongues', 2]]
+      gathering_israel: [['(gather|gathering|restor\w*|return|bring (back|again)|recall|conversion|calling) (\w+ ){0,3}(the )?(jews|israel|ten tribes|lost tribes|tribes of israel|house of israel|scattered)|restoration of (the )?(jews|israel)|(jews|israel) (shall|will) (be gathered|be restored|return)|their own land|land of (their fathers|promise)|lost tribes|ten tribes', 2], '\bjews?\b|israel|tribes|remnant|scattered|dispersed']
+      millennium: [['millenni|millenar|chiliast|thousand years|second (coming|advent)|fifth monarchy|personal reign|reign (of christ )?(up)?on (the )?earth|latter.?day glory', 2], 'reign|earth|kingdom|christ|glory|saints']
+      antitrinitarian: [['unitarian|socinian|\barr?ian(s|ism)?\b|antitrinitar|divinity of (christ|the son|jesus|our saviour)|deity of (christ|the son|jesus)|mere (man|creature)|very god|equal (with|to) (god|the father)|eternal son|created being', 2]]
+      inner_light: [['light within|inward light|inner light|light of christ|(given|giveth|lighteth) (to |unto )?every man|seed of god|that of god in (every|all)|universal light|inward (teacher|principle|word)|immediate (revelation|teaching|inspiration)', 2], '\blight\b|spirit|quaker|friends|within|inward|conscience']
+      popery: [['popery|popish|papist|papacy|\bpope\b|romish|church of rome|jesuit|antichrist|man of sin|mother of (harlots|abominations)|roman catholic|see of rome|bishop of rome|idolatr', 2]]
+      sabbath: [['sabbath|lord.?s day|seventh day|first day of the week', 2], 'keep|kept|holy|profan|break|observ|sanctif|\brest\b|labou?r|desecrat|\bmails?\b']
+      oaths_war: [['lawful(ness)? (of|to|for) (a christian|christians|war|swear|oaths?|bear arms|fight)|bear(ing)? arms|take up (their |the |our |his )?(arms|weapons)|defensive war|swear not at all|unlawful to swear|refus(e|ed|ing) to (swear|fight|take up)|(would|will|should) not (take up|fight|shed blood)', 2]]
+      soul_state: [['soul.?sleep|psychopannych|mortalis(m|ts?)\b|intermediate state|between death and (the )?(resurrection|judgment|judgement)|separate state|state of (the )?(soul|souls|spirits?|dead) (between|after death|after this life|in the interval)|sleep of the soul|souls? (sleep|sleepeth|sleeping) (with|in) the (body|grave)|immediately after death|departed spirits|spirits of (the )?(departed|dead)|annihilat(ed|ion) (at|after) death', 1], ['\bsouls?\b|\bspirits?\b|\bdeath\b|\bdead\b|resurrection', 2]]
+      deism_infidelity: [['\bdeis(m|ts?|tical)\b|infidel(s|ity)?\b|atheis|free.?think|age of reason|natural religion|there is no god|(deny|denieth|denied|denying) (the being of |the existence of )?(god|a god|revelation|the scriptures)|sceptic|skeptic', 2]]
+      temperance: [['intemperan|ardent spirits|strong drink|drunken|\bdrunk(ard|ards|enness)?\b|spirituous|\brum\b|whiske?y|distill|tippl|tavern|temperance (society|societies|cause|reform)|total abstinence', 2], 'drink|liquor|spirits|\bwine\b|tavern|intoxicat|sober|abstain|excess']
+      missions_bible_societies: [['missionar|bible societ|tract societ|\bmissions\b|missions? (to|among|station|school)|foreign missions?|propagat(e|ion|ing) (of )?the gospel|society for (the )?propagat|preach(ed|ing)? (the (word|gospel) )?(to|unto|among) (the )?(heathen|gentiles|natives|indians)|convert(ing|ed)? (the )?(heathen|indians|natives)|evangeliz', 2]]
+      revivals: [['\brevivals?\b|camp.?meetings?|protracted meeting|anxious (seat|bench|meeting)|(great|general|late) awakening|outpouring of the (holy )?spirit|pouring out of the spirit|(many|great numbers?|multitudes|hundreds|thousands) (were|was|have been) (converted|baptized|added|brought|awakened)|added (to|unto) the church|revival of religion|work of grace (in|among)', 2]]
+      slavery: [['\bslaves\b|\bslavery\b|slave.?trade|slaveholder|slave.?holding|\bnegro|\bafricans?\b|emancipat|abolition|man.?stealing|traffic in (men|human|slaves)', 2], 'negro|africa|master|owner|plantation|trade|bought|sold|\bfree\b|liberty|bondage|colou?r|\bblack']
+      marriage_divorce: [['divorc|polygam|plurality of wives|many wives|concubines?|second marriage|bigam|put(ting)? away (his |her |their |a )?wi(fe|ves)|marry(ing)? (again|another)', 2], 'wi(fe|ves)|husband|marr|adulter']
+      lay_preaching: [['lay.?preach|women (may |to |should |ought to )?preach|(tradesmen|cobblers|shoemakers|taylors|tailors|weavers|mechanicks?) (\w+ )?(preach|turned preachers)|unlearned (preachers|ministers|teachers)|(every|any) (man|one|member) may (preach|teach|prophesy)|gifted brethren|learned ministry|human learning|(un)?learned (\w+ )?(minister|ministers|ministry)|learning (is|be|was) (not )?(necessary|required|needful)|without (human )?learning', 2], 'preach|minist|teach|pulpit']
+    part_b:                        # Part B, run without Part A's gate if A misses (owner 2026-12-04; post hoc): reference writers fixed on the card
+      judge_model: sonnet
+      judge_bar: 0.85              # agreement with the writer's known side (NONE is a miss), overall and on the opponent-reporting passages, per question
+      reference_passages: 15       # per reference work, at most
+      opponent_passages: 5         # of which at most this many look like they report an opponent
+      book_passages: 40            # book passages per question at most (King James passages dropped, as Part A)
+      era_passages: 20             # per question and era, from non-reprint works of the rule set
+      opponent: '\bobject(ion|ions|ed|eth|s)?\b|\bthey (say|said|tell|affirm|hold|argue|plead|urge|object|will say)\b|\bsay they\b|\bsaith he\b|\bsays he\b|\b(our|his|their|the) (adversar|opponent)|\bit (is|was|will be|may be) (said|objected|urged|alleged)|\banswer(ed)?\b|\bpretend'
+      references:
+        infant_baptism:
+          FOR: ['tcp:A26959', 'internet_archive:candidreasonsfor00edwauoft']
+          AGAINST: ['tcp:A41783', 'tcp:A47391', 'institutional_books:AH51BU']
+        universal_salvation:
+          ALL: ['internet_archive:mysteryhidfromag00chau', 'internet_archive:univstora00winc', 'internet_archive:treatiseonatonema00ball']
+          NOT: ['internet_archive:inquiryconcernin00hopk', 'internet_archive:salvationofallme00edwa_0', 'tcp:N11620']
+        free_will_predestination:
+          FREE: ['tcp:A41481', 'internet_archive:bim_eighteenth-century_predestination-calmly-co_wesley-john_1786']
+          PREDESTINATION: ['tcp:A90293', 'tcp:A33748', 'internet_archive:carefulstrictinq1804edwa']
+        paid_clergy:
+          AGAINST: ['tcp:A50892', 'internet_archive:bim_eighteenth-century_tracts-on-tithes-i-bri_gough-john_1786']
+          FOR: ['tcp:A70871', 'tcp:A47743']
+        revelation_ceased:
+          CONTINUE: ['internet_archive:apologyfortruech00barc_2']
+          CEASED: ['tcp:A40785', 'tcp:N03978', 'internet_archive:enthusiasmofmeth00laviiala']
+        trinity:
+          TRINITARIAN: ['institutional_books:AH45X3', 'institutional_books:32044054747258']
+          ANTITRINITARIAN: ['internet_archive:historyofcorrupt02prieiala', 'institutional_books:32044054764840']
+        church_government:
+          EPISCOPAL: ['tcp:B13858', 'tcp:A59435']
+          PRESBYTERIAN: ['tcp:A57969', 'tcp:A42757']
+          CONGREGATIONAL: ['tcp:A80640', 'tcp:N01635']
+        republican_government:
+          KINGS: ['tcp:A41308']
+          JUDGES: ['tcp:A50955', 'tcp:A60214', 'tcp:N05197']
+    vogel:                         # Vogel 1993 (New Approaches, ch. 2, pp. 21-52): his anti-Universalist arguments as phrase markers, each with his page
+      check_ratio: 3               # B1's combined rate must be at least this times B5's, or the markers are too common to read
+      general_works: 100           # B4 and B5: seeded non-reprint works of the rule set
+      general_words: 60000         # at most this many words of each general work
+      markers:
+        eat_drink_merry: {page: 29, re: 'eat,? (and )?drink,? and be merry|let us eat and drink'}
+        few_stripes: {page: 28, re: 'few stripes'}
+        no_hell_no_devil: {page: 30, re: 'no hell|no devil|neither (hell|devil) nor (hell|devil)|neither devil nor hell'}
+        saved_in_sins: {page: 34, re: '(save|saved|saveth|redeem|redeemed|redeemeth) (\w+ ){0,2}in (their|his|our|your|thy) sins'}
+        die_in_sins: {page: 35, re: '\bd(ie|ies|ieth|ied|ying) in (their|his|your|thy|our|my) sins'}
+        lake_of_fire: {page: 36, re: 'lake of fire|fire and brimstone|ascendeth up for ever'}
+        unpardonable_sin: {page: 37, re: 'unpardonable sin|sin against the holy (ghost|spirit)|blasphemy against the holy (ghost|spirit)|deny(ing|eth)? the holy (ghost|spirit)'}
+        between_death_resurrection: {page: 38, re: 'between death and (the )?resurrection|great gulf|separate state'}
+        gnashing_outer_darkness: {page: 39, re: 'gnashing of teeth|outer darkness'}
+        restoration_to_happiness: {page: 40, re: '(restor(ed|ation)|restitution) (\w+ ){0,4}(to|unto) (holiness|happiness)|restoration of all|restitution of all'}
+        second_death: {page: 41, re: 'second death|spiritual death'}
+        justice_and_mercy: {page: 42, re: 'rob justice|demands of justice|cease to be (god|just)|justice (of god )?(must|will) be satisfied'}
+        infinite_atonement: {page: 43, re: 'infinite (atonement|sacrifice|evil|guilt|merit|demerit)|sin (is|be) (an )?infinite'}
+        probation: {page: 44, re: 'probationary (state|time)|state of probation|preparatory state|day of probation'}
+        endless_punishment: {page: 44, re: 'endless (torment|misery|punishment|damnation)|everlasting (punishment|damnation|destruction|misery|torment)|eternal (damnation|misery|torment|punishment)'}
+        unquenchable_fire: {page: 45, re: 'unquenchable fire|fire (that )?(is not|never shall be|shall never be|shall not be) quenched|worm (that )?dieth not'}
+        no_law_no_sin: {page: 46, re: 'no law,? (there is |there can be |there would be )?no sin|opposition in all things'}
+        free_agency: {page: 46, re: 'free agen(cy|ts?)\b|act for (themselves|himself|yourselves|ourselves)'}
+        natural_man: {page: 46, re: 'natural man is (an )?enem|carnal,? sensual,? and devilish|enemy to god'}
+      bodies:
+        b1_anti_universalist_1775_1829: ['tcp:N11046', 'tcp:N11620', 'internet_archive:inquiryconcernin00hopk', 'internet_archive:discourseconcern00emmorich', 'tcp:N14557', 'internet_archive:salvationofallme00edwa_0', 'institutional_books:32044069599595', 'institutional_books:32044069599322', 'institutional_books:32044054765052', 'institutional_books:32044054765045', 'institutional_books:32044073505802', 'institutional_books:32044054767694']
+        b2_universalist_1783_1824: ['internet_archive:mysteryhidfromag00chau', 'internet_archive:divineglory00chaurich', 'internet_archive:univstora00winc', 'internet_archive:calvinismimprove00hunt', 'institutional_books:32044020913000', 'internet_archive:treatiseonatonema00ball', 'institutional_books:AH6568', 'institutional_books:32044020912994']
+        b3_eternal_punishment_1665_1740: ['tcp:A45396', 'tcp:A61853', 'tcp:A29219', 'tcp:A57937', 'tcp:A61219', 'tcp:N02941', 'tcp:N30277']
+      general:
+        b4_print_1700_1769: E3
+        b5_print_1815_1829: E6
   utoaztecan:                      # BOM-117 (lab): Uto-Aztecan against Hebrew, Aramaic, Egyptian (card 2026-11-22-uto-aztecan-redesign); no Book of Mormon text
     seed: 20261122
     his_way:                       # step 1: Stubbs 2015 (private copy), his sets checked against his own Appendix A

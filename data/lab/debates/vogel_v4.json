@@ -1,0 +1,797 @@
+{
+ "source": "Vogel, 'Anti-Universalist Rhetoric in the Book of Mormon', in Metcalfe, ed., New Approaches to the Book of Mormon (1993), 21-52",
+ "markers": {
+  "eat_drink_merry": {
+   "page": 29
+  },
+  "few_stripes": {
+   "page": 28
+  },
+  "no_hell_no_devil": {
+   "page": 30
+  },
+  "saved_in_sins": {
+   "page": 34
+  },
+  "die_in_sins": {
+   "page": 35
+  },
+  "lake_of_fire": {
+   "page": 36
+  },
+  "unpardonable_sin": {
+   "page": 37
+  },
+  "between_death_resurrection": {
+   "page": 38
+  },
+  "gnashing_outer_darkness": {
+   "page": 39
+  },
+  "restoration_to_happiness": {
+   "page": 40
+  },
+  "second_death": {
+   "page": 41
+  },
+  "justice_and_mercy": {
+   "page": 42
+  },
+  "infinite_atonement": {
+   "page": 43
+  },
+  "probation": {
+   "page": 44
+  },
+  "endless_punishment": {
+   "page": 44
+  },
+  "unquenchable_fire": {
+   "page": 45
+  },
+  "no_law_no_sin": {
+   "page": 46
+  },
+  "free_agency": {
+   "page": 46
+  },
+  "natural_man": {
+   "page": 46
+  }
+ },
+ "replication": {
+  "in_book": 19,
+  "of": 19,
+  "absent_in_book": []
+ },
+ "bodies": {
+  "book": {
+   "works": 1,
+   "words": 276143,
+   "counts": {
+    "eat_drink_merry": 2,
+    "few_stripes": 1,
+    "no_hell_no_devil": 2,
+    "saved_in_sins": 5,
+    "die_in_sins": 5,
+    "lake_of_fire": 10,
+    "unpardonable_sin": 5,
+    "between_death_resurrection": 2,
+    "gnashing_outer_darkness": 2,
+    "restoration_to_happiness": 1,
+    "second_death": 14,
+    "justice_and_mercy": 9,
+    "infinite_atonement": 3,
+    "probation": 9,
+    "endless_punishment": 28,
+    "unquenchable_fire": 3,
+    "no_law_no_sin": 1,
+    "free_agency": 5,
+    "natural_man": 4
+   },
+   "per_100k": {
+    "eat_drink_merry": 0.724,
+    "few_stripes": 0.362,
+    "no_hell_no_devil": 0.724,
+    "saved_in_sins": 1.811,
+    "die_in_sins": 1.811,
+    "lake_of_fire": 3.621,
+    "unpardonable_sin": 1.811,
+    "between_death_resurrection": 0.724,
+    "gnashing_outer_darkness": 0.724,
+    "restoration_to_happiness": 0.362,
+    "second_death": 5.07,
+    "justice_and_mercy": 3.259,
+    "infinite_atonement": 1.086,
+    "probation": 3.259,
+    "endless_punishment": 10.14,
+    "unquenchable_fire": 1.086,
+    "no_law_no_sin": 0.362,
+    "free_agency": 1.811,
+    "natural_man": 1.449
+   },
+   "combined_per_100k": 40.2,
+   "markers_present": 19
+  },
+  "b1_anti_universalist_1775_1829": {
+   "works": 12,
+   "words": 749144,
+   "counts": {
+    "eat_drink_merry": 3,
+    "few_stripes": 2,
+    "no_hell_no_devil": 6,
+    "saved_in_sins": 3,
+    "die_in_sins": 27,
+    "lake_of_fire": 131,
+    "unpardonable_sin": 20,
+    "between_death_resurrection": 18,
+    "gnashing_outer_darkness": 58,
+    "restoration_to_happiness": 15,
+    "second_death": 133,
+    "justice_and_mercy": 9,
+    "infinite_atonement": 133,
+    "probation": 23,
+    "endless_punishment": 704,
+    "unquenchable_fire": 139,
+    "no_law_no_sin": 1,
+    "free_agency": 41,
+    "natural_man": 3
+   },
+   "per_100k": {
+    "eat_drink_merry": 0.4,
+    "few_stripes": 0.267,
+    "no_hell_no_devil": 0.801,
+    "saved_in_sins": 0.4,
+    "die_in_sins": 3.604,
+    "lake_of_fire": 17.487,
+    "unpardonable_sin": 2.67,
+    "between_death_resurrection": 2.403,
+    "gnashing_outer_darkness": 7.742,
+    "restoration_to_happiness": 2.002,
+    "second_death": 17.754,
+    "justice_and_mercy": 1.201,
+    "infinite_atonement": 17.754,
+    "probation": 3.07,
+    "endless_punishment": 93.974,
+    "unquenchable_fire": 18.555,
+    "no_law_no_sin": 0.133,
+    "free_agency": 5.473,
+    "natural_man": 0.4
+   },
+   "per_work": {
+    "tcp:N11046": {
+     "year": 1775,
+     "words": 5021,
+     "markers": 0,
+     "present": 0
+    },
+    "tcp:N11620": {
+     "year": 1776,
+     "words": 15356,
+     "markers": 35,
+     "present": 8
+    },
+    "internet_archive:inquiryconcernin00hopk": {
+     "year": 1783,
+     "words": 66202,
+     "markers": 139,
+     "present": 9
+    },
+    "internet_archive:discourseconcern00emmorich": {
+     "year": 1783,
+     "words": 23438,
+     "markers": 17,
+     "present": 4
+    },
+    "tcp:N14557": {
+     "year": 1784,
+     "words": 7730,
+     "markers": 23,
+     "present": 4
+    },
+    "internet_archive:salvationofallme00edwa_0": {
+     "year": 1790,
+     "words": 143973,
+     "markers": 310,
+     "present": 10
+    },
+    "institutional_books:32044069599595": {
+     "year": 1805,
+     "words": 174405,
+     "markers": 339,
+     "present": 13
+    },
+    "institutional_books:32044069599322": {
+     "year": 1821,
+     "words": 24416,
+     "markers": 39,
+     "present": 9
+    },
+    "institutional_books:32044054765052": {
+     "year": 1825,
+     "words": 51048,
+     "markers": 112,
+     "present": 11
+    },
+    "institutional_books:32044054765045": {
+     "year": 1825,
+     "words": 138777,
+     "markers": 179,
+     "present": 11
+    },
+    "institutional_books:32044073505802": {
+     "year": 1827,
+     "words": 57961,
+     "markers": 131,
+     "present": 12
+    },
+    "institutional_books:32044054767694": {
+     "year": 1829,
+     "words": 40817,
+     "markers": 145,
+     "present": 11
+    }
+   },
+   "combined_per_100k": 196.09,
+   "markers_present": 19
+  },
+  "b2_universalist_1783_1824": {
+   "works": 8,
+   "words": 640656,
+   "counts": {
+    "eat_drink_merry": 1,
+    "few_stripes": 1,
+    "no_hell_no_devil": 1,
+    "saved_in_sins": 0,
+    "die_in_sins": 3,
+    "lake_of_fire": 77,
+    "unpardonable_sin": 26,
+    "between_death_resurrection": 1,
+    "gnashing_outer_darkness": 9,
+    "restoration_to_happiness": 25,
+    "second_death": 96,
+    "justice_and_mercy": 2,
+    "infinite_atonement": 45,
+    "probation": 6,
+    "endless_punishment": 289,
+    "unquenchable_fire": 40,
+    "no_law_no_sin": 0,
+    "free_agency": 14,
+    "natural_man": 1
+   },
+   "per_100k": {
+    "eat_drink_merry": 0.156,
+    "few_stripes": 0.156,
+    "no_hell_no_devil": 0.156,
+    "saved_in_sins": 0.0,
+    "die_in_sins": 0.468,
+    "lake_of_fire": 12.019,
+    "unpardonable_sin": 4.058,
+    "between_death_resurrection": 0.156,
+    "gnashing_outer_darkness": 1.405,
+    "restoration_to_happiness": 3.902,
+    "second_death": 14.985,
+    "justice_and_mercy": 0.312,
+    "infinite_atonement": 7.024,
+    "probation": 0.937,
+    "endless_punishment": 45.11,
+    "unquenchable_fire": 6.244,
+    "no_law_no_sin": 0.0,
+    "free_agency": 2.185,
+    "natural_man": 0.156
+   },
+   "per_work": {
+    "internet_archive:mysteryhidfromag00chau": {
+     "year": 1784,
+     "words": 118349,
+     "markers": 94,
+     "present": 9
+    },
+    "internet_archive:divineglory00chaurich": {
+     "year": 1783,
+     "words": 5009,
+     "markers": 1,
+     "present": 1
+    },
+    "internet_archive:univstora00winc": {
+     "year": 1792,
+     "words": 83292,
+     "markers": 136,
+     "present": 10
+    },
+    "internet_archive:calvinismimprove00hunt": {
+     "year": 1796,
+     "words": 89114,
+     "markers": 26,
+     "present": 4
+    },
+    "institutional_books:32044020913000": {
+     "year": 1804,
+     "words": 55730,
+     "markers": 95,
+     "present": 9
+    },
+    "internet_archive:treatiseonatonema00ball": {
+     "year": 1811,
+     "words": 77287,
+     "markers": 58,
+     "present": 7
+    },
+    "institutional_books:AH6568": {
+     "year": 1818,
+     "words": 132907,
+     "markers": 165,
+     "present": 7
+    },
+    "institutional_books:32044020912994": {
+     "year": 1824,
+     "words": 78968,
+     "markers": 62,
+     "present": 12
+    }
+   },
+   "combined_per_100k": 99.43,
+   "markers_present": 17
+  },
+  "b3_eternal_punishment_1665_1740": {
+   "works": 7,
+   "words": 203657,
+   "counts": {
+    "eat_drink_merry": 1,
+    "few_stripes": 0,
+    "no_hell_no_devil": 19,
+    "saved_in_sins": 0,
+    "die_in_sins": 11,
+    "lake_of_fire": 36,
+    "unpardonable_sin": 3,
+    "between_death_resurrection": 3,
+    "gnashing_outer_darkness": 12,
+    "restoration_to_happiness": 0,
+    "second_death": 22,
+    "justice_and_mercy": 1,
+    "infinite_atonement": 5,
+    "probation": 0,
+    "endless_punishment": 186,
+    "unquenchable_fire": 20,
+    "no_law_no_sin": 0,
+    "free_agency": 1,
+    "natural_man": 0
+   },
+   "per_100k": {
+    "eat_drink_merry": 0.491,
+    "few_stripes": 0.0,
+    "no_hell_no_devil": 9.329,
+    "saved_in_sins": 0.0,
+    "die_in_sins": 5.401,
+    "lake_of_fire": 17.677,
+    "unpardonable_sin": 1.473,
+    "between_death_resurrection": 1.473,
+    "gnashing_outer_darkness": 5.892,
+    "restoration_to_happiness": 0.0,
+    "second_death": 10.802,
+    "justice_and_mercy": 0.491,
+    "infinite_atonement": 2.455,
+    "probation": 0.0,
+    "endless_punishment": 91.33,
+    "unquenchable_fire": 9.82,
+    "no_law_no_sin": 0.0,
+    "free_agency": 0.491,
+    "natural_man": 0.0
+   },
+   "per_work": {
+    "tcp:A45396": {
+     "year": 1665,
+     "words": 23170,
+     "markers": 58,
+     "present": 6
+    },
+    "tcp:A61853": {
+     "year": 1672,
+     "words": 59932,
+     "markers": 20,
+     "present": 9
+    },
+    "tcp:A29219": {
+     "year": 1678,
+     "words": 74965,
+     "markers": 163,
+     "present": 11
+    },
+    "tcp:A57937": {
+     "year": 1694,
+     "words": 4224,
+     "markers": 5,
+     "present": 2
+    },
+    "tcp:A61219": {
+     "year": 1697,
+     "words": 6780,
+     "markers": 5,
+     "present": 2
+    },
+    "tcp:N02941": {
+     "year": 1732,
+     "words": 30440,
+     "markers": 57,
+     "present": 10
+    },
+    "tcp:N30277": {
+     "year": 1740,
+     "words": 4146,
+     "markers": 12,
+     "present": 3
+    }
+   },
+   "combined_per_100k": 157.13,
+   "markers_present": 13
+  },
+  "b4_print_1700_1769": {
+   "works": 100,
+   "words": 1635768,
+   "counts": {
+    "eat_drink_merry": 1,
+    "few_stripes": 0,
+    "no_hell_no_devil": 2,
+    "saved_in_sins": 0,
+    "die_in_sins": 1,
+    "lake_of_fire": 18,
+    "unpardonable_sin": 24,
+    "between_death_resurrection": 8,
+    "gnashing_outer_darkness": 8,
+    "restoration_to_happiness": 0,
+    "second_death": 21,
+    "justice_and_mercy": 0,
+    "infinite_atonement": 2,
+    "probation": 0,
+    "endless_punishment": 48,
+    "unquenchable_fire": 1,
+    "no_law_no_sin": 0,
+    "free_agency": 6,
+    "natural_man": 1
+   },
+   "per_100k": {
+    "eat_drink_merry": 0.061,
+    "few_stripes": 0.0,
+    "no_hell_no_devil": 0.122,
+    "saved_in_sins": 0.0,
+    "die_in_sins": 0.061,
+    "lake_of_fire": 1.1,
+    "unpardonable_sin": 1.467,
+    "between_death_resurrection": 0.489,
+    "gnashing_outer_darkness": 0.489,
+    "restoration_to_happiness": 0.0,
+    "second_death": 1.284,
+    "justice_and_mercy": 0.0,
+    "infinite_atonement": 0.122,
+    "probation": 0.0,
+    "endless_punishment": 2.934,
+    "unquenchable_fire": 0.061,
+    "no_law_no_sin": 0.0,
+    "free_agency": 0.367,
+    "natural_man": 0.061
+   },
+   "work_ids": [
+    "tcp:N08313",
+    "tcp:N00759",
+    "tcp:N01212",
+    "tcp:N02554",
+    "tcp:A50145",
+    "tcp:N04758",
+    "tcp:N04696",
+    "tcp:N04719",
+    "tcp:N01479",
+    "tcp:B01624",
+    "tcp:A52800",
+    "tcp:N06038",
+    "tcp:N05699",
+    "tcp:K077667.000",
+    "tcp:A39515",
+    "tcp:N03638",
+    "tcp:N03500",
+    "tcp:N06514",
+    "tcp:A62635",
+    "tcp:N02150",
+    "tcp:A24695",
+    "tcp:A57682",
+    "tcp:N06369",
+    "tcp:N02663",
+    "tcp:N06990",
+    "tcp:N01008",
+    "tcp:N04195",
+    "tcp:N02129",
+    "tcp:N03817",
+    "tcp:A61142",
+    "tcp:N03464",
+    "tcp:A50181",
+    "tcp:K044643.000",
+    "tcp:A96358",
+    "tcp:N01037",
+    "tcp:N04643",
+    "tcp:N07592",
+    "tcp:N03538",
+    "tcp:N01483",
+    "tcp:N04711",
+    "tcp:N30104",
+    "tcp:N30196",
+    "tcp:N03398",
+    "tcp:N05511",
+    "tcp:N01945",
+    "tcp:N05616",
+    "tcp:A59893",
+    "tcp:N01872",
+    "tcp:N05267",
+    "tcp:N04695",
+    "tcp:N02338",
+    "tcp:N01109",
+    "tcp:N05646",
+    "tcp:N02857",
+    "tcp:K107084.000",
+    "tcp:N05390",
+    "tcp:N03188",
+    "tcp:N04004",
+    "tcp:B09870",
+    "tcp:N00981",
+    "tcp:K041393.000",
+    "tcp:N05113",
+    "tcp:A42366",
+    "tcp:N02753",
+    "tcp:N03435",
+    "tcp:N05845",
+    "tcp:N02761",
+    "tcp:N06116",
+    "tcp:N06995",
+    "tcp:N02186",
+    "tcp:N01969",
+    "tcp:N02539",
+    "tcp:N01130",
+    "tcp:N05802",
+    "tcp:N00766",
+    "tcp:N07081",
+    "tcp:N00777",
+    "tcp:N02598",
+    "tcp:N01161",
+    "tcp:N08514",
+    "tcp:N03741",
+    "tcp:N07021",
+    "tcp:N29941",
+    "tcp:N01500",
+    "tcp:N00925",
+    "tcp:N08742",
+    "tcp:N04188",
+    "tcp:N01628",
+    "tcp:A29356",
+    "tcp:N01840",
+    "tcp:N07947",
+    "tcp:A49846",
+    "tcp:A93044",
+    "tcp:N01635",
+    "tcp:N02487",
+    "tcp:N04601",
+    "tcp:A53735",
+    "tcp:N01446",
+    "tcp:N04872",
+    "tcp:N04425"
+   ],
+   "combined_per_100k": 8.62,
+   "markers_present": 13
+  },
+  "b5_print_1815_1829": {
+   "works": 100,
+   "words": 3893255,
+   "counts": {
+    "eat_drink_merry": 6,
+    "few_stripes": 0,
+    "no_hell_no_devil": 2,
+    "saved_in_sins": 1,
+    "die_in_sins": 1,
+    "lake_of_fire": 20,
+    "unpardonable_sin": 12,
+    "between_death_resurrection": 18,
+    "gnashing_outer_darkness": 24,
+    "restoration_to_happiness": 8,
+    "second_death": 29,
+    "justice_and_mercy": 4,
+    "infinite_atonement": 8,
+    "probation": 13,
+    "endless_punishment": 407,
+    "unquenchable_fire": 12,
+    "no_law_no_sin": 0,
+    "free_agency": 30,
+    "natural_man": 2
+   },
+   "per_100k": {
+    "eat_drink_merry": 0.154,
+    "few_stripes": 0.0,
+    "no_hell_no_devil": 0.051,
+    "saved_in_sins": 0.026,
+    "die_in_sins": 0.026,
+    "lake_of_fire": 0.514,
+    "unpardonable_sin": 0.308,
+    "between_death_resurrection": 0.462,
+    "gnashing_outer_darkness": 0.616,
+    "restoration_to_happiness": 0.205,
+    "second_death": 0.745,
+    "justice_and_mercy": 0.103,
+    "infinite_atonement": 0.205,
+    "probation": 0.334,
+    "endless_punishment": 10.454,
+    "unquenchable_fire": 0.308,
+    "no_law_no_sin": 0.0,
+    "free_agency": 0.771,
+    "natural_man": 0.051
+   },
+   "work_ids": [
+    "institutional_books:AH698C",
+    "institutional_books:HN5ZCK",
+    "institutional_books:32044077961373",
+    "internet_archive:substanceadisco00carngoog",
+    "internet_archive:divineandmorals02wattgoog",
+    "internet_archive:letterstounitar00woodgoog",
+    "internet_archive:breakingbreadin00chaugoog",
+    "institutional_books:HNZADB",
+    "internet_archive:apleaforreligio00simpgoog",
+    "internet_archive:anaddressdelive00colegoog",
+    "internet_archive:annotationsonapo00wood",
+    "internet_archive:sermonshughblair02blaiuoft",
+    "internet_archive:sermonsonsevera00portgoog",
+    "hathitrust:uc2.ark:/13960/t1sf2tx6c",
+    "institutional_books:HWJN8L",
+    "internet_archive:agencygodinelev00prougoog",
+    "internet_archive:greatimportance00melmgoog",
+    "internet_archive:sermonsonprinci00sumngoog",
+    "internet_archive:selectionofhymns1824dabn",
+    "internet_archive:afewthoughtsonn00herbgoog",
+    "internet_archive:10136501bsb",
+    "internet_archive:addresstoessexag00nich",
+    "institutional_books:AH4QZZ",
+    "internet_archive:sermonpreachedbe00wain",
+    "internet_archive:evidenceauthorit01chal",
+    "internet_archive:martinlutheronbo0000unse",
+    "internet_archive:religiousworlddi03adam",
+    "hathitrust:mdp.39015068168478",
+    "internet_archive:properdeitydisti00carn",
+    "internet_archive:starinwestorhumb00boud",
+    "institutional_books:32044081815110",
+    "internet_archive:plaindiscourses00vancgoog",
+    "hathitrust:ia.ark:/13960/t0qr84101",
+    "internet_archive:sermondeliveredb00king_0",
+    "internet_archive:b29313363",
+    "internet_archive:sermonsonsickne00beregoog",
+    "internet_archive:paulusparochial00bowlgoog",
+    "internet_archive:sermons03blaigoog",
+    "institutional_books:AH45LZ",
+    "internet_archive:10469894bsb",
+    "internet_archive:BIUSante_90943x15x10",
+    "internet_archive:collectionsrelat00duncuoft",
+    "institutional_books:HWJNYB",
+    "internet_archive:essaysonallscrip02good",
+    "hathitrust:uc2.ark:/13960/t9b56f52z",
+    "internet_archive:christianweapon00conggoog",
+    "internet_archive:secondadventorco00boud",
+    "internet_archive:illustrationofge00cook",
+    "internet_archive:b30385866",
+    "internet_archive:divinesongsonmug00fros",
+    "internet_archive:discoursedeliver00nath",
+    "institutional_books:32044081827222",
+    "internet_archive:lettersontrinity00stua",
+    "internet_archive:justificationby00whitgoog",
+    "institutional_books:AH4DK8",
+    "internet_archive:biblicalreaderor00blak",
+    "institutional_books:32044029915394",
+    "internet_archive:americanbaptistm711bapt",
+    "institutional_books:HXJNII",
+    "internet_archive:06969185.16286.emory.edu",
+    "internet_archive:viewofexpectedch00prie_0",
+    "hathitrust:ia.ark:/13960/t9383wm2w",
+    "internet_archive:reflectionsagain00shar",
+    "internet_archive:christianconte00jayw",
+    "hathitrust:yale.39002014619085",
+    "institutional_books:AH4DJ5",
+    "internet_archive:discoursesonprop0000davi",
+    "internet_archive:39002086345080.med.yale.edu",
+    "institutional_books:HWXNBZ",
+    "internet_archive:zionspilgrim01hawkgoog",
+    "hathitrust:mdp.39015080965729",
+    "internet_archive:worksofrevandrew0005unse",
+    "institutional_books:HX3X41",
+    "hathitrust:uc2.ark:/13960/t6833q868",
+    "internet_archive:apostolicalepist0002jame",
+    "internet_archive:thedivineoracles00okel",
+    "internet_archive:HymnsForPrivate",
+    "internet_archive:isthisreligion00tayl",
+    "internet_archive:atreatiseconcer00edwagoog",
+    "internet_archive:b30362143",
+    "institutional_books:32044024191280",
+    "internet_archive:adiscourseondut00skingoog",
+    "institutional_books:AH4BAN",
+    "institutional_books:32044086400066",
+    "institutional_books:32044054767546",
+    "internet_archive:villagereformedo00ameriala",
+    "internet_archive:quarterlychrist00unkngoog",
+    "institutional_books:HWJNH1",
+    "internet_archive:illustrationsofh01paxt",
+    "institutional_books:32044077923134",
+    "institutional_books:AH5PMK",
+    "institutional_books:HXJH62",
+    "institutional_books:HWJRM4",
+    "institutional_books:32044052816113",
+    "internet_archive:inquiryconcernin00hull",
+    "institutional_books:AH4LHF",
+    "institutional_books:32044038392726",
+    "internet_archive:speechdeliveredb00nort",
+    "internet_archive:americanbaptistm94bapt",
+    "institutional_books:AH5KD9"
+   ],
+   "combined_per_100k": 15.33,
+   "markers_present": 17
+  }
+ },
+ "check": {
+  "b1_over_b5": 12.79,
+  "bar": 3,
+  "passed": true
+ },
+ "distance": {
+  "book": {
+   "book": 0.0,
+   "b1_anti_universalist_1775_1829": 0.403,
+   "b2_universalist_1783_1824": 0.4134,
+   "b3_eternal_punishment_1665_1740": 0.4551,
+   "b4_print_1700_1769": 0.388,
+   "b5_print_1815_1829": 0.4517
+  },
+  "b1_anti_universalist_1775_1829": {
+   "book": 0.403,
+   "b1_anti_universalist_1775_1829": 0.0,
+   "b2_universalist_1783_1824": 0.1826,
+   "b3_eternal_punishment_1665_1740": 0.2541,
+   "b4_print_1700_1769": 0.381,
+   "b5_print_1815_1829": 0.2836
+  },
+  "b2_universalist_1783_1824": {
+   "book": 0.4134,
+   "b1_anti_universalist_1775_1829": 0.1826,
+   "b2_universalist_1783_1824": 0.0,
+   "b3_eternal_punishment_1665_1740": 0.3127,
+   "b4_print_1700_1769": 0.3495,
+   "b5_print_1815_1829": 0.3292
+  },
+  "b3_eternal_punishment_1665_1740": {
+   "book": 0.4551,
+   "b1_anti_universalist_1775_1829": 0.2541,
+   "b2_universalist_1783_1824": 0.3127,
+   "b3_eternal_punishment_1665_1740": 0.0,
+   "b4_print_1700_1769": 0.3914,
+   "b5_print_1815_1829": 0.3091
+  },
+  "b4_print_1700_1769": {
+   "book": 0.388,
+   "b1_anti_universalist_1775_1829": 0.381,
+   "b2_universalist_1783_1824": 0.3495,
+   "b3_eternal_punishment_1665_1740": 0.3914,
+   "b4_print_1700_1769": 0.0,
+   "b5_print_1815_1829": 0.3853
+  },
+  "b5_print_1815_1829": {
+   "book": 0.4517,
+   "b1_anti_universalist_1775_1829": 0.2836,
+   "b2_universalist_1783_1824": 0.3292,
+   "b3_eternal_punishment_1665_1740": 0.3091,
+   "b4_print_1700_1769": 0.3853,
+   "b5_print_1815_1829": 0.0
+  }
+ },
+ "book_nearest": "b4_print_1700_1769",
+ "book_has_b3_lacks": [
+  "few_stripes",
+  "saved_in_sins",
+  "restoration_to_happiness",
+  "probation",
+  "no_law_no_sin",
+  "natural_man"
+ ],
+ "outcome": "neither: B1 stands apart from B3 but the book is nearest b4_print_1700_1769",
+ "settings_sha256": "8577f995d1d16be493c8c280e9b3c845927295281b014af8ad4750e9285675c1",
+ "config_sha256": "3d834528a8dbb1e861c83fd2cd0104f4ba5fdbfc5abcc9ab132b54080b9c2cd1",
+ "commit": "7439b6a714c6e52de6d027813177457561cc425b"
+}
