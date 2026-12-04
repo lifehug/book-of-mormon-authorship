@@ -2193,6 +2193,28 @@ lab:                              # the research lab (exploratory tooling; reads
         clarke_gap2:               # 2026-12-04, POST HOC (after result_clarke_gap.json): the readings the 1825 scan still hides, looked for in other scans of Clarke's Isaiah volume with clarke_gap's locator
           group: commentary        # lab.sources group holding the scans (data/corpus/lab/sources/commentary/)
           scans: [holybiblecontai04clar, holybiblecontain184604clar]   # New York 1843 then 1846 printings; a reading is asked at the first scan that locates it; clarke_gap.check_decoys made-up readings at each
+        clarke_gap3:               # 2026-12-04, POST HOC (card 2026-12-04-isaiah-witnesses B): the 22 readings still hidden after clarke_gap2, in the London 1839 printing (Tegg; Isaiah in vol. 2), as clarke_gap2
+          group: commentary
+          scans: [dli.ministry.14219, in.ernet.dli.2015.218309]   # two Digital Library of India scans of the same volume, in this order
+        second_reading:            # 2026-12-04 (card C): every YES on a real reading and as many NOs (seeded), asked again blind by another model; a model, not a person
+          model: opus
+          seed: 20261204
+    witnesses:                     # 2026-12-04 (card data/private/lab/owner/2026-12-04-isaiah-witnesses/card.md, A): the changes against the Septuagint (Thomson 1808) and 1QIsa-a (Miller); lab.isaiah_witness
+      model: sonnet                # first reading (simulated judging by an AI model)
+      second_model: opus           # blind second reading of every SECOND and as many others
+      draw_seed: 20261204          # made-up changes, question order, second-reading draw (not lab.isaiah.seed, the alignment anchor)
+      context_words: 4             # King James words shown either side of the one point of difference
+      window_words: 40             # Thomson located by meaning: windows of this many words (the study's index model)
+      window_step: 10              # a window every this many words
+      pad_words: 40                # words of Thomson shown either side of the located window
+      locator_bar: 0.9             # share of Isaiah's verses Thomson's locator must place in canonical order, or Thomson is not used
+      min_overlap: 0.3             # a parsed Miller verse counts if it shares this share of the King James verse's content words (lab.isaiah content_min_len, stop_words)
+      thomson_start: "A vision which Esaias"   # Thomson's Isaiah begins here in holybiblecontain03thom/text.txt
+      thomson_end: "JEREMIA"       # and ends at the first of this after it
+      bar_known_second: 0.8        # known answer: documented witness readings answered SECOND
+      bar_made_up_not_second: 0.9  # made-up changes answered other than SECOND
+      alpha: 0.05                  # one-sided Fisher, real SECOND share above made-up
+      control_sample: 300          # card addendum A3 (post hoc): Webster 1833's changes drawn (draw_seed) as an English-revision control
   dictations:                    # BOM-104 (lab; exploratory): Joseph Smith's other dictated texts, and the Lectures on Faith; measures and word form are lab.two_voices*'s
     candidates: [joseph_smith, sidney_rigdon, oliver_cowdery, ww_phelps, parley_pratt]
     train_chunks: 8                # each candidate's first chunks (masked text): centroids and the author models' training slices
@@ -2246,28 +2268,6 @@ lab:                              # the research lab (exploratory tooling; reads
       scheme_of_life_and_salvation: '\bscheme of life and salvation\b'
       if_the_question_is_asked: '\bif the question (is|be|should be) (asked|put)\b'
       rational_beings: '\brational beings?\b'
-        clarke_gap3:               # 2026-12-04, POST HOC (card 2026-12-04-isaiah-witnesses B): the 22 readings still hidden after clarke_gap2, in the London 1839 printing (Tegg; Isaiah in vol. 2), as clarke_gap2
-          group: commentary
-          scans: [dli.ministry.14219, in.ernet.dli.2015.218309]   # two Digital Library of India scans of the same volume, in this order
-        second_reading:            # 2026-12-04 (card C): every YES on a real reading and as many NOs (seeded), asked again blind by another model; a model, not a person
-          model: opus
-          seed: 20261204
-    witnesses:                     # 2026-12-04 (card data/private/lab/owner/2026-12-04-isaiah-witnesses/card.md, A): the changes against the Septuagint (Thomson 1808) and 1QIsa-a (Miller); lab.isaiah_witness
-      model: sonnet                # first reading (simulated judging by an AI model)
-      second_model: opus           # blind second reading of every SECOND and as many others
-      draw_seed: 20261204          # made-up changes, question order, second-reading draw (not lab.isaiah.seed, the alignment anchor)
-      context_words: 4             # King James words shown either side of the one point of difference
-      window_words: 40             # Thomson located by meaning: windows of this many words (the study's index model)
-      window_step: 10              # a window every this many words
-      pad_words: 40                # words of Thomson shown either side of the located window
-      locator_bar: 0.9             # share of Isaiah's verses Thomson's locator must place in canonical order, or Thomson is not used
-      min_overlap: 0.3             # a parsed Miller verse counts if it shares this share of the King James verse's content words (lab.isaiah content_min_len, stop_words)
-      thomson_start: "A vision which Esaias"   # Thomson's Isaiah begins here in holybiblecontain03thom/text.txt
-      thomson_end: "JEREMIA"       # and ends at the first of this after it
-      bar_known_second: 0.8        # known answer: documented witness readings answered SECOND
-      bar_made_up_not_second: 0.9  # made-up changes answered other than SECOND
-      alpha: 0.05                  # one-sided Fisher, real SECOND share above made-up
-      control_sample: 300          # card addendum A3 (post hoc): Webster 1833's changes drawn (draw_seed) as an English-revision control
       science: '\bscience\b'
       putting_together: '\bputting (\w+ ){1,4}together\b'
       future_felicity: '\b(future|eternal) felicity\b'
