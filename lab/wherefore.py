@@ -17,6 +17,8 @@ Usage::
     python -m lab.wherefore whoso     # Foster's whosoever/whoso, same comparison -> .../whoso.json
     python -m lab.wherefore translators  # translators' drift: Bibles, King James companies,
                                          # library translations -> .../translators.json
+    python -m lab.wherefore fillers   # a fixed panel of filler pairs on the book, Bibles, library
+                                      # translations and originals -> .../fillers.json
 """
 
 from __future__ import annotations
@@ -1012,6 +1014,478 @@ def translators(cfg: dict, library: bool = True) -> dict:
     return res
 
 
+# --- Filler panel (2026-12-04): a fixed panel of interchangeable pairs, the same fit on every text,
+# so that the book's two switches are held against how often any long text shows as many when
+# looked at on as many pairs. Card: data/private/lab/owner/2026-12-04-filler-panel/card.md;
+# settings lab.wherefore.fillers.
+
+
+class Panel:
+    """The panel's pairs and context rules; ``marks`` finds each counted use in one pass."""
+
+    def __init__(self, f: dict):
+        self.pairs = {k: (v[0], v[1], v[2]) for k, v in f["pairs"].items()}
+        self.fold = dict(f["fold"])
+        self.sets = {
+            k: set(f[k])
+            for k in (
+                "while_noun_before",
+                "speech_verbs",
+                "object_words",
+                "subject_next",
+                "not_subject_before",
+            )
+        }
+        self.index: dict[str, list[tuple[str, int]]] = {}
+        for key, (a, b, _rule) in self.pairs.items():
+            self.index.setdefault(a, []).append((key, 0))
+            self.index.setdefault(b, []).append((key, 1))
+
+    def words(self, text: str) -> list[str]:
+        """Raw text to folded lower-case words (the long s read as s; hyphenated line ends
+        joined)."""
+        t = re.sub(r"-\s*\n\s*", "", text.replace("ſ", "s")).lower()
+        return [self.fold.get(x, x) for x in WORD.findall(t)]
+
+    def ok(self, rule: str | None, word: str, prev: str, nxt: str) -> bool:
+        s = self.sets
+        if rule is None:
+            return True
+        if rule == "while_conj":
+            return word != "while" or prev not in s["while_noun_before"]
+        if rule == "speech":
+            return prev in s["speech_verbs"] and nxt in s["object_words"]
+        if rule == "subject":
+            return nxt in s["subject_next"] and prev not in s["not_subject_before"]
+        if rule == "object":
+            return nxt in s["object_words"]
+        raise ValueError(f"unknown context rule: {rule}")
+
+    def marks(self, words: list[str]) -> dict[str, list[tuple[int, int]]]:
+        """Pair -> [(word position, 0 for the first form or 1 for the second)]."""
+        res: dict[str, list[tuple[int, int]]] = {k: [] for k in self.pairs}
+        n, idx = len(words), self.index
+        for i, x in enumerate(words):
+            hits = idx.get(x)
+            if not hits:
+                continue
+            prev = words[i - 1] if i else ""
+            nxt = words[i + 1] if i + 1 < n else ""
+            for key, side in hits:
+                if self.ok(self.pairs[key][2], x, prev, nxt):
+                    res[key].append((i, side))
+        return res
+
+
+def mark_rows(marks: list[tuple[int, int]], n_words: int, size: int) -> list[tuple[int, int]]:
+    """(first form, second form) per block of ``size`` words."""
+    rows = [[0, 0] for _ in range(max(1, math.ceil(n_words / size)))]
+    for i, side in marks:
+        rows[i // size][side] += 1
+    return [(a, b) for a, b in rows]
+
+
+def pair_fit(rows: list[tuple[int, int]]) -> dict:
+    """``one_break`` with the pair's forms named first and second, and one overall rate's BIC."""
+    fit = one_break(rows)
+    a, b = fit.pop("wherefore"), fit.pop("therefore")
+    n = a + b
+    fit = {"n": n, "first": a, "second": b, **{k: v for k, v in fit.items() if k != "n"}}
+    fit["bic_one_rate"] = round(-2 * _ll(a, b) + math.log(max(n, 1)), 2)
+    return fit
+
+
+def passes(fit: dict, bar: dict, min_uses: int) -> bool:
+    return (
+        fit["n"] >= min_uses
+        and fit.get("sharpness", 0) >= bar["sharpness"]
+        and fit.get("deviance_per_occurrence", 0) >= bar["deviance_per_occurrence"]
+    )
+
+
+def tally(fits: dict, bars: dict, min_uses: int, leave_out: tuple[str, ...] = ()) -> dict:
+    """Usable pairs, and the pairs passing each bar, in one text."""
+    fs = {k: f for k, f in fits.items() if k not in leave_out}
+    res = {"usable": sum(1 for f in fs.values() if f["n"] >= min_uses)}
+    for name, bar in bars.items():
+        res[name] = sorted(k for k, f in fs.items() if passes(f, bar, min_uses))
+    return res
+
+
+def _book_paras(drop_quotes: bool) -> list[dict]:
+    kinds = ("body", "synopsis")
+    labels = {
+        r["seq"]: r for r in map(json.loads, LABELS.read_text().splitlines()) if r["kind"] in kinds
+    }
+    paras = []
+    for r in map(json.loads, EDITION.read_text().splitlines()):
+        lab = labels.get(r["seq"])
+        if lab is None or (drop_quotes and (r["book"], lab["chapter_1830"]) in QUOTED):
+            continue
+        paras.append({"seq": r["seq"], "dict": lab["dictation_position"],
+                      "narrator": lab["narrator"], "book": r["book"],
+                      "chapter": lab["chapter_1830"],
+                      "words": WORD.findall(r["text"].lower())})  # fmt: skip
+    return paras
+
+
+def book_panel(panel: Panel, size: int, gap: float, min_uses: int, drop_quotes: bool) -> dict:
+    """Every panel pair in the 1830 book (all book text), in dictation and page order; one rate
+    per narrator; where each dictation-order break falls."""
+    paras = _book_paras(drop_quotes)
+    res: dict = {"words": sum(len(p["words"]) for p in paras), "pairs": {}}
+    streams = {}
+    for name, key in (("dictation_order", lambda p: (p["dict"], p["seq"])),
+                      ("printed_order", lambda p: p["seq"])):  # fmt: skip
+        ps = sorted(paras, key=key)
+        words, owner = [], []
+        for j, p in enumerate(ps):
+            words += p["words"]
+            owner += [j] * len(p["words"])
+        streams[name] = (ps, words, owner, panel.marks(words))
+    for pk in panel.pairs:
+        row: dict = {}
+        for name, (_ps, words, _owner, mk) in streams.items():
+            row[name] = pair_fit(mark_rows(mk[pk], len(words), size))
+        ps, words, owner, mk = streams["dictation_order"]
+        by: dict[str, list[int]] = {}
+        for i, side in mk[pk]:
+            narr = ps[owner[i]]["narrator"]
+            c = by.setdefault("small plates writers" if narr in SMALL else narr, [0, 0])
+            c[side] += 1
+        row["by_narrator"] = grouped({k: (v[0], v[1]) for k, v in by.items()})
+        d = row["dictation_order"]
+        row["usable"] = d["n"] >= min_uses
+        if d.get("break_block") is not None:
+            at = min(d["break_block"] * size, len(words) - 1)
+            p = ps[owner[at]]
+            row["break"] = {"word": at, "book": p["book"], "chapter_1830": p["chapter"],
+                            "dictation_position": p["dict"]}  # fmt: skip
+            row["verdict"] = {
+                "order_against_narrator": _decide(d["bic"], row["by_narrator"]["bic"], gap,
+                                                  "narrator"),
+                "order_against_one_rate": _decide(d["bic"], d["bic_one_rate"], gap, "one rate"),
+                "dictation_against_printed": _decide(d["bic"], row["printed_order"]["bic"], gap,
+                                                     "printed"),
+            }  # fmt: skip
+        res["pairs"][pk] = row
+    return res
+
+
+def clustered(book: dict, keys: list[str], spread: int) -> dict:
+    at = sorted(book["pairs"][k]["break"]["word"] for k in keys if "break" in book["pairs"][k])
+    sp = at[-1] - at[0] if at else None
+    return {"pairs": keys, "break_words": at, "spread_words": sp,
+            "clustered": sp is not None and len(at) > 1 and sp <= spread}  # fmt: skip
+
+
+_PANEL: Panel | None = None
+
+
+def _text_job(job: tuple[str, str, int | None, dict, int]) -> dict:
+    """One library text from its cleaned (not normalised) file: every pair's block rows."""
+    global _PANEL
+    wid, path, year, f, size = job
+    if _PANEL is None:
+        _PANEL = Panel(f)
+    try:
+        text = Path(path).read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return {"work_id": wid, "year": year, "unreadable": True}  # not attempted, never a result
+    words = _PANEL.words(text)
+    mk = _PANEL.marks(words)
+    return {"work_id": wid, "year": year, "words": len(words),
+            "rows": {k: mark_rows(v, len(words), size) for k, v in mk.items()}}  # fmt: skip
+
+
+def raw_path(row: dict) -> str:
+    """The BOM-14 cleaned text, before spelling normalisation (which folds the panel's pairs
+    together for pre-1700 works; see the card)."""
+    from ocr_fix import normalize as N
+
+    return str(N._input_path(row))
+
+
+def read_texts(rows: list[dict], f: dict, size: int) -> list[dict]:
+    from multiprocessing import Pool
+
+    jobs = [(r["work_id"], raw_path(r), r.get("year"), f, size) for r in rows]
+    with Pool() as pool:
+        return list(pool.imap(_text_job, jobs, chunksize=4))
+
+
+def _same_split(rows: list[tuple[int, int]], k: int, half: int) -> bool:
+    """A break at ``k`` splits the uses exactly as one at ``half`` does (only empty blocks lie
+    between them)."""
+    lo, hi = min(k, half), max(k, half)
+    return all(a + b == 0 for a, b in rows[lo:hi])
+
+
+def plant_check(texts: list[dict], keys: list[str], w: dict, bar: dict, shares: dict) -> dict:
+    """Known answer (revised after the first check failed; see the card): per pair, up to
+    ``plants`` usable works, blocks shuffled (no switch of their own), each block's uses redrawn
+    at the book's therefore/wherefore shares (``share_before`` in the first half,
+    ``share_after`` in the second). The planted break must be found within ``splice_tolerance``
+    blocks, or split the uses exactly as the join does, and pass the lower bar."""
+    f = w["fillers"]
+    rng, per, tried, hit = random.Random(w["seed"]), {}, 0, 0
+    sb, sa = shares["share_before"], shares["share_after"]
+    for k in keys:
+        pool = [t["rows"][k] for t in texts if "rows" in t
+                and sum(a + b for a, b in t["rows"][k]) >= f["min_uses"]]  # fmt: skip
+        got = 0
+        for rows in pool[: f["plants"]]:
+            rows = rng.sample(rows, len(rows))
+            half = len(rows) // 2
+            planted = []
+            for j, (a, b) in enumerate(rows):
+                p = sb if j < half else sa
+                first = sum(rng.random() < p for _ in range(a + b))
+                planted.append((first, a + b - first))
+            fit = pair_fit(planted)
+            at = fit.get("break_block")
+            ok = (at is not None
+                  and (abs(at - half) <= w["splice_tolerance"] or _same_split(planted, at, half))
+                  and passes(fit, bar, f["min_uses"]))  # fmt: skip
+            got += ok
+            tried += 1
+            hit += ok
+        per[k] = [got, min(len(pool), f["plants"])]
+    rate = round(hit / max(tried, 1), 3)
+    ok = tried >= 20 and rate >= w["splice_bar"]
+    return {"per_pair_found_of": per, "plants": tried, "found": hit, "rate": rate,
+            "plant_shares": [sb, sa], "passed": ok}  # fmt: skip
+
+
+def group_summary(texts: list[dict], book: dict, bars: dict, f: dict,
+                  leave_out: tuple = (), min_uses: int | None = None) -> dict:  # fmt: skip
+    """How many texts reach 1+ strict, 1+ lower, 2+ lower and the book's own counts; over all
+    texts and over texts with at least as many usable pairs as the book."""
+    mu = min_uses or f["min_uses"]
+    bk = tally(book, bars, mu, leave_out)
+    ts = [tally(t["fits"], bars, mu, leave_out) for t in texts]
+    need = {"strict_1+": ("strict", 1), "lower_1+": ("lower", 1), "lower_2+": ("lower", 2),
+            "strict_as_book": ("strict", max(1, len(bk["strict"]))),
+            "lower_as_book": ("lower", max(1, len(bk["lower"])))}  # fmt: skip
+    res: dict = {"book": {"usable": bk["usable"], "strict": bk["strict"], "lower": bk["lower"]},
+                 "texts": len(ts)}  # fmt: skip
+    for label, sub in (("all", ts), ("as_many_usable_as_book",
+                                     [t for t in ts if t["usable"] >= bk["usable"]])):  # fmt: skip
+        row = {"texts": len(sub)}
+        for name, (bar, k) in need.items():
+            c = sum(1 for t in sub if len(t[bar]) >= k)
+            row[name] = [c, round(c / max(len(sub), 1), 4)]
+        res[label] = row
+    res["unusual"] = {  # the book's own count reached by fewer than unusual_share of texts
+        bar: res["as_many_usable_as_book"][f"{bar}_as_book"][1] < f["unusual_share"]
+        for bar in ("strict", "lower")
+    }
+    res["usable_pairs_quantiles"] = _quantiles([t["usable"] for t in ts])
+    return res
+
+
+def per_pair(texts: list[dict], bars: dict, mu: int) -> dict:
+    res = {}
+    for k in texts[0]["fits"] if texts else []:
+        fs = [t["fits"][k] for t in texts]
+        res[k] = {
+            "usable": sum(1 for x in fs if x["n"] >= mu),
+            **{b: sum(1 for x in fs if passes(x, bar, mu)) for b, bar in bars.items()},
+        }
+    return res  # fmt: skip
+
+
+def _slim(t: dict, bars: dict, mu: int, extra: dict | None = None) -> dict:
+    """A text's row in the output: counts and fits of usable pairs only, no text."""
+    keep = ("n", "first", "second", "sharpness", "deviance_per_occurrence", "share_before",
+            "share_after", "break_block", "blocks")  # fmt: skip
+    return {"work_id": t.get("work_id"), "year": t.get("year"), **(extra or {}),
+            **tally(t["fits"], bars, mu),
+            "fits": {k: {x: f.get(x) for x in keep} for k, f in t["fits"].items()
+                     if f["n"] >= mu}}  # fmt: skip
+
+
+def best_model(bics: dict, gap: float) -> dict:
+    """The model with the lowest BIC, and whether it beats the next by ``gap``."""
+    xs = sorted((v, k) for k, v in bics.items() if v is not None)
+    margin = round(xs[1][0] - xs[0][0], 2) if len(xs) > 1 else None
+    return {"model": xs[0][1], "margin": margin, "decided": margin is not None and margin >= gap}
+
+
+def panel_bible(books: list[tuple[str, list[str]]], panel: Panel, size: int, gap: float,
+                companies: dict | None, bars: dict, mu: int) -> dict:  # fmt: skip
+    """Every pair in one Bible: text-order break against one rate per book, testament and
+    (King James) company; the break's book; the same inside each testament."""
+    words, owner = [], []
+    for j, (_b, ws) in enumerate(books):
+        words += [panel.fold.get(x, x) for x in ws]
+        owner += [j] * len(ws)
+    mk = panel.marks(words)
+    comp = {b: c for c, bs in (companies or {}).items() for b in bs}
+    fits, pairs = {}, {}
+    for k, ms in mk.items():
+        fit = pair_fit(mark_rows(ms, len(words), size))
+        fits[k] = fit
+        counts: dict[str, list[int]] = {b: [0, 0] for b, _ in books}
+        for i, side in ms:
+            counts[books[owner[i]][0]][side] += 1
+        by = {"book": grouped({b: (c[0], c[1]) for b, c in counts.items()})}
+        for name, key in (("testament", testament), ("company", comp.get)):
+            if name == "company" and not companies:
+                continue
+            g: dict[str, list[int]] = {}
+            for b, c in counts.items():
+                x = g.setdefault(key(b) or "none", [0, 0])
+                x[0], x[1] = x[0] + c[0], x[1] + c[1]
+            if len(g) > 1:  # one group is one overall rate, already a model
+                by[name] = grouped({a: (x[0], x[1]) for a, x in g.items()})
+        row: dict = {"order": fit, "by_bic": {k2: v["bic"] for k2, v in by.items()},
+                     "usable": fit["n"] >= mu,
+                     "bars": {b: passes(fit, bar, mu) for b, bar in bars.items()}}  # fmt: skip
+        if fit.get("break_block") is not None:
+            row["break_in_book"] = books[owner[min(fit["break_block"] * size, len(words) - 1)]][0]
+            row["verdict"] = {f"order_against_{k2}": _decide(fit["bic"], v["bic"], gap, k2)
+                              for k2, v in by.items()}  # fmt: skip
+        # "order" against one rate per book can mean only that neither is needed (BIC charges
+        # each book), so the decision is the best of all models, one overall rate included.
+        row["best"] = best_model({"one rate": fit["bic_one_rate"], "text order": fit.get("bic"),
+                                  **{k2: v["bic"] for k2, v in by.items()}}, gap)  # fmt: skip
+        inside = {}
+        for part in ("OT", "Apocrypha", "NT"):
+            idx = [j for j, (b, _) in enumerate(books) if testament(b) == part]
+            if len(idx) < 2:
+                continue
+            lo = owner.index(idx[0])
+            hi = len(owner) - owner[::-1].index(idx[-1])
+            sub = [(i - lo, s) for i, s in ms if lo <= i < hi]
+            f2 = pair_fit(mark_rows(sub, hi - lo, size))
+            g2 = grouped({books[j][0]: tuple(counts[books[j][0]]) for j in idx})
+            inside[part] = {"n": f2["n"], "sharpness": f2.get("sharpness"),
+                            "deviance_per_occurrence": f2.get("deviance_per_occurrence"),
+                            "verdict": _decide(f2.get("bic"), g2["bic"], gap, "book"),
+                            "best": best_model({"one rate": f2["bic_one_rate"],
+                                                "text order": f2.get("bic"),
+                                                "book": g2["bic"]}, gap)}  # fmt: skip
+        row["inside_testament"] = inside
+        pairs[k] = row
+    return {"words": len(words), "fits": fits, "pairs": pairs}
+
+
+def fillers(cfg: dict, bibles: bool = True) -> dict:
+    from lab import translation as T1
+
+    w = cfg["lab"]["wherefore"]
+    f = {**w["fillers"], "unusual_share": w["unusual_share"]}
+    size, gap, mu = w["block_words"], f["bic_gap"], f["min_uses"]
+    panel = Panel(f)
+    res: dict = {"settings": f, "block_words": size}
+    book = book_panel(panel, size, gap, mu, False)
+    fits = {k: v["dictation_order"] for k, v in book["pairs"].items()}
+    bars = {"strict": fits["therefore_wherefore"], "lower": fits["whosoever_whoso"]}
+    bars = {b: {x: v[x] for x in ("sharpness", "deviance_per_occurrence")}
+            for b, v in bars.items()}  # fmt: skip
+    res["bars"] = bars
+    # Library originals: BOM-120's 600 (same seed); the 264 with enough therefore/wherefore.
+    lib_rows = sample(cfg, w["sample"], w["seed"])
+    lib = read_texts(lib_rows, f, size)
+    unread = sum(1 for t in lib if t.get("unreadable"))
+    lib = [t for t in lib if "rows" in t]
+    res["known_answer"] = plant_check(
+        lib, list(panel.pairs), w, bars["lower"], fits["therefore_wherefore"]
+    )
+    print("known answer", res["known_answer"])
+    if not res["known_answer"]["passed"]:
+        res["stopped"] = "the known-answer check missed its bar; nothing was scored"
+        return res
+    for t in lib:
+        t["fits"] = {k: pair_fit(r) for k, r in t.pop("rows").items()}
+    book_q = book_panel(panel, size, gap, mu, True)
+    res["book"] = {
+        "whole": book,
+        "without_quoted_chapters": book_q,
+        "tally": tally(fits, bars, mu),
+        "tally_without_quoted": tally({k: v["dictation_order"]
+                                       for k, v in book_q["pairs"].items()}, bars, mu),
+        "tally_printed_order": tally({k: v["printed_order"] for k, v in book["pairs"].items()},
+                                     bars, mu),
+    }  # fmt: skip
+    lower = res["book"]["tally"]["lower"]
+    bic_switch = [k for k, v in book["pairs"].items() if v["usable"]
+                  and v.get("verdict", {}).get("order_against_one_rate") == "order"]  # fmt: skip
+    res["book"]["clusters"] = {
+        "lower_bar": clustered(book, lower, f["cluster_words"]),
+        "bic_switches": clustered(book, bic_switch, f["cluster_words"]),
+    }
+    old_264 = {b["work_id"] for b in json.loads((OUT / "result.json").read_text())["library"][
+        "works"]}  # fmt: skip
+    groups = {"library_600": lib, "library_264": [t for t in lib if t["work_id"] in old_264],
+              "library_600_from_1700": [t for t in lib if (t["year"] or 0) >= 1700]}  # fmt: skip
+    # Library translations and their matched originals (BOM-102's labelled set), long works only.
+    lab_rows = [r for r in T1.labelled(cfg) if (r["words"] or 0) >= w["min_words"]]
+    cat = door.catalog({r["work_id"] for r in lab_rows})
+    readable = [{**cat[r["work_id"]], **r} for r in lab_rows
+                if r["work_id"] in cat and cat[r["work_id"]].get("text_path")]  # fmt: skip
+    got = read_texts(readable, f, size)
+    lab_unread = len(lab_rows) - len(readable) + sum(1 for t in got if t.get("unreadable"))
+    label = {r["work_id"]: r["label"] for r in lab_rows}
+    for t in got:
+        if "rows" in t:
+            t["fits"] = {k: pair_fit(r) for k, r in t.pop("rows").items()}
+    got = [t for t in got if "fits" in t]
+    groups["translations"] = [t for t in got if label[t["work_id"]] == 1]
+    groups["matched_originals"] = [t for t in got if label[t["work_id"]] == 0]
+    res["unreadable"] = {"library_600": unread, "labelled": lab_unread}
+    if bibles:
+        res["bibles"] = filler_bibles(cfg, panel, bars)
+        groups["bibles"] = [{"work_id": n, "year": b.get("year"), "fits": b["fits"]}
+                            for n, b in res["bibles"].items() if "fits" in b]  # fmt: skip
+    res["groups"] = {}
+    for g, ts in groups.items():
+        res["groups"][g] = {
+            "main": group_summary(ts, fits, bars, f),
+            "without_saith_says": group_summary(ts, fits, bars, f, ("saith_says",)),
+            "without_ye_you": group_summary(ts, fits, bars, f, ("ye_you_subject",)),
+            "min_uses_low": group_summary(ts, fits, bars, f, (), f["min_uses_low"]),
+            "per_pair": per_pair(ts, bars, mu),
+        }
+    res["texts"] = {g: [_slim(t, bars, mu) for t in ts] for g, ts in groups.items()
+                    if g in ("library_600", "translations", "matched_originals")}  # fmt: skip
+    if res.get("bibles"):
+        for b in res["bibles"].values():
+            b.pop("fits", None)
+    return res
+
+
+def filler_bibles(cfg: dict, panel: Panel, bars: dict) -> dict:
+    """The ten Bibles of ``translators``, located as there (the locator's check is the stored one
+    in translators.json), every panel pair."""
+    from lab import hebrewtranslators as H
+
+    w = cfg["lab"]["wherefore"]
+    t, loc = w["translators"], cfg["lab"]["hebrew_translators"]["locator"]
+    hw = cfg["lab"]["hebrew_translators"]
+    f = w["fillers"]
+    stored = json.loads((OUT / "translators.json").read_text())["known_answer"]
+    canon = bible_books(t)
+    fix = H.long_s(H.load_reader(hw).counts, hw["ocr"]["long_s_ratio"])
+    res: dict = {}
+    for name, spec in t["texts"].items():
+        if not spec.get("clean") and not stored["passed"]:
+            res[name] = {"skipped": "the segmenter's known-answer check failed (translators.json)"}
+            continue
+        b = bible_text(name, spec, canon, t, loc, fix)
+        if b.get("unreadable"):
+            res[name] = {k: v for k, v in b.items() if k != "books"}
+            continue
+        books = b.pop("books")
+        b.pop("parts", None)
+        comp = t["companies"] if spec.get("clean") == "kjv" else None
+        pb = panel_bible(books, panel, w["block_words"], f["bic_gap"], comp, bars, f["min_uses"])
+        res[name] = {**b, **pb, **tally(pb["fits"], bars, f["min_uses"])}
+        print(name, len(books), "books", {k: res[name][k] for k in ("usable", "strict", "lower")})
+    return res
+
+
 def _quantiles(xs: list[float]) -> dict:
     xs = sorted(xs)
     return {q: xs[min(len(xs) - 1, int(len(xs) * q / 100))] for q in (50, 90, 95, 99)} if xs else {}
@@ -1020,11 +1494,26 @@ def _quantiles(xs: list[float]) -> dict:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument(
-        "cmd", choices=["check", "run", "metcalfe", "revelations", "whoso", "translators"]
+        "cmd",
+        choices=["check", "run", "metcalfe", "revelations", "whoso", "translators", "fillers"],
     )
     ap.add_argument("--no-library", action="store_true", help="translators: Bibles only")
+    ap.add_argument("--no-bibles", action="store_true", help="fillers: leave the Bibles out")
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd == "fillers":
+        res = fillers(cfg, bibles=not a.no_bibles)
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        out(OUT / "fillers.json").write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps({k: res[k] for k in ("bars", "known_answer")}, indent=1))
+        if "book" in res:
+            print(json.dumps(res["book"]["tally"]), json.dumps(res["book"]["clusters"]))
+            for g, v in res["groups"].items():
+                print(g, json.dumps({k: v["main"][k] for k in ("all", "as_many_usable_as_book")}))
+        return 0
     if a.cmd == "translators":
         res = translators(cfg, library=not a.no_library)
         res["config_sha256"] = config.sha256_of_config()

@@ -818,6 +818,70 @@ lab:                              # the research lab (exploratory tooling; reads
         geddes_1792_1807: {translator: Alexander Geddes, year: 1792, notes: heavy, order: volumes by publication date (1792, 1797, 1807 posthumous), parts: [{year: 1792, paths: [data/corpus/internet_archive/text/bim_eighteenth-century_the-holy-bible-or-the-b_1792_1.txt], books: [Gen, Exod, Lev, Num, Deut, Josh]}, {year: 1797, paths: [data/corpus/internet_archive/text/bim_eighteenth-century_the-holy-bible-or-the-b_1792_2.txt], books: [Judg, Ruth, 1Sam, 2Sam, 1Kgs, 2Kgs, 1Chr, 2Chr]}, {year: 1807, paths: [data/corpus/institutional_books/text_gen/AH5KIN.txt], books: [Ps]}]}
         newcome_1785_1788: {translator: William Newcome, year: 1785, notes: heavy, order: volumes by publication date (Minor Prophets 1785, Ezekiel 1788), parts: [{year: 1785, paths: [data/corpus/internet_archive/text/bim_eighteenth-century_an-attempt-towards-an-im_1785.txt], books: [Hos, Joel, Amos, Obad, Jonah, Mic, Nah, Hab, Zeph, Hag, Zech, Mal]}, {year: 1788, paths: [data/corpus/internet_archive/text/bim_eighteenth-century_an-attempt-towards-an-im_1788.txt], books: [Ezek]}]}
         blayney_1784_1797: {translator: Benjamin Blayney, year: 1784, notes: heavy, order: volumes by publication date (Jeremiah and Lamentations 1784, Zechariah 1797), parts: [{year: 1784, paths: [data/corpus/internet_archive/text/bim_eighteenth-century_jeremiah-and-lamentation_blayney-benjamin_1784.txt], books: [Jer, Lam]}, {year: 1797, paths: [data/corpus/internet_archive/text/zechariahnewtran00blay.txt], books: [Zech]}]}
+    fillers:                       # 2026-12-04 (lab; owner's yes): a fixed panel of interchangeable filler pairs on every text; card data/private/lab/owner/2026-12-04-filler-panel/card.md
+      min_uses: 100                # a pair is usable in a text with at least this many uses of its two forms (as min_pair)
+      min_uses_low: 50             # secondary line, decides nothing
+      cluster_words: 20000         # the book's sharp switches are "clustered" if all break within this many words of one another
+      plants: 20                   # known answer: planted switches per pair (shuffled library works)
+      bic_gap: 10                  # as translators.bic_gap
+      pairs:                       # [first form, second form, context rule]; rule null = every use counts
+        therefore_wherefore: ["therefore", "wherefore", null]
+        whosoever_whoso: ["whosoever", "whoso", null]
+        while_whilst: ["while", "whilst", "while_conj"]
+        among_amongst: ["among", "amongst", null]
+        toward_towards: ["toward", "towards", null]
+        said_unto_to: ["unto", "to", "speech"]
+        hath_has: ["hath", "has", null]
+        doth_does: ["doth", "does", null]
+        ye_you_subject: ["ye", "you", "subject"]
+        upon_on: ["upon", "on", "object"]
+        afterward_afterwards: ["afterward", "afterwards", null]
+        spake_spoke: ["spake", "spoke", null]
+        saith_says: ["saith", "says", null]
+      dropped: {thee_you: "addressee and number, not habit", beside_besides: "mostly different senses (place / in addition)", unto_to_bare: "'to' is mostly the infinitive marker; restricted form said_unto_to kept"}
+      while_noun_before: ["a", "the", "little", "long", "short", "great", "good", "worth", "this", "that", "some", "any", "mean"]
+      speech_verbs: ["say", "says", "saith", "said", "saying", "sayest", "speak", "speaks", "speaketh", "spake", "spoke", "spoken", "speaking"]
+      object_words: ["him", "her", "them", "me", "us", "you", "thee", "ye", "the", "his", "my", "their", "our", "your", "thy", "its", "it", "this", "that", "these", "those", "all", "every", "each", "a", "an"]
+      subject_next: ["shall", "will", "should", "would", "may", "might", "must", "can", "cannot", "could", "have", "had", "are", "were", "do", "did", "know", "see", "hear", "ought"]
+      not_subject_before: ["unto", "to", "upon", "on", "for", "with", "of", "from", "by", "against", "before", "among", "amongst", "toward", "towards", "about", "after", "at", "into", "over", "under", "give", "gave", "tell", "told", "bid", "bade", "let", "make", "made"]
+      fold:                        # spellings folded into one panel word, never across a pair (card): long s read as f, and old spellings
+        whilft: "whilst"
+        amongft: "amongst"
+        fpake: "spake"
+        fpoke: "spoke"
+        fays: "says"
+        faid: "said"
+        fay: "say"
+        faying: "saying"
+        whofoever: "whosoever"
+        whofo: "whoso"
+        fhall: "shall"
+        fhould: "should"
+        muft: "must"
+        thefe: "these"
+        thofe: "those"
+        fpeak: "speak"
+        fpeaketh: "speaketh"
+        fpoken: "spoken"
+        vpon: "upon"
+        vnto: "unto"
+        whyle: "while"
+        whileft: "whilst"
+        whilest: "whilst"
+        amonge: "among"
+        towardes: "towards"
+        towarde: "toward"
+        afterwarde: "afterward"
+        afterwardes: "afterwards"
+        doeth: "doth"
+        dooth: "doth"
+        sayes: "says"
+        saies: "says"
+        sayd: "said"
+        sayde: "said"
+        saide: "said"
+        yee: "ye"
+        whosoeuer: "whosoever"
   claimed_sources:                 # BOM-126 (lab; exploratory): claimed sources looked up in the stored borrowing searches
     sources:                       # key: [catalogued author pattern, title pattern]; every matching copy is reported
       warren_history: ['^warren, mercy', 'american revolution']

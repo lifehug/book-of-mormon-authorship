@@ -140,3 +140,71 @@ def test_bible_fits_tells_order_from_book():
     at_line = [("Gen", early * 6), ("Exod", late * 6), ("Lev", early * 6)]
     res = bible_fits(at_line, 200, 10, {})["therefore_wherefore"]
     assert res["verdict"]["order_against_book"] == "book"
+
+
+# Filler panel (`python -m lab.wherefore fillers`)
+
+
+def _panel():
+    from lab.wherefore import Panel
+    from metadata import config
+
+    return Panel(config.load()["lab"]["wherefore"]["fillers"])
+
+
+def test_panel_words_are_read_from_config_as_strings():
+    p = _panel()
+    assert p.pairs["upon_on"][:2] == ("upon", "on")  # YAML would read a bare on as True
+    assert len(p.pairs) == 13
+
+
+def test_panel_context_rules_and_folds():
+    p = _panel()
+    ws = p.words(
+        "for a while he spake; whilst they said unto him, Ye shall go upon the hill and "
+        "went on. Whilft amongft fays. to be said to have"
+    )
+    assert "whilft" not in ws and ws.count("whilst") == 2
+    mk = {k: v for k, v in p.marks(ws).items() if v}
+    assert [s for _, s in mk["while_whilst"]] == [1, 1]  # "a while" is a noun, not counted
+    assert mk["said_unto_to"] == [(8, 0)]  # "said to have" is not counted
+    assert mk["ye_you_subject"] == [(10, 0)]
+    assert mk["upon_on"] == [(13, 0)]  # "went on." is not counted
+    assert mk["among_amongst"] and mk["saith_says"]
+
+
+def test_panel_subject_rule_leaves_out_objects():
+    p = _panel()
+    ws = p.words("I say unto you shall it be given; you shall go")
+    assert p.marks(ws)["ye_you_subject"] == [(8, 1)]
+
+
+def test_pair_fit_and_tally():
+    from lab.wherefore import mark_rows, pair_fit, tally
+
+    marks = [(i * 100, 0) for i in range(50)] + [(5000 + i * 100, 1) for i in range(50)]
+    fit = pair_fit(mark_rows(marks, 10000, 1000))
+    assert fit["first"] == 50 and fit["second"] == 50 and fit["sharpness"] == 1.0
+    assert fit["bic_one_rate"] > fit["bic"]
+    bars = {"strict": {"sharpness": 0.9, "deviance_per_occurrence": 0.9}}
+    assert tally({"x": fit}, bars, 100)["strict"] == ["x"]
+    assert tally({"x": fit}, bars, 101) == {"usable": 0, "strict": []}
+
+
+def test_same_split_counts_only_empty_blocks_between():
+    from lab.wherefore import _same_split
+
+    rows = [(5, 0), (0, 0), (0, 0), (0, 0), (0, 5)]
+    assert _same_split(rows, 1, 4) and _same_split(rows, 4, 1)
+    assert not _same_split(rows, 0, 4)
+
+
+def test_best_model_needs_the_gap():
+    from lab.wherefore import best_model
+
+    assert best_model({"one rate": 100.0, "text order": 85.0, "book": 300.0}, 10) == {
+        "model": "text order",
+        "margin": 15.0,
+        "decided": True,
+    }
+    assert not best_model({"one rate": 100.0, "text order": 95.0}, 10)["decided"]
