@@ -1048,6 +1048,53 @@ def _sources() -> list[dict]:
             f"{IA}/download/{item}/{urllib.parse.quote(file)}",
             terms,
         )
+    # BOM-114 and BOM-115, second round (2026-12-04; cards owner/2026-12-04-numbers-2 and
+    # owner/2026-12-04-warfare-2): surveys of earthworks, descriptions of Maya sites, and the cited
+    # sources of the catalogue of weight and coin systems (lab.numbers.CATALOGUE2).
+    for item, what in (
+        ("archaeologiaamerv1amer", "Archaeologia Americana 1, 1820, with Atwater's Ohio survey"),
+        ("ancientmonuments00squi", "Squier and Davis, Ancient Monuments, 1848"),
+        ("cu31924104077353", "Whittlesey, Descriptions of Ancient Works in Ohio, 1850"),
+        ("cu31924104075308", "Squier, Aboriginal Monuments of New-York, 1850"),
+        ("moundbuildersbei00macl", "MacLean, The Mound Builders, 1879"),
+        ("descriptionofrui00roan", "Del Rio, Ruins near Palenque, London 1822"),
+        ("astatisticaland00bailgoog", "Juarros, Kingdom of Guatemala, tr. Baily, London 1823"),
+        ("incidentsoftrave11843step", "Stephens, Incidents of Travel in Yucatan, vol. 1, 1843"),
+        ("incidentsoftrave21843step", "Stephens, Incidents of Travel in Yucatan, vol. 2, 1843"),
+    ):
+        add(item, "setting", "BOM-115", "ia", f"{IA}/details/{item}",
+            PD + f" (scan and OCR text; {what})")  # fmt: skip
+    for item, what in (
+        ("b22012060_0001", "Kelly, The Universal Cambist, vol. 1, London 1821"),
+        ("b22012060_0002", "Kelly, The Universal Cambist, vol. 2, London 1821"),
+    ):
+        add(item, "metrology", "BOM-114", "ia", f"{IA}/details/{item}",
+            PD + f" (scan and OCR text; {what})")  # fmt: skip
+    wsapi = "https://en.wikisource.org/w/api.php?action=parse&prop=text&format=json&page="
+    smith = "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/"
+    for name, url, terms in (
+        ("eb1911_weights_and_measures.json",
+         wsapi + "1911_Encyclop%C3%A6dia_Britannica/Weights_and_Measures",
+         PD + " (Encyclopaedia Britannica 1911, Petrie and Chaney; Wikisource, CC BY-SA)"),
+        ("eb1911_as.json", wsapi + "1911_Encyclop%C3%A6dia_Britannica/As",
+         PD + " (Encyclopaedia Britannica 1911; Wikisource, CC BY-SA)"),
+        ("coinage_act_1792.json", wsapi + "United_States_Statutes_at_Large/Volume_1/"
+         "2nd_Congress/1st_Session/Chapter_16", PD + " (US statute; Wikisource)"),
+        ("smith1875_denarius.html", smith + "Denarius.html",
+         PD + " (Smith, Dictionary of Greek and Roman Antiquities, 1875; LacusCurtius)"),
+    ):  # fmt: skip
+        add(name, "metrology", "BOM-114", "file", url, terms)
+    add("welch1999_weighing_and_measuring.html", "papers", "BOM-114", "file",
+        "https://scripturecentral.org/archive/periodicals/journal-article/"
+        "weighing-and-measuring-worlds-book-mormon",
+        "copyright the author or journal; posted free by Scripture Central (full text without "
+        "the sidebar tables); private copy", True)  # fmt: skip
+    add("sorenson1997_seasonality_of_warfare.pdf", "sorenson", "BOM-115", "file",
+        "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/"
+        "n_l_sorenson_nephite_culture_and_society_1997_857dbf3381/"
+        "n_l_sorenson_nephite_culture_and_society_1997_857dbf3381.pdf",
+        "copyright the author; the chapter as reprinted in Nephite Culture and Society (1997), "
+        "posted free by Scripture Central; private copy", True)  # fmt: skip
     return rows
 
 

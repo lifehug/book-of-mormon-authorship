@@ -17,6 +17,15 @@ Usage::
 
     python -m lab.warfare check     # window rule and held-out placement only (no Book of Mormon)
     python -m lab.warfare run       # everything -> data/lab/setting/warfare/result.json
+    python -m lab.warfare forts     # round 2: earthwork surveys and Maya sites as groups
+    python -m lab.warfare forts-posthoc   # the same without the lore group (post hoc)
+    python -m lab.warfare native    # round 2: the native group with four more texts
+    python -m lab.warfare seasons   # round 2: Sorenson's seasons of war against an even spread
+    python -m lab.warfare nearest   # round 2: library passages nearest the fortification stretch
+                                    # (each -> data/lab/setting/warfare/result_round2.json)
+
+Round 2: card ``data/private/lab/owner/2026-12-04-warfare-2/card.md``, settings
+``lab.warfare.round2``.
 """
 
 from __future__ import annotations
@@ -1136,6 +1145,497 @@ def run(cfg: dict) -> dict:
     return res
 
 
+# ------------------------------------------------------------------- round 2 (2026-12-04)
+# Card: data/private/lab/owner/2026-12-04-warfare-2/card.md. Settings: lab.warfare.round2.
+
+OUT2 = OUT / "result_round2.json"
+FORT = [n for c, n in NAMES if c == "fortification"]
+FORT_RX = {n: RX[n] for n in FORT}
+GROUPS2 = [
+    "earthwork_surveys",
+    "maya_sites",
+    "antiquities_lore",
+    "near_east",
+    "american_wars",
+    "conquest_mexico",
+]
+
+
+def _atwater_ia() -> str | None:
+    """Atwater's survey from the Internet Archive copy of Archaeologia Americana 1."""
+    raw = _setting("archaeologiaamerv1amer")
+    if raw is None:
+        return None
+    a = re.search(r"DESCRIPTION,?\s+&c\.?\s+OUR\s+Antiquities", raw)
+    b = None
+    if a:
+        b = re.search(r"Drawings\s+of\s+Ornaments\s+and\s+Domestick\s+Utensils", raw[a.end() :])
+    return raw[a.start() : a.end() + b.start()] if a and b else None
+
+
+def _files(folder: str, pattern: str) -> str | None:
+    found = sorted((SETTING / folder).glob(pattern))
+    return _file(found[0]) if found else None
+
+
+def group_texts2(cfg: dict) -> list[tuple[str, str | None, str | None]]:
+    """(name, group or None for a control, raw text or None if not attempted)."""
+    first = {n: (t, raw) for n, t, raw in tradition_texts(cfg)}
+    keep = {
+        "near_east": "near_east",
+        "american_wars": "american_wars",
+        "conquest_mexico": "conquest_mexico",
+        "mound_builder": "antiquities_lore",
+    }
+    rows = [
+        ("atwater_ohio_survey_1820", "earthwork_surveys", _atwater_ia()),
+        (
+            "squier_davis_ancient_monuments_1848",
+            "earthwork_surveys",
+            _setting("ancientmonuments00squi"),
+        ),
+        ("whittlesey_ancient_works_ohio_1850", "earthwork_surveys", _setting("cu31924104077353")),
+        (
+            "squier_aboriginal_monuments_new_york_1850",
+            "earthwork_surveys",
+            _setting("cu31924104075308"),
+        ),
+        ("maclean_mound_builders_1879", "earthwork_surveys", _setting("moundbuildersbei00macl")),
+        ("del_rio_palenque_1822", "maya_sites", _setting("descriptionofrui00roan")),
+        ("juarros_guatemala_1823", "maya_sites", _setting("astatisticaland00bailgoog")),
+        (
+            "stephens_central_america_1841_v1",
+            "maya_sites",
+            _files("stephens_incidents_central_america_1841", "incidentsoftrave11841step*"),
+        ),
+        (
+            "stephens_central_america_1841_v2",
+            "maya_sites",
+            _files("stephens_incidents_central_america_1841", "incidentsoftrave02stepuoft*"),
+        ),
+        ("stephens_yucatan_1843_v1", "maya_sites", _setting("incidentsoftrave11843step")),
+        ("stephens_yucatan_1843_v2", "maya_sites", _setting("incidentsoftrave21843step")),
+    ]
+    for name, (t, raw) in first.items():
+        if name == "atwater_archaeologia_americana_1820":
+            continue  # the survey moves to its own group, read from the free copy above
+        if t in keep:
+            rows.append((name, keep[t], raw))
+        elif t is None:
+            rows.append((name, None, raw))
+    return rows
+
+
+def fort_measure(prep: Prep, cfg: dict) -> dict:
+    """Fortification passages and the fortification-term counts summed over them."""
+    w, r = cfg["lab"]["warfare"], cfg["lab"]["warfare"]["round2"]
+    mat = window_matrix(prep, FORT_RX, w["window_words"])
+    keep = mat.sum(axis=0) >= r["fort_window_min"]
+    counts = mat[:, keep].sum(axis=1) if mat.shape[1] else np.zeros(len(FORT), dtype=int)
+    return {
+        "name": prep.name,
+        "words": len(prep.words),
+        "windows": int(mat.shape[1]),
+        "fort_windows": int(keep.sum()),
+        "counts": counts,
+        "long_s_repaired": prep.repaired,
+    }
+
+
+def _share(counts: np.ndarray) -> np.ndarray:
+    tot = counts.sum()
+    return counts / tot if tot else counts.astype(float)
+
+
+def forts(cfg: dict, vocab: Counter, groups: list[str] | None = None) -> dict:
+    """Part 1 of the card: the groups on fortification passages, the check, then the book.
+
+    ``groups`` (post hoc, card addendum): the groups compared; texts of the others are not used.
+    """
+    r = cfg["lab"]["warfare"]["round2"]
+    use = groups or GROUPS2
+    ms, grp, missing, preps = [], {}, [], {}
+    for name, g, raw in group_texts2(cfg):
+        if raw is None:
+            missing.append(name)
+            continue
+        preps[name] = Prep(name, raw, cfg, vocab)
+        m = fort_measure(preps[name], cfg)
+        ms.append(m)
+        grp[name] = g
+    ok = {m["name"]: m["fort_windows"] >= r["fort_min_windows"] for m in ms}
+    members = {g: [m for m in ms if grp[m["name"]] == g and ok[m["name"]]] for g in use}
+    live = [g for g in use if len(members[g]) >= r["min_group_texts"]]
+
+    def centre(g: str, skip: str | None) -> np.ndarray:
+        return np.mean([_share(m["counts"]) for m in members[g] if m["name"] != skip], axis=0)
+
+    per_text, hits = {}, {g: [0, 0] for g in live}
+    for g in live:
+        for m in members[g]:
+            sims = {h: cosine(_share(m["counts"]), centre(h, m["name"])) for h in live}
+            near = max(sims, key=sims.get)
+            hits[g][0] += near == g
+            hits[g][1] += 1
+            rival = max(v for k, v in sims.items() if k != g)
+            per_text[m["name"]] = {
+                "group": g,
+                "placed": near,
+                "gap_own_minus_best_other": round(sims[g] - rival, 4),
+                "similarity": {k: round(v, 4) for k, v in sims.items()},
+            }
+    rates_ = {g: round(h / n, 4) for g, (h, n) in hits.items() if n}
+    mean = round(sum(rates_.values()) / len(rates_), 4) if rates_ else None
+    w = cfg["lab"]["warfare"]
+    passed = bool(
+        rates_ and mean >= w["classifier_bar"] and min(rates_.values()) >= w["tradition_bar"]
+    )
+    hit_gaps = [
+        v["gap_own_minus_best_other"] for v in per_text.values() if v["placed"] == v["group"]
+    ]
+    res = {
+        "not_attempted": missing,
+        "texts": {
+            m["name"]: {
+                "group": grp[m["name"]],
+                "words": m["words"],
+                "fort_windows": m["fort_windows"],
+                "placeable": ok[m["name"]],
+                "long_s_repaired": m["long_s_repaired"],
+            }
+            for m in ms
+        },
+        "groups_formed": live,
+        "groups_not_formed": {g: len(members[g]) for g in use if g not in live},
+        "known_answer": {
+            "hit_rate": rates_,
+            "mean": mean,
+            "passed": passed,
+            "per_text": per_text,
+            "smallest_gap_of_a_text_placed_right": min(hit_gaps, default=None),
+        },
+        "group_term_shares": {
+            g: {n: round(float(v), 4) for n, v in zip(FORT, centre(g, None), strict=True) if v}
+            for g in live
+        },
+    }
+    res["cluster_new_texts"] = {
+        n: {k: v for k, v in cluster_windows(preps[n], cfg).items() if k != "starts_all_five"}
+        for n in preps
+        if grp[n] in ("earthwork_surveys", "maya_sites")
+    }
+    if not passed:
+        res["stopped"] = "the known-answer check missed its bar; the book was not placed"
+        return res | {"_preps": preps}
+    scored = {}
+    for label, drop in (("book_of_mormon", False), ("book_of_mormon_without_quoted", True)):
+        raw = "\n".join(p[2] for p in bom_paragraphs(drop))
+        scored[label] = fort_measure(Prep(label, raw, cfg, vocab), cfg)
+    for name in ("late_war_1816", "spalding_manuscript_story_1885"):
+        scored[name] = next(m for m in ms if m["name"] == name)
+    res["scored"] = {}
+    gap_bar = res["known_answer"]["smallest_gap_of_a_text_placed_right"]
+    for label, m in scored.items():
+        sims = {g: cosine(_share(m["counts"]), centre(g, None)) for g in live}
+        order = sorted(sims, key=sims.get, reverse=True)
+        gap = sims[order[0]] - sims[order[1]]
+        res["scored"][label] = {
+            "fort_windows": m["fort_windows"],
+            "words": m["words"],
+            "similarity": {k: round(v, 4) for k, v in sims.items()},
+            "nearest": order[0],
+            "second": order[1],
+            "gap": round(gap, 4),
+            "separated": bool(gap_bar is not None and gap >= gap_bar),
+            "term_shares": {
+                n: round(float(v), 4) for n, v in zip(FORT, _share(m["counts"]), strict=True) if v
+            },
+        }
+    return res | {"_preps": preps}
+
+
+NATIVE_ADDED = [
+    "popol_vuh_christenson_body",
+    "chilam_balam_chumayel_roys_1933",
+    "codex_ramirez_phillips_1884",
+    "history_mexicans_paintings_phillips_1883",
+]
+
+
+def native(cfg: dict, vocab: Counter) -> dict:
+    """Part 2: the first round's traditions with four more native texts; formed or not."""
+    from lab.numbers import christenson_body, chumayel
+
+    rows = tradition_texts(cfg)
+    rows += [
+        ("popol_vuh_christenson_body", "native_annals", christenson_body(cfg)),
+        ("chilam_balam_chumayel_roys_1933", "native_annals", chumayel(cfg)),
+        (
+            "codex_ramirez_phillips_1884",
+            "native_annals",
+            _files("phillips_codex_ramirez_1884", "*.txt"),
+        ),
+        (
+            "history_mexicans_paintings_phillips_1883",
+            "native_annals",
+            _files("phillips_history_mexicans_paintings_1883", "*.txt"),
+        ),
+    ]
+    preps, trad, missing = {}, {}, []
+    for name, t, raw in rows:
+        if raw is None:
+            missing.append(name)
+            continue
+        preps[name], trad[name] = Prep(name, raw, cfg, vocab), t
+    rule = pick_threshold({n: seed_density(p, cfg) for n, p in preps.items()}, cfg)
+    res = {"not_attempted": missing, "threshold": rule["chosen"]}
+    ms = [measure(preps[n], cfg, rule["chosen"]) for n in preps if trad[n] != "peace"]
+    forms = formed(ms, trad, cfg)
+    res["native_annals"] = forms["native_annals"] | {
+        "war_words": {m["name"]: m["war_words"] for m in ms if trad[m["name"]] == "native_annals"},
+        "words": {m["name"]: m["words"] for m in ms if trad[m["name"]] == "native_annals"},
+    }
+    if not forms["native_annals"]["forms"]:
+        res["stopped"] = "the native group still does not form; nothing rerun"
+        return res
+    check = held_out(ms, trad, forms, cfg)
+    res["known_answer"] = {
+        k: check[k]
+        for k in (
+            "traditions_formed",
+            "parts_hit_rate",
+            "mean_hit_rate",
+            "passed",
+            "parts_confusion",
+        )
+    }
+    if check["passed"]:
+        for t in check["traditions_formed"]:
+            sims = [v["similarity"][t] for v in check["per_text"].values() if v["tradition"] == t]
+            forms[t]["similarity_spread"] = max(sims) - min(sims)
+        raw = "\n".join(p[2] for p in bom_paragraphs(False))
+        m = measure(Prep("bom", raw, cfg, vocab), cfg, rule["chosen"])
+        m["name"] = "bom_1830_all"
+        controls = {
+            c["name"]: place_text(c, ms, trad, forms, cfg) for c in ms if trad[c["name"]] is None
+        }
+        sub = place_text(m, ms, trad, forms, cfg)
+        res["book_of_mormon"] = {"placement": sub, "verdict": verdict(sub, forms, cfg, controls)}
+    return res
+
+
+MONTH = re.compile(
+    r"\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth"
+    r"|eleventh|twelfth) month\b"
+)
+ORD = "first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth".split()
+
+
+def _chi2_even(counts: np.ndarray) -> float:
+    e = counts.sum() / len(counts)
+    return float(((counts - e) ** 2 / e).sum()) if e else 0.0
+
+
+def _chi2_table(t: np.ndarray) -> float:
+    rows, cols, n = t.sum(axis=1, keepdims=True), t.sum(axis=0, keepdims=True), t.sum()
+    e = rows * cols / n
+    ok = e > 0
+    return float((((t - e) ** 2)[ok] / e[ok]).sum())
+
+
+def even_test(counts: list[int], draws: int, seed: int) -> dict:
+    c = np.array(counts)
+    n = int(c.sum())
+    obs = _chi2_even(c)
+    rng = np.random.default_rng(seed)
+    sim = rng.multinomial(n, [1 / 12] * 12, size=draws)
+    e = n / 12
+    stats = ((sim - e) ** 2 / e).sum(axis=1)
+    dry = int(c[[10, 11, 0, 1, 2, 3]].sum())  # months XI, XII, I, II, III, IV
+    return {
+        "n": n,
+        "by_month_I_to_XII": [int(x) for x in c],
+        "chi2": round(obs, 2),
+        "df": 11,
+        "monte_carlo_p": round(float((stats >= obs - 1e-9).mean()), 5),
+        "draws": draws,
+        "dry_season_XI_to_IV": dry,
+        "dry_season_share": round(dry / n, 4) if n else None,
+    }
+
+
+def seasons(cfg: dict) -> dict:
+    """Part 3: Sorenson's counts against an even spread; the book's explicit months by rule."""
+    w, r = cfg["lab"]["warfare"], cfg["lab"]["warfare"]["round2"]
+    seed, draws = w["seed"], r["season_draws"]
+    res = {"sorenson_table_7_1": even_test(r["sorenson_table"], draws, seed)}
+    first = json.loads((OUT / "result.json").read_text())
+    thr = first["window_rule"]["chosen"]  # the first round's war-window rule, as fixed then
+    paras = bom_paragraphs(False)
+    raw = "\n".join(p[2] for p in paras)
+    prep = Prep("bom", raw, cfg, vocabulary(cfg))
+    dens = seed_density(prep, cfg)
+    war = dens >= thr
+    starts, chap = chapter_map(paras)
+    size = w["window_words"]
+    found = []
+    for m in MONTH.finditer(prep.joined):
+        i = bisect_right(prep.starts, m.start()) - 1
+        k = bisect_right(starts, i) - 1
+        in_war = i // size < len(war) and bool(war[i // size])
+        found.append((ORD.index(m.group(1)), in_war, chap[k]))
+    res["war_window_threshold"] = thr
+    for label, rows in (
+        ("all_mentions", found),
+        ("once_per_chapter", list({(mo, iw, ch): None for mo, iw, ch in found})),
+    ):
+        war_c = np.bincount([mo for mo, iw, _ in rows if iw], minlength=12)
+        other = np.bincount([mo for mo, iw, _ in rows if not iw], minlength=12)
+        block = {
+            "war_windows": even_test(list(war_c), draws, seed + 1),
+            "outside_war_windows": even_test(list(other), draws, seed + 2),
+        }
+        table = np.vstack([war_c, other])
+        obs = _chi2_table(table)
+        labels = np.array([1] * int(war_c.sum()) + [0] * int(other.sum()))
+        months = np.concatenate([np.repeat(np.arange(12), war_c), np.repeat(np.arange(12), other)])
+        rng, ge = np.random.default_rng(seed + 3), 0
+        perm = min(draws, 20000)
+        for _ in range(perm):
+            lab = rng.permutation(labels)
+            t = np.vstack(
+                [
+                    np.bincount(months[lab == 1], minlength=12),
+                    np.bincount(months[lab == 0], minlength=12),
+                ]
+            )
+            ge += _chi2_table(t) >= obs - 1e-9
+        block["war_against_outside"] = {
+            "chi2": round(obs, 2),
+            "permutations": perm,
+            "p": round(ge / perm, 5),
+        }
+        res[label] = block
+    return res
+
+
+def nearest(cfg: dict, vocab: Counter) -> dict:
+    """Part 4: library passages nearest the fortification stretch, with print years."""
+    from lab.passages import Index, search
+
+    r = cfg["lab"]["warfare"]["round2"]
+    pw = cfg["semantic"]["passage_words"]
+    ids = {x["work_id"] for x in registry.view("borrowing", cfg).to_pylist()}
+    skip = re.compile(r["exclude_title"], re.I)
+    cat_all = door.catalog(ids)
+    dropped = {
+        i for i in ids if skip.search(" ".join((cat_all.get(i, {}).get("title") or "").split()))
+    }
+    ids -= dropped
+    ix = Index()
+
+    def queries(prep: Prep) -> list[str]:
+        cl = cluster_windows(prep, cfg)
+        a, n = cl["min_span_all_five_start"], cl["min_span_all_five"]
+        words = prep.words[a : a + n]
+        return [" ".join(words[i : i + pw]) for i in range(0, len(words), pw)]
+
+    hay_id = LIBRARY_IDS["haywood_tennessee_1823"]
+    hay = lib("haywood_tennessee_1823")
+    res: dict = {
+        "rule_set": "borrowing",
+        "works_searched": len(ids),
+        "works_left_out_as_copies_of_the_book": len(dropped),
+    }
+    if hay is None:
+        res["known_answer"] = {"not_attempted": "Haywood's text unreadable"}
+    else:
+        hq = queries(Prep("haywood", hay, cfg, vocab))
+        got = search(hq, ids, r["selfcheck_top"], cfg=cfg, index=ix)
+        own = [any(h["work_id"] == hay_id for h in hits) for hits in got]
+        res["known_answer"] = {
+            "query_passages": len(hq),
+            "own_book_in_top": sum(own),
+            "top": r["selfcheck_top"],
+            "passed": sum(own) * 2 >= len(hq) and bool(hq),
+            "haywood_in_rule_set": hay_id in ids,
+        }
+    raw = "\n".join(p[2] for p in bom_paragraphs(False))
+    bq = queries(Prep("bom", raw, cfg, vocab))
+    got = search(bq, ids, r["nearest_top"], cfg=cfg, index=ix)
+    best: dict[tuple[str, int], float] = {}
+    for hits in got:
+        for h in hits:
+            key = (h["work_id"], h["passage"])
+            best[key] = max(best.get(key, 0.0), h["score"])
+    reg = {
+        x["work_id"]: x for x in registry.load().to_pylist() if x["work_id"] in {k[0] for k in best}
+    }
+    cat = door.catalog({k[0] for k in best})
+    anti = re.compile(r["antiquity_title"], re.I)
+    rows = sorted(best.items(), key=lambda kv: -kv[1])
+    out_rows = []
+    for (wid, pas), s in rows:
+        c, g = cat.get(wid, {}), reg.get(wid, {})
+        out_rows.append(
+            {
+                "work_id": wid,
+                "passage": pas,
+                "score": s,
+                "year": g.get("year"),
+                "title": " ".join((c.get("title") or "").split())[:120],
+                "author": c.get("author"),
+                "antiquities_title": bool(anti.search(c.get("title") or "")),
+            }
+        )
+    years = [x["year"] for x in out_rows if x["year"]]
+    dec = Counter(y // 10 * 10 for y in years)
+    works = {}
+    for x in out_rows:
+        works.setdefault(x["work_id"], x)
+    before = [x for x in works.values() if x["year"] and x["year"] < 1830]
+    res |= {
+        "query_passages": len(bq),
+        "passages_found": len(out_rows),
+        "by_decade": {str(k): v for k, v in sorted(dec.items())},
+        "top_passages": out_rows[:40],
+        "works": len(works),
+        "works_with_antiquities_titles": sorted(
+            w["work_id"] for w in works.values() if w["antiquities_title"]
+        ),
+        "nearest_work_printed_before_1830": before[0] if before else None,
+        "share_printed_before_1830": round(
+            len([y for y in years if y < 1830]) / max(len(years), 1), 4
+        ),
+    }
+    return res
+
+
+def run2(cfg: dict, parts: list[str]) -> dict:
+    vocab = vocabulary(cfg)
+    res: dict = {
+        "card": "data/private/lab/owner/2026-12-04-warfare-2/card.md",
+        "settings": cfg["lab"]["warfare"]["round2"],
+    }
+    if OUT2.exists():
+        res = json.loads(OUT2.read_text()) | res  # parts run separately are kept together
+    if "forts" in parts:
+        f = forts(cfg, vocab)
+        f.pop("_preps")
+        res["forts"] = f
+    if "forts-posthoc" in parts:
+        f = forts(cfg, vocab, [g for g in GROUPS2 if g != "antiquities_lore"])
+        f.pop("_preps")
+        res["forts_post_hoc"] = f | {"label": "post hoc: designed after the part 1 check missed"}
+    if "native" in parts:
+        res["native"] = native(cfg, vocab)
+    if "seasons" in parts:
+        res["seasons"] = seasons(cfg)
+    if "nearest" in parts:
+        res["nearest"] = nearest(cfg, vocab)
+    return res
+
+
 def check_only(cfg: dict) -> dict:
     """The window rule and the held-out placement, without the Book of Mormon."""
     vocab = vocabulary(cfg)
@@ -1160,9 +1660,21 @@ def check_only(cfg: dict) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["check", "run"])
+    ap.add_argument(
+        "cmd", choices=["check", "run", "forts", "forts-posthoc", "native", "seasons", "nearest"]
+    )
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd in ("forts", "forts-posthoc", "native", "seasons", "nearest"):
+        res = run2(cfg, [a.cmd])
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        out(OUT2).write_text(json.dumps(res, indent=1, default=_plain) + "\n")
+        key = {"forts-posthoc": "forts_post_hoc"}.get(a.cmd, a.cmd)
+        print(json.dumps(res[key], indent=1, default=_plain)[:5000])
+        return 0
     if a.cmd == "check":
         print(json.dumps(check_only(cfg), indent=1, default=_plain))
         return 0

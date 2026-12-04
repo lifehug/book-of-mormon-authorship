@@ -1,5 +1,6 @@
 """BOM-114: numbers are read as written, the base-twenty measure and the Alma 11 fit behave."""
 
+import re
 from fractions import Fraction
 
 from lab.numbers import ALMA, CATALOGUE, base20_counts, between, english, fit, numbers, values
@@ -60,3 +61,29 @@ def test_alma_has_eight_values_and_every_catalogue_entry_is_marked():
     assert len(values(ALMA)) == 8
     assert values(ALMA) >= {Fraction(1, 8), Fraction(3, 2), Fraction(7)}
     assert all(len(v) == 3 and v[0] and values(v[1]) for v in CATALOGUE.values())
+
+
+def test_round2_features_and_the_cited_catalogue():
+    from lab.numbers import (
+        CATALOGUE2,
+        CITED,
+        WELCH,
+        WELCH_ALMA,
+        binary_run,
+        features,
+        sum_of_parts,
+    )
+
+    cfg = {"lab": {"numbers": {"round2": {"binary_run": 4, "binary_run_long": 6,
+                                          "sum_parts_min": 3}}}}  # fmt: skip
+    a = values(ALMA)
+    assert binary_run(a) == 6 and sum_of_parts(a, 3)
+    assert all(features(a, cfg).values())
+    assert not sum_of_parts({Fraction(1), Fraction(2), Fraction(5)}, 2)
+    assert binary_run({Fraction(1), Fraction(3), Fraction(9)}) == 1
+    assert len(WELCH) == 9 and set(WELCH_ALMA) == {"P1", "P2", "P3"}
+    for name, (setting, units, key, evidence, _) in CATALOGUE2.items():
+        assert setting in ("near_east", "united_states_1820s", "mesoamerica"), name
+        assert key in CITED and evidence and values(units), name
+    s1830 = "A senum of silver was equal to a senine of gold ; and either for a measure of barley"
+    assert re.search(WELCH_ALMA["P1"], s1830)

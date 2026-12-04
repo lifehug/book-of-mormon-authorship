@@ -16,6 +16,13 @@ Usage::
 
     python -m lab.numbers check     # known-answer checks only (held-out texts; base twenty)
     python -m lab.numbers run       # -> data/lab/setting/numbers/result.json
+    python -m lab.numbers catalogue-check   # every cited entry's evidence found in its source
+    python -m lab.numbers run2      # round 2 -> data/lab/setting/numbers/result_round2.json
+
+Round 2 (card ``data/private/lab/owner/2026-12-04-numbers-2/card.md``): Welch's nine parallels
+checked on the 1830 text and on every system of a catalogue now cited to registered sources
+(``CATALOGUE2``), Alma 11 run again on it, and the profile check with Christenson's translation
+(notes left out) and Roys's Chumayel added.
 """
 
 from __future__ import annotations
@@ -749,6 +756,476 @@ def alma(cfg: dict) -> dict:
     return res
 
 
+# ------------------------------------------------------------------- round 2 (2026-12-04)
+# Card: data/private/lab/owner/2026-12-04-numbers-2/card.md. Every catalogue entry is cited to a
+# registered source and carries evidence phrases copied from it; ``catalogue_check`` fails when a
+# phrase is missing from its source (whitespace and table bars ignored).
+
+METRO = SRC / "metrology"
+PAPERS = NOTES / "sources" / "papers"
+CITED = {
+    "eb1911": (METRO / "eb1911_weights_and_measures.json",
+               "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and "
+               "Chaney), Wikisource"),
+    "eb1911_as": (METRO / "eb1911_as.json", "Encyclopaedia Britannica, 11th ed. (1911), 'As'"),
+    "smith1875": (METRO / "smith1875_denarius.html",
+                  "Smith, Dictionary of Greek and Roman Antiquities (1875), 'Denarius'"),
+    "act1792": (METRO / "coinage_act_1792.json",
+                "Coinage Act of 1792, sec. 9 (Statutes at Large 1:246), Wikisource"),
+    "kelly1": (METRO / "b22012060_0001" / "text.txt",
+               "Kelly, The Universal Cambist (London 1821), vol. 1"),
+    "kelly2": (METRO / "b22012060_0002" / "text.txt",
+               "Kelly, The Universal Cambist (London 1821), vol. 2"),
+    "welch1999": (PAPERS / "welch1999_weighing_and_measuring.html",
+                  "Welch, 'Weighing and Measuring in the Worlds of the Book of Mormon', JBMS 8/2 "
+                  "(1999), citing Gardiner and Powell"),
+    "clavigero": ("library", "Clavigero, The History of Mexico (London 1787), vols. 1-2"),
+}  # fmt: skip
+_EB = "eb1911"
+# name: (setting, {unit: value}, source, [evidence phrases], note)
+CATALOGUE2 = {
+    "egyptian_kat": ("near_east", {"(n)": "1", "kat": "10", "uten": "100", "tema": "1000"}, _EB,
+        ["(n), 10＝kat, 10＝uten, 10＝tema.", "14·6 grs. 146 1460 14,600."],
+        "the deben is the uten"),
+    "babylonian_weights": ("near_east", {"um": "1", "sikhir": "60", "shekel": "360",
+        "stone": "3600", "maneh": "21600", "talent": "1296000"}, _EB,
+        ["um, 60＝sikhir, 6＝shekel, 10＝stone, 6＝maneh, 60＝talent;"], ""),
+    "hebrew_weights": ("near_east", {"gerah": "1", "shekel": "20", "maneh": "2000",
+        "talent": "60000"}, _EB,
+        ["gerah, 20-shekel, 100＝maneh, 30＝talent,", "12·9 grs. 258? 25,800 774,000"], ""),
+    "persian_weights": ("near_east", {"obol": "1", "siglus": "6", "mina": "600",
+        "talent": "36000"}, _EB, ["obol, 6＝siglus, 100＝mina, 60＝talent."], ""),
+    "phoenician_weights": ("near_east", {"eighth": "1", "drachm": "8", "shekel": "32",
+        "mina": "800", "talent": "96000"}, _EB,
+        ["8＝drachm, 4＝shekel, 25＝mina,", "7 grs. 56 224 5600 672,000"], ""),
+    "aeginetan_weights": ("near_east", {"obol": "1", "drachm": "6", "stater": "12",
+        "mina": "600", "talent": "36000"}, _EB,
+        ["obol, 6＝drachm, 2＝stater, 50＝mina, 60＝talent.", "16 grs. 96 192 9600 576,000"],
+        "Mediterranean, grouped with the ancient Old World"),
+    "attic_weights": ("near_east", {"chalcous": "1", "obolus": "8", "drachma": "48",
+        "mina": "4800", "talanton": "288000"}, _EB,
+        ["chalcous, 8＝obolus, 6＝drachma, 100＝mina, 60＝talanton."],
+        "Mediterranean, grouped with the ancient Old World"),
+    "roman_weights": ("near_east", {"siliqua": "1", "scripulum": "6", "sextula": "24",
+        "uncia": "144", "libra": "1728"}, _EB,
+        ["siliqua, 6＝scripulum, 4＝sextula, 6＝uncia, 12＝libra,"],
+        "Mediterranean, grouped with the ancient Old World"),
+    "roman_weights_greek_additions": ("near_east", {"obolus": "1", "drachma": "6",
+        "sicilicus": "12", "uncia": "48"}, _EB, ["obolus, 6＝drachma, 2＝sicilicus, 4＝uncia;"],
+        "Mediterranean, grouped with the ancient Old World"),
+    "roman_as_and_twelfths": ("near_east", {"uncia": "1", "sescuncia": "3/2", "sextans": "2",
+        "quadrans": "3", "triens": "4", "quincunx": "5", "semis": "6", "septunx": "7",
+        "bes": "8", "dodrans": "9", "dextans": "10", "deunx": "11", "as": "12"}, "eb1911_as",
+        ["deunx 11/12, dextrans 5/6, dodrans 3/4, bes 2/3, septunx 7/12, semis 1/2, quincunx "
+         "5/12, triens 1/3, quadrans 1/4, sextans 1/6, sescuncia 1/8, uncia 1/12"],
+        "in unciae; Mediterranean, grouped with the ancient Old World"),
+    "roman_coins": ("near_east", {"as": "1", "sestertius": "4", "quinarius": "8",
+        "denarius": "16"}, "smith1875",
+        ["it was made equal to sixteen asses",
+         "the quinarius or half-denarius, the sestertius or quarter denarius"],
+        "after the reduction of the as; Mediterranean, grouped with the ancient Old World"),
+    "phoenician_capacity": ("near_east", {"log": "1", "kab": "4", "saton": "24",
+        "corus": "720"}, _EB, ["log. 4＝kab, 6＝saton, 30＝corus,"], ""),
+    "egyptian_heqat_fractions": ("near_east", {"1/64 heqat": "1/64", "1/32 heqat": "1/32",
+        "1/16 heqat": "1/16", "1/8 heqat": "1/8", "1/4 heqat": "1/4", "1/2 heqat": "1/2",
+        "heqat": "1"}, "welch1999",
+        ["The fractions of the heqat were 1/2, 1/4, 1/8, 1/16, 1/32, and 1/64"],
+        "as Welch gives them, from Gardiner"),
+    "hebrew_shekel_pieces": ("near_east", {"rb' nsp": "1/8", "nsp": "1/2", "shekel": "1"},
+        "welch1999", ["which was equal to 1/2 shekel", "which represented 1/8 shekel"],
+        "as Welch gives them, from Powell"),
+    "us_coins_1792": ("united_states_1820s", {"half cent": "1/2", "cent": "1",
+        "half disme": "5", "disme": "10", "quarter dollar": "25", "half dollar": "50",
+        "dollar": "100", "quarter eagle": "250", "half eagle": "500", "eagle": "1000"}, "act1792",
+        ["Eagles —each to be of the value of ten dollars",
+         "Half Eagles —each to be of the value of five dollars",
+         "Quarter Eagles —each to be of the value of two dollars and a half dollar",
+         "Half Dollars —each to be of half the value of the dollar",
+         "Quarter Dollars —each to be of one fourth the value of the dollar",
+         "Dismes —each to be of the value of one tenth of a dollar",
+         "Half Dismes —each to be of the value of one twentieth of a dollar",
+         "Cents —each to be of the value of the one hundredth part of a dollar",
+         "Half Cents —each to be of the value of half a cent"], "in cents"),
+    "sterling_money": ("united_states_1820s", {"farthing": "1", "penny": "4", "shilling": "48",
+        "pound": "960"}, "kelly2",
+        ["4 Farthings = 1 Penny; 12 Pence = 1 Shilling; 20 Shillings = 1 Pound sterling."],
+        "in farthings; British, read in the United States"),
+    "spanish_plate_money": ("united_states_1820s", {"maravedi": "1", "ochavo": "2",
+        "quarto": "4", "real de plata": "64", "peso de plata": "256",
+        "doubloon de plata": "2048"}, "kelly1",
+        ["A Real de Plata is worth 16 Quartos, or 64 Maravedis Vellon",
+         "Peso de Plata is worth 128 Quartos, or 256 Maravedis",
+         "Plata, 512 Quartos, or 2048 Maravedis Vellon",
+         "A Quarto is 4 Maravedis, and an Ochavo, 2 Maravedis Vellon"],
+        "in maravedis (Bilbao); Spanish silver was current in the United States until 1857"),
+    "english_measure": ("united_states_1820s", {"gill": "1/4", "pint": "1", "quart": "2",
+        "pottle": "4", "gallon": "8", "peck": "16", "bushel": "64"}, "kelly1",
+        ["The Winchester Bushel is 4 Pecks, 8 Gallons, 16 Pottles, 32 Quarts, or 64",
+         "The Gallon contains 4 Quarts, 8 Pints, or 32 Gills"],
+        "in pints: Winchester corn measure and wine measure"),
+    "troy": ("united_states_1820s", {"grain": "1", "pennyweight": "24", "ounce": "480",
+        "pound": "5760"}, "kelly1",
+        ["contains 12 Ounces ; the Ounce, 20 Pennyweights ; and the Pennyweight, 24",
+         "The Pound is therefore 5760 Grains."], "in grains"),
+    "avoirdupois_weights": ("united_states_1820s", {"1/2 dram": "1/32", "1 dram": "1/16",
+        "2 drams": "1/8", "4 drams": "1/4", "1/2 ounce": "1/2", "1 ounce": "1", "2 ounces": "2",
+        "4 ounces": "4", "8 ounces": "8", "1 lb": "16", "2 lb": "32", "4 lb": "64",
+        "7 lb": "112", "14 lb (stone)": "224", "28 lb": "448", "56 lb": "896",
+        "cental": "1600"}, _EB,
+        ["Avoirdupois Weights.—Cental (100 ℔), 56 ℔ (1/2 cwt.), 28 ℔, 14 ℔ (stone), 7, 4., 2, "
+         "1 ℔; 8, 4, 2, 1, 1/2 ounce (8 drams); 4, 2, 1, 1/2 drams."],
+        "in ounces: the standard pieces of the British weights (as listed in 1911)"),
+    "aztec_cacao_counts": ("mesoamerica", {"cacao bean": "1", "tzontli": "400",
+        "xiquipilli": "8000", "bag (three xiquipilli)": "24000"}, "clavigero",
+        ["three Xiquipilli, or twenty-four thousand nuts",
+         "xiquipilli consisted of eight thousand men", "Centzontli (four hundred)"],
+        "counts of cacao beans; base twenty"),
+}  # fmt: skip
+# The first round's entries with no free source in hand were dropped (card, part 2).
+DROPPED = {
+    "indus_weights": "no free source for the Harappan weight series in hand",
+    "aztec_quachtli": "no free source for mantle prices in cacao in hand",
+    "mesopotamian_capacity": "the cited 1911 article gives no clean series",
+    "hebrew_capacity": "the 1911 article's early Hebrew series is ambiguous in its layout",
+    "egyptian_deben": "replaced by the kat series of the 1911 article (the deben is the uten)",
+    "british_sterling": "coins replaced by Kelly's money of account (farthing to pound)",
+    "spanish_reales": "replaced by Kelly's plate money of Spain",
+}
+
+
+def _squash(s: str) -> str:
+    return re.sub(r"[\s|⁠­]+", "", s)
+
+
+def cited_text(key: str) -> str | None:
+    """The text of a cited source (HTML and Wikisource JSON stripped to text); None if missing."""
+    path = CITED[key][0]
+    if path == "library":
+        cat = door.catalog(set(config.load()["lab"]["numbers"]["clavigero"]))
+        parts = [_library(r) for r in cat.values()]
+        return None if not parts or None in parts else "\n".join(parts)
+    raw = _file(Path(path))
+    if raw is None:
+        return None
+    if str(path).endswith(".json"):
+        raw = json.loads(raw)["parse"]["text"]["*"]
+    if str(path).endswith((".json", ".html")):
+        import html as _html
+
+        raw = re.sub(r"<(style|script)[^>]*>.*?</\1>", " ", raw, flags=re.S)
+        raw = _html.unescape(re.sub(r"<[^>]+>", " ", raw))
+    return raw
+
+
+def catalogue_check() -> dict:
+    """Every evidence phrase of every entry, found or not in its cited source."""
+    texts = {k: cited_text(k) for k in {e[2] for e in CATALOGUE2.values()}}
+    rows, ok = {}, True
+    for name, (_, _, key, evidence, _) in CATALOGUE2.items():
+        t = texts[key]
+        found = [t is not None and _squash(p) in _squash(t) for p in evidence]
+        rows[name] = {"source": CITED[key][1], "evidence_found": f"{sum(found)}/{len(found)}"}
+        ok = ok and all(found)
+    return {
+        "passed": ok,
+        "entries": rows,
+        "sources_missing": sorted(k for k, t in texts.items() if t is None),
+    }
+
+
+# Welch's nine parallels of number and function (card, part 1): Alma's side by the 1830 wording.
+WELCH_ALMA = {  # the 1830 wording (first written from Welch's modern-edition quotation; fixed)
+    "P1": r"senum of silver was equal to a senine of gold\s*[;,:]\s*and either for a measure of "
+    r"barley",
+    "P2": r"also for a measure of every kind of grain",
+    "P3": r"judge receiveth for his wages according to his time\s*[;,:]\s*a senine of gold for "
+    r"a day",
+}
+WELCH = [
+    ("P1", "silver stated equal to a measure of barley", "Eshnunna (and Hittite)"),
+    ("P2", "metal converts into many commodities", "Eshnunna"),
+    ("P3", "a standard daily rate of pay", "Eshnunna"),
+    ("P4", "fractions with numerator one; one and a half as three halves", "Egyptian, Greek"),
+    ("P5", "pieces worth one half and one eighth of the main unit", "Hebrew"),
+    ("P6", "binary: each step a doubling or halving", "Egyptian heqat"),
+    ("P7", "six defined measures in the binary run", "Egyptian heqat"),
+    ("P8", "a whole that is the sum of lesser pieces", "Egyptian heqat (Horus eye)"),
+    ("P9", "the relative gradation matches exactly", "Egyptian qedet (Smith's table 6)"),
+]
+
+
+def binary_run(s: set[Fraction]) -> int:
+    """Longest run of values in ``s``, each double the one before."""
+    best = 0
+    for x in s:
+        if x / 2 in s:
+            continue
+        k, y = 1, x
+        while y * 2 in s:
+            k, y = k + 1, y * 2
+        best = max(best, k)
+    return best
+
+
+def sum_of_parts(s: set[Fraction], least: int) -> bool:
+    """Some value equals the sum of at least ``least`` other values of ``s``."""
+    xs = sorted(s)
+    for i, target in enumerate(xs):
+        smaller = xs[:i]
+        sums: dict[Fraction, int] = {Fraction(0): 0}  # sum -> most parts reaching it
+        for v in smaller:
+            for tot, k in list(sums.items()):
+                if tot + v <= target and sums.get(tot + v, -1) < k + 1:
+                    sums[tot + v] = k + 1
+        if sums.get(target, 0) >= least:
+            return True
+    return False
+
+
+def features(s: set[Fraction], cfg: dict) -> dict[str, bool]:
+    r = cfg["lab"]["numbers"]["round2"]
+    run_len = binary_run(s)
+    return {
+        "P4": any(x * Fraction(3, 2) in s for x in s),
+        "P5": any(x / 2 in s and x / 8 in s for x in s),
+        "P6": run_len >= r["binary_run"],
+        "P7": run_len >= r["binary_run_long"],
+        "P8": sum_of_parts(s, r["sum_parts_min"]),
+    }
+
+
+def welch(cfg: dict, cat: dict[str, set[Fraction]]) -> dict:
+    body = " ".join(
+        " ".join(r["text"].split())
+        for r in map(json.loads, EDITION.read_text().splitlines())
+        if r["kind"] == "body" and r["book"] == "Alma"
+    )
+    body = body.replace("—", ", ").replace(" ,", ",")
+    a = values(ALMA)
+    alma_f = features(a, cfg)
+    settings = sorted({CATALOGUE2[k][0] for k in cat})
+    rows = []
+    for pid, what, system in WELCH:
+        row = {"parallel": pid, "what": what, "welch_system": system}
+        if pid in WELCH_ALMA:
+            row["alma_side_in_1830_text"] = bool(re.search(WELCH_ALMA[pid], body, re.I))
+            row["shared_by_systems"] = "not a feature of a list of values: not computed"
+        elif pid in alma_f:
+            row["alma_side_in_1830_text"] = alma_f[pid]
+            row["shared_by_systems"] = {
+                st: [k for k in cat if CATALOGUE2[k][0] == st and features(cat[k], cfg)[pid]]
+                for st in settings
+            }
+            row["systems_by_setting"] = {
+                st: sum(CATALOGUE2[k][0] == st for k in cat) for st in settings
+            }
+        else:  # P9: the fit to the Egyptian systems in the catalogue
+            row["alma_side_in_1830_text"] = True
+            row["fit_to_egyptian_systems"] = {
+                k: {"in_common": fit(a, cat[k])[1], "score": round(float(fit(a, cat[k])[0]), 4)}
+                for k in cat
+                if k.startswith("egyptian")
+            }
+            row["note"] = "Smith's table 6 (the qedet gradation) is not in the free posting"
+        rows.append(row)
+    return {
+        "parallels": rows,
+        "alma_features": alma_f,
+        "not_tested": [
+            "three name parallels (shiblum, senum, sheum)",
+            "weights before coins",
+            "royal standardization",
+        ],
+    }
+
+
+def alma2(cfg: dict) -> dict:
+    """The first round's Alma 11 test, run on the sourced catalogue (rules unchanged)."""
+    n = cfg["lab"]["numbers"]
+    a = values(ALMA)
+    cat = {k: values(u) for k, (_, u, _, _, _) in CATALOGUE2.items()}
+    rows = []
+    for name, s in cat.items():
+        score, common = fit(a, s)
+        st, _, key, _, note = CATALOGUE2[name]
+        rows.append(
+            {
+                "system": name,
+                "setting": st,
+                "units": len(s),
+                "in_common": common,
+                "score": round(float(score), 4),
+                "source": CITED[key][1],
+                "note": note,
+            }
+        )
+    rows.sort(key=lambda r: (-r["score"], r["system"]))
+    top = best_fit(a, cat)
+    most = max(r["in_common"] for r in rows)
+    res = {
+        "fits": rows,
+        "best_score": round(float(top), 4),
+        "best_systems": [r["system"] for r in rows if r["score"] == round(float(top), 4)],
+        "best_by_setting": {
+            s: max(r["score"] for r in rows if r["setting"] == s)
+            for s in sorted({r["setting"] for r in rows})
+        },
+        "most_in_common": most,
+        "dropped": DROPPED,
+        "baseline": {},
+    }
+    for rule, steps in (
+        ("A_catalogue_steps", catalogue_steps(cat)),
+        ("B_free_small_ratios", free_steps(n["free_max"])),
+    ):
+        rng, as_good, as_many, tried = random.Random(n["seed"]), 0, 0, 0
+        while tried < n["random_systems"]:
+            r = random_system(rng, steps, len(a))
+            if len(r) != len(a):
+                continue
+            tried += 1
+            fits = [fit(r, s) for s in cat.values()]
+            as_good += max(f[0] for f in fits) >= top
+            as_many += max(f[1] for f in fits) >= most
+        res["baseline"][rule] = {
+            "random_systems": tried,
+            "fit_as_well": as_good,
+            "share": round(as_good / tried, 4),
+            "share_with_as_many_values_in_common": round(as_many / tried, 4),
+        }
+    share = res["baseline"]["A_catalogue_steps"]["share"]
+    res["closer_than_a_made_up_system"] = share < n["unusual_share"]
+    return res, cat
+
+
+def chumayel(cfg: dict) -> str | None:
+    """Roys's translation of the Chumayel: from the first chapter heading to Appendix A."""
+    r = cfg["lab"]["numbers"]["round2"]
+    raw = _file(SRC / "setting" / "book-of-chilam-balam-the-of-chumayel" / "text.txt")
+    if raw is None:
+        return None
+    a = raw.find(r["chumayel_start"])
+    b = raw.find(r["chumayel_stop"], a)
+    if a < 0 or b < 0:
+        return None
+    lines = raw[a:b].split("\n")
+    return "\n".join(x for x in lines if not re.fullmatch(r"\s*\d+\s*", x))
+
+
+def christenson_body(cfg: dict) -> str | None:
+    """Christenson's translation without his notes: text in the body type size, from PREAMBLE."""
+    r = cfg["lab"]["numbers"]["round2"]
+    pdfs = sorted(CHRISTENSON.glob("*hristenson*.pdf")) if CHRISTENSON.is_dir() else []
+    if not pdfs:
+        return None
+    got = subprocess.run(
+        ["pdftohtml", "-xml", "-i", "-q", "-stdout", str(pdfs[0])], capture_output=True, text=True
+    )
+    if got.returncode != 0 or not got.stdout:
+        return None
+    import html as _html
+
+    sizes: dict[str, int] = {}
+    lines, top = [], None
+    for m in re.finditer(
+        r'<fontspec id="(\d+)" size="(\d+)"|<page |<text top="(\d+)"[^>]*'
+        r'font="(\d+)"[^>]*>(.*?)</text>',
+        got.stdout,
+        flags=re.S,
+    ):
+        if m.group(1):
+            sizes[m.group(1)] = int(m.group(2))
+        elif m.group(5) is not None:
+            if sizes.get(m.group(4)) != r["christenson_body_size"]:
+                continue
+            word = _html.unescape(re.sub(r"<[^>]+>", "", m.group(5)))
+            if top is not None and m.group(3) == top and lines:
+                lines[-1] += word
+            else:
+                lines.append(word)
+            top = m.group(3)
+    text = "\n".join(lines)
+    at = text.find(r["christenson_start"])
+    if at < 0:
+        return None
+    body = text[at:]
+    return "\n".join(x for x in body.split("\n") if not re.fullmatch(r"\s*\d+\s*", x))
+
+
+def traditions2(cfg: dict) -> tuple[list[dict], list[str]]:
+    """The first round's texts, with Christenson's translation only and Roys's Chumayel added."""
+    texts, missing = [], []
+    rows = [r for r in tradition_texts(cfg) if r[0] != "popol_vuh_christenson"]
+    rows += [
+        ("popol_vuh_christenson_body", "mesoamerica", christenson_body(cfg)),
+        ("chilam_balam_chumayel_roys_1933", "mesoamerica", chumayel(cfg)),
+    ]
+    for name, trad, text in rows:
+        if text is None:
+            missing.append(name)
+        else:
+            texts.append(measured(name, trad, text, cfg))
+    return texts, missing
+
+
+def run2(cfg: dict) -> dict:
+    """Round 2: catalogue check, Welch's parallels, Alma 11 on the sourced catalogue, and the
+    profile check with more Mesoamerican text (the book placed only if the check passes)."""
+    res: dict = {
+        "card": "data/private/lab/owner/2026-12-04-numbers-2/card.md",
+        "settings": cfg["lab"]["numbers"],
+    }
+    res["catalogue_check"] = catalogue_check()
+    al, cat = alma2(cfg)
+    res["alma_11"] = (
+        al
+        if res["catalogue_check"]["passed"]
+        else {"not_scored": "an evidence phrase is missing from its source"}
+    )
+    res["welch"] = welch(cfg, cat)
+    texts, missing = traditions2(cfg)
+    meso = pooled(texts, "mesoamerica")
+    against = {t: difference(meso, pooled(texts, t), cfg) for t in ("near_east", "modern")}
+    res["known_answer"] = {
+        "not_attempted": missing,
+        "classifier": held_out(texts, cfg, FEATURES),
+        "classifier_counting_measures_only": held_out(texts, cfg, COUNTING),
+        "base20": {
+            "pooled": {t: list(pooled(texts, t)) for t in ("near_east", "mesoamerica", "modern")},
+            "mesoamerica_against": against,
+            "detectable": all(d["above"] for d in against.values()),
+        },
+    }
+    res["texts"] = [
+        {
+            "name": t["name"],
+            "tradition": t["tradition"],
+            "words": t["words"],
+            "numbers": t["profile"]["n"],
+            "parts": len(t["part_profiles"]),
+            "base20_counts": t["base20_counts"],
+        }
+        for t in texts
+    ]
+    if res["known_answer"]["classifier"]["passed"]:
+        res["scored"] = {}
+        for name, drop in (
+            ("book_of_mormon", False),
+            ("book_of_mormon_without_quoted_chapters", True),
+        ):
+            row = measured(name, None, bom_text(drop), cfg)
+            where = placed(row, texts, cfg)
+            res["scored"][name] = {
+                "words": row["words"],
+                "numbers": row["profile"]["n"],
+                "full_profile": where["full_profile"],
+                "counting_measures_only": where["counting_measures_only"],
+            }
+    else:
+        res["profile_not_scored"] = "the held-out-text check missed its bar again"
+    return res
+
+
 # ----------------------------------------------------------------------------------- running
 
 
@@ -798,9 +1275,23 @@ def run(cfg: dict) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["check", "run"])
+    ap.add_argument("cmd", choices=["check", "run", "catalogue-check", "run2"])
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd == "catalogue-check":
+        chk = catalogue_check()
+        print(json.dumps(chk, indent=1))
+        return 0 if chk["passed"] else 1
+    if a.cmd == "run2":
+        res = run2(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        out(OUT / "result_round2.json").write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps({k: v for k, v in res.items() if k not in ("texts", "settings")},
+                         indent=1)[:6000])  # fmt: skip
+        return 0
     if a.cmd == "check":
         chk = check(cfg)
         for t in chk.pop("texts"):

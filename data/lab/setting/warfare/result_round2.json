@@ -1,0 +1,2621 @@
+{
+ "card": "data/private/lab/owner/2026-12-04-warfare-2/card.md",
+ "settings": {
+  "fort_window_min": 3,
+  "fort_min_windows": 5,
+  "min_group_texts": 3,
+  "season_draws": 100000,
+  "nearest_top": 100,
+  "selfcheck_top": 5,
+  "antiquity_title": "antiquit|aborigin|mound|ancient works|indian",
+  "exclude_title": "book of morm[ao]n|^book of morman",
+  "sorenson_table": [
+   5,
+   11,
+   5,
+   4,
+   4,
+   0,
+   0,
+   0,
+   0,
+   1,
+   12,
+   6
+  ]
+ },
+ "seasons": {
+  "sorenson_table_7_1": {
+   "n": 48,
+   "by_month_I_to_XII": [
+    5,
+    11,
+    5,
+    4,
+    4,
+    0,
+    0,
+    0,
+    0,
+    1,
+    12,
+    6
+   ],
+   "chi2": 48.0,
+   "df": 11,
+   "monte_carlo_p": 1e-05,
+   "draws": 100000,
+   "dry_season_XI_to_IV": 43,
+   "dry_season_share": 0.8958
+  },
+  "war_window_threshold": 0.008,
+  "all_mentions": {
+   "war_windows": {
+    "n": 9,
+    "by_month_I_to_XII": [
+     2,
+     3,
+     0,
+     0,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "chi2": 16.33,
+    "df": 11,
+    "monte_carlo_p": 0.14636,
+    "draws": 100000,
+    "dry_season_XI_to_IV": 6,
+    "dry_season_share": 0.6667
+   },
+   "outside_war_windows": {
+    "n": 3,
+    "by_month_I_to_XII": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "chi2": 9.0,
+    "df": 11,
+    "monte_carlo_p": 1.0,
+    "draws": 100000,
+    "dry_season_XI_to_IV": 1,
+    "dry_season_share": 0.3333
+   },
+   "war_against_outside": {
+    "chi2": 5.78,
+    "permutations": 20000,
+    "p": 0.56375
+   }
+  },
+  "once_per_chapter": {
+   "war_windows": {
+    "n": 7,
+    "by_month_I_to_XII": [
+     2,
+     2,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "chi2": 11.86,
+    "df": 11,
+    "monte_carlo_p": 0.50128,
+    "draws": 100000,
+    "dry_season_XI_to_IV": 5,
+    "dry_season_share": 0.7143
+   },
+   "outside_war_windows": {
+    "n": 3,
+    "by_month_I_to_XII": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "chi2": 9.0,
+    "df": 11,
+    "monte_carlo_p": 1.0,
+    "draws": 100000,
+    "dry_season_XI_to_IV": 1,
+    "dry_season_share": 0.3333
+   },
+   "war_against_outside": {
+    "chi2": 4.44,
+    "permutations": 20000,
+    "p": 0.8983
+   }
+  }
+ },
+ "config_sha256": "ab32c720caea1d7256f8309453f915d87d39512c160a6975edfbe7ca7c92e7ee",
+ "commit": "ab3b11e245d4859703c5650bbeb45297d580dfb9",
+ "forts": {
+  "not_attempted": [],
+  "texts": {
+   "atwater_ohio_survey_1820": {
+    "group": "earthwork_surveys",
+    "words": 35069,
+    "fort_windows": 57,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "squier_davis_ancient_monuments_1848": {
+    "group": "earthwork_surveys",
+    "words": 150222,
+    "fort_windows": 236,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "whittlesey_ancient_works_ohio_1850": {
+    "group": "earthwork_surveys",
+    "words": 7524,
+    "fort_windows": 15,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "squier_aboriginal_monuments_new_york_1850": {
+    "group": "earthwork_surveys",
+    "words": 87962,
+    "fort_windows": 109,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "maclean_mound_builders_1879": {
+    "group": "earthwork_surveys",
+    "words": 67070,
+    "fort_windows": 118,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "del_rio_palenque_1822": {
+    "group": "maya_sites",
+    "words": 36722,
+    "fort_windows": 2,
+    "placeable": false,
+    "long_s_repaired": false
+   },
+   "juarros_guatemala_1823": {
+    "group": "maya_sites",
+    "words": 143234,
+    "fort_windows": 29,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "stephens_central_america_1841_v1": {
+    "group": "maya_sites",
+    "words": 136271,
+    "fort_windows": 18,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "stephens_central_america_1841_v2": {
+    "group": "maya_sites",
+    "words": 151770,
+    "fort_windows": 27,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "stephens_yucatan_1843_v1": {
+    "group": "maya_sites",
+    "words": 121572,
+    "fort_windows": 53,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "stephens_yucatan_1843_v2": {
+    "group": "maya_sites",
+    "words": 129419,
+    "fort_windows": 64,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "kjv_joshua_judges": {
+    "group": "near_east",
+    "words": 38062,
+    "fort_windows": 2,
+    "placeable": false,
+    "long_s_repaired": false
+   },
+   "kjv_samuel": {
+    "group": "near_east",
+    "words": 45965,
+    "fort_windows": 9,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "kjv_kings": {
+    "group": "near_east",
+    "words": 48290,
+    "fort_windows": 9,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "kjv_chronicles": {
+    "group": "near_east",
+    "words": 46646,
+    "fort_windows": 9,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "kjv_maccabees": {
+    "group": "near_east",
+    "words": 39559,
+    "fort_windows": 19,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "josephus_antiquities_whiston": {
+    "group": "near_east",
+    "words": 544347,
+    "fort_windows": 73,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "josephus_wars_whiston": {
+    "group": "near_east",
+    "words": 234992,
+    "fort_windows": 138,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "ramsay_revolution_v1": {
+    "group": "american_wars",
+    "words": 142750,
+    "fort_windows": 22,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "ramsay_revolution_v2": {
+    "group": "american_wars",
+    "words": 145896,
+    "fort_windows": 39,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "warren_history_v1": {
+    "group": "american_wars",
+    "words": 105292,
+    "fort_windows": 8,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "warren_history_v2": {
+    "group": "american_wars",
+    "words": 92237,
+    "fort_windows": 16,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "warren_history_v3": {
+    "group": "american_wars",
+    "words": 105193,
+    "fort_windows": 7,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "wilson_military_naval_heroes_1817": {
+    "group": "american_wars",
+    "words": 92624,
+    "fort_windows": 30,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "eaton_life_of_jackson_1817": {
+    "group": "american_wars",
+    "words": 120805,
+    "fort_windows": 44,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "naval_temple_1816": {
+    "group": "american_wars",
+    "words": 92128,
+    "fort_windows": 9,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "priest_american_antiquities_1833": {
+    "group": "antiquities_lore",
+    "words": 160654,
+    "fort_windows": 84,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "priest_wonders_1826": {
+    "group": "antiquities_lore",
+    "words": 287682,
+    "fort_windows": 7,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "clinton_discourse_1811": {
+    "group": "antiquities_lore",
+    "words": 22997,
+    "fort_windows": 7,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "clinton_memoir_western_new_york": {
+    "group": "antiquities_lore",
+    "words": 4297,
+    "fort_windows": 4,
+    "placeable": false,
+    "long_s_repaired": false
+   },
+   "haywood_tennessee_1823": {
+    "group": "antiquities_lore",
+    "words": 143936,
+    "fort_windows": 78,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "yates_moulton_new_york_1824": {
+    "group": "antiquities_lore",
+    "words": 155883,
+    "fort_windows": 41,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "view_of_the_hebrews_1825": {
+    "group": "antiquities_lore",
+    "words": 107289,
+    "fort_windows": 16,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "diaz_conquest_keatinge_1800": {
+    "group": "conquest_mexico",
+    "words": 241980,
+    "fort_windows": 17,
+    "placeable": true,
+    "long_s_repaired": true
+   },
+   "solis_conquest_1724": {
+    "group": "conquest_mexico",
+    "words": 247491,
+    "fort_windows": 37,
+    "placeable": true,
+    "long_s_repaired": true
+   },
+   "clavigero_mexico_1787_v1": {
+    "group": "conquest_mexico",
+    "words": 217557,
+    "fort_windows": 13,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "clavigero_mexico_1787_v2": {
+    "group": "conquest_mexico",
+    "words": 190909,
+    "fort_windows": 33,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "robertson_america_1812_v1": {
+    "group": "conquest_mexico",
+    "words": 186864,
+    "fort_windows": 4,
+    "placeable": false,
+    "long_s_repaired": false
+   },
+   "robertson_america_1812_v2": {
+    "group": "conquest_mexico",
+    "words": 176928,
+    "fort_windows": 9,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "spalding_manuscript_story_1885": {
+    "group": null,
+    "words": 42371,
+    "fort_windows": 10,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "late_war_1816": {
+    "group": null,
+    "words": 56626,
+    "fort_windows": 30,
+    "placeable": true,
+    "long_s_repaired": false
+   }
+  },
+  "groups_formed": [
+   "earthwork_surveys",
+   "maya_sites",
+   "antiquities_lore",
+   "near_east",
+   "american_wars",
+   "conquest_mexico"
+  ],
+  "groups_not_formed": {},
+  "known_answer": {
+   "hit_rate": {
+    "earthwork_surveys": 1.0,
+    "maya_sites": 0.6,
+    "antiquities_lore": 0.1667,
+    "near_east": 0.6667,
+    "american_wars": 1.0,
+    "conquest_mexico": 0.6
+   },
+   "mean": 0.6722,
+   "passed": false,
+   "per_text": {
+    "atwater_ohio_survey_1820": {
+     "group": "earthwork_surveys",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": 0.1014,
+     "similarity": {
+      "earthwork_surveys": 0.9458,
+      "maya_sites": 0.8323,
+      "antiquities_lore": 0.8444,
+      "near_east": 0.4771,
+      "american_wars": 0.2985,
+      "conquest_mexico": 0.5031
+     }
+    },
+    "squier_davis_ancient_monuments_1848": {
+     "group": "earthwork_surveys",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": 0.3447,
+     "similarity": {
+      "earthwork_surveys": 0.9557,
+      "maya_sites": 0.5953,
+      "antiquities_lore": 0.611,
+      "near_east": 0.2109,
+      "american_wars": 0.0354,
+      "conquest_mexico": 0.2306
+     }
+    },
+    "whittlesey_ancient_works_ohio_1850": {
+     "group": "earthwork_surveys",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": 0.0256,
+     "similarity": {
+      "earthwork_surveys": 0.8522,
+      "maya_sites": 0.8266,
+      "antiquities_lore": 0.6894,
+      "near_east": 0.5148,
+      "american_wars": 0.1106,
+      "conquest_mexico": 0.6106
+     }
+    },
+    "squier_aboriginal_monuments_new_york_1850": {
+     "group": "earthwork_surveys",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": 0.1075,
+     "similarity": {
+      "earthwork_surveys": 0.9294,
+      "maya_sites": 0.7228,
+      "antiquities_lore": 0.8219,
+      "near_east": 0.3979,
+      "american_wars": 0.3119,
+      "conquest_mexico": 0.5298
+     }
+    },
+    "maclean_mound_builders_1879": {
+     "group": "earthwork_surveys",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": 0.2863,
+     "similarity": {
+      "earthwork_surveys": 0.9375,
+      "maya_sites": 0.575,
+      "antiquities_lore": 0.6512,
+      "near_east": 0.1897,
+      "american_wars": 0.1052,
+      "conquest_mexico": 0.2083
+     }
+    },
+    "juarros_guatemala_1823": {
+     "group": "maya_sites",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": -0.6355,
+     "similarity": {
+      "earthwork_surveys": 0.2578,
+      "maya_sites": 0.2521,
+      "antiquities_lore": 0.7175,
+      "near_east": 0.4332,
+      "american_wars": 0.8877,
+      "conquest_mexico": 0.6861
+     }
+    },
+    "stephens_central_america_1841_v1": {
+     "group": "maya_sites",
+     "placed": "maya_sites",
+     "gap_own_minus_best_other": 0.0585,
+     "similarity": {
+      "earthwork_surveys": 0.5274,
+      "maya_sites": 0.9046,
+      "antiquities_lore": 0.5695,
+      "near_east": 0.8461,
+      "american_wars": 0.166,
+      "conquest_mexico": 0.7117
+     }
+    },
+    "stephens_central_america_1841_v2": {
+     "group": "maya_sites",
+     "placed": "maya_sites",
+     "gap_own_minus_best_other": 0.0851,
+     "similarity": {
+      "earthwork_surveys": 0.5377,
+      "maya_sites": 0.9245,
+      "antiquities_lore": 0.6186,
+      "near_east": 0.8394,
+      "american_wars": 0.1536,
+      "conquest_mexico": 0.7631
+     }
+    },
+    "stephens_yucatan_1843_v1": {
+     "group": "maya_sites",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": -0.1163,
+     "similarity": {
+      "earthwork_surveys": 0.9172,
+      "maya_sites": 0.8009,
+      "antiquities_lore": 0.6782,
+      "near_east": 0.552,
+      "american_wars": 0.0572,
+      "conquest_mexico": 0.4477
+     }
+    },
+    "stephens_yucatan_1843_v2": {
+     "group": "maya_sites",
+     "placed": "maya_sites",
+     "gap_own_minus_best_other": 0.2069,
+     "similarity": {
+      "earthwork_surveys": 0.7324,
+      "maya_sites": 0.9608,
+      "antiquities_lore": 0.6583,
+      "near_east": 0.7538,
+      "american_wars": 0.0984,
+      "conquest_mexico": 0.6383
+     }
+    },
+    "priest_american_antiquities_1833": {
+     "group": "antiquities_lore",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": -0.2216,
+     "similarity": {
+      "earthwork_surveys": 0.9714,
+      "maya_sites": 0.7194,
+      "antiquities_lore": 0.7498,
+      "near_east": 0.3549,
+      "american_wars": 0.3025,
+      "conquest_mexico": 0.4228
+     }
+    },
+    "priest_wonders_1826": {
+     "group": "antiquities_lore",
+     "placed": "maya_sites",
+     "gap_own_minus_best_other": -0.3352,
+     "similarity": {
+      "earthwork_surveys": 0.3932,
+      "maya_sites": 0.8468,
+      "antiquities_lore": 0.5116,
+      "near_east": 0.7961,
+      "american_wars": 0.3104,
+      "conquest_mexico": 0.8075
+     }
+    },
+    "clinton_discourse_1811": {
+     "group": "antiquities_lore",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": -0.1536,
+     "similarity": {
+      "earthwork_surveys": 0.3061,
+      "maya_sites": 0.311,
+      "antiquities_lore": 0.7155,
+      "near_east": 0.2024,
+      "american_wars": 0.869,
+      "conquest_mexico": 0.5044
+     }
+    },
+    "haywood_tennessee_1823": {
+     "group": "antiquities_lore",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": -0.3676,
+     "similarity": {
+      "earthwork_surveys": 0.982,
+      "maya_sites": 0.6788,
+      "antiquities_lore": 0.6144,
+      "near_east": 0.3056,
+      "american_wars": 0.1733,
+      "conquest_mexico": 0.368
+     }
+    },
+    "yates_moulton_new_york_1824": {
+     "group": "antiquities_lore",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": -0.2511,
+     "similarity": {
+      "earthwork_surveys": 0.2552,
+      "maya_sites": 0.2508,
+      "antiquities_lore": 0.6446,
+      "near_east": 0.1937,
+      "american_wars": 0.8957,
+      "conquest_mexico": 0.4792
+     }
+    },
+    "view_of_the_hebrews_1825": {
+     "group": "antiquities_lore",
+     "placed": "antiquities_lore",
+     "gap_own_minus_best_other": 0.1443,
+     "similarity": {
+      "earthwork_surveys": 0.6992,
+      "maya_sites": 0.8103,
+      "antiquities_lore": 0.9547,
+      "near_east": 0.6316,
+      "american_wars": 0.6636,
+      "conquest_mexico": 0.7461
+     }
+    },
+    "kjv_samuel": {
+     "group": "near_east",
+     "placed": "near_east",
+     "gap_own_minus_best_other": 0.1735,
+     "similarity": {
+      "earthwork_surveys": 0.1943,
+      "maya_sites": 0.4932,
+      "antiquities_lore": 0.2321,
+      "near_east": 0.6915,
+      "american_wars": 0.3956,
+      "conquest_mexico": 0.518
+     }
+    },
+    "kjv_kings": {
+     "group": "near_east",
+     "placed": "near_east",
+     "gap_own_minus_best_other": 0.1037,
+     "similarity": {
+      "earthwork_surveys": 0.3402,
+      "maya_sites": 0.7489,
+      "antiquities_lore": 0.4201,
+      "near_east": 0.8526,
+      "american_wars": 0.2009,
+      "conquest_mexico": 0.6657
+     }
+    },
+    "kjv_chronicles": {
+     "group": "near_east",
+     "placed": "near_east",
+     "gap_own_minus_best_other": 0.2053,
+     "similarity": {
+      "earthwork_surveys": 0.28,
+      "maya_sites": 0.6666,
+      "antiquities_lore": 0.3665,
+      "near_east": 0.8978,
+      "american_wars": 0.2071,
+      "conquest_mexico": 0.6925
+     }
+    },
+    "kjv_maccabees": {
+     "group": "near_east",
+     "placed": "conquest_mexico",
+     "gap_own_minus_best_other": -0.1132,
+     "similarity": {
+      "earthwork_surveys": 0.265,
+      "maya_sites": 0.6154,
+      "antiquities_lore": 0.5845,
+      "near_east": 0.7106,
+      "american_wars": 0.4528,
+      "conquest_mexico": 0.8238
+     }
+    },
+    "josephus_antiquities_whiston": {
+     "group": "near_east",
+     "placed": "near_east",
+     "gap_own_minus_best_other": 0.0733,
+     "similarity": {
+      "earthwork_surveys": 0.3977,
+      "maya_sites": 0.8706,
+      "antiquities_lore": 0.6049,
+      "near_east": 0.9438,
+      "american_wars": 0.401,
+      "conquest_mexico": 0.867
+     }
+    },
+    "josephus_wars_whiston": {
+     "group": "near_east",
+     "placed": "maya_sites",
+     "gap_own_minus_best_other": -0.0021,
+     "similarity": {
+      "earthwork_surveys": 0.3967,
+      "maya_sites": 0.8871,
+      "antiquities_lore": 0.5625,
+      "near_east": 0.885,
+      "american_wars": 0.2222,
+      "conquest_mexico": 0.8259
+     }
+    },
+    "ramsay_revolution_v1": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.3232,
+     "similarity": {
+      "earthwork_surveys": 0.157,
+      "maya_sites": 0.2546,
+      "antiquities_lore": 0.6349,
+      "near_east": 0.2978,
+      "american_wars": 0.9581,
+      "conquest_mexico": 0.4611
+     }
+    },
+    "ramsay_revolution_v2": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.3709,
+     "similarity": {
+      "earthwork_surveys": 0.1426,
+      "maya_sites": 0.2099,
+      "antiquities_lore": 0.6061,
+      "near_east": 0.3463,
+      "american_wars": 0.977,
+      "conquest_mexico": 0.4697
+     }
+    },
+    "warren_history_v1": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.2863,
+     "similarity": {
+      "earthwork_surveys": 0.1927,
+      "maya_sites": 0.3495,
+      "antiquities_lore": 0.6603,
+      "near_east": 0.4718,
+      "american_wars": 0.9466,
+      "conquest_mexico": 0.565
+     }
+    },
+    "warren_history_v2": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.263,
+     "similarity": {
+      "earthwork_surveys": 0.0951,
+      "maya_sites": 0.1944,
+      "antiquities_lore": 0.4399,
+      "near_east": 0.5076,
+      "american_wars": 0.7706,
+      "conquest_mexico": 0.4301
+     }
+    },
+    "warren_history_v3": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.279,
+     "similarity": {
+      "earthwork_surveys": 0.0936,
+      "maya_sites": 0.2248,
+      "antiquities_lore": 0.4657,
+      "near_east": 0.4778,
+      "american_wars": 0.7945,
+      "conquest_mexico": 0.5156
+     }
+    },
+    "wilson_military_naval_heroes_1817": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.1981,
+     "similarity": {
+      "earthwork_surveys": 0.1884,
+      "maya_sites": 0.2527,
+      "antiquities_lore": 0.7338,
+      "near_east": 0.2228,
+      "american_wars": 0.9319,
+      "conquest_mexico": 0.4541
+     }
+    },
+    "eaton_life_of_jackson_1817": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.1791,
+     "similarity": {
+      "earthwork_surveys": 0.1799,
+      "maya_sites": 0.2275,
+      "antiquities_lore": 0.7302,
+      "near_east": 0.1786,
+      "american_wars": 0.9093,
+      "conquest_mexico": 0.4244
+     }
+    },
+    "naval_temple_1816": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.1947,
+     "similarity": {
+      "earthwork_surveys": 0.1533,
+      "maya_sites": 0.2036,
+      "antiquities_lore": 0.703,
+      "near_east": 0.153,
+      "american_wars": 0.8978,
+      "conquest_mexico": 0.3619
+     }
+    },
+    "diaz_conquest_keatinge_1800": {
+     "group": "conquest_mexico",
+     "placed": "conquest_mexico",
+     "gap_own_minus_best_other": 0.0239,
+     "similarity": {
+      "earthwork_surveys": 0.3436,
+      "maya_sites": 0.6468,
+      "antiquities_lore": 0.6867,
+      "near_east": 0.6271,
+      "american_wars": 0.4938,
+      "conquest_mexico": 0.7106
+     }
+    },
+    "solis_conquest_1724": {
+     "group": "conquest_mexico",
+     "placed": "conquest_mexico",
+     "gap_own_minus_best_other": 0.1802,
+     "similarity": {
+      "earthwork_surveys": 0.4031,
+      "maya_sites": 0.6846,
+      "antiquities_lore": 0.6901,
+      "near_east": 0.7513,
+      "american_wars": 0.5288,
+      "conquest_mexico": 0.9316
+     }
+    },
+    "clavigero_mexico_1787_v1": {
+     "group": "conquest_mexico",
+     "placed": "maya_sites",
+     "gap_own_minus_best_other": -0.0963,
+     "similarity": {
+      "earthwork_surveys": 0.4365,
+      "maya_sites": 0.894,
+      "antiquities_lore": 0.6031,
+      "near_east": 0.8718,
+      "american_wars": 0.2502,
+      "conquest_mexico": 0.7977
+     }
+    },
+    "clavigero_mexico_1787_v2": {
+     "group": "conquest_mexico",
+     "placed": "conquest_mexico",
+     "gap_own_minus_best_other": 0.1558,
+     "similarity": {
+      "earthwork_surveys": 0.3353,
+      "maya_sites": 0.4878,
+      "antiquities_lore": 0.3936,
+      "near_east": 0.5164,
+      "american_wars": 0.1938,
+      "conquest_mexico": 0.6721
+     }
+    },
+    "robertson_america_1812_v2": {
+     "group": "conquest_mexico",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": -0.1148,
+     "similarity": {
+      "earthwork_surveys": 0.1417,
+      "maya_sites": 0.3151,
+      "antiquities_lore": 0.529,
+      "near_east": 0.6121,
+      "american_wars": 0.6375,
+      "conquest_mexico": 0.5228
+     }
+    }
+   },
+   "smallest_gap_of_a_text_placed_right": 0.0239
+  },
+  "group_term_shares": {
+   "earthwork_surveys": {
+    "ditch": 0.0941,
+    "trench": 0.016,
+    "intrenchment": 0.0073,
+    "bank_or_ridge_of_earth": 0.058,
+    "heap_of_earth": 0.0008,
+    "wall_of_earth": 0.0073,
+    "wall_of_stone": 0.0031,
+    "timbers": 0.0084,
+    "picket": 0.0034,
+    "palisade": 0.0201,
+    "breastwork": 0.001,
+    "tower": 0.0075,
+    "gate": 0.0081,
+    "fort": 0.0695,
+    "fortification": 0.0329,
+    "garrison": 0.0017,
+    "stronghold": 0.0034,
+    "rampart": 0.0033,
+    "parapet": 0.0058,
+    "bulwark": 0.0002,
+    "moat": 0.0051,
+    "mound": 0.4345,
+    "wall": 0.2058,
+    "place_of_security": 0.0027
+   },
+   "maya_sites": {
+    "ditch": 0.0232,
+    "trench": 0.0091,
+    "intrenchment": 0.0201,
+    "wall_of_stone": 0.0254,
+    "timbers": 0.0127,
+    "palisade": 0.0059,
+    "breastwork": 0.0059,
+    "tower": 0.0669,
+    "gate": 0.0428,
+    "fort": 0.0781,
+    "fortification": 0.0408,
+    "garrison": 0.0367,
+    "rampart": 0.0091,
+    "parapet": 0.0034,
+    "bulwark": 0.0048,
+    "moat": 0.0214,
+    "mound": 0.1737,
+    "wall": 0.419,
+    "place_of_security": 0.0008
+   },
+   "antiquities_lore": {
+    "ditch": 0.0512,
+    "trench": 0.0229,
+    "intrenchment": 0.0144,
+    "bank_or_ridge_of_earth": 0.0009,
+    "heap_of_earth": 0.0006,
+    "wall_of_earth": 0.0044,
+    "wall_of_stone": 0.0039,
+    "timbers": 0.0178,
+    "picket": 0.0009,
+    "palisade": 0.0162,
+    "breastwork": 0.0179,
+    "tower": 0.0673,
+    "gate": 0.0169,
+    "place_of_entrance": 0.0003,
+    "fort": 0.2795,
+    "fortification": 0.075,
+    "garrison": 0.0051,
+    "stronghold": 0.0006,
+    "rampart": 0.014,
+    "parapet": 0.0071,
+    "moat": 0.0011,
+    "mound": 0.196,
+    "wall": 0.1823,
+    "place_of_security": 0.0042
+   },
+   "near_east": {
+    "ditch": 0.0056,
+    "trench": 0.0214,
+    "bank_or_ridge_of_earth": 0.0005,
+    "wall_of_stone": 0.0017,
+    "timbers": 0.0407,
+    "breastwork": 0.0007,
+    "tower": 0.1264,
+    "gate": 0.2252,
+    "fort": 0.0471,
+    "fortification": 0.0474,
+    "garrison": 0.1062,
+    "stronghold": 0.0282,
+    "rampart": 0.0012,
+    "bulwark": 0.0042,
+    "wall": 0.341,
+    "place_of_security": 0.0025
+   },
+   "american_wars": {
+    "ditch": 0.0191,
+    "trench": 0.0056,
+    "intrenchment": 0.0358,
+    "bank_or_ridge_of_earth": 0.0013,
+    "wall_of_stone": 0.0043,
+    "timbers": 0.0083,
+    "picket": 0.0118,
+    "palisade": 0.0014,
+    "breastwork": 0.0064,
+    "tower": 0.02,
+    "gate": 0.1081,
+    "place_of_entrance": 0.0013,
+    "fort": 0.4784,
+    "fortification": 0.0447,
+    "garrison": 0.2006,
+    "stronghold": 0.0114,
+    "rampart": 0.0065,
+    "parapet": 0.0066,
+    "bulwark": 0.0007,
+    "wall": 0.0254,
+    "place_of_security": 0.0021
+   },
+   "conquest_mexico": {
+    "ditch": 0.1227,
+    "trench": 0.0245,
+    "intrenchment": 0.038,
+    "heap_of_earth": 0.0021,
+    "wall_of_earth": 0.0085,
+    "wall_of_stone": 0.0063,
+    "timbers": 0.0492,
+    "palisade": 0.0212,
+    "breastwork": 0.0043,
+    "tower": 0.132,
+    "gate": 0.0782,
+    "fort": 0.104,
+    "fortification": 0.0892,
+    "garrison": 0.0534,
+    "rampart": 0.0278,
+    "parapet": 0.0254,
+    "bulwark": 0.0014,
+    "moat": 0.0059,
+    "wall": 0.1968,
+    "place_of_security": 0.0094
+   }
+  },
+  "stopped": "the known-answer check missed its bar; the book was not placed"
+ },
+ "native": {
+  "not_attempted": [],
+  "threshold": 0.008,
+  "native_annals": {
+   "texts": [
+    "brinton_annals_cakchiquels_1885",
+    "brinton_maya_chronicles_1882",
+    "cusick_sketches_1827",
+    "popol_vuh_christenson_body",
+    "chilam_balam_chumayel_roys_1933",
+    "codex_ramirez_phillips_1884",
+    "history_mexicans_paintings_phillips_1883"
+   ],
+   "texts_big_enough": [
+    "brinton_annals_cakchiquels_1885"
+   ],
+   "war_words_pooled": 6500,
+   "forms": false,
+   "war_words": {
+    "brinton_annals_cakchiquels_1885": 6500,
+    "brinton_maya_chronicles_1882": 1000,
+    "cusick_sketches_1827": 3000,
+    "popol_vuh_christenson_body": 1000,
+    "chilam_balam_chumayel_roys_1933": 500,
+    "codex_ramirez_phillips_1884": 1500,
+    "history_mexicans_paintings_phillips_1883": 2500
+   },
+   "words": {
+    "brinton_annals_cakchiquels_1885": 19432,
+    "brinton_maya_chronicles_1882": 8485,
+    "cusick_sketches_1827": 13699,
+    "popol_vuh_christenson_body": 40814,
+    "chilam_balam_chumayel_roys_1933": 28038,
+    "codex_ramirez_phillips_1884": 20298,
+    "history_mexicans_paintings_phillips_1883": 20544
+   }
+  },
+  "stopped": "the native group still does not form; nothing rerun"
+ },
+ "nearest": {
+  "rule_set": "borrowing",
+  "works_searched": 278728,
+  "works_left_out_as_copies_of_the_book": 7,
+  "known_answer": {
+   "query_passages": 15,
+   "own_book_in_top": 15,
+   "top": 5,
+   "passed": true,
+   "haywood_in_rule_set": true
+  },
+  "query_passages": 4,
+  "passages_found": 400,
+  "by_decade": {
+   "1520": 2,
+   "1530": 4,
+   "1540": 1,
+   "1550": 2,
+   "1560": 3,
+   "1570": 6,
+   "1580": 6,
+   "1590": 4,
+   "1600": 6,
+   "1610": 6,
+   "1620": 5,
+   "1630": 6,
+   "1640": 5,
+   "1650": 15,
+   "1660": 13,
+   "1670": 9,
+   "1680": 20,
+   "1690": 10,
+   "1710": 1,
+   "1740": 1,
+   "1780": 13,
+   "1790": 25,
+   "1800": 28,
+   "1810": 77,
+   "1820": 105,
+   "1830": 15,
+   "1840": 2,
+   "1860": 1,
+   "1870": 1,
+   "1890": 1,
+   "1900": 4,
+   "1910": 2,
+   "1920": 1
+  },
+  "top_passages": [
+   {
+    "work_id": "tcp:N22014",
+    "passage": 8,
+    "score": 0.8279,
+    "year": 1795,
+    "title": "A sermon, preached on Monday, the fourteenth of July, one thousand seven hundred and ninety-four, being the anniversary ",
+    "author": "Malcomson, James, 1768?-1804.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "hathitrust:mdp.39015073318712",
+    "passage": 1921,
+    "score": 0.8243,
+    "year": 1817,
+    "title": "A history of the Holy Bible, from the beginning of the world to the establishment of Christianity.",
+    "author": "Stackhouse, Thomas, approximately 1680-1752.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:worksofpdoddrid02ortogoog",
+    "passage": 828,
+    "score": 0.8205,
+    "year": 1804,
+    "title": "The works of... P. Doddridge [ed. by E. Williams and E. Parsons. Preceded by] Memoirs of the ...",
+    "author": "Philip Doddridge , Job Orton",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "institutional_books:HN26TR",
+    "passage": 92,
+    "score": 0.8205,
+    "year": 1794,
+    "title": "The genuine works of Flavius Josephus.",
+    "author": "Josephus, Flavius",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:wholegenuinework02joseuoft",
+    "passage": 265,
+    "score": 0.8199,
+    "year": 1817,
+    "title": "Whole genuine works",
+    "author": "Josephus, Flavius",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "tcp:A52022",
+    "passage": 55,
+    "score": 0.8174,
+    "year": 1695,
+    "title": "The lives of the prophets, patriarchs, apostles, &c. With the interpretation of their names: collected into an alphabeti",
+    "author": "R. M.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "institutional_books:HW2J64",
+    "passage": 645,
+    "score": 0.8173,
+    "year": 1825,
+    "title": "The works of Flavius Josephus ... with three dissertations concerning Jesus Christ, John the Baptist, James the Just, Go",
+    "author": "Josephus, Flavius.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "institutional_books:AH4VF2",
+    "passage": 219,
+    "score": 0.8155,
+    "year": 1816,
+    "title": "Discourses on various subjects,",
+    "author": "Taylor, Jeremy",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "tcp:A26702",
+    "passage": 112,
+    "score": 0.8146,
+    "year": 1667,
+    "title": "The best of remedies for the worst of maladies, or, Spiritual receipts and antidotes for the preservation of a plague-si",
+    "author": "R. A. (Richard Alleine), 1611-1681.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "tcp:A61691",
+    "passage": 98,
+    "score": 0.8145,
+    "year": 1660,
+    "title": "Babilons defence broken down and one of Antichrists warriours defeated in an answer to a scandalous pamphlet intituled, ",
+    "author": "Story, John, d. 1681.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "tcp:A62128",
+    "passage": 1207,
+    "score": 0.8143,
+    "year": 1686,
+    "title": "XXXVI sermons viz. XVI ad aulam, VI ad clerum, VI ad magistratum, VIII ad populum : with a large preface / by the right ",
+    "author": "Sanderson, Robert, 1587-1663.; Walton, Izaak, 1593-1683.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:worksofbritishpo03ande",
+    "passage": 3816,
+    "score": 0.8138,
+    "year": 1795,
+    "title": "The works of the British poets : with prefaces, biographical and critical",
+    "author": "Anderson, Robert, 1750-1830. cn",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:bookofcommonpray00chur_7",
+    "passage": 509,
+    "score": 0.8131,
+    "year": 1900,
+    "title": "The book of common prayer : and administration of the sacraments, and other rites and ceremonies of the church, accordin",
+    "author": "Church of England",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "hathitrust:yale.39002005600375",
+    "passage": 6099,
+    "score": 0.8127,
+    "year": 1829,
+    "title": "Exposition of the Old and New Testament : wherein each chapter is summed up in its contents ; the sacred text inserted a",
+    "author": "Henry, Matthew, 1662-1714.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:worksflaviusjos02whisgoog",
+    "passage": 11,
+    "score": 0.8126,
+    "year": 1826,
+    "title": "The Works of Flavius Josephus, the Learned and Authentic Jewish Historian and Celebrated Warrior ...",
+    "author": "Flavius Josephus , William Whiston",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:worksflaviusjos07josegoog",
+    "passage": 9,
+    "score": 0.8123,
+    "year": 1825,
+    "title": "The works of Flavius Josephus ... to which are added, three dissertations, concerning Jesus Christ, John the Baptist, Ja",
+    "author": "Josephus, Flavius",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:holybible00unse_1",
+    "passage": 2246,
+    "score": 0.8121,
+    "year": 1823,
+    "title": "The Holy Bible",
+    "author": null,
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:holybiblecontain0000vari_x4i9",
+    "passage": 411,
+    "score": 0.812,
+    "year": 1816,
+    "title": "THE HOLY BIBLE CONTAINING THE OLD AND NEW TESTAMENT",
+    "author": "various",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:ahistoryholybib00stacgoog",
+    "passage": 1961,
+    "score": 0.8118,
+    "year": 1817,
+    "title": "A history of the holy Bible, corrected and improved by G. Gleig",
+    "author": "Thomas Stackhouse",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "institutional_books:32044048289649",
+    "passage": 2357,
+    "score": 0.8118,
+    "year": 1827,
+    "title": "The Holy Bible, containing the Old and New Testaments: translated out of the original tongues, and with the former trans",
+    "author": "",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:discoursesonevid00prie",
+    "passage": 100,
+    "score": 0.8112,
+    "year": 1795,
+    "title": "Discourses on the evidence of revealed religion.",
+    "author": "Priestley, Joseph, 1733-1804",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "institutional_books:32044014478952",
+    "passage": 478,
+    "score": 0.8111,
+    "year": 1829,
+    "title": "The works of Sir Walter Ralegh, kt,",
+    "author": "Raleigh, Walter",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "tcp:A10392",
+    "passage": 6871,
+    "score": 0.8111,
+    "year": 1539,
+    "title": "The most sacred Bible, whiche is the Holy Scripture conteyning the Old and New Testament / translated into English, and ",
+    "author": "Taverner, Richard, 1505?-1575.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:bim_eighteenth-century_the-life-of-catharine-ii_castra-jean-henri_1800_2",
+    "passage": 348,
+    "score": 0.811,
+    "year": 1800,
+    "title": "The life of Catharine II. Empress of Russia. With a correct map of the Russian empire. The fifth edition, with great add",
+    "author": "Cast\u00e9ra, Jean-Henri",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:holybibleaccordi0001geor",
+    "passage": 4907,
+    "score": 0.8104,
+    "year": 1817,
+    "title": "Holy Bible According to the Authorized Version",
+    "author": "George D'Oyly and Richard Mant",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:expositionofoldn01henr",
+    "passage": 6101,
+    "score": 0.8101,
+    "year": 1828,
+    "title": "An exposition of the Old and New Testament",
+    "author": "Henry, Matthew, 1662-1714",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "tcp:A51208",
+    "passage": 7,
+    "score": 0.8101,
+    "year": 1658,
+    "title": "The revelation of Jesus Christ unto John Moone in the fourth moneth, in the year 1658",
+    "author": "Moon, John, fl. 1657-1685.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:sacredmirrororco00smit",
+    "passage": 330,
+    "score": 0.8096,
+    "year": 1806,
+    "title": "The sacred mirror; or, Compendious view of scripture history : containing a faithful narration of all the principal even",
+    "author": "Smith, Thomas, 1775 or 6-1830",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:worksofflaviusjo00injose",
+    "passage": 1770,
+    "score": 0.8089,
+    "year": 1829,
+    "title": "The works of Flavius Josephus : the learned and authentic Jewish historian... with three dissertations, concerning Jesus",
+    "author": "Josephus, Flavius",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:travelsinegypta01wilsgoog",
+    "passage": 610,
+    "score": 0.8087,
+    "year": 1823,
+    "title": "Travels in Egypt and the Holy Land",
+    "author": "Wilson, William Rae, 1772-1849",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "tcp:A21108",
+    "passage": 131,
+    "score": 0.8086,
+    "year": 1624,
+    "title": "A plaine path-vvay to plantations that is, a discourse in generall, concerning the plantation of our English people in o",
+    "author": "Eburne, Richard.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:bim_eighteenth-century_the-works-of-laurence-st_sterne-laurence_1780_7",
+    "passage": 603,
+    "score": 0.8086,
+    "year": 1780,
+    "title": "The works of Laurence Sterne, A.M. Prebendary of York, and Vicar of Sutton on the Forest, and of Stillington near York. ",
+    "author": "Sterne, Laurence",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "tcp:A27017",
+    "passage": 2543,
+    "score": 0.8085,
+    "year": 1650,
+    "title": "The saints everlasting rest, or, A treatise of the blessed state of the saints in their enjoyment of God in glory wherei",
+    "author": "Baxter, Richard, 1615-1691.; Herbert, George, 1593-1633.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:per_early-baptist_the-youths-magazine-or-_1817_2",
+    "passage": 452,
+    "score": 0.8084,
+    "year": 1817,
+    "title": "The Youth's Magazine or Evangelical Miscellany, ... 1817: Vol 2",
+    "author": null,
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:lifetravelsofstp00bede",
+    "passage": 179,
+    "score": 0.8084,
+    "year": 1830,
+    "title": "The life and travels of St. Paul",
+    "author": "Bedell, Gregory T. (Gregory Townsend), 1793-1834",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:sim_literary-casket-devoted-to-lerature-the-arts-and-science_1826-10-28_1_19",
+    "passage": 56,
+    "score": 0.8076,
+    "year": 1826,
+    "title": "The Literary Casket: Devoted to Literature, the Arts, and Science 1826-10-28: Vol 1 Iss 19",
+    "author": null,
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:plutarchslivest02plutgoog",
+    "passage": 169,
+    "score": 0.8075,
+    "year": 1812,
+    "title": "Plutarch's Lives, tr. by J. and W. Langhorne",
+    "author": "Plutarchus",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "institutional_books:HN26U5",
+    "passage": 867,
+    "score": 0.8073,
+    "year": 1815,
+    "title": "The genuine works of Flavius Josephus, the learned and authentic Jewish historian, and celebrated warrior",
+    "author": "Josephus, Flavius.",
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:holybible00unse_1",
+    "passage": 2469,
+    "score": 0.8071,
+    "year": 1823,
+    "title": "The Holy Bible",
+    "author": null,
+    "antiquities_title": false
+   },
+   {
+    "work_id": "internet_archive:10218739bsb",
+    "passage": 192,
+    "score": 0.807,
+    "year": 1830,
+    "title": "The adventures of Hatim Tai: a romance. 8]",
+    "author": null,
+    "antiquities_title": false
+   }
+  ],
+  "works": 368,
+  "works_with_antiquities_titles": [
+   "institutional_books:HN26TW",
+   "institutional_books:HN33GK",
+   "institutional_books:HW3CRY",
+   "institutional_books:HX5PY7",
+   "institutional_books:HX5PY8",
+   "internet_archive:ahistoryuniteds00goog",
+   "internet_archive:historyofmission1794losk",
+   "internet_archive:historyofuniteds01sanf",
+   "internet_archive:icelandorjourna02hendgoog",
+   "internet_archive:s3id13278160",
+   "internet_archive:threeyearstravel00",
+   "tcp:A69842"
+  ],
+  "nearest_work_printed_before_1830": {
+   "work_id": "tcp:N22014",
+   "passage": 8,
+   "score": 0.8279,
+   "year": 1795,
+   "title": "A sermon, preached on Monday, the fourteenth of July, one thousand seven hundred and ninety-four, being the anniversary ",
+   "author": "Malcomson, James, 1768?-1804.",
+   "antiquities_title": false
+  },
+  "share_printed_before_1830": 0.9325
+ },
+ "forts_post_hoc": {
+  "not_attempted": [],
+  "texts": {
+   "atwater_ohio_survey_1820": {
+    "group": "earthwork_surveys",
+    "words": 35069,
+    "fort_windows": 57,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "squier_davis_ancient_monuments_1848": {
+    "group": "earthwork_surveys",
+    "words": 150222,
+    "fort_windows": 236,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "whittlesey_ancient_works_ohio_1850": {
+    "group": "earthwork_surveys",
+    "words": 7524,
+    "fort_windows": 15,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "squier_aboriginal_monuments_new_york_1850": {
+    "group": "earthwork_surveys",
+    "words": 87962,
+    "fort_windows": 109,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "maclean_mound_builders_1879": {
+    "group": "earthwork_surveys",
+    "words": 67070,
+    "fort_windows": 118,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "del_rio_palenque_1822": {
+    "group": "maya_sites",
+    "words": 36722,
+    "fort_windows": 2,
+    "placeable": false,
+    "long_s_repaired": false
+   },
+   "juarros_guatemala_1823": {
+    "group": "maya_sites",
+    "words": 143234,
+    "fort_windows": 29,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "stephens_central_america_1841_v1": {
+    "group": "maya_sites",
+    "words": 136271,
+    "fort_windows": 18,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "stephens_central_america_1841_v2": {
+    "group": "maya_sites",
+    "words": 151770,
+    "fort_windows": 27,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "stephens_yucatan_1843_v1": {
+    "group": "maya_sites",
+    "words": 121572,
+    "fort_windows": 53,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "stephens_yucatan_1843_v2": {
+    "group": "maya_sites",
+    "words": 129419,
+    "fort_windows": 64,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "kjv_joshua_judges": {
+    "group": "near_east",
+    "words": 38062,
+    "fort_windows": 2,
+    "placeable": false,
+    "long_s_repaired": false
+   },
+   "kjv_samuel": {
+    "group": "near_east",
+    "words": 45965,
+    "fort_windows": 9,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "kjv_kings": {
+    "group": "near_east",
+    "words": 48290,
+    "fort_windows": 9,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "kjv_chronicles": {
+    "group": "near_east",
+    "words": 46646,
+    "fort_windows": 9,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "kjv_maccabees": {
+    "group": "near_east",
+    "words": 39559,
+    "fort_windows": 19,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "josephus_antiquities_whiston": {
+    "group": "near_east",
+    "words": 544347,
+    "fort_windows": 73,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "josephus_wars_whiston": {
+    "group": "near_east",
+    "words": 234992,
+    "fort_windows": 138,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "ramsay_revolution_v1": {
+    "group": "american_wars",
+    "words": 142750,
+    "fort_windows": 22,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "ramsay_revolution_v2": {
+    "group": "american_wars",
+    "words": 145896,
+    "fort_windows": 39,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "warren_history_v1": {
+    "group": "american_wars",
+    "words": 105292,
+    "fort_windows": 8,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "warren_history_v2": {
+    "group": "american_wars",
+    "words": 92237,
+    "fort_windows": 16,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "warren_history_v3": {
+    "group": "american_wars",
+    "words": 105193,
+    "fort_windows": 7,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "wilson_military_naval_heroes_1817": {
+    "group": "american_wars",
+    "words": 92624,
+    "fort_windows": 30,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "eaton_life_of_jackson_1817": {
+    "group": "american_wars",
+    "words": 120805,
+    "fort_windows": 44,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "naval_temple_1816": {
+    "group": "american_wars",
+    "words": 92128,
+    "fort_windows": 9,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "priest_american_antiquities_1833": {
+    "group": "antiquities_lore",
+    "words": 160654,
+    "fort_windows": 84,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "priest_wonders_1826": {
+    "group": "antiquities_lore",
+    "words": 287682,
+    "fort_windows": 7,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "clinton_discourse_1811": {
+    "group": "antiquities_lore",
+    "words": 22997,
+    "fort_windows": 7,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "clinton_memoir_western_new_york": {
+    "group": "antiquities_lore",
+    "words": 4297,
+    "fort_windows": 4,
+    "placeable": false,
+    "long_s_repaired": false
+   },
+   "haywood_tennessee_1823": {
+    "group": "antiquities_lore",
+    "words": 143936,
+    "fort_windows": 78,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "yates_moulton_new_york_1824": {
+    "group": "antiquities_lore",
+    "words": 155883,
+    "fort_windows": 41,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "view_of_the_hebrews_1825": {
+    "group": "antiquities_lore",
+    "words": 107289,
+    "fort_windows": 16,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "diaz_conquest_keatinge_1800": {
+    "group": "conquest_mexico",
+    "words": 241980,
+    "fort_windows": 17,
+    "placeable": true,
+    "long_s_repaired": true
+   },
+   "solis_conquest_1724": {
+    "group": "conquest_mexico",
+    "words": 247491,
+    "fort_windows": 37,
+    "placeable": true,
+    "long_s_repaired": true
+   },
+   "clavigero_mexico_1787_v1": {
+    "group": "conquest_mexico",
+    "words": 217557,
+    "fort_windows": 13,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "clavigero_mexico_1787_v2": {
+    "group": "conquest_mexico",
+    "words": 190909,
+    "fort_windows": 33,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "robertson_america_1812_v1": {
+    "group": "conquest_mexico",
+    "words": 186864,
+    "fort_windows": 4,
+    "placeable": false,
+    "long_s_repaired": false
+   },
+   "robertson_america_1812_v2": {
+    "group": "conquest_mexico",
+    "words": 176928,
+    "fort_windows": 9,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "spalding_manuscript_story_1885": {
+    "group": null,
+    "words": 42371,
+    "fort_windows": 10,
+    "placeable": true,
+    "long_s_repaired": false
+   },
+   "late_war_1816": {
+    "group": null,
+    "words": 56626,
+    "fort_windows": 30,
+    "placeable": true,
+    "long_s_repaired": false
+   }
+  },
+  "groups_formed": [
+   "earthwork_surveys",
+   "maya_sites",
+   "near_east",
+   "american_wars",
+   "conquest_mexico"
+  ],
+  "groups_not_formed": {},
+  "known_answer": {
+   "hit_rate": {
+    "earthwork_surveys": 1.0,
+    "maya_sites": 0.6,
+    "near_east": 0.6667,
+    "american_wars": 1.0,
+    "conquest_mexico": 0.6
+   },
+   "mean": 0.7733,
+   "passed": true,
+   "per_text": {
+    "atwater_ohio_survey_1820": {
+     "group": "earthwork_surveys",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": 0.1134,
+     "similarity": {
+      "earthwork_surveys": 0.9458,
+      "maya_sites": 0.8323,
+      "near_east": 0.4771,
+      "american_wars": 0.2985,
+      "conquest_mexico": 0.5031
+     }
+    },
+    "squier_davis_ancient_monuments_1848": {
+     "group": "earthwork_surveys",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": 0.3604,
+     "similarity": {
+      "earthwork_surveys": 0.9557,
+      "maya_sites": 0.5953,
+      "near_east": 0.2109,
+      "american_wars": 0.0354,
+      "conquest_mexico": 0.2306
+     }
+    },
+    "whittlesey_ancient_works_ohio_1850": {
+     "group": "earthwork_surveys",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": 0.0256,
+     "similarity": {
+      "earthwork_surveys": 0.8522,
+      "maya_sites": 0.8266,
+      "near_east": 0.5148,
+      "american_wars": 0.1106,
+      "conquest_mexico": 0.6106
+     }
+    },
+    "squier_aboriginal_monuments_new_york_1850": {
+     "group": "earthwork_surveys",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": 0.2066,
+     "similarity": {
+      "earthwork_surveys": 0.9294,
+      "maya_sites": 0.7228,
+      "near_east": 0.3979,
+      "american_wars": 0.3119,
+      "conquest_mexico": 0.5298
+     }
+    },
+    "maclean_mound_builders_1879": {
+     "group": "earthwork_surveys",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": 0.3625,
+     "similarity": {
+      "earthwork_surveys": 0.9375,
+      "maya_sites": 0.575,
+      "near_east": 0.1897,
+      "american_wars": 0.1052,
+      "conquest_mexico": 0.2083
+     }
+    },
+    "juarros_guatemala_1823": {
+     "group": "maya_sites",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": -0.6355,
+     "similarity": {
+      "earthwork_surveys": 0.2578,
+      "maya_sites": 0.2521,
+      "near_east": 0.4332,
+      "american_wars": 0.8877,
+      "conquest_mexico": 0.6861
+     }
+    },
+    "stephens_central_america_1841_v1": {
+     "group": "maya_sites",
+     "placed": "maya_sites",
+     "gap_own_minus_best_other": 0.0585,
+     "similarity": {
+      "earthwork_surveys": 0.5274,
+      "maya_sites": 0.9046,
+      "near_east": 0.8461,
+      "american_wars": 0.166,
+      "conquest_mexico": 0.7117
+     }
+    },
+    "stephens_central_america_1841_v2": {
+     "group": "maya_sites",
+     "placed": "maya_sites",
+     "gap_own_minus_best_other": 0.0851,
+     "similarity": {
+      "earthwork_surveys": 0.5377,
+      "maya_sites": 0.9245,
+      "near_east": 0.8394,
+      "american_wars": 0.1536,
+      "conquest_mexico": 0.7631
+     }
+    },
+    "stephens_yucatan_1843_v1": {
+     "group": "maya_sites",
+     "placed": "earthwork_surveys",
+     "gap_own_minus_best_other": -0.1163,
+     "similarity": {
+      "earthwork_surveys": 0.9172,
+      "maya_sites": 0.8009,
+      "near_east": 0.552,
+      "american_wars": 0.0572,
+      "conquest_mexico": 0.4477
+     }
+    },
+    "stephens_yucatan_1843_v2": {
+     "group": "maya_sites",
+     "placed": "maya_sites",
+     "gap_own_minus_best_other": 0.2069,
+     "similarity": {
+      "earthwork_surveys": 0.7324,
+      "maya_sites": 0.9608,
+      "near_east": 0.7538,
+      "american_wars": 0.0984,
+      "conquest_mexico": 0.6383
+     }
+    },
+    "kjv_samuel": {
+     "group": "near_east",
+     "placed": "near_east",
+     "gap_own_minus_best_other": 0.1735,
+     "similarity": {
+      "earthwork_surveys": 0.1943,
+      "maya_sites": 0.4932,
+      "near_east": 0.6915,
+      "american_wars": 0.3956,
+      "conquest_mexico": 0.518
+     }
+    },
+    "kjv_kings": {
+     "group": "near_east",
+     "placed": "near_east",
+     "gap_own_minus_best_other": 0.1037,
+     "similarity": {
+      "earthwork_surveys": 0.3402,
+      "maya_sites": 0.7489,
+      "near_east": 0.8526,
+      "american_wars": 0.2009,
+      "conquest_mexico": 0.6657
+     }
+    },
+    "kjv_chronicles": {
+     "group": "near_east",
+     "placed": "near_east",
+     "gap_own_minus_best_other": 0.2053,
+     "similarity": {
+      "earthwork_surveys": 0.28,
+      "maya_sites": 0.6666,
+      "near_east": 0.8978,
+      "american_wars": 0.2071,
+      "conquest_mexico": 0.6925
+     }
+    },
+    "kjv_maccabees": {
+     "group": "near_east",
+     "placed": "conquest_mexico",
+     "gap_own_minus_best_other": -0.1132,
+     "similarity": {
+      "earthwork_surveys": 0.265,
+      "maya_sites": 0.6154,
+      "near_east": 0.7106,
+      "american_wars": 0.4528,
+      "conquest_mexico": 0.8238
+     }
+    },
+    "josephus_antiquities_whiston": {
+     "group": "near_east",
+     "placed": "near_east",
+     "gap_own_minus_best_other": 0.0733,
+     "similarity": {
+      "earthwork_surveys": 0.3977,
+      "maya_sites": 0.8706,
+      "near_east": 0.9438,
+      "american_wars": 0.401,
+      "conquest_mexico": 0.867
+     }
+    },
+    "josephus_wars_whiston": {
+     "group": "near_east",
+     "placed": "maya_sites",
+     "gap_own_minus_best_other": -0.0021,
+     "similarity": {
+      "earthwork_surveys": 0.3967,
+      "maya_sites": 0.8871,
+      "near_east": 0.885,
+      "american_wars": 0.2222,
+      "conquest_mexico": 0.8259
+     }
+    },
+    "ramsay_revolution_v1": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.497,
+     "similarity": {
+      "earthwork_surveys": 0.157,
+      "maya_sites": 0.2546,
+      "near_east": 0.2978,
+      "american_wars": 0.9581,
+      "conquest_mexico": 0.4611
+     }
+    },
+    "ramsay_revolution_v2": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.5073,
+     "similarity": {
+      "earthwork_surveys": 0.1426,
+      "maya_sites": 0.2099,
+      "near_east": 0.3463,
+      "american_wars": 0.977,
+      "conquest_mexico": 0.4697
+     }
+    },
+    "warren_history_v1": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.3816,
+     "similarity": {
+      "earthwork_surveys": 0.1927,
+      "maya_sites": 0.3495,
+      "near_east": 0.4718,
+      "american_wars": 0.9466,
+      "conquest_mexico": 0.565
+     }
+    },
+    "warren_history_v2": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.263,
+     "similarity": {
+      "earthwork_surveys": 0.0951,
+      "maya_sites": 0.1944,
+      "near_east": 0.5076,
+      "american_wars": 0.7706,
+      "conquest_mexico": 0.4301
+     }
+    },
+    "warren_history_v3": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.279,
+     "similarity": {
+      "earthwork_surveys": 0.0936,
+      "maya_sites": 0.2248,
+      "near_east": 0.4778,
+      "american_wars": 0.7945,
+      "conquest_mexico": 0.5156
+     }
+    },
+    "wilson_military_naval_heroes_1817": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.4778,
+     "similarity": {
+      "earthwork_surveys": 0.1884,
+      "maya_sites": 0.2527,
+      "near_east": 0.2228,
+      "american_wars": 0.9319,
+      "conquest_mexico": 0.4541
+     }
+    },
+    "eaton_life_of_jackson_1817": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.4849,
+     "similarity": {
+      "earthwork_surveys": 0.1799,
+      "maya_sites": 0.2275,
+      "near_east": 0.1786,
+      "american_wars": 0.9093,
+      "conquest_mexico": 0.4244
+     }
+    },
+    "naval_temple_1816": {
+     "group": "american_wars",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": 0.5359,
+     "similarity": {
+      "earthwork_surveys": 0.1533,
+      "maya_sites": 0.2036,
+      "near_east": 0.153,
+      "american_wars": 0.8978,
+      "conquest_mexico": 0.3619
+     }
+    },
+    "diaz_conquest_keatinge_1800": {
+     "group": "conquest_mexico",
+     "placed": "conquest_mexico",
+     "gap_own_minus_best_other": 0.0638,
+     "similarity": {
+      "earthwork_surveys": 0.3436,
+      "maya_sites": 0.6468,
+      "near_east": 0.6271,
+      "american_wars": 0.4938,
+      "conquest_mexico": 0.7106
+     }
+    },
+    "solis_conquest_1724": {
+     "group": "conquest_mexico",
+     "placed": "conquest_mexico",
+     "gap_own_minus_best_other": 0.1802,
+     "similarity": {
+      "earthwork_surveys": 0.4031,
+      "maya_sites": 0.6846,
+      "near_east": 0.7513,
+      "american_wars": 0.5288,
+      "conquest_mexico": 0.9316
+     }
+    },
+    "clavigero_mexico_1787_v1": {
+     "group": "conquest_mexico",
+     "placed": "maya_sites",
+     "gap_own_minus_best_other": -0.0963,
+     "similarity": {
+      "earthwork_surveys": 0.4365,
+      "maya_sites": 0.894,
+      "near_east": 0.8718,
+      "american_wars": 0.2502,
+      "conquest_mexico": 0.7977
+     }
+    },
+    "clavigero_mexico_1787_v2": {
+     "group": "conquest_mexico",
+     "placed": "conquest_mexico",
+     "gap_own_minus_best_other": 0.1558,
+     "similarity": {
+      "earthwork_surveys": 0.3353,
+      "maya_sites": 0.4878,
+      "near_east": 0.5164,
+      "american_wars": 0.1938,
+      "conquest_mexico": 0.6721
+     }
+    },
+    "robertson_america_1812_v2": {
+     "group": "conquest_mexico",
+     "placed": "american_wars",
+     "gap_own_minus_best_other": -0.1148,
+     "similarity": {
+      "earthwork_surveys": 0.1417,
+      "maya_sites": 0.3151,
+      "near_east": 0.6121,
+      "american_wars": 0.6375,
+      "conquest_mexico": 0.5228
+     }
+    }
+   },
+   "smallest_gap_of_a_text_placed_right": 0.0256
+  },
+  "group_term_shares": {
+   "earthwork_surveys": {
+    "ditch": 0.0941,
+    "trench": 0.016,
+    "intrenchment": 0.0073,
+    "bank_or_ridge_of_earth": 0.058,
+    "heap_of_earth": 0.0008,
+    "wall_of_earth": 0.0073,
+    "wall_of_stone": 0.0031,
+    "timbers": 0.0084,
+    "picket": 0.0034,
+    "palisade": 0.0201,
+    "breastwork": 0.001,
+    "tower": 0.0075,
+    "gate": 0.0081,
+    "fort": 0.0695,
+    "fortification": 0.0329,
+    "garrison": 0.0017,
+    "stronghold": 0.0034,
+    "rampart": 0.0033,
+    "parapet": 0.0058,
+    "bulwark": 0.0002,
+    "moat": 0.0051,
+    "mound": 0.4345,
+    "wall": 0.2058,
+    "place_of_security": 0.0027
+   },
+   "maya_sites": {
+    "ditch": 0.0232,
+    "trench": 0.0091,
+    "intrenchment": 0.0201,
+    "wall_of_stone": 0.0254,
+    "timbers": 0.0127,
+    "palisade": 0.0059,
+    "breastwork": 0.0059,
+    "tower": 0.0669,
+    "gate": 0.0428,
+    "fort": 0.0781,
+    "fortification": 0.0408,
+    "garrison": 0.0367,
+    "rampart": 0.0091,
+    "parapet": 0.0034,
+    "bulwark": 0.0048,
+    "moat": 0.0214,
+    "mound": 0.1737,
+    "wall": 0.419,
+    "place_of_security": 0.0008
+   },
+   "near_east": {
+    "ditch": 0.0056,
+    "trench": 0.0214,
+    "bank_or_ridge_of_earth": 0.0005,
+    "wall_of_stone": 0.0017,
+    "timbers": 0.0407,
+    "breastwork": 0.0007,
+    "tower": 0.1264,
+    "gate": 0.2252,
+    "fort": 0.0471,
+    "fortification": 0.0474,
+    "garrison": 0.1062,
+    "stronghold": 0.0282,
+    "rampart": 0.0012,
+    "bulwark": 0.0042,
+    "wall": 0.341,
+    "place_of_security": 0.0025
+   },
+   "american_wars": {
+    "ditch": 0.0191,
+    "trench": 0.0056,
+    "intrenchment": 0.0358,
+    "bank_or_ridge_of_earth": 0.0013,
+    "wall_of_stone": 0.0043,
+    "timbers": 0.0083,
+    "picket": 0.0118,
+    "palisade": 0.0014,
+    "breastwork": 0.0064,
+    "tower": 0.02,
+    "gate": 0.1081,
+    "place_of_entrance": 0.0013,
+    "fort": 0.4784,
+    "fortification": 0.0447,
+    "garrison": 0.2006,
+    "stronghold": 0.0114,
+    "rampart": 0.0065,
+    "parapet": 0.0066,
+    "bulwark": 0.0007,
+    "wall": 0.0254,
+    "place_of_security": 0.0021
+   },
+   "conquest_mexico": {
+    "ditch": 0.1227,
+    "trench": 0.0245,
+    "intrenchment": 0.038,
+    "heap_of_earth": 0.0021,
+    "wall_of_earth": 0.0085,
+    "wall_of_stone": 0.0063,
+    "timbers": 0.0492,
+    "palisade": 0.0212,
+    "breastwork": 0.0043,
+    "tower": 0.132,
+    "gate": 0.0782,
+    "fort": 0.104,
+    "fortification": 0.0892,
+    "garrison": 0.0534,
+    "rampart": 0.0278,
+    "parapet": 0.0254,
+    "bulwark": 0.0014,
+    "moat": 0.0059,
+    "wall": 0.1968,
+    "place_of_security": 0.0094
+   }
+  },
+  "cluster_new_texts": {
+   "atwater_ohio_survey_1820": {
+    "min_span_all_five": null,
+    "min_span_all_five_start": null,
+    "min_span_best_four": 913,
+    "windows": 139,
+    "all_five": 0,
+    "at_least_four": 0,
+    "at_least_three": 4,
+    "groups_present_anywhere": {
+     "ditch": 35,
+     "bank": 22,
+     "timbers": 0,
+     "pickets": 3,
+     "towers": 6
+    }
+   },
+   "squier_davis_ancient_monuments_1848": {
+    "min_span_all_five": 1113,
+    "min_span_all_five_start": 30714,
+    "min_span_best_four": 34,
+    "windows": 599,
+    "all_five": 0,
+    "at_least_four": 2,
+    "at_least_three": 17,
+    "groups_present_anywhere": {
+     "ditch": 167,
+     "bank": 158,
+     "timbers": 24,
+     "pickets": 17,
+     "towers": 7
+    }
+   },
+   "whittlesey_ancient_works_ohio_1850": {
+    "min_span_all_five": 1382,
+    "min_span_all_five_start": 3111,
+    "min_span_best_four": 600,
+    "windows": 29,
+    "all_five": 0,
+    "at_least_four": 0,
+    "at_least_three": 2,
+    "groups_present_anywhere": {
+     "ditch": 36,
+     "bank": 13,
+     "timbers": 1,
+     "pickets": 1,
+     "towers": 1
+    }
+   },
+   "squier_aboriginal_monuments_new_york_1850": {
+    "min_span_all_five": 743,
+    "min_span_all_five_start": 9209,
+    "min_span_best_four": 192,
+    "windows": 350,
+    "all_five": 0,
+    "at_least_four": 3,
+    "at_least_three": 36,
+    "groups_present_anywhere": {
+     "ditch": 108,
+     "bank": 81,
+     "timbers": 12,
+     "pickets": 77,
+     "towers": 14
+    }
+   },
+   "maclean_mound_builders_1879": {
+    "min_span_all_five": 2445,
+    "min_span_all_five_start": 49113,
+    "min_span_best_four": 210,
+    "windows": 267,
+    "all_five": 0,
+    "at_least_four": 1,
+    "at_least_three": 7,
+    "groups_present_anywhere": {
+     "ditch": 62,
+     "bank": 51,
+     "timbers": 15,
+     "pickets": 7,
+     "towers": 3
+    }
+   },
+   "del_rio_palenque_1822": {
+    "min_span_all_five": null,
+    "min_span_all_five_start": null,
+    "min_span_best_four": null,
+    "windows": 145,
+    "all_five": 0,
+    "at_least_four": 0,
+    "at_least_three": 0,
+    "groups_present_anywhere": {
+     "ditch": 0,
+     "bank": 0,
+     "timbers": 0,
+     "pickets": 0,
+     "towers": 10
+    }
+   },
+   "juarros_guatemala_1823": {
+    "min_span_all_five": null,
+    "min_span_all_five_start": null,
+    "min_span_best_four": 27529,
+    "windows": 571,
+    "all_five": 0,
+    "at_least_four": 0,
+    "at_least_three": 2,
+    "groups_present_anywhere": {
+     "ditch": 17,
+     "bank": 0,
+     "timbers": 16,
+     "pickets": 2,
+     "towers": 3
+    }
+   },
+   "stephens_central_america_1841_v1": {
+    "min_span_all_five": 14736,
+    "min_span_all_five_start": 30650,
+    "min_span_best_four": 1117,
+    "windows": 544,
+    "all_five": 0,
+    "at_least_four": 0,
+    "at_least_three": 0,
+    "groups_present_anywhere": {
+     "ditch": 3,
+     "bank": 1,
+     "timbers": 5,
+     "pickets": 1,
+     "towers": 3
+    }
+   },
+   "stephens_central_america_1841_v2": {
+    "min_span_all_five": 132086,
+    "min_span_all_five_start": 10072,
+    "min_span_best_four": 35095,
+    "windows": 606,
+    "all_five": 0,
+    "at_least_four": 0,
+    "at_least_three": 0,
+    "groups_present_anywhere": {
+     "ditch": 4,
+     "bank": 1,
+     "timbers": 3,
+     "pickets": 10,
+     "towers": 22
+    }
+   },
+   "stephens_yucatan_1843_v1": {
+    "min_span_all_five": null,
+    "min_span_all_five_start": null,
+    "min_span_best_four": 100434,
+    "windows": 485,
+    "all_five": 0,
+    "at_least_four": 0,
+    "at_least_three": 0,
+    "groups_present_anywhere": {
+     "ditch": 1,
+     "bank": 4,
+     "timbers": 1,
+     "pickets": 0,
+     "towers": 8
+    }
+   },
+   "stephens_yucatan_1843_v2": {
+    "min_span_all_five": null,
+    "min_span_all_five_start": null,
+    "min_span_best_four": null,
+    "windows": 516,
+    "all_five": 0,
+    "at_least_four": 0,
+    "at_least_three": 0,
+    "groups_present_anywhere": {
+     "ditch": 0,
+     "bank": 0,
+     "timbers": 2,
+     "pickets": 0,
+     "towers": 42
+    }
+   }
+  },
+  "scored": {
+   "book_of_mormon": {
+    "fort_windows": 24,
+    "words": 268258,
+    "similarity": {
+     "earthwork_surveys": 0.3351,
+     "maya_sites": 0.6612,
+     "near_east": 0.7849,
+     "american_wars": 0.2552,
+     "conquest_mexico": 0.83
+    },
+    "nearest": "conquest_mexico",
+    "second": "near_east",
+    "gap": 0.0451,
+    "separated": true,
+    "term_shares": {
+     "ditch": 0.0413,
+     "bank_or_ridge_of_earth": 0.0413,
+     "heap_of_earth": 0.0083,
+     "wall_of_stone": 0.0083,
+     "timbers": 0.124,
+     "picket": 0.0165,
+     "breastwork": 0.0248,
+     "tower": 0.1405,
+     "gate": 0.0826,
+     "place_of_entrance": 0.0248,
+     "fort": 0.0413,
+     "fortification": 0.124,
+     "stronghold": 0.0909,
+     "wall": 0.1901,
+     "place_of_security": 0.0413
+    }
+   },
+   "book_of_mormon_without_quoted": {
+    "fort_windows": 19,
+    "words": 247519,
+    "similarity": {
+     "earthwork_surveys": 0.3606,
+     "maya_sites": 0.6844,
+     "near_east": 0.7592,
+     "american_wars": 0.2675,
+     "conquest_mexico": 0.8241
+    },
+    "nearest": "conquest_mexico",
+    "second": "near_east",
+    "gap": 0.0649,
+    "separated": true,
+    "term_shares": {
+     "ditch": 0.0495,
+     "bank_or_ridge_of_earth": 0.0396,
+     "heap_of_earth": 0.0099,
+     "wall_of_stone": 0.0099,
+     "timbers": 0.1485,
+     "picket": 0.0198,
+     "breastwork": 0.0297,
+     "tower": 0.0891,
+     "gate": 0.0693,
+     "place_of_entrance": 0.0198,
+     "fort": 0.0495,
+     "fortification": 0.1485,
+     "stronghold": 0.0594,
+     "wall": 0.2079,
+     "place_of_security": 0.0495
+    }
+   },
+   "late_war_1816": {
+    "fort_windows": 30,
+    "words": 56626,
+    "similarity": {
+     "earthwork_surveys": 0.1328,
+     "maya_sites": 0.1667,
+     "near_east": 0.1634,
+     "american_wars": 0.6978,
+     "conquest_mexico": 0.3014
+    },
+    "nearest": "american_wars",
+    "second": "conquest_mexico",
+    "gap": 0.3964,
+    "separated": true,
+    "term_shares": {
+     "ditch": 0.014,
+     "intrenchment": 0.028,
+     "wall_of_stone": 0.007,
+     "breastwork": 0.007,
+     "gate": 0.007,
+     "fort": 0.4476,
+     "fortification": 0.049,
+     "garrison": 0.007,
+     "stronghold": 0.3986,
+     "rampart": 0.007,
+     "bulwark": 0.007,
+     "wall": 0.021
+    }
+   },
+   "spalding_manuscript_story_1885": {
+    "fort_windows": 10,
+    "words": 42371,
+    "similarity": {
+     "earthwork_surveys": 0.3251,
+     "maya_sites": 0.4151,
+     "near_east": 0.3179,
+     "american_wars": 0.8862,
+     "conquest_mexico": 0.51
+    },
+    "nearest": "american_wars",
+    "second": "conquest_mexico",
+    "gap": 0.3761,
+    "separated": true,
+    "term_shares": {
+     "trench": 0.0149,
+     "wall_of_stone": 0.0149,
+     "timbers": 0.0448,
+     "palisade": 0.0149,
+     "gate": 0.0299,
+     "fort": 0.5672,
+     "fortification": 0.0746,
+     "rampart": 0.0448,
+     "mound": 0.0597,
+     "wall": 0.1343
+    }
+   }
+  },
+  "label": "post hoc: designed after the part 1 check missed"
+ }
+}

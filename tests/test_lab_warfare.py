@@ -114,3 +114,15 @@ def test_profile_similarity_and_the_passage_finder():
     assert passage_chapters(paras) == [("Alma", 1)]
     starts, chap = chapter_map(paras)
     assert starts == [0, 5, 8] and chap[2] == ("Alma", 2)
+
+
+def test_round2_seasons_tests_and_month_reading():
+    from lab.warfare import MONTH, ORD, _chi2_table, even_test
+
+    even = even_test([4] * 12, 2000, 1)
+    assert even["chi2"] == 0 and even["monte_carlo_p"] == 1.0 and even["dry_season_share"] == 0.5
+    lump = even_test([48] + [0] * 11, 2000, 1)
+    assert lump["monte_carlo_p"] < 0.001
+    assert _chi2_table(np.array([[3, 3], [3, 3]])) == 0
+    got = [ORD.index(m.group(1)) for m in MONTH.finditer("in the eleventh month of the year")]
+    assert got == [10]

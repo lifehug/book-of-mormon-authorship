@@ -998,6 +998,14 @@ lab:                              # the research lab (exploratory tooling; reads
     random_systems: 20000          # Alma 11 baseline: random systems of the same size
     free_max: 10                   # rule B: steps p/q with p, q up to this and 1 < p/q <= this
     unusual_share: 0.05            # "closer than a made-up system" = fewer than this share of random systems fit as well
+    round2:                        # BOM-114 second round (card owner/2026-12-04-numbers-2): sourced catalogue, Welch's parallels, more Mesoamerican text
+      christenson_body_size: 18    # Christenson's Popol Vuh PDF: the translation's type size in pdftohtml -xml (notes and markers are smaller)
+      christenson_start: "PREAMBLE"
+      chumayel_start: "(THE RITUAL OF THE FOUR WORLD-QUARTERS)"   # Roys 1933, sacred-texts edition: the translation runs from here ...
+      chumayel_stop: "APPENDIX A"  # ... to here
+      binary_run: 4                # Welch P6: a run of at least this many values, each double the one before
+      binary_run_long: 6           # Welch P7: six defined measures in the binary run
+      sum_parts_min: 3             # Welch P8: a value equal to the sum of at least this many other values
   names:                           # BOM-108 (lab; exploratory): coined names against name lists
     order: 3                       # character model: trigrams with word boundaries
     smoothing: 0.1                 # add-k
@@ -1550,6 +1558,16 @@ lab:                              # the research lab (exploratory tooling; reads
     year_max: 1830
     min_words: 40000
     seed: 20261120
+    round2:                        # BOM-115 second round (card owner/2026-12-04-warfare-2)
+      fort_window_min: 3           # a fortification passage: a window with at least this many fortification-class terms
+      fort_min_windows: 5          # a text is placed on fortification passages only with this many
+      min_group_texts: 3           # a group forms with this many placeable texts
+      season_draws: 100000         # Monte Carlo draws for the seasons tests
+      nearest_top: 100             # library search: nearest passages per query passage
+      selfcheck_top: 5             # known answer: Haywood's own book within this many for half its queries
+      antiquity_title: 'antiquit|aborigin|mound|ancient works|indian'
+      exclude_title: 'book of morm[ao]n|^book of morman'   # copies of the queried book itself are left out of the search (found on the first run, 2026-12-04)
+      sorenson_table: [5, 11, 5, 4, 4, 0, 0, 0, 0, 1, 12, 6]   # Sorenson 1997 Table 7.1, months I-XII, as read from his dot chart (his text says 46)
   voices:                          # BOM-121 (lab; exploratory): voice diversity among the book's speakers against single-author multi-speaker works
     seed: 20261121
     sample_words: 2000             # every voice is one window of this many words (equal sizes); 1000 first, changed after the known-answer check missed (card, post hoc)

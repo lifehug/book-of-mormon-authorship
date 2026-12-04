@@ -1,0 +1,1398 @@
+{
+ "card": "data/private/lab/owner/2026-12-04-numbers-2/card.md",
+ "settings": {
+  "seed": 20261120,
+  "part_numbers": 100,
+  "min_part": 50,
+  "year_lo": 1000,
+  "year_hi": 1899,
+  "english_share": 0.2,
+  "base20_lo": 20,
+  "base20_hi": 400,
+  "base20_min_n": 30,
+  "bootstrap": 2000,
+  "classifier_bar": 0.75,
+  "tradition_bar": 0.5,
+  "bom_share": 0.667,
+  "clavigero": [
+   "internet_archive:bim_eighteenth-century_the-history-of-mexico-c_clavigero-francesco-sav_1787_1",
+   "internet_archive:bim_eighteenth-century_the-history-of-mexico-c_clavigero-francesco-sav_1787_2"
+  ],
+  "modern_sample": 12,
+  "modern_genres": [
+   "history_chronicle",
+   "fiction_narrative"
+  ],
+  "year_min": 1800,
+  "year_max": 1830,
+  "min_words": 40000,
+  "max_words": 300000,
+  "random_systems": 20000,
+  "free_max": 10,
+  "unusual_share": 0.05,
+  "round2": {
+   "christenson_body_size": 18,
+   "christenson_start": "PREAMBLE",
+   "chumayel_start": "(THE RITUAL OF THE FOUR WORLD-QUARTERS)",
+   "chumayel_stop": "APPENDIX A",
+   "binary_run": 4,
+   "binary_run_long": 6,
+   "sum_parts_min": 3
+  }
+ },
+ "catalogue_check": {
+  "passed": true,
+  "entries": {
+   "egyptian_kat": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "evidence_found": "2/2"
+   },
+   "babylonian_weights": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "evidence_found": "1/1"
+   },
+   "hebrew_weights": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "evidence_found": "2/2"
+   },
+   "persian_weights": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "evidence_found": "1/1"
+   },
+   "phoenician_weights": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "evidence_found": "2/2"
+   },
+   "aeginetan_weights": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "evidence_found": "2/2"
+   },
+   "attic_weights": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "evidence_found": "1/1"
+   },
+   "roman_weights": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "evidence_found": "1/1"
+   },
+   "roman_weights_greek_additions": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "evidence_found": "1/1"
+   },
+   "roman_as_and_twelfths": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'As'",
+    "evidence_found": "1/1"
+   },
+   "roman_coins": {
+    "source": "Smith, Dictionary of Greek and Roman Antiquities (1875), 'Denarius'",
+    "evidence_found": "2/2"
+   },
+   "phoenician_capacity": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "evidence_found": "1/1"
+   },
+   "egyptian_heqat_fractions": {
+    "source": "Welch, 'Weighing and Measuring in the Worlds of the Book of Mormon', JBMS 8/2 (1999), citing Gardiner and Powell",
+    "evidence_found": "1/1"
+   },
+   "hebrew_shekel_pieces": {
+    "source": "Welch, 'Weighing and Measuring in the Worlds of the Book of Mormon', JBMS 8/2 (1999), citing Gardiner and Powell",
+    "evidence_found": "2/2"
+   },
+   "us_coins_1792": {
+    "source": "Coinage Act of 1792, sec. 9 (Statutes at Large 1:246), Wikisource",
+    "evidence_found": "9/9"
+   },
+   "sterling_money": {
+    "source": "Kelly, The Universal Cambist (London 1821), vol. 2",
+    "evidence_found": "1/1"
+   },
+   "spanish_plate_money": {
+    "source": "Kelly, The Universal Cambist (London 1821), vol. 1",
+    "evidence_found": "4/4"
+   },
+   "english_measure": {
+    "source": "Kelly, The Universal Cambist (London 1821), vol. 1",
+    "evidence_found": "2/2"
+   },
+   "troy": {
+    "source": "Kelly, The Universal Cambist (London 1821), vol. 1",
+    "evidence_found": "2/2"
+   },
+   "avoirdupois_weights": {
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "evidence_found": "1/1"
+   },
+   "aztec_cacao_counts": {
+    "source": "Clavigero, The History of Mexico (London 1787), vols. 1-2",
+    "evidence_found": "3/3"
+   }
+  },
+  "sources_missing": []
+ },
+ "alma_11": {
+  "fits": [
+   {
+    "system": "egyptian_heqat_fractions",
+    "setting": "near_east",
+    "units": 7,
+    "in_common": 6,
+    "score": 0.6667,
+    "source": "Welch, 'Weighing and Measuring in the Worlds of the Book of Mormon', JBMS 8/2 (1999), citing Gardiner and Powell",
+    "note": "as Welch gives them, from Gardiner"
+   },
+   {
+    "system": "english_measure",
+    "setting": "united_states_1820s",
+    "units": 7,
+    "in_common": 5,
+    "score": 0.5,
+    "source": "Kelly, The Universal Cambist (London 1821), vol. 1",
+    "note": "in pints: Winchester corn measure and wine measure"
+   },
+   {
+    "system": "roman_coins",
+    "setting": "near_east",
+    "units": 4,
+    "in_common": 4,
+    "score": 0.5,
+    "source": "Smith, Dictionary of Greek and Roman Antiquities (1875), 'Denarius'",
+    "note": "after the reduction of the as; Mediterranean, grouped with the ancient Old World"
+   },
+   {
+    "system": "avoirdupois_weights",
+    "setting": "united_states_1820s",
+    "units": 17,
+    "in_common": 7,
+    "score": 0.3889,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "note": "in ounces: the standard pieces of the British weights (as listed in 1911)"
+   },
+   {
+    "system": "hebrew_shekel_pieces",
+    "setting": "near_east",
+    "units": 3,
+    "in_common": 3,
+    "score": 0.375,
+    "source": "Welch, 'Weighing and Measuring in the Worlds of the Book of Mormon', JBMS 8/2 (1999), citing Gardiner and Powell",
+    "note": "as Welch gives them, from Powell"
+   },
+   {
+    "system": "roman_weights_greek_additions",
+    "setting": "near_east",
+    "units": 4,
+    "in_common": 3,
+    "score": 0.3333,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "note": "Mediterranean, grouped with the ancient Old World"
+   },
+   {
+    "system": "roman_as_and_twelfths",
+    "setting": "near_east",
+    "units": 13,
+    "in_common": 5,
+    "score": 0.3125,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'As'",
+    "note": "in unciae; Mediterranean, grouped with the ancient Old World"
+   },
+   {
+    "system": "phoenician_weights",
+    "setting": "near_east",
+    "units": 5,
+    "in_common": 3,
+    "score": 0.3,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "note": ""
+   },
+   {
+    "system": "spanish_plate_money",
+    "setting": "united_states_1820s",
+    "units": 6,
+    "in_common": 3,
+    "score": 0.2727,
+    "source": "Kelly, The Universal Cambist (London 1821), vol. 1",
+    "note": "in maravedis (Bilbao); Spanish silver was current in the United States until 1857"
+   },
+   {
+    "system": "aztec_cacao_counts",
+    "setting": "mesoamerica",
+    "units": 4,
+    "in_common": 2,
+    "score": 0.2,
+    "source": "Clavigero, The History of Mexico (London 1787), vols. 1-2",
+    "note": "counts of cacao beans; base twenty"
+   },
+   {
+    "system": "persian_weights",
+    "setting": "near_east",
+    "units": 4,
+    "in_common": 2,
+    "score": 0.2,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "note": ""
+   },
+   {
+    "system": "phoenician_capacity",
+    "setting": "near_east",
+    "units": 4,
+    "in_common": 2,
+    "score": 0.2,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "note": ""
+   },
+   {
+    "system": "sterling_money",
+    "setting": "united_states_1820s",
+    "units": 4,
+    "in_common": 2,
+    "score": 0.2,
+    "source": "Kelly, The Universal Cambist (London 1821), vol. 2",
+    "note": "in farthings; British, read in the United States"
+   },
+   {
+    "system": "troy",
+    "setting": "united_states_1820s",
+    "units": 4,
+    "in_common": 2,
+    "score": 0.2,
+    "source": "Kelly, The Universal Cambist (London 1821), vol. 1",
+    "note": "in grains"
+   },
+   {
+    "system": "us_coins_1792",
+    "setting": "united_states_1820s",
+    "units": 10,
+    "in_common": 3,
+    "score": 0.2,
+    "source": "Coinage Act of 1792, sec. 9 (Statutes at Large 1:246), Wikisource",
+    "note": "in cents"
+   },
+   {
+    "system": "aeginetan_weights",
+    "setting": "near_east",
+    "units": 5,
+    "in_common": 2,
+    "score": 0.1818,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "note": "Mediterranean, grouped with the ancient Old World"
+   },
+   {
+    "system": "attic_weights",
+    "setting": "near_east",
+    "units": 5,
+    "in_common": 2,
+    "score": 0.1818,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "note": "Mediterranean, grouped with the ancient Old World"
+   },
+   {
+    "system": "roman_weights",
+    "setting": "near_east",
+    "units": 5,
+    "in_common": 2,
+    "score": 0.1818,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "note": "Mediterranean, grouped with the ancient Old World"
+   },
+   {
+    "system": "babylonian_weights",
+    "setting": "near_east",
+    "units": 6,
+    "in_common": 2,
+    "score": 0.1667,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "note": ""
+   },
+   {
+    "system": "egyptian_kat",
+    "setting": "near_east",
+    "units": 4,
+    "in_common": 1,
+    "score": 0.0909,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "note": "the deben is the uten"
+   },
+   {
+    "system": "hebrew_weights",
+    "setting": "near_east",
+    "units": 4,
+    "in_common": 1,
+    "score": 0.0909,
+    "source": "Encyclopaedia Britannica, 11th ed. (1911), 'Weights and Measures' (Petrie and Chaney), Wikisource",
+    "note": ""
+   }
+  ],
+  "best_score": 0.6667,
+  "best_systems": [
+   "egyptian_heqat_fractions"
+  ],
+  "best_by_setting": {
+   "mesoamerica": 0.2,
+   "near_east": 0.6667,
+   "united_states_1820s": 0.5
+  },
+  "most_in_common": 7,
+  "dropped": {
+   "indus_weights": "no free source for the Harappan weight series in hand",
+   "aztec_quachtli": "no free source for mantle prices in cacao in hand",
+   "mesopotamian_capacity": "the cited 1911 article gives no clean series",
+   "hebrew_capacity": "the 1911 article's early Hebrew series is ambiguous in its layout",
+   "egyptian_deben": "replaced by the kat series of the 1911 article (the deben is the uten)",
+   "british_sterling": "coins replaced by Kelly's money of account (farthing to pound)",
+   "spanish_reales": "replaced by Kelly's plate money of Spain"
+  },
+  "baseline": {
+   "A_catalogue_steps": {
+    "random_systems": 20000,
+    "fit_as_well": 597,
+    "share": 0.0299,
+    "share_with_as_many_values_in_common": 0.0258
+   },
+   "B_free_small_ratios": {
+    "random_systems": 20000,
+    "fit_as_well": 0,
+    "share": 0.0,
+    "share_with_as_many_values_in_common": 0.0
+   }
+  },
+  "closer_than_a_made_up_system": true
+ },
+ "welch": {
+  "parallels": [
+   {
+    "parallel": "P1",
+    "what": "silver stated equal to a measure of barley",
+    "welch_system": "Eshnunna (and Hittite)",
+    "alma_side_in_1830_text": true,
+    "shared_by_systems": "not a feature of a list of values: not computed"
+   },
+   {
+    "parallel": "P2",
+    "what": "metal converts into many commodities",
+    "welch_system": "Eshnunna",
+    "alma_side_in_1830_text": true,
+    "shared_by_systems": "not a feature of a list of values: not computed"
+   },
+   {
+    "parallel": "P3",
+    "what": "a standard daily rate of pay",
+    "welch_system": "Eshnunna",
+    "alma_side_in_1830_text": true,
+    "shared_by_systems": "not a feature of a list of values: not computed"
+   },
+   {
+    "parallel": "P4",
+    "what": "fractions with numerator one; one and a half as three halves",
+    "welch_system": "Egyptian, Greek",
+    "alma_side_in_1830_text": true,
+    "shared_by_systems": {
+     "mesoamerica": [],
+     "near_east": [
+      "roman_as_and_twelfths"
+     ],
+     "united_states_1820s": []
+    },
+    "systems_by_setting": {
+     "mesoamerica": 1,
+     "near_east": 14,
+     "united_states_1820s": 6
+    }
+   },
+   {
+    "parallel": "P5",
+    "what": "pieces worth one half and one eighth of the main unit",
+    "welch_system": "Hebrew",
+    "alma_side_in_1830_text": true,
+    "shared_by_systems": {
+     "mesoamerica": [],
+     "near_east": [
+      "roman_as_and_twelfths",
+      "roman_coins",
+      "egyptian_heqat_fractions",
+      "hebrew_shekel_pieces"
+     ],
+     "united_states_1820s": [
+      "english_measure",
+      "avoirdupois_weights"
+     ]
+    },
+    "systems_by_setting": {
+     "mesoamerica": 1,
+     "near_east": 14,
+     "united_states_1820s": 6
+    }
+   },
+   {
+    "parallel": "P6",
+    "what": "binary: each step a doubling or halving",
+    "welch_system": "Egyptian heqat",
+    "alma_side_in_1830_text": true,
+    "shared_by_systems": {
+     "mesoamerica": [],
+     "near_east": [
+      "roman_as_and_twelfths",
+      "egyptian_heqat_fractions"
+     ],
+     "united_states_1820s": [
+      "english_measure",
+      "avoirdupois_weights"
+     ]
+    },
+    "systems_by_setting": {
+     "mesoamerica": 1,
+     "near_east": 14,
+     "united_states_1820s": 6
+    }
+   },
+   {
+    "parallel": "P7",
+    "what": "six defined measures in the binary run",
+    "welch_system": "Egyptian heqat",
+    "alma_side_in_1830_text": true,
+    "shared_by_systems": {
+     "mesoamerica": [],
+     "near_east": [
+      "egyptian_heqat_fractions"
+     ],
+     "united_states_1820s": [
+      "avoirdupois_weights"
+     ]
+    },
+    "systems_by_setting": {
+     "mesoamerica": 1,
+     "near_east": 14,
+     "united_states_1820s": 6
+    }
+   },
+   {
+    "parallel": "P8",
+    "what": "a whole that is the sum of lesser pieces",
+    "welch_system": "Egyptian heqat (Horus eye)",
+    "alma_side_in_1830_text": true,
+    "shared_by_systems": {
+     "mesoamerica": [],
+     "near_east": [
+      "roman_as_and_twelfths"
+     ],
+     "united_states_1820s": [
+      "avoirdupois_weights"
+     ]
+    },
+    "systems_by_setting": {
+     "mesoamerica": 1,
+     "near_east": 14,
+     "united_states_1820s": 6
+    }
+   },
+   {
+    "parallel": "P9",
+    "what": "the relative gradation matches exactly",
+    "welch_system": "Egyptian qedet (Smith's table 6)",
+    "alma_side_in_1830_text": true,
+    "fit_to_egyptian_systems": {
+     "egyptian_kat": {
+      "in_common": 1,
+      "score": 0.0909
+     },
+     "egyptian_heqat_fractions": {
+      "in_common": 6,
+      "score": 0.6667
+     }
+    },
+    "note": "Smith's table 6 (the qedet gradation) is not in the free posting"
+   }
+  ],
+  "alma_features": {
+   "P4": true,
+   "P5": true,
+   "P6": true,
+   "P7": true,
+   "P8": true
+  },
+  "not_tested": [
+   "three name parallels (shiblum, senum, sheum)",
+   "weights before coins",
+   "royal standardization"
+  ]
+ },
+ "known_answer": {
+  "not_attempted": [],
+  "classifier": {
+   "by_tradition": {
+    "near_east": [
+     90,
+     110,
+     0.8182
+    ],
+    "mesoamerica": [
+     11,
+     16,
+     0.6875
+    ],
+    "modern": [
+     108,
+     125,
+     0.864
+    ]
+   },
+   "hit_rate": 0.7899,
+   "passed": true,
+   "texts": [
+    {
+     "text": "kjv_old_testament",
+     "tradition": "near_east",
+     "parts": 41,
+     "placed": {
+      "mesoamerica": 5,
+      "modern": 3,
+      "near_east": 33
+     }
+    },
+    {
+     "text": "kjv_new_testament",
+     "tradition": "near_east",
+     "parts": 8,
+     "placed": {
+      "mesoamerica": 2,
+      "near_east": 6
+     }
+    },
+    {
+     "text": "kjv_apocrypha",
+     "tradition": "near_east",
+     "parts": 7,
+     "placed": {
+      "modern": 1,
+      "near_east": 6
+     }
+    },
+    {
+     "text": "josephus_antiquities_whiston",
+     "tradition": "near_east",
+     "parts": 39,
+     "placed": {
+      "mesoamerica": 2,
+      "modern": 5,
+      "near_east": 32
+     }
+    },
+    {
+     "text": "josephus_wars_whiston",
+     "tradition": "near_east",
+     "parts": 15,
+     "placed": {
+      "mesoamerica": 1,
+      "modern": 1,
+      "near_east": 13
+     }
+    },
+    {
+     "text": "brinton_maya_chronicles_1882",
+     "tradition": "mesoamerica",
+     "parts": 3,
+     "placed": {
+      "mesoamerica": 2,
+      "near_east": 1
+     }
+    },
+    {
+     "text": "brinton_annals_cakchiquels_1885",
+     "tradition": "mesoamerica",
+     "parts": 3,
+     "placed": {
+      "mesoamerica": 2,
+      "near_east": 1
+     }
+    },
+    {
+     "text": "popol_vuh_spence_1908",
+     "tradition": "mesoamerica",
+     "parts": 1,
+     "placed": {
+      "modern": 1
+     }
+    },
+    {
+     "text": "ss-manuscript-story-1885",
+     "tradition": "modern",
+     "parts": 3,
+     "placed": {
+      "modern": 2,
+      "near_east": 1
+     }
+    },
+    {
+     "text": "gh-1816-late-war",
+     "tradition": "modern",
+     "parts": 8,
+     "placed": {
+      "modern": 1,
+      "near_east": 7
+     }
+    },
+    {
+     "text": "es-1825-view-of-the-hebrews",
+     "tradition": "modern",
+     "parts": 11,
+     "placed": {
+      "modern": 8,
+      "near_east": 3
+     }
+    },
+    {
+     "text": "institutional_books:HNJVJ7",
+     "tradition": "modern",
+     "parts": 4,
+     "placed": {
+      "modern": 4
+     }
+    },
+    {
+     "text": "internet_archive:chroniclesengue00monsgoog",
+     "tradition": "modern",
+     "parts": 7,
+     "placed": {
+      "modern": 7
+     }
+    },
+    {
+     "text": "institutional_books:HXJFJ2",
+     "tradition": "modern",
+     "parts": 8,
+     "placed": {
+      "mesoamerica": 1,
+      "modern": 7
+     }
+    },
+    {
+     "text": "internet_archive:memoirsoflifeand02johnuoft",
+     "tradition": "modern",
+     "parts": 8,
+     "placed": {
+      "modern": 8
+     }
+    },
+    {
+     "text": "internet_archive:anewamericanbio03rogegoog",
+     "tradition": "modern",
+     "parts": 12,
+     "placed": {
+      "modern": 11,
+      "near_east": 1
+     }
+    },
+    {
+     "text": "hathitrust:uc2.ark:/13960/t6sx66d8w",
+     "tradition": "modern",
+     "parts": 39,
+     "placed": {
+      "modern": 39
+     }
+    },
+    {
+     "text": "internet_archive:amourschevalier01unkngoog",
+     "tradition": "modern",
+     "parts": 4,
+     "placed": {
+      "modern": 1,
+      "near_east": 3
+     }
+    },
+    {
+     "text": "internet_archive:poems15cowpgoog",
+     "tradition": "modern",
+     "parts": 2,
+     "placed": {
+      "modern": 2
+     }
+    },
+    {
+     "text": "internet_archive:playsshakspeare00unkngoog",
+     "tradition": "modern",
+     "parts": 3,
+     "placed": {
+      "modern": 3
+     }
+    },
+    {
+     "text": "internet_archive:reminiscencesch00butlgoog",
+     "tradition": "modern",
+     "parts": 5,
+     "placed": {
+      "mesoamerica": 1,
+      "modern": 4
+     }
+    },
+    {
+     "text": "internet_archive:narrativedemoli01schigoog",
+     "tradition": "modern",
+     "parts": 9,
+     "placed": {
+      "modern": 9
+     }
+    },
+    {
+     "text": "internet_archive:armenianstaleofc01macf",
+     "tradition": "modern",
+     "parts": 2,
+     "placed": {
+      "modern": 2
+     }
+    },
+    {
+     "text": "popol_vuh_christenson_body",
+     "tradition": "mesoamerica",
+     "parts": 4,
+     "placed": {
+      "mesoamerica": 2,
+      "modern": 1,
+      "near_east": 1
+     }
+    },
+    {
+     "text": "chilam_balam_chumayel_roys_1933",
+     "tradition": "mesoamerica",
+     "parts": 5,
+     "placed": {
+      "mesoamerica": 5
+     }
+    }
+   ]
+  },
+  "classifier_counting_measures_only": {
+   "by_tradition": {
+    "near_east": [
+     87,
+     110,
+     0.7909
+    ],
+    "mesoamerica": [
+     12,
+     16,
+     0.75
+    ],
+    "modern": [
+     93,
+     125,
+     0.744
+    ]
+   },
+   "hit_rate": 0.7616,
+   "passed": true,
+   "texts": [
+    {
+     "text": "kjv_old_testament",
+     "tradition": "near_east",
+     "parts": 41,
+     "placed": {
+      "mesoamerica": 3,
+      "modern": 5,
+      "near_east": 33
+     }
+    },
+    {
+     "text": "kjv_new_testament",
+     "tradition": "near_east",
+     "parts": 8,
+     "placed": {
+      "mesoamerica": 2,
+      "modern": 1,
+      "near_east": 5
+     }
+    },
+    {
+     "text": "kjv_apocrypha",
+     "tradition": "near_east",
+     "parts": 7,
+     "placed": {
+      "modern": 1,
+      "near_east": 6
+     }
+    },
+    {
+     "text": "josephus_antiquities_whiston",
+     "tradition": "near_east",
+     "parts": 39,
+     "placed": {
+      "modern": 8,
+      "near_east": 31
+     }
+    },
+    {
+     "text": "josephus_wars_whiston",
+     "tradition": "near_east",
+     "parts": 15,
+     "placed": {
+      "modern": 3,
+      "near_east": 12
+     }
+    },
+    {
+     "text": "brinton_maya_chronicles_1882",
+     "tradition": "mesoamerica",
+     "parts": 3,
+     "placed": {
+      "mesoamerica": 3
+     }
+    },
+    {
+     "text": "brinton_annals_cakchiquels_1885",
+     "tradition": "mesoamerica",
+     "parts": 3,
+     "placed": {
+      "mesoamerica": 2,
+      "near_east": 1
+     }
+    },
+    {
+     "text": "popol_vuh_spence_1908",
+     "tradition": "mesoamerica",
+     "parts": 1,
+     "placed": {
+      "modern": 1
+     }
+    },
+    {
+     "text": "ss-manuscript-story-1885",
+     "tradition": "modern",
+     "parts": 3,
+     "placed": {
+      "modern": 2,
+      "near_east": 1
+     }
+    },
+    {
+     "text": "gh-1816-late-war",
+     "tradition": "modern",
+     "parts": 8,
+     "placed": {
+      "modern": 1,
+      "near_east": 7
+     }
+    },
+    {
+     "text": "es-1825-view-of-the-hebrews",
+     "tradition": "modern",
+     "parts": 11,
+     "placed": {
+      "modern": 6,
+      "near_east": 5
+     }
+    },
+    {
+     "text": "institutional_books:HNJVJ7",
+     "tradition": "modern",
+     "parts": 4,
+     "placed": {
+      "modern": 4
+     }
+    },
+    {
+     "text": "internet_archive:chroniclesengue00monsgoog",
+     "tradition": "modern",
+     "parts": 7,
+     "placed": {
+      "modern": 3,
+      "near_east": 4
+     }
+    },
+    {
+     "text": "institutional_books:HXJFJ2",
+     "tradition": "modern",
+     "parts": 8,
+     "placed": {
+      "mesoamerica": 1,
+      "modern": 7
+     }
+    },
+    {
+     "text": "internet_archive:memoirsoflifeand02johnuoft",
+     "tradition": "modern",
+     "parts": 8,
+     "placed": {
+      "mesoamerica": 4,
+      "modern": 4
+     }
+    },
+    {
+     "text": "internet_archive:anewamericanbio03rogegoog",
+     "tradition": "modern",
+     "parts": 12,
+     "placed": {
+      "modern": 9,
+      "near_east": 3
+     }
+    },
+    {
+     "text": "hathitrust:uc2.ark:/13960/t6sx66d8w",
+     "tradition": "modern",
+     "parts": 39,
+     "placed": {
+      "mesoamerica": 2,
+      "modern": 37
+     }
+    },
+    {
+     "text": "internet_archive:amourschevalier01unkngoog",
+     "tradition": "modern",
+     "parts": 4,
+     "placed": {
+      "modern": 1,
+      "near_east": 3
+     }
+    },
+    {
+     "text": "internet_archive:poems15cowpgoog",
+     "tradition": "modern",
+     "parts": 2,
+     "placed": {
+      "modern": 2
+     }
+    },
+    {
+     "text": "internet_archive:playsshakspeare00unkngoog",
+     "tradition": "modern",
+     "parts": 3,
+     "placed": {
+      "modern": 3
+     }
+    },
+    {
+     "text": "internet_archive:reminiscencesch00butlgoog",
+     "tradition": "modern",
+     "parts": 5,
+     "placed": {
+      "mesoamerica": 1,
+      "modern": 4
+     }
+    },
+    {
+     "text": "internet_archive:narrativedemoli01schigoog",
+     "tradition": "modern",
+     "parts": 9,
+     "placed": {
+      "mesoamerica": 1,
+      "modern": 8
+     }
+    },
+    {
+     "text": "internet_archive:armenianstaleofc01macf",
+     "tradition": "modern",
+     "parts": 2,
+     "placed": {
+      "modern": 2
+     }
+    },
+    {
+     "text": "popol_vuh_christenson_body",
+     "tradition": "mesoamerica",
+     "parts": 4,
+     "placed": {
+      "mesoamerica": 2,
+      "modern": 1,
+      "near_east": 1
+     }
+    },
+    {
+     "text": "chilam_balam_chumayel_roys_1933",
+     "tradition": "mesoamerica",
+     "parts": 5,
+     "placed": {
+      "mesoamerica": 5
+     }
+    }
+   ]
+  },
+  "base20": {
+   "pooled": {
+    "near_east": [
+     643,
+     575
+    ],
+    "mesoamerica": [
+     45,
+     6
+    ],
+    "modern": [
+     468,
+     312
+    ]
+   },
+   "mesoamerica_against": {
+    "near_east": {
+     "n": [
+      51,
+      1218
+     ],
+     "enough": true,
+     "shares": [
+      0.8824,
+      0.5279
+     ],
+     "difference": 0.3544,
+     "interval": [
+      0.2596,
+      0.4419
+     ],
+     "above": true
+    },
+    "modern": {
+     "n": [
+      51,
+      780
+     ],
+     "enough": true,
+     "shares": [
+      0.8824,
+      0.6
+     ],
+     "difference": 0.2824,
+     "interval": [
+      0.1817,
+      0.3689
+     ],
+     "above": true
+    }
+   },
+   "detectable": true
+  }
+ },
+ "texts": [
+  {
+   "name": "kjv_old_testament",
+   "tradition": "near_east",
+   "words": 612571,
+   "numbers": 4079,
+   "parts": 41,
+   "base20_counts": [
+    253,
+    255
+   ]
+  },
+  {
+   "name": "kjv_new_testament",
+   "tradition": "near_east",
+   "words": 180771,
+   "numbers": 767,
+   "parts": 8,
+   "base20_counts": [
+    25,
+    14
+   ]
+  },
+  {
+   "name": "kjv_apocrypha",
+   "tradition": "near_east",
+   "words": 140884,
+   "numbers": 693,
+   "parts": 7,
+   "base20_counts": [
+    30,
+    30
+   ]
+  },
+  {
+   "name": "josephus_antiquities_whiston",
+   "tradition": "near_east",
+   "words": 544347,
+   "numbers": 3940,
+   "parts": 39,
+   "base20_counts": [
+    230,
+    194
+   ]
+  },
+  {
+   "name": "josephus_wars_whiston",
+   "tradition": "near_east",
+   "words": 234992,
+   "numbers": 1535,
+   "parts": 15,
+   "base20_counts": [
+    105,
+    82
+   ]
+  },
+  {
+   "name": "brinton_maya_chronicles_1882",
+   "tradition": "mesoamerica",
+   "words": 8485,
+   "numbers": 274,
+   "parts": 3,
+   "base20_counts": [
+    23,
+    2
+   ]
+  },
+  {
+   "name": "brinton_annals_cakchiquels_1885",
+   "tradition": "mesoamerica",
+   "words": 19432,
+   "numbers": 299,
+   "parts": 3,
+   "base20_counts": [
+    7,
+    1
+   ]
+  },
+  {
+   "name": "brinton_rig_veda_americanus_1890",
+   "tradition": "mesoamerica",
+   "words": 2037,
+   "numbers": 6,
+   "parts": 0,
+   "base20_counts": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "popol_vuh_spence_1908",
+   "tradition": "mesoamerica",
+   "words": 12827,
+   "numbers": 115,
+   "parts": 1,
+   "base20_counts": [
+    2,
+    0
+   ]
+  },
+  {
+   "name": "ss-manuscript-story-1885",
+   "tradition": "modern",
+   "words": 42371,
+   "numbers": 340,
+   "parts": 3,
+   "base20_counts": [
+    21,
+    12
+   ]
+  },
+  {
+   "name": "gh-1816-late-war",
+   "tradition": "modern",
+   "words": 56626,
+   "numbers": 822,
+   "parts": 8,
+   "base20_counts": [
+    52,
+    37
+   ]
+  },
+  {
+   "name": "es-1825-view-of-the-hebrews",
+   "tradition": "modern",
+   "words": 107289,
+   "numbers": 1095,
+   "parts": 11,
+   "base20_counts": [
+    56,
+    35
+   ]
+  },
+  {
+   "name": "institutional_books:HNJVJ7",
+   "tradition": "modern",
+   "words": 71207,
+   "numbers": 385,
+   "parts": 4,
+   "base20_counts": [
+    13,
+    8
+   ]
+  },
+  {
+   "name": "internet_archive:chroniclesengue00monsgoog",
+   "tradition": "modern",
+   "words": 71761,
+   "numbers": 689,
+   "parts": 7,
+   "base20_counts": [
+    22,
+    8
+   ]
+  },
+  {
+   "name": "institutional_books:HXJFJ2",
+   "tradition": "modern",
+   "words": 181189,
+   "numbers": 811,
+   "parts": 8,
+   "base20_counts": [
+    33,
+    12
+   ]
+  },
+  {
+   "name": "internet_archive:memoirsoflifeand02johnuoft",
+   "tradition": "modern",
+   "words": 138471,
+   "numbers": 803,
+   "parts": 8,
+   "base20_counts": [
+    30,
+    21
+   ]
+  },
+  {
+   "name": "internet_archive:anewamericanbio03rogegoog",
+   "tradition": "modern",
+   "words": 111002,
+   "numbers": 1222,
+   "parts": 12,
+   "base20_counts": [
+    41,
+    32
+   ]
+  },
+  {
+   "name": "hathitrust:uc2.ark:/13960/t6sx66d8w",
+   "tradition": "modern",
+   "words": 134288,
+   "numbers": 3917,
+   "parts": 39,
+   "base20_counts": [
+    123,
+    96
+   ]
+  },
+  {
+   "name": "internet_archive:amourschevalier01unkngoog",
+   "tradition": "modern",
+   "words": 70809,
+   "numbers": 357,
+   "parts": 4,
+   "base20_counts": [
+    19,
+    7
+   ]
+  },
+  {
+   "name": "internet_archive:poems15cowpgoog",
+   "tradition": "modern",
+   "words": 61141,
+   "numbers": 229,
+   "parts": 2,
+   "base20_counts": [
+    5,
+    4
+   ]
+  },
+  {
+   "name": "internet_archive:playsshakspeare00unkngoog",
+   "tradition": "modern",
+   "words": 67991,
+   "numbers": 295,
+   "parts": 3,
+   "base20_counts": [
+    10,
+    4
+   ]
+  },
+  {
+   "name": "internet_archive:reminiscencesch00butlgoog",
+   "tradition": "modern",
+   "words": 60280,
+   "numbers": 544,
+   "parts": 5,
+   "base20_counts": [
+    12,
+    5
+   ]
+  },
+  {
+   "name": "internet_archive:narrativedemoli01schigoog",
+   "tradition": "modern",
+   "words": 73041,
+   "numbers": 939,
+   "parts": 9,
+   "base20_counts": [
+    27,
+    28
+   ]
+  },
+  {
+   "name": "internet_archive:armenianstaleofc01macf",
+   "tradition": "modern",
+   "words": 50705,
+   "numbers": 214,
+   "parts": 2,
+   "base20_counts": [
+    4,
+    3
+   ]
+  },
+  {
+   "name": "popol_vuh_christenson_body",
+   "tradition": "mesoamerica",
+   "words": 40814,
+   "numbers": 357,
+   "parts": 4,
+   "base20_counts": [
+    8,
+    0
+   ]
+  },
+  {
+   "name": "chilam_balam_chumayel_roys_1933",
+   "tradition": "mesoamerica",
+   "words": 28038,
+   "numbers": 487,
+   "parts": 5,
+   "base20_counts": [
+    5,
+    3
+   ]
+  }
+ ],
+ "scored": {
+  "book_of_mormon": {
+   "words": 268258,
+   "numbers": 662,
+   "full_profile": {
+    "parts": 7,
+    "placed": {
+     "mesoamerica": 1,
+     "modern": 1,
+     "near_east": 5
+    },
+    "whole_text": "near_east",
+    "sits_with": "near_east"
+   },
+   "counting_measures_only": {
+    "parts": 7,
+    "placed": {
+     "modern": 4,
+     "near_east": 3
+    },
+    "whole_text": "modern",
+    "sits_with": "mixed"
+   }
+  },
+  "book_of_mormon_without_quoted_chapters": {
+   "words": 247519,
+   "numbers": 639,
+   "full_profile": {
+    "parts": 6,
+    "placed": {
+     "mesoamerica": 1,
+     "near_east": 5
+    },
+    "whole_text": "near_east",
+    "sits_with": "near_east"
+   },
+   "counting_measures_only": {
+    "parts": 6,
+    "placed": {
+     "mesoamerica": 1,
+     "modern": 2,
+     "near_east": 3
+    },
+    "whole_text": "modern",
+    "sits_with": "mixed"
+   }
+  }
+ },
+ "config_sha256": "2faecaf6c071820f3fb47cd4f136bdae48f4186f6690c681cc632edcbdbc17ec",
+ "commit": "77a79262708e3af1894a0c2f1c60f13a0d4eb277"
+}
