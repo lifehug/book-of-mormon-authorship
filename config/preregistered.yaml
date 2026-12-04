@@ -782,6 +782,10 @@ lab:                              # the research lab (exploratory tooling; reads
     splice_tolerance: 2            # break must fall within this many blocks of the join
     splice_bar: 0.9                # in at least this share of pairs
     unusual_share: 0.05            # "unusual" = fewer than this share of library works switch as sharply
+    revelations_source: js-1828-1829-revelations   # 2026-12-04: Metcalfe's revelation column recounted from Revelation Book 1 (JSP), one dated revelation at a time
+    revelations_cut: "1829-06-01"  # his split: revelations before June 1829 against those after May 1829
+    revelations_end: "1830-12-31"  # revelations dated up to this day are counted (the book printed March 1830; the year out gives enough words)
+    metcalfe_revelations: {before: [29, 0], after: [0, 23]}   # his p. 412: before June 1829 "therefore" 29, "wherefore" 0; after May 1829 "wherefore" 23
     metcalfe:                      # their way first (Metcalfe 1993, Tables 1-3): when our count agrees with his
       tol_abs: 2                   # a (book, word) cell agrees within this many occurrences
       tol_rel: 0.03                # or this share of his count, whichever is larger

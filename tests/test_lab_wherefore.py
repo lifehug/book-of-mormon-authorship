@@ -68,3 +68,17 @@ def test_verses_1920_assigns_books_and_reads_the_4_nephi_form():
         ("4 Nephi", 1, 1, [1, 0]),
         ("4 Nephi", 1, 2, [0, 0]),
     ]
+
+
+def test_revelation_periods_split_and_skip_other_author():
+    from lab.wherefore import revelation_periods
+
+    rows = [
+        {"date": "1828-07-01", "therefore": 2, "wherefore": 0, "words": 600, "other_author": False},
+        {"date": "1829-06-01", "therefore": 2, "wherefore": 2, "words": 800, "other_author": True},
+        {"date": "1829-06-15", "therefore": 0, "wherefore": 1, "words": 500, "other_author": False},
+        {"date": "1831-01-02", "therefore": 1, "wherefore": 5, "words": 900, "other_author": False},
+    ]
+    p = revelation_periods(rows, "1829-06-01", "1830-12-31")
+    assert p["before"] == {"therefore": 2, "wherefore": 0, "words": 600, "revelations": 1}
+    assert p["after"] == {"therefore": 0, "wherefore": 1, "words": 500, "revelations": 1}

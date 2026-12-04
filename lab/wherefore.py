@@ -13,6 +13,7 @@ Usage::
     python -m lab.wherefore check     # known-answer check: planted breaks in spliced works
     python -m lab.wherefore run       # -> data/lab/reruns/mosiah_priority/result.json
     python -m lab.wherefore metcalfe  # his tables recounted -> .../mosiah_priority/metcalfe.json
+    python -m lab.wherefore revelations  # his revelation column -> .../revelations.json
 """
 
 from __future__ import annotations
@@ -563,6 +564,61 @@ def metcalfe(cfg: dict) -> dict:
     }
 
 
+def revelation_rows(cfg: dict) -> list[dict]:
+    """Each dated entry of Revelation Book 1 (the JSP transcript, private) with its counts of the
+    two words: title, date, words, counts. Entries the study counts for another author (rule 5)
+    are marked; the text itself never leaves this function."""
+    import csv
+
+    from ingest import jsp
+    from ingest.candidate_words import _records, _toc
+
+    sid = cfg["lab"]["wherefore"]["revelations_source"]
+    other = {
+        r["link_id"]
+        for r in csv.DictReader(open("data/candidates/units.csv", encoding="utf-8"))
+        if r["source"] == sid and r["decision"].startswith("rule 5")
+    }
+    rows = []
+    for s in jsp.sections(_records(sid), _toc(sid)):
+        if not s["title"] or not s.get("toc_date"):
+            continue
+        words = [w.lower() for w, _ in jsp.transcript_words(s["html"] or "")]
+        rows.append({"title": s["title"], "date": s["toc_date"], "words": len(words),
+                     "therefore": words.count("therefore"), "wherefore": words.count("wherefore"),
+                     "other_author": s["link_id"] in other})  # fmt: skip
+    return rows
+
+
+def revelation_periods(rows: list[dict], cut: str, end: str) -> dict:
+    """Totals before ``cut`` and from ``cut`` to ``end`` (ISO dates), Smith's own only."""
+    res = {"before": [0, 0, 0, 0], "after": [0, 0, 0, 0]}  # therefore, wherefore, words, entries
+    for r in rows:
+        if r["other_author"] or r["date"] > end:
+            continue
+        p = res["before" if r["date"] < cut else "after"]
+        p[0] += r["therefore"]
+        p[1] += r["wherefore"]
+        p[2] += r["words"]
+        p[3] += 1
+    return {k: dict(zip(("therefore", "wherefore", "words", "revelations"), v, strict=True))
+            for k, v in res.items()}  # fmt: skip
+
+
+def revelations(cfg: dict) -> dict:
+    w = cfg["lab"]["wherefore"]
+    rows = revelation_rows(cfg)
+    kept = sorted((r for r in rows if r["date"] <= w["revelations_end"]), key=lambda r: r["date"])
+    return {
+        "source": "Revelation Book 1 (Joseph Smith Papers transcript; private), one entry a "
+        "revelation, dated by the JSP",
+        "periods": revelation_periods(rows, w["revelations_cut"], w["revelations_end"]),
+        "metcalfe": w["metcalfe_revelations"],
+        "settings": {k: w[k] for k in ("revelations_cut", "revelations_end")},
+        "revelations": kept,
+    }
+
+
 def _quantiles(xs: list[float]) -> dict:
     xs = sorted(xs)
     return {q: xs[min(len(xs) - 1, int(len(xs) * q / 100))] for q in (50, 90, 95, 99)} if xs else {}
@@ -570,9 +626,15 @@ def _quantiles(xs: list[float]) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["check", "run", "metcalfe"])
+    ap.add_argument("cmd", choices=["check", "run", "metcalfe", "revelations"])
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd == "revelations":
+        res = revelations(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        out(OUT / "revelations.json").write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps({k: v for k, v in res.items() if k != "revelations"}, indent=1))
+        return 0
     if a.cmd == "metcalfe":
         res = metcalfe(cfg)
         res["config_sha256"] = config.sha256_of_config()
