@@ -1,0 +1,151 @@
+{
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-137).; counting from the scored answers, no new judging",
+ "answers": {
+  "jobs": 1019,
+  "answered": 1019,
+  "open": 0,
+  "unreadable": 0
+ },
+ "passage_words": 300,
+ "parts": {
+  "small_plates": {
+   "books": [
+    "1 Nephi",
+    "2 Nephi",
+    "Jacob",
+    "Enos",
+    "Jarom",
+    "Omni",
+    "Words of Mormon"
+   ],
+   "passages_scored": 36,
+   "words_scored": 10800,
+   "passages_across_two_parts": 0,
+   "count": {
+    "things": 10,
+    "with_names": 16,
+    "own_words": 63
+   },
+   "per_10k": {
+    "things": 9.26,
+    "with_names": 14.81,
+    "own_words": 58.33
+   },
+   "ci95_per_10k": {
+    "things": [
+     2.78,
+     17.59
+    ],
+    "with_names": [
+     7.41,
+     24.07
+    ],
+    "own_words": [
+     39.81,
+     78.7
+    ]
+   }
+  },
+  "abridgment": {
+   "books": [
+    "Mosiah",
+    "Alma",
+    "Helaman",
+    "3 Nephi",
+    "4 Nephi",
+    "Mormon"
+   ],
+   "passages_scored": 97,
+   "words_scored": 29100,
+   "passages_across_two_parts": 0,
+   "count": {
+    "things": 100,
+    "with_names": 114,
+    "own_words": 142
+   },
+   "per_10k": {
+    "things": 34.36,
+    "with_names": 39.18,
+    "own_words": 48.8
+   },
+   "ci95_per_10k": {
+    "things": [
+     26.8,
+     43.64
+    ],
+    "with_names": [
+     30.93,
+     49.14
+    ],
+    "own_words": [
+     39.18,
+     59.11
+    ]
+   }
+  },
+  "ether": {
+   "books": [
+    "Ether"
+   ],
+   "passages_scored": 7,
+   "words_scored": 2100,
+   "passages_across_two_parts": 0,
+   "count": {
+    "things": 12,
+    "with_names": 13,
+    "own_words": 14
+   },
+   "per_10k": {
+    "things": 57.14,
+    "with_names": 61.9,
+    "own_words": 66.67
+   },
+   "ci95_per_10k": {
+    "things": [
+     14.29,
+     104.76
+    ],
+    "with_names": [
+     23.81,
+     104.76
+    ],
+    "own_words": [
+     33.33,
+     104.76
+    ]
+   }
+  },
+  "moroni": {
+   "books": [
+    "Moroni"
+   ],
+   "passages_scored": 0,
+   "words_scored": 0,
+   "passages_across_two_parts": 0,
+   "count": {
+    "things": 0,
+    "with_names": 0,
+    "own_words": 0
+   },
+   "per_10k": {
+    "things": null,
+    "with_names": null,
+    "own_words": null
+   },
+   "ci95_per_10k": {
+    "things": null,
+    "with_names": null,
+    "own_words": null
+   }
+  }
+ },
+ "whole_book": {
+  "things": 122,
+  "with_names": 143,
+  "own_words": 219
+ },
+ "config_sha256": "47844ac63695a811784366cef5b7b6f371eba17aa71be82deb512a6847a27c45",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "98443f7253d13651cf4f0bdc2ad2a2b86b0f832d"
+}

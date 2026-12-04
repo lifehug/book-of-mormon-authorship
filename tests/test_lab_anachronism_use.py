@@ -38,3 +38,31 @@ def test_check_items_eight_per_use():
     items = [x[1] for p in au.check_items()["passages"] for x in p["items"]]
     assert len(items) == 48
     assert all(items.count(u) == 8 for u in USES)
+
+
+def test_parts_cover_the_book_once():
+    from lab.numbers import EDITION
+
+    parts = au.settings(config.load())["parts"]
+    listed = [b for bs in parts.values() for b in bs]
+    assert len(listed) == len(set(listed))
+    held = {json.loads(x)["book"] for x in EDITION.read_text().splitlines()
+            if json.loads(x).get("kind") == "body"}  # fmt: skip
+    assert set(listed) == held
+
+
+def test_part_of_takes_the_majority():
+    parts = {"small": ["Omni", "Words of Mormon"], "abridgment": ["Mosiah"]}
+    books = ["Omni"] * 4 + ["Words of Mormon"] * 2 + ["Mosiah"] * 3 + ["Mosiah"] * 3
+    assert au.part_of(0, 6, books, parts) == "small"
+    assert au.part_of(1, 6, books, parts) == "abridgment"
+    tie = ["Omni"] * 3 + ["Mosiah"] * 3
+    assert au.part_of(0, 6, tie, parts) == "small"  # a tie goes to the earlier part
+
+
+def test_word_books_follow_the_text():
+    from lab.numbers import bom_text
+
+    books = au.word_books()
+    assert len(books) == len(bom_text(False).split())
+    assert books[0] == "1 Nephi" and books[-1] == "Moroni"

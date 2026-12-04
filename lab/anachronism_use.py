@@ -18,6 +18,7 @@ Usage::
     python -m lab.anachronism_use jobs     # check, agreement and main jobs (private); sizes
     python -m lab.anachronism_use check    # the check and the agreement -> .../check.json
     python -m lab.anachronism_use score    # check, then the rates -> .../result.json
+    python -m lab.anachronism_use parts    # the book's rates by part -> .../parts.json
 """
 
 from __future__ import annotations
@@ -323,6 +324,78 @@ def rates(cfg: dict) -> dict:
     return {"answers": state(main), "texts": res}
 
 
+def word_books() -> list[str]:
+    """The book (1 Nephi, ...) of every whitespace word of ``bom_text(False)``, the text BOM-134
+    cut into its passages, in the same order."""
+    from lab.numbers import EDITION, LABELS
+
+    labels = {r["seq"] for r in map(json.loads, LABELS.read_text().splitlines())}
+    books: list[str] = []
+    for r in map(json.loads, EDITION.read_text().splitlines()):
+        if r["kind"] == "body" and r["seq"] in labels:
+            books += [r["book"]] * len(r["text"].split())
+    return books
+
+
+def part_of(i: int, size: int, books: list[str], parts: dict[str, list[str]]) -> str:
+    """The part holding most of window ``i``'s words (a tie goes to the earlier part)."""
+    where = {b: p for p, bs in parts.items() for b in bs}
+    got = Counter(where[b] for b in books[i * size : (i + 1) * size])
+    return max(parts, key=lambda p: got[p])
+
+
+def part_rates(cfg: dict) -> dict:
+    """The book's three rates by part, on BOM-134's own passages and words (counting only)."""
+    from lab.numbers import bom_text
+
+    s = settings(cfg)
+    main = read("main", s["uses"])
+    if main["open"] or main["unreadable"]:
+        return {"refused": "answers still open or unreadable; nothing scored",
+                "answers": state(main)}  # fmt: skip
+    ws = wave_settings(cfg, "w1")
+    size = ws["passage_words"]
+    lst, _code = wave_answers("w1")
+    text = bom_text(False)
+    grid = a1.windows(text, size)
+    books = word_books()
+    if len(books) != len(text.split()):
+        raise SystemExit("the book's words and their books are out of step")
+    parts = s["parts"]
+    per: dict[str, dict[str, list[int]]] = {p: {r: [] for r in s["rates"]} for p in parts}
+    mixed = Counter()
+    for pid, job in lst["jobs"].items():
+        if not pid.startswith("main|book_of_mormon|") or not lst["answers"][pid]["own_text"]:
+            continue
+        i = int(pid.rsplit("|", 1)[1])
+        if grid[i] != job["passage"]:
+            raise SystemExit(f"{pid}: the passage is not window {i} of the book's text")
+        part = part_of(i, size, books, parts)
+        held = set(books[i * size : (i + 1) * size])
+        mixed[part] += sum(bool(held & set(bs)) for bs in parts.values()) > 1
+        jid = f"use|w1|{pid}"
+        counts = Counter(main["answers"].get(jid, []))
+        for r, us in s["rates"].items():
+            per[part][r].append(sum(counts[u] for u in us))
+    res = {}
+    for part, rows in per.items():
+        n = len(rows["things"])
+        words = n * size
+        res[part] = {
+            "books": parts[part], "passages_scored": n, "words_scored": words,
+            "passages_across_two_parts": mixed[part],
+            "count": {r: sum(v) for r, v in rows.items()},
+            "per_10k": {r: round(sum(v) * 1e4 / words, 2) if n else None
+                        for r, v in rows.items()},
+            "ci95_per_10k": {r: boot(v, size, s["bootstrap"], f"book_of_mormon-{part}-{r}")
+                             for r, v in rows.items()},
+        }  # fmt: skip
+    return {"label": SIMULATED.strip() + "; counting from the scored answers, no new judging",
+            "answers": state(main), "passage_words": size, "parts": res,
+            "whole_book": {r: sum(x["count"][r] for x in res.values())
+                           for r in s["rates"]}}  # fmt: skip
+
+
 def compare(texts: dict, cfg: dict) -> dict:
     out_ = {}
     for r in settings(cfg)["rates"]:
@@ -366,13 +439,21 @@ def write(path, res: dict) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("cmd", choices=["jobs", "check", "score"])
+    ap.add_argument("cmd", choices=["jobs", "check", "score", "parts"])
     a = ap.parse_args(argv)
     cfg = config.load()
     if a.cmd == "jobs":
         res = make_jobs(cfg)
         write(OUT / "jobs.json", res)
         print(json.dumps(res["sizes"], indent=1))
+    elif a.cmd == "parts":
+        res = part_rates(cfg)
+        if "refused" in res:
+            print("refused:", res["refused"])
+            return 1
+        write(OUT / "parts.json", res)
+        for p, r in res["parts"].items():
+            print(p, r["passages_scored"], r["count"], r["per_10k"], r["ci95_per_10k"])
     elif a.cmd == "check":
         res = run_check(cfg)
         write(OUT / "check.json", res)

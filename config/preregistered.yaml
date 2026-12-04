@@ -2318,6 +2318,11 @@ lab:                              # the research lab (exploratory tooling; reads
       things: [THING]
       with_names: [THING, NAME]
       own_words: [QUOTED, VISION, FIGURE, NAME, THING]
+    parts:                         # `python -m lab.anachronism_use parts` (2026-12-04): the book's rates by part; a passage goes to the part holding most of its words
+      small_plates: [1 Nephi, 2 Nephi, Jacob, Enos, Jarom, Omni, Words of Mormon]
+      abridgment: [Mosiah, Alma, Helaman, 3 Nephi, 4 Nephi, Mormon]
+      ether: [Ether]
+      moroni: [Moroni]
   dale_checklist:                  # BOM-112 first part (lab; exploratory): Dale and Dale 2019 keyed; arithmetic redone; control questions prepared (simulated AI judging, not run)
     source: "Dale and Dale 2019, Joseph Smith: The World's Greatest Guesser, Interpreter (header: 31 (2019); file name: v32), pp. 77-186; https://cdn.interpreterfoundation.org/jnlpdf/dale-v32-2019-pp77-186-PDF.pdf"
     first_pdf_page_journal: 75     # the PDF's n-th page (0-based) is journal page 75 + n (PDF page 3 carries header 78)
