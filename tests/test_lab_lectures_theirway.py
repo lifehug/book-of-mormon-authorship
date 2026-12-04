@@ -1,10 +1,13 @@
 """BOM-104 their-way reruns (lab.lectures_theirway) on tiny synthetic data."""
 
 import math
+import re
 
 import numpy as np
+import pytest
 
 from lab import lectures_theirway as L
+from metadata import config
 
 T = {"phipps_skip_within": 1, "phipps_floor_cell": 1}
 
@@ -90,3 +93,64 @@ def test_count_phrases_and_reynolds_control():
     assert res["reproduced"] is True
     assert res["control"]["oliver_cowdery"]["share_of_rigdon_rate"] == 0.5
     assert res["control_reaches_share"] is True
+
+
+# ------------------------------------------------------------------ 2026-12-04 additions
+
+
+def _nlp():
+    spacy = pytest.importorskip("spacy")
+    try:
+        return spacy.load("en_core_web_sm", disable=["ner", "lemmatizer"])
+    except OSError:
+        pytest.skip("en_core_web_sm not installed")
+
+
+def test_code_word_follows_phipps_codes():
+    nlp = _nlp()
+    vocab = {"to", "go", "the", "house", "that", "he", "built", "for", "said"}
+    plain, coded = L.coded_tokens(
+        "I wish to go to the house. He said that this house is all mine. There is no man.",
+        vocab,
+        nlp,
+    )
+    assert len(plain) == len(coded)
+    assert coded[plain.index("to")] == "to7"  # infinitive marker
+    assert coded[plain.index("to") + 2] == "to1"  # preposition
+    assert coded[plain.index("that")] == "that2"  # conjunction
+    assert coded[plain.index("this")] == "this3"  # before a noun
+    assert coded[plain.index("there")] == "there5"  # expletive
+    assert coded[plain.index("no")] == "no3"
+
+
+def test_coded_tokens_align_with_plain_tokens():
+    nlp = _nlp()
+    text = "Wherefore, be it known: we are to be faithful; and NOT a man shall fall."
+    plain, coded = L.coded_tokens(text, set(), nlp)
+    assert [re.sub(r"\d", "", c) for c in coded] == plain
+    assert coded[plain.index("not")] == "not8"
+    assert "be7" in coded
+
+
+def test_pamphlet_text_drops_headings_watermarks_and_page_numbers(tmp_path, monkeypatch):
+    p = tmp_path / "p.txt"
+    p.write_text("title\nSECTION I.\nThe township of Mentor\nwww.LatterDayTruth.org\n12\nend\n")
+    monkeypatch.setattr(L, "PAMPHLET", p)
+    cfg = {"lab": {"lectures_theirway": {"filled_pamphlet_lines": [1, 6]}}}
+    assert L.pamphlet_text(cfg) == "The township of Mentor\nend"
+
+
+def test_letter_text_reports_an_unfetched_letter(tmp_path, monkeypatch):
+    monkeypatch.setattr(L, "JSL", tmp_path)
+    with pytest.raises(OSError, match="not fetched"):
+        L.letter_text("jsl:js_letter_nothing")
+
+
+def test_tally_counts_specific_phrases():
+    phrases = {"sacred_writers": r"\bsacred writers?\b", "fishermen": r"\bfishermen of galilee\b"}
+    r = L._tally(["The sacred writers say", "and the sacred writer, fishermen of Galilee"], phrases)
+    assert r["count"] == 3 and r["phrases_found"] == 2 and r["words"] == 11
+
+
+def test_table13_directions_are_coded_words():
+    assert set(L.TABLE13_JS_SR) <= set(config.load()["lab"]["lectures_theirway"]["phipps_coded"])

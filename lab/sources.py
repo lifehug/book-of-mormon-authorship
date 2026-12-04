@@ -122,6 +122,15 @@ _JSP = {
     "abraham_1842": "book-of-abraham-and-facsimiles-1-march-16-may-1842",
     "rigdon_oration_1838": "appendix-3-discourse-circa-4-july-1838",
     "rigdon_appeal_1840": "sidney-rigdon-appeal-to-the-american-people-1840",
+    # BOM-104: the six Joseph Smith letters of Phipps 1977 Table 2 not held before (2026-12-04)
+    "js_letter_1831_02_22_harris": "letter-to-martin-harris-22-february-1831",
+    "js_letter_1833_05_02_partridge": "letter-to-edward-partridge-2-may-1833",
+    "js_letter_1833_09_04_jaques": "letter-to-vienna-jaques-4-september-1833",
+    "js_letter_1838_12_16_church": (
+        "letter-to-the-church-in-caldwell-county-missouri-16-december-1838"
+    ),
+    "js_letter_1844_06_23_emma": "letter-to-emma-smith-23-june-1844",
+    "js_letter_1844_06_27_browning": "letter-to-orville-browning-27-june-1844",
 }
 _PAPERS = {
     "BOM-102": {
@@ -637,7 +646,8 @@ def _sources() -> list[dict]:
             for item in items:
                 add(item, group, tests, "ia", f"{IA}/details/{item}", PD + " (scan and OCR text)")
     for name, slug in _JSP.items():
-        group = "rigdon" if name.startswith("rigdon") else "dictated"
+        group = ("rigdon" if name.startswith("rigdon")
+                 else "js_letters" if name.startswith("js_letter_") else "dictated")  # fmt: skip
         add(
             name,
             group,

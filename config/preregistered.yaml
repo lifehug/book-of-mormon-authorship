@@ -2158,6 +2158,19 @@ lab:                              # the research lab (exploratory tooling; reads
       reader_mark: '\blet the (reader|class|student) mark\b'
       reader_reflect: '\blet the (reader|mind) (reflect|notice)\b'
       necessary_to_observe: '\bis (not )?necessary (here )?to (observe|go back)\b|\blet us here observe\b'
+    # --- 2026-12-04 card "clearing What's left" (data/private/lab/owner/2026-12-04-lectures-whats-left/card.md)
+    filled_vow_until: 2982         # filled samples: Voice of Warning 0-based lines 84 to this (end of p. 61), then the 1835 pamphlet; the rest is Pratt's held-back text
+    filled_pamphlet_lines: [25, 357]   # 0-based lines of the pamphlet's tesseract text: SECTION I to just before SECTION 4 (Phipps took sections 1-3)
+    phipps_coded: [to7, that2, to1, be7, for1, by1, not4, this3, all3, but2, which2, who2, as2, for2, so4, this5, when2, no3, that3, there5, any3, same3, which5, all5, before1]   # the 25 coded words of Table 13's 49 readable rows; codes per Tables 9 and 30
+    tagger: en_core_web_sm         # spaCy model that assigns the codes (rules in lab.lectures_theirway.code_word)
+    library_years: [1820, 1830]    # Reynolds across preachers: the library's sermons nearest the 1830s
+    library_genre: sermon_devotional   # exact genre label
+    library_view: readable
+    library_min_words: 20000       # authors with at least this many words
+    library_share_bar: 0.05        # the specific phrases mark Rigdon if no more than this share of authors reach reynolds_control_share of his rate
+    interval_resamples: 1000       # resampled interval on each lecture's winner (v2 measure function_words_burrows)
+    interval_block_words: 50       # the lecture redrawn as blocks of this many words, with replacement
+    interval_seed: 20261204
   translation:                     # BOM-102 (lab; exploratory): translation marks (A) and claimed Hebraisms (B)
     year_min: 1700                 # labelled HathiTrust books printed in these years (registry year)
     year_max: 1830

@@ -1,0 +1,342 @@
+{
+ "exploratory": true,
+ "phrases": [
+  "acceptable_to_god",
+  "belief_in_the_bible",
+  "clearly_set_forth",
+  "fishermen_of_galilee",
+  "former_day_saints",
+  "future_felicity",
+  "if_the_question_is_asked",
+  "in_the_first_instance",
+  "let_us_here_observe",
+  "life_and_godliness",
+  "ministering_spirits",
+  "mouths_of_lions",
+  "necessary_to_go_back",
+  "necessary_to_observe",
+  "need_mistake",
+  "no_dispute",
+  "no_doubt",
+  "no_mistake",
+  "not_to_our_purpose",
+  "plainer_than_this",
+  "proceed_to_show",
+  "putting_together",
+  "reader_mark",
+  "reader_reflect",
+  "righteous_abel",
+  "sacred_writers",
+  "scheme_of_life_and_salvation",
+  "seeing_him_invisible",
+  "spoiling_of_goods",
+  "the_historian",
+  "who_cannot_see"
+ ],
+ "five_men_and_lectures": {
+  "rigdon": {
+   "words": 83298,
+   "count": 81,
+   "rate_per_1000": 0.972,
+   "phrases_found": 27
+  },
+  "joseph_smith": {
+   "words": 96977,
+   "count": 0,
+   "rate_per_1000": 0.0,
+   "phrases_found": 0
+  },
+  "lectures": {
+   "words": 23362,
+   "count": 71,
+   "rate_per_1000": 3.039,
+   "phrases_found": 22
+  },
+  "oliver_cowdery": {
+   "words": 22346,
+   "count": 3,
+   "rate_per_1000": 0.134,
+   "phrases_found": 3
+  },
+  "ww_phelps": {
+   "words": 26312,
+   "count": 3,
+   "rate_per_1000": 0.114,
+   "phrases_found": 2
+  },
+  "parley_pratt": {
+   "words": 50696,
+   "count": 5,
+   "rate_per_1000": 0.099,
+   "phrases_found": 5
+  }
+ },
+ "writers_1831_44": {
+  "Methodist Magazine and Quarterly Review (Methodist Episcopal)": {
+   "words": 3939208,
+   "count": 279,
+   "rate_per_1000": 0.071,
+   "phrases_found": 22,
+   "per_phrase": {
+    "sacred_writers": 84,
+    "clearly_set_forth": 7,
+    "the_historian": 45,
+    "in_the_first_instance": 31,
+    "fishermen_of_galilee": 1,
+    "if_the_question_is_asked": 2,
+    "putting_together": 2,
+    "future_felicity": 6,
+    "seeing_him_invisible": 2,
+    "acceptable_to_god": 10,
+    "ministering_spirits": 2,
+    "life_and_godliness": 1,
+    "spoiling_of_goods": 2,
+    "need_mistake": 5,
+    "no_mistake": 3,
+    "no_doubt": 46,
+    "no_dispute": 5,
+    "who_cannot_see": 2,
+    "proceed_to_show": 20,
+    "reader_mark": 1,
+    "reader_reflect": 1,
+    "necessary_to_observe": 1
+   },
+   "items": 56,
+   "items_read": 56,
+   "share_of_rigdon": 0.073
+  },
+  "Evangelical Magazine and Gospel Advocate (Universalist, Utica NY)": {
+   "words": 912923,
+   "count": 19,
+   "rate_per_1000": 0.021,
+   "phrases_found": 5,
+   "per_phrase": {
+    "sacred_writers": 8,
+    "the_historian": 1,
+    "future_felicity": 2,
+    "acceptable_to_god": 2,
+    "no_doubt": 6
+   },
+   "items": 54,
+   "items_read": 54,
+   "share_of_rigdon": 0.022
+  },
+  "Religious Intelligencer (New Haven)": {
+   "words": 526215,
+   "count": 14,
+   "rate_per_1000": 0.027,
+   "phrases_found": 6,
+   "per_phrase": {
+    "sacred_writers": 5,
+    "the_historian": 2,
+    "future_felicity": 1,
+    "acceptable_to_god": 2,
+    "no_doubt": 3,
+    "reader_mark": 1
+   },
+   "items": 28,
+   "items_read": 28,
+   "share_of_rigdon": 0.028
+  },
+  "Charles G. Finney": {
+   "words": 409854,
+   "count": 14,
+   "rate_per_1000": 0.034,
+   "phrases_found": 6,
+   "per_phrase": {
+    "sacred_writers": 4,
+    "acceptable_to_god": 3,
+    "no_mistake": 3,
+    "no_doubt": 2,
+    "who_cannot_see": 1,
+    "belief_in_the_bible": 1
+   },
+   "items": 3,
+   "items_read": 3,
+   "share_of_rigdon": 0.035
+  },
+  "Lyman Beecher": {
+   "words": 134541,
+   "count": 5,
+   "rate_per_1000": 0.037,
+   "phrases_found": 3,
+   "per_phrase": {
+    "in_the_first_instance": 1,
+    "acceptable_to_god": 1,
+    "no_doubt": 3
+   },
+   "items": 3,
+   "items_read": 3,
+   "share_of_rigdon": 0.038
+  },
+  "Alexander Campbell (Millennial Harbinger)": {
+   "words": 4626801,
+   "count": 186,
+   "rate_per_1000": 0.04,
+   "phrases_found": 22,
+   "per_phrase": {
+    "sacred_writers": 31,
+    "clearly_set_forth": 7,
+    "the_historian": 36,
+    "in_the_first_instance": 20,
+    "righteous_abel": 5,
+    "putting_together": 2,
+    "future_felicity": 4,
+    "seeing_him_invisible": 2,
+    "acceptable_to_god": 31,
+    "ministering_spirits": 2,
+    "life_and_godliness": 2,
+    "mouths_of_lions": 2,
+    "spoiling_of_goods": 1,
+    "need_mistake": 3,
+    "plainer_than_this": 1,
+    "no_mistake": 5,
+    "no_doubt": 12,
+    "no_dispute": 1,
+    "who_cannot_see": 4,
+    "proceed_to_show": 13,
+    "reader_mark": 1,
+    "necessary_to_observe": 1
+   },
+   "items": 14,
+   "items_read": 14,
+   "share_of_rigdon": 0.041
+  }
+ },
+ "library": {
+  "years": [
+   1820,
+   1830
+  ],
+  "genre": "sermon_devotional",
+  "view": "readable",
+  "works_read": 3589,
+  "works_unreadable": 0,
+  "authors": 1098,
+  "min_words": 20000,
+  "rate_quantiles": {
+   "0.5": 0.037,
+   "0.9": 0.115,
+   "0.95": 0.165,
+   "0.99": 0.262
+  },
+  "max_rate": 0.57,
+  "zero_rate_authors": 244,
+  "rigdon_percentile": 1.0,
+  "lectures_percentile": 1.0,
+  "half_rigdon_rate": 0.486,
+  "authors_reaching_half": 1,
+  "share_reaching_half": 0.001,
+  "top_authors": {
+   "paxton, george": {
+    "words": 224637,
+    "works": 1,
+    "count": 128,
+    "rate_per_1000": 0.57,
+    "phrases_found": 4
+   },
+   "kent, james": {
+    "words": 24338,
+    "works": 2,
+    "count": 11,
+    "rate_per_1000": 0.452,
+    "phrases_found": 3
+   },
+   "boys, thomas": {
+    "words": 67505,
+    "works": 1,
+    "count": 26,
+    "rate_per_1000": 0.385,
+    "phrases_found": 4
+   },
+   "bancroft, aaron": {
+    "words": 334524,
+    "works": 3,
+    "count": 112,
+    "rate_per_1000": 0.335,
+    "phrases_found": 5
+   },
+   "lee, s": {
+    "words": 398533,
+    "works": 2,
+    "count": 124,
+    "rate_per_1000": 0.311,
+    "phrases_found": 7
+   },
+   "gray, robert": {
+    "words": 204659,
+    "works": 1,
+    "count": 63,
+    "rate_per_1000": 0.308,
+    "phrases_found": 6
+   },
+   "lee, samuel": {
+    "words": 409515,
+    "works": 2,
+    "count": 122,
+    "rate_per_1000": 0.298,
+    "phrases_found": 7
+   },
+   "moses stuart, rensselaer david chanceford robbins": {
+    "words": 157877,
+    "works": 1,
+    "count": 46,
+    "rate_per_1000": 0.291,
+    "phrases_found": 5
+   },
+   "norton, andrews": {
+    "words": 28987,
+    "works": 3,
+    "count": 8,
+    "rate_per_1000": 0.276,
+    "phrases_found": 2
+   },
+   "christie, william": {
+    "words": 81810,
+    "works": 1,
+    "count": 22,
+    "rate_per_1000": 0.269,
+    "phrases_found": 2
+   },
+   "gibbs, george": {
+    "words": 48639,
+    "works": 1,
+    "count": 13,
+    "rate_per_1000": 0.267,
+    "phrases_found": 3
+   },
+   "stuart, moses": {
+    "words": 755938,
+    "works": 11,
+    "count": 198,
+    "rate_per_1000": 0.262,
+    "phrases_found": 10
+   },
+   "waite, thomas": {
+    "words": 173175,
+    "works": 1,
+    "count": 45,
+    "rate_per_1000": 0.26,
+    "phrases_found": 5
+   },
+   "bullock, william": {
+    "words": 30989,
+    "works": 1,
+    "count": 8,
+    "rate_per_1000": 0.258,
+    "phrases_found": 2
+   },
+   "cappe, catharine": {
+    "words": 51209,
+    "works": 1,
+    "count": 13,
+    "rate_per_1000": 0.254,
+    "phrases_found": 2
+   }
+  }
+ },
+ "writers_1831_44_reaching_half_excluding_campbell": [],
+ "marks_rigdon_among_preachers": true,
+ "config_sha256": "e687867137aa28d065464d5d8b010ea5b6e5d2746ec9ae2fcab91e5aacbe0fbb",
+ "commit": "0fcdb96dda7d2f4c210a59cfff40e9ff0e69939e"
+}

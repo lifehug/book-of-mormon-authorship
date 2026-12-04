@@ -515,6 +515,42 @@
   "tests": "none yet",
   "url": "https://sacred-texts.com/bib/lbob/index.htm"
  },
+ "pratt_1835_shameful_outrage.pdf": {
+  "bytes": 1184527,
+  "date": "2026-12-04",
+  "group": "pratt",
+  "note": "Fetched by the agent with curl (project User-Agent) on 2026-12-04 from the LatterDayTruth.org author list (Pratt, entry 'A Short Account of a Shameful Outrage', 11 pp.); scan by Morris Heide with Acrobat's OCR layer; the whole pamphlet, sections 1-4. Phipps 1977 used sections 1-3.",
+  "path": "data/private/lab/sources/pratt/pratt_1835_shameful_outrage.pdf",
+  "sha256": "49d926a2ac9b2d7755a5cf96026e37b8d2a4cc1d66703462265b4e8eb9dde5fe",
+  "state": "fetched",
+  "terms": "LatterDayTruth.org digital edition, copyright 2016 LatterDayTruth.org: free to download and cite, not to be redistributed or re-hosted; private copy",
+  "tests": "BOM-104",
+  "url": "https://www.latterdaytruth.org/pdf/100974.pdf"
+ },
+ "pratt_1835_shameful_outrage.pdftotext.txt": {
+  "bytes": 30987,
+  "date": "2026-12-04",
+  "group": "pratt",
+  "note": "derived from pratt_1835_shameful_outrage.pdf: pdftotext -layout of the PDF's own OCR layer (poor)",
+  "path": "data/private/lab/sources/pratt/pratt_1835_shameful_outrage.pdftotext.txt",
+  "sha256": "3dcac3bfa9ed44e111492ffb6d823584ec06b0aa96e7754519928fc73f88b4f8",
+  "state": "fetched",
+  "terms": "LatterDayTruth.org digital edition, copyright 2016 LatterDayTruth.org: free to download and cite, not to be redistributed or re-hosted; private copy",
+  "tests": "BOM-104",
+  "url": "derived"
+ },
+ "pratt_1835_shameful_outrage.tesseract.txt": {
+  "bytes": 29067,
+  "date": "2026-12-04",
+  "group": "pratt",
+  "note": "derived from pratt_1835_shameful_outrage.pdf: pdftoppm -r 400 -gray then tesseract 5 (eng) page by page, concatenated; the text the BOM-104 rerun reads",
+  "path": "data/private/lab/sources/pratt/pratt_1835_shameful_outrage.tesseract.txt",
+  "sha256": "879778d0e7b45bbf2005fb8f3e968abc450949ab954e955d8a72d49fa0c8f50f",
+  "state": "fetched",
+  "terms": "LatterDayTruth.org digital edition, copyright 2016 LatterDayTruth.org: free to download and cite, not to be redistributed or re-hosted; private copy",
+  "tests": "BOM-104",
+  "url": "derived"
+ },
  "reynolds2005_lectures_on_faith.pdf": {
   "bytes": 8977012,
   "date": "2026-11-20",

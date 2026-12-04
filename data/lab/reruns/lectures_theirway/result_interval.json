@@ -1,0 +1,330 @@
+{
+ "exploratory": true,
+ "measure": "function_words_burrows (v2)",
+ "candidates": [
+  "joseph_smith",
+  "sidney_rigdon",
+  "oliver_cowdery",
+  "parley_pratt"
+ ],
+ "resamples": 1000,
+ "block_words": 50,
+ "lectures": {
+  "1": {
+   "words": 1181,
+   "winner": "sidney_rigdon",
+   "runner_up": "parley_pratt",
+   "margin": 0.0185,
+   "both": {
+    "win_share": {
+     "joseph_smith": 0.051,
+     "sidney_rigdon": 0.589,
+     "oliver_cowdery": 0.011,
+     "parley_pratt": 0.349
+    },
+    "winner_share": 0.589,
+    "margin_95": [
+     -0.0497,
+     0.0696
+    ]
+   },
+   "centroids_only": {
+    "win_share": {
+     "joseph_smith": 0.001,
+     "sidney_rigdon": 0.793,
+     "parley_pratt": 0.206
+    },
+    "winner_share": 0.793,
+    "margin_95": [
+     -0.0234,
+     0.0648
+    ]
+   },
+   "lecture_only": {
+    "win_share": {
+     "joseph_smith": 0.024,
+     "sidney_rigdon": 0.716,
+     "oliver_cowdery": 0.001,
+     "parley_pratt": 0.259
+    },
+    "winner_share": 0.716,
+    "margin_95": [
+     -0.0279,
+     0.0564
+    ]
+   },
+   "firm": false
+  },
+  "2": {
+   "words": 3208,
+   "winner": "joseph_smith",
+   "runner_up": "parley_pratt",
+   "margin": 0.0205,
+   "both": {
+    "win_share": {
+     "joseph_smith": 0.673,
+     "sidney_rigdon": 0.023,
+     "oliver_cowdery": 0.024,
+     "parley_pratt": 0.28
+    },
+    "winner_share": 0.673,
+    "margin_95": [
+     -0.0493,
+     0.0731
+    ]
+   },
+   "centroids_only": {
+    "win_share": {
+     "joseph_smith": 0.742,
+     "sidney_rigdon": 0.001,
+     "oliver_cowdery": 0.004,
+     "parley_pratt": 0.253
+    },
+    "winner_share": 0.742,
+    "margin_95": [
+     -0.0347,
+     0.0659
+    ]
+   },
+   "lecture_only": {
+    "win_share": {
+     "joseph_smith": 0.73,
+     "sidney_rigdon": 0.008,
+     "oliver_cowdery": 0.002,
+     "parley_pratt": 0.26
+    },
+    "winner_share": 0.73,
+    "margin_95": [
+     -0.0293,
+     0.0586
+    ]
+   },
+   "firm": false
+  },
+  "3": {
+   "words": 1438,
+   "winner": "sidney_rigdon",
+   "runner_up": "parley_pratt",
+   "margin": 0.0346,
+   "both": {
+    "win_share": {
+     "joseph_smith": 0.029,
+     "sidney_rigdon": 0.678,
+     "oliver_cowdery": 0.128,
+     "parley_pratt": 0.165
+    },
+    "winner_share": 0.678,
+    "margin_95": [
+     -0.0422,
+     0.0894
+    ]
+   },
+   "centroids_only": {
+    "win_share": {
+     "sidney_rigdon": 0.839,
+     "oliver_cowdery": 0.044,
+     "parley_pratt": 0.117
+    },
+    "winner_share": 0.839,
+    "margin_95": [
+     -0.0198,
+     0.077
+    ]
+   },
+   "lecture_only": {
+    "win_share": {
+     "joseph_smith": 0.007,
+     "sidney_rigdon": 0.816,
+     "oliver_cowdery": 0.099,
+     "parley_pratt": 0.078
+    },
+    "winner_share": 0.816,
+    "margin_95": [
+     -0.0137,
+     0.058
+    ]
+   },
+   "firm": false
+  },
+  "4": {
+   "words": 1887,
+   "winner": "sidney_rigdon",
+   "runner_up": "parley_pratt",
+   "margin": 0.0107,
+   "both": {
+    "win_share": {
+     "joseph_smith": 0.064,
+     "sidney_rigdon": 0.334,
+     "oliver_cowdery": 0.162,
+     "parley_pratt": 0.44
+    },
+    "winner_share": 0.334,
+    "margin_95": [
+     -0.0712,
+     0.0585
+    ]
+   },
+   "centroids_only": {
+    "win_share": {
+     "joseph_smith": 0.042,
+     "sidney_rigdon": 0.431,
+     "oliver_cowdery": 0.154,
+     "parley_pratt": 0.373
+    },
+    "winner_share": 0.431,
+    "margin_95": [
+     -0.0491,
+     0.0553
+    ]
+   },
+   "lecture_only": {
+    "win_share": {
+     "joseph_smith": 0.013,
+     "sidney_rigdon": 0.4,
+     "oliver_cowdery": 0.092,
+     "parley_pratt": 0.495
+    },
+    "winner_share": 0.4,
+    "margin_95": [
+     -0.0438,
+     0.0344
+    ]
+   },
+   "firm": false
+  },
+  "5": {
+   "words": 650,
+   "winner": "parley_pratt",
+   "runner_up": "joseph_smith",
+   "margin": 0.0445,
+   "both": {
+    "win_share": {
+     "joseph_smith": 0.221,
+     "sidney_rigdon": 0.002,
+     "oliver_cowdery": 0.098,
+     "parley_pratt": 0.679
+    },
+    "winner_share": 0.679,
+    "margin_95": [
+     -0.0464,
+     0.0816
+    ]
+   },
+   "centroids_only": {
+    "win_share": {
+     "joseph_smith": 0.057,
+     "oliver_cowdery": 0.02,
+     "parley_pratt": 0.923
+    },
+    "winner_share": 0.923,
+    "margin_95": [
+     -0.0118,
+     0.0887
+    ]
+   },
+   "lecture_only": {
+    "win_share": {
+     "joseph_smith": 0.168,
+     "oliver_cowdery": 0.05,
+     "parley_pratt": 0.782
+    },
+    "winner_share": 0.782,
+    "margin_95": [
+     -0.0293,
+     0.0618
+    ]
+   },
+   "firm": false
+  },
+  "6": {
+   "words": 1195,
+   "winner": "sidney_rigdon",
+   "runner_up": "parley_pratt",
+   "margin": 0.0333,
+   "both": {
+    "win_share": {
+     "joseph_smith": 0.025,
+     "sidney_rigdon": 0.769,
+     "oliver_cowdery": 0.033,
+     "parley_pratt": 0.173
+    },
+    "winner_share": 0.769,
+    "margin_95": [
+     -0.0391,
+     0.0867
+    ]
+   },
+   "centroids_only": {
+    "win_share": {
+     "sidney_rigdon": 0.869,
+     "oliver_cowdery": 0.006,
+     "parley_pratt": 0.125
+    },
+    "winner_share": 0.869,
+    "margin_95": [
+     -0.0202,
+     0.0748
+    ]
+   },
+   "lecture_only": {
+    "win_share": {
+     "joseph_smith": 0.007,
+     "sidney_rigdon": 0.849,
+     "oliver_cowdery": 0.018,
+     "parley_pratt": 0.126
+    },
+    "winner_share": 0.849,
+    "margin_95": [
+     -0.0185,
+     0.073
+    ]
+   },
+   "firm": false
+  },
+  "7": {
+   "words": 3052,
+   "winner": "sidney_rigdon",
+   "runner_up": "parley_pratt",
+   "margin": 0.0539,
+   "both": {
+    "win_share": {
+     "sidney_rigdon": 0.831,
+     "oliver_cowdery": 0.012,
+     "parley_pratt": 0.157
+    },
+    "winner_share": 0.831,
+    "margin_95": [
+     -0.0246,
+     0.0998
+    ]
+   },
+   "centroids_only": {
+    "win_share": {
+     "sidney_rigdon": 0.95,
+     "parley_pratt": 0.05
+    },
+    "winner_share": 0.95,
+    "margin_95": [
+     -0.0089,
+     0.1021
+    ]
+   },
+   "lecture_only": {
+    "win_share": {
+     "sidney_rigdon": 0.957,
+     "parley_pratt": 0.043
+    },
+    "winner_share": 0.957,
+    "margin_95": [
+     -0.0047,
+     0.0827
+    ]
+   },
+   "firm": false
+  }
+ },
+ "firm_lectures": [],
+ "clear_share": 0.95,
+ "config_sha256": "7baebd5bf3de11ff76e1ba88acbddade739cdf5c1333b39233636add1d5d45b3",
+ "commit": "6f48d939f1d7863a8aa7818195ccde5a60454090"
+}

@@ -1,0 +1,1912 @@
+{
+ "exploratory": true,
+ "words": [
+  "the",
+  "of",
+  "and",
+  "in",
+  "a",
+  "it",
+  "with",
+  "from",
+  "or",
+  "upon",
+  "at",
+  "on",
+  "would",
+  "if",
+  "things",
+  "an",
+  "its",
+  "should",
+  "great",
+  "into",
+  "can",
+  "unto",
+  "must",
+  "let",
+  "to7",
+  "that2",
+  "to1",
+  "be7",
+  "for1",
+  "by1",
+  "not4",
+  "this3",
+  "all3",
+  "but2",
+  "which2",
+  "who2",
+  "as2",
+  "for2",
+  "so4",
+  "this5",
+  "when2",
+  "no3",
+  "that3",
+  "there5",
+  "any3",
+  "same3",
+  "which5",
+  "all5",
+  "before1"
+ ],
+ "unreadable_rows": 1,
+ "tagger": "spaCy en_core_web_sm",
+ "runs": {
+  "filled": {
+   "phipps_49": {
+    "words": [
+     "the",
+     "of",
+     "and",
+     "in",
+     "a",
+     "it",
+     "with",
+     "from",
+     "or",
+     "upon",
+     "at",
+     "on",
+     "would",
+     "if",
+     "things",
+     "an",
+     "its",
+     "should",
+     "great",
+     "into",
+     "can",
+     "unto",
+     "must",
+     "let",
+     "to7",
+     "that2",
+     "to1",
+     "be7",
+     "for1",
+     "by1",
+     "not4",
+     "this3",
+     "all3",
+     "but2",
+     "which2",
+     "who2",
+     "as2",
+     "for2",
+     "so4",
+     "this5",
+     "when2",
+     "no3",
+     "that3",
+     "there5",
+     "any3",
+     "same3",
+     "which5",
+     "all5",
+     "before1"
+    ],
+    "test1": {
+     "JS-SR": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 32493.38,
+      "words_used": 31
+     },
+     "JS-PP": {
+      "favours": "parley_pratt",
+      "over": "joseph_smith",
+      "odds": 38.0,
+      "words_used": 33
+     },
+     "JS-OC": {
+      "favours": "joseph_smith",
+      "over": "oliver_cowdery",
+      "odds": 1395.3,
+      "words_used": 38
+     },
+     "JS-WP": {
+      "favours": "joseph_smith",
+      "over": "ww_phelps",
+      "odds": 25.94,
+      "words_used": 32
+     },
+     "SR-PP": {
+      "favours": "sidney_rigdon",
+      "over": "parley_pratt",
+      "odds": 628.8,
+      "words_used": 32
+     },
+     "SR-OC": {
+      "favours": "sidney_rigdon",
+      "over": "oliver_cowdery",
+      "odds": 1349319.6,
+      "words_used": 38
+     },
+     "SR-WP": {
+      "favours": "sidney_rigdon",
+      "over": "ww_phelps",
+      "odds": 767948.95,
+      "words_used": 35
+     },
+     "PP-OC": {
+      "favours": "parley_pratt",
+      "over": "oliver_cowdery",
+      "odds": 140.99,
+      "words_used": 34
+     },
+     "PP-WP": {
+      "favours": "parley_pratt",
+      "over": "ww_phelps",
+      "odds": 151.5,
+      "words_used": 37
+     },
+     "OC-WP": {
+      "favours": "ww_phelps",
+      "over": "oliver_cowdery",
+      "odds": 1.13,
+      "words_used": 34
+     }
+    },
+    "test4": {
+     "JS-SR": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 80.28,
+      "words_used": 13
+     },
+     "JS-PP": {
+      "favours": "parley_pratt",
+      "over": "joseph_smith",
+      "odds": 108.33,
+      "words_used": 11
+     },
+     "JS-OC": {
+      "favours": "joseph_smith",
+      "over": "oliver_cowdery",
+      "odds": 3166.84,
+      "words_used": 18
+     },
+     "JS-WP": {
+      "favours": "joseph_smith",
+      "over": "ww_phelps",
+      "odds": 5.25,
+      "words_used": 9
+     },
+     "SR-PP": {
+      "favours": "sidney_rigdon",
+      "over": "parley_pratt",
+      "odds": 101.47,
+      "words_used": 15
+     },
+     "SR-OC": {
+      "favours": "sidney_rigdon",
+      "over": "oliver_cowdery",
+      "odds": 78040.46,
+      "words_used": 15
+     },
+     "SR-WP": {
+      "favours": "sidney_rigdon",
+      "over": "ww_phelps",
+      "odds": 20931.86,
+      "words_used": 14
+     },
+     "PP-OC": {
+      "favours": "parley_pratt",
+      "over": "oliver_cowdery",
+      "odds": 4.55,
+      "words_used": 16
+     },
+     "PP-WP": {
+      "favours": "parley_pratt",
+      "over": "ww_phelps",
+      "odds": 177.85,
+      "words_used": 13
+     },
+     "OC-WP": {
+      "favours": "oliver_cowdery",
+      "over": "ww_phelps",
+      "odds": 577.78,
+      "words_used": 6
+     }
+    },
+    "rigdon_over_smith_test1": 32493.38,
+    "rigdon_dominates_all_test1": true,
+    "test8_words": [
+     "the",
+     "a",
+     "it",
+     "upon",
+     "at",
+     "its",
+     "should",
+     "into",
+     "can",
+     "that2",
+     "to1",
+     "for1",
+     "by1",
+     "who2",
+     "for2"
+    ],
+    "test8": {
+     "1": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 1266.23,
+      "words_used": 13,
+      "table20": {
+       "favours": "sidney_rigdon",
+       "odds": 2623830
+      },
+      "same_direction": true
+     },
+     "2": {
+      "favours": "joseph_smith",
+      "over": "sidney_rigdon",
+      "odds": 109.15,
+      "words_used": 11,
+      "table20": {
+       "favours": "joseph_smith",
+       "odds": 14
+      },
+      "same_direction": true
+     },
+     "3": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 3.43,
+      "words_used": 12,
+      "table20": {
+       "favours": "sidney_rigdon",
+       "odds": 10
+      },
+      "same_direction": true
+     },
+     "4": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 5.35,
+      "words_used": 13,
+      "table20": {
+       "favours": "joseph_smith",
+       "odds": 13
+      },
+      "same_direction": false
+     },
+     "5": {
+      "favours": "joseph_smith",
+      "over": "sidney_rigdon",
+      "odds": 145.98,
+      "words_used": 12,
+      "table20": {
+       "favours": "joseph_smith",
+       "odds": 556700
+      },
+      "same_direction": true
+     },
+     "6": {
+      "favours": "joseph_smith",
+      "over": "sidney_rigdon",
+      "odds": 1.4,
+      "words_used": 13,
+      "table20": {
+       "favours": "joseph_smith",
+       "odds": 31
+      },
+      "same_direction": true
+     },
+     "7": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 13806.82,
+      "words_used": 14,
+      "table20": {
+       "favours": "sidney_rigdon",
+       "odds": 7413299
+      },
+      "same_direction": true
+     }
+    },
+    "test8_same_direction_of_7": 6,
+    "reproduced_test1": true,
+    "published": {
+     "test1_table13": {
+      "SR>JS": 291,
+      "SR>PP": 174883,
+      "SR>OC": 1694,
+      "SR>WP": 37154
+     },
+     "test4_table16": {
+      "SR>JS": 206,
+      "SR>PP": 3158452,
+      "SR>OC": 16991,
+      "SR>WP": 85357
+     },
+     "final_table28": {
+      "1": "sidney_rigdon",
+      "2": "sidney_rigdon",
+      "3": "sidney_rigdon",
+      "4": "sidney_rigdon",
+      "5": "joseph_smith",
+      "6": "sidney_rigdon",
+      "7": "sidney_rigdon"
+     }
+    },
+    "known_answer": {
+     "per_man": {
+      "joseph_smith": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 13,
+       "share": 0.812
+      },
+      "sidney_rigdon": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 13,
+       "share": 0.812
+      },
+      "parley_pratt": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 11,
+       "share": 0.688
+      },
+      "oliver_cowdery": {
+       "blocks": 3,
+       "pairs": 12,
+       "true_author_wins": 12,
+       "share": 1.0
+      },
+      "ww_phelps": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 15,
+       "share": 0.938
+      }
+     },
+     "share_all": 0.842,
+     "smith_vs_rigdon": {
+      "blocks": 8,
+      "correct": 7
+     }
+    }
+   },
+   "phipps_24_same_texts": {
+    "rigdon_over_smith_test1": 230.6,
+    "test8_same_direction_of_7": 6,
+    "known_answer": {
+     "per_man": {
+      "joseph_smith": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 16,
+       "share": 1.0
+      },
+      "sidney_rigdon": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 10,
+       "share": 0.625
+      },
+      "parley_pratt": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 8,
+       "share": 0.5
+      },
+      "oliver_cowdery": {
+       "blocks": 3,
+       "pairs": 12,
+       "true_author_wins": 6,
+       "share": 0.5
+      },
+      "ww_phelps": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 15,
+       "share": 0.938
+      }
+     },
+     "share_all": 0.724,
+     "smith_vs_rigdon": {
+      "blocks": 8,
+      "correct": 7
+     }
+    }
+   },
+   "table13_js_sr_direction": {
+    "compared": 10,
+    "same": 6,
+    "per_word": {
+     "to1": true,
+     "that2": true,
+     "by1": false,
+     "all3": true,
+     "but2": false,
+     "which2": false,
+     "for2": true,
+     "so4": true,
+     "when2": false,
+     "same3": true
+    }
+   },
+   "code_shares": {
+    "joseph_smith": {
+     "all": {
+      "all3": 0.635,
+      "all5": 0.365
+     },
+     "any": {
+      "any": 0.217,
+      "any3": 0.783
+     },
+     "as": {
+      "as": 0.466,
+      "as2": 0.534
+     },
+     "be": {
+      "be": 0.226,
+      "be7": 0.774
+     },
+     "before": {
+      "before": 0.179,
+      "before1": 0.821
+     },
+     "but": {
+      "but": 0.014,
+      "but2": 0.986
+     },
+     "by": {
+      "by": 0.04,
+      "by1": 0.96
+     },
+     "for": {
+      "for": 0.078,
+      "for1": 0.799,
+      "for2": 0.124
+     },
+     "no": {
+      "no": 0.238,
+      "no3": 0.762
+     },
+     "not": {
+      "not4": 1.0
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.158,
+      "so4": 0.842
+     },
+     "that": {
+      "that": 0.197,
+      "that2": 0.719,
+      "that3": 0.084
+     },
+     "there": {
+      "there": 0.196,
+      "there5": 0.804
+     },
+     "this": {
+      "this3": 0.78,
+      "this5": 0.22
+     },
+     "to": {
+      "to1": 0.421,
+      "to7": 0.579
+     },
+     "when": {
+      "when2": 1.0
+     },
+     "which": {
+      "which": 0.14,
+      "which2": 0.612,
+      "which5": 0.248
+     },
+     "who": {
+      "who": 0.065,
+      "who2": 0.935
+     }
+    },
+    "sidney_rigdon": {
+     "all": {
+      "all3": 0.743,
+      "all5": 0.257
+     },
+     "any": {
+      "any": 0.057,
+      "any3": 0.943
+     },
+     "as": {
+      "as": 0.455,
+      "as2": 0.545
+     },
+     "be": {
+      "be": 0.133,
+      "be7": 0.867
+     },
+     "before": {
+      "before": 0.656,
+      "before1": 0.344
+     },
+     "but": {
+      "but2": 1.0
+     },
+     "by": {
+      "by": 0.056,
+      "by1": 0.944
+     },
+     "for": {
+      "for1": 0.663,
+      "for2": 0.337
+     },
+     "no": {
+      "no": 0.067,
+      "no3": 0.933
+     },
+     "not": {
+      "not4": 0.95,
+      "not8": 0.05
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.191,
+      "so4": 0.809
+     },
+     "that": {
+      "that": 0.186,
+      "that2": 0.746,
+      "that3": 0.068
+     },
+     "there": {
+      "there": 0.033,
+      "there5": 0.967
+     },
+     "this": {
+      "this3": 0.669,
+      "this5": 0.331
+     },
+     "to": {
+      "to1": 0.518,
+      "to7": 0.482
+     },
+     "when": {
+      "when": 0.097,
+      "when2": 0.903
+     },
+     "which": {
+      "which": 0.153,
+      "which2": 0.602,
+      "which5": 0.245
+     },
+     "who": {
+      "who": 0.075,
+      "who2": 0.925
+     }
+    },
+    "parley_pratt": {
+     "all": {
+      "all3": 0.713,
+      "all5": 0.287
+     },
+     "any": {
+      "any": 0.192,
+      "any3": 0.808
+     },
+     "as": {
+      "as": 0.539,
+      "as2": 0.461
+     },
+     "be": {
+      "be": 0.226,
+      "be7": 0.774
+     },
+     "before": {
+      "before": 0.273,
+      "before1": 0.727
+     },
+     "but": {
+      "but2": 1.0
+     },
+     "by": {
+      "by": 0.049,
+      "by1": 0.951
+     },
+     "for": {
+      "for": 0.069,
+      "for1": 0.802,
+      "for2": 0.129
+     },
+     "no": {
+      "no": 0.457,
+      "no3": 0.543
+     },
+     "not": {
+      "not4": 1.0
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.321,
+      "so4": 0.679
+     },
+     "that": {
+      "that": 0.217,
+      "that2": 0.699,
+      "that3": 0.084
+     },
+     "there": {
+      "there": 0.1,
+      "there5": 0.9
+     },
+     "this": {
+      "this3": 0.722,
+      "this5": 0.278
+     },
+     "to": {
+      "to1": 0.372,
+      "to7": 0.628
+     },
+     "when": {
+      "when2": 1.0
+     },
+     "which": {
+      "which": 0.087,
+      "which2": 0.688,
+      "which5": 0.225
+     },
+     "who": {
+      "who": 0.212,
+      "who2": 0.788
+     }
+    },
+    "oliver_cowdery": {
+     "all": {
+      "all3": 0.787,
+      "all5": 0.213
+     },
+     "any": {
+      "any": 0.364,
+      "any3": 0.636
+     },
+     "as": {
+      "as": 0.44,
+      "as2": 0.56
+     },
+     "be": {
+      "be": 0.09,
+      "be7": 0.91
+     },
+     "before": {
+      "before": 0.37,
+      "before1": 0.63
+     },
+     "but": {
+      "but": 0.033,
+      "but2": 0.967
+     },
+     "by": {
+      "by": 0.043,
+      "by1": 0.957
+     },
+     "for": {
+      "for": 0.042,
+      "for1": 0.821,
+      "for2": 0.137
+     },
+     "no": {
+      "no": 0.571,
+      "no3": 0.429
+     },
+     "not": {
+      "not4": 0.967,
+      "not8": 0.033
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.085,
+      "so4": 0.915
+     },
+     "that": {
+      "that": 0.126,
+      "that2": 0.655,
+      "that3": 0.218
+     },
+     "there": {
+      "there": 0.143,
+      "there5": 0.857
+     },
+     "this": {
+      "this3": 0.742,
+      "this5": 0.258
+     },
+     "to": {
+      "to1": 0.428,
+      "to7": 0.572
+     },
+     "when": {
+      "when": 0.058,
+      "when2": 0.942
+     },
+     "which": {
+      "which": 0.141,
+      "which2": 0.553,
+      "which5": 0.306
+     },
+     "who": {
+      "who": 0.074,
+      "who2": 0.926
+     }
+    },
+    "ww_phelps": {
+     "all": {
+      "all3": 0.754,
+      "all5": 0.246
+     },
+     "any": {
+      "any": 0.222,
+      "any3": 0.778
+     },
+     "as": {
+      "as": 0.509,
+      "as2": 0.491
+     },
+     "be": {
+      "be": 0.167,
+      "be7": 0.833
+     },
+     "before": {
+      "before": 0.519,
+      "before1": 0.481
+     },
+     "but": {
+      "but": 0.071,
+      "but2": 0.929
+     },
+     "by": {
+      "by": 0.045,
+      "by1": 0.955
+     },
+     "for": {
+      "for": 0.091,
+      "for1": 0.81,
+      "for2": 0.099
+     },
+     "no": {
+      "no": 0.171,
+      "no3": 0.829
+     },
+     "not": {
+      "not4": 0.971,
+      "not8": 0.029
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.152,
+      "so4": 0.848
+     },
+     "that": {
+      "that": 0.261,
+      "that2": 0.622,
+      "that3": 0.117
+     },
+     "there": {
+      "there": 0.14,
+      "there5": 0.86
+     },
+     "this": {
+      "this3": 0.833,
+      "this5": 0.167
+     },
+     "to": {
+      "to1": 0.44,
+      "to7": 0.56
+     },
+     "when": {
+      "when": 0.119,
+      "when2": 0.881
+     },
+     "which": {
+      "which": 0.102,
+      "which2": 0.746,
+      "which5": 0.153
+     },
+     "who": {
+      "who": 0.276,
+      "who2": 0.724
+     }
+    },
+    "lectures": {
+     "all": {
+      "all3": 0.784,
+      "all5": 0.216
+     },
+     "any": {
+      "any": 0.222,
+      "any3": 0.778
+     },
+     "as": {
+      "as": 0.424,
+      "as2": 0.576
+     },
+     "be": {
+      "be": 0.071,
+      "be7": 0.929
+     },
+     "before": {
+      "before": 0.533,
+      "before1": 0.467
+     },
+     "but": {
+      "but2": 1.0
+     },
+     "by": {
+      "by1": 1.0
+     },
+     "for": {
+      "for": 0.017,
+      "for1": 0.692,
+      "for2": 0.292
+     },
+     "no": {
+      "no": 0.261,
+      "no3": 0.739
+     },
+     "not": {
+      "not4": 1.0
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.604,
+      "so4": 0.396
+     },
+     "that": {
+      "that": 0.133,
+      "that2": 0.806,
+      "that3": 0.062
+     },
+     "there": {
+      "there": 0.062,
+      "there5": 0.938
+     },
+     "this": {
+      "this3": 0.685,
+      "this5": 0.315
+     },
+     "to": {
+      "to1": 0.431,
+      "to7": 0.569
+     },
+     "when": {
+      "when": 0.04,
+      "when2": 0.96
+     },
+     "which": {
+      "which": 0.079,
+      "which2": 0.709,
+      "which5": 0.213
+     },
+     "who": {
+      "who": 0.153,
+      "who2": 0.847
+     }
+    }
+   },
+   "samples": {
+    "men": {
+     "joseph_smith": {
+      "masked_words": {
+       "articles": 7828,
+       "letters": 15185,
+       "journal": 6491,
+       "extra": 11611
+      },
+      "blocks": 12,
+      "heldout_blocks": 4
+     },
+     "sidney_rigdon": {
+      "masked_words": {
+       "sample": 13100,
+       "extra": 48451
+      },
+      "blocks": 6,
+      "heldout_blocks": 4
+     },
+     "parley_pratt": {
+      "masked_words": {
+       "sample": 39490,
+       "extra": 0
+      },
+      "blocks": 6,
+      "heldout_blocks": 4
+     },
+     "oliver_cowdery": {
+      "masked_words": {
+       "sample": 13149,
+       "extra": 6492
+      },
+      "blocks": 6,
+      "heldout_blocks": 3
+     },
+     "ww_phelps": {
+      "masked_words": {
+       "sample": 12509,
+       "extra": 10036
+      },
+      "blocks": 6,
+      "heldout_blocks": 4
+     }
+    },
+    "lectures": {
+     "1": 1181,
+     "2": 3208,
+     "3": 1438,
+     "4": 1887,
+     "5": 650,
+     "6": 1195,
+     "7": 3052
+    }
+   }
+  },
+  "substituted": {
+   "phipps_49": {
+    "words": [
+     "the",
+     "of",
+     "and",
+     "in",
+     "a",
+     "it",
+     "with",
+     "from",
+     "or",
+     "upon",
+     "at",
+     "on",
+     "would",
+     "if",
+     "things",
+     "an",
+     "its",
+     "should",
+     "great",
+     "into",
+     "can",
+     "unto",
+     "must",
+     "let",
+     "to7",
+     "that2",
+     "to1",
+     "be7",
+     "for1",
+     "by1",
+     "not4",
+     "this3",
+     "all3",
+     "but2",
+     "which2",
+     "who2",
+     "as2",
+     "for2",
+     "so4",
+     "this5",
+     "when2",
+     "no3",
+     "that3",
+     "there5",
+     "any3",
+     "same3",
+     "which5",
+     "all5",
+     "before1"
+    ],
+    "test1": {
+     "JS-SR": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 679623.92,
+      "words_used": 31
+     },
+     "JS-PP": {
+      "favours": "parley_pratt",
+      "over": "joseph_smith",
+      "odds": 31.74,
+      "words_used": 33
+     },
+     "JS-OC": {
+      "favours": "joseph_smith",
+      "over": "oliver_cowdery",
+      "odds": 507.24,
+      "words_used": 37
+     },
+     "JS-WP": {
+      "favours": "joseph_smith",
+      "over": "ww_phelps",
+      "odds": 9.44,
+      "words_used": 34
+     },
+     "SR-PP": {
+      "favours": "sidney_rigdon",
+      "over": "parley_pratt",
+      "odds": 213.05,
+      "words_used": 33
+     },
+     "SR-OC": {
+      "favours": "sidney_rigdon",
+      "over": "oliver_cowdery",
+      "odds": 1349319.6,
+      "words_used": 38
+     },
+     "SR-WP": {
+      "favours": "sidney_rigdon",
+      "over": "ww_phelps",
+      "odds": 767948.95,
+      "words_used": 35
+     },
+     "PP-OC": {
+      "favours": "parley_pratt",
+      "over": "oliver_cowdery",
+      "odds": 177.17,
+      "words_used": 35
+     },
+     "PP-WP": {
+      "favours": "parley_pratt",
+      "over": "ww_phelps",
+      "odds": 1433.72,
+      "words_used": 36
+     },
+     "OC-WP": {
+      "favours": "ww_phelps",
+      "over": "oliver_cowdery",
+      "odds": 1.13,
+      "words_used": 34
+     }
+    },
+    "test4": {
+     "JS-SR": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 476.19,
+      "words_used": 10
+     },
+     "JS-PP": {
+      "favours": "parley_pratt",
+      "over": "joseph_smith",
+      "odds": 6.49,
+      "words_used": 12
+     },
+     "JS-OC": {
+      "favours": "joseph_smith",
+      "over": "oliver_cowdery",
+      "odds": 18.59,
+      "words_used": 11
+     },
+     "JS-WP": {
+      "favours": "joseph_smith",
+      "over": "ww_phelps",
+      "odds": 2.45,
+      "words_used": 7
+     },
+     "SR-PP": {
+      "favours": "sidney_rigdon",
+      "over": "parley_pratt",
+      "odds": 44.49,
+      "words_used": 9
+     },
+     "SR-OC": {
+      "favours": "sidney_rigdon",
+      "over": "oliver_cowdery",
+      "odds": 78040.46,
+      "words_used": 15
+     },
+     "SR-WP": {
+      "favours": "sidney_rigdon",
+      "over": "ww_phelps",
+      "odds": 20931.86,
+      "words_used": 14
+     },
+     "PP-OC": {
+      "favours": "parley_pratt",
+      "over": "oliver_cowdery",
+      "odds": 12.03,
+      "words_used": 14
+     },
+     "PP-WP": {
+      "favours": "parley_pratt",
+      "over": "ww_phelps",
+      "odds": 746.98,
+      "words_used": 8
+     },
+     "OC-WP": {
+      "favours": "oliver_cowdery",
+      "over": "ww_phelps",
+      "odds": 577.78,
+      "words_used": 6
+     }
+    },
+    "rigdon_over_smith_test1": 679623.92,
+    "rigdon_dominates_all_test1": true,
+    "test8_words": [
+     "the",
+     "it",
+     "upon",
+     "its",
+     "should",
+     "into",
+     "can",
+     "that2",
+     "to1",
+     "by1",
+     "which2",
+     "who2",
+     "for2",
+     "any3"
+    ],
+    "test8": {
+     "1": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 20.39,
+      "words_used": 12,
+      "table20": {
+       "favours": "sidney_rigdon",
+       "odds": 2623830
+      },
+      "same_direction": true
+     },
+     "2": {
+      "favours": "joseph_smith",
+      "over": "sidney_rigdon",
+      "odds": 410.16,
+      "words_used": 10,
+      "table20": {
+       "favours": "joseph_smith",
+       "odds": 14
+      },
+      "same_direction": true
+     },
+     "3": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 41.42,
+      "words_used": 8,
+      "table20": {
+       "favours": "sidney_rigdon",
+       "odds": 10
+      },
+      "same_direction": true
+     },
+     "4": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 11.43,
+      "words_used": 10,
+      "table20": {
+       "favours": "joseph_smith",
+       "odds": 13
+      },
+      "same_direction": false
+     },
+     "5": {
+      "favours": "joseph_smith",
+      "over": "sidney_rigdon",
+      "odds": 29.12,
+      "words_used": 9,
+      "table20": {
+       "favours": "joseph_smith",
+       "odds": 556700
+      },
+      "same_direction": true
+     },
+     "6": {
+      "favours": "joseph_smith",
+      "over": "sidney_rigdon",
+      "odds": 7.97,
+      "words_used": 10,
+      "table20": {
+       "favours": "joseph_smith",
+       "odds": 31
+      },
+      "same_direction": true
+     },
+     "7": {
+      "favours": "sidney_rigdon",
+      "over": "joseph_smith",
+      "odds": 5412.24,
+      "words_used": 13,
+      "table20": {
+       "favours": "sidney_rigdon",
+       "odds": 7413299
+      },
+      "same_direction": true
+     }
+    },
+    "test8_same_direction_of_7": 6,
+    "reproduced_test1": true,
+    "published": {
+     "test1_table13": {
+      "SR>JS": 291,
+      "SR>PP": 174883,
+      "SR>OC": 1694,
+      "SR>WP": 37154
+     },
+     "test4_table16": {
+      "SR>JS": 206,
+      "SR>PP": 3158452,
+      "SR>OC": 16991,
+      "SR>WP": 85357
+     },
+     "final_table28": {
+      "1": "sidney_rigdon",
+      "2": "sidney_rigdon",
+      "3": "sidney_rigdon",
+      "4": "sidney_rigdon",
+      "5": "joseph_smith",
+      "6": "sidney_rigdon",
+      "7": "sidney_rigdon"
+     }
+    },
+    "known_answer": {
+     "per_man": {
+      "joseph_smith": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 12,
+       "share": 0.75
+      },
+      "sidney_rigdon": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 14,
+       "share": 0.875
+      },
+      "parley_pratt": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 14,
+       "share": 0.875
+      },
+      "oliver_cowdery": {
+       "blocks": 3,
+       "pairs": 12,
+       "true_author_wins": 12,
+       "share": 1.0
+      },
+      "ww_phelps": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 15,
+       "share": 0.938
+      }
+     },
+     "share_all": 0.882,
+     "smith_vs_rigdon": {
+      "blocks": 8,
+      "correct": 7
+     }
+    }
+   },
+   "phipps_24_same_texts": {
+    "rigdon_over_smith_test1": 1581.75,
+    "test8_same_direction_of_7": 6,
+    "known_answer": {
+     "per_man": {
+      "joseph_smith": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 13,
+       "share": 0.812
+      },
+      "sidney_rigdon": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 12,
+       "share": 0.75
+      },
+      "parley_pratt": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 10,
+       "share": 0.625
+      },
+      "oliver_cowdery": {
+       "blocks": 3,
+       "pairs": 12,
+       "true_author_wins": 7,
+       "share": 0.583
+      },
+      "ww_phelps": {
+       "blocks": 4,
+       "pairs": 16,
+       "true_author_wins": 14,
+       "share": 0.875
+      }
+     },
+     "share_all": 0.737,
+     "smith_vs_rigdon": {
+      "blocks": 8,
+      "correct": 8
+     }
+    }
+   },
+   "table13_js_sr_direction": {
+    "compared": 9,
+    "same": 6,
+    "per_word": {
+     "to1": true,
+     "that2": true,
+     "by1": false,
+     "all3": true,
+     "which2": false,
+     "for2": true,
+     "so4": true,
+     "when2": false,
+     "same3": true
+    }
+   },
+   "code_shares": {
+    "joseph_smith": {
+     "all": {
+      "all3": 0.614,
+      "all5": 0.386
+     },
+     "any": {
+      "any": 0.211,
+      "any3": 0.789
+     },
+     "as": {
+      "as": 0.473,
+      "as2": 0.527
+     },
+     "be": {
+      "be": 0.234,
+      "be7": 0.766
+     },
+     "before": {
+      "before": 0.314,
+      "before1": 0.686
+     },
+     "but": {
+      "but": 0.029,
+      "but2": 0.971
+     },
+     "by": {
+      "by": 0.039,
+      "by1": 0.961
+     },
+     "for": {
+      "for": 0.064,
+      "for1": 0.83,
+      "for2": 0.106
+     },
+     "no": {
+      "no": 0.3,
+      "no3": 0.7
+     },
+     "not": {
+      "not4": 1.0
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.13,
+      "so4": 0.87
+     },
+     "that": {
+      "that": 0.222,
+      "that2": 0.68,
+      "that3": 0.098
+     },
+     "there": {
+      "there": 0.196,
+      "there5": 0.804
+     },
+     "this": {
+      "this3": 0.797,
+      "this5": 0.203
+     },
+     "to": {
+      "to1": 0.436,
+      "to7": 0.564
+     },
+     "when": {
+      "when2": 1.0
+     },
+     "which": {
+      "which": 0.191,
+      "which2": 0.555,
+      "which5": 0.255
+     },
+     "who": {
+      "who": 0.049,
+      "who2": 0.951
+     }
+    },
+    "sidney_rigdon": {
+     "all": {
+      "all3": 0.743,
+      "all5": 0.257
+     },
+     "any": {
+      "any": 0.057,
+      "any3": 0.943
+     },
+     "as": {
+      "as": 0.455,
+      "as2": 0.545
+     },
+     "be": {
+      "be": 0.133,
+      "be7": 0.867
+     },
+     "before": {
+      "before": 0.656,
+      "before1": 0.344
+     },
+     "but": {
+      "but2": 1.0
+     },
+     "by": {
+      "by": 0.056,
+      "by1": 0.944
+     },
+     "for": {
+      "for1": 0.663,
+      "for2": 0.337
+     },
+     "no": {
+      "no": 0.067,
+      "no3": 0.933
+     },
+     "not": {
+      "not4": 0.95,
+      "not8": 0.05
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.191,
+      "so4": 0.809
+     },
+     "that": {
+      "that": 0.186,
+      "that2": 0.746,
+      "that3": 0.068
+     },
+     "there": {
+      "there": 0.033,
+      "there5": 0.967
+     },
+     "this": {
+      "this3": 0.669,
+      "this5": 0.331
+     },
+     "to": {
+      "to1": 0.518,
+      "to7": 0.482
+     },
+     "when": {
+      "when": 0.097,
+      "when2": 0.903
+     },
+     "which": {
+      "which": 0.153,
+      "which2": 0.602,
+      "which5": 0.245
+     },
+     "who": {
+      "who": 0.075,
+      "who2": 0.925
+     }
+    },
+    "parley_pratt": {
+     "all": {
+      "all3": 0.697,
+      "all5": 0.303
+     },
+     "any": {
+      "any": 0.125,
+      "any3": 0.875
+     },
+     "as": {
+      "as": 0.603,
+      "as2": 0.397
+     },
+     "be": {
+      "be": 0.2,
+      "be7": 0.8
+     },
+     "before": {
+      "before": 0.273,
+      "before1": 0.727
+     },
+     "but": {
+      "but2": 1.0
+     },
+     "by": {
+      "by": 0.038,
+      "by1": 0.962
+     },
+     "for": {
+      "for": 0.054,
+      "for1": 0.802,
+      "for2": 0.144
+     },
+     "no": {
+      "no": 0.486,
+      "no3": 0.514
+     },
+     "not": {
+      "not4": 1.0
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.273,
+      "so4": 0.727
+     },
+     "that": {
+      "that": 0.217,
+      "that2": 0.671,
+      "that3": 0.112
+     },
+     "there": {
+      "there": 0.111,
+      "there5": 0.889
+     },
+     "this": {
+      "this3": 0.656,
+      "this5": 0.344
+     },
+     "to": {
+      "to1": 0.379,
+      "to7": 0.621
+     },
+     "when": {
+      "when2": 1.0
+     },
+     "which": {
+      "which": 0.071,
+      "which2": 0.718,
+      "which5": 0.212
+     },
+     "who": {
+      "who": 0.267,
+      "who2": 0.733
+     }
+    },
+    "oliver_cowdery": {
+     "all": {
+      "all3": 0.787,
+      "all5": 0.213
+     },
+     "any": {
+      "any": 0.364,
+      "any3": 0.636
+     },
+     "as": {
+      "as": 0.44,
+      "as2": 0.56
+     },
+     "be": {
+      "be": 0.09,
+      "be7": 0.91
+     },
+     "before": {
+      "before": 0.37,
+      "before1": 0.63
+     },
+     "but": {
+      "but": 0.033,
+      "but2": 0.967
+     },
+     "by": {
+      "by": 0.043,
+      "by1": 0.957
+     },
+     "for": {
+      "for": 0.042,
+      "for1": 0.821,
+      "for2": 0.137
+     },
+     "no": {
+      "no": 0.571,
+      "no3": 0.429
+     },
+     "not": {
+      "not4": 0.967,
+      "not8": 0.033
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.085,
+      "so4": 0.915
+     },
+     "that": {
+      "that": 0.126,
+      "that2": 0.655,
+      "that3": 0.218
+     },
+     "there": {
+      "there": 0.143,
+      "there5": 0.857
+     },
+     "this": {
+      "this3": 0.742,
+      "this5": 0.258
+     },
+     "to": {
+      "to1": 0.428,
+      "to7": 0.572
+     },
+     "when": {
+      "when": 0.058,
+      "when2": 0.942
+     },
+     "which": {
+      "which": 0.141,
+      "which2": 0.553,
+      "which5": 0.306
+     },
+     "who": {
+      "who": 0.074,
+      "who2": 0.926
+     }
+    },
+    "ww_phelps": {
+     "all": {
+      "all3": 0.754,
+      "all5": 0.246
+     },
+     "any": {
+      "any": 0.222,
+      "any3": 0.778
+     },
+     "as": {
+      "as": 0.509,
+      "as2": 0.491
+     },
+     "be": {
+      "be": 0.167,
+      "be7": 0.833
+     },
+     "before": {
+      "before": 0.519,
+      "before1": 0.481
+     },
+     "but": {
+      "but": 0.071,
+      "but2": 0.929
+     },
+     "by": {
+      "by": 0.045,
+      "by1": 0.955
+     },
+     "for": {
+      "for": 0.091,
+      "for1": 0.81,
+      "for2": 0.099
+     },
+     "no": {
+      "no": 0.171,
+      "no3": 0.829
+     },
+     "not": {
+      "not4": 0.971,
+      "not8": 0.029
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.152,
+      "so4": 0.848
+     },
+     "that": {
+      "that": 0.261,
+      "that2": 0.622,
+      "that3": 0.117
+     },
+     "there": {
+      "there": 0.14,
+      "there5": 0.86
+     },
+     "this": {
+      "this3": 0.833,
+      "this5": 0.167
+     },
+     "to": {
+      "to1": 0.44,
+      "to7": 0.56
+     },
+     "when": {
+      "when": 0.119,
+      "when2": 0.881
+     },
+     "which": {
+      "which": 0.102,
+      "which2": 0.746,
+      "which5": 0.153
+     },
+     "who": {
+      "who": 0.276,
+      "who2": 0.724
+     }
+    },
+    "lectures": {
+     "all": {
+      "all3": 0.784,
+      "all5": 0.216
+     },
+     "any": {
+      "any": 0.222,
+      "any3": 0.778
+     },
+     "as": {
+      "as": 0.424,
+      "as2": 0.576
+     },
+     "be": {
+      "be": 0.071,
+      "be7": 0.929
+     },
+     "before": {
+      "before": 0.533,
+      "before1": 0.467
+     },
+     "but": {
+      "but2": 1.0
+     },
+     "by": {
+      "by1": 1.0
+     },
+     "for": {
+      "for": 0.017,
+      "for1": 0.692,
+      "for2": 0.292
+     },
+     "no": {
+      "no": 0.261,
+      "no3": 0.739
+     },
+     "not": {
+      "not4": 1.0
+     },
+     "same": {
+      "same3": 1.0
+     },
+     "so": {
+      "so": 0.604,
+      "so4": 0.396
+     },
+     "that": {
+      "that": 0.133,
+      "that2": 0.806,
+      "that3": 0.062
+     },
+     "there": {
+      "there": 0.062,
+      "there5": 0.938
+     },
+     "this": {
+      "this3": 0.685,
+      "this5": 0.315
+     },
+     "to": {
+      "to1": 0.431,
+      "to7": 0.569
+     },
+     "when": {
+      "when": 0.04,
+      "when2": 0.96
+     },
+     "which": {
+      "which": 0.079,
+      "which2": 0.709,
+      "which5": 0.213
+     },
+     "who": {
+      "who": 0.153,
+      "who2": 0.847
+     }
+    }
+   },
+   "samples": {
+    "men": {
+     "joseph_smith": {
+      "masked_words": {
+       "articles": 7828,
+       "letters": 14286,
+       "journal": 6491,
+       "extra": 7595
+      },
+      "blocks": 12,
+      "heldout_blocks": 4
+     },
+     "sidney_rigdon": {
+      "masked_words": {
+       "sample": 13100,
+       "extra": 48451
+      },
+      "blocks": 6,
+      "heldout_blocks": 4
+     },
+     "parley_pratt": {
+      "masked_words": {
+       "sample": 36508,
+       "extra": 0
+      },
+      "blocks": 6,
+      "heldout_blocks": 4
+     },
+     "oliver_cowdery": {
+      "masked_words": {
+       "sample": 13149,
+       "extra": 6492
+      },
+      "blocks": 6,
+      "heldout_blocks": 3
+     },
+     "ww_phelps": {
+      "masked_words": {
+       "sample": 12509,
+       "extra": 10036
+      },
+      "blocks": 6,
+      "heldout_blocks": 4
+     }
+    },
+    "lectures": {
+     "1": 1181,
+     "2": 3208,
+     "3": 1438,
+     "4": 1887,
+     "5": 650,
+     "6": 1195,
+     "7": 3052
+    }
+   }
+  }
+ },
+ "config_sha256": "e687867137aa28d065464d5d8b010ea5b6e5d2746ec9ae2fcab91e5aacbe0fbb",
+ "commit": "6f48d939f1d7863a8aa7818195ccde5a60454090"
+}
