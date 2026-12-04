@@ -1,0 +1,302 @@
+{
+ "chapters_first": 239,
+ "chapters_second": 239,
+ "chapters_both": 239,
+ "units": 18051,
+ "agreement": 0.9399,
+ "kappa": 0.9284,
+ "second_model": "opus (simulated labelling by an AI model); the first was sonnet",
+ "first": {
+  "top_speakers": {
+   "mormon": 97555,
+   "nephi": 29897,
+   "alma": 20724,
+   "moroni": 16812,
+   "lord": 11688,
+   "jesus": 10991,
+   "jacob": 8522,
+   "isaiah": 7332,
+   "helaman": 5523,
+   "lehi": 4695,
+   "zenos": 4282,
+   "benjamin": 4244
+  },
+  "share_of_larsen": {
+   "mormon": 1.061,
+   "nephi": 1.084,
+   "alma": 1.114,
+   "moroni": 0.921,
+   "lord": 1.019,
+   "jesus": 1.211,
+   "jacob": 1.067,
+   "isaiah": 1.203,
+   "helaman": 1.147,
+   "lehi": 1.077
+  },
+  "spread": {
+   "speakers": {
+    "mormon": 97555,
+    "nephi": 29897,
+    "alma": 20724,
+    "moroni": 16812,
+    "lord": 11688
+   },
+   "delta": {
+    "n": 1000,
+    "mean": 1.0702,
+    "q2.5": 0.9586,
+    "median": 1.07,
+    "q97.5": 1.1974
+   },
+   "volume": {
+    "n": 1000,
+    "mean": 12.5226,
+    "q2.5": 3.4848,
+    "median": 12.1379,
+    "q97.5": 23.6793
+   },
+   "floor_delta": {
+    "n": 1000,
+    "mean": 0.9917,
+    "q2.5": 0.8525,
+    "median": 0.9923,
+    "q97.5": 1.1289
+   },
+   "floor_volume": {
+    "n": 1000,
+    "mean": 7.7489,
+    "q2.5": 1.1348,
+    "median": 6.7176,
+    "q97.5": 18.796
+   }
+  },
+  "verdict": {
+   "delta": {
+    "verdict": "beyond",
+    "book_median": 1.07,
+    "share_of_single_author_sets_below_book": {
+     "within_play": 0.991,
+     "same_author": 1.0
+    },
+    "ratio_to_mean_within_play": 1.443,
+    "ratio_to_mean_same_author": 1.359,
+    "ratio_to_median_different_authors": 1.282,
+    "ratio_to_book_floor": 1.078
+   },
+   "volume": "not scored (known-answer check missed)"
+  },
+  "hilton_1990_design": {
+   "nephi_vs_alma": {
+    "within": [
+     0.6985,
+     1.0162,
+     1.0054,
+     0.7796,
+     0.8731,
+     0.776
+    ],
+    "between": [
+     1.0837,
+     1.1371,
+     1.2865,
+     1.0886,
+     1.0993,
+     1.233,
+     0.965,
+     0.943,
+     0.9853
+    ],
+    "share_between_above_within": 0.8889
+   },
+   "control_mormon_in_alma_vs_mormon_elsewhere": {
+    "within": [
+     0.6374,
+     0.7202,
+     0.7148,
+     0.8859,
+     0.9478,
+     0.986
+    ],
+    "between": [
+     0.7688,
+     0.8134,
+     0.9187,
+     0.7566,
+     0.7847,
+     0.9237,
+     0.8197,
+     0.7993,
+     0.9821
+    ],
+    "share_between_above_within": 0.5741
+   },
+   "words": {
+    "nephi": 29897,
+    "alma": 20724
+   }
+  }
+ },
+ "second": {
+  "top_speakers": {
+   "mormon": 97495,
+   "nephi": 28157,
+   "alma": 20801,
+   "moroni": 19105,
+   "jesus": 10841,
+   "lord": 10523,
+   "jacob": 8522,
+   "isaiah": 7158,
+   "helaman": 5598,
+   "lehi": 4710,
+   "lord quoted by isaiah": 4648,
+   "zenos": 4297
+  },
+  "share_of_larsen": {
+   "mormon": 1.06,
+   "nephi": 1.021,
+   "alma": 1.118,
+   "moroni": 1.047,
+   "lord": 0.917,
+   "jesus": 1.194,
+   "jacob": 1.067,
+   "isaiah": 1.175,
+   "helaman": 1.162,
+   "lehi": 1.081
+  },
+  "spread": {
+   "speakers": {
+    "mormon": 97495,
+    "nephi": 28157,
+    "alma": 20801,
+    "moroni": 19105,
+    "jesus": 10841
+   },
+   "delta": {
+    "n": 1000,
+    "mean": 1.0879,
+    "q2.5": 0.9667,
+    "median": 1.0879,
+    "q97.5": 1.2094
+   },
+   "volume": {
+    "n": 1000,
+    "mean": 11.8881,
+    "q2.5": 2.8127,
+    "median": 11.562,
+    "q97.5": 23.25
+   },
+   "floor_delta": {
+    "n": 1000,
+    "mean": 0.9917,
+    "q2.5": 0.8525,
+    "median": 0.9923,
+    "q97.5": 1.1289
+   },
+   "floor_volume": {
+    "n": 1000,
+    "mean": 7.7489,
+    "q2.5": 1.1348,
+    "median": 6.7176,
+    "q97.5": 18.796
+   }
+  },
+  "verdict": {
+   "delta": {
+    "verdict": "beyond",
+    "book_median": 1.0879,
+    "share_of_single_author_sets_below_book": {
+     "within_play": 0.997,
+     "same_author": 1.0
+    },
+    "ratio_to_mean_within_play": 1.468,
+    "ratio_to_mean_same_author": 1.382,
+    "ratio_to_median_different_authors": 1.303,
+    "ratio_to_book_floor": 1.096
+   },
+   "volume": "not scored (known-answer check missed)"
+  },
+  "hilton_1990_design": {
+   "nephi_vs_alma": {
+    "within": [
+     0.6999,
+     1.0298,
+     1.0131,
+     0.7814,
+     0.8706,
+     0.7789
+    ],
+    "between": [
+     1.0866,
+     1.1341,
+     1.2745,
+     1.0921,
+     1.1037,
+     1.2199,
+     0.9516,
+     0.948,
+     0.979
+    ],
+    "share_between_above_within": 0.8889
+   },
+   "control_mormon_in_alma_vs_mormon_elsewhere": {
+    "within": [
+     0.6215,
+     0.7239,
+     0.6944,
+     0.8507,
+     0.9371,
+     0.7948
+    ],
+    "between": [
+     0.7739,
+     0.7844,
+     0.9451,
+     0.7536,
+     0.7696,
+     0.9603,
+     0.8196,
+     0.7781,
+     0.9118
+    ],
+    "share_between_above_within": 0.6667
+   },
+   "words": {
+    "nephi": 28157,
+    "alma": 20801
+   }
+  }
+ },
+ "known_answer_plays": {
+  "bar_all_plays": 0.7,
+  "bar_comedies": 0.6,
+  "delta": {
+   "all_plays": {
+    "auc": 0.711,
+    "passed": true
+   },
+   "comedies": {
+    "auc": 0.6813,
+    "passed": true
+   }
+  },
+  "volume": {
+   "all_plays": {
+    "auc": 0.6382,
+    "passed": false
+   },
+   "comedies": {
+    "auc": 0.5812,
+    "passed": false
+   }
+  },
+  "passed": {
+   "delta": true,
+   "volume": false
+  }
+ },
+ "hilton_note": "Hilton chose didactic texts from the FARMS critical text's line headers (1984-87), which his paper does not print and which are not held; here the three texts are evenly spaced through each speaker's words",
+ "config_sha256": "a2cdda37dac8137377d81ea1f58326211599bc23ca5ffbecf50a17d090968ed3",
+ "commit": "9c2d067bb0d29d0c77f0e3d5c64831ac9cfb1b22",
+ "card": "data/private/lab/owner/2026-12-04-voices-more/card.md",
+ "labelling_note": "speaker labels are a model's labelling (simulated)"
+}
