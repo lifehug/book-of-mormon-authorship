@@ -1,0 +1,3875 @@
+{
+ "settings": {
+  "kirchhoff_models": [
+   "sonnet",
+   "opus"
+  ],
+  "kirchhoff_batch": 12,
+  "kirchhoff_max_terms": 6,
+  "kirchhoff_kinds": [
+   "animal",
+   "plant_food",
+   "material",
+   "tool_weapon",
+   "building",
+   "clothing",
+   "other"
+  ],
+  "kirchhoff_terms": "union",
+  "landa_gates_files": [
+   5,
+   56
+  ],
+  "use_model": "sonnet",
+  "use_second_model": "opus",
+  "use_passage_words": 400,
+  "use_setting": "the Americas, from about 600 BC to AD 421, as the book itself claims",
+  "use_agreement_items": 400,
+  "use_agreement_seed": 20261204,
+  "use_kappa_bar": 0.6,
+  "use_check_bar": 43,
+  "use_check_bar_per_use": 6,
+  "literal_uses": [
+   "THING"
+  ]
+ },
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-111).",
+ "not_attempted": [],
+ "landa_words_kept": {
+  "landa_gates_1937": 47437,
+  "landa_tozzer_1941": 144301
+ },
+ "tozzer_not_used": "post hoc: the rule kept far more words than Gates's translation of the same text, so most of what it kept is Tozzer's notes; not placed",
+ "landa": {
+  "model_list": {
+   "landa_gates_1937": {
+    "words": 47395,
+    "category_per_10k": {
+     "animals": 69.42,
+     "plants_foods": 112.46,
+     "metals_materials": 52.96,
+     "tools_weapons": 46.21,
+     "buildings": 108.66,
+     "clothing": 14.98
+    },
+    "origin_per_10k": {
+     "OW": 45.36,
+     "NW": 23.0,
+     "NE": 0.63
+    },
+    "corn_per_10k": 1.27,
+    "items_named": 381,
+    "placed": {
+     "name": "landa_gates_1937",
+     "words": 47395,
+     "scores": {
+      "near_east": 0.19130298175173746,
+      "mesoamerica": 0.44097668367988907,
+      "american": 0.2848115840492423,
+      "background": 0.3009528556744684
+     },
+     "closest": "mesoamerica",
+     "resampled": {
+      "items": 1980,
+      "closest_share": {
+       "near_east": 0.0,
+       "mesoamerica": 0.994,
+       "american": 0.0,
+       "background": 0.006
+      },
+      "cosine_2.5_97.5": {
+       "near_east": [
+        0.1396847927901688,
+        0.2575537765166112
+       ],
+       "mesoamerica": [
+        0.3329160315208158,
+        0.5566553967966396
+       ],
+       "american": [
+        0.22518800821557516,
+        0.3609474852741198
+       ],
+       "background": [
+        0.2446562280583861,
+        0.36390750909383446
+       ]
+      }
+     },
+     "clear": true,
+     "by_category": {
+      "animals": {
+       "scores": {
+        "near_east": 0.20975259466304447,
+        "mesoamerica": 0.36355494474554745,
+        "american": 0.35615683115162916,
+        "background": 0.37547823767974436
+       },
+       "closest": "background",
+       "items_in_list": 407,
+       "closest_share": {
+        "near_east": 0.0,
+        "mesoamerica": 0.42,
+        "american": 0.236,
+        "background": 0.344
+       },
+       "clear": false
+      },
+      "plants_foods": {
+       "scores": {
+        "near_east": 0.2737453068183479,
+        "mesoamerica": 0.5748182744025362,
+        "american": 0.28571191015760466,
+        "background": 0.30975510194312694
+       },
+       "closest": "mesoamerica",
+       "items_in_list": 433,
+       "closest_share": {
+        "near_east": 0.027,
+        "mesoamerica": 0.945,
+        "american": 0.001,
+        "background": 0.027
+       },
+       "clear": true
+      },
+      "metals_materials": {
+       "scores": {
+        "near_east": 0.29979593739521354,
+        "mesoamerica": 0.4686309675615657,
+        "american": 0.5359776243941524,
+        "background": 0.4307177741341572
+       },
+       "closest": "american",
+       "items_in_list": 200,
+       "closest_share": {
+        "near_east": 0.006,
+        "mesoamerica": 0.244,
+        "american": 0.743,
+        "background": 0.007
+       },
+       "clear": false
+      },
+      "tools_weapons": {
+       "scores": {
+        "near_east": 0.21428807541407596,
+        "mesoamerica": 0.5083494342714948,
+        "american": 0.39548603768238466,
+        "background": 0.3938748304637644
+       },
+       "closest": "mesoamerica",
+       "items_in_list": 411,
+       "closest_share": {
+        "near_east": 0.0,
+        "mesoamerica": 0.961,
+        "american": 0.03,
+        "background": 0.009
+       },
+       "clear": true
+      },
+      "buildings": {
+       "scores": {
+        "near_east": 0.1157733309522267,
+        "mesoamerica": 0.2534971375985224,
+        "american": 0.17525690754545648,
+        "background": 0.19539817179564048
+       },
+       "closest": "mesoamerica",
+       "items_in_list": 305,
+       "closest_share": {
+        "near_east": 0.001,
+        "mesoamerica": 0.798,
+        "american": 0.058,
+        "background": 0.143
+       },
+       "clear": false
+      },
+      "clothing": {
+       "scores": {
+        "near_east": 0.27877237069514504,
+        "mesoamerica": 0.5382104146464659,
+        "american": 0.26204542924590246,
+        "background": 0.3774477783812162
+       },
+       "closest": "mesoamerica",
+       "items_in_list": 224,
+       "closest_share": {
+        "near_east": 0.038,
+        "mesoamerica": 0.934,
+        "american": 0.003,
+        "background": 0.025
+       },
+       "clear": true
+      }
+     },
+     "chunks": {
+      "n": 9,
+      "placed": {
+       "near_east": 0,
+       "mesoamerica": 8,
+       "american": 0,
+       "background": 1
+      }
+     }
+    }
+   },
+   "recognition": {
+    "landa_profile_places_native": {
+     "built_from": [
+      "landa_gates_1937"
+     ],
+     "texts": {
+      "brinton_maya_chronicles_and_rig_veda": {
+       "placed": "mesoamerica",
+       "scores": {
+        "near_east": 0.09549191874129612,
+        "mesoamerica": 0.19352478398909775,
+        "american": 0.12611991208042908,
+        "background": 0.14777377116141457
+       },
+       "chunks_in_mesoamerica": [
+        1,
+        2
+       ]
+      },
+      "brinton_annals_cakchiquels_1885": {
+       "placed": "mesoamerica",
+       "scores": {
+        "near_east": 0.11686232705006878,
+        "mesoamerica": 0.2816999142221736,
+        "american": 0.16741761090931617,
+        "background": 0.1658449147876505
+       },
+       "chunks_in_mesoamerica": [
+        3,
+        3
+       ]
+      },
+      "brinton_nahuatl_poetry_1887": {
+       "placed": "mesoamerica",
+       "scores": {
+        "near_east": 0.07979386427778891,
+        "mesoamerica": 0.0985311624084399,
+        "american": 0.08178578422099782,
+        "background": 0.09295722854300296
+       },
+       "chunks_in_mesoamerica": [
+        0,
+        1
+       ]
+      },
+      "popol_vuh_spence_1908": {
+       "placed": "mesoamerica",
+       "scores": {
+        "near_east": 0.09948980756582763,
+        "mesoamerica": 0.24044831618485288,
+        "american": 0.23130673227244775,
+        "background": 0.20926368383982175
+       },
+       "chunks_in_mesoamerica": [
+        1,
+        2
+       ]
+      },
+      "popol_vuh_christenson": {
+       "placed": "mesoamerica",
+       "scores": {
+        "near_east": 0.10385974328164399,
+        "mesoamerica": 0.3113875831371568,
+        "american": 0.1671661274471129,
+        "background": 0.16098687194117453
+       },
+       "chunks_in_mesoamerica": [
+        10,
+        12
+       ]
+      }
+     },
+     "in_mesoamerica": [
+      5,
+      5
+     ]
+    },
+    "landa_profile_places_chronicles": {
+     "built_from": [
+      "landa_gates_1937"
+     ],
+     "texts": {
+      "bernal_diaz_keatinge_1800": {
+       "placed": "background",
+       "scores": {
+        "near_east": 0.20896128103234346,
+        "mesoamerica": 0.28289938403568204,
+        "american": 0.3219397210731065,
+        "background": 0.3791979063172401
+       },
+       "chunks_in_mesoamerica": [
+        0,
+        12
+       ]
+      },
+      "solis_conquest_of_mexico_1724": {
+       "placed": "background",
+       "scores": {
+        "near_east": 0.22881573239536945,
+        "mesoamerica": 0.1919511778123192,
+        "american": 0.34192810539448787,
+        "background": 0.36193914740932365
+       },
+       "chunks_in_mesoamerica": [
+        1,
+        12
+       ]
+      },
+      "clavigero_history_of_mexico_1787": {
+       "placed": "background",
+       "scores": {
+        "near_east": 0.2793981962190099,
+        "mesoamerica": 0.4184020727097306,
+        "american": 0.37963894513920304,
+        "background": 0.45104522009922116
+       },
+       "chunks_in_mesoamerica": [
+        4,
+        12
+       ]
+      }
+     },
+     "in_mesoamerica": [
+      0,
+      3
+     ]
+    },
+    "native_profile_places_landa": {
+     "built_from": [
+      "brinton_maya_chronicles_and_rig_veda",
+      "brinton_annals_cakchiquels_1885",
+      "brinton_nahuatl_poetry_1887",
+      "popol_vuh_spence_1908",
+      "popol_vuh_christenson"
+     ],
+     "texts": {
+      "landa_gates_1937": {
+       "placed": "mesoamerica",
+       "scores": {
+        "near_east": 0.19130298175173746,
+        "mesoamerica": 0.361874542982749,
+        "american": 0.2848115840492423,
+        "background": 0.3009528556744684
+       },
+       "chunks_in_mesoamerica": [
+        6,
+        9
+       ]
+      }
+     },
+     "in_mesoamerica": [
+      1,
+      1
+     ]
+    },
+    "chronicle_profile_places_landa": {
+     "built_from": [
+      "bernal_diaz_keatinge_1800",
+      "solis_conquest_of_mexico_1724",
+      "clavigero_history_of_mexico_1787"
+     ],
+     "texts": {
+      "landa_gates_1937": {
+       "placed": "mesoamerica",
+       "scores": {
+        "near_east": 0.19130298175173746,
+        "mesoamerica": 0.38084501916410973,
+        "american": 0.2848115840492423,
+        "background": 0.3009528556744684
+       },
+       "chunks_in_mesoamerica": [
+        7,
+        9
+       ]
+      }
+     },
+     "in_mesoamerica": [
+      1,
+      1
+     ]
+    },
+    "bar": 0.5
+   },
+   "book_with_landa_in_mesoamerica": {
+    "all_text": {
+     "scores": {
+      "near_east": 0.5009363100276634,
+      "mesoamerica": 0.1813825624630443,
+      "american": 0.2750772611596735,
+      "background": 0.39676283209792096
+     },
+     "closest": "near_east",
+     "closest_share": {
+      "near_east": 0.999,
+      "mesoamerica": 0.0,
+      "american": 0.0,
+      "background": 0.001
+     }
+    },
+    "without_quoted_chapters": {
+     "scores": {
+      "near_east": 0.46282601828935244,
+      "mesoamerica": 0.1624900660288268,
+      "american": 0.25336651222575585,
+      "background": 0.36213475771235254
+     },
+     "closest": "near_east",
+     "closest_share": {
+      "near_east": 0.998,
+      "mesoamerica": 0.0,
+      "american": 0.0,
+      "background": 0.002
+     }
+    }
+   }
+  },
+  "new_world_per_10k_model_list": {
+   "landa": {
+    "landa_gates_1937": 23.0
+   },
+   "worlds": {
+    "american": {
+     "min": 0.53,
+     "max": 9.51,
+     "median": 2.7649999999999997,
+     "n": 10
+    },
+    "mesoamerica_chronicle": {
+     "min": 4.59,
+     "max": 13.62,
+     "median": 9.79,
+     "n": 3
+    },
+    "mesoamerica_native": {
+     "min": 15.44,
+     "max": 49.35,
+     "median": 19.01,
+     "n": 5
+    },
+    "near_east": {
+     "min": 0.0,
+     "max": 0.13,
+     "median": 0.09,
+     "n": 5
+    }
+   }
+  }
+ },
+ "figurative": {
+  "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-111).",
+  "answers": {
+   "check": {
+    "jobs": 12,
+    "answered": 12,
+    "open": 0,
+    "unreadable": 0
+   },
+   "main": {
+    "jobs": 612,
+    "answered": 612,
+    "open": 0,
+    "unreadable": 0
+   },
+   "agree": {
+    "jobs": 67,
+    "answered": 67,
+    "open": 0,
+    "unreadable": 0
+   }
+  },
+  "check": {
+   "right": 44,
+   "of": 48,
+   "per_use": {
+    "NOTE": [
+     8,
+     8
+    ],
+    "QUOTED": [
+     8,
+     8
+    ],
+    "VISION": [
+     8,
+     8
+    ],
+    "FIGURE": [
+     8,
+     8
+    ],
+    "NAME": [
+     4,
+     8
+    ],
+    "THING": [
+     8,
+     8
+    ]
+   },
+   "passed": false
+  },
+  "agreement": {
+   "items": 400,
+   "kappa_six_uses": 0.9207,
+   "kappa_thing_vs_not": 0.9567,
+   "bar": 0.6,
+   "passed": true,
+   "thing_share": {
+    "first": 0.64,
+    "second": 0.635
+   }
+  },
+  "occurrences": {
+   "total": 3901,
+   "by_use": {
+    "VISION": 644,
+    "THING": 2119,
+    "QUOTED": 701,
+    "FIGURE": 382,
+    "NAME": 55
+   },
+   "thing_share": 0.5432
+  },
+  "by_category": {
+   "animals": {
+    "THING": 183,
+    "QUOTED": 66,
+    "FIGURE": 53,
+    "VISION": 110
+   },
+   "apart": {
+    "THING": 3
+   },
+   "buildings": {
+    "VISION": 194,
+    "THING": 1025,
+    "QUOTED": 121,
+    "NAME": 52,
+    "FIGURE": 74
+   },
+   "clothing": {
+    "THING": 52,
+    "VISION": 33,
+    "QUOTED": 36,
+    "FIGURE": 20
+   },
+   "metals_materials": {
+    "THING": 296,
+    "VISION": 54,
+    "QUOTED": 53,
+    "FIGURE": 36
+   },
+   "plants_foods": {
+    "VISION": 222,
+    "THING": 187,
+    "QUOTED": 356,
+    "FIGURE": 135,
+    "NAME": 3
+   },
+   "tools_weapons": {
+    "THING": 373,
+    "QUOTED": 69,
+    "VISION": 31,
+    "FIGURE": 64
+   }
+  },
+  "most_often_not_a_thing": [
+   {
+    "item": "house",
+    "occurrences": 236,
+    "thing": 62,
+    "by_use": {
+     "THING": 62,
+     "NAME": 44,
+     "VISION": 79,
+     "QUOTED": 45,
+     "FIGURE": 6
+    }
+   },
+   {
+    "item": "fruit",
+    "occurrences": 169,
+    "thing": 12,
+    "by_use": {
+     "THING": 12,
+     "VISION": 25,
+     "QUOTED": 97,
+     "FIGURE": 35
+    }
+   },
+   {
+    "item": "seed",
+    "occurrences": 181,
+    "thing": 38,
+    "by_use": {
+     "VISION": 99,
+     "THING": 38,
+     "QUOTED": 21,
+     "FIGURE": 22,
+     "NAME": 1
+    }
+   },
+   {
+    "item": "tree",
+    "occurrences": 133,
+    "thing": 6,
+    "by_use": {
+     "VISION": 28,
+     "FIGURE": 28,
+     "QUOTED": 71,
+     "THING": 6
+    }
+   },
+   {
+    "item": "vineyard",
+    "occurrences": 104,
+    "thing": 1,
+    "by_use": {
+     "QUOTED": 86,
+     "FIGURE": 15,
+     "VISION": 2,
+     "THING": 1
+    }
+   },
+   {
+    "item": "lamb",
+    "occurrences": 79,
+    "thing": 1,
+    "by_use": {
+     "VISION": 68,
+     "QUOTED": 4,
+     "FIGURE": 6,
+     "THING": 1
+    }
+   },
+   {
+    "item": "flesh",
+    "occurrences": 86,
+    "thing": 26,
+    "by_use": {
+     "VISION": 45,
+     "FIGURE": 9,
+     "THING": 26,
+     "QUOTED": 6
+    }
+   },
+   {
+    "item": "church",
+    "occurrences": 258,
+    "thing": 212,
+    "by_use": {
+     "THING": 212,
+     "VISION": 44,
+     "NAME": 2
+    }
+   },
+   {
+    "item": "foundation",
+    "occurrences": 46,
+    "thing": 2,
+    "by_use": {
+     "VISION": 14,
+     "QUOTED": 4,
+     "FIGURE": 26,
+     "THING": 2
+    }
+   },
+   {
+    "item": "city",
+    "occurrences": 387,
+    "thing": 348,
+    "by_use": {
+     "VISION": 23,
+     "THING": 348,
+     "QUOTED": 10,
+     "NAME": 5,
+     "FIGURE": 1
+    }
+   },
+   {
+    "item": "garment",
+    "occurrences": 45,
+    "thing": 10,
+    "by_use": {
+     "THING": 10,
+     "VISION": 10,
+     "QUOTED": 9,
+     "FIGURE": 16
+    }
+   },
+   {
+    "item": "rock",
+    "occurrences": 44,
+    "thing": 11,
+    "by_use": {
+     "THING": 11,
+     "VISION": 6,
+     "QUOTED": 12,
+     "FIGURE": 15
+    }
+   },
+   {
+    "item": "sword",
+    "occurrences": 157,
+    "thing": 124,
+    "by_use": {
+     "QUOTED": 11,
+     "THING": 124,
+     "VISION": 13,
+     "FIGURE": 9
+    }
+   },
+   {
+    "item": "gate",
+    "occurrences": 29,
+    "thing": 3,
+    "by_use": {
+     "FIGURE": 20,
+     "QUOTED": 6,
+     "THING": 3
+    }
+   },
+   {
+    "item": "sheep",
+    "occurrences": 26,
+    "thing": 1,
+    "by_use": {
+     "VISION": 6,
+     "QUOTED": 7,
+     "FIGURE": 12,
+     "THING": 1
+    }
+   },
+   {
+    "item": "olive",
+    "occurrences": 16,
+    "thing": 0,
+    "by_use": {
+     "VISION": 5,
+     "FIGURE": 3,
+     "QUOTED": 8
+    }
+   },
+   {
+    "item": "chain",
+    "occurrences": 16,
+    "thing": 0,
+    "by_use": {
+     "FIGURE": 11,
+     "QUOTED": 1,
+     "VISION": 4
+    }
+   },
+   {
+    "item": "grave",
+    "occurrences": 22,
+    "thing": 7,
+    "by_use": {
+     "FIGURE": 5,
+     "THING": 7,
+     "VISION": 7,
+     "QUOTED": 3
+    }
+   },
+   {
+    "item": "hide",
+    "occurrences": 28,
+    "thing": 15,
+    "by_use": {
+     "THING": 15,
+     "QUOTED": 3,
+     "VISION": 9,
+     "FIGURE": 1
+    }
+   },
+   {
+    "item": "lion",
+    "occurrences": 13,
+    "thing": 0,
+    "by_use": {
+     "QUOTED": 4,
+     "VISION": 7,
+     "FIGURE": 2
+    }
+   },
+   {
+    "item": "beast",
+    "occurrences": 36,
+    "thing": 24,
+    "by_use": {
+     "THING": 24,
+     "QUOTED": 3,
+     "FIGURE": 2,
+     "VISION": 7
+    }
+   },
+   {
+    "item": "iron",
+    "occurrences": 18,
+    "thing": 6,
+    "by_use": {
+     "VISION": 10,
+     "QUOTED": 2,
+     "THING": 6
+    }
+   },
+   {
+    "item": "yoke",
+    "occurrences": 12,
+    "thing": 0,
+    "by_use": {
+     "VISION": 1,
+     "QUOTED": 4,
+     "FIGURE": 7
+    }
+   },
+   {
+    "item": "wax",
+    "occurrences": 27,
+    "thing": 16,
+    "by_use": {
+     "QUOTED": 3,
+     "FIGURE": 8,
+     "THING": 16
+    }
+   },
+   {
+    "item": "stone",
+    "occurrences": 49,
+    "thing": 39,
+    "by_use": {
+     "THING": 39,
+     "QUOTED": 5,
+     "VISION": 4,
+     "FIGURE": 1
+    }
+   }
+  ],
+  "closeness_things_only": {
+   "reading_passed_checks": false,
+   "items": 163,
+   "occurrences": 2119,
+   "scores": {
+    "near_east": 0.3897621607232954,
+    "mesoamerica": 0.16513136337511689,
+    "american": 0.2473334104751577,
+    "background": 0.3181235364994112
+   },
+   "closest": "near_east",
+   "resampled": {
+    "items": 1980,
+    "closest_share": {
+     "near_east": 0.965,
+     "mesoamerica": 0.0,
+     "american": 0.001,
+     "background": 0.034
+    },
+    "cosine_2.5_97.5": {
+     "near_east": [
+      0.2948082205460948,
+      0.4804102054281479
+     ],
+     "mesoamerica": [
+      0.11193748745999287,
+      0.24343913641199055
+     ],
+     "american": [
+      0.17704652603220924,
+      0.33510759178624666
+     ],
+     "background": [
+      0.2598708180772904,
+      0.38125570278486864
+     ]
+    }
+   },
+   "chunks": {
+    "n": 12,
+    "placed": {
+     "near_east": 8,
+     "mesoamerica": 1,
+     "american": 1,
+     "background": 2
+    }
+   },
+   "by_category": {
+    "animals": {
+     "closest": "near_east",
+     "clear": false
+    },
+    "plants_foods": {
+     "closest": "near_east",
+     "clear": false
+    },
+    "metals_materials": {
+     "closest": "near_east",
+     "clear": false
+    },
+    "tools_weapons": {
+     "closest": "near_east",
+     "clear": false
+    },
+    "buildings": {
+     "closest": "near_east",
+     "clear": false
+    },
+    "clothing": {
+     "closest": "near_east",
+     "clear": true
+    }
+   },
+   "note": "comparison texts are counted whole, not sorted by use"
+  }
+ },
+ "kirchhoff": {
+  "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-111).",
+  "traits": 91,
+  "open": {
+   "sonnet": [],
+   "opus": []
+  },
+  "state": "done",
+  "material": {
+   "sonnet": 60,
+   "opus": 60,
+   "both": 60
+  },
+  "kappa_material": 1.0,
+  "material_disagreements": [],
+  "items": [
+   {
+    "id": "I01",
+    "group": "I",
+    "kind": "tool_weapon",
+    "kind_agrees": true,
+    "terms_union": [
+     "coa",
+     "dibble",
+     "digging stick",
+     "planting stick"
+    ],
+    "terms_intersection": [
+     "coa",
+     "dibble",
+     "digging stick",
+     "planting stick"
+    ]
+   },
+   {
+    "id": "I02",
+    "group": "I",
+    "kind": "building",
+    "kind_agrees": true,
+    "terms_union": [
+     "chinampa",
+     "chinampas",
+     "floating garden",
+     "floating gardens",
+     "raised field",
+     "raised fields",
+     "raised garden"
+    ],
+    "terms_intersection": [
+     "chinampa"
+    ]
+   },
+   {
+    "id": "I03",
+    "group": "I",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "chia",
+     "chia oil",
+     "chia seed",
+     "sage seed",
+     "salvia"
+    ],
+    "terms_intersection": [
+     "chia",
+     "chia seed"
+    ]
+   },
+   {
+    "id": "I04",
+    "group": "I",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "agave",
+     "agave syrup",
+     "aguamiel",
+     "century plant",
+     "maguey",
+     "maguey paper",
+     "pulque"
+    ],
+    "terms_intersection": [
+     "agave",
+     "aguamiel",
+     "century plant",
+     "maguey",
+     "pulque"
+    ]
+   },
+   {
+    "id": "I05",
+    "group": "I",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "cacao",
+     "cacao bean",
+     "cacao beans",
+     "cacao tree",
+     "chocolate",
+     "cocoa"
+    ],
+    "terms_intersection": [
+     "cacao",
+     "chocolate",
+     "cocoa"
+    ]
+   },
+   {
+    "id": "I06",
+    "group": "I",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "ash-treated maize",
+     "hominy",
+     "lime-treated maize",
+     "maize dough",
+     "masa",
+     "nixtamal",
+     "nixtamalization",
+     "tortilla"
+    ],
+    "terms_intersection": [
+     "masa",
+     "nixtamal"
+    ]
+   },
+   {
+    "id": "I07",
+    "group": "I",
+    "kind": "tool_weapon",
+    "kind_agrees": true,
+    "terms_union": [
+     "blowgun",
+     "blowpipe",
+     "cerbatana",
+     "clay ball",
+     "clay bullet",
+     "clay pellet",
+     "clay pellets",
+     "pellet bow",
+     "pellets"
+    ],
+    "terms_intersection": [
+     "blowgun",
+     "blowpipe"
+    ]
+   },
+   {
+    "id": "I08",
+    "group": "I",
+    "kind": "clothing",
+    "kind_agrees": true,
+    "terms_union": [
+     "bezote",
+     "clay ornament",
+     "ear spool",
+     "labret",
+     "labrets",
+     "lip plug",
+     "lip plugs"
+    ],
+    "terms_intersection": [
+     "bezote",
+     "labret",
+     "lip plug"
+    ]
+   },
+   {
+    "id": "I09",
+    "group": "I",
+    "kind": "material",
+    "kind_agrees": true,
+    "terms_union": [
+     "obsidian",
+     "obsidian blade",
+     "polished obsidian",
+     "volcanic glass"
+    ],
+    "terms_intersection": [
+     "obsidian",
+     "polished obsidian",
+     "volcanic glass"
+    ]
+   },
+   {
+    "id": "I10",
+    "group": "I",
+    "kind": "other",
+    "kind_agrees": true,
+    "terms_union": [
+     "iron pyrite",
+     "iron pyrites",
+     "mirror",
+     "mosaic mirror",
+     "pyrite",
+     "pyrite mirror",
+     "pyrite mirrors"
+    ],
+    "terms_intersection": [
+     "mirror",
+     "pyrite",
+     "pyrite mirror"
+    ]
+   },
+   {
+    "id": "I11",
+    "group": "I",
+    "kind": "tool_weapon",
+    "kind_agrees": true,
+    "terms_union": [
+     "copper",
+     "copper borer",
+     "copper drill",
+     "copper tube",
+     "drill",
+     "tubular drill"
+    ],
+    "terms_intersection": [
+     "copper drill",
+     "copper tube"
+    ]
+   },
+   {
+    "id": "I12",
+    "group": "I",
+    "kind": "material",
+    "kind_agrees": true,
+    "terms_union": [
+     "fur thread",
+     "hare fur",
+     "rabbit fur",
+     "rabbit hair",
+     "rabbit wool",
+     "rabbit-hair thread"
+    ],
+    "terms_intersection": [
+     "rabbit fur",
+     "rabbit hair"
+    ]
+   },
+   {
+    "id": "I13",
+    "group": "I",
+    "kind": "tool_weapon",
+    "kind_agrees": true,
+    "terms_union": [
+     "macuahuitl",
+     "maquahuitl",
+     "obsidian blade",
+     "obsidian blades",
+     "obsidian sword",
+     "obsidian-edged sword",
+     "war club",
+     "wooden sword"
+    ],
+    "terms_intersection": [
+     "macuahuitl",
+     "obsidian sword"
+    ]
+   },
+   {
+    "id": "I14",
+    "group": "I",
+    "kind": "clothing",
+    "kind_agrees": true,
+    "terms_union": [
+     "cotton armor",
+     "cotton armour",
+     "ichcahuipilli",
+     "padded armor",
+     "quilted armor"
+    ],
+    "terms_intersection": [
+     "cotton armor",
+     "ichcahuipilli",
+     "quilted armor"
+    ]
+   },
+   {
+    "id": "I15",
+    "group": "I",
+    "kind": "tool_weapon",
+    "kind_agrees": true,
+    "terms_union": [
+     "chimalli",
+     "double-handled shield",
+     "round shield",
+     "shield",
+     "shields"
+    ],
+    "terms_intersection": [
+     "shield"
+    ]
+   },
+   {
+    "id": "I16",
+    "group": "I",
+    "kind": "clothing",
+    "kind_agrees": true,
+    "terms_union": [
+     "head cloth",
+     "head wrap",
+     "headdress",
+     "turban",
+     "turbans"
+    ],
+    "terms_intersection": [
+     "turban"
+    ]
+   },
+   {
+    "id": "I17",
+    "group": "I",
+    "kind": "clothing",
+    "kind_agrees": true,
+    "terms_union": [
+     "cactli",
+     "heel guard",
+     "heeled sandals",
+     "sandal",
+     "sandals"
+    ],
+    "terms_intersection": [
+     "sandals"
+    ]
+   },
+   {
+    "id": "I18",
+    "group": "I",
+    "kind": "clothing",
+    "kind_agrees": true,
+    "terms_union": [
+     "feathered suit",
+     "full-body suit",
+     "one-piece garment",
+     "one-piece suit",
+     "tlahuiztli",
+     "warrior costume",
+     "warrior suit"
+    ],
+    "terms_intersection": [
+     "warrior suit"
+    ]
+   },
+   {
+    "id": "I19",
+    "group": "I",
+    "kind": "building",
+    "kind_agrees": true,
+    "terms_union": [
+     "pyramid",
+     "pyramid temple",
+     "pyramids",
+     "step pyramid",
+     "stepped pyramid",
+     "temple platform",
+     "temple pyramid"
+    ],
+    "terms_intersection": [
+     "pyramid",
+     "step pyramid"
+    ]
+   },
+   {
+    "id": "I20",
+    "group": "I",
+    "kind": "building",
+    "kind_agrees": true,
+    "terms_union": [
+     "lime plaster",
+     "plaster floor",
+     "plastered floors",
+     "stucco",
+     "stucco floor"
+    ],
+    "terms_intersection": [
+     "plaster floor",
+     "stucco",
+     "stucco floor"
+    ]
+   },
+   {
+    "id": "I21",
+    "group": "I",
+    "kind": "building",
+    "kind_agrees": true,
+    "terms_union": [
+     "ball court",
+     "ballcourt",
+     "stone ring",
+     "tlachco",
+     "tlachtli"
+    ],
+    "terms_intersection": [
+     "ball court",
+     "ballcourt",
+     "stone ring"
+    ]
+   },
+   {
+    "id": "I24",
+    "group": "I",
+    "kind": "other",
+    "kind_agrees": true,
+    "terms_union": [
+     "amatl",
+     "bark paper",
+     "codex",
+     "codices",
+     "folded book",
+     "folding book",
+     "screenfold book"
+    ],
+    "terms_intersection": [
+     "codex",
+     "codices",
+     "folding book",
+     "screenfold book"
+    ]
+   },
+   {
+    "id": "I25",
+    "group": "I",
+    "kind": "other",
+    "kind_agrees": true,
+    "terms_union": [
+     "annals",
+     "codex",
+     "codices",
+     "lienzo",
+     "map",
+     "maps",
+     "painted book",
+     "tira"
+    ],
+    "terms_intersection": [
+     "annals",
+     "codex",
+     "codices"
+    ]
+   },
+   {
+    "id": "I32",
+    "group": "I",
+    "kind": "material",
+    "kind_agrees": true,
+    "terms_union": [
+     "amate",
+     "amatl",
+     "bark paper",
+     "hule",
+     "latex",
+     "paper",
+     "rubber",
+     "ule",
+     "ulli"
+    ],
+    "terms_intersection": [
+     "amate",
+     "bark paper",
+     "rubber"
+    ]
+   },
+   {
+    "id": "I33",
+    "group": "I",
+    "kind": "animal",
+    "kind_agrees": true,
+    "terms_union": [
+     "quail",
+     "quails"
+    ],
+    "terms_intersection": [
+     "quail",
+     "quails"
+    ]
+   },
+   {
+    "id": "IIa2",
+    "group": "II",
+    "kind": "material",
+    "kind_agrees": true,
+    "terms_union": [
+     "ceramics",
+     "clay pot",
+     "clay vessel",
+     "clay vessels",
+     "earthenware",
+     "potsherd",
+     "potsherds",
+     "pottery"
+    ],
+    "terms_intersection": [
+     "ceramics",
+     "earthenware",
+     "pottery"
+    ]
+   },
+   {
+    "id": "IIb1",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "centli",
+     "elote",
+     "maize",
+     "maize cob",
+     "maize ears",
+     "maize kernel",
+     "maize kernels",
+     "maize plant",
+     "tlaolli"
+    ],
+    "terms_intersection": [
+     "maize"
+    ]
+   },
+   {
+    "id": "IIb2",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "bean",
+     "bean plant",
+     "beans",
+     "common bean",
+     "etl",
+     "frijol",
+     "frijoles",
+     "kidney bean",
+     "kidney beans"
+    ],
+    "terms_intersection": [
+     "beans",
+     "common bean",
+     "frijol"
+    ]
+   },
+   {
+    "id": "IIb3",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "ayote",
+     "calabash",
+     "cucurbita",
+     "gourd",
+     "pumpkin",
+     "squash"
+    ],
+    "terms_intersection": [
+     "pumpkin",
+     "squash"
+    ]
+   },
+   {
+    "id": "IId1",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "batata",
+     "camote",
+     "ipomoea",
+     "sweet potato",
+     "sweet potatoes"
+    ],
+    "terms_intersection": [
+     "camote",
+     "sweet potato"
+    ]
+   },
+   {
+    "id": "IId2",
+    "group": "II",
+    "kind": "tool_weapon",
+    "kind_agrees": true,
+    "terms_union": [
+     "blow gun",
+     "blowgun",
+     "blowpipe",
+     "cerbatana"
+    ],
+    "terms_intersection": [
+     "blow gun",
+     "blowgun",
+     "blowpipe"
+    ]
+   },
+   {
+    "id": "IId3",
+    "group": "II",
+    "kind": "other",
+    "kind_agrees": true,
+    "terms_union": [
+     "head trophy",
+     "shrunken head",
+     "skull rack",
+     "trophy head",
+     "trophy heads",
+     "trophy skull",
+     "tzompantli"
+    ],
+    "terms_intersection": [
+     "trophy head"
+    ]
+   },
+   {
+    "id": "IIg2",
+    "group": "II",
+    "kind": "building",
+    "kind_agrees": true,
+    "terms_union": [
+     "adobe",
+     "masonry",
+     "mud brick",
+     "pyramid",
+     "stone building",
+     "stone construction",
+     "stone structure",
+     "temple platform"
+    ],
+    "terms_intersection": [
+     "adobe",
+     "masonry",
+     "stone building"
+    ]
+   },
+   {
+    "id": "IIg3",
+    "group": "II",
+    "kind": "clothing",
+    "kind_agrees": true,
+    "terms_union": [
+     "cactli",
+     "huarache",
+     "huaraches",
+     "sandal",
+     "sandals"
+    ],
+    "terms_intersection": [
+     "huarache",
+     "sandal",
+     "sandals"
+    ]
+   },
+   {
+    "id": "IIh1",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "cotton",
+     "cotton cloth",
+     "cotton plant",
+     "gossypium",
+     "ichcatl"
+    ],
+    "terms_intersection": [
+     "cotton"
+    ]
+   },
+   {
+    "id": "IIi1",
+    "group": "II",
+    "kind": "building",
+    "kind_agrees": true,
+    "terms_union": [
+     "agricultural terraces",
+     "terrace",
+     "terraced fields",
+     "terraces",
+     "terracing"
+    ],
+    "terms_intersection": [
+     "agricultural terraces",
+     "terrace",
+     "terraces",
+     "terracing"
+    ]
+   },
+   {
+    "id": "IIi2",
+    "group": "II",
+    "kind": "building",
+    "kind_agrees": true,
+    "terms_union": [
+     "bridge",
+     "hanging bridge",
+     "rope bridge",
+     "suspension bridge",
+     "vine bridge"
+    ],
+    "terms_intersection": [
+     "hanging bridge",
+     "rope bridge",
+     "suspension bridge"
+    ]
+   },
+   {
+    "id": "IIi3",
+    "group": "II",
+    "kind": "tool_weapon",
+    "kind_agrees": false,
+    "terms_union": [
+     "balsa",
+     "calabash raft",
+     "gourd float",
+     "gourd raft",
+     "raft"
+    ],
+    "terms_intersection": [
+     "gourd float",
+     "gourd raft"
+    ]
+   },
+   {
+    "id": "IIj1",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "cassava",
+     "manioc",
+     "sweet cassava",
+     "sweet manioc",
+     "yuca"
+    ],
+    "terms_intersection": [
+     "cassava",
+     "manioc",
+     "sweet cassava",
+     "sweet manioc",
+     "yuca"
+    ]
+   },
+   {
+    "id": "IIj2",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "aji",
+     "capsicum",
+     "chile",
+     "chili",
+     "chili pepper",
+     "chilli",
+     "pepper"
+    ],
+    "terms_intersection": [
+     "aji",
+     "capsicum",
+     "chile",
+     "chili",
+     "chili pepper"
+    ]
+   },
+   {
+    "id": "IIj3",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "ananas",
+     "pineapple"
+    ],
+    "terms_intersection": [
+     "pineapple"
+    ]
+   },
+   {
+    "id": "IIj4",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "aguacate",
+     "ahuacatl",
+     "alligator pear",
+     "avocado"
+    ],
+    "terms_intersection": [
+     "aguacate",
+     "ahuacatl",
+     "avocado"
+    ]
+   },
+   {
+    "id": "IIj5",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "papaya",
+     "pawpaw"
+    ],
+    "terms_intersection": [
+     "papaya",
+     "pawpaw"
+    ]
+   },
+   {
+    "id": "IIj6",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "mamey",
+     "mamey sapote",
+     "sapodilla",
+     "sapote",
+     "tzapotl",
+     "zapote"
+    ],
+    "terms_intersection": [
+     "sapodilla",
+     "sapote",
+     "tzapotl",
+     "zapote"
+    ]
+   },
+   {
+    "id": "IIj7",
+    "group": "II",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "ciruela",
+     "hog plum",
+     "jobo",
+     "mombin",
+     "purple mombin",
+     "spondias",
+     "wild plum",
+     "yellow mombin"
+    ],
+    "terms_intersection": [
+     "hog plum",
+     "jobo",
+     "mombin",
+     "spondias"
+    ]
+   },
+   {
+    "id": "IIj8",
+    "group": "II",
+    "kind": "animal",
+    "kind_agrees": true,
+    "terms_union": [
+     "dog",
+     "fattened dog",
+     "hairless dog",
+     "itzcuintli",
+     "mute dog",
+     "techichi",
+     "xoloitzcuintli"
+    ],
+    "terms_intersection": [
+     "fattened dog",
+     "mute dog",
+     "techichi",
+     "xoloitzcuintli"
+    ]
+   },
+   {
+    "id": "IIj9",
+    "group": "II",
+    "kind": "animal",
+    "kind_agrees": true,
+    "terms_union": [
+     "duck",
+     "muscovy duck",
+     "turkey"
+    ],
+    "terms_intersection": [
+     "duck",
+     "muscovy duck"
+    ]
+   },
+   {
+    "id": "IIj10",
+    "group": "II",
+    "kind": "tool_weapon",
+    "kind_agrees": true,
+    "terms_union": [
+     "buckler",
+     "cane shield",
+     "chimalli",
+     "shield",
+     "wicker shield",
+     "woven shield"
+    ],
+    "terms_intersection": [
+     "chimalli",
+     "wicker shield",
+     "woven shield"
+    ]
+   },
+   {
+    "id": "IIj11",
+    "group": "II",
+    "kind": "tool_weapon",
+    "kind_agrees": true,
+    "terms_union": [
+     "lance",
+     "lances",
+     "pike",
+     "pikes",
+     "spear",
+     "spears",
+     "thrusting spear"
+    ],
+    "terms_intersection": [
+     "lance",
+     "spear"
+    ]
+   },
+   {
+    "id": "IIj13",
+    "group": "II",
+    "kind": "building",
+    "kind_agrees": true,
+    "terms_union": [
+     "causeway",
+     "causeways",
+     "cobbled road",
+     "highway",
+     "paved road",
+     "paved roads",
+     "sacbe",
+     "stone road",
+     "stone-paved causeway"
+    ],
+    "terms_intersection": [
+     "causeway",
+     "paved road"
+    ]
+   },
+   {
+    "id": "IIl1",
+    "group": "II",
+    "kind": "tool_weapon",
+    "kind_agrees": true,
+    "terms_union": [
+     "basket fan",
+     "basketry fan",
+     "fan",
+     "fire fan",
+     "wicker fan",
+     "woven fan"
+    ],
+    "terms_intersection": [
+     "basketry fan",
+     "fire fan"
+    ]
+   },
+   {
+    "id": "IIl2",
+    "group": "II",
+    "kind": "tool_weapon",
+    "kind_agrees": true,
+    "terms_union": [
+     "baking plate",
+     "clay griddle",
+     "comal",
+     "comales",
+     "griddle",
+     "tortilla griddle"
+    ],
+    "terms_intersection": [
+     "clay griddle",
+     "comal",
+     "griddle"
+    ]
+   },
+   {
+    "id": "IIl3",
+    "group": "II",
+    "kind": "other",
+    "kind_agrees": true,
+    "terms_union": [
+     "ball",
+     "ball court",
+     "ballgame",
+     "ollama",
+     "rubber",
+     "rubber ball",
+     "rubber balls",
+     "tlachtli"
+    ],
+    "terms_intersection": [
+     "rubber ball"
+    ]
+   },
+   {
+    "id": "IIl4",
+    "group": "II",
+    "kind": "other",
+    "kind_agrees": true,
+    "terms_union": [
+     "log drum",
+     "slit drum",
+     "teponaztle",
+     "teponaztli",
+     "tongue drum",
+     "tongued drum",
+     "wooden drum"
+    ],
+    "terms_intersection": [
+     "log drum",
+     "slit drum",
+     "teponaztli",
+     "wooden drum"
+    ]
+   },
+   {
+    "id": "IIm1",
+    "group": "II",
+    "kind": "building",
+    "kind_agrees": false,
+    "terms_union": [
+     "barbacoa",
+     "earth oven",
+     "pib",
+     "pit oven",
+     "underground oven"
+    ],
+    "terms_intersection": [
+     "barbacoa",
+     "earth oven",
+     "pib",
+     "pit oven",
+     "underground oven"
+    ]
+   },
+   {
+    "id": "IIm2",
+    "group": "II",
+    "kind": "building",
+    "kind_agrees": true,
+    "terms_union": [
+     "steam bath",
+     "sweat bath",
+     "sweat house",
+     "sweat lodge",
+     "sweathouse",
+     "temazcal",
+     "temescal"
+    ],
+    "terms_intersection": [
+     "steam bath",
+     "sweat bath",
+     "sweat lodge",
+     "temazcal"
+    ]
+   },
+   {
+    "id": "IIIa1",
+    "group": "III",
+    "kind": "clothing",
+    "kind_agrees": true,
+    "terms_union": [
+     "ear flare",
+     "ear ornament",
+     "ear ornaments",
+     "ear pendant",
+     "ear plug",
+     "ear rim",
+     "ear spool",
+     "earring",
+     "earrings"
+    ],
+    "terms_intersection": [
+     "ear ornament",
+     "earring"
+    ]
+   },
+   {
+    "id": "IIId1",
+    "group": "III",
+    "kind": "tool_weapon",
+    "kind_agrees": true,
+    "terms_union": [
+     "arrow poison",
+     "curare",
+     "poison arrows",
+     "poisoned arrow",
+     "poisoned arrows",
+     "poisoned dart",
+     "poisoned darts",
+     "poisoned weapon",
+     "poisoned weapons"
+    ],
+    "terms_intersection": [
+     "arrow poison",
+     "curare"
+    ]
+   },
+   {
+    "id": "IIIe1",
+    "group": "III",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "coca",
+     "coca leaf",
+     "coca leaves",
+     "coca plant",
+     "erythroxylum",
+     "erythroxylum coca"
+    ],
+    "terms_intersection": [
+     "coca",
+     "coca leaf"
+    ]
+   },
+   {
+    "id": "IIIf1",
+    "group": "III",
+    "kind": "plant_food",
+    "kind_agrees": true,
+    "terms_union": [
+     "coconut palm",
+     "palm",
+     "palm fruit",
+     "palm tree",
+     "palm trees",
+     "palms",
+     "peach palm",
+     "pejibaye"
+    ],
+    "terms_intersection": [
+     "palm",
+     "palms",
+     "peach palm",
+     "pejibaye"
+    ]
+   }
+  ],
+  "union": {
+   "items_with_terms": 60,
+   "collisions": [
+    [
+     "obsidian blade",
+     "I09",
+     "I13"
+    ],
+    [
+     "obsidian blades",
+     "I09",
+     "I13"
+    ],
+    [
+     "obsidian blades",
+     "I09",
+     "I13"
+    ],
+    [
+     "codexs",
+     "I24",
+     "I25"
+    ],
+    [
+     "codexes",
+     "I24",
+     "I25"
+    ],
+    [
+     "codex",
+     "I24",
+     "I25"
+    ],
+    [
+     "codicess",
+     "I24",
+     "I25"
+    ],
+    [
+     "codices",
+     "I24",
+     "I25"
+    ],
+    [
+     "codiceses",
+     "I24",
+     "I25"
+    ],
+    [
+     "amatl",
+     "I24",
+     "I32"
+    ],
+    [
+     "amatls",
+     "I24",
+     "I32"
+    ],
+    [
+     "bark paper",
+     "I24",
+     "I32"
+    ],
+    [
+     "bark papers",
+     "I24",
+     "I32"
+    ],
+    [
+     "blowgun",
+     "I07",
+     "IId2"
+    ],
+    [
+     "blowguns",
+     "I07",
+     "IId2"
+    ],
+    [
+     "blowpipe",
+     "I07",
+     "IId2"
+    ],
+    [
+     "blowpipes",
+     "I07",
+     "IId2"
+    ],
+    [
+     "cerbatanas",
+     "I07",
+     "IId2"
+    ],
+    [
+     "cerbatana",
+     "I07",
+     "IId2"
+    ],
+    [
+     "pyramids",
+     "I19",
+     "IIg2"
+    ],
+    [
+     "pyramid",
+     "I19",
+     "IIg2"
+    ],
+    [
+     "temple platform",
+     "I19",
+     "IIg2"
+    ],
+    [
+     "temple platforms",
+     "I19",
+     "IIg2"
+    ],
+    [
+     "cactli",
+     "I17",
+     "IIg3"
+    ],
+    [
+     "cactlis",
+     "I17",
+     "IIg3"
+    ],
+    [
+     "sandal",
+     "I17",
+     "IIg3"
+    ],
+    [
+     "sandals",
+     "I17",
+     "IIg3"
+    ],
+    [
+     "sandalss",
+     "I17",
+     "IIg3"
+    ],
+    [
+     "sandals",
+     "I17",
+     "IIg3"
+    ],
+    [
+     "sandalses",
+     "I17",
+     "IIg3"
+    ],
+    [
+     "chimallis",
+     "I15",
+     "IIj10"
+    ],
+    [
+     "chimalli",
+     "I15",
+     "IIj10"
+    ],
+    [
+     "shield",
+     "I15",
+     "IIj10"
+    ],
+    [
+     "shields",
+     "I15",
+     "IIj10"
+    ],
+    [
+     "ball courts",
+     "I21",
+     "IIl3"
+    ],
+    [
+     "ball court",
+     "I21",
+     "IIl3"
+    ],
+    [
+     "rubbers",
+     "I32",
+     "IIl3"
+    ],
+    [
+     "rubber",
+     "I32",
+     "IIl3"
+    ],
+    [
+     "tlachtli",
+     "I21",
+     "IIl3"
+    ],
+    [
+     "tlachtlis",
+     "I21",
+     "IIl3"
+    ],
+    [
+     "ear spool",
+     "I08",
+     "IIIa1"
+    ],
+    [
+     "ear spools",
+     "I08",
+     "IIIa1"
+    ]
+   ],
+   "known_answer": {
+    "whole": {
+     "rate": {
+      "near_east": 1.0,
+      "mesoamerica": 0.75,
+      "american": 0.7,
+      "background": 0.6666666666666666
+     },
+     "pooled": 0.6820809248554913,
+     "passed": false,
+     "confusion": {
+      "near_east": {
+       "near_east": 5,
+       "mesoamerica": 0,
+       "american": 0,
+       "background": 0
+      },
+      "mesoamerica": {
+       "near_east": 1,
+       "mesoamerica": 6,
+       "american": 0,
+       "background": 1
+      },
+      "american": {
+       "near_east": 0,
+       "mesoamerica": 0,
+       "american": 7,
+       "background": 3
+      },
+      "background": {
+       "near_east": 24,
+       "mesoamerica": 7,
+       "american": 19,
+       "background": 100
+      }
+     }
+    },
+    "chunks": {
+     "rate": {
+      "near_east": 0.8,
+      "mesoamerica": 0.4375,
+      "american": 0.3774242424242424,
+      "background": 0.44250553150553157
+     },
+     "passed": false
+    },
+    "register": {
+     "chronicle_placed_by_native_profile": [
+      1,
+      3
+     ],
+     "native_placed_by_chronicle_profile": [
+      4,
+      5
+     ]
+    }
+   },
+   "group_rates": {
+    "kjv_old_testament": {
+     "world": "near_east",
+     "register": "bible",
+     "group_I_per_10k": 1.224,
+     "group_II_III_per_10k": 3.444,
+     "items_named": [
+      "I11",
+      "I15",
+      "I25",
+      "I32",
+      "I33",
+      "IIIa1",
+      "IIIf1",
+      "IIa2",
+      "IIb2",
+      "IIb3",
+      "IIi1",
+      "IIj10",
+      "IIj11",
+      "IIj13",
+      "IIj8",
+      "IIl1",
+      "IIl3"
+     ]
+    },
+    "kjv_new_testament": {
+     "world": "near_east",
+     "register": "bible",
+     "group_I_per_10k": 0.221,
+     "group_II_III_per_10k": 1.162,
+     "items_named": [
+      "I15",
+      "I17",
+      "I32",
+      "IIIf1",
+      "IIj11",
+      "IIj13",
+      "IIj8",
+      "IIl1"
+     ]
+    },
+    "kjv_apocrypha": {
+     "world": "near_east",
+     "register": "bible",
+     "group_I_per_10k": 1.491,
+     "group_II_III_per_10k": 1.845,
+     "items_named": [
+      "I10",
+      "I15",
+      "I17",
+      "I19",
+      "I32",
+      "I33",
+      "IIIa1",
+      "IIIf1",
+      "IIa2",
+      "IIb2",
+      "IIi2",
+      "IIj10",
+      "IIj11",
+      "IIj8",
+      "IIl3"
+     ]
+    },
+    "josephus_antiquities_whiston": {
+     "world": "near_east",
+     "register": "josephus",
+     "group_I_per_10k": 0.753,
+     "group_II_III_per_10k": 1.507,
+     "items_named": [
+      "I11",
+      "I15",
+      "I17",
+      "I19",
+      "I25",
+      "I32",
+      "I33",
+      "IIIf1",
+      "IIb2",
+      "IIi2",
+      "IIj10",
+      "IIj11",
+      "IIj13",
+      "IIj8"
+     ]
+    },
+    "josephus_wars_whiston": {
+     "world": "near_east",
+     "register": "josephus",
+     "group_I_per_10k": 0.851,
+     "group_II_III_per_10k": 1.575,
+     "items_named": [
+      "I15",
+      "I32",
+      "IIIf1",
+      "IIi2",
+      "IIj10",
+      "IIj11",
+      "IIj8"
+     ]
+    },
+    "brinton_maya_chronicles_and_rig_veda": {
+     "world": "mesoamerica",
+     "register": "native",
+     "group_I_per_10k": 9.504,
+     "group_II_III_per_10k": 12.355,
+     "items_named": [
+      "I04",
+      "I05",
+      "I10",
+      "I15",
+      "IIb1",
+      "IIb2",
+      "IIj11",
+      "IIj2",
+      "IIj8",
+      "IIj9",
+      "IIl3"
+     ]
+    },
+    "brinton_annals_cakchiquels_1885": {
+     "world": "mesoamerica",
+     "register": "native",
+     "group_I_per_10k": 12.865,
+     "group_II_III_per_10k": 12.865,
+     "items_named": [
+      "I04",
+      "I05",
+      "I09",
+      "I15",
+      "IIb1",
+      "IIb3",
+      "IIi2",
+      "IIj10",
+      "IIj11",
+      "IIj2",
+      "IIj6",
+      "IIj8"
+     ]
+    },
+    "brinton_nahuatl_poetry_1887": {
+     "world": "mesoamerica",
+     "register": "native",
+     "group_I_per_10k": 9.401,
+     "group_II_III_per_10k": 2.089,
+     "items_named": [
+      "I15",
+      "IIj9",
+      "IIl4"
+     ]
+    },
+    "popol_vuh_spence_1908": {
+     "world": "mesoamerica",
+     "register": "native",
+     "group_I_per_10k": 7.016,
+     "group_II_III_per_10k": 27.286,
+     "items_named": [
+      "I04",
+      "I10",
+      "I21",
+      "I24",
+      "I25",
+      "I32",
+      "IIIf1",
+      "IIb1",
+      "IIb3",
+      "IIi2",
+      "IIj11",
+      "IIj8",
+      "IIl3"
+     ]
+    },
+    "popol_vuh_christenson": {
+     "world": "mesoamerica",
+     "register": "native",
+     "group_I_per_10k": 19.319,
+     "group_II_III_per_10k": 28.933,
+     "items_named": [
+      "I04",
+      "I05",
+      "I06",
+      "I07",
+      "I09",
+      "I10",
+      "I11",
+      "I15",
+      "I16",
+      "I19",
+      "I20",
+      "I21",
+      "I24",
+      "I25",
+      "I32",
+      "IIIf1",
+      "IIa2",
+      "IIb1",
+      "IIb2",
+      "IIb3",
+      "IIg2",
+      "IIi1",
+      "IIi2",
+      "IIj11",
+      "IIj13",
+      "IIj2",
+      "IIj6",
+      "IIj7",
+      "IIj8",
+      "IIj9",
+      "IIl2",
+      "IIl3",
+      "IIm1"
+     ]
+    },
+    "bernal_diaz_keatinge_1800": {
+     "world": "mesoamerica",
+     "register": "chronicle",
+     "group_I_per_10k": 5.647,
+     "group_II_III_per_10k": 14.014,
+     "items_named": [
+      "I04",
+      "I05",
+      "I07",
+      "I10",
+      "I11",
+      "I13",
+      "I14",
+      "I15",
+      "I17",
+      "I25",
+      "I32",
+      "I33",
+      "IIIf1",
+      "IIa2",
+      "IIb1",
+      "IIb3",
+      "IIh1",
+      "IIi1",
+      "IIi2",
+      "IIj1",
+      "IIj10",
+      "IIj11",
+      "IIj13",
+      "IIj2",
+      "IIj6",
+      "IIj8",
+      "IIj9",
+      "IIl1",
+      "IIl3"
+     ]
+    },
+    "solis_conquest_of_mexico_1724": {
+     "world": "mesoamerica",
+     "register": "chronicle",
+     "group_I_per_10k": 2.254,
+     "group_II_III_per_10k": 5.779,
+     "items_named": [
+      "I01",
+      "I04",
+      "I05",
+      "I11",
+      "I15",
+      "I17",
+      "I19",
+      "I25",
+      "I32",
+      "IIIf1",
+      "IIh1",
+      "IIi1",
+      "IIi2",
+      "IIj10",
+      "IIj11",
+      "IIj13",
+      "IIj8",
+      "IIl1",
+      "IIl3"
+     ]
+    },
+    "cusick_1827": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 2.196,
+     "group_II_III_per_10k": 9.515,
+     "items_named": [
+      "I13",
+      "I25",
+      "IIb2",
+      "IIb3",
+      "IIj8",
+      "IIl3"
+     ]
+    },
+    "priest_american_antiquities_1833": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 10.686,
+     "group_II_III_per_10k": 7.145,
+     "items_named": [
+      "I04",
+      "I09",
+      "I10",
+      "I11",
+      "I15",
+      "I16",
+      "I17",
+      "I19",
+      "I20",
+      "I25",
+      "I32",
+      "I33",
+      "IIIf1",
+      "IIa2",
+      "IIb1",
+      "IIg2",
+      "IIh1",
+      "IIi1",
+      "IIi2",
+      "IIi3",
+      "IIj10",
+      "IIj11",
+      "IIj13",
+      "IIj2",
+      "IIj8",
+      "IIj9",
+      "IIl1",
+      "IIl3"
+     ]
+    },
+    "priest_wonders_1826": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 3.34,
+     "group_II_III_per_10k": 5.133,
+     "items_named": [
+      "I01",
+      "I05",
+      "I10",
+      "I11",
+      "I15",
+      "I16",
+      "I17",
+      "I19",
+      "I20",
+      "I25",
+      "I32",
+      "I33",
+      "IIIf1",
+      "IIa2",
+      "IIb1",
+      "IIb2",
+      "IIb3",
+      "IId3",
+      "IIg2",
+      "IIh1",
+      "IIi1",
+      "IIi2",
+      "IIi3",
+      "IIj11",
+      "IIj13",
+      "IIj2",
+      "IIj8",
+      "IIj9",
+      "IIl1",
+      "IIl3"
+     ]
+    },
+    "clinton_discourse_and_western_new_york": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 4.476,
+     "group_II_III_per_10k": 3.73,
+     "items_named": [
+      "I11",
+      "I15",
+      "I25",
+      "I32",
+      "IIa2",
+      "IIb2",
+      "IIh1",
+      "IIj11",
+      "IIl3"
+     ]
+    },
+    "adair_american_indians_1775": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 1.626,
+     "group_II_III_per_10k": 3.943,
+     "items_named": [
+      "I05",
+      "I11",
+      "I17",
+      "I25",
+      "I32",
+      "I33",
+      "IIIf1",
+      "IIa2",
+      "IIb2",
+      "IIb3",
+      "IIh1",
+      "IIi3",
+      "IIj2",
+      "IIj8",
+      "IIj9",
+      "IIl1",
+      "IIl3"
+     ]
+    },
+    "seaver_jemison_1826": {
+     "world": "american",
+     "register": "narrative",
+     "group_I_per_10k": 0.581,
+     "group_II_III_per_10k": 3.483,
+     "items_named": [
+      "I13",
+      "IIId1",
+      "IIb2",
+      "IIb3",
+      "IIh1",
+      "IIi3",
+      "IIj7",
+      "IIj8",
+      "IIl3"
+     ]
+    },
+    "hale_genius_of_oblivion_1823": {
+     "world": "american",
+     "register": "narrative",
+     "group_I_per_10k": 3.695,
+     "group_II_III_per_10k": 2.64,
+     "items_named": [
+      "I10",
+      "I11",
+      "I15",
+      "I19",
+      "I25",
+      "IIIf1",
+      "IIj9",
+      "IIl3"
+     ]
+    },
+    "ss-manuscript-story-1885": {
+     "world": "american",
+     "register": "narrative",
+     "group_I_per_10k": 1.418,
+     "group_II_III_per_10k": 7.564,
+     "items_named": [
+      "I11",
+      "I25",
+      "I32",
+      "IIb2",
+      "IIb3",
+      "IIh1",
+      "IIj11",
+      "IIj8"
+     ]
+    },
+    "gh-1816-late-war": {
+     "world": "american",
+     "register": "narrative",
+     "group_I_per_10k": 1.801,
+     "group_II_III_per_10k": 8.823,
+     "items_named": [
+      "I15",
+      "I19",
+      "I25",
+      "I32",
+      "IIIf1",
+      "IIh1",
+      "IIi2",
+      "IIj11",
+      "IIj2",
+      "IIj8",
+      "IIj9",
+      "IIl3"
+     ]
+    },
+    "es-1825-view-of-the-hebrews": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 7.775,
+     "group_II_III_per_10k": 2.181,
+     "items_named": [
+      "I04",
+      "I09",
+      "I10",
+      "I11",
+      "I15",
+      "I19",
+      "I25",
+      "I32",
+      "IIa2",
+      "IIb1",
+      "IIb3",
+      "IIh1",
+      "IIj10",
+      "IIj11",
+      "IIj13",
+      "IIj2",
+      "IIj8",
+      "IIj9",
+      "IIm2"
+     ]
+    },
+    "clavigero_history_of_mexico_1787": {
+     "world": "mesoamerica",
+     "register": "chronicle",
+     "group_I_per_10k": 6.567,
+     "group_II_III_per_10k": 14.432,
+     "items_named": [
+      "I01",
+      "I02",
+      "I03",
+      "I04",
+      "I05",
+      "I10",
+      "I11",
+      "I13",
+      "I15",
+      "I19",
+      "I21",
+      "I25",
+      "I32",
+      "I33",
+      "IIIa1",
+      "IIId1",
+      "IIIf1",
+      "IIb1",
+      "IIb2",
+      "IIb3",
+      "IId1",
+      "IIh1",
+      "IIi1",
+      "IIi2",
+      "IIj1",
+      "IIj11",
+      "IIj13",
+      "IIj2",
+      "IIj3",
+      "IIj5",
+      "IIj6",
+      "IIj8",
+      "IIj9",
+      "IIl1",
+      "IIl2",
+      "IIl3"
+     ]
+    },
+    "book_of_mormon/all_text": {
+     "world": null,
+     "register": "book",
+     "group_I_per_10k": 0.783,
+     "group_II_III_per_10k": 0.969,
+     "items_named": [
+      "I11",
+      "I15",
+      "IIIf1",
+      "IIj10",
+      "IIj11",
+      "IIj13",
+      "IIj8",
+      "IIl3"
+     ]
+    },
+    "book_of_mormon/without_quoted_chapters": {
+     "world": null,
+     "register": "book",
+     "group_I_per_10k": 0.848,
+     "group_II_III_per_10k": 0.808,
+     "items_named": [
+      "I11",
+      "I15",
+      "IIj10",
+      "IIj11",
+      "IIj13",
+      "IIj8",
+      "IIl3"
+     ]
+    },
+    "landa_gates_1937": {
+     "world": null,
+     "register": "relacion",
+     "group_I_per_10k": 8.651,
+     "group_II_III_per_10k": 27.007,
+     "items_named": [
+      "I05",
+      "I07",
+      "I10",
+      "I15",
+      "I17",
+      "I19",
+      "I20",
+      "I21",
+      "I24",
+      "I32",
+      "I33",
+      "IIIa1",
+      "IIIf1",
+      "IIa2",
+      "IIb1",
+      "IIb2",
+      "IIb3",
+      "IIg2",
+      "IIh1",
+      "IIi1",
+      "IIi2",
+      "IIi3",
+      "IIj10",
+      "IIj11",
+      "IIj13",
+      "IIj2",
+      "IIj3",
+      "IIj5",
+      "IIj8",
+      "IIj9",
+      "IIl3",
+      "IIl4"
+     ]
+    }
+   },
+   "group_I_by_world": {
+    "american": {
+     "min": 0.581,
+     "max": 10.686,
+     "median": 2.768,
+     "n": 10
+    },
+    "mesoamerica_chronicle": {
+     "min": 2.254,
+     "max": 6.567,
+     "median": 5.647,
+     "n": 3
+    },
+    "mesoamerica_native": {
+     "min": 7.016,
+     "max": 19.319,
+     "median": 9.504,
+     "n": 5
+    },
+    "near_east": {
+     "min": 0.221,
+     "max": 1.491,
+     "median": 0.851,
+     "n": 5
+    }
+   },
+   "group_II_III_by_world": {
+    "american": {
+     "min": 2.181,
+     "max": 9.515,
+     "median": 4.538,
+     "n": 10
+    },
+    "mesoamerica_chronicle": {
+     "min": 5.779,
+     "max": 14.432,
+     "median": 14.014,
+     "n": 3
+    },
+    "mesoamerica_native": {
+     "min": 2.089,
+     "max": 28.933,
+     "median": 12.865,
+     "n": 5
+    },
+    "near_east": {
+     "min": 1.162,
+     "max": 3.444,
+     "median": 1.575,
+     "n": 5
+    }
+   },
+   "book_items": {
+    "all_text": [
+     {
+      "item": "I15",
+      "category": "tools_weapons",
+      "count": 13,
+      "origin": [
+       "KI"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIl3",
+      "category": "other",
+      "count": 10,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "I11",
+      "category": "tools_weapons",
+      "count": 8,
+      "origin": [
+       "KI"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIj13",
+      "category": "buildings",
+      "count": 7,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIj8",
+      "category": "animals",
+      "count": 5,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIj11",
+      "category": "tools_weapons",
+      "count": 2,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIIf1",
+      "category": "plants_foods",
+      "count": 1,
+      "origin": [
+       "KIII"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIj10",
+      "category": "tools_weapons",
+      "count": 1,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     }
+    ],
+    "without_quoted_chapters": [
+     {
+      "item": "I15",
+      "category": "tools_weapons",
+      "count": 13,
+      "origin": [
+       "KI"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIl3",
+      "category": "other",
+      "count": 10,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "I11",
+      "category": "tools_weapons",
+      "count": 8,
+      "origin": [
+       "KI"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIj8",
+      "category": "animals",
+      "count": 4,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIj13",
+      "category": "buildings",
+      "count": 4,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIj11",
+      "category": "tools_weapons",
+      "count": 1,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIj10",
+      "category": "tools_weapons",
+      "count": 1,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     }
+    ]
+   },
+   "book_placed": "not scored: the held-out check missed its bar"
+  },
+  "intersection": {
+   "items_with_terms": 60,
+   "collisions": [
+    [
+     "codexs",
+     "I24",
+     "I25"
+    ],
+    [
+     "codexes",
+     "I24",
+     "I25"
+    ],
+    [
+     "codex",
+     "I24",
+     "I25"
+    ],
+    [
+     "codicess",
+     "I24",
+     "I25"
+    ],
+    [
+     "codices",
+     "I24",
+     "I25"
+    ],
+    [
+     "codiceses",
+     "I24",
+     "I25"
+    ],
+    [
+     "blowgun",
+     "I07",
+     "IId2"
+    ],
+    [
+     "blowguns",
+     "I07",
+     "IId2"
+    ],
+    [
+     "blowpipe",
+     "I07",
+     "IId2"
+    ],
+    [
+     "blowpipes",
+     "I07",
+     "IId2"
+    ],
+    [
+     "sandals",
+     "I17",
+     "IIg3"
+    ],
+    [
+     "sandalss",
+     "I17",
+     "IIg3"
+    ],
+    [
+     "sandals",
+     "I17",
+     "IIg3"
+    ],
+    [
+     "sandalses",
+     "I17",
+     "IIg3"
+    ]
+   ],
+   "known_answer": {
+    "whole": {
+     "rate": {
+      "near_east": 1.0,
+      "mesoamerica": 0.75,
+      "american": 0.6,
+      "background": 0.5533333333333333
+     },
+     "pooled": 0.5780346820809249,
+     "passed": false,
+     "confusion": {
+      "near_east": {
+       "near_east": 5,
+       "mesoamerica": 0,
+       "american": 0,
+       "background": 0
+      },
+      "mesoamerica": {
+       "near_east": 0,
+       "mesoamerica": 6,
+       "american": 0,
+       "background": 2
+      },
+      "american": {
+       "near_east": 0,
+       "mesoamerica": 0,
+       "american": 6,
+       "background": 4
+      },
+      "background": {
+       "near_east": 32,
+       "mesoamerica": 11,
+       "american": 24,
+       "background": 83
+      }
+     }
+    },
+    "chunks": {
+     "rate": {
+      "near_east": 0.9333333333333332,
+      "mesoamerica": 0.4583333333333333,
+      "american": 0.28659090909090906,
+      "background": 0.14002020202020202
+     },
+     "passed": false
+    },
+    "register": {
+     "chronicle_placed_by_native_profile": [
+      1,
+      3
+     ],
+     "native_placed_by_chronicle_profile": [
+      4,
+      5
+     ]
+    }
+   },
+   "group_rates": {
+    "kjv_old_testament": {
+     "world": "near_east",
+     "register": "bible",
+     "group_I_per_10k": 1.159,
+     "group_II_III_per_10k": 2.008,
+     "items_named": [
+      "I15",
+      "I33",
+      "IIIa1",
+      "IIIf1",
+      "IIb2",
+      "IIi1",
+      "IIj11",
+      "IIj13"
+     ]
+    },
+    "kjv_new_testament": {
+     "world": "near_east",
+     "register": "bible",
+     "group_I_per_10k": 0.166,
+     "group_II_III_per_10k": 0.332,
+     "items_named": [
+      "I15",
+      "I17",
+      "IIIf1",
+      "IIj11"
+     ]
+    },
+    "kjv_apocrypha": {
+     "world": "near_east",
+     "register": "bible",
+     "group_I_per_10k": 1.349,
+     "group_II_III_per_10k": 1.065,
+     "items_named": [
+      "I10",
+      "I15",
+      "I17",
+      "I19",
+      "I33",
+      "IIIa1",
+      "IIIf1",
+      "IIj11"
+     ]
+    },
+    "josephus_antiquities_whiston": {
+     "world": "near_east",
+     "register": "josephus",
+     "group_I_per_10k": 0.551,
+     "group_II_III_per_10k": 0.937,
+     "items_named": [
+      "I15",
+      "I17",
+      "I19",
+      "I25",
+      "I33",
+      "IIIf1",
+      "IIj11",
+      "IIj13"
+     ]
+    },
+    "josephus_wars_whiston": {
+     "world": "near_east",
+     "register": "josephus",
+     "group_I_per_10k": 0.809,
+     "group_II_III_per_10k": 0.809,
+     "items_named": [
+      "I15",
+      "IIIf1",
+      "IIj11"
+     ]
+    },
+    "brinton_maya_chronicles_and_rig_veda": {
+     "world": "mesoamerica",
+     "register": "native",
+     "group_I_per_10k": 9.504,
+     "group_II_III_per_10k": 7.603,
+     "items_named": [
+      "I04",
+      "I05",
+      "I10",
+      "I15",
+      "IIb1",
+      "IIb2",
+      "IIj11"
+     ]
+    },
+    "brinton_annals_cakchiquels_1885": {
+     "world": "mesoamerica",
+     "register": "native",
+     "group_I_per_10k": 12.865,
+     "group_II_III_per_10k": 6.175,
+     "items_named": [
+      "I04",
+      "I05",
+      "I09",
+      "I15",
+      "IIb1",
+      "IIj11",
+      "IIj2",
+      "IIj6"
+     ]
+    },
+    "brinton_nahuatl_poetry_1887": {
+     "world": "mesoamerica",
+     "register": "native",
+     "group_I_per_10k": 9.401,
+     "group_II_III_per_10k": 2.089,
+     "items_named": [
+      "I15",
+      "IIj9",
+      "IIl4"
+     ]
+    },
+    "popol_vuh_spence_1908": {
+     "world": "mesoamerica",
+     "register": "native",
+     "group_I_per_10k": 4.678,
+     "group_II_III_per_10k": 13.253,
+     "items_named": [
+      "I04",
+      "I10",
+      "I24",
+      "I25",
+      "IIIf1",
+      "IIb1",
+      "IIj11",
+      "IIl3"
+     ]
+    },
+    "popol_vuh_christenson": {
+     "world": "mesoamerica",
+     "register": "native",
+     "group_I_per_10k": 16.572,
+     "group_II_III_per_10k": 19.777,
+     "items_named": [
+      "I04",
+      "I05",
+      "I07",
+      "I09",
+      "I10",
+      "I15",
+      "I19",
+      "I20",
+      "I21",
+      "I24",
+      "I25",
+      "I32",
+      "IIIf1",
+      "IIa2",
+      "IIb1",
+      "IIb2",
+      "IIb3",
+      "IIg2",
+      "IIi1",
+      "IIj11",
+      "IIj13",
+      "IIj2",
+      "IIj6",
+      "IIj7",
+      "IIl2",
+      "IIl3",
+      "IIm1"
+     ]
+    },
+    "bernal_diaz_keatinge_1800": {
+     "world": "mesoamerica",
+     "register": "chronicle",
+     "group_I_per_10k": 1.339,
+     "group_II_III_per_10k": 9.789,
+     "items_named": [
+      "I04",
+      "I05",
+      "I10",
+      "I15",
+      "I17",
+      "I25",
+      "I33",
+      "IIIf1",
+      "IIa2",
+      "IIb1",
+      "IIg3",
+      "IIh1",
+      "IIi1",
+      "IIj1",
+      "IIj11",
+      "IIj13",
+      "IIj2",
+      "IIj6",
+      "IIj9"
+     ]
+    },
+    "solis_conquest_of_mexico_1724": {
+     "world": "mesoamerica",
+     "register": "chronicle",
+     "group_I_per_10k": 1.025,
+     "group_II_III_per_10k": 2.869,
+     "items_named": [
+      "I01",
+      "I04",
+      "I05",
+      "I15",
+      "I17",
+      "I19",
+      "I25",
+      "IIIf1",
+      "IIh1",
+      "IIi1",
+      "IIj11",
+      "IIj13"
+     ]
+    },
+    "cusick_1827": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 0.0,
+     "group_II_III_per_10k": 2.196,
+     "items_named": [
+      "IIb2",
+      "IIb3"
+     ]
+    },
+    "priest_american_antiquities_1833": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 4.995,
+     "group_II_III_per_10k": 3.161,
+     "items_named": [
+      "I04",
+      "I09",
+      "I10",
+      "I11",
+      "I15",
+      "I16",
+      "I17",
+      "I19",
+      "I20",
+      "I25",
+      "I33",
+      "IIIf1",
+      "IIa2",
+      "IIb1",
+      "IIg2",
+      "IIh1",
+      "IIi1",
+      "IIj11",
+      "IIj2",
+      "IIj9"
+     ]
+    },
+    "priest_wonders_1826": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 1.371,
+     "group_II_III_per_10k": 2.707,
+     "items_named": [
+      "I01",
+      "I05",
+      "I10",
+      "I15",
+      "I16",
+      "I17",
+      "I19",
+      "I20",
+      "I25",
+      "I33",
+      "IIIf1",
+      "IIb1",
+      "IIb2",
+      "IIg2",
+      "IIh1",
+      "IIi1",
+      "IIj11",
+      "IIj13",
+      "IIj2",
+      "IIj8",
+      "IIj9"
+     ]
+    },
+    "clinton_discourse_and_western_new_york": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 2.238,
+     "group_II_III_per_10k": 2.238,
+     "items_named": [
+      "I15",
+      "I25",
+      "IIa2",
+      "IIb2",
+      "IIh1"
+     ]
+    },
+    "adair_american_indians_1775": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 0.197,
+     "group_II_III_per_10k": 1.035,
+     "items_named": [
+      "I05",
+      "I17",
+      "I25",
+      "I33",
+      "IIIf1",
+      "IIb2",
+      "IIb3",
+      "IIh1",
+      "IIj2",
+      "IIj9"
+     ]
+    },
+    "seaver_jemison_1826": {
+     "world": "american",
+     "register": "narrative",
+     "group_I_per_10k": 0.0,
+     "group_II_III_per_10k": 1.161,
+     "items_named": [
+      "IIb2",
+      "IIb3",
+      "IIh1"
+     ]
+    },
+    "hale_genius_of_oblivion_1823": {
+     "world": "american",
+     "register": "narrative",
+     "group_I_per_10k": 3.168,
+     "group_II_III_per_10k": 1.584,
+     "items_named": [
+      "I10",
+      "I15",
+      "I19",
+      "I25",
+      "IIIf1",
+      "IIj9"
+     ]
+    },
+    "ss-manuscript-story-1885": {
+     "world": "american",
+     "register": "narrative",
+     "group_I_per_10k": 0.236,
+     "group_II_III_per_10k": 5.437,
+     "items_named": [
+      "I25",
+      "IIb2",
+      "IIb3",
+      "IIh1",
+      "IIj11"
+     ]
+    },
+    "gh-1816-late-war": {
+     "world": "american",
+     "register": "narrative",
+     "group_I_per_10k": 0.54,
+     "group_II_III_per_10k": 1.08,
+     "items_named": [
+      "I15",
+      "I19",
+      "I25",
+      "IIIf1",
+      "IIh1",
+      "IIj11",
+      "IIj2",
+      "IIj9"
+     ]
+    },
+    "es-1825-view-of-the-hebrews": {
+     "world": "american",
+     "register": "antiquities",
+     "group_I_per_10k": 5.689,
+     "group_II_III_per_10k": 0.948,
+     "items_named": [
+      "I04",
+      "I09",
+      "I10",
+      "I11",
+      "I15",
+      "I19",
+      "IIa2",
+      "IIb1",
+      "IIh1",
+      "IIj11",
+      "IIj2",
+      "IIj9"
+     ]
+    },
+    "clavigero_history_of_mexico_1787": {
+     "world": "mesoamerica",
+     "register": "chronicle",
+     "group_I_per_10k": 4.19,
+     "group_II_III_per_10k": 8.037,
+     "items_named": [
+      "I01",
+      "I02",
+      "I03",
+      "I04",
+      "I05",
+      "I10",
+      "I15",
+      "I19",
+      "I25",
+      "I33",
+      "IIIa1",
+      "IIIf1",
+      "IIb1",
+      "IIb2",
+      "IId1",
+      "IIh1",
+      "IIi1",
+      "IIj1",
+      "IIj10",
+      "IIj11",
+      "IIj13",
+      "IIj2",
+      "IIj5",
+      "IIj6",
+      "IIj8",
+      "IIj9",
+      "IIl2"
+     ]
+    },
+    "book_of_mormon/all_text": {
+     "world": null,
+     "register": "book",
+     "group_I_per_10k": 0.485,
+     "group_II_III_per_10k": 0.112,
+     "items_named": [
+      "I15",
+      "IIIf1",
+      "IIj11"
+     ]
+    },
+    "book_of_mormon/without_quoted_chapters": {
+     "world": null,
+     "register": "book",
+     "group_I_per_10k": 0.525,
+     "group_II_III_per_10k": 0.04,
+     "items_named": [
+      "I15",
+      "IIj11"
+     ]
+    },
+    "landa_gates_1937": {
+     "world": null,
+     "register": "relacion",
+     "group_I_per_10k": 7.807,
+     "group_II_III_per_10k": 15.613,
+     "items_named": [
+      "I05",
+      "I07",
+      "I10",
+      "I15",
+      "I17",
+      "I19",
+      "I20",
+      "I21",
+      "I24",
+      "I32",
+      "I33",
+      "IIIa1",
+      "IIIf1",
+      "IIa2",
+      "IIb1",
+      "IIb2",
+      "IIg2",
+      "IIh1",
+      "IIi1",
+      "IIj11",
+      "IIj13",
+      "IIj3",
+      "IIj5",
+      "IIj9",
+      "IIl4"
+     ]
+    }
+   },
+   "group_I_by_world": {
+    "american": {
+     "min": 0.0,
+     "max": 5.689,
+     "median": 0.9555,
+     "n": 10
+    },
+    "mesoamerica_chronicle": {
+     "min": 1.025,
+     "max": 4.19,
+     "median": 1.339,
+     "n": 3
+    },
+    "mesoamerica_native": {
+     "min": 4.678,
+     "max": 16.572,
+     "median": 9.504,
+     "n": 5
+    },
+    "near_east": {
+     "min": 0.166,
+     "max": 1.349,
+     "median": 0.809,
+     "n": 5
+    }
+   },
+   "group_II_III_by_world": {
+    "american": {
+     "min": 0.948,
+     "max": 5.437,
+     "median": 1.8900000000000001,
+     "n": 10
+    },
+    "mesoamerica_chronicle": {
+     "min": 2.869,
+     "max": 9.789,
+     "median": 8.037,
+     "n": 3
+    },
+    "mesoamerica_native": {
+     "min": 2.089,
+     "max": 19.777,
+     "median": 7.603,
+     "n": 5
+    },
+    "near_east": {
+     "min": 0.332,
+     "max": 2.008,
+     "median": 0.937,
+     "n": 5
+    }
+   },
+   "book_items": {
+    "all_text": [
+     {
+      "item": "I15",
+      "category": "tools_weapons",
+      "count": 13,
+      "origin": [
+       "KI"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIj11",
+      "category": "tools_weapons",
+      "count": 2,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIIf1",
+      "category": "plants_foods",
+      "count": 1,
+      "origin": [
+       "KIII"
+      ],
+      "allowance": false
+     }
+    ],
+    "without_quoted_chapters": [
+     {
+      "item": "I15",
+      "category": "tools_weapons",
+      "count": 13,
+      "origin": [
+       "KI"
+      ],
+      "allowance": false
+     },
+     {
+      "item": "IIj11",
+      "category": "tools_weapons",
+      "count": 1,
+      "origin": [
+       "KII"
+      ],
+      "allowance": false
+     }
+    ]
+   },
+   "book_placed": "not scored: the held-out check missed its bar"
+  }
+ },
+ "config_sha256": "d5fc58d9097b1f1a10722658f8073b2cc5899ddd62c4ac54e5c9c82b08afcfb2",
+ "commit": "f6ef840bba30220e7b8b8b54f0b39bac3e7da86d"
+}
