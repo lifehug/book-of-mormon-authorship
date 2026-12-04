@@ -1,0 +1,363 @@
+{
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-134). second setting",
+ "check": {
+  "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-134). second setting",
+  "answers": {
+   "jobs": 8,
+   "answered": 8,
+   "open": 0,
+   "unreadable": 0
+  },
+  "right": 31,
+  "of": 32,
+  "bar": 29,
+  "switched": 7,
+  "switching": 8,
+  "switch_bar": 7,
+  "misses": [
+   {
+    "item": "grizzly bear teeth",
+    "setting": "second",
+    "key": "ATTESTED",
+    "answer": "NOT_ATTESTED_THERE_THEN"
+   }
+  ],
+  "passed": true
+ },
+ "answers": {
+  "code": {
+   "jobs": 140,
+   "answered": 140,
+   "open": 0,
+   "unreadable": 0
+  },
+  "use": {
+   "jobs": 108,
+   "answered": 108,
+   "open": 0,
+   "unreadable": 0
+  }
+ },
+ "passages_scored": 140,
+ "words_scored": 42000,
+ "settings": {
+  "first": {
+   "setting": "Mesoamerica, about 600 BC to AD 421 (the book's main narrative; the Jaredite record in Ether begins much earlier)",
+   "codes": {
+    "ATTESTED": 525,
+    "CANNOT_TELL": 495,
+    "NOT_ATTESTED_THERE_THEN": 219
+   },
+   "per_10k": {
+    "all": 52.14,
+    "things": 29.05,
+    "with_names": 34.05,
+    "own_words": 52.14
+   },
+   "ci95_per_10k": {
+    "all": [
+     44.05,
+     60.71
+    ],
+    "things": [
+     22.62,
+     36.67
+    ],
+    "with_names": [
+     26.9,
+     41.43
+    ],
+    "own_words": [
+     43.33,
+     60.48
+    ]
+   }
+  },
+  "second": {
+   "setting": "eastern North America: the Mississippi and Ohio valleys and the Great Lakes region (the 'heartland' setting), about 600 BC to AD 421 (the book's main narrative; the Jaredite record in Ether begins much earlier)",
+   "codes": {
+    "ATTESTED": 353,
+    "CANNOT_TELL": 595,
+    "NOT_ATTESTED_THERE_THEN": 291
+   },
+   "per_10k": {
+    "all": 69.29,
+    "things": 48.1,
+    "with_names": 54.52,
+    "own_words": 69.29
+   },
+   "ci95_per_10k": {
+    "all": [
+     60.0,
+     79.05
+    ],
+    "things": [
+     39.29,
+     57.14
+    ],
+    "with_names": [
+     45.48,
+     64.52
+    ],
+    "own_words": [
+     59.52,
+     79.29
+    ]
+   }
+  }
+ },
+ "changed": [
+  {
+   "item": "king",
+   "first": "ATTESTED",
+   "second": "NOT_ATTESTED_THERE_THEN",
+   "n": 20
+  },
+  {
+   "item": "army",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 11
+  },
+  {
+   "item": "wilderness",
+   "first": "CANNOT_TELL",
+   "second": "ATTESTED",
+   "n": 8
+  },
+  {
+   "item": "armies",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 8
+  },
+  {
+   "item": "king",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 7
+  },
+  {
+   "item": "city",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 7
+  },
+  {
+   "item": "epistle",
+   "first": "CANNOT_TELL",
+   "second": "NOT_ATTESTED_THERE_THEN",
+   "n": 7
+  },
+  {
+   "item": "record",
+   "first": "ATTESTED",
+   "second": "NOT_ATTESTED_THERE_THEN",
+   "n": 6
+  },
+  {
+   "item": "records",
+   "first": "ATTESTED",
+   "second": "NOT_ATTESTED_THERE_THEN",
+   "n": 6
+  },
+  {
+   "item": "land",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 5
+  },
+  {
+   "item": "silver",
+   "first": "NOT_ATTESTED_THERE_THEN",
+   "second": "ATTESTED",
+   "n": 5
+  },
+  {
+   "item": "servant",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 5
+  },
+  {
+   "item": "sea",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 5
+  },
+  {
+   "item": "cities",
+   "first": "ATTESTED",
+   "second": "NOT_ATTESTED_THERE_THEN",
+   "n": 5
+  },
+  {
+   "item": "ruler",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 4
+  },
+  {
+   "item": "earth",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 4
+  },
+  {
+   "item": "church",
+   "first": "CANNOT_TELL",
+   "second": "NOT_ATTESTED_THERE_THEN",
+   "n": 4
+  },
+  {
+   "item": "wilderness",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 4
+  },
+  {
+   "item": "city",
+   "first": "ATTESTED",
+   "second": "NOT_ATTESTED_THERE_THEN",
+   "n": 4
+  },
+  {
+   "item": "judges",
+   "first": "NOT_ATTESTED_THERE_THEN",
+   "second": "CANNOT_TELL",
+   "n": 4
+  },
+  {
+   "item": "earth",
+   "first": "CANNOT_TELL",
+   "second": "ATTESTED",
+   "n": 4
+  },
+  {
+   "item": "armies",
+   "first": "ATTESTED",
+   "second": "NOT_ATTESTED_THERE_THEN",
+   "n": 4
+  },
+  {
+   "item": "government",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 4
+  },
+  {
+   "item": "house of israel",
+   "first": "NOT_ATTESTED_THERE_THEN",
+   "second": "CANNOT_TELL",
+   "n": 3
+  },
+  {
+   "item": "tower",
+   "first": "CANNOT_TELL",
+   "second": "NOT_ATTESTED_THERE_THEN",
+   "n": 3
+  },
+  {
+   "item": "seashore",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 3
+  },
+  {
+   "item": "captives",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 2
+  },
+  {
+   "item": "blood",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 2
+  },
+  {
+   "item": "prophet",
+   "first": "NOT_ATTESTED_THERE_THEN",
+   "second": "CANNOT_TELL",
+   "n": 2
+  },
+  {
+   "item": "holy one of israel",
+   "first": "NOT_ATTESTED_THERE_THEN",
+   "second": "CANNOT_TELL",
+   "n": 2
+  },
+  {
+   "item": "lord",
+   "first": "NOT_ATTESTED_THERE_THEN",
+   "second": "CANNOT_TELL",
+   "n": 2
+  },
+  {
+   "item": "rod",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 2
+  },
+  {
+   "item": "bread",
+   "first": "NOT_ATTESTED_THERE_THEN",
+   "second": "CANNOT_TELL",
+   "n": 2
+  },
+  {
+   "item": "nation",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 2
+  },
+  {
+   "item": "wives",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 2
+  },
+  {
+   "item": "eye",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 2
+  },
+  {
+   "item": "servants",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 2
+  },
+  {
+   "item": "kingdom",
+   "first": "ATTESTED",
+   "second": "NOT_ATTESTED_THERE_THEN",
+   "n": 2
+  },
+  {
+   "item": "land",
+   "first": "CANNOT_TELL",
+   "second": "ATTESTED",
+   "n": 2
+  },
+  {
+   "item": "famine",
+   "first": "ATTESTED",
+   "second": "CANNOT_TELL",
+   "n": 2
+  }
+ ],
+ "changed_counts": {
+  "ATTESTED->CANNOT_TELL": 165,
+  "ATTESTED->NOT_ATTESTED_THERE_THEN": 62,
+  "CANNOT_TELL->ATTESTED": 48,
+  "CANNOT_TELL->NOT_ATTESTED_THERE_THEN": 58,
+  "NOT_ATTESTED_THERE_THEN->ATTESTED": 7,
+  "NOT_ATTESTED_THERE_THEN->CANNOT_TELL": 41
+ },
+ "config_sha256": "9c04e192d77a5166df0c75f26aa39296b90efab34bf86cb835867337f71e376f",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "a8fd250d58214c183d38b6fc45d2d7569d813ecf"
+}
