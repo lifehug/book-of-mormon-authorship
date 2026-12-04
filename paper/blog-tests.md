@@ -637,10 +637,29 @@ Edmund Spenser, and James Macpherson's *Ossian*). For each list, a simple model 
 patterns. Then the question: which list does each Book of Mormon name look most like? Invented names
 scored the same way are the comparison the earlier work lacked at this size.
 
+Then two more steps. First, sounds instead of letters. Every list was rewritten in one set of 26
+sounds, by rules that follow each list's own convention: English spelling read as an English reader
+would say it, Hebrew and Akkadian as scholars transliterate them, Egyptian the way Egyptologists say
+their consonant-only spellings aloud, Nahuatl in Spanish colonial spelling, Maya in the epigraphers'
+alphabet. "Joshua" becomes *joxua*, the inscription name Ḥašab-Yahū becomes *haxabyahu*, the
+Egyptian ꜥnḫ becomes *anez*. The rules are in the code and anyone can change them. This is Wilcox's
+idea, sounds rather than spellings, rebuilt with open tools.
+
+Second, a fairer invention baseline. Swift and Spenser did not write scripture. The better
+comparison is the people who wrote in Bible style in the 1810s and 1820s, the Book of Mormon's
+nearest neighbours. Seven such books are held, and the same rule pulled every name from each.
+
 **The check.** Two. Names held out of each list had to be sorted back into their own list well
 above chance. And a spelling check, which turned out to decide what the test can say. King James
 names were rewritten the way scholars transcribe Hebrew. If the method sorts by language, they
 should still go to the King James list.
+
+The sound version had one more check before those two. The English rules were set against the
+Carnegie Mellon pronouncing dictionary, which is open and gives how many names are said. For the
+690 King James names it holds, the rules gave the same consonants 93 percent of the time; for 717
+census first names, 94 percent. The bar was 75.[[ref:data/lab/names/sounds.json]] Where they
+differ it is mostly Greek and Latin names said the modern way: "Caesar" as *seezer*, "Cornelius"
+with a *y*.
 
 **When it failed, and what changed.** The held-out check missed twice on the English-spelled lists
 before it passed. First (49 percent against a bar of 50), census given names kept going to King
@@ -656,6 +675,29 @@ what language they come from. Comparing "Nephi" in 1830 English spelling with a 
 scholarly transcription is not a fair comparison, so the test draws no conclusion about Hebrew,
 Egyptian, Maya or Aztec. Stripping names down to consonants did not rescue it.
 
+Sounds did not rescue it either, and the way they failed is the useful part. In sounds, the
+held-out check passed: names went back to their own list 59 percent of the time, among 11 lists.
+But the King James names in scholarly dress still went mostly to the Hebrew inscriptions, 47
+percent, and only 8.5 percent to the King James list.[[ref:data/lab/names/sounds.json]] The
+coarser version, with sounds merged into Dolgopolsky's ten classes as linguists do to compare words
+across languages, did no better (10 percent) and also missed the held-out bar.
+
+| King James names, as scholars transcribe the Hebrew | Sent to the King James list | Sent to the Hebrew inscriptions |
+| --- | --- | --- |
+| Letters (the first design) | 7.6% | 46.9% |
+| Sounds | 8.5% | 46.8% |
+| Sound classes | 10.0% | 42.7% |
+
+<!-- fig:bom108_spelling -->
+
+So this was not only spelling. A Bible name said in English is a different sound from the same name
+said in Hebrew: *joxua* against *yahoxu*, *jeremia* against *yarimyahu*. The English forms came
+through Greek and Latin, and they sound like it. And the model did recognise Hebrew as Hebrew: given
+Bible names in their Hebrew sounds, it sent them to the Hebrew inscriptions. What it cannot do is
+see through the English form to the Hebrew behind it, and nothing working on English forms can. A
+Hebrew name brought into English the King James way would sound like a King James name, not like a
+Hebrew one.
+
 **The result.** What can be compared fairly is lists that are all in English spelling.[[ref:data/lab/names/result.json]]
 
 <!-- fig:bom108_closest -->
@@ -665,8 +707,30 @@ Egyptian, Maya or Aztec. Stripping names down to consonants did not rescue it.
 | Book of Mormon, non-biblical | 55% | 20% | 11% |
 | Spalding, Swift and Ossian together | 19% | 23% | 33% |
 | Book of Mormon names with letters shuffled | 38% | 16% | 14% |
+| *The Chronicles of Eri* (1822), invented names | 18% | 24% | 31% |
 
-The book's names look like King James names far more than three other authors' invented names do.
+The book's names look like King James names far more than other authors' invented names do. The
+new row is the fairest comparison: a Bible-style book of the 1820s that presents itself as an
+ancient record translated, and invents its own names.[[ref:data/lab/names/sounds.json]]
+
+Most Bible-style books of the period did not invent names at all. Of the seven held from 1811 to
+1830, five name only real people and places of their day. *The Late War* (1816) gives 66 names the
+rule had not seen before, and they are Tecumseh, Pensacola, Bladensburgh and the ships *Guerriere*
+and *Epervier*. *The Chronicles of Andrew* (1815) names the Creek towns of the war it tells. One
+book, *The First Book of the Chronicles of John* (1812), yields none. Only Roger O'Connor's *The
+Chronicles of Eri* coins names on the Book of Mormon's scale: 265, such as Ardfear, Feargus,
+Cathluan and Breoccean, built from Irish. Here they are beside the book's.
+
+| Book | Names not in any list the rule checks | Examples |
+| --- | --- | --- |
+| Book of Mormon (1830) | 163 | Nephi, Moroni, Zarahemla, Coriantumr |
+| *The Chronicles of Eri* (1822) | 265 | Ardfear, Feargus, Cathluan, Breoccean |
+| *The Late War* (1816) | 66 (real places, people and ships) | Tecumseh, Pensacola, Bladensburgh |
+| *The Chronicles of Andrew* (1815) | 8 (real Creek towns and people) | Tallapoosa, Oakfusky, Packenham |
+| *History of Anti-Christ* (1811) | 5 (church offices and a real heretic) | Cerenthius, Dominic |
+| *The Book of Nullification* (1830) | 9 (real places and political words) | Coosawhatchie, Nullifier |
+| *A Chronicle of the Chiefs of Muttonville* (1830) | 3 | Houndsburg, Lemmy, Nabby |
+| *The First Book of the Chronicles of John* (1812) | 0 | none |
 The shuffled row matters: the letters alone, in any order, already send 38 percent to King James;
 their order adds the rest. Jaredite names, Nephite names and place names all come out alike, just
 over half to King James in each group.
@@ -676,25 +740,38 @@ James name? Nephi, Lehi and Laban are that close.
 
 <!-- fig:bom108_edits -->
 
-The Book of Mormon has 58 percent. Spalding has 35, Ossian 33, Spenser 14, Swift none. For scale,
-real King James names held out of the list score 82.
+The Book of Mormon has 58 percent. Spalding has 35, Ossian 33, *Eri* 26, Spenser 14, Swift none.
+For scale, real King James names held out of the list score 82.[[ref:data/lab/names/sounds.json]]
+
+**Wilcox's measure, in sounds.** Wilcox and colleagues took the chance of each sound in each place
+in a name, measured against ordinary English, and compared lists by those profiles. They found the
+Book of Mormon's names far from Spalding's and near real names. Rebuilt in sounds with the
+dictionary's English words as the base, the same holds: the book's profile is 0.012 from the
+census first names and 0.046 from Spalding's. But it is just as near to *Eri*'s invented names,
+0.011.[[ref:data/lab/names/sounds.json]] On this measure, invented names from a Bible-style book of
+1822 look as "real" as real ones. Spalding's few names (42) are simply unusual; they do not stand for
+invented names in general.
 
 **What it means, and what it doesn't.** The names follow one clear habit: closeness to King James
-names, much more than other inventors' names do. That cuts against the claim that the names are
-unlike anything a fiction writer would produce; they are not random, and they are not like
-Spalding's or Swift's.
+names, much more than other inventors' names do, including the one Bible-style book of the 1820s
+that coined names of its own. That cuts against the claim that the names are unlike anything a
+fiction writer would produce; they are not random, and they are not like Spalding's, Swift's or
+O'Connor's. And Wilcox's measure, the sound profile against English, does not tell real names from
+invented ones once a Bible-style inventor is in the comparison.
 
 But the habit fits both readings equally well. Someone steeped in the King James Bible, inventing
 names, would produce it. So would Hebrew names brought into English in the King James way of
 spelling them. The test cannot tell those apart, because King James spelling is both the model an
 inventor would copy and the convention a translator would follow. It is a test of letters, not
 sounds, and it has nothing to say about Egyptian, Maya or Aztec, since those lists are in other
-spelling systems.
+spelling systems. Writing every list in sounds showed why: the King James forms are not just
+spellings of Hebrew names but English sounds, and a name brought into English the King James way
+carries them whatever its origin. For the ancient lists to be compared fairly, they would have to be
+put into King James dress first, by the King James translators' own habits, and then compared with
+the book.
 
-**What's left.** Put every list into one spelling, or into sounds, so the ancient lists can be
-compared fairly; Wilcox's sound-based method, rebuilt with an open transcription, would do that.
-And a better invention baseline than Swift's: the made-up names in the Bible-style books of the
-1810s and 1820s, which are held.
+Late Period Egyptian names from Trismegistos are being fetched and will be added to the sound
+comparison when the fetch finishes.
 
 ### The Great Lakes place names (BOM-110)
 
@@ -1346,10 +1423,82 @@ counted, not a different answer.
   same 1802 edition (the scan's counts are kept beside it in the results file). Even then I find 4
   "lest ... should" against his 14, and I cannot say why.
 
-Two of his features I did not count: agentive "of" ("commanded of the Lord"), which needs the agent
-judged a person by reading each case, and the "-th" plural after nouns ("men drinketh"), which
-needs the subject of each verb found. "Plural was" and impersonals ("it supposeth me") have no
-published counts to compare; my counts are 5 and 22 in the Book of Mormon and none in the four books.
+"Plural was" and impersonals ("it supposeth me") have no published counts to compare; my counts are 5
+and 22 in the Book of Mormon and none in the four books.
+
+**The last two features, read case by case.** Two of Carmack's features no rule could count. One is
+agentive "of": naming the doer of a passive with "of" where later English uses "by" ("Moses was
+commanded of the Lord"). Whether a phrase is that, or just "of" in another sense ("composed of",
+"accused of", "numbered of them"), takes reading. The other is the "-th" plural: "-th" on a verb
+whose subject is plural, or "I", "we" or "ye", as in "men drinketh damnation". Finding the subject
+takes reading too.
+
+The readings expect different things. On the tight view, a text given in the English of the 1500s
+and 1600s would use both at that period's rates, and would not simply copy the King James Bible's
+habits. A Bible-style writer of the 1820s would be expected to use agentive "of" where the Bible
+does, and the "-th" plural hardly at all, since by 1800 it had almost gone even from writers who
+imitated the Bible.
+
+So a program found every candidate: every word in "-ed" before "of" or "by", 1,751 of them, and
+every verb in "-eth" not right after "he", "she" or "it", 10,242 of them, in the book, the King
+James Bible and Carmack's four Bible-style books. An AI model read each one and said what it was.
+This is simulated judging, by a model, not a person. Before it read any real passage it was given 54
+sentences I had written with known answers. On the "-th" sentences it first got 28 of 30, but two
+of six plural nouns wrong, short of the bar I had set for each kind. Both misses were collective
+nouns ("the wicked seeketh", "the people murmureth"), which in King James English often take a
+singular verb, so the sentences were mine to fix: the instructions now say a collective noun counts
+as singular unless the passage treats it as plural, the two sentences were replaced, and the second
+check got 30 of 30. On agentive "of" it got 23 of 24.
+
+Reading the cases it counted, I still found plain mistakes: 51 King James "numbered of" ("those that
+were numbered of them", where "of" picks out a group), "begged of", "demanded of". So every case it
+counted, and 200 of the rest for each feature, were read again by a second, different model, blind
+to the first. They agreed well but not perfectly: kappa 0.54 on agentive "of" and 0.65 on the "-th"
+plural. A case counts below only if both readings count it.[[ref:data/lab/reruns/emode_syntax/two_features.json]]
+Of the 200 they had not counted, the second reading would have counted 8 for agentive "of" and none
+for the "-th" plural, so little is missed.
+
+Each row is one text. "Of" share: of the passives whose doer is a living being, the share naming it
+with "of". The "-th" plural is a count, then how many of those follow a noun, then the rate per
+10,000 words.
+
+<!-- fig:bom119_agentive -->
+
+| Text | Agentive "of", Carmack | Agentive "of", both readings | "-th" plural, Carmack | "-th" plural, both readings | of which after a noun | "-th" plural per 10,000 words |
+| --- | --- | --- | --- | --- | --- | --- |
+| King James Bible | 72% (sample, size not published) | 69% (146 of 213) | not published | 20 | 15 | 0.2 |
+| Book of Mormon (1830) | 46% (sample, size not published) | 28% (59 of 212) | close to 150 | 186 | 78 | 6.9 |
+| *American Chronicles* (1775) | 0% (of about 10) | 0% (0 of 4) | 5 | 10 | 2 | 6.8 |
+| *The American Revolution* (1793) | 7% (3 of 43) | 7% (5 of 70) | 2 | 4 | 3 | 0.8 |
+| *First Book of Napoleon* (1809) | 15% (4 of 27) | 16% (4 of 25) | 0 | 1 | 1 | 0.4 |
+| *The Late War* (1816) | 2.5% (1 of 40) | 0% (0 of 77) | 0 | 0 | 0 | 0.0 |
+
+Carmack also counts "commanded of" and "commanded by". The book has 10 and 3 (his 9 and 3); the King
+James Bible 0 and 3 (his 0 and 4).[[ref:data/lab/reruns/emode_syntax/two_features.json]] By the
+margins set for his other features, 12 of these 15 published figures come back. The three that do
+not:
+
+- *The book's agentive "of".* I find 28 percent, against his 46. His figure is an estimate from
+  Skousen's sampling, "systematic but incomplete", of a size not published; mine reads every case.
+  I cannot say where the difference lies. Either way the book sits between the King James Bible
+  (69) and the four Bible-style books together (5 percent, 9 of 176).
+- *The book's "-th" plural.* I find 186 in the 1830 printing, against his "close to 150" in
+  Skousen's earliest text. Mine counts "I saith" and "thou ... dwelleth" as he says the feature
+  should, but I cannot check his list.
+- *Leacock's "-th" plural.* I find 10, against his 5. His five are all among mine. The other five are
+  "thou" with "-eth" ("Why boasteth thyself, thou tyrant") and "as doth the Canadians", which his
+  definition would include but his count does not.
+
+Here are the two features side by side, one real case from each text where both readings agree.[[ref:data/lab/reruns/emode_syntax/two_features_examples.json]]
+
+| Text | Agentive "of" | "-th" plural after a noun |
+| --- | --- | --- |
+| Book of Mormon (1830) | "having been highly **favored of** the Lord in all my days" (1 Nephi, 1830 p. 5) | "but men **drinketh** damnation to their own souls" (Mosiah, 1830 p. 160) |
+| King James Bible | "Come in, thou **blessed of** the LORD" (Genesis 24:31) | "where moth and rust **doth** corrupt" (Matthew 6:19) |
+| *American Chronicles* (1775) | none found | "these letters in mine hand **witnesseth** sore against them" |
+| *The American Revolution* (1793) | "was **beloved of** the people" | "and the rulers **causeth** them to err" |
+| *First Book of Napoleon* (1809) | "is **despised of** men" | "there springeth and **divergeth** four mighty branches" |
+| *The Late War* (1816) | none found | none found |
 
 What holds is the shape. On every feature I could count, the Book of Mormon is far from both the
 King James Bible and the Bible-style books, in his counts and in mine. Where I can count his
@@ -1399,16 +1548,25 @@ King James Bible and from the Bible-style books, in his counts and in mine. They
 "did" rate, and as the check showed, most do not date a book. But a writer imitating the Bible would
 have had to find them somewhere other than the Bible.
 
+The last two features, read case by case, say the same with one turn. Agentive "of" is a King James
+habit, and the book has less of it than the Bible (28 percent against 69) but five times as much as
+the Bible-style books of 1775 to 1816. And it uses it with other verbs: "commanded of the Lord" ten
+times, which the King James Bible never says. A writer copying the Bible would be expected to copy
+the Bible's verbs. The "-th" plural is the turn. The book uses it more than 30 times as often as the King James
+Bible, which is the part Carmack stresses. But John Leacock's *American Chronicles* of 1775 uses it
+at the same rate, 6.8 per 10,000 words against the book's 6.9, though in a book of only 15,000 words.
+So a Bible-style writer of the 1770s did reach the book's rate on this feature, as *Eri* did on
+"did". The three later books, of 1793 to 1816, come nowhere near.
+
 It does not tell who composed the text or how. Several limits apply. The past-tense count is made by
 a program and is about 12 percent short of Carmack's hand count of "did". The kinds of "did" were
 read by an AI model from samples of 40 to 120 passages a book (simulated judging), after it passed
-the check on sentences with a known answer. Which of the 29 later books
+the check on sentences with a known answer. Agentive "of" and the "-th" plural were read case by
+case by two AI models, not by a person; the counts are the cases both agree on, and the two agree
+only moderately (kappa 0.54 and 0.65). Both features are counted in the 1830 printing, not in
+Skousen's earliest text, which Carmack used. Which of the 29 later books
 are reprints was judged from their titles and their authors' dates, not by reading them. And the
 library is thin between 1700 and 1780, about 3,500 books against more than 175,000 after 1780.
-
-**What's left.** Count the two of Carmack's features that no rule here could count: agentive "of"
-("commanded of the Lord") and the "-th" plural after nouns ("men drinketh"). Each needs every case
-read, in the book, the King James Bible and his four Bible-style books.
 
 ### Heard or copied? The manuscript's corrections (BOM-127)
 
