@@ -604,6 +604,15 @@ _RECEIVED = {
     "spiritteachings00moseiala": ("ia", f"{IA}/details/spiritteachings00moseiala"),
     "sorrytaleastory00currgoog": ("ia", f"{IA}/details/sorrytaleastory00currgoog"),
     "hopetrueblood00wort": ("ia", f"{IA}/details/hopetrueblood00wort"),
+    # 2026-12-04 (BOM-125 What's left): the free texts of Hales's own sixteen (Dialogue 52/2,
+    # 2019, Table 1), and the whole of Oahspe (1942 printing).
+    "cu31924031447737": ("ia", f"{IA}/details/cu31924031447737"),  # Moses, Spirit-Identity
+    "clothedwithsun00king": ("ia", f"{IA}/details/clothedwithsun00king"),  # Kingsford, 1889
+    "cu31924022985299": ("ia", f"{IA}/details/cu31924022985299"),  # Flournoy, India to Mars
+    "dwellerontwoplan00oli": ("ia", f"{IA}/details/dwellerontwoplan00oli"),  # Oliver, 1905
+    "in.ernet.dli.2015.21218": ("ia", f"{IA}/details/in.ernet.dli.2015.21218"),  # Benner
+    "scriptsofcleopha0000cumm": ("ia", f"{IA}/details/scriptsofcleopha0000cumm"),  # Cummins 1928
+    "thewordsofjehovih": ("ia", f"{IA}/details/thewordsofjehovih"),  # Oahspe, 1942 printing
 }
 
 
@@ -818,6 +827,11 @@ def _sources() -> list[dict]:
     for name, (kind, url) in _RECEIVED.items():
         terms = PD + (" (scan and OCR text)" if kind == "ia" else "; Project Gutenberg")
         add(name, "received", "BOM-125", kind, url, terms)
+    # Lorber's Great Gospel of John, volume 1, in a modern English translation posted free on the
+    # Internet Archive (the translation's copyright is not stated): private copy, numbers only.
+    add("ggj.01_201909", "received", "BOM-125", "ia", f"{IA}/details/ggj.01_201909",
+        "modern English translation of a public-domain German original (1851-64); translation's "
+        "copyright not stated; free on the Internet Archive; private copy", True)  # fmt: skip
     add("urantia_book_1955_v1.22_txt.zip", "received", "BOM-125", "file",
         "https://www.urantia.org/sites/default/files/book/en/uf-eng-001-1955-1.22-txt.zip",
         "Urantia Foundation, offered free; the US copyright was held invalid (Michael Foundation, "

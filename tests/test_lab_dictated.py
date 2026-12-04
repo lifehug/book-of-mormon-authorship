@@ -94,3 +94,21 @@ def test_settings_are_in_the_config_and_not_in_the_code() -> None:
     assert T["outside_share"] > T["inside_share"]
     assert len(T["received"]) >= T["min_received"]
     assert set(T["known_grade_order"]) <= set(T["known_files"])
+
+
+def test_src_reads_private_paths_as_given_and_others_under_the_lab_disk() -> None:
+    assert str(D._src("data/private/lab/x.txt")) == "data/private/lab/x.txt"
+    assert str(D._src("sources/received/x.txt")).endswith("data/corpus/lab/sources/received/x.txt")
+
+
+def test_hales_sixteen_is_his_table_in_order_with_a_status_each() -> None:
+    h = T["hales_sixteen"]
+    assert len(h) == 16
+    assert list(h)[0].startswith("lorber") and list(h)[-1].startswith("walsch")
+    for held, files, _words in h.values():
+        assert (held == "held") == bool(files)
+
+
+def test_grade_stats_on_a_small_text() -> None:
+    g = D.grade_stats(doc("It came to pass. And he went with the king."))
+    assert g["words"] == 10 and g["sentences"] == 2 and g["words_per_sentence"] == 5.0

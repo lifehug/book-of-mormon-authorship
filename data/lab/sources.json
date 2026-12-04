@@ -569,6 +569,16 @@
   "tests": "BOM-99 BOM-105",
   "url": "https://archive.org/details/ancientmodernmic00stra"
  },
+ "ancientmonuments00squi": {
+  "bytes": 1053218,
+  "date": "2026-12-04",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/ancientmonuments00squi",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text; Squier and Davis, Ancient Monuments, 1848)",
+  "tests": "BOM-115",
+  "url": "https://archive.org/details/ancientmonuments00squi"
+ },
  "apocrypha_kjv.txt": {
   "bytes": 834880,
   "date": "2026-11-20",
@@ -602,6 +612,16 @@
   "tests": "BOM-108",
   "url": "https://aleph.pglaf.org/5/6/6/5668/5668.txt"
  },
+ "archaeologiaamerv1amer": {
+  "bytes": 778666,
+  "date": "2026-12-04",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/archaeologiaamerv1amer",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text; Archaeologia Americana 1, 1820, with Atwater's Ohio survey)",
+  "tests": "BOM-115",
+  "url": "https://archive.org/details/archaeologiaamerv1amer"
+ },
  "asjp_v21": {
   "bytes": 16238442,
   "date": "2026-11-20",
@@ -611,6 +631,16 @@
   "terms": "CC BY 4.0",
   "tests": "BOM-117",
   "url": "https://zenodo.org/api/records/16736409"
+ },
+ "astatisticaland00bailgoog": {
+  "bytes": 1009189,
+  "date": "2026-12-04",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/astatisticaland00bailgoog",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text; Juarros, Kingdom of Guatemala, tr. Baily, London 1823)",
+  "tests": "BOM-115",
+  "url": "https://archive.org/details/astatisticaland00bailgoog"
  },
  "aztec_glyphs_personal": {
   "bytes": 11214047,
@@ -1164,6 +1194,16 @@
   "tests": "BOM-117",
   "url": "https://raw.githubusercontent.com/clics/clics3/master/clics3-network.gml.zip"
  },
+ "clothedwithsun00king": {
+  "bytes": 624741,
+  "date": "2026-12-04",
+  "group": "received",
+  "path": "data/corpus/lab/sources/received/clothedwithsun00king",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-125",
+  "url": "https://archive.org/details/clothedwithsun00king"
+ },
  "codeofhandsomela01hand": {
   "bytes": 408239,
   "date": "2026-11-18",
@@ -1185,6 +1225,16 @@
   "tests": "BOM-117",
   "url": "https://raw.githubusercontent.com/KELLIA/dictionary/master/xml/Comprehensive_Coptic_Lexicon-v1.2-2020.xml"
  },
+ "cu31924022985299": {
+  "bytes": 737908,
+  "date": "2026-12-04",
+  "group": "received",
+  "path": "data/corpus/lab/sources/received/cu31924022985299",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-125",
+  "url": "https://archive.org/details/cu31924022985299"
+ },
  "cu31924029268617": {
   "bytes": 7485375,
   "date": "2026-11-27",
@@ -1194,6 +1244,36 @@
   "terms": "public domain (scan and OCR text; Boothroyd's version, one-volume reprint, 1853)",
   "tests": "BOM-133",
   "url": "https://archive.org/details/cu31924029268617"
+ },
+ "cu31924031447737": {
+  "bytes": 225847,
+  "date": "2026-12-04",
+  "group": "received",
+  "path": "data/corpus/lab/sources/received/cu31924031447737",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-125",
+  "url": "https://archive.org/details/cu31924031447737"
+ },
+ "cu31924104075308": {
+  "bytes": 528473,
+  "date": "2026-12-04",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/cu31924104075308",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text; Squier, Aboriginal Monuments of New-York, 1850)",
+  "tests": "BOM-115",
+  "url": "https://archive.org/details/cu31924104075308"
+ },
+ "cu31924104077353": {
+  "bytes": 45360,
+  "date": "2026-12-04",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/cu31924104077353",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text; Whittlesey, Descriptions of Ancient Works in Ohio, 1850)",
+  "tests": "BOM-115",
+  "url": "https://archive.org/details/cu31924104077353"
  },
  "dahpn_all.json": {
   "bytes": 4550715,
@@ -1229,6 +1309,30 @@
   "tests": "BOM-112",
   "url": "https://cdn.interpreterfoundation.org/jnlpdf/dale-v32-2019-pp77-186-PDF.pdf"
  },
+ "day_social_life_hebrews_1901": {
+  "bytes": 473386,
+  "date": "2026-12-04",
+  "group": "setting",
+  "note": "archive.org's own OCR text of the same scan (day_social_life_hebrews_1901_pdf), fetched by the AI agent with curl 2026-12-04; 71,803 words; the Israel checklist for BOM-112 is drawn from it",
+  "path": "data/corpus/lab/sources/setting/day_social_life_hebrews_1901/sociallifeofhebr00dayeuoft_djvu.txt",
+  "sha256": "ce69fe04d63cdbb122c29467e2f216b71b86929c43b2b2d03f9e25c3663741f0",
+  "state": "fetched",
+  "terms": "public domain (1901; archive.org: NOT_IN_COPYRIGHT)",
+  "tests": "BOM-112",
+  "url": "https://archive.org/download/sociallifeofhebr00dayeuoft/sociallifeofhebr00dayeuoft_djvu.txt"
+ },
+ "day_social_life_hebrews_1901_pdf": {
+  "bytes": 13297978,
+  "date": "2026-12-04",
+  "group": "setting",
+  "note": "Edward Day, The Social Life of the Hebrews (Scribner, Semitic Series, 1901); University of Toronto copy; fetched by the AI agent with curl 2026-12-04 for BOM-112's Israel checklist; whole scan",
+  "path": "data/corpus/lab/sources/setting/day_social_life_hebrews_1901/sociallifeofhebr00dayeuoft.pdf",
+  "sha256": "4cc64ff24ab2646d5bcf6011b884a097598122fa9da5a9cf387277e064ed22c4",
+  "state": "fetched",
+  "terms": "public domain (1901; archive.org: NOT_IN_COPYRIGHT)",
+  "tests": "BOM-112",
+  "url": "https://archive.org/download/sociallifeofhebr00dayeuoft/sociallifeofhebr00dayeuoft.pdf"
+ },
  "de_manhar_zohar_bereshith_1900": {
   "bytes": 1820158,
   "date": "2026-11-29",
@@ -1262,6 +1366,16 @@
   "tests": "BOM-103",
   "url": "https://archive.org/details/delusionsanalysi00camp"
  },
+ "descriptionofrui00roan": {
+  "bytes": 265258,
+  "date": "2026-12-04",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/descriptionofrui00roan",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text; Del Rio, Ruins near Palenque, London 1822)",
+  "tests": "BOM-115",
+  "url": "https://archive.org/details/descriptionofrui00roan"
+ },
  "discoursedel00clinton": {
   "bytes": 161356,
   "date": "2026-11-20",
@@ -1271,6 +1385,16 @@
   "terms": "public domain (scan and OCR text)",
   "tests": "BOM-109 BOM-111 BOM-112 BOM-114 BOM-115",
   "url": "https://archive.org/details/discoursedel00clinton"
+ },
+ "dli.ministry.14219": {
+  "bytes": 5141883,
+  "date": "2026-12-04",
+  "group": "commentary",
+  "path": "data/corpus/lab/sources/commentary/dli.ministry.14219",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-122",
+  "url": "https://archive.org/details/dli.ministry.14219"
  },
  "dplace_sccs": {
   "bytes": 76164010,
@@ -1313,6 +1437,16 @@
   "terms": "copyright the authors; private copy",
   "tests": "BOM-107",
   "url": "https://aclanthology.org/W17-0205.pdf"
+ },
+ "dwellerontwoplan00oli": {
+  "bytes": 1044065,
+  "date": "2026-12-04",
+  "group": "received",
+  "path": "data/corpus/lab/sources/received/dwellerontwoplan00oli",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-125",
+  "url": "https://archive.org/details/dwellerontwoplan00oli"
  },
  "echoes_and_evidences_2002.pdf": {
   "bytes": 12736759,
@@ -1649,6 +1783,16 @@
   "terms": "CC BY 4.0",
   "tests": "BOM-110 BOM-116",
   "url": "https://download.geonames.org/export/dump/featureCodes_en.txt"
+ },
+ "ggj.01_201909": {
+  "bytes": 1457008,
+  "date": "2026-12-04",
+  "group": "received",
+  "path": "data/private/lab/sources/received/ggj.01_201909",
+  "state": "fetched",
+  "terms": "modern English translation of a public-domain German original (1851-64); translation's copyright not stated; posted free on the Internet Archive; private copy",
+  "tests": "BOM-125",
+  "url": "https://archive.org/details/ggj.01_201909"
  },
  "gibbon_decline_and_fall_1.txt": {
   "bytes": 1820460,
@@ -2143,6 +2287,26 @@
   "tests": "BOM-130,BOM-135",
   "url": "derived"
  },
+ "in.ernet.dli.2015.21218": {
+  "bytes": 222246,
+  "date": "2026-12-04",
+  "group": "received",
+  "path": "data/corpus/lab/sources/received/in.ernet.dli.2015.21218",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-125",
+  "url": "https://archive.org/details/in.ernet.dli.2015.21218"
+ },
+ "in.ernet.dli.2015.218309": {
+  "bytes": 5167648,
+  "date": "2026-12-04",
+  "group": "commentary",
+  "path": "data/corpus/lab/sources/commentary/in.ernet.dli.2015.218309",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-122",
+  "url": "https://archive.org/details/in.ernet.dli.2015.218309"
+ },
  "index.htm": {
   "bytes": 6322,
   "date": "2026-11-18",
@@ -2314,6 +2478,66 @@
   "terms": "public domain (1914)",
   "tests": "BOM-109",
   "url": "https://archive.org/download/mexicanarchaeolo00joycuoft/mexicanarchaeolo00joycuoft_djvu.txt"
+ },
+ "js_letter_1831_02_22_harris": {
+  "bytes": 288052,
+  "date": "2026-12-04",
+  "group": "js_letters",
+  "path": "data/private/lab/sources/js_letters/js_letter_1831_02_22_harris",
+  "state": "fetched",
+  "terms": "copyright Intellectual Reserve; private, not redistributed",
+  "tests": "BOM-104",
+  "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-martin-harris-22-february-1831/1"
+ },
+ "js_letter_1833_05_02_partridge": {
+  "bytes": 418807,
+  "date": "2026-12-04",
+  "group": "js_letters",
+  "path": "data/private/lab/sources/js_letters/js_letter_1833_05_02_partridge",
+  "state": "fetched",
+  "terms": "copyright Intellectual Reserve; private, not redistributed",
+  "tests": "BOM-104",
+  "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-edward-partridge-2-may-1833/1"
+ },
+ "js_letter_1833_09_04_jaques": {
+  "bytes": 846882,
+  "date": "2026-12-04",
+  "group": "js_letters",
+  "path": "data/private/lab/sources/js_letters/js_letter_1833_09_04_jaques",
+  "state": "fetched",
+  "terms": "copyright Intellectual Reserve; private, not redistributed",
+  "tests": "BOM-104",
+  "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-vienna-jaques-4-september-1833/1"
+ },
+ "js_letter_1838_12_16_church": {
+  "bytes": 1560475,
+  "date": "2026-12-04",
+  "group": "js_letters",
+  "path": "data/private/lab/sources/js_letters/js_letter_1838_12_16_church",
+  "state": "fetched",
+  "terms": "copyright Intellectual Reserve; private, not redistributed",
+  "tests": "BOM-104",
+  "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-the-church-in-caldwell-county-missouri-16-december-1838/1"
+ },
+ "js_letter_1844_06_23_emma": {
+  "bytes": 441869,
+  "date": "2026-12-04",
+  "group": "js_letters",
+  "path": "data/private/lab/sources/js_letters/js_letter_1844_06_23_emma",
+  "state": "fetched",
+  "terms": "copyright Intellectual Reserve; private, not redistributed",
+  "tests": "BOM-104",
+  "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-23-june-1844/1"
+ },
+ "js_letter_1844_06_27_browning": {
+  "bytes": 190550,
+  "date": "2026-12-04",
+  "group": "js_letters",
+  "path": "data/private/lab/sources/js_letters/js_letter_1844_06_27_browning",
+  "state": "fetched",
+  "terms": "copyright Intellectual Reserve; private, not redistributed",
+  "tests": "BOM-104",
+  "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-orville-browning-27-june-1844/1"
  },
  "kestemont2015_hildegard.pdf": {
   "bytes": 1635544,
@@ -2972,6 +3196,18 @@
   "tests": "BOM-104",
   "url": "http://www.SidneyRigdon.com/RigWrit/RigWrit3.htm"
  },
+ "miller_great_isaiah_scroll": {
+  "bytes": 722257,
+  "date": "2026-12-04",
+  "group": "isaiah_scroll",
+  "note": "Fetched by the agent with curl on 2026-12-04 (User-Agent bom-authorship-research/1.0, 1 s apart): Miller's word-for-word English translation of the Great Isaiah Scroll 1QIsa-a (qa-tran.htm, the whole scroll with chapter and verse marks), the scroll directory, the introduction, and the 54 column pages (qum-1 to qum-54, each with the column's Q/M variant notes). HTML only; the page images were not fetched. Witness for BOM-122's ancient-witness test.",
+  "path": "data/private/lab/sources/isaiah_scroll",
+  "sha256": "e5ab2b26bfc46d4e07855525aaf54f9a9451d757ebd5ab3005eb24cebc85f7e7",
+  "state": "fetched",
+  "terms": "copyright Fred P. Miller 2001 (all text and translation); freely offered online; private copy, not redistributed",
+  "tests": "BOM-122",
+  "url": "https://ao.net/~fmoeller/qa-tran.htm"
+ },
  "milton_paradise_lost.txt": {
   "bytes": 461083,
   "date": "2026-11-21",
@@ -3071,6 +3307,16 @@
   "terms": "public domain",
   "tests": "BOM-116",
   "url": "https://aleph.pglaf.org/2/5/5/4/25547/25547-0.txt"
+ },
+ "moundbuildersbei00macl": {
+  "bytes": 462875,
+  "date": "2026-12-04",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/moundbuildersbei00macl",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text; MacLean, The Mound Builders, 1879)",
+  "tests": "BOM-115",
+  "url": "https://archive.org/details/moundbuildersbei00macl"
  },
  "mrssouthcottswor01soutiala": {
   "bytes": 1546077,
@@ -3321,6 +3567,30 @@
   "tests": "BOM-116",
   "url": "https://zenodo.org/api/records/4322979"
  },
+ "palmyra_papers_ocr": {
+  "bytes": 1761789,
+  "date": "2026-12-04",
+  "group": "palmyra_papers",
+  "note": "Tesseract (--psm 3) text of every page image of the 19 PALMYRA_FREEMAN_*.pdf scans, one folder per issue, page-NNN.txt in PDF page order; made by python -m lab.combinations_palmyra ocr on 2026-12-04",
+  "path": "data/corpus/lab/sources/palmyra_papers/ocr",
+  "sha256": "7aca4673d12a1de1de9203af53dcfa12ddf7d57cb7b4147e4884981ab23222f9",
+  "state": "fetched",
+  "terms": "public domain (derived from the 1829 Palmyra Freeman scans)",
+  "tests": "BOM-123",
+  "url": "derived"
+ },
+ "parry2020_preserved_in_translation_ch1_chiasmus.pdf": {
+  "bytes": 4007183,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Parry, Preserved in Translation (RSC 2020), chapter 1 Chiasmus (page https://rsc.byu.edu/preserved-translation/chiasmus). Fetched by an agent with curl 2026-12-04 for BOM-107. Parry's 2007 complete list (https://scholarsarchive.byu.edu/mi/61) is behind a Cloudflare check and was not fetched.",
+  "path": "data/private/lab/sources/papers/parry2020_preserved_in_translation_ch1_chiasmus.pdf",
+  "sha256": "f07288b6ce5a62477e5403e0b70f932d8e301e97ef1c11c2dec3d4b09d73477e",
+  "state": "fetched",
+  "terms": "copyright BYU Religious Studies Center; free online; private copy",
+  "tests": "BOM-107",
+  "url": "https://rsc.byu.edu/sites/default/files/pub_content/pdf/1%20Chiasmus.pdf"
+ },
  "paul1982_manchester_library.pdf": {
   "bytes": 306191,
   "date": "2026-11-22",
@@ -3484,6 +3754,42 @@
   "terms": "public domain; a summary",
   "tests": "BOM-109 BOM-111 BOM-112 BOM-114 BOM-115",
   "url": "https://aleph.pglaf.org/5/6/5/5/56550/56550-8.txt"
+ },
+ "pratt_1835_shameful_outrage.pdf": {
+  "bytes": 1184527,
+  "date": "2026-12-04",
+  "group": "pratt",
+  "note": "Fetched by the agent with curl (project User-Agent) on 2026-12-04 from the LatterDayTruth.org author list (Pratt, entry 'A Short Account of a Shameful Outrage', 11 pp.); scan by Morris Heide with Acrobat's OCR layer; the whole pamphlet, sections 1-4. Phipps 1977 used sections 1-3.",
+  "path": "data/private/lab/sources/pratt/pratt_1835_shameful_outrage.pdf",
+  "sha256": "49d926a2ac9b2d7755a5cf96026e37b8d2a4cc1d66703462265b4e8eb9dde5fe",
+  "state": "fetched",
+  "terms": "LatterDayTruth.org digital edition, copyright 2016 LatterDayTruth.org: free to download and cite, not to be redistributed or re-hosted; private copy",
+  "tests": "BOM-104",
+  "url": "https://www.latterdaytruth.org/pdf/100974.pdf"
+ },
+ "pratt_1835_shameful_outrage.pdftotext.txt": {
+  "bytes": 30987,
+  "date": "2026-12-04",
+  "group": "pratt",
+  "note": "derived from pratt_1835_shameful_outrage.pdf: pdftotext -layout of the PDF's own OCR layer (poor)",
+  "path": "data/private/lab/sources/pratt/pratt_1835_shameful_outrage.pdftotext.txt",
+  "sha256": "3dcac3bfa9ed44e111492ffb6d823584ec06b0aa96e7754519928fc73f88b4f8",
+  "state": "fetched",
+  "terms": "LatterDayTruth.org digital edition, copyright 2016 LatterDayTruth.org: free to download and cite, not to be redistributed or re-hosted; private copy",
+  "tests": "BOM-104",
+  "url": "derived"
+ },
+ "pratt_1835_shameful_outrage.tesseract.txt": {
+  "bytes": 29067,
+  "date": "2026-12-04",
+  "group": "pratt",
+  "note": "derived from pratt_1835_shameful_outrage.pdf: pdftoppm -r 400 -gray then tesseract 5 (eng) page by page, concatenated; the text the BOM-104 rerun reads",
+  "path": "data/private/lab/sources/pratt/pratt_1835_shameful_outrage.tesseract.txt",
+  "sha256": "879778d0e7b45bbf2005fb8f3e968abc450949ab954e955d8a72d49fa0c8f50f",
+  "state": "fetched",
+  "terms": "LatterDayTruth.org digital edition, copyright 2016 LatterDayTruth.org: free to download and cite, not to be redistributed or re-hosted; private copy",
+  "tests": "BOM-104",
+  "url": "derived"
  },
  "prescott_conquest_of_mexico_1843/historyofconques01pres_0_djvu.txt": {
   "bytes": 1039107,
@@ -3789,6 +4095,16 @@
   "tests": "BOM-125",
   "url": "https://aleph.pglaf.org/4/7/471/471-0.txt"
  },
+ "scriptsofcleopha0000cumm": {
+  "bytes": 726736,
+  "date": "2026-12-04",
+  "group": "received",
+  "path": "data/corpus/lab/sources/received/scriptsofcleopha0000cumm",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-125",
+  "url": "https://archive.org/details/scriptsofcleopha0000cumm"
+ },
  "seaborn_symzonia_1820.txt": {
   "bytes": 264054,
   "date": "2026-12-02",
@@ -4074,6 +4390,16 @@
   "terms": "CC BY-SA 4.0",
   "tests": "BOM-108",
   "url": "https://github.com/robertrouse/theographic-bible-metadata"
+ },
+ "thewordsofjehovih": {
+  "bytes": 4002796,
+  "date": "2026-12-04",
+  "group": "received",
+  "path": "data/corpus/lab/sources/received/thewordsofjehovih",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-125",
+  "url": "https://archive.org/details/thewordsofjehovih"
  },
  "thompson_epic_of_gilgamish_1928": {
   "bytes": 310325,
@@ -4380,6 +4706,42 @@
   "terms": "copyright 1986 Signature Books, posted with the author's permission; free to read; private copy",
   "tests": "BOM-109",
   "url": "https://user.xmission.com/~research/central/vogel6.htm"
+ },
+ "vogel1989_anti_masonick_bible.pdf": {
+  "bytes": 2135927,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Dan Vogel, 'Mormonism's \"Anti-Masonick Bible\"', John Whitmer Historical Association Journal 9 (1989): 17-30 (JSTOR https://www.jstor.org/stable/43200831). 14-page scan, no text layer, linked as 'PDF' from the B. H. Roberts Foundation record (signed, expiring file link); fetched by the AI with curl on 2026-12-04. Vogel's newspaper examples are in note 3, p. 18.",
+  "path": "data/private/lab/sources/papers/vogel1989_anti_masonick_bible.pdf",
+  "sha256": "0a3e78e926bc82574b7e9c3c1ee4e1a55606381cf76e99e169ff8fe1f5d0e1d1",
+  "state": "fetched",
+  "terms": "copyright the author / John Whitmer Historical Association; scan offered free by the B. H. Roberts Foundation; private copy",
+  "tests": "BOM-123",
+  "url": "https://bhroberts.org/records/2ftKjf-0SFdak/dan_vogel_argues_that_the_book_of_mormon_reflects_19th_century_anti_masonic_sentiment_its_earliest_readers_interpreted_the_secret_combinations_as_being_anti_masonic"
+ },
+ "vogel1989_anti_masonick_bible.tesseract.txt": {
+  "bytes": 58024,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Tesseract 5 OCR of vogel1989_anti_masonick_bible.pdf (pdftoppm -r 300 -gray, then tesseract per page), 2026-12-04",
+  "path": "data/private/lab/sources/papers/vogel1989_anti_masonick_bible.tesseract.txt",
+  "sha256": "067141ea457c1b5f010b67f47df29030e3154e39c5752978e378c668d3d34c60",
+  "state": "fetched",
+  "terms": "derived from a copyrighted article; private",
+  "tests": "BOM-123",
+  "url": "derived"
+ },
+ "welch1969_chiasmus_in_the_book_of_mormon.pdf": {
+  "bytes": 692504,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Welch 1969, BYU Studies 10/1 (landing page https://scholarsarchive.byu.edu/byusq/vol10/iss1/10). Fetched by an agent with curl 2026-12-04 for BOM-107 (published chiasms as test items).",
+  "path": "data/private/lab/sources/papers/welch1969_chiasmus_in_the_book_of_mormon.pdf",
+  "sha256": "cda243532b4c09570c022faa07c9ff4c906750e7c9d5d3dc2885f1a7c91ba7a5",
+  "state": "fetched",
+  "terms": "copyright BYU Studies; archived by Book of Mormon Central with permission; private copy",
+  "tests": "BOM-107",
+  "url": "https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/welch/2015-10-21/john_w._welch_chiasmus_in_the_book_of_mormon_1969.pdf"
  },
  "welch1995_chiasmus_criteria.pdf": {
   "bytes": 2045804,

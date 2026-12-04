@@ -1868,6 +1868,24 @@ lab:                              # the research lab (exploratory tooling; reads
       brothers_revealed_knowledge: [revealed, 0, [sources/prophets/ARevealedKnowledgeOfThePropheciesAndTimes/text.txt]]
     received_added:                # added after the first result (owner, 2026-11-23); scored only by `run-added`, beside result.json, never replacing it
       urantia_book_1955: [channelled, 0, [sources/received/urantia_1955/UF-ENG-001-1955-1.22.txt]]
+    hales_sixteen:                 # 2026-12-04 (card 2026-12-04-dictated-more): Hales 2019, Table 1, in his order; name: [held, files (under data/corpus/lab, or data/private/... as is), Hales's word count]; scored only by `run-more`
+      lorber_great_gospel_of_john: [held, [data/private/lab/sources/received/ggj.01_201909/text.txt], null]   # volume 1, a modern English translation
+      davis_principles_of_nature: [held, [sources/received/principlesofnatu00davi/text.txt], 340000]
+      newbrough_oahspe: [held, [sources/received/thewordsofjehovih/text.txt], 298840]   # the whole book, 1942 printing
+      moses_spirit_identity: [held, [sources/received/cu31924031447737/text.txt], 37532]
+      dowling_aquarian_gospel: [held, [sources/received/aquarian_gospel_levi_1908.txt], 84940]
+      kingsford_clothed_with_the_sun: [held, [sources/received/clothedwithsun00king/text.txt], 89670]
+      flournoy_india_to_mars: [held, [sources/received/cu31924022985299/text.txt], 122000]
+      oliver_dweller_on_two_planets: [held, [sources/received/dwellerontwoplan00oli/text.txt], 161463]
+      benner_impersonal_life: [held, [sources/received/in.ernet.dli.2015.21218/text.txt], 79670]
+      cayce_readings: ["not held: the readings are held by the Edgar Cayce Foundation; no single text", [], null]
+      curran_sorry_tale: [held, [sources/received/sorrytaleastory00currgoog/text.txt], 264000]
+      urantia_book: [held, [sources/received/urantia_1955/UF-ENG-001-1955-1.22.txt], 650070]
+      cummins_scripts_of_cleophas: [held, [sources/received/scriptsofcleopha0000cumm/text.txt], 128986]
+      roberts_seth_material: ["not held: in copyright (1970)", [], 95480]
+      schucman_course_in_miracles: ["not held: copyright contested; the owner's decision, as for Urantia", [], 413230]
+      walsch_conversations_with_god: ["not held: in copyright (1995)", [], 69130]
+    parts_sizes: [5000, 20000]     # 2026-12-04: the book's own parts (its books), scored at these window sizes
     translations:                  # control 2: genuine translations of the period (Koran is also in the received set)
       josephus_antiquities_whiston: [sources/names/josephus_antiquities_whiston.txt]
       josephus_wars_whiston: [sources/names/josephus_wars_whiston.txt]

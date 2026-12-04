@@ -1,0 +1,4248 @@
+{
+ "known_answer": {
+  "order": {
+   "texts": {
+    "mcguffey_first": {
+     "words": 7548,
+     "mean": {
+      "types_5000": 807.0,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4207629415685403,
+      "names_all": 42.0,
+      "names_rep2": 24.0,
+      "sentence_len": 10.095141700404858,
+      "clause_len": 8.6280276816609,
+      "fk_grade": 1.8769139393939405,
+      "callbacks": 0.0024,
+      "kjv_share": 0.0074
+     }
+    },
+    "mcguffey_second": {
+     "words": 17074,
+     "mean": {
+      "types_5000": 1242.3333333333333,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4967414648596608,
+      "names_all": 61.333333333333336,
+      "names_rep2": 20.333333333333332,
+      "sentence_len": 12.921370322452992,
+      "clause_len": 10.616492601896558,
+      "fk_grade": 3.861524685789597,
+      "callbacks": 0.004666666666666667,
+      "kjv_share": 0.008
+     }
+    },
+    "mcguffey_third": {
+     "words": 25921,
+     "mean": {
+      "types_5000": 1171.75,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.47051133081537433,
+      "names_all": 42.0,
+      "names_rep2": 14.75,
+      "sentence_len": 14.15980940855528,
+      "clause_len": 11.89320277950392,
+      "fk_grade": 4.662882871874775,
+      "callbacks": 0.0,
+      "kjv_share": 0.013900000000000001
+     }
+    },
+    "mcguffey_fourth": {
+     "words": 63787,
+     "mean": {
+      "types_5000": 1500.4166666666667,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.519299414944827,
+      "names_all": 55.166666666666664,
+      "names_rep2": 16.416666666666668,
+      "sentence_len": 14.128576171115325,
+      "clause_len": 12.022211679641325,
+      "fk_grade": 5.542126379160472,
+      "callbacks": 0.0007999999999999999,
+      "kjv_share": 0.026616666666666667
+     }
+    },
+    "mcguffey_fifth": {
+     "words": 98577,
+     "mean": {
+      "types_5000": 1608.0,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.5337287269495667,
+      "names_all": 99.25,
+      "names_rep2": 20.583333333333332,
+      "sentence_len": 15.336025169054722,
+      "clause_len": 12.312216194622742,
+      "fk_grade": 6.901954638546606,
+      "callbacks": 0.0004333333333333333,
+      "kjv_share": 0.0212
+     }
+    },
+    "mcguffey_sixth": {
+     "words": 137333,
+     "mean": {
+      "types_5000": 1673.1666666666667,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.5376525586906613,
+      "names_all": 126.75,
+      "names_rep2": 30.166666666666668,
+      "sentence_len": 18.755221865662495,
+      "clause_len": 14.093447340940793,
+      "fk_grade": 9.08634731617262,
+      "callbacks": 0.0014666666666666665,
+      "kjv_share": 0.027516666666666665
+     }
+    },
+    "gibbon_vol1": {
+     "words": 262654,
+     "mean": {
+      "types_5000": 1636.9166666666667,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.5502246537806413,
+      "names_all": 174.66666666666666,
+      "names_rep2": 48.083333333333336,
+      "sentence_len": 16.37115318901939,
+      "clause_len": 13.926503823957285,
+      "fk_grade": 10.326757149656302,
+      "callbacks": 0.004566666666666667,
+      "kjv_share": 0.01065
+     }
+    }
+   },
+   "not_attempted": {},
+   "spearman": {
+    "types_5000": 0.9286,
+    "mattr": 0.9643,
+    "sentence_len": 0.9286,
+    "clause_len": 0.9643,
+    "fk_grade": 1.0
+   },
+   "passes": {
+    "types_5000": true,
+    "mattr": true,
+    "sentence_len": true,
+    "clause_len": true,
+    "fk_grade": true
+   }
+  },
+  "names": {
+   "books": 36,
+   "variants": {
+    "names_all": {
+     "spearman": 0.9882,
+     "median_ratio": 1.1241,
+     "passes": true
+    },
+    "names_rep2": {
+     "spearman": 0.9705,
+     "median_ratio": 0.5153,
+     "passes": false
+    }
+   },
+   "per_book": {
+    "1 Chronicles": {
+     "words": 20490,
+     "ours_all": 1136,
+     "ours_rep2": 456,
+     "theographic": 1501
+    },
+    "1 Corinthians": {
+     "words": 9489,
+     "ours_all": 39,
+     "ours_rep2": 19,
+     "theographic": 28
+    },
+    "1 Kings": {
+     "words": 24645,
+     "ours_all": 258,
+     "ours_rep2": 132,
+     "theographic": 266
+    },
+    "1 Samuel": {
+     "words": 25194,
+     "ours_all": 198,
+     "ours_rep2": 99,
+     "theographic": 181
+    },
+    "2 Chronicles": {
+     "words": 26156,
+     "ours_all": 309,
+     "ours_rep2": 147,
+     "theographic": 378
+    },
+    "2 Corinthians": {
+     "words": 6077,
+     "ours_all": 32,
+     "ours_rep2": 12,
+     "theographic": 20
+    },
+    "2 Kings": {
+     "words": 23645,
+     "ours_all": 271,
+     "ours_rep2": 138,
+     "theographic": 260
+    },
+    "2 Samuel": {
+     "words": 20771,
+     "ours_all": 261,
+     "ours_rep2": 132,
+     "theographic": 257
+    },
+    "Acts": {
+     "words": 24326,
+     "ours_all": 267,
+     "ours_rep2": 131,
+     "theographic": 225
+    },
+    "Daniel": {
+     "words": 11645,
+     "ours_all": 56,
+     "ours_rep2": 33,
+     "theographic": 38
+    },
+    "Deuteronomy": {
+     "words": 28418,
+     "ours_all": 153,
+     "ours_rep2": 77,
+     "theographic": 138
+    },
+    "Ecclesiastes": {
+     "words": 5590,
+     "ours_all": 5,
+     "ours_rep2": 2,
+     "theographic": 3
+    },
+    "Esther": {
+     "words": 5715,
+     "ours_all": 69,
+     "ours_rep2": 24,
+     "theographic": 50
+    },
+    "Exodus": {
+     "words": 32774,
+     "ours_all": 127,
+     "ours_rep2": 65,
+     "theographic": 117
+    },
+    "Ezekiel": {
+     "words": 39451,
+     "ours_all": 139,
+     "ours_rep2": 80,
+     "theographic": 157
+    },
+    "Ezra": {
+     "words": 7466,
+     "ours_all": 303,
+     "ours_rep2": 104,
+     "theographic": 365
+    },
+    "Genesis": {
+     "words": 38574,
+     "ours_all": 444,
+     "ours_rep2": 204,
+     "theographic": 471
+    },
+    "Hebrews": {
+     "words": 6903,
+     "ours_all": 46,
+     "ours_rep2": 21,
+     "theographic": 35
+    },
+    "Hosea": {
+     "words": 5186,
+     "ours_all": 47,
+     "ours_rep2": 17,
+     "theographic": 44
+    },
+    "Isaiah": {
+     "words": 37088,
+     "ours_all": 184,
+     "ours_rep2": 79,
+     "theographic": 183
+    },
+    "Jeremiah": {
+     "words": 42768,
+     "ours_all": 235,
+     "ours_rep2": 128,
+     "theographic": 267
+    },
+    "Job": {
+     "words": 18125,
+     "ours_all": 32,
+     "ours_rep2": 17,
+     "theographic": 20
+    },
+    "John": {
+     "words": 19135,
+     "ours_all": 98,
+     "ours_rep2": 56,
+     "theographic": 69
+    },
+    "Joshua": {
+     "words": 18991,
+     "ours_all": 419,
+     "ours_rep2": 192,
+     "theographic": 521
+    },
+    "Judges": {
+     "words": 19071,
+     "ours_all": 229,
+     "ours_rep2": 136,
+     "theographic": 234
+    },
+    "Leviticus": {
+     "words": 24621,
+     "ours_all": 27,
+     "ours_rep2": 12,
+     "theographic": 24
+    },
+    "Luke": {
+     "words": 26011,
+     "ours_all": 185,
+     "ours_rep2": 66,
+     "theographic": 178
+    },
+    "Mark": {
+     "words": 15199,
+     "ours_all": 102,
+     "ours_rep2": 46,
+     "theographic": 79
+    },
+    "Matthew": {
+     "words": 23731,
+     "ours_all": 154,
+     "ours_rep2": 96,
+     "theographic": 137
+    },
+    "Nehemiah": {
+     "words": 10517,
+     "ours_all": 375,
+     "ours_rep2": 150,
+     "theographic": 548
+    },
+    "Numbers": {
+     "words": 32980,
+     "ours_all": 407,
+     "ours_rep2": 185,
+     "theographic": 359
+    },
+    "Proverbs": {
+     "words": 15076,
+     "ours_all": 12,
+     "ours_rep2": 4,
+     "theographic": 10
+    },
+    "Psalms": {
+     "words": 43773,
+     "ours_all": 119,
+     "ours_rep2": 52,
+     "theographic": 89
+    },
+    "Revelation": {
+     "words": 12003,
+     "ours_all": 65,
+     "ours_rep2": 28,
+     "theographic": 44
+    },
+    "Romans": {
+     "words": 9436,
+     "ours_all": 81,
+     "ours_rep2": 24,
+     "theographic": 67
+    },
+    "Zechariah": {
+     "words": 6448,
+     "ours_all": 68,
+     "ours_rep2": 28,
+     "theographic": 58
+    }
+   }
+  },
+  "planted": {
+   "hosts": {
+    "gibbon_vol1": {
+     "callbacks": {
+      "recovered_median": 1.0042,
+      "runs": [
+       1.004,
+       1.004,
+       1.004,
+       1.0,
+       1.008,
+       1.0,
+       0.975,
+       1.004,
+       0.971,
+       1.004
+      ]
+     },
+     "kjv_share": {
+      "recovered_median": 1.0042,
+      "runs": [
+       1.004,
+       1.004,
+       0.983,
+       1.004,
+       1.0,
+       1.004,
+       1.0,
+       1.0,
+       1.008,
+       1.004
+      ]
+     }
+    },
+    "mcguffey_sixth": {
+     "callbacks": {
+      "recovered_median": 1.0,
+      "runs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.967,
+       1.004,
+       1.0,
+       1.0,
+       0.967,
+       1.0
+      ]
+     },
+     "kjv_share": {
+      "recovered_median": 1.0,
+      "runs": [
+       1.004,
+       1.004,
+       0.958,
+       0.983,
+       1.0,
+       1.0,
+       1.0,
+       1.008,
+       0.946,
+       0.954
+      ]
+     }
+    }
+   },
+   "passes": {
+    "callbacks": true,
+    "kjv_share": true
+   }
+  },
+  "measure_passes": {
+   "types_5000": true,
+   "types_10000": true,
+   "types_20000": true,
+   "mattr": true,
+   "sentence_len": true,
+   "clause_len": true,
+   "fk_grade": true,
+   "names_all": true,
+   "names_rep2": false,
+   "callbacks": true,
+   "kjv_share": true
+  },
+  "kept": [
+   "types_5000",
+   "types_10000",
+   "types_20000",
+   "mattr",
+   "sentence_len",
+   "clause_len",
+   "fk_grade",
+   "names_all",
+   "callbacks",
+   "kjv_share"
+  ],
+  "dropped": [
+   "names_rep2"
+  ]
+ },
+ "scored": true,
+ "measures": [
+  "types_5000",
+  "types_10000",
+  "types_20000",
+  "mattr",
+  "sentence_len",
+  "clause_len",
+  "fk_grade",
+  "names_all",
+  "callbacks",
+  "kjv_share"
+ ],
+ "hales_sixteen": {
+  "lorber_great_gospel_of_john": {
+   "status": "held",
+   "hales_words": null,
+   "our_words": 250816
+  },
+  "davis_principles_of_nature": {
+   "status": "held",
+   "hales_words": 340000,
+   "our_words": 338049
+  },
+  "newbrough_oahspe": {
+   "status": "held",
+   "hales_words": 298840,
+   "our_words": 680817
+  },
+  "moses_spirit_identity": {
+   "status": "held",
+   "hales_words": 37532,
+   "our_words": 37495
+  },
+  "dowling_aquarian_gospel": {
+   "status": "held",
+   "hales_words": 84940,
+   "our_words": 134878
+  },
+  "kingsford_clothed_with_the_sun": {
+   "status": "held",
+   "hales_words": 89670,
+   "our_words": 89924
+  },
+  "flournoy_india_to_mars": {
+   "status": "held",
+   "hales_words": 122000,
+   "our_words": 118302
+  },
+  "oliver_dweller_on_two_planets": {
+   "status": "held",
+   "hales_words": 161463,
+   "our_words": 156010
+  },
+  "benner_impersonal_life": {
+   "status": "held",
+   "hales_words": 79670,
+   "our_words": 32936
+  },
+  "cayce_readings": {
+   "status": "not held: the readings are held by the Edgar Cayce Foundation; no single text",
+   "hales_words": null
+  },
+  "curran_sorry_tale": {
+   "status": "held",
+   "hales_words": 264000,
+   "our_words": 269258
+  },
+  "urantia_book": {
+   "status": "held",
+   "hales_words": 650070,
+   "our_words": 1103930
+  },
+  "cummins_scripts_of_cleophas": {
+   "status": "held",
+   "hales_words": 128986,
+   "our_words": 127321
+  },
+  "roberts_seth_material": {
+   "status": "not held: in copyright (1970)",
+   "hales_words": 95480
+  },
+  "schucman_course_in_miracles": {
+   "status": "not held: copyright contested; the owner's decision, as for Urantia",
+   "hales_words": 413230
+  },
+  "walsch_conversations_with_god": {
+   "status": "not held: in copyright (1995)",
+   "hales_words": 69130
+  }
+ },
+ "whole_1830": {
+  "words": 268258,
+  "sentences": 6820,
+  "words_per_sentence": 39.33,
+  "fk_grade": 15.53
+ },
+ "whole_1920": {
+  "words": 267495,
+  "sentences": 7627,
+  "words_per_sentence": 35.07,
+  "fk_grade": 13.89,
+  "verses": 6598,
+  "hales_reported": "Lexile 1150, which he equates with about grade 11"
+ },
+ "oahspe": {
+  "first_volume_1882": 90578,
+  "whole_1942": 680817
+ },
+ "sizes": {
+  "20000": {
+   "book": {
+    "words": 268258,
+    "windows": 12,
+    "mean": {
+     "types_5000": 756.4166666666666,
+     "types_10000": 1129.25,
+     "types_20000": 1678.8333333333333,
+     "mattr": 0.3568919286190451,
+     "names_all": 74.0,
+     "names_rep2": 45.666666666666664,
+     "sentence_len": 39.55243448861601,
+     "clause_len": 19.46553428094568,
+     "fk_grade": 15.640346162668102,
+     "callbacks": 0.07164166666666667,
+     "kjv_share": 0.2429916666666667
+    },
+    "sd": {
+     "types_5000": 34.01726388797668,
+     "types_10000": 50.476141979066796,
+     "types_20000": 124.11199732011357,
+     "mattr": 0.011146702276482047,
+     "names_all": 16.541957672426914,
+     "names_rep2": 8.574097708514378,
+     "sentence_len": 3.579498224719646,
+     "clause_len": 1.5491441577982008,
+     "fk_grade": 1.5610241478403801,
+     "callbacks": 0.03230143420213956,
+     "kjv_share": 0.08768357582635969
+    }
+   },
+   "book_1920": {
+    "words": 267495,
+    "windows": 12,
+    "mean": {
+     "types_5000": 754.0,
+     "types_10000": 1122.4166666666667,
+     "types_20000": 1659.8333333333333,
+     "mattr": 0.3571906910756713,
+     "names_all": 69.0,
+     "names_rep2": 44.166666666666664,
+     "sentence_len": 35.307952218322534,
+     "clause_len": 19.965466140793776,
+     "fk_grade": 13.997325783398667,
+     "callbacks": 0.07134166666666666,
+     "kjv_share": 0.24334166666666668
+    },
+    "sd": {
+     "types_5000": 32.54926336270216,
+     "types_10000": 50.19318739237488,
+     "types_20000": 123.57245451617247,
+     "mattr": 0.010899042432507517,
+     "names_all": 16.34847782739198,
+     "names_rep2": 8.547549710917513,
+     "sentence_len": 2.4499875629386216,
+     "clause_len": 1.8449708369000477,
+     "fk_grade": 1.1403228387160185,
+     "callbacks": 0.03316302591560046,
+     "kjv_share": 0.0882613341506948
+    }
+   },
+   "hales": {
+    "lorber_great_gospel_of_john": {
+     "words": 250816,
+     "windows": 11,
+     "mean": {
+      "types_5000": 1144.6363636363637,
+      "types_10000": 1799.1818181818182,
+      "types_20000": 2806.181818181818,
+      "mattr": 0.48171989315233255,
+      "names_all": 97.45454545454545,
+      "names_rep2": 55.63636363636363,
+      "sentence_len": 22.707741364095053,
+      "clause_len": 18.70057080600009,
+      "fk_grade": 9.775802417291013,
+      "callbacks": 0.024181818181818183,
+      "kjv_share": 0.026918181818181817
+     },
+     "sd": {
+      "types_5000": 95.2956166119646,
+      "types_10000": 162.40555297268514,
+      "types_20000": 230.34618216146677,
+      "mattr": 0.016759243327357308,
+      "names_all": 18.938656955357928,
+      "names_rep2": 10.84686800207993,
+      "sentence_len": 2.423852953584629,
+      "clause_len": 1.8209493134693835,
+      "fk_grade": 0.7597829968119878,
+      "callbacks": 0.005505782084648497,
+      "kjv_share": 0.008490031587905688
+     }
+    },
+    "davis_principles_of_nature": {
+     "words": 338049,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1148.0833333333333,
+      "types_10000": 1731.5833333333333,
+      "types_20000": 2624.5,
+      "mattr": 0.4605609455925337,
+      "names_all": 63.5,
+      "names_rep2": 28.583333333333332,
+      "sentence_len": 27.240534084652506,
+      "clause_len": 21.588907603567062,
+      "fk_grade": 14.92087589764616,
+      "callbacks": 0.006816666666666666,
+      "kjv_share": 0.013254166666666666
+     },
+     "sd": {
+      "types_5000": 158.55280642184303,
+      "types_10000": 266.71382632236214,
+      "types_20000": 371.44643563433823,
+      "mattr": 0.021386481791184915,
+      "names_all": 51.80645800389263,
+      "names_rep2": 29.134354395809186,
+      "sentence_len": 1.845960222724928,
+      "clause_len": 1.8049281259941903,
+      "fk_grade": 0.9492122237559456,
+      "callbacks": 0.00466492391701249,
+      "kjv_share": 0.00823281842642143
+     }
+    },
+    "newbrough_oahspe": {
+     "words": 680817,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1241.0833333333333,
+      "types_10000": 1930.8333333333333,
+      "types_20000": 2961.4166666666665,
+      "mattr": 0.47648697502692167,
+      "names_all": 253.08333333333334,
+      "names_rep2": 77.0,
+      "sentence_len": 18.810381491553258,
+      "clause_len": 13.314401489057929,
+      "fk_grade": 8.059468047820031,
+      "callbacks": 0.006591666666666667,
+      "kjv_share": 0.04110833333333334
+     },
+     "sd": {
+      "types_5000": 107.23759375867922,
+      "types_10000": 173.78713904362917,
+      "types_20000": 192.23492177935609,
+      "mattr": 0.016515336078965704,
+      "names_all": 130.78953136681665,
+      "names_rep2": 33.333030301652876,
+      "sentence_len": 4.944448183831592,
+      "clause_len": 2.734762312873643,
+      "fk_grade": 1.9445873877743616,
+      "callbacks": 0.0033448626370310127,
+      "kjv_share": 0.010439976343871957
+     }
+    },
+    "moses_spirit_identity": {
+     "words": 37495,
+     "windows": 1,
+     "mean": {
+      "types_5000": 1391.0,
+      "types_10000": 2126.0,
+      "types_20000": 3595.0,
+      "mattr": 0.5126028408799549,
+      "names_all": 201.0,
+      "names_rep2": 57.0,
+      "sentence_len": 19.06794258373206,
+      "clause_len": 16.2,
+      "fk_grade": 9.676718967495223,
+      "callbacks": 0.0038,
+      "kjv_share": 0.01345
+     },
+     "sd": {
+      "types_5000": null,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": null,
+      "names_all": null,
+      "names_rep2": null,
+      "sentence_len": null,
+      "clause_len": null,
+      "fk_grade": null,
+      "callbacks": null,
+      "kjv_share": null
+     }
+    },
+    "dowling_aquarian_gospel": {
+     "words": 134878,
+     "windows": 6,
+     "mean": {
+      "types_5000": 1063.5,
+      "types_10000": 1615.6666666666667,
+      "types_20000": 2403.1666666666665,
+      "mattr": 0.432781754781806,
+      "names_all": 191.83333333333334,
+      "names_rep2": 91.83333333333333,
+      "sentence_len": 20.491184670165044,
+      "clause_len": 13.923404130970887,
+      "fk_grade": 7.764179974102149,
+      "callbacks": 0.014499999999999999,
+      "kjv_share": 0.06310833333333334
+     },
+     "sd": {
+      "types_5000": 155.74434179128306,
+      "types_10000": 234.07149904818968,
+      "types_20000": 287.7008284080299,
+      "mattr": 0.020369472128988528,
+      "names_all": 152.9815893062517,
+      "names_rep2": 49.207384269707596,
+      "sentence_len": 2.273724406883061,
+      "clause_len": 1.4823716358046064,
+      "fk_grade": 1.5046608853810381,
+      "callbacks": 0.004745524207081869,
+      "kjv_share": 0.02496350169080185
+     }
+    },
+    "kingsford_clothed_with_the_sun": {
+     "words": 89924,
+     "windows": 4,
+     "mean": {
+      "types_5000": 1327.0,
+      "types_10000": 2175.75,
+      "types_20000": 3339.25,
+      "mattr": 0.46150825598687245,
+      "names_all": 237.0,
+      "names_rep2": 86.25,
+      "sentence_len": 18.851563661614804,
+      "clause_len": 15.479605371080536,
+      "fk_grade": 9.428386225815228,
+      "callbacks": 0.0025499999999999997,
+      "kjv_share": 0.039099999999999996
+     },
+     "sd": {
+      "types_5000": 88.79189152169245,
+      "types_10000": 134.80696075005426,
+      "types_20000": 201.24177001805563,
+      "mattr": 0.012223315008017153,
+      "names_all": 58.89538748209971,
+      "names_rep2": 21.83842179889991,
+      "sentence_len": 2.4488071277651793,
+      "clause_len": 1.9607849782107682,
+      "fk_grade": 1.1330071550054273,
+      "callbacks": 0.0012396235987858035,
+      "kjv_share": 0.006560106706449216
+     }
+    },
+    "flournoy_india_to_mars": {
+     "words": 118302,
+     "windows": 5,
+     "mean": {
+      "types_5000": 1514.8,
+      "types_10000": 2361.8,
+      "types_20000": 3633.0,
+      "mattr": 0.5334424901287114,
+      "names_all": 130.2,
+      "names_rep2": 50.0,
+      "sentence_len": 23.636276961109978,
+      "clause_len": 19.8766121553274,
+      "fk_grade": 12.34139892613317,
+      "callbacks": 0.0039,
+      "kjv_share": 0.00648
+     },
+     "sd": {
+      "types_5000": 57.65587567629166,
+      "types_10000": 75.64852939747077,
+      "types_20000": 161.21259256025877,
+      "mattr": 0.012196899290115413,
+      "names_all": 31.491268631161876,
+      "names_rep2": 20.0124960961895,
+      "sentence_len": 3.021489648194336,
+      "clause_len": 2.6837886907938957,
+      "fk_grade": 1.6422548676901314,
+      "callbacks": 0.002846928169097352,
+      "kjv_share": 0.0021623482605722883
+     }
+    },
+    "oliver_dweller_on_two_planets": {
+     "words": 156010,
+     "windows": 7,
+     "mean": {
+      "types_5000": 1469.857142857143,
+      "types_10000": 2369.1428571428573,
+      "types_20000": 3746.8571428571427,
+      "mattr": 0.5210530009450064,
+      "names_all": 159.0,
+      "names_rep2": 56.285714285714285,
+      "sentence_len": 21.81008583302105,
+      "clause_len": 18.133580577573948,
+      "fk_grade": 9.78252040718367,
+      "callbacks": 0.0006714285714285713,
+      "kjv_share": 0.016685714285714286
+     },
+     "sd": {
+      "types_5000": 145.61985735861322,
+      "types_10000": 228.3034738905131,
+      "types_20000": 304.23095863254315,
+      "mattr": 0.015183376705443497,
+      "names_all": 26.04483314082341,
+      "names_rep2": 11.82813433744992,
+      "sentence_len": 3.099911858198994,
+      "clause_len": 2.4821779288207666,
+      "fk_grade": 1.706487161225435,
+      "callbacks": 0.0008459989868281673,
+      "kjv_share": 0.006558246353873514
+     }
+    },
+    "benner_impersonal_life": {
+     "words": 32936,
+     "windows": 1,
+     "mean": {
+      "types_5000": 901.0,
+      "types_10000": 1456.0,
+      "types_20000": 2288.0,
+      "mattr": 0.42178903645966875,
+      "names_all": 121.0,
+      "names_rep2": 37.0,
+      "sentence_len": 35.07394366197183,
+      "clause_len": 28.276203966005667,
+      "fk_grade": 15.316170105448155,
+      "callbacks": 0.0036,
+      "kjv_share": 0.0138
+     },
+     "sd": {
+      "types_5000": null,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": null,
+      "names_all": null,
+      "names_rep2": null,
+      "sentence_len": null,
+      "clause_len": null,
+      "fk_grade": null,
+      "callbacks": null,
+      "kjv_share": null
+     }
+    },
+    "curran_sorry_tale": {
+     "words": 269258,
+     "windows": 12,
+     "mean": {
+      "types_5000": 901.3333333333334,
+      "types_10000": 1358.8333333333333,
+      "types_20000": 2021.25,
+      "mattr": 0.41113252311847254,
+      "names_all": 77.33333333333333,
+      "names_rep2": 36.5,
+      "sentence_len": 14.36048881893398,
+      "clause_len": 11.147152196226513,
+      "fk_grade": 4.611360994477955,
+      "callbacks": 0.010741666666666665,
+      "kjv_share": 0.020945833333333334
+     },
+     "sd": {
+      "types_5000": 73.7197806603225,
+      "types_10000": 151.37481076233698,
+      "types_20000": 205.2453631410685,
+      "mattr": 0.01359868450421061,
+      "names_all": 16.182669368147764,
+      "names_rep2": 5.334280218974763,
+      "sentence_len": 1.241056647142343,
+      "clause_len": 1.0595969649618597,
+      "fk_grade": 0.4994250745698503,
+      "callbacks": 0.006768034269918252,
+      "kjv_share": 0.009627221309989458
+     }
+    },
+    "urantia_book": {
+     "words": 1103930,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1277.75,
+      "types_10000": 1958.0833333333333,
+      "types_20000": 3042.0,
+      "mattr": 0.47706639830436043,
+      "names_all": 118.33333333333333,
+      "names_rep2": 68.08333333333333,
+      "sentence_len": 25.174182928151268,
+      "clause_len": 21.409045689078482,
+      "fk_grade": 13.664045512199493,
+      "callbacks": 0.007958333333333333,
+      "kjv_share": 0.028975
+     },
+     "sd": {
+      "types_5000": 136.3712346367944,
+      "types_10000": 212.8373080476487,
+      "types_20000": 326.3071614849475,
+      "mattr": 0.020326160518780244,
+      "names_all": 56.91194687383043,
+      "names_rep2": 30.236817813968976,
+      "sentence_len": 1.582535177958668,
+      "clause_len": 1.3374600488585537,
+      "fk_grade": 1.7617752610420476,
+      "callbacks": 0.005014426158292662,
+      "kjv_share": 0.02217019395494771
+     }
+    },
+    "cummins_scripts_of_cleophas": {
+     "words": 127321,
+     "windows": 6,
+     "mean": {
+      "types_5000": 1094.1666666666667,
+      "types_10000": 1615.0,
+      "types_20000": 2318.1666666666665,
+      "mattr": 0.4557852075961916,
+      "names_all": 124.0,
+      "names_rep2": 72.16666666666667,
+      "sentence_len": 24.8585601735487,
+      "clause_len": 21.055636711981144,
+      "fk_grade": 9.837573609690589,
+      "callbacks": 0.006216666666666666,
+      "kjv_share": 0.05525
+     },
+     "sd": {
+      "types_5000": 123.39597508292832,
+      "types_10000": 121.93932917643922,
+      "types_20000": 123.70516022651063,
+      "mattr": 0.013562613611738123,
+      "names_all": 46.55749134135129,
+      "names_rep2": 18.723425612495877,
+      "sentence_len": 2.2127267528522037,
+      "clause_len": 2.197242550857392,
+      "fk_grade": 0.8170802709986624,
+      "callbacks": 0.0011125046816380891,
+      "kjv_share": 0.008830968236835641
+     }
+    }
+   },
+   "received": {
+    "milton_paradise_lost": {
+     "words": 81041,
+     "windows": 3,
+     "mean": {
+      "types_5000": 1705.3333333333333,
+      "types_10000": 2734.6666666666665,
+      "types_20000": 4226.0,
+      "mattr": 0.5890727313129241,
+      "names_all": 192.33333333333334,
+      "names_rep2": 28.666666666666668,
+      "sentence_len": 44.79992572154274,
+      "clause_len": 16.624636595416828,
+      "fk_grade": 18.339544567971103,
+      "callbacks": 0.00019999999999999998,
+      "kjv_share": 0.010616666666666668
+     },
+     "sd": {
+      "types_5000": 127.62967262095964,
+      "types_10000": 131.0203546527536,
+      "types_20000": 187.22446421341417,
+      "mattr": 0.009570412576411743,
+      "names_all": 101.42156246742275,
+      "names_rep2": 5.686240703077327,
+      "sentence_len": 3.0820786744519157,
+      "clause_len": 3.0246046975155876,
+      "fk_grade": 1.3791483861397207,
+      "callbacks": 0.00034641016151377546,
+      "kjv_share": 0.005704676444228308
+     }
+    },
+    "james_ambassadors": {
+     "words": 169235,
+     "windows": 8,
+     "mean": {
+      "types_5000": 1233.25,
+      "types_10000": 1887.375,
+      "types_20000": 2815.625,
+      "mattr": 0.4845902389621045,
+      "names_all": 55.875,
+      "names_rep2": 29.875,
+      "sentence_len": 17.669292362442164,
+      "clause_len": 14.696232266378235,
+      "fk_grade": 7.568344838395676,
+      "callbacks": 0.0006875,
+      "kjv_share": 0.0049250000000000006
+     },
+     "sd": {
+      "types_5000": 114.53227866912827,
+      "types_10000": 183.73889665189878,
+      "types_20000": 200.88300610767737,
+      "mattr": 0.007449232232501721,
+      "names_all": 7.642690251849428,
+      "names_rep2": 5.617256574927962,
+      "sentence_len": 2.851058337123672,
+      "clause_len": 1.6897494866983893,
+      "fk_grade": 1.1744803556022771,
+      "callbacks": 0.0005166858675387645,
+      "kjv_share": 0.0013408419529747503
+     }
+    },
+    "james_golden_bowl": {
+     "words": 212377,
+     "windows": 10,
+     "mean": {
+      "types_5000": 1257.8,
+      "types_10000": 1996.6,
+      "types_20000": 2942.2,
+      "mattr": 0.4904193220860469,
+      "names_all": 51.0,
+      "names_rep2": 24.4,
+      "sentence_len": 21.173736304451985,
+      "clause_len": 17.42374317860748,
+      "fk_grade": 9.261610503467839,
+      "callbacks": 0.00095,
+      "kjv_share": 0.004775
+     },
+     "sd": {
+      "types_5000": 134.5195566120819,
+      "types_10000": 139.5279342800016,
+      "types_20000": 165.68564612945002,
+      "mattr": 0.006995861500604521,
+      "names_all": 14.514360704718161,
+      "names_rep2": 5.316640543300503,
+      "sentence_len": 3.6852659713143843,
+      "clause_len": 2.2619009116314266,
+      "fk_grade": 1.6277991495358168,
+      "callbacks": 0.0008695464973830388,
+      "kjv_share": 0.0009846742270077618
+     }
+    },
+    "james_wings_of_the_dove": {
+     "words": 82809,
+     "windows": 3,
+     "mean": {
+      "types_5000": 1187.0,
+      "types_10000": 1896.6666666666667,
+      "types_20000": 2857.3333333333335,
+      "mattr": 0.48803675025212384,
+      "names_all": 53.0,
+      "names_rep2": 30.666666666666668,
+      "sentence_len": 21.840494634855535,
+      "clause_len": 17.0075570573946,
+      "fk_grade": 9.297360209224603,
+      "callbacks": 0.0008666666666666666,
+      "kjv_share": 0.00435
+     },
+     "sd": {
+      "types_5000": 132.61598696989742,
+      "types_10000": 96.24101689681657,
+      "types_20000": 60.343461396686,
+      "mattr": 0.007080613504284784,
+      "names_all": 4.58257569495584,
+      "names_rep2": 6.6583281184793925,
+      "sentence_len": 2.750286486076759,
+      "clause_len": 1.5598868625779054,
+      "fk_grade": 1.3424646323886544,
+      "callbacks": 0.00037859388972001824,
+      "kjv_share": 0.0009124143795447333
+     }
+    },
+    "scott_bride_of_lammermoor": {
+     "words": 128730,
+     "windows": 6,
+     "mean": {
+      "types_5000": 1472.1666666666667,
+      "types_10000": 2494.5,
+      "types_20000": 3913.6666666666665,
+      "mattr": 0.528903594687452,
+      "names_all": 128.0,
+      "names_rep2": 46.0,
+      "sentence_len": 28.8969854827973,
+      "clause_len": 21.740155851245987,
+      "fk_grade": 12.958969138711007,
+      "callbacks": 0.0005666666666666666,
+      "kjv_share": 0.009041666666666667
+     },
+     "sd": {
+      "types_5000": 132.53892510001228,
+      "types_10000": 164.8365857447915,
+      "types_20000": 155.80586210623355,
+      "mattr": 0.0054127382971329505,
+      "names_all": 15.231546211727817,
+      "names_rep2": 9.777525249264253,
+      "sentence_len": 1.9213063025470392,
+      "clause_len": 2.029428734554863,
+      "fk_grade": 1.0971755810401866,
+      "callbacks": 0.0006713171133426189,
+      "kjv_share": 0.0036697979054256744
+     }
+    },
+    "davis_principles_of_nature": {
+     "words": 338049,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1148.0833333333333,
+      "types_10000": 1731.5833333333333,
+      "types_20000": 2624.5,
+      "mattr": 0.4605609455925337,
+      "names_all": 63.5,
+      "names_rep2": 28.583333333333332,
+      "sentence_len": 27.240534084652506,
+      "clause_len": 21.588907603567062,
+      "fk_grade": 14.92087589764616,
+      "callbacks": 0.006816666666666666,
+      "kjv_share": 0.013254166666666666
+     },
+     "sd": {
+      "types_5000": 158.55280642184303,
+      "types_10000": 266.71382632236214,
+      "types_20000": 371.44643563433823,
+      "mattr": 0.021386481791184915,
+      "names_all": 51.80645800389263,
+      "names_rep2": 29.134354395809186,
+      "sentence_len": 1.845960222724928,
+      "clause_len": 1.8049281259941903,
+      "fk_grade": 0.9492122237559456,
+      "callbacks": 0.00466492391701249,
+      "kjv_share": 0.00823281842642143
+     }
+    },
+    "oahspe_vol1": {
+     "words": 90578,
+     "windows": 4,
+     "mean": {
+      "types_5000": 1146.25,
+      "types_10000": 1780.75,
+      "types_20000": 2577.0,
+      "mattr": 0.4480542023485975,
+      "names_all": 169.25,
+      "names_rep2": 49.25,
+      "sentence_len": 18.508958080077658,
+      "clause_len": 13.067338043601499,
+      "fk_grade": 7.947629548522662,
+      "callbacks": 0.008925,
+      "kjv_share": 0.0526625
+     },
+     "sd": {
+      "types_5000": 114.95325136767555,
+      "types_10000": 108.68110844729793,
+      "types_20000": 123.13948730335584,
+      "mattr": 0.005822873281783685,
+      "names_all": 99.3021483486972,
+      "names_rep2": 11.4418821295566,
+      "sentence_len": 2.4302081231133665,
+      "clause_len": 0.767970613001809,
+      "fk_grade": 0.8026192216112698,
+      "callbacks": 0.004406340129101853,
+      "kjv_share": 0.00654209128133606
+     }
+    },
+    "stainton_moses_spirit_teachings": {
+     "words": 112749,
+     "windows": 5,
+     "mean": {
+      "types_5000": 1349.6,
+      "types_10000": 2150.4,
+      "types_20000": 3365.8,
+      "mattr": 0.48897793959284136,
+      "names_all": 107.0,
+      "names_rep2": 38.0,
+      "sentence_len": 21.87206315355085,
+      "clause_len": 18.180459996605528,
+      "fk_grade": 10.399678435593346,
+      "callbacks": 0.00166,
+      "kjv_share": 0.01196
+     },
+     "sd": {
+      "types_5000": 81.85230601516368,
+      "types_10000": 126.33210201686664,
+      "types_20000": 161.33877401294458,
+      "mattr": 0.008917581121396807,
+      "names_all": 43.278170016764804,
+      "names_rep2": 11.423659658795863,
+      "sentence_len": 1.6188431507793368,
+      "clause_len": 1.0773436673689722,
+      "fk_grade": 0.9936362975935761,
+      "callbacks": 0.0005813776741499453,
+      "kjv_share": 0.0034076017959849708
+     }
+    },
+    "patience_worth_sorry_tale": {
+     "words": 269258,
+     "windows": 12,
+     "mean": {
+      "types_5000": 901.3333333333334,
+      "types_10000": 1358.8333333333333,
+      "types_20000": 2021.25,
+      "mattr": 0.41113252311847254,
+      "names_all": 77.33333333333333,
+      "names_rep2": 36.5,
+      "sentence_len": 14.36048881893398,
+      "clause_len": 11.147152196226513,
+      "fk_grade": 4.611360994477955,
+      "callbacks": 0.010741666666666665,
+      "kjv_share": 0.020945833333333334
+     },
+     "sd": {
+      "types_5000": 73.7197806603225,
+      "types_10000": 151.37481076233698,
+      "types_20000": 205.2453631410685,
+      "mattr": 0.01359868450421061,
+      "names_all": 16.182669368147764,
+      "names_rep2": 5.334280218974763,
+      "sentence_len": 1.241056647142343,
+      "clause_len": 1.0595969649618597,
+      "fk_grade": 0.4994250745698503,
+      "callbacks": 0.006768034269918252,
+      "kjv_share": 0.009627221309989458
+     }
+    },
+    "patience_worth_hope_trueblood": {
+     "words": 125269,
+     "windows": 5,
+     "mean": {
+      "types_5000": 1028.4,
+      "types_10000": 1563.8,
+      "types_20000": 2243.8,
+      "mattr": 0.4483633249576945,
+      "names_all": 50.6,
+      "names_rep2": 33.8,
+      "sentence_len": 11.325623305845543,
+      "clause_len": 10.584530588063933,
+      "fk_grade": 4.061296897043776,
+      "callbacks": 0.00588,
+      "kjv_share": 0.01066
+     },
+     "sd": {
+      "types_5000": 85.80093239586618,
+      "types_10000": 95.13253912305716,
+      "types_20000": 99.9359795068823,
+      "mattr": 0.00713464693024304,
+      "names_all": 9.44986772394196,
+      "names_rep2": 5.761944116355173,
+      "sentence_len": 0.540580850629038,
+      "clause_len": 0.5384335721167988,
+      "fk_grade": 0.19272357690557756,
+      "callbacks": 0.004526256731560861,
+      "kjv_share": 0.0010364603224436522
+     }
+    },
+    "horn_strange_visitors": {
+     "words": 57853,
+     "windows": 2,
+     "mean": {
+      "types_5000": 1636.5,
+      "types_10000": 2680.0,
+      "types_20000": 4122.0,
+      "mattr": 0.5352974719245167,
+      "names_all": 194.0,
+      "names_rep2": 56.0,
+      "sentence_len": 20.77116985244623,
+      "clause_len": 17.556937910479114,
+      "fk_grade": 10.310742236474255,
+      "callbacks": 0.0013,
+      "kjv_share": 0.009575
+     },
+     "sd": {
+      "types_5000": 53.033008588991066,
+      "types_10000": 63.63961030678928,
+      "types_20000": 125.86500705120545,
+      "mattr": 0.01117316463539424,
+      "names_all": 52.32590180780452,
+      "names_rep2": 11.313708498984761,
+      "sentence_len": 3.268121780039331,
+      "clause_len": 3.0501527716299606,
+      "fk_grade": 1.8852261150081848,
+      "callbacks": 0.0018384776310850235,
+      "kjv_share": 0.0015909902576697321
+     }
+    },
+    "levi_aquarian_gospel": {
+     "words": 134878,
+     "windows": 6,
+     "mean": {
+      "types_5000": 1063.5,
+      "types_10000": 1615.6666666666667,
+      "types_20000": 2403.1666666666665,
+      "mattr": 0.432781754781806,
+      "names_all": 191.83333333333334,
+      "names_rep2": 91.83333333333333,
+      "sentence_len": 20.491184670165044,
+      "clause_len": 13.923404130970887,
+      "fk_grade": 7.764179974102149,
+      "callbacks": 0.014499999999999999,
+      "kjv_share": 0.06310833333333334
+     },
+     "sd": {
+      "types_5000": 155.74434179128306,
+      "types_10000": 234.07149904818968,
+      "types_20000": 287.7008284080299,
+      "mattr": 0.020369472128988528,
+      "names_all": 152.9815893062517,
+      "names_rep2": 49.207384269707596,
+      "sentence_len": 2.273724406883061,
+      "clause_len": 1.4823716358046064,
+      "fk_grade": 1.5046608853810381,
+      "callbacks": 0.004745524207081869,
+      "kjv_share": 0.02496350169080185
+     }
+    },
+    "swedenborg_heaven_and_hell": {
+     "words": 167299,
+     "windows": 7,
+     "mean": {
+      "types_5000": 787.8571428571429,
+      "types_10000": 1183.5714285714287,
+      "types_20000": 1789.7142857142858,
+      "mattr": 0.3614278974704594,
+      "names_all": 32.42857142857143,
+      "names_rep2": 13.285714285714286,
+      "sentence_len": 31.669777306507115,
+      "clause_len": 22.51132523252903,
+      "fk_grade": 13.416841123882762,
+      "callbacks": 0.018285714285714287,
+      "kjv_share": 0.0302
+     },
+     "sd": {
+      "types_5000": 66.88155842340142,
+      "types_10000": 121.900037110819,
+      "types_20000": 137.73006726409244,
+      "mattr": 0.014306336105814603,
+      "names_all": 13.794408805226642,
+      "names_rep2": 4.347960660443228,
+      "sentence_len": 3.760467628084673,
+      "clause_len": 1.7792910073868864,
+      "fk_grade": 1.4931673318504872,
+      "callbacks": 0.004454745997782804,
+      "kjv_share": 0.007639098987009747
+     }
+    },
+    "swedenborg_divine_love_wisdom": {
+     "words": 95365,
+     "windows": 4,
+     "mean": {
+      "types_5000": 748.0,
+      "types_10000": 1117.25,
+      "types_20000": 1672.0,
+      "mattr": 0.3412051176862725,
+      "names_all": 29.75,
+      "names_rep2": 11.75,
+      "sentence_len": 34.71707518643132,
+      "clause_len": 22.476071562547784,
+      "fk_grade": 14.703221906901945,
+      "callbacks": 0.045274999999999996,
+      "kjv_share": 0.017812500000000002
+     },
+     "sd": {
+      "types_5000": 75.76718726907227,
+      "types_10000": 53.61824938084669,
+      "types_20000": 160.96790570379758,
+      "mattr": 0.015523508815620686,
+      "names_all": 9.878427675158296,
+      "names_rep2": 3.593976442141304,
+      "sentence_len": 2.870348867904848,
+      "clause_len": 1.8200466747771928,
+      "fk_grade": 1.298924013165914,
+      "callbacks": 0.025739900932210288,
+      "kjv_share": 0.004868157591259073
+     }
+    },
+    "swedenborg_divine_providence": {
+     "words": 133712,
+     "windows": 6,
+     "mean": {
+      "types_5000": 772.6666666666666,
+      "types_10000": 1247.6666666666667,
+      "types_20000": 1954.3333333333333,
+      "mattr": 0.3768901081995795,
+      "names_all": 55.333333333333336,
+      "names_rep2": 23.166666666666668,
+      "sentence_len": 25.684336222269494,
+      "clause_len": 20.59678337110741,
+      "fk_grade": 11.203564719904207,
+      "callbacks": 0.023216666666666667,
+      "kjv_share": 0.025216666666666665
+     },
+     "sd": {
+      "types_5000": 66.72231011188586,
+      "types_10000": 74.41684397141998,
+      "types_20000": 190.4905946934564,
+      "mattr": 0.01860936068529924,
+      "names_all": 25.279767931424267,
+      "names_rep2": 14.062953696384932,
+      "sentence_len": 1.3523518214078327,
+      "clause_len": 0.9337084348087807,
+      "fk_grade": 0.5813637501964911,
+      "callbacks": 0.00813373632881388,
+      "kjv_share": 0.00799103664530871
+     }
+    },
+    "swedenborg_conjugial_love": {
+     "words": 255562,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1014.8333333333334,
+      "types_10000": 1520.5,
+      "types_20000": 2289.0,
+      "mattr": 0.3996556330444592,
+      "names_all": 39.333333333333336,
+      "names_rep2": 14.083333333333334,
+      "sentence_len": 31.90968802206768,
+      "clause_len": 18.04032176524483,
+      "fk_grade": 14.467374199322508,
+      "callbacks": 0.036208333333333335,
+      "kjv_share": 0.02698333333333333
+     },
+     "sd": {
+      "types_5000": 100.27220527900617,
+      "types_10000": 100.49197163772021,
+      "types_20000": 129.8866638825767,
+      "mattr": 0.012339117028533344,
+      "names_all": 16.538293488602488,
+      "names_rep2": 8.16264588713659,
+      "sentence_len": 7.846708686044476,
+      "clause_len": 2.2621139346085974,
+      "fk_grade": 2.8299720192980313,
+      "callbacks": 0.02274188999634948,
+      "kjv_share": 0.011778916706891122
+     }
+    },
+    "swedenborg_earths_in_the_universe": {
+     "words": 47010,
+     "windows": 2,
+     "mean": {
+      "types_5000": 902.0,
+      "types_10000": 1444.0,
+      "types_20000": 2189.5,
+      "mattr": 0.40520055381775294,
+      "names_all": 46.5,
+      "names_rep2": 21.0,
+      "sentence_len": 33.852588508915495,
+      "clause_len": 20.989311601150526,
+      "fk_grade": 14.3816516115518,
+      "callbacks": 0.0229,
+      "kjv_share": 0.02315
+     },
+     "sd": {
+      "types_5000": 8.48528137423857,
+      "types_10000": 18.384776310850235,
+      "types_20000": 109.60155108391487,
+      "mattr": 0.006340863393654399,
+      "names_all": 3.5355339059327378,
+      "names_rep2": 1.4142135623730951,
+      "sentence_len": 1.6524578094170324,
+      "clause_len": 2.5800950197399524,
+      "fk_grade": 0.7781053540638616,
+      "callbacks": 0.0005656854249492395,
+      "kjv_share": 0.008273149339882607
+     }
+    },
+    "eddy_science_and_health": {
+     "words": 197426,
+     "windows": 9,
+     "mean": {
+      "types_5000": 1336.4444444444443,
+      "types_10000": 2087.0,
+      "types_20000": 3240.4444444444443,
+      "mattr": 0.4902614338865814,
+      "names_all": 105.55555555555556,
+      "names_rep2": 35.77777777777778,
+      "sentence_len": 19.350741716193845,
+      "clause_len": 11.28710644544234,
+      "fk_grade": 9.910466027224226,
+      "callbacks": 0.009077777777777778,
+      "kjv_share": 0.05831111111111112
+     },
+     "sd": {
+      "types_5000": 111.79793279742599,
+      "types_10000": 200.53054630155478,
+      "types_20000": 336.8531249339655,
+      "mattr": 0.014935465250100966,
+      "names_all": 27.06063151106747,
+      "names_rep2": 11.454014337534437,
+      "sentence_len": 1.6392543877151302,
+      "clause_len": 2.171028710759248,
+      "fk_grade": 1.049928969518313,
+      "callbacks": 0.009938155988132026,
+      "kjv_share": 0.02909318839713363
+     }
+    },
+    "koran_sale": {
+     "words": 420873,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1226.4166666666667,
+      "types_10000": 1940.9166666666667,
+      "types_20000": 3009.4166666666665,
+      "mattr": 0.4960186742560211,
+      "names_all": 271.75,
+      "names_rep2": 97.75,
+      "sentence_len": 18.871520624660114,
+      "clause_len": 13.07053021005287,
+      "fk_grade": 8.705649854131364,
+      "callbacks": 0.019325,
+      "kjv_share": 0.03689166666666666
+     },
+     "sd": {
+      "types_5000": 63.761570548316,
+      "types_10000": 124.8325848583784,
+      "types_20000": 295.7614082433011,
+      "mattr": 0.011420641596272848,
+      "names_all": 104.88619373570401,
+      "names_rep2": 37.79640435039002,
+      "sentence_len": 1.5841723676577135,
+      "clause_len": 1.1885407024627495,
+      "fk_grade": 0.6504621968787426,
+      "callbacks": 0.009259405537565083,
+      "kjv_share": 0.010401722613746885
+     }
+    },
+    "southcott_works": {
+     "words": 251068,
+     "windows": 11,
+     "mean": {
+      "types_5000": 1070.1818181818182,
+      "types_10000": 1666.7272727272727,
+      "types_20000": 2522.909090909091,
+      "mattr": 0.4380964705772664,
+      "names_all": 156.1818181818182,
+      "names_rep2": 48.72727272727273,
+      "sentence_len": 30.54139157691753,
+      "clause_len": 15.05672071034516,
+      "fk_grade": 11.017178504758304,
+      "callbacks": 0.006836363636363637,
+      "kjv_share": 0.06944545454545455
+     },
+     "sd": {
+      "types_5000": 103.70228366031114,
+      "types_10000": 135.20953435988966,
+      "types_20000": 302.72940212191304,
+      "mattr": 0.018240144215142123,
+      "names_all": 19.244834017565243,
+      "names_rep2": 9.58218043131008,
+      "sentence_len": 4.578943198404404,
+      "clause_len": 0.9754760099619523,
+      "fk_grade": 1.6753075222132274,
+      "callbacks": 0.003563782464537567,
+      "kjv_share": 0.04605914379656582
+     }
+    },
+    "southcott_true_explanation": {
+     "words": 132570,
+     "windows": 6,
+     "mean": {
+      "types_5000": 941.1666666666666,
+      "types_10000": 1433.1666666666667,
+      "types_20000": 2269.3333333333335,
+      "mattr": 0.42083787156214214,
+      "names_all": 176.16666666666666,
+      "names_rep2": 50.166666666666664,
+      "sentence_len": 28.207355873710245,
+      "clause_len": 15.0211802359079,
+      "fk_grade": 10.001149409228672,
+      "callbacks": 0.00675,
+      "kjv_share": 0.11829166666666667
+     },
+     "sd": {
+      "types_5000": 101.20951865643205,
+      "types_10000": 105.50529212635102,
+      "types_20000": 181.0576335498359,
+      "mattr": 0.011418558839662423,
+      "names_all": 25.2698766650466,
+      "names_rep2": 8.70440501508671,
+      "sentence_len": 4.042092034197533,
+      "clause_len": 1.6354905472562662,
+      "fk_grade": 1.7085399589492916,
+      "callbacks": 0.003646230930700907,
+      "kjv_share": 0.033304675597679474
+     }
+    },
+    "wroe_private_communications": {
+     "words": 255571,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1143.3333333333333,
+      "types_10000": 1855.0833333333333,
+      "types_20000": 2904.75,
+      "mattr": 0.4552059552501581,
+      "names_all": 229.66666666666666,
+      "names_rep2": 67.08333333333333,
+      "sentence_len": 24.40495942792677,
+      "clause_len": 15.403514741654439,
+      "fk_grade": 9.212887690378311,
+      "callbacks": 0.020891666666666666,
+      "kjv_share": 0.136525
+     },
+     "sd": {
+      "types_5000": 108.84963217320683,
+      "types_10000": 188.51691910244764,
+      "types_20000": 296.54253872375085,
+      "mattr": 0.016473930155823033,
+      "names_all": 29.84911551402649,
+      "names_rep2": 8.26227278145375,
+      "sentence_len": 4.2816978455551284,
+      "clause_len": 2.1064938137064604,
+      "fk_grade": 1.6116702110425285,
+      "callbacks": 0.008746371542046173,
+      "kjv_share": 0.042542318503301674
+     }
+    },
+    "brothers_revealed_knowledge": {
+     "words": 52848,
+     "windows": 2,
+     "mean": {
+      "types_5000": 1467.0,
+      "types_10000": 2324.5,
+      "types_20000": 3967.5,
+      "mattr": 0.502383159837957,
+      "names_all": 441.5,
+      "names_rep2": 99.5,
+      "sentence_len": 26.68420268442484,
+      "clause_len": 16.69313018497347,
+      "fk_grade": 10.922912192882237,
+      "callbacks": 0.0103,
+      "kjv_share": 0.2577
+     },
+     "sd": {
+      "types_5000": 125.86500705120545,
+      "types_10000": 149.19953083036154,
+      "types_20000": 314.66251762801363,
+      "mattr": 0.011088026092641225,
+      "names_all": 154.8563850798539,
+      "names_rep2": 19.091883092036785,
+      "sentence_len": 1.8330498397733446,
+      "clause_len": 0.6980795773872103,
+      "fk_grade": 1.0110602444191714,
+      "callbacks": 0.011737972567696688,
+      "kjv_share": 0.05642712113868648
+     }
+    }
+   },
+   "measures_at_size": [
+    "types_5000",
+    "types_10000",
+    "types_20000",
+    "mattr",
+    "sentence_len",
+    "clause_len",
+    "fk_grade",
+    "names_all",
+    "callbacks",
+    "kjv_share"
+   ],
+   "positions_hales": {
+    "types_5000": {
+     "book": 756.4167,
+     "received_min": 901.0,
+     "received_median": 1194.5833,
+     "received_max": 1514.8,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 13,
+     "outside_received": true,
+     "side": "below"
+    },
+    "types_10000": {
+     "book": 1129.25,
+     "received_min": 1358.8333,
+     "received_median": 1865.0076,
+     "received_max": 2369.1429,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 13,
+     "outside_received": true,
+     "side": "below"
+    },
+    "types_20000": {
+     "book": 1678.8333,
+     "received_min": 2021.25,
+     "received_median": 2883.7992,
+     "received_max": 3746.8571,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 13,
+     "outside_received": true,
+     "side": "below"
+    },
+    "mattr": {
+     "book": 0.3569,
+     "received_min": 0.4111,
+     "received_median": 0.469,
+     "received_max": 0.5334,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 13,
+     "outside_received": true,
+     "side": "below"
+    },
+    "sentence_len": {
+     "book": 39.5524,
+     "received_min": 14.3605,
+     "received_median": 22.2589,
+     "received_max": 35.0739,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 1,
+     "outside_received": true,
+     "side": "above"
+    },
+    "clause_len": {
+     "book": 19.4655,
+     "received_min": 11.1472,
+     "received_median": 18.4171,
+     "received_max": 28.2762,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 6,
+     "outside_received": false,
+     "side": "inside"
+    },
+    "fk_grade": {
+     "book": 15.6403,
+     "received_min": 4.6114,
+     "received_median": 9.7792,
+     "received_max": 15.3162,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 1,
+     "outside_received": true,
+     "side": "above"
+    },
+    "names_all": {
+     "book": 74.0,
+     "received_min": 63.5,
+     "received_median": 127.1,
+     "received_max": 253.0833,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 12,
+     "outside_received": false,
+     "side": "inside"
+    },
+    "callbacks": {
+     "book": 0.0716,
+     "received_min": 0.0007,
+     "received_median": 0.0064,
+     "received_max": 0.0242,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 1,
+     "outside_received": true,
+     "side": "above"
+    },
+    "kjv_share": {
+     "book": 0.243,
+     "received_min": 0.0065,
+     "received_median": 0.0239,
+     "received_max": 0.0631,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 1,
+     "outside_received": true,
+     "side": "above"
+    }
+   },
+   "verdict_hales": {
+    "answer": "outside",
+    "measures_judged": [
+     "types_5000",
+     "types_10000",
+     "types_20000",
+     "mattr",
+     "sentence_len",
+     "clause_len",
+     "fk_grade",
+     "names_all",
+     "callbacks",
+     "kjv_share"
+    ],
+    "outside": {
+     "types_5000": "below",
+     "types_10000": "below",
+     "types_20000": "below",
+     "mattr": "below",
+     "sentence_len": "above",
+     "fk_grade": "above",
+     "callbacks": "above",
+     "kjv_share": "above"
+    },
+    "inside": [
+     "clause_len",
+     "names_all"
+    ],
+    "n_received_scored": 12,
+    "tracking_across_received": {
+     "types_5000": {
+      "spearman_with_length": -0.035,
+      "spearman_with_kjv_share": -0.364
+     },
+     "types_10000": {
+      "spearman_with_length": -0.07,
+      "spearman_with_kjv_share": -0.266
+     },
+     "types_20000": {
+      "spearman_with_length": -0.077,
+      "spearman_with_kjv_share": -0.308
+     },
+     "mattr": {
+      "spearman_with_length": 0.0,
+      "spearman_with_kjv_share": -0.385
+     },
+     "sentence_len": {
+      "spearman_with_length": -0.084,
+      "spearman_with_kjv_share": -0.322
+     },
+     "clause_len": {
+      "spearman_with_length": -0.133,
+      "spearman_with_kjv_share": -0.406
+     },
+     "fk_grade": {
+      "spearman_with_length": -0.112,
+      "spearman_with_kjv_share": -0.503
+     },
+     "names_all": {
+      "spearman_with_length": -0.343,
+      "spearman_with_kjv_share": 0.35
+     },
+     "callbacks": {
+      "spearman_with_length": 0.587,
+      "spearman_with_kjv_share": 0.315
+     },
+     "kjv_share": {
+      "spearman_with_length": 0.224,
+      "spearman_with_kjv_share": 1.0
+     }
+    }
+   },
+   "positions_1920": {
+    "sentence_len": {
+     "book_1830": 39.5524,
+     "book_1920": 35.308,
+     "vs_received_23": {
+      "book": 35.308,
+      "received_min": 11.3256,
+      "received_median": 24.405,
+      "received_max": 44.7999,
+      "n_received": 23,
+      "rank_among_received_1_is_highest": 2,
+      "outside_received": false,
+      "side": "inside"
+     },
+     "vs_hales": {
+      "book": 35.308,
+      "received_min": 14.3605,
+      "received_median": 22.2589,
+      "received_max": 35.0739,
+      "n_received": 12,
+      "rank_among_received_1_is_highest": 1,
+      "outside_received": true,
+      "side": "above"
+     }
+    },
+    "clause_len": {
+     "book_1830": 19.4655,
+     "book_1920": 19.9655,
+     "vs_received_23": {
+      "book": 19.9655,
+      "received_min": 10.5845,
+      "received_median": 16.6931,
+      "received_max": 22.5113,
+      "n_received": 23,
+      "rank_among_received_1_is_highest": 7,
+      "outside_received": false,
+      "side": "inside"
+     },
+     "vs_hales": {
+      "book": 19.9655,
+      "received_min": 11.1472,
+      "received_median": 18.4171,
+      "received_max": 28.2762,
+      "n_received": 12,
+      "rank_among_received_1_is_highest": 5,
+      "outside_received": false,
+      "side": "inside"
+     }
+    },
+    "fk_grade": {
+     "book_1830": 15.6403,
+     "book_1920": 13.9973,
+     "vs_received_23": {
+      "book": 13.9973,
+      "received_min": 4.0613,
+      "received_median": 10.3107,
+      "received_max": 18.3395,
+      "n_received": 23,
+      "rank_among_received_1_is_highest": 6,
+      "outside_received": false,
+      "side": "inside"
+     },
+     "vs_hales": {
+      "book": 13.9973,
+      "received_min": 4.6114,
+      "received_median": 9.7792,
+      "received_max": 15.3162,
+      "n_received": 12,
+      "rank_among_received_1_is_highest": 3,
+      "outside_received": false,
+      "side": "inside"
+     }
+    }
+   }
+  },
+  "5000": {
+   "book": {
+    "words": 268258,
+    "windows": 12,
+    "mean": {
+     "types_5000": 785.5,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.36419684514552325,
+     "names_all": 33.416666666666664,
+     "names_rep2": 19.25,
+     "sentence_len": 40.057316704379765,
+     "clause_len": 19.58430700819845,
+     "fk_grade": 15.924906340773207,
+     "callbacks": 0.042800000000000005,
+     "kjv_share": 0.22998333333333332
+    },
+    "sd": {
+     "types_5000": 47.36032094485847,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.013899036322984056,
+     "names_all": 7.279589565519765,
+     "names_rep2": 5.801645534595414,
+     "sentence_len": 6.002421588817427,
+     "clause_len": 2.104311124421076,
+     "fk_grade": 2.523528440728685,
+     "callbacks": 0.026895623165387815,
+     "kjv_share": 0.11262999627366618
+    }
+   },
+   "book_1920": {
+    "words": 267495,
+    "windows": 12,
+    "mean": {
+     "types_5000": 782.0833333333334,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.36464907798267054,
+     "names_all": 31.583333333333332,
+     "names_rep2": 17.833333333333332,
+     "sentence_len": 35.47992677948061,
+     "clause_len": 19.83951640842724,
+     "fk_grade": 14.081009846818576,
+     "callbacks": 0.0428,
+     "kjv_share": 0.23098333333333332
+    },
+    "sd": {
+     "types_5000": 48.316115010387264,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.013489205855638491,
+     "names_all": 5.230302152463144,
+     "names_rep2": 4.687184332805461,
+     "sentence_len": 3.667157372092115,
+     "clause_len": 2.304428941053559,
+     "fk_grade": 1.5967776979635389,
+     "callbacks": 0.026810038825376244,
+     "kjv_share": 0.11373885426580034
+    }
+   },
+   "hales": {
+    "lorber_great_gospel_of_john": {
+     "words": 250816,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1149.3333333333333,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4712291712952677,
+      "names_all": 51.416666666666664,
+      "names_rep2": 27.333333333333332,
+      "sentence_len": 21.94765645847643,
+      "clause_len": 18.389401978794165,
+      "fk_grade": 9.684468772129996,
+      "callbacks": 0.025766666666666663,
+      "kjv_share": 0.029083333333333333
+     },
+     "sd": {
+      "types_5000": 82.39079089462867,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.022857699045897358,
+      "names_all": 12.638025833558697,
+      "names_rep2": 9.08878763125537,
+      "sentence_len": 4.888474180853652,
+      "clause_len": 4.070432646638092,
+      "fk_grade": 1.606981272645338,
+      "callbacks": 0.019272935962277797,
+      "kjv_share": 0.013141871551601311
+     }
+    },
+    "davis_principles_of_nature": {
+     "words": 338049,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1135.25,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4614988150781308,
+      "names_all": 26.916666666666668,
+      "names_rep2": 10.083333333333334,
+      "sentence_len": 27.555566066584575,
+      "clause_len": 22.01265958127938,
+      "fk_grade": 15.172726560066005,
+      "callbacks": 0.002733333333333333,
+      "kjv_share": 0.009866666666666668
+     },
+     "sd": {
+      "types_5000": 151.60062664778138,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.029200309504608373,
+      "names_all": 26.582490249763808,
+      "names_rep2": 11.14742802242524,
+      "sentence_len": 3.1165282862078554,
+      "clause_len": 2.8563166065267604,
+      "fk_grade": 1.3010597556655519,
+      "callbacks": 0.001973153144926499,
+      "kjv_share": 0.006928378182693569
+     }
+    },
+    "newbrough_oahspe": {
+     "words": 680817,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1219.9166666666667,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.47956768866177885,
+      "names_all": 83.16666666666667,
+      "names_rep2": 28.416666666666668,
+      "sentence_len": 18.739023186078906,
+      "clause_len": 13.718966474422608,
+      "fk_grade": 8.001955772335693,
+      "callbacks": 0.0054333333333333326,
+      "kjv_share": 0.04228333333333333
+     },
+     "sd": {
+      "types_5000": 101.96029381652211,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.026707192323807364,
+      "names_all": 44.300283876236634,
+      "names_rep2": 10.67246527993955,
+      "sentence_len": 5.499510475260166,
+      "clause_len": 3.5220092190738246,
+      "fk_grade": 2.290770174084325,
+      "callbacks": 0.009841593859582384,
+      "kjv_share": 0.01767493517196975
+     }
+    },
+    "moses_spirit_identity": {
+     "words": 37495,
+     "windows": 7,
+     "mean": {
+      "types_5000": 1396.7142857142858,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.5089282381692957,
+      "names_all": 63.285714285714285,
+      "names_rep2": 14.571428571428571,
+      "sentence_len": 20.376757096841434,
+      "clause_len": 17.343224199817577,
+      "fk_grade": 10.325774452595748,
+      "callbacks": 0.0031428571428571426,
+      "kjv_share": 0.009999999999999998
+     },
+     "sd": {
+      "types_5000": 88.93764535844629,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.012883651432183962,
+      "names_all": 26.380006859452518,
+      "names_rep2": 7.699721701835352,
+      "sentence_len": 4.811528880513431,
+      "clause_len": 3.900687577710994,
+      "fk_grade": 2.242864995464109,
+      "callbacks": 0.004563206892401126,
+      "kjv_share": 0.007476184410067299
+     }
+    },
+    "dowling_aquarian_gospel": {
+     "words": 134878,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1026.1666666666667,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4317000666518551,
+      "names_all": 87.5,
+      "names_rep2": 39.416666666666664,
+      "sentence_len": 21.23793071294068,
+      "clause_len": 14.86517883166467,
+      "fk_grade": 8.490520769737662,
+      "callbacks": 0.013333333333333334,
+      "kjv_share": 0.06393333333333333
+     },
+     "sd": {
+      "types_5000": 153.97628703698817,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.02982190904301627,
+      "names_all": 94.18309054949592,
+      "names_rep2": 28.971642352584375,
+      "sentence_len": 6.39066000268068,
+      "clause_len": 5.813997422578356,
+      "fk_grade": 5.026100080271843,
+      "callbacks": 0.013179966432108815,
+      "kjv_share": 0.03282264554550807
+     }
+    },
+    "kingsford_clothed_with_the_sun": {
+     "words": 89924,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1296.8333333333333,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4637489076501518,
+      "names_all": 101.41666666666667,
+      "names_rep2": 30.5,
+      "sentence_len": 20.125713151674333,
+      "clause_len": 16.84253323985536,
+      "fk_grade": 10.052193209504773,
+      "callbacks": 0.0016666666666666668,
+      "kjv_share": 0.03648333333333333
+     },
+     "sd": {
+      "types_5000": 109.61489060535636,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.025882911803130505,
+      "names_all": 47.08881035454241,
+      "names_rep2": 12.695740158880781,
+      "sentence_len": 6.098596919173887,
+      "clause_len": 5.2730252189546665,
+      "fk_grade": 3.1213374301789343,
+      "callbacks": 0.001973153144926499,
+      "kjv_share": 0.03455424808335526
+     }
+    },
+    "flournoy_india_to_mars": {
+     "words": 118302,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1459.0,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.5307326890320669,
+      "names_all": 47.083333333333336,
+      "names_rep2": 17.166666666666668,
+      "sentence_len": 23.30078270193853,
+      "clause_len": 19.645906595556173,
+      "fk_grade": 12.192870745457443,
+      "callbacks": 0.0017,
+      "kjv_share": 0.007216666666666666
+     },
+     "sd": {
+      "types_5000": 84.43825070321023,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.01717056882322785,
+      "names_all": 14.736832849165468,
+      "names_rep2": 6.027713773341708,
+      "sentence_len": 3.802794138399296,
+      "clause_len": 2.930583030640273,
+      "fk_grade": 1.7845516311545573,
+      "callbacks": 0.0019306145983268453,
+      "kjv_share": 0.0025901327917286173
+     }
+    },
+    "oliver_dweller_on_two_planets": {
+     "words": 156010,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1473.25,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.5218652151373769,
+      "names_all": 67.25,
+      "names_rep2": 22.25,
+      "sentence_len": 22.22848602423532,
+      "clause_len": 18.70283166999833,
+      "fk_grade": 10.030036506381244,
+      "callbacks": 0.0005,
+      "kjv_share": 0.017416666666666667
+     },
+     "sd": {
+      "types_5000": 104.76911845490628,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.015602342379211952,
+      "names_all": 19.164953810157083,
+      "names_rep2": 8.136617568409212,
+      "sentence_len": 3.178359456994968,
+      "clause_len": 2.450583227501527,
+      "fk_grade": 1.873070305971411,
+      "callbacks": 0.0011954459038747462,
+      "kjv_share": 0.007839507560292214
+     }
+    },
+    "benner_impersonal_life": {
+     "words": 32936,
+     "windows": 6,
+     "mean": {
+      "types_5000": 1003.3333333333334,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.42283877656817004,
+      "names_all": 58.666666666666664,
+      "names_rep2": 18.666666666666668,
+      "sentence_len": 32.73988523193734,
+      "clause_len": 26.178592313013308,
+      "fk_grade": 14.223120434042217,
+      "callbacks": 0.005066666666666666,
+      "kjv_share": 0.0218
+     },
+     "sd": {
+      "types_5000": 64.85265350520876,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.01902952064432034,
+      "names_all": 12.925427136720344,
+      "names_rep2": 3.9327683210007,
+      "sentence_len": 5.449804474843611,
+      "clause_len": 4.18427004892045,
+      "fk_grade": 2.5135647563331966,
+      "callbacks": 0.005586650755745044,
+      "kjv_share": 0.019784033966812734
+     }
+    },
+    "curran_sorry_tale": {
+     "words": 269258,
+     "windows": 12,
+     "mean": {
+      "types_5000": 904.5,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.41275657261349324,
+      "names_all": 35.333333333333336,
+      "names_rep2": 19.25,
+      "sentence_len": 14.54183605903475,
+      "clause_len": 11.2568171914726,
+      "fk_grade": 4.696880766571607,
+      "callbacks": 0.004233333333333333,
+      "kjv_share": 0.02255
+     },
+     "sd": {
+      "types_5000": 70.10317072326005,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.020702463489741613,
+      "names_all": 8.216760402686178,
+      "names_rep2": 5.083395429327635,
+      "sentence_len": 2.827740159115721,
+      "clause_len": 2.018429636500736,
+      "fk_grade": 1.1523305287346302,
+      "callbacks": 0.004959349908521431,
+      "kjv_share": 0.010094147719437148
+     }
+    },
+    "urantia_book": {
+     "words": 1103930,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1257.5833333333333,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.47684525660964233,
+      "names_all": 57.666666666666664,
+      "names_rep2": 28.583333333333332,
+      "sentence_len": 25.46386031387178,
+      "clause_len": 21.706149511762803,
+      "fk_grade": 13.821275849530059,
+      "callbacks": 0.0077333333333333325,
+      "kjv_share": 0.03248333333333333
+     },
+     "sd": {
+      "types_5000": 124.80053782906643,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.018520890753341936,
+      "names_all": 18.282298111627657,
+      "names_rep2": 9.219133594998189,
+      "sentence_len": 2.2177255248755356,
+      "clause_len": 1.7841699306807461,
+      "fk_grade": 2.1749223472339305,
+      "callbacks": 0.010860213737502704,
+      "kjv_share": 0.019877892394834167
+     }
+    },
+    "cummins_scripts_of_cleophas": {
+     "words": 127321,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1076.6666666666667,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.45640187365770574,
+      "names_all": 68.5,
+      "names_rep2": 36.0,
+      "sentence_len": 24.665321504966613,
+      "clause_len": 20.862074184676203,
+      "fk_grade": 9.869982312947625,
+      "callbacks": 0.0030666666666666668,
+      "kjv_share": 0.056133333333333334
+     },
+     "sd": {
+      "types_5000": 102.85765391888428,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.0157245803340678,
+      "names_all": 34.76544784173453,
+      "names_rep2": 10.251385715643963,
+      "sentence_len": 2.848282080984787,
+      "clause_len": 2.9836671247348656,
+      "fk_grade": 1.2353084744639276,
+      "callbacks": 0.0027254135076862714,
+      "kjv_share": 0.016831644079656698
+     }
+    }
+   },
+   "received": {
+    "milton_paradise_lost": {
+     "words": 81041,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1695.5,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.5910062948974302,
+      "names_all": 74.58333333333333,
+      "names_rep2": 12.916666666666666,
+      "sentence_len": 46.735534693033436,
+      "clause_len": 16.698720430690205,
+      "fk_grade": 19.12340027047323,
+      "callbacks": 0.0007333333333333333,
+      "kjv_share": 0.011216666666666666
+     },
+     "sd": {
+      "types_5000": 76.99291584885646,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.01932615059985132,
+      "names_all": 31.758916667272956,
+      "names_rep2": 2.151461800448216,
+      "sentence_len": 9.01037739158588,
+      "clause_len": 2.5898855767213487,
+      "fk_grade": 3.5037332125823726,
+      "callbacks": 0.0018435801796471665,
+      "kjv_share": 0.012391040262539654
+     }
+    },
+    "james_ambassadors": {
+     "words": 169235,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1200.1666666666667,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.48658953565874247,
+      "names_all": 26.0,
+      "names_rep2": 14.0,
+      "sentence_len": 20.41577503939371,
+      "clause_len": 15.920598733737451,
+      "fk_grade": 8.689783549222708,
+      "callbacks": 0.0,
+      "kjv_share": 0.005233333333333333
+     },
+     "sd": {
+      "types_5000": 99.48031631098351,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.015181977465034425,
+      "names_all": 5.78399044384977,
+      "names_rep2": 3.2752515517548764,
+      "sentence_len": 10.068166141639269,
+      "clause_len": 5.926578297408063,
+      "fk_grade": 4.303489862716231,
+      "callbacks": 0.0,
+      "kjv_share": 0.0024684678108764825
+     }
+    },
+    "james_golden_bowl": {
+     "words": 212377,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1248.1666666666667,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4917157668666223,
+      "names_all": 24.5,
+      "names_rep2": 11.583333333333334,
+      "sentence_len": 24.624626949482394,
+      "clause_len": 19.27196456030212,
+      "fk_grade": 10.626062570139803,
+      "callbacks": 0.0,
+      "kjv_share": 0.005316666666666667
+     },
+     "sd": {
+      "types_5000": 95.08544801515332,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.016321858005082734,
+      "names_all": 6.694638288823514,
+      "names_rep2": 3.1754264805429417,
+      "sentence_len": 7.946995536957952,
+      "clause_len": 4.900392670941865,
+      "fk_grade": 3.4704267214886615,
+      "callbacks": 0.0,
+      "kjv_share": 0.0024472000079249507
+     }
+    },
+    "james_wings_of_the_dove": {
+     "words": 82809,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1217.25,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.48835743908761015,
+      "names_all": 27.25,
+      "names_rep2": 13.833333333333334,
+      "sentence_len": 22.570957680186044,
+      "clause_len": 17.289868409342528,
+      "fk_grade": 9.61085104723324,
+      "callbacks": 0.0,
+      "kjv_share": 0.004316666666666667
+     },
+     "sd": {
+      "types_5000": 80.55616335542213,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.011620173641661763,
+      "names_all": 7.18742588894598,
+      "names_rep2": 5.686240703077327,
+      "sentence_len": 5.248733972842825,
+      "clause_len": 2.691453055616489,
+      "fk_grade": 2.433194778121,
+      "callbacks": 0.0,
+      "kjv_share": 0.0019953734366065794
+     }
+    },
+    "scott_bride_of_lammermoor": {
+     "words": 128730,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1525.3333333333333,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.5299734133155595,
+      "names_all": 51.5,
+      "names_rep2": 19.583333333333332,
+      "sentence_len": 29.168017332433223,
+      "clause_len": 21.919575981387084,
+      "fk_grade": 12.993951013709607,
+      "callbacks": 0.0006,
+      "kjv_share": 0.0076166666666666666
+     },
+     "sd": {
+      "types_5000": 87.9548782391324,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.011922423307915682,
+      "names_all": 10.866964115653879,
+      "names_rep2": 5.071459057282921,
+      "sentence_len": 4.801626735353388,
+      "clause_len": 3.6735936940536518,
+      "fk_grade": 2.37348326685947,
+      "callbacks": 0.0014917957452193465,
+      "kjv_share": 0.0024248086459960033
+     }
+    },
+    "davis_principles_of_nature": {
+     "words": 338049,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1135.25,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4614988150781308,
+      "names_all": 26.916666666666668,
+      "names_rep2": 10.083333333333334,
+      "sentence_len": 27.555566066584575,
+      "clause_len": 22.01265958127938,
+      "fk_grade": 15.172726560066005,
+      "callbacks": 0.002733333333333333,
+      "kjv_share": 0.009866666666666668
+     },
+     "sd": {
+      "types_5000": 151.60062664778138,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.029200309504608373,
+      "names_all": 26.582490249763808,
+      "names_rep2": 11.14742802242524,
+      "sentence_len": 3.1165282862078554,
+      "clause_len": 2.8563166065267604,
+      "fk_grade": 1.3010597556655519,
+      "callbacks": 0.001973153144926499,
+      "kjv_share": 0.006928378182693569
+     }
+    },
+    "oahspe_vol1": {
+     "words": 90578,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1101.3333333333333,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.45149603791749976,
+      "names_all": 72.0,
+      "names_rep2": 22.333333333333332,
+      "sentence_len": 18.985225611881972,
+      "clause_len": 13.18698944376302,
+      "fk_grade": 8.232147088978595,
+      "callbacks": 0.006166666666666667,
+      "kjv_share": 0.04985
+     },
+     "sd": {
+      "types_5000": 101.80313741667683,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.01785924711164036,
+      "names_all": 56.70177165742627,
+      "names_rep2": 9.02857416844717,
+      "sentence_len": 3.6065951388207425,
+      "clause_len": 1.5124480865161187,
+      "fk_grade": 1.2847571089595022,
+      "callbacks": 0.00750361529026125,
+      "kjv_share": 0.01601388601978125
+     }
+    },
+    "stainton_moses_spirit_teachings": {
+     "words": 112749,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1345.0833333333333,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.48604847071021257,
+      "names_all": 38.25,
+      "names_rep2": 12.5,
+      "sentence_len": 21.871280942251442,
+      "clause_len": 18.02413412479455,
+      "fk_grade": 10.435645501059344,
+      "callbacks": 0.0011,
+      "kjv_share": 0.012916666666666667
+     },
+     "sd": {
+      "types_5000": 65.81718252213108,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.015337991736053179,
+      "names_all": 22.16928669865751,
+      "names_rep2": 6.186495556672394,
+      "sentence_len": 4.125851439587185,
+      "clause_len": 3.2641438934556493,
+      "fk_grade": 2.157403914849114,
+      "callbacks": 0.0024782691907495,
+      "kjv_share": 0.0058424517477033925
+     }
+    },
+    "patience_worth_sorry_tale": {
+     "words": 269258,
+     "windows": 12,
+     "mean": {
+      "types_5000": 904.5,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.41275657261349324,
+      "names_all": 35.333333333333336,
+      "names_rep2": 19.25,
+      "sentence_len": 14.54183605903475,
+      "clause_len": 11.2568171914726,
+      "fk_grade": 4.696880766571607,
+      "callbacks": 0.004233333333333333,
+      "kjv_share": 0.02255
+     },
+     "sd": {
+      "types_5000": 70.10317072326005,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.020702463489741613,
+      "names_all": 8.216760402686178,
+      "names_rep2": 5.083395429327635,
+      "sentence_len": 2.827740159115721,
+      "clause_len": 2.018429636500736,
+      "fk_grade": 1.1523305287346302,
+      "callbacks": 0.004959349908521431,
+      "kjv_share": 0.010094147719437148
+     }
+    },
+    "patience_worth_hope_trueblood": {
+     "words": 125269,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1022.4166666666666,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.44997615344738207,
+      "names_all": 30.25,
+      "names_rep2": 18.083333333333332,
+      "sentence_len": 11.552683683888356,
+      "clause_len": 10.739436165653347,
+      "fk_grade": 4.158010794073507,
+      "callbacks": 0.002133333333333333,
+      "kjv_share": 0.010316666666666667
+     },
+     "sd": {
+      "types_5000": 51.787078650484965,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.01414432698426745,
+      "names_all": 7.759158811014597,
+      "names_rep2": 4.187825066532601,
+      "sentence_len": 1.078528198756918,
+      "clause_len": 0.9650989804338329,
+      "fk_grade": 0.3770016787662001,
+      "callbacks": 0.003295543363484398,
+      "kjv_share": 0.004323683895041637
+     }
+    },
+    "horn_strange_visitors": {
+     "words": 57853,
+     "windows": 10,
+     "mean": {
+      "types_5000": 1562.9,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.5313749389024661,
+      "names_all": 61.2,
+      "names_rep2": 14.4,
+      "sentence_len": 19.446608818721018,
+      "clause_len": 16.578911800162512,
+      "fk_grade": 9.510372424544444,
+      "callbacks": 0.0007199999999999999,
+      "kjv_share": 0.008740000000000001
+     },
+     "sd": {
+      "types_5000": 114.84042068114441,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.014432760011835797,
+      "names_all": 30.466010204452072,
+      "names_rep2": 4.926120853842978,
+      "sentence_len": 3.9907093570413115,
+      "clause_len": 3.39075241917846,
+      "fk_grade": 2.2800307064719583,
+      "callbacks": 0.0016198765385053266,
+      "kjv_share": 0.004079270087214678
+     }
+    },
+    "levi_aquarian_gospel": {
+     "words": 134878,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1026.1666666666667,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4317000666518551,
+      "names_all": 87.5,
+      "names_rep2": 39.416666666666664,
+      "sentence_len": 21.23793071294068,
+      "clause_len": 14.86517883166467,
+      "fk_grade": 8.490520769737662,
+      "callbacks": 0.013333333333333334,
+      "kjv_share": 0.06393333333333333
+     },
+     "sd": {
+      "types_5000": 153.97628703698817,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.02982190904301627,
+      "names_all": 94.18309054949592,
+      "names_rep2": 28.971642352584375,
+      "sentence_len": 6.39066000268068,
+      "clause_len": 5.813997422578356,
+      "fk_grade": 5.026100080271843,
+      "callbacks": 0.013179966432108815,
+      "kjv_share": 0.03282264554550807
+     }
+    },
+    "swedenborg_heaven_and_hell": {
+     "words": 167299,
+     "windows": 12,
+     "mean": {
+      "types_5000": 819.0,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.365574242760868,
+      "names_all": 14.916666666666666,
+      "names_rep2": 6.083333333333333,
+      "sentence_len": 31.620531450287455,
+      "clause_len": 22.455640055844423,
+      "fk_grade": 13.507386579626656,
+      "callbacks": 0.007533333333333333,
+      "kjv_share": 0.030866666666666667
+     },
+     "sd": {
+      "types_5000": 73.2095373816579,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.02331927736943148,
+      "names_all": 9.727732925959053,
+      "names_rep2": 2.678477631835372,
+      "sentence_len": 5.36568540653733,
+      "clause_len": 2.8909683167698215,
+      "fk_grade": 2.1531138794609705,
+      "callbacks": 0.00602982486302777,
+      "kjv_share": 0.01366171381058849
+     }
+    },
+    "swedenborg_divine_love_wisdom": {
+     "words": 95365,
+     "windows": 12,
+     "mean": {
+      "types_5000": 748.8333333333334,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.3428160408798045,
+      "names_all": 13.5,
+      "names_rep2": 6.333333333333333,
+      "sentence_len": 34.750452866467064,
+      "clause_len": 22.50458347786335,
+      "fk_grade": 14.777928923826252,
+      "callbacks": 0.038066666666666665,
+      "kjv_share": 0.016616666666666665
+     },
+     "sd": {
+      "types_5000": 106.13784633316442,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.026915905212482636,
+      "names_all": 7.597846584873422,
+      "names_rep2": 3.498917581542075,
+      "sentence_len": 4.000226517589401,
+      "clause_len": 2.345308828311723,
+      "fk_grade": 1.7261033560596188,
+      "callbacks": 0.021119802570243422,
+      "kjv_share": 0.008379393917476516
+     }
+    },
+    "swedenborg_divine_providence": {
+     "words": 133712,
+     "windows": 12,
+     "mean": {
+      "types_5000": 840.4166666666666,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.37368636599274235,
+      "names_all": 18.416666666666668,
+      "names_rep2": 6.833333333333333,
+      "sentence_len": 25.54545497614967,
+      "clause_len": 20.75477262324618,
+      "fk_grade": 11.143444782340232,
+      "callbacks": 0.024033333333333334,
+      "kjv_share": 0.025599999999999998
+     },
+     "sd": {
+      "types_5000": 94.35759672970725,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.02820917616742222,
+      "names_all": 11.85870093554888,
+      "names_rep2": 5.060243137049899,
+      "sentence_len": 2.010995402912346,
+      "clause_len": 1.761702711492867,
+      "fk_grade": 0.8889058446879976,
+      "callbacks": 0.014006189108152628,
+      "kjv_share": 0.017296347486207495
+     }
+    },
+    "swedenborg_conjugial_love": {
+     "words": 255562,
+     "windows": 12,
+     "mean": {
+      "types_5000": 980.9166666666666,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.39989287565726134,
+      "names_all": 12.416666666666666,
+      "names_rep2": 3.9166666666666665,
+      "sentence_len": 31.85901865995528,
+      "clause_len": 18.150784729851228,
+      "fk_grade": 14.622312970277875,
+      "callbacks": 0.04676666666666667,
+      "kjv_share": 0.023733333333333332
+     },
+     "sd": {
+      "types_5000": 94.69708484841485,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.023029217991991348,
+      "names_all": 8.928588744571954,
+      "names_rep2": 3.848455022552045,
+      "sentence_len": 10.155803388325694,
+      "clause_len": 3.1690214485341923,
+      "fk_grade": 3.716877638823454,
+      "callbacks": 0.05148767431201963,
+      "kjv_share": 0.01817777530809299
+     }
+    },
+    "swedenborg_earths_in_the_universe": {
+     "words": 47010,
+     "windows": 8,
+     "mean": {
+      "types_5000": 961.25,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4042382248389247,
+      "names_all": 20.125,
+      "names_rep2": 9.375,
+      "sentence_len": 34.619173443331896,
+      "clause_len": 21.707851776853076,
+      "fk_grade": 14.705834678053385,
+      "callbacks": 0.01565,
+      "kjv_share": 0.022725
+     },
+     "sd": {
+      "types_5000": 38.306097985270476,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.006584540216107453,
+      "names_all": 4.120939559996343,
+      "names_rep2": 1.8468119248354136,
+      "sentence_len": 5.9044468122912654,
+      "clause_len": 3.7250650750527594,
+      "fk_grade": 2.180215939101075,
+      "callbacks": 0.009965511957317024,
+      "kjv_share": 0.0068443407279299
+     }
+    },
+    "eddy_science_and_health": {
+     "words": 197426,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1287.0,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4912204695252907,
+      "names_all": 48.166666666666664,
+      "names_rep2": 16.666666666666668,
+      "sentence_len": 19.68783458994915,
+      "clause_len": 11.88733897706988,
+      "fk_grade": 9.872843954703525,
+      "callbacks": 0.0024333333333333334,
+      "kjv_share": 0.05185
+     },
+     "sd": {
+      "types_5000": 68.1282213583662,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.010944000745988015,
+      "names_all": 10.276480944664891,
+      "names_rep2": 5.757735244999996,
+      "sentence_len": 1.7409217995709496,
+      "clause_len": 2.2816258651496053,
+      "fk_grade": 1.236292665892061,
+      "callbacks": 0.0037541088600802895,
+      "kjv_share": 0.02449357986382257
+     }
+    },
+    "koran_sale": {
+     "words": 420873,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1260.6666666666667,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4936833666592609,
+      "names_all": 100.25,
+      "names_rep2": 33.583333333333336,
+      "sentence_len": 18.75765314264304,
+      "clause_len": 13.21371427377275,
+      "fk_grade": 8.781183018831214,
+      "callbacks": 0.021133333333333334,
+      "kjv_share": 0.03638333333333333
+     },
+     "sd": {
+      "types_5000": 64.36025500448568,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.008910754083871163,
+      "names_all": 55.263213146475,
+      "names_rep2": 16.69762276674755,
+      "sentence_len": 2.0834207994219143,
+      "clause_len": 1.3622573084848841,
+      "fk_grade": 0.7024761216214437,
+      "callbacks": 0.034397392431121956,
+      "kjv_share": 0.012392214075659349
+     }
+    },
+    "southcott_works": {
+     "words": 251068,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1066.5,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.44002514256091235,
+      "names_all": 70.58333333333333,
+      "names_rep2": 19.916666666666668,
+      "sentence_len": 30.259272306085652,
+      "clause_len": 14.90775317190104,
+      "fk_grade": 10.876705106581243,
+      "callbacks": 0.004333333333333333,
+      "kjv_share": 0.05993333333333334
+     },
+     "sd": {
+      "types_5000": 162.43684087277515,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.034509769809735046,
+      "names_all": 19.265882861271695,
+      "names_rep2": 5.77547059606926,
+      "sentence_len": 8.252923531768472,
+      "clause_len": 1.555647521504648,
+      "fk_grade": 3.103285979946352,
+      "callbacks": 0.003162660943323556,
+      "kjv_share": 0.041811641122220175
+     }
+    },
+    "southcott_true_explanation": {
+     "words": 132570,
+     "windows": 12,
+     "mean": {
+      "types_5000": 921.75,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.41996800710953125,
+      "names_all": 66.75,
+      "names_rep2": 22.583333333333332,
+      "sentence_len": 29.173701753315154,
+      "clause_len": 15.317684233361582,
+      "fk_grade": 10.383747333477077,
+      "callbacks": 0.006066666666666667,
+      "kjv_share": 0.11396666666666666
+     },
+     "sd": {
+      "types_5000": 89.2434107575252,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.016917686476534397,
+      "names_all": 14.88211250889042,
+      "names_rep2": 5.63202423376329,
+      "sentence_len": 6.44172238462666,
+      "clause_len": 2.0209110322627697,
+      "fk_grade": 2.528610571748756,
+      "callbacks": 0.006444918129578505,
+      "kjv_share": 0.09668437246415719
+     }
+    },
+    "wroe_private_communications": {
+     "words": 255571,
+     "windows": 12,
+     "mean": {
+      "types_5000": 1179.3333333333333,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.4575671332296527,
+      "names_all": 80.83333333333333,
+      "names_rep2": 22.916666666666668,
+      "sentence_len": 23.958616841804467,
+      "clause_len": 15.047714491445774,
+      "fk_grade": 9.149148562485179,
+      "callbacks": 0.0141,
+      "kjv_share": 0.14626666666666668
+     },
+     "sd": {
+      "types_5000": 100.94492948077574,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.020094973389952465,
+      "names_all": 17.948579753047735,
+      "names_rep2": 8.26227278145375,
+      "sentence_len": 4.874635656577027,
+      "clause_len": 2.4099992487366815,
+      "fk_grade": 1.8847678541631494,
+      "callbacks": 0.009844056813400384,
+      "kjv_share": 0.07549932369755294
+     }
+    },
+    "brothers_revealed_knowledge": {
+     "words": 52848,
+     "windows": 10,
+     "mean": {
+      "types_5000": 1417.9,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.5013468118195956,
+      "names_all": 136.9,
+      "names_rep2": 32.2,
+      "sentence_len": 28.0347588547775,
+      "clause_len": 17.16754309091676,
+      "fk_grade": 11.629931704061192,
+      "callbacks": 0.008119999999999999,
+      "kjv_share": 0.24672
+     },
+     "sd": {
+      "types_5000": 98.1183525703072,
+      "types_10000": null,
+      "types_20000": null,
+      "mattr": 0.016436040604520908,
+      "names_all": 48.20431054953027,
+      "names_rep2": 8.841819822738856,
+      "sentence_len": 4.22772017442816,
+      "clause_len": 2.296443869195688,
+      "fk_grade": 2.1570844904083546,
+      "callbacks": 0.005122672913409344,
+      "kjv_share": 0.10470085216675384
+     }
+    }
+   },
+   "measures_at_size": [
+    "types_5000",
+    "mattr",
+    "sentence_len",
+    "clause_len",
+    "fk_grade",
+    "names_all",
+    "callbacks",
+    "kjv_share"
+   ],
+   "positions_hales": {
+    "types_5000": {
+     "book": 785.5,
+     "received_min": 904.5,
+     "received_median": 1184.625,
+     "received_max": 1473.25,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 13,
+     "outside_received": true,
+     "side": "below"
+    },
+    "mattr": {
+     "book": 0.3642,
+     "received_min": 0.4128,
+     "received_median": 0.4675,
+     "received_max": 0.5307,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 13,
+     "outside_received": true,
+     "side": "below"
+    },
+    "sentence_len": {
+     "book": 40.0573,
+     "received_min": 14.5418,
+     "received_median": 22.0881,
+     "received_max": 32.7399,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 1,
+     "outside_received": true,
+     "side": "above"
+    },
+    "clause_len": {
+     "book": 19.5843,
+     "received_min": 11.2568,
+     "received_median": 18.5461,
+     "received_max": 26.1786,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 6,
+     "outside_received": false,
+     "side": "inside"
+    },
+    "fk_grade": {
+     "book": 15.9249,
+     "received_min": 4.6969,
+     "received_median": 10.0411,
+     "received_max": 15.1727,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 1,
+     "outside_received": true,
+     "side": "above"
+    },
+    "names_all": {
+     "book": 33.4167,
+     "received_min": 26.9167,
+     "received_median": 60.9762,
+     "received_max": 101.4167,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 12,
+     "outside_received": false,
+     "side": "inside"
+    },
+    "callbacks": {
+     "book": 0.0428,
+     "received_min": 0.0005,
+     "received_median": 0.0037,
+     "received_max": 0.0258,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 1,
+     "outside_received": true,
+     "side": "above"
+    },
+    "kjv_share": {
+     "book": 0.23,
+     "received_min": 0.0072,
+     "received_median": 0.0258,
+     "received_max": 0.0639,
+     "n_received": 12,
+     "rank_among_received_1_is_highest": 1,
+     "outside_received": true,
+     "side": "above"
+    }
+   },
+   "verdict_hales": {
+    "answer": "outside",
+    "measures_judged": [
+     "types_5000",
+     "mattr",
+     "sentence_len",
+     "clause_len",
+     "fk_grade",
+     "names_all",
+     "callbacks",
+     "kjv_share"
+    ],
+    "outside": {
+     "types_5000": "below",
+     "mattr": "below",
+     "sentence_len": "above",
+     "fk_grade": "above",
+     "callbacks": "above",
+     "kjv_share": "above"
+    },
+    "inside": [
+     "clause_len",
+     "names_all"
+    ],
+    "n_received_scored": 12,
+    "tracking_across_received": {
+     "types_5000": {
+      "spearman_with_length": -0.084,
+      "spearman_with_kjv_share": -0.385
+     },
+     "mattr": {
+      "spearman_with_length": 0.042,
+      "spearman_with_kjv_share": -0.406
+     },
+     "sentence_len": {
+      "spearman_with_length": -0.091,
+      "spearman_with_kjv_share": -0.301
+     },
+     "clause_len": {
+      "spearman_with_length": -0.14,
+      "spearman_with_kjv_share": -0.385
+     },
+     "fk_grade": {
+      "spearman_with_length": -0.245,
+      "spearman_with_kjv_share": -0.58
+     },
+     "names_all": {
+      "spearman_with_length": -0.294,
+      "spearman_with_kjv_share": 0.699
+     },
+     "callbacks": {
+      "spearman_with_length": 0.329,
+      "spearman_with_kjv_share": 0.469
+     },
+     "kjv_share": {
+      "spearman_with_length": 0.182,
+      "spearman_with_kjv_share": 1.0
+     }
+    }
+   },
+   "positions_1920": {
+    "sentence_len": {
+     "book_1830": 40.0573,
+     "book_1920": 35.4799,
+     "vs_received_23": {
+      "book": 35.4799,
+      "received_min": 11.5527,
+      "received_median": 24.6246,
+      "received_max": 46.7355,
+      "n_received": 23,
+      "rank_among_received_1_is_highest": 2,
+      "outside_received": false,
+      "side": "inside"
+     },
+     "vs_hales": {
+      "book": 35.4799,
+      "received_min": 14.5418,
+      "received_median": 22.0881,
+      "received_max": 32.7399,
+      "n_received": 12,
+      "rank_among_received_1_is_highest": 1,
+      "outside_received": true,
+      "side": "above"
+     }
+    },
+    "clause_len": {
+     "book_1830": 19.5843,
+     "book_1920": 19.8395,
+     "vs_received_23": {
+      "book": 19.8395,
+      "received_min": 10.7394,
+      "received_median": 16.6987,
+      "received_max": 22.5046,
+      "n_received": 23,
+      "rank_among_received_1_is_highest": 7,
+      "outside_received": false,
+      "side": "inside"
+     },
+     "vs_hales": {
+      "book": 19.8395,
+      "received_min": 11.2568,
+      "received_median": 18.5461,
+      "received_max": 26.1786,
+      "n_received": 12,
+      "rank_among_received_1_is_highest": 5,
+      "outside_received": false,
+      "side": "inside"
+     }
+    },
+    "fk_grade": {
+     "book_1830": 15.9249,
+     "book_1920": 14.081,
+     "vs_received_23": {
+      "book": 14.081,
+      "received_min": 4.158,
+      "received_median": 10.4356,
+      "received_max": 19.1234,
+      "n_received": 23,
+      "rank_among_received_1_is_highest": 6,
+      "outside_received": false,
+      "side": "inside"
+     },
+     "vs_hales": {
+      "book": 14.081,
+      "received_min": 4.6969,
+      "received_median": 10.0411,
+      "received_max": 15.1727,
+      "n_received": 12,
+      "rank_among_received_1_is_highest": 3,
+      "outside_received": false,
+      "side": "inside"
+     }
+    }
+   }
+  }
+ },
+ "parts": {
+  "5000": {
+   "1 Nephi": {
+    "words": 25211,
+    "windows": 5,
+    "mean": {
+     "types_5000": 714.6,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.3430029771161964,
+     "names_all": 30.6,
+     "names_rep2": 18.4,
+     "sentence_len": 39.43911265372557,
+     "clause_len": 18.778974259005285,
+     "fk_grade": 15.368362174086053,
+     "callbacks": 0.08312,
+     "kjv_share": 0.29952
+    },
+    "side_vs_received_23": {
+     "types_5000": "below",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "above",
+     "kjv_share": "above"
+    },
+    "grade_1920": {
+     "words": 25145,
+     "sentences": 740,
+     "words_per_sentence": 33.98,
+     "fk_grade": 13.21
+    },
+    "mean_1920": {
+     "sentence_len": 34.06168458728526,
+     "clause_len": 18.33305620754991,
+     "fk_grade": 13.302065015532468
+    },
+    "grade_1830": {
+     "words": 25211,
+     "sentences": 654,
+     "words_per_sentence": 38.55,
+     "fk_grade": 14.98
+    }
+   },
+   "2 Nephi": {
+    "words": 29514,
+    "windows": 5,
+    "mean": {
+     "types_5000": 851.4,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.37420351033103755,
+     "names_all": 36.2,
+     "names_rep2": 19.8,
+     "sentence_len": 33.27276548316422,
+     "clause_len": 16.470752711810242,
+     "fk_grade": 12.99809900447221,
+     "callbacks": 0.030959999999999998,
+     "kjv_share": 0.44432
+    },
+    "side_vs_received_23": {
+     "types_5000": "inside",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "inside",
+     "kjv_share": "above"
+    },
+    "grade_1920": {
+     "words": 29474,
+     "sentences": 961,
+     "words_per_sentence": 30.67,
+     "fk_grade": 11.84
+    },
+    "mean_1920": {
+     "sentence_len": 31.066590205725994,
+     "clause_len": 16.801974908231415,
+     "fk_grade": 12.070556775878366
+    },
+    "grade_1830": {
+     "words": 29514,
+     "sentences": 902,
+     "words_per_sentence": 32.72,
+     "fk_grade": 12.63
+    }
+   },
+   "Jacob": {
+    "words": 9171,
+    "windows": 1,
+    "mean": {
+     "types_5000": 650.0,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.3150686514107976,
+     "names_all": 22.0,
+     "names_rep2": 12.0,
+     "sentence_len": 38.26923076923077,
+     "clause_len": 18.632958801498127,
+     "fk_grade": 14.703936183206107,
+     "callbacks": 0.1956,
+     "kjv_share": 0.1594
+    },
+    "side_vs_received_23": {
+     "types_5000": "below",
+     "mattr": "below",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "above",
+     "kjv_share": "inside"
+    },
+    "grade_1920": {
+     "words": 9143,
+     "sentences": 264,
+     "words_per_sentence": 34.63,
+     "fk_grade": 13.6
+    },
+    "mean_1920": {
+     "sentence_len": 36.74814814814815,
+     "clause_len": 18.580524344569287,
+     "fk_grade": 14.182635294117649
+    },
+    "grade_1830": {
+     "words": 9171,
+     "sentences": 258,
+     "words_per_sentence": 35.55,
+     "fk_grade": 13.93
+    }
+   },
+   "Enos": {
+    "words": 1172,
+    "too_short_at": 5000,
+    "grade_1920": {
+     "words": 1160,
+     "sentences": 36,
+     "words_per_sentence": 32.22,
+     "fk_grade": 12.67
+    },
+    "grade_1830": {
+     "words": 1172,
+     "sentences": 37,
+     "words_per_sentence": 31.68,
+     "fk_grade": 12.38
+    }
+   },
+   "Jarom": {
+    "words": 735,
+    "too_short_at": 5000,
+    "grade_1920": {
+     "words": 734,
+     "sentences": 27,
+     "words_per_sentence": 27.19,
+     "fk_grade": 11.25
+    },
+    "grade_1830": {
+     "words": 735,
+     "sentences": 25,
+     "words_per_sentence": 29.4,
+     "fk_grade": 12.01
+    }
+   },
+   "Omni": {
+    "words": 1401,
+    "too_short_at": 5000,
+    "grade_1920": {
+     "words": 1398,
+     "sentences": 48,
+     "words_per_sentence": 29.12,
+     "fk_grade": 12.3
+    },
+    "grade_1830": {
+     "words": 1401,
+     "sentences": 47,
+     "words_per_sentence": 29.81,
+     "fk_grade": 12.56
+    }
+   },
+   "Words of Mormon": {
+    "words": 859,
+    "too_short_at": 5000,
+    "grade_1920": {
+     "words": 857,
+     "sentences": 20,
+     "words_per_sentence": 42.85,
+     "fk_grade": 17.62
+    },
+    "grade_1830": {
+     "words": 859,
+     "sentences": 19,
+     "words_per_sentence": 45.21,
+     "fk_grade": 18.53
+    }
+   },
+   "Mosiah": {
+    "words": 31339,
+    "windows": 6,
+    "mean": {
+     "types_5000": 787.1666666666666,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.36915100348070795,
+     "names_all": 26.0,
+     "names_rep2": 16.5,
+     "sentence_len": 40.60698477276622,
+     "clause_len": 20.08469242696292,
+     "fk_grade": 16.045203225262174,
+     "callbacks": 0.05193333333333333,
+     "kjv_share": 0.23313333333333333
+    },
+    "side_vs_received_23": {
+     "types_5000": "inside",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "above",
+     "kjv_share": "inside"
+    },
+    "grade_1920": {
+     "words": 31195,
+     "sentences": 862,
+     "words_per_sentence": 36.19,
+     "fk_grade": 14.3
+    },
+    "mean_1920": {
+     "sentence_len": 37.22754060503318,
+     "clause_len": 20.780867636411255,
+     "fk_grade": 14.696359601801413
+    },
+    "grade_1830": {
+     "words": 31339,
+     "sentences": 805,
+     "words_per_sentence": 38.93,
+     "fk_grade": 15.34
+    }
+   },
+   "Alma": {
+    "words": 85430,
+    "windows": 12,
+    "mean": {
+     "types_5000": 764.5,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.35966377841961045,
+     "names_all": 35.75,
+     "names_rep2": 21.75,
+     "sentence_len": 44.15596537409619,
+     "clause_len": 20.505013379489522,
+     "fk_grade": 17.722426902644493,
+     "callbacks": 0.06076666666666667,
+     "kjv_share": 0.17201666666666668
+    },
+    "side_vs_received_23": {
+     "types_5000": "inside",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "above",
+     "kjv_share": "inside"
+    },
+    "grade_1920": {
+     "words": 85159,
+     "sentences": 2304,
+     "words_per_sentence": 36.96,
+     "fk_grade": 14.86
+    },
+    "mean_1920": {
+     "sentence_len": 38.052250145229245,
+     "clause_len": 21.36757325956748,
+     "fk_grade": 15.356618956759867
+    },
+    "grade_1830": {
+     "words": 85430,
+     "sentences": 2023,
+     "words_per_sentence": 42.23,
+     "fk_grade": 16.88
+    }
+   },
+   "Helaman": {
+    "words": 20490,
+    "windows": 4,
+    "mean": {
+     "types_5000": 761.0,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.35205532103976894,
+     "names_all": 32.0,
+     "names_rep2": 18.0,
+     "sentence_len": 45.97178329331896,
+     "clause_len": 21.592202658824053,
+     "fk_grade": 18.35588404526777,
+     "callbacks": 0.0556,
+     "kjv_share": 0.19335
+    },
+    "side_vs_received_23": {
+     "types_5000": "inside",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "above",
+     "kjv_share": "inside"
+    },
+    "grade_1920": {
+     "words": 20433,
+     "sentences": 545,
+     "words_per_sentence": 37.49,
+     "fk_grade": 14.96
+    },
+    "mean_1920": {
+     "sentence_len": 37.72875198507234,
+     "clause_len": 22.30448205241973,
+     "fk_grade": 15.105219658151391
+    },
+    "grade_1830": {
+     "words": 20490,
+     "sentences": 462,
+     "words_per_sentence": 44.35,
+     "fk_grade": 17.63
+    }
+   },
+   "3 Nephi": {
+    "words": 28726,
+    "windows": 5,
+    "mean": {
+     "types_5000": 735.8,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.34397342812708287,
+     "names_all": 30.8,
+     "names_rep2": 16.4,
+     "sentence_len": 43.95124124434083,
+     "clause_len": 21.084873403820925,
+     "fk_grade": 17.218645308017695,
+     "callbacks": 0.04264,
+     "kjv_share": 0.34668
+    },
+    "side_vs_received_23": {
+     "types_5000": "below",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "inside",
+     "kjv_share": "above"
+    },
+    "grade_1920": {
+     "words": 28652,
+     "sentences": 795,
+     "words_per_sentence": 36.04,
+     "fk_grade": 14.11
+    },
+    "mean_1920": {
+     "sentence_len": 37.160110895065756,
+     "clause_len": 21.329412894664603,
+     "fk_grade": 14.604446852314734
+    },
+    "grade_1830": {
+     "words": 28726,
+     "sentences": 685,
+     "words_per_sentence": 41.94,
+     "fk_grade": 16.39
+    }
+   },
+   "4 Nephi": {
+    "words": 1950,
+    "too_short_at": 5000,
+    "grade_1920": {
+     "words": 1949,
+     "sentences": 57,
+     "words_per_sentence": 34.19,
+     "fk_grade": 13.96
+    },
+    "grade_1830": {
+     "words": 1950,
+     "sentences": 46,
+     "words_per_sentence": 42.39,
+     "fk_grade": 17.1
+    }
+   },
+   "Mormon": {
+    "words": 9444,
+    "windows": 1,
+    "mean": {
+     "types_5000": 775.0,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.36503488113752497,
+     "names_all": 43.0,
+     "names_rep2": 20.0,
+     "sentence_len": 39.616,
+     "clause_len": 20.623966942148762,
+     "fk_grade": 15.646270476190477,
+     "callbacks": 0.0432,
+     "kjv_share": 0.1908
+    },
+    "side_vs_received_23": {
+     "types_5000": "inside",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "inside",
+     "kjv_share": "inside"
+    },
+    "grade_1920": {
+     "words": 9442,
+     "sentences": 275,
+     "words_per_sentence": 34.33,
+     "fk_grade": 13.64
+    },
+    "mean_1920": {
+     "sentence_len": 36.160583941605836,
+     "clause_len": 21.24255319148936,
+     "fk_grade": 14.2910747826087
+    },
+    "grade_1830": {
+     "words": 9444,
+     "sentences": 260,
+     "words_per_sentence": 36.32,
+     "fk_grade": 14.42
+    }
+   },
+   "Ether": {
+    "words": 16683,
+    "windows": 3,
+    "mean": {
+     "types_5000": 706.0,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.33451899577871586,
+     "names_all": 51.0,
+     "names_rep2": 32.0,
+     "sentence_len": 39.576534082027486,
+     "clause_len": 19.701226210735257,
+     "fk_grade": 15.305206052547687,
+     "callbacks": 0.11186666666666667,
+     "kjv_share": 0.24253333333333335
+    },
+    "side_vs_received_23": {
+     "types_5000": "below",
+     "mattr": "below",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "above",
+     "kjv_share": "inside"
+    },
+    "grade_1920": {
+     "words": 16635,
+     "sentences": 517,
+     "words_per_sentence": 32.18,
+     "fk_grade": 12.46
+    },
+    "mean_1920": {
+     "sentence_len": 32.60868504836662,
+     "clause_len": 18.93951679473714,
+     "fk_grade": 12.627215278230333
+    },
+    "grade_1830": {
+     "words": 16683,
+     "sentences": 434,
+     "words_per_sentence": 38.44,
+     "fk_grade": 14.86
+    }
+   },
+   "Moroni": {
+    "words": 6133,
+    "windows": 1,
+    "mean": {
+     "types_5000": 780.0,
+     "types_10000": null,
+     "types_20000": null,
+     "mattr": 0.3753321484114641,
+     "names_all": 25.0,
+     "names_rep2": 12.0,
+     "sentence_len": 37.906976744186046,
+     "clause_len": 16.9553264604811,
+     "fk_grade": 15.571280000000002,
+     "callbacks": 0.022,
+     "kjv_share": 0.1598
+    },
+    "side_vs_received_23": {
+     "types_5000": "inside",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "inside",
+     "kjv_share": "inside"
+    },
+    "grade_1920": {
+     "words": 6119,
+     "sentences": 176,
+     "words_per_sentence": 34.77,
+     "fk_grade": 13.97
+    },
+    "mean_1920": {
+     "sentence_len": 33.58904109589041,
+     "clause_len": 17.0,
+     "fk_grade": 13.82950612244898
+    },
+    "grade_1830": {
+     "words": 6133,
+     "sentences": 163,
+     "words_per_sentence": 37.63,
+     "fk_grade": 15.08
+    }
+   }
+  },
+  "20000": {
+   "1 Nephi": {
+    "words": 25211,
+    "windows": 1,
+    "mean": {
+     "types_5000": 702.0,
+     "types_10000": 1002.0,
+     "types_20000": 1528.0,
+     "mattr": 0.33850899953848523,
+     "names_all": 62.0,
+     "names_rep2": 46.0,
+     "sentence_len": 39.35897435897436,
+     "clause_len": 18.701968134957827,
+     "fk_grade": 15.310830708661417,
+     "callbacks": 0.126,
+     "kjv_share": 0.26905
+    },
+    "side_vs_received_23": {
+     "types_5000": "below",
+     "types_10000": "below",
+     "types_20000": "below",
+     "mattr": "below",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "above",
+     "kjv_share": "above"
+    },
+    "grade_1920": {
+     "words": 25145,
+     "sentences": 740,
+     "words_per_sentence": 33.98,
+     "fk_grade": 13.21
+    },
+    "mean_1920": {
+     "sentence_len": 34.29553264604811,
+     "clause_len": 18.48148148148148,
+     "fk_grade": 13.351503756432248
+    },
+    "grade_1830": {
+     "words": 25211,
+     "sentences": 654,
+     "words_per_sentence": 38.55,
+     "fk_grade": 14.98
+    }
+   },
+   "2 Nephi": {
+    "words": 29514,
+    "windows": 1,
+    "mean": {
+     "types_5000": 884.0,
+     "types_10000": 1400.0,
+     "types_20000": 2093.0,
+     "mattr": 0.38287431413773654,
+     "names_all": 115.0,
+     "names_rep2": 48.0,
+     "sentence_len": 31.880191693290733,
+     "clause_len": 16.126715092816788,
+     "fk_grade": 12.304651387559812,
+     "callbacks": 0.0393,
+     "kjv_share": 0.55045
+    },
+    "side_vs_received_23": {
+     "types_5000": "inside",
+     "types_10000": "inside",
+     "types_20000": "inside",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "inside",
+     "kjv_share": "above"
+    },
+    "grade_1920": {
+     "words": 29474,
+     "sentences": 961,
+     "words_per_sentence": 30.67,
+     "fk_grade": 11.84
+    },
+    "mean_1920": {
+     "sentence_len": 29.7779433681073,
+     "clause_len": 16.595514950166113,
+     "fk_grade": 11.474552857142857
+    },
+    "grade_1830": {
+     "words": 29514,
+     "sentences": 902,
+     "words_per_sentence": 32.72,
+     "fk_grade": 12.63
+    }
+   },
+   "Jacob": {
+    "words": 9171,
+    "too_short_at": 20000,
+    "grade_1920": {
+     "words": 9143,
+     "sentences": 264,
+     "words_per_sentence": 34.63,
+     "fk_grade": 13.6
+    },
+    "grade_1830": {
+     "words": 9171,
+     "sentences": 258,
+     "words_per_sentence": 35.55,
+     "fk_grade": 13.93
+    }
+   },
+   "Enos": {
+    "words": 1172,
+    "too_short_at": 20000,
+    "grade_1920": {
+     "words": 1160,
+     "sentences": 36,
+     "words_per_sentence": 32.22,
+     "fk_grade": 12.67
+    },
+    "grade_1830": {
+     "words": 1172,
+     "sentences": 37,
+     "words_per_sentence": 31.68,
+     "fk_grade": 12.38
+    }
+   },
+   "Jarom": {
+    "words": 735,
+    "too_short_at": 20000,
+    "grade_1920": {
+     "words": 734,
+     "sentences": 27,
+     "words_per_sentence": 27.19,
+     "fk_grade": 11.25
+    },
+    "grade_1830": {
+     "words": 735,
+     "sentences": 25,
+     "words_per_sentence": 29.4,
+     "fk_grade": 12.01
+    }
+   },
+   "Omni": {
+    "words": 1401,
+    "too_short_at": 20000,
+    "grade_1920": {
+     "words": 1398,
+     "sentences": 48,
+     "words_per_sentence": 29.12,
+     "fk_grade": 12.3
+    },
+    "grade_1830": {
+     "words": 1401,
+     "sentences": 47,
+     "words_per_sentence": 29.81,
+     "fk_grade": 12.56
+    }
+   },
+   "Words of Mormon": {
+    "words": 859,
+    "too_short_at": 20000,
+    "grade_1920": {
+     "words": 857,
+     "sentences": 20,
+     "words_per_sentence": 42.85,
+     "fk_grade": 17.62
+    },
+    "grade_1830": {
+     "words": 859,
+     "sentences": 19,
+     "words_per_sentence": 45.21,
+     "fk_grade": 18.53
+    }
+   },
+   "Mosiah": {
+    "words": 31339,
+    "windows": 1,
+    "mean": {
+     "types_5000": 812.0,
+     "types_10000": 1240.0,
+     "types_20000": 1653.0,
+     "mattr": 0.3599110814830009,
+     "names_all": 49.0,
+     "names_rep2": 36.0,
+     "sentence_len": 35.257495590828924,
+     "clause_len": 18.690654205607476,
+     "fk_grade": 13.815744366197183,
+     "callbacks": 0.1069,
+     "kjv_share": 0.25235
+    },
+    "side_vs_received_23": {
+     "types_5000": "inside",
+     "types_10000": "inside",
+     "types_20000": "below",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "above",
+     "kjv_share": "inside"
+    },
+    "grade_1920": {
+     "words": 31195,
+     "sentences": 862,
+     "words_per_sentence": 36.19,
+     "fk_grade": 14.3
+    },
+    "mean_1920": {
+     "sentence_len": 33.821731748726656,
+     "clause_len": 19.364694471387004,
+     "fk_grade": 13.34498898305085
+    },
+    "grade_1830": {
+     "words": 31339,
+     "sentences": 805,
+     "words_per_sentence": 38.93,
+     "fk_grade": 15.34
+    }
+   },
+   "Alma": {
+    "words": 85430,
+    "windows": 4,
+    "mean": {
+     "types_5000": 780.25,
+     "types_10000": 1131.5,
+     "types_20000": 1632.5,
+     "mattr": 0.3589512845495103,
+     "names_all": 69.25,
+     "names_rep2": 44.0,
+     "sentence_len": 42.376943881326085,
+     "clause_len": 19.958125537849433,
+     "fk_grade": 16.95228707630671,
+     "callbacks": 0.079675,
+     "kjv_share": 0.16985
+    },
+    "side_vs_received_23": {
+     "types_5000": "inside",
+     "types_10000": "inside",
+     "types_20000": "below",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "above",
+     "kjv_share": "inside"
+    },
+    "grade_1920": {
+     "words": 85159,
+     "sentences": 2304,
+     "words_per_sentence": 36.96,
+     "fk_grade": 14.86
+    },
+    "mean_1920": {
+     "sentence_len": 36.928970486175366,
+     "clause_len": 20.85334932571664,
+     "fk_grade": 14.833504931563324
+    },
+    "grade_1830": {
+     "words": 85430,
+     "sentences": 2023,
+     "words_per_sentence": 42.23,
+     "fk_grade": 16.88
+    }
+   },
+   "Helaman": {
+    "words": 20490,
+    "windows": 1,
+    "mean": {
+     "types_5000": 803.0,
+     "types_10000": 1169.0,
+     "types_20000": 1632.0,
+     "mattr": 0.35263350597405263,
+     "names_all": 68.0,
+     "names_rep2": 40.0,
+     "sentence_len": 44.39198218262806,
+     "clause_len": 21.495689655172413,
+     "fk_grade": 17.65858333333333,
+     "callbacks": 0.0622,
+     "kjv_share": 0.1919
+    },
+    "side_vs_received_23": {
+     "types_5000": "inside",
+     "types_10000": "inside",
+     "types_20000": "below",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "above",
+     "kjv_share": "inside"
+    },
+    "grade_1920": {
+     "words": 20433,
+     "sentences": 545,
+     "words_per_sentence": 37.49,
+     "fk_grade": 14.96
+    },
+    "mean_1920": {
+     "sentence_len": 37.44924812030075,
+     "clause_len": 22.198888888888888,
+     "fk_grade": 14.965296341463418
+    },
+    "grade_1830": {
+     "words": 20490,
+     "sentences": 462,
+     "words_per_sentence": 44.35,
+     "fk_grade": 17.63
+    }
+   },
+   "3 Nephi": {
+    "words": 28726,
+    "windows": 1,
+    "mean": {
+     "types_5000": 809.0,
+     "types_10000": 1222.0,
+     "types_20000": 1692.0,
+     "mattr": 0.34167160658427775,
+     "names_all": 73.0,
+     "names_rep2": 37.0,
+     "sentence_len": 38.02095238095238,
+     "clause_len": 19.57843137254902,
+     "fk_grade": 14.898087338403045,
+     "callbacks": 0.0836,
+     "kjv_share": 0.39405
+    },
+    "side_vs_received_23": {
+     "types_5000": "inside",
+     "types_10000": "inside",
+     "types_20000": "inside",
+     "mattr": "inside",
+     "sentence_len": "inside",
+     "clause_len": "inside",
+     "fk_grade": "inside",
+     "names_all": "inside",
+     "callbacks": "above",
+     "kjv_share": "above"
+    },
+    "grade_1920": {
+     "words": 28652,
+     "sentences": 795,
+     "words_per_sentence": 36.04,
+     "fk_grade": 14.11
+    },
+    "mean_1920": {
+     "sentence_len": 33.76480541455161,
+     "clause_len": 19.935064935064936,
+     "fk_grade": 13.261975675675675
+    },
+    "grade_1830": {
+     "words": 28726,
+     "sentences": 685,
+     "words_per_sentence": 41.94,
+     "fk_grade": 16.39
+    }
+   },
+   "4 Nephi": {
+    "words": 1950,
+    "too_short_at": 20000,
+    "grade_1920": {
+     "words": 1949,
+     "sentences": 57,
+     "words_per_sentence": 34.19,
+     "fk_grade": 13.96
+    },
+    "grade_1830": {
+     "words": 1950,
+     "sentences": 46,
+     "words_per_sentence": 42.39,
+     "fk_grade": 17.1
+    }
+   },
+   "Mormon": {
+    "words": 9444,
+    "too_short_at": 20000,
+    "grade_1920": {
+     "words": 9442,
+     "sentences": 275,
+     "words_per_sentence": 34.33,
+     "fk_grade": 13.64
+    },
+    "grade_1830": {
+     "words": 9444,
+     "sentences": 260,
+     "words_per_sentence": 36.32,
+     "fk_grade": 14.42
+    }
+   },
+   "Ether": {
+    "words": 16683,
+    "too_short_at": 20000,
+    "grade_1920": {
+     "words": 16635,
+     "sentences": 517,
+     "words_per_sentence": 32.18,
+     "fk_grade": 12.46
+    },
+    "grade_1830": {
+     "words": 16683,
+     "sentences": 434,
+     "words_per_sentence": 38.44,
+     "fk_grade": 14.86
+    }
+   },
+   "Moroni": {
+    "words": 6133,
+    "too_short_at": 20000,
+    "grade_1920": {
+     "words": 6119,
+     "sentences": 176,
+     "words_per_sentence": 34.77,
+     "fk_grade": 13.97
+    },
+    "grade_1830": {
+     "words": 6133,
+     "sentences": 163,
+     "words_per_sentence": 37.63,
+     "fk_grade": 15.08
+    }
+   }
+  }
+ },
+ "not_attempted": {},
+ "config_sha256": "453a235cad9a2c446ab7772113a800737079f4f6cdfbd21835d52ffec73946d2",
+ "git_commit": "6778b33",
+ "card": "data/private/lab/owner/2026-12-04-dictated-more/card.md",
+ "rule_set": "everything (named texts)"
+}

@@ -21,6 +21,8 @@ Usage::
     python -m lab.dictated check    # known-answer check only (prints it)
     python -m lab.dictated run      # -> data/lab/reruns/dictated_texts/result.json
     python -m lab.dictated run-added  # with the texts added later -> result_added.json
+    python -m lab.dictated run-more   # Hales's sixteen, all of Oahspe, the 1920 punctuation,
+                                      # the book's parts -> result_more.json
 """
 
 from __future__ import annotations
@@ -727,6 +729,169 @@ def verdict(S: dict, kept: list[str], cfg: dict) -> dict:
     }
 
 
+# ------------------------------------------------------------------------------ run-more
+
+
+def _src(f: str) -> Path:
+    """A configured file: under ``data/corpus/lab`` unless it names ``data/...`` itself."""
+    return Path(f) if f.startswith("data/") else FAST / f
+
+
+def load_any(files: list[str], cfg: dict, vocab: set[str]) -> Doc:
+    text = "\n".join(_src(f).read_text(errors="replace") for f in files)
+    return Doc(clean(text, cfg), vocab)
+
+
+def verses_1920_raw() -> list[tuple[str, str]]:
+    """(book, verse text with its own punctuation) from Project Gutenberg's 1920 text, in order;
+    the verse split is ``lab.wherefore.verses_1920``'s, keeping the text instead of words."""
+    from eval.replicate import _TITLES, BOOKS, GUTENBERG
+
+    t = GUTENBERG.read_text(encoding="utf-8")
+    t = t[t.find("*** START") : t.find("*** END")]
+    after = t.find("Contents") + 2000 if "Contents" in t else 0
+    starts = []
+    for book in BOOKS:
+        if book in _TITLES:
+            i = t.find(_TITLES[book], after)
+        else:
+            m = re.search(rf"(?m)^{re.escape(book)} Chapter 1\s*$", t)
+            i = m.start() if m else -1
+        if i >= 0:
+            starts.append((i, book))
+    starts.sort()
+    verse = re.compile(r"(?m)^(?:4 Nephi )?(\d+):(\d+) (.+(?:\n(?!(?:4 Nephi )?\d+:\d+ ).+)*)")
+    res, k = [], -1
+    for m in verse.finditer(t):
+        while k + 1 < len(starts) and starts[k + 1][0] <= m.start():
+            k += 1
+        if k >= 0:
+            res.append((starts[k][1], " ".join(m.group(3).split())))
+    return res
+
+
+def parts_1830() -> dict[str, str]:
+    """The 1830 body text by its own book headings, in book order."""
+    by: dict[str, list[str]] = {}
+    for line in EDITION.read_text().splitlines():
+        r = json.loads(line)
+        if r["kind"] == "body" and r["book"]:
+            by.setdefault(r["book"], []).append(r["text"])
+    return {b: " ".join(v) for b, v in by.items()}
+
+
+def grade_stats(d: Doc) -> dict:
+    ends = sum(1 for m in d.mark if m == "s")
+    n = len(d)
+    syl = sum(syllables(w) for w in d.low)
+    return {"words": n, "sentences": ends, "words_per_sentence": round(n / max(ends, 1), 2),
+            "fk_grade": round(0.39 * n / max(ends, 1) + 11.8 * syl / n - 15.59, 2)}  # fmt: skip
+
+
+def run_more(cfg: dict) -> dict:
+    """The card addendum of 2026-12-04: Hales's own sixteen, all of Oahspe, the 1920
+    punctuation and the book's parts. The first run's check and measures, unchanged."""
+    t = cfg["lab"]["dictated"]
+    vocab, grams = twovoices.kjv_vocab_and_grams(t["kjv_ngram"])
+    ka = known_answer(cfg, vocab, grams)
+    if not ka["kept"]:
+        return {"known_answer": ka, "scored": False}
+    kept = [m for m in ka["kept"] if m in MEASURES]
+    book = book_doc(cfg, vocab)
+    hales, hales_status, missing = {}, {}, {}
+    for name, (held, files, words) in t["hales_sixteen"].items():
+        hales_status[name] = {"status": held, "hales_words": words}
+        if held != "held":
+            continue
+        try:
+            hales[name] = load_any(files, cfg, vocab)
+            hales_status[name]["our_words"] = len(hales[name])
+        except (OSError, ValueError) as e:
+            missing[name] = str(e)
+            hales_status[name]["status"] = f"not attempted: {e}"
+    main = dict(t["received"])
+    docs = {}
+    for name, (_role, verse, files) in main.items():
+        try:
+            docs[name] = load_doc(files, cfg, vocab, bool(verse))
+        except (OSError, ValueError) as e:
+            missing[name] = str(e)
+    v1920 = verses_1920_raw()
+    b1920 = Doc(" ".join(v for _b, v in v1920), vocab)
+    p1830 = {b: Doc(x, vocab) for b, x in parts_1830().items()}
+    p1920: dict[str, list[str]] = {}
+    for b, v in v1920:
+        p1920.setdefault(b, []).append(v)
+    d1920 = {b: Doc(" ".join(v), vocab) for b, v in p1920.items()}
+    sizes: dict = {}
+    for size in t["sample_sizes"]:
+        S: dict = {"book": score_doc(book, size, cfg, grams, t["max_windows"], False)}
+        S["book_1920"] = score_doc(b1920, size, cfg, grams, t["max_windows"], False)
+        S["hales"] = {n: score_doc(d, size, cfg, grams, t["max_windows"], True)
+                      for n, d in hales.items()}  # fmt: skip
+        S["received"] = {n: score_doc(d, size, cfg, grams, t["max_windows"], True)
+                         for n, d in docs.items()}  # fmt: skip
+        scored_h = {n: v for n, v in S["hales"].items() if "mean" in v}
+        scored_r = {n: v for n, v in S["received"].items() if "mean" in v}
+        at = [m for m in kept if not m.startswith("types_") or int(m[6:]) <= size]
+        S["measures_at_size"] = at
+        S["positions_hales"] = {m: position(S["book"], scored_h, m) for m in at} if scored_h else {}
+        S["verdict_hales"] = verdict({"book": S["book"], "received": S["hales"]}, at, cfg)
+        S["positions_1920"] = {
+            m: {"book_1830": round(S["book"]["mean"][m], 4),
+                "book_1920": round(S["book_1920"]["mean"][m], 4),
+                "vs_received_23": position(S["book_1920"], scored_r, m),
+                "vs_hales": position(S["book_1920"], scored_h, m) if scored_h else None}
+            for m in ("sentence_len", "clause_len", "fk_grade") if m in kept
+        }  # fmt: skip
+        sizes[str(size)] = S
+    parts = {}
+    for size in t["parts_sizes"]:
+        S = sizes.get(str(size))
+        if S is None:  # a part size the main sizes lack: score the 23 again at it
+            mw = t["max_windows"]
+            rec = {n: score_doc(d, size, cfg, grams, mw, True) for n, d in docs.items()}
+        else:
+            rec = S["received"]
+        scored_r = {n: v for n, v in rec.items() if "mean" in v}
+        rows = {}
+        for b, d in p1830.items():
+            sc = score_doc(d, size, cfg, grams, t["max_windows"], False)
+            row: dict = {"words": len(d)}
+            if "mean" not in sc:
+                row["too_short_at"] = size
+            else:
+                row["windows"] = sc["windows"]
+                row["mean"] = sc["mean"]
+                at = [m for m in kept if not m.startswith("types_") or int(m[6:]) <= size]
+                row["side_vs_received_23"] = {m: position(sc, scored_r, m)["side"] for m in at}
+            d2 = d1920.get(b)
+            if d2 is not None:
+                s2 = score_doc(d2, size, cfg, grams, t["max_windows"], False)
+                row["grade_1920"] = grade_stats(d2)
+                if "mean" in s2:
+                    keys = ("sentence_len", "clause_len", "fk_grade")
+                    row["mean_1920"] = {m: s2["mean"][m] for m in keys}
+            row["grade_1830"] = grade_stats(d)
+            rows[b] = row
+        parts[str(size)] = rows
+    return {
+        "known_answer": ka,
+        "scored": True,
+        "measures": kept,
+        "hales_sixteen": hales_status,
+        "whole_1830": grade_stats(book),
+        "whole_1920": {**grade_stats(b1920), "verses": len(v1920),
+                       "hales_reported": "Lexile 1150, which he equates with about grade 11"},
+        "oahspe": {"first_volume_1882": len(docs["oahspe_vol1"]) if "oahspe_vol1" in docs else None,
+                   "whole_1942": len(hales["newbrough_oahspe"])
+                   if "newbrough_oahspe" in hales else None},
+        "sizes": sizes,
+        "parts": parts,
+        "not_attempted": missing,
+    }  # fmt: skip
+
+
 def _log(x: float) -> float:
     return math.log(x)
 
@@ -752,9 +917,22 @@ def _commit() -> str:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("command", choices=["check", "run", "run-added"])
+    ap.add_argument("command", choices=["check", "run", "run-added", "run-more"])
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.command == "run-more":
+        res = run_more(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        res["git_commit"] = _commit()
+        res["card"] = "data/private/lab/owner/2026-12-04-dictated-more/card.md"
+        res["rule_set"] = "everything (named texts)"
+        out(OUT / "result_more.json").write_text(json.dumps(_strip(res), indent=1))
+        v = res.get("sizes", {}).get(str(cfg["lab"]["dictated"]["sample_sizes"][0]), {})
+        print(
+            f"wrote {OUT / 'result_more.json'}; Hales's sixteen: "
+            f"{v.get('verdict_hales', {}).get('answer')}"
+        )
+        return 0
     res = run(cfg, check_only=a.command == "check", added=a.command == "run-added")
     res["config_sha256"] = config.sha256_of_config()
     res["git_commit"] = _commit()
