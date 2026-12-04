@@ -1,0 +1,2153 @@
+{
+ "label": "our coding of Vogel's prose, not his list",
+ "simulated": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-109 second design, Vogel step 1)",
+ "motifs": {
+  "metal_plates": {
+   "chapter": 1,
+   "endnotes": [
+    40,
+    41,
+    42,
+    43,
+    44
+   ],
+   "bom_refs_vogel": [],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 12,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 197
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1823,
+     "haywood1823"
+    ],
+    "sources": {
+     "adair1775": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1775
+     },
+     "harris1805": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1805
+     },
+     "port_folio1816": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 17,
+      "asked": 17,
+      "year": 1816
+     },
+     "haywood1823": {
+      "state": "found",
+      "yes": 1,
+      "answered": 1,
+      "asked": 1,
+      "year": 1823
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "lost_book": {
+   "chapter": 1,
+   "endnotes": [
+    46,
+    47,
+    48
+   ],
+   "bom_refs_vogel": [
+    "ch3 n86-89"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 3,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 267
+   },
+   "in_print_before_1830": {
+    "state": "not found among the passages judged",
+    "earliest": null,
+    "sources": {
+     "boudinot1816": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1816
+     },
+     "cmather1702": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 10,
+      "asked": 10,
+      "year": 1820
+     },
+     "esmith1825": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1823
+     },
+     "us_literary_gazette1824": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 8,
+      "asked": 8,
+      "year": 1824
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "stone_buildings": {
+   "chapter": 2,
+   "endnotes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "bom_refs_vogel": [
+    "2 Ne. 5:16",
+    "Mos. 11:8-12"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 8,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 74
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1811,
+     "humboldt1811"
+    ],
+    "sources": {
+     "manasseh1650": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1650
+     },
+     "thorowgood1650": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1650
+     },
+     "humboldt1811": {
+      "state": "found",
+      "yes": 13,
+      "answered": 18,
+      "asked": 18,
+      "year": 1811
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "temple_like_solomon": {
+   "chapter": 2,
+   "endnotes": [
+    2,
+    3
+   ],
+   "bom_refs_vogel": [
+    "2 Ne. 5:16"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 10,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 32
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1650,
+     "manasseh1650"
+    ],
+    "sources": {
+     "manasseh1650": {
+      "state": "found",
+      "yes": 2,
+      "answered": 11,
+      "asked": 11,
+      "year": 1650
+     },
+     "thorowgood1650": {
+      "state": "found",
+      "yes": 1,
+      "answered": 6,
+      "asked": 6,
+      "year": 1650
+     },
+     "columbian_magazine1788": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 3,
+      "asked": 3,
+      "year": 1788
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "battle_burials": {
+   "chapter": 2,
+   "endnotes": [
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "bom_refs_vogel": [
+    "Al. 16:11",
+    "Al. 2:38",
+    "Al. 28:11"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 1,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 167
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1817,
+     "north_american_review1817"
+    ],
+    "sources": {
+     "harris1805": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1805
+     },
+     "north_american_review1817": {
+      "state": "found",
+      "yes": 1,
+      "answered": 10,
+      "asked": 10,
+      "year": 1817
+     },
+     "clinton_memoir": {
+      "state": "found",
+      "yes": 1,
+      "answered": 1,
+      "asked": 1,
+      "year": 1818
+     },
+     "belles_lettres1819": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 8,
+      "asked": 8,
+      "year": 1819
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "earthwork_forts": {
+   "chapter": 2,
+   "endnotes": [
+    26,
+    27,
+    31,
+    32
+   ],
+   "bom_refs_vogel": [
+    "Al. 48:8",
+    "Al. 49:4",
+    "Al. 53:3-4"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 11,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 30
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1805,
+     "harris1805"
+    ],
+    "sources": {
+     "harris1805": {
+      "state": "found",
+      "yes": 1,
+      "answered": 4,
+      "asked": 4,
+      "year": 1805
+     },
+     "clinton1812": {
+      "state": "found",
+      "yes": 2,
+      "answered": 4,
+      "asked": 4,
+      "year": 1812
+     },
+     "spalding_ms": {
+      "state": "found",
+      "yes": 1,
+      "answered": 3,
+      "asked": 3,
+      "year": 1812
+     },
+     "atwater1820": {
+      "state": "found",
+      "yes": 3,
+      "answered": 3,
+      "asked": 3,
+      "year": 1820
+     },
+     "yates1824": {
+      "state": "found",
+      "yes": 3,
+      "answered": 6,
+      "asked": 6,
+      "year": 1824
+     }
+    }
+   },
+   "in_spalding_manuscript": "found"
+  },
+  "picket_walls": {
+   "chapter": 2,
+   "endnotes": [
+    28,
+    29,
+    30,
+    41,
+    42
+   ],
+   "bom_refs_vogel": [
+    "Al. 50:1-5"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 11,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 16
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1805,
+     "harris1805"
+    ],
+    "sources": {
+     "harris1805": {
+      "state": "found",
+      "yes": 4,
+      "answered": 7,
+      "asked": 7,
+      "year": 1805
+     },
+     "spalding_ms": {
+      "state": "found",
+      "yes": 1,
+      "answered": 1,
+      "asked": 1,
+      "year": 1812
+     },
+     "clinton_memoir": {
+      "state": "found",
+      "yes": 1,
+      "answered": 5,
+      "asked": 5,
+      "year": 1818
+     },
+     "atwater1820": {
+      "state": "found",
+      "yes": 3,
+      "answered": 7,
+      "asked": 7,
+      "year": 1820
+     }
+    }
+   },
+   "in_spalding_manuscript": "found"
+  },
+  "one_chain_of_works": {
+   "chapter": 2,
+   "endnotes": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "bom_refs_vogel": [
+    "Al. 22:28",
+    "Morm. 2-5",
+    "He. 3:4"
+   ],
+   "in_1830_text": {
+    "state": "not found among the passages judged",
+    "yes": 0,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 63
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1795,
+     "sullivan1795"
+    ],
+    "sources": {
+     "sullivan1795": {
+      "state": "found",
+      "yes": 1,
+      "answered": 4,
+      "asked": 4,
+      "year": 1795
+     },
+     "harris1805": {
+      "state": "found",
+      "yes": 1,
+      "answered": 2,
+      "asked": 2,
+      "year": 1805
+     },
+     "kilbourn1819": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 6,
+      "asked": 6,
+      "year": 1816
+     },
+     "yates1824": {
+      "state": "found",
+      "yes": 1,
+      "answered": 2,
+      "asked": 2,
+      "year": 1824
+     },
+     "american_monthly1829": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 6,
+      "asked": 6,
+      "year": 1829
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "last_stand_north": {
+   "chapter": 2,
+   "endnotes": [
+    48,
+    49,
+    73,
+    74
+   ],
+   "bom_refs_vogel": [
+    "Morm. 6:4",
+    "He. 3:4"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 2,
+    "answered": 14,
+    "asked": 14,
+    "marker_hits": 14
+   },
+   "in_print_before_1830": {
+    "state": "not found among the passages judged",
+    "earliest": null,
+    "sources": {
+     "clinton1812": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 2,
+      "asked": 2,
+      "year": 1812
+     },
+     "kilbourn1819": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 7,
+      "asked": 7,
+      "year": 1816
+     },
+     "yates1824": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 3,
+      "asked": 3,
+      "year": 1824
+     },
+     "american_monthly1829": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 8,
+      "asked": 8,
+      "year": 1829
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "iron_and_steel": {
+   "chapter": 2,
+   "endnotes": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+   ],
+   "bom_refs_vogel": [
+    "2 Ne. 5:14-15",
+    "1 Ne. 16:18",
+    "Jar. 8",
+    "Eth. 7:9",
+    "Eth. 10:23-27"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 10,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 185
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1820,
+     "atwater1820"
+    ],
+    "sources": {
+     "harris1805": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1805
+     },
+     "clinton1812": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1812
+     },
+     "port_folio1819": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 15,
+      "asked": 15,
+      "year": 1819
+     },
+     "atwater1820": {
+      "state": "found",
+      "yes": 1,
+      "answered": 1,
+      "asked": 1,
+      "year": 1820
+     },
+     "esmith1825": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1823
+     },
+     "haywood1823": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1823
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "copper_armour": {
+   "chapter": 2,
+   "endnotes": [
+    57
+   ],
+   "bom_refs_vogel": [
+    "Mos. 8:10"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 2,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 53
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1805,
+     "harris1805"
+    ],
+    "sources": {
+     "harris1805": {
+      "state": "found",
+      "yes": 3,
+      "answered": 17,
+      "asked": 17,
+      "year": 1805
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "cleared_forests": {
+   "chapter": 2,
+   "endnotes": [
+    69,
+    70,
+    71
+   ],
+   "bom_refs_vogel": [
+    "Al. 22:30-31",
+    "He. 3:3-6"
+   ],
+   "in_1830_text": {
+    "state": "not found among the passages judged",
+    "yes": 0,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 31
+   },
+   "in_print_before_1830": {
+    "state": "not found among the passages judged",
+    "earliest": null,
+    "sources": {
+     "american_journal_science1818": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 20,
+      "asked": 20,
+      "year": 1818
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "narrow_neck": {
+   "chapter": 2,
+   "endnotes": [
+    72
+   ],
+   "bom_refs_vogel": [
+    "Al. 22:32",
+    "Morm. 2-5"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 4,
+    "answered": 4,
+    "asked": 4,
+    "marker_hits": 4
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1757,
+     "burke1758"
+    ],
+    "sources": {
+     "burke1758": {
+      "state": "found",
+      "yes": 5,
+      "answered": 20,
+      "asked": 20,
+      "year": 1757
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "descent_from_adam": {
+   "chapter": 3,
+   "endnotes": [
+    3,
+    13,
+    15,
+    21,
+    22,
+    23
+   ],
+   "bom_refs_vogel": [
+    "2 Ne. 2:20",
+    "2 Ne. 9:21",
+    "Morm. 3:20"
+   ],
+   "in_1830_text": {
+    "state": "not found among the passages judged",
+    "yes": 0,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 70
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1787,
+     "clavigero1787"
+    ],
+    "sources": {
+     "cmather1721": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1721
+     },
+     "clavigero1787": {
+      "state": "found",
+      "yes": 5,
+      "answered": 7,
+      "asked": 7,
+      "year": 1787
+     },
+     "ssmith1787": {
+      "state": "found",
+      "yes": 2,
+      "answered": 8,
+      "asked": 8,
+      "year": 1787
+     },
+     "morse1793": {
+      "state": "found",
+      "yes": 3,
+      "answered": 4,
+      "asked": 4,
+      "year": 1789
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "flood_over_america": {
+   "chapter": 3,
+   "endnotes": [
+    15,
+    17,
+    22,
+    23
+   ],
+   "bom_refs_vogel": [
+    "Eth. 13:2"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 1,
+    "answered": 3,
+    "asked": 3,
+    "marker_hits": 3
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1787,
+     "clavigero1787"
+    ],
+    "sources": {
+     "clavigero1787": {
+      "state": "found",
+      "yes": 6,
+      "answered": 7,
+      "asked": 7,
+      "year": 1787
+     },
+     "morse1793": {
+      "state": "found",
+      "yes": 2,
+      "answered": 13,
+      "asked": 13,
+      "year": 1789
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "from_babel": {
+   "chapter": 3,
+   "endnotes": [
+    47,
+    50,
+    51,
+    52,
+    91
+   ],
+   "bom_refs_vogel": [
+    "Eth. 1:33-37"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 2,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 43
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1773,
+     "smather1773"
+    ],
+    "sources": {
+     "smather1773": {
+      "state": "found",
+      "yes": 2,
+      "answered": 3,
+      "asked": 3,
+      "year": 1773
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "israelite_origin": {
+   "chapter": 3,
+   "endnotes": [
+    31,
+    33,
+    35,
+    36,
+    37,
+    38,
+    40,
+    41,
+    42,
+    44,
+    45
+   ],
+   "bom_refs_vogel": [
+    "1 Ne. 1:4"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 6,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 568
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1650,
+     "thorowgood1650"
+    ],
+    "sources": {
+     "rwilliams1643": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1643
+     },
+     "manasseh1650": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1650
+     },
+     "thorowgood1650": {
+      "state": "found",
+      "yes": 1,
+      "answered": 1,
+      "asked": 1,
+      "year": 1650
+     },
+     "penn1683": {
+      "state": "found",
+      "yes": 1,
+      "answered": 4,
+      "asked": 4,
+      "year": 1683
+     },
+     "sewall1697": {
+      "state": "found",
+      "yes": 1,
+      "answered": 1,
+      "asked": 1,
+      "year": 1697
+     },
+     "adair1775": {
+      "state": "found",
+      "yes": 1,
+      "answered": 1,
+      "asked": 1,
+      "year": 1775
+     },
+     "edwards1788": {
+      "state": "found",
+      "yes": 4,
+      "answered": 5,
+      "asked": 5,
+      "year": 1788
+     },
+     "boudinot1816": {
+      "state": "found",
+      "yes": 1,
+      "answered": 1,
+      "asked": 1,
+      "year": 1816
+     },
+     "esmith1825": {
+      "state": "found",
+      "yes": 1,
+      "answered": 1,
+      "asked": 1,
+      "year": 1823
+     },
+     "utica_repository1825": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 4,
+      "asked": 4,
+      "year": 1825
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "two_migrations": {
+   "chapter": 3,
+   "endnotes": [
+    50,
+    51,
+    52
+   ],
+   "bom_refs_vogel": [
+    "Eth. 1-6",
+    "1 Ne. 18"
+   ],
+   "in_1830_text": {
+    "state": "no passage to judge",
+    "yes": 0,
+    "answered": 0,
+    "asked": 0,
+    "marker_hits": 0
+   },
+   "in_print_before_1830": {
+    "state": "not found among the passages judged",
+    "earliest": null,
+    "sources": {
+     "smather1773": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 10,
+      "asked": 10,
+      "year": 1773
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "land_never_inhabited": {
+   "chapter": 3,
+   "endnotes": [
+    49,
+    92
+   ],
+   "bom_refs_vogel": [
+    "Eth. 2:5"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 1,
+    "answered": 1,
+    "asked": 1,
+    "marker_hits": 1
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1823,
+     "esmith1825"
+    ],
+    "sources": {
+     "esmith1825": {
+      "state": "found",
+      "yes": 4,
+      "answered": 4,
+      "asked": 4,
+      "year": 1823
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "crossed_by_ship": {
+   "chapter": 3,
+   "endnotes": [
+    57,
+    58,
+    59,
+    60,
+    61
+   ],
+   "bom_refs_vogel": [
+    "1 Ne. 17-18",
+    "Eth. 6:4-11"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 9,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 48
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1781,
+     "carver1796"
+    ],
+    "sources": {
+     "smather1773": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1773
+     },
+     "carver1796": {
+      "state": "found",
+      "yes": 3,
+      "answered": 19,
+      "asked": 19,
+      "year": 1781
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "landed_in_south": {
+   "chapter": 3,
+   "endnotes": [
+    61,
+    63,
+    64
+   ],
+   "bom_refs_vogel": [
+    "Al. 22:28"
+   ],
+   "in_1830_text": {
+    "state": "not found among the passages judged",
+    "yes": 0,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 77
+   },
+   "in_print_before_1830": {
+    "state": "not found among the passages judged",
+    "earliest": null,
+    "sources": {
+     "american_monthly1829": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 20,
+      "asked": 20,
+      "year": 1829
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "old_world_beasts": {
+   "chapter": 3,
+   "endnotes": [
+    66,
+    67
+   ],
+   "bom_refs_vogel": [
+    "Eth. 9:18-19"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 9,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 60
+   },
+   "in_print_before_1830": {
+    "state": "not found among the passages judged",
+    "earliest": null,
+    "sources": {
+     "rees_cyclopaedia": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 19,
+      "asked": 19,
+      "year": 1805
+     },
+     "spalding_ms": {
+      "state": "found",
+      "yes": 1,
+      "answered": 1,
+      "asked": 1,
+      "year": 1812
+     }
+    }
+   },
+   "in_spalding_manuscript": "found"
+  },
+  "mammoth_elephant": {
+   "chapter": 3,
+   "endnotes": [
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    75,
+    76,
+    77,
+    78
+   ],
+   "bom_refs_vogel": [
+    "Eth. 9:19"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 2,
+    "answered": 2,
+    "asked": 2,
+    "marker_hits": 2
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1807,
+     "port_folio1807"
+    ],
+    "sources": {
+     "jefferson1787": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 8,
+      "asked": 8,
+      "year": 1787
+     },
+     "swilliams1794": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1794
+     },
+     "peale1803": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 5,
+      "asked": 5,
+      "year": 1802
+     },
+     "ashe1806": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 2,
+      "asked": 2,
+      "year": 1806
+     },
+     "port_folio1807": {
+      "state": "found",
+      "yes": 1,
+      "answered": 4,
+      "asked": 4,
+      "year": 1807
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "honey_bee": {
+   "chapter": 3,
+   "endnotes": [
+    93
+   ],
+   "bom_refs_vogel": [
+    "Eth. 2:3"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 4,
+    "answered": 5,
+    "asked": 5,
+    "marker_hits": 5
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1787,
+     "jefferson1787"
+    ],
+    "sources": {
+     "jefferson1787": {
+      "state": "found",
+      "yes": 7,
+      "answered": 16,
+      "asked": 16,
+      "year": 1787
+     },
+     "belknap1792": {
+      "state": "found",
+      "yes": 1,
+      "answered": 4,
+      "asked": 4,
+      "year": 1792
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "civilised_destroyed": {
+   "chapter": 4,
+   "endnotes": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    78
+   ],
+   "bom_refs_vogel": [
+    "Morm. 6"
+   ],
+   "in_1830_text": {
+    "state": "not found among the passages judged",
+    "yes": 0,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 130
+   },
+   "in_print_before_1830": {
+    "state": "not found among the passages judged",
+    "earliest": null,
+    "sources": {
+     "belknap1792": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 2,
+      "asked": 2,
+      "year": 1792
+     },
+     "clinton1812": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1812
+     },
+     "spalding_ms": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1812
+     },
+     "port_folio1816": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 16,
+      "asked": 16,
+      "year": 1816
+     }
+    }
+   },
+   "in_spalding_manuscript": "not found among the passages judged"
+  },
+  "savages_were_kin": {
+   "chapter": 4,
+   "endnotes": [
+    67,
+    68,
+    69
+   ],
+   "bom_refs_vogel": [
+    "2 Ne. 5:21-24",
+    "Enos 20"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 1,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 549
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1823,
+     "esmith1825"
+    ],
+    "sources": {
+     "esmith1825": {
+      "state": "found",
+      "yes": 7,
+      "answered": 20,
+      "asked": 20,
+      "year": 1823
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "white_ancestors": {
+   "chapter": 4,
+   "endnotes": [
+    76,
+    77,
+    78,
+    79,
+    80,
+    81
+   ],
+   "bom_refs_vogel": [
+    "2 Ne. 5:21",
+    "3 Ne. 2:15",
+    "2 Ne. 30:6"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 1,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 52
+   },
+   "in_print_before_1830": {
+    "state": "not found among the passages judged",
+    "earliest": null,
+    "sources": {
+     "adair1775": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1775
+     },
+     "port_folio1816": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 19,
+      "asked": 19,
+      "year": 1816
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "skin_changed": {
+   "chapter": 4,
+   "endnotes": [
+    82,
+    83,
+    84,
+    85,
+    92
+   ],
+   "bom_refs_vogel": [
+    "2 Ne. 5:21",
+    "3 Ne. 2:15",
+    "2 Ne. 30:6"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 5,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 22
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1683,
+     "penn1683"
+    ],
+    "sources": {
+     "penn1683": {
+      "state": "found",
+      "yes": 1,
+      "answered": 2,
+      "asked": 2,
+      "year": 1683
+     },
+     "kames1774": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 12,
+      "asked": 12,
+      "year": 1774
+     },
+     "adair1775": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1775
+     },
+     "ssmith1787": {
+      "state": "found",
+      "yes": 1,
+      "answered": 5,
+      "asked": 5,
+      "year": 1787
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "savage_ways": {
+   "chapter": 4,
+   "endnotes": [
+    3,
+    4,
+    5,
+    13,
+    14,
+    16,
+    19
+   ],
+   "bom_refs_vogel": [
+    "Enos 20",
+    "1 Ne. 12:23"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 7,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 109
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1820,
+     "cmather1702"
+    ],
+    "sources": {
+     "cmather1721": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1721
+     },
+     "burke1758": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 4,
+      "asked": 4,
+      "year": 1757
+     },
+     "columbian_magazine1786": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 4,
+      "asked": 4,
+      "year": 1786
+     },
+     "niles1818": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 3,
+      "asked": 3,
+      "year": 1818
+     },
+     "cmather1702": {
+      "state": "found",
+      "yes": 1,
+      "answered": 8,
+      "asked": 8,
+      "year": 1820
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "human_sacrifice": {
+   "chapter": 4,
+   "endnotes": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "bom_refs_vogel": [
+    "Morm. 4:14",
+    "Morm. 4:21"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 4,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 34
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1787,
+     "clavigero1787"
+    ],
+    "sources": {
+     "adair1775": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1775
+     },
+     "clavigero1787": {
+      "state": "found",
+      "yes": 9,
+      "answered": 11,
+      "asked": 11,
+      "year": 1787
+     },
+     "humboldt1811": {
+      "state": "found",
+      "yes": 1,
+      "answered": 8,
+      "asked": 8,
+      "year": 1811
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "law_of_moses": {
+   "chapter": 4,
+   "endnotes": [
+    33,
+    39,
+    41
+   ],
+   "bom_refs_vogel": [
+    "2 Ne. 25:24-30",
+    "Jar. 5",
+    "Mos. 2:3"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 11,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 61
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1775,
+     "adair1775"
+    ],
+    "sources": {
+     "adair1775": {
+      "state": "found",
+      "yes": 4,
+      "answered": 5,
+      "asked": 5,
+      "year": 1775
+     },
+     "boudinot1816": {
+      "state": "found",
+      "yes": 5,
+      "answered": 5,
+      "asked": 5,
+      "year": 1816
+     },
+     "ker1816": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 6,
+      "asked": 6,
+      "year": 1816
+     },
+     "esmith1825": {
+      "state": "found",
+      "yes": 4,
+      "answered": 4,
+      "asked": 4,
+      "year": 1823
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "hebrew_scriptures": {
+   "chapter": 4,
+   "endnotes": [
+    34
+   ],
+   "bom_refs_vogel": [
+    "1 Ne. 5:10-22"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 11,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 44
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1823,
+     "esmith1825"
+    ],
+    "sources": {
+     "esmith1825": {
+      "state": "found",
+      "yes": 2,
+      "answered": 20,
+      "asked": 20,
+      "year": 1823
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "bible_traditions": {
+   "chapter": 4,
+   "endnotes": [
+    35,
+    36,
+    37,
+    38
+   ],
+   "bom_refs_vogel": [
+    "1 Ne. 5:11",
+    "2 Ne. 2",
+    "Al. 10:22",
+    "Eth. 1:3",
+    "Eth. 1:33"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 2,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 75
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1816,
+     "boudinot1816"
+    ],
+    "sources": {
+     "boudinot1816": {
+      "state": "found",
+      "yes": 1,
+      "answered": 3,
+      "asked": 3,
+      "year": 1816
+     },
+     "ker1816": {
+      "state": "found",
+      "yes": 3,
+      "answered": 7,
+      "asked": 7,
+      "year": 1816
+     },
+     "esmith1825": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 2,
+      "asked": 2,
+      "year": 1823
+     },
+     "worsley1828": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 8,
+      "asked": 8,
+      "year": 1828
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "hebrew_language": {
+   "chapter": 4,
+   "endnotes": [
+    39,
+    40,
+    41
+   ],
+   "bom_refs_vogel": [
+    "Morm. 9:32-34"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 1,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 68
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1683,
+     "penn1683"
+    ],
+    "sources": {
+     "rwilliams1643": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 5,
+      "asked": 5,
+      "year": 1643
+     },
+     "penn1683": {
+      "state": "found",
+      "yes": 1,
+      "answered": 4,
+      "asked": 4,
+      "year": 1683
+     },
+     "adair1775": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 2,
+      "asked": 2,
+      "year": 1775
+     },
+     "edwards1788": {
+      "state": "found",
+      "yes": 2,
+      "answered": 7,
+      "asked": 7,
+      "year": 1788
+     },
+     "boudinot1816": {
+      "state": "found",
+      "yes": 1,
+      "answered": 1,
+      "asked": 1,
+      "year": 1816
+     },
+     "esmith1825": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1823
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "egyptian_writing": {
+   "chapter": 4,
+   "endnotes": [
+    42
+   ],
+   "bom_refs_vogel": [
+    "1 Ne. 1:2",
+    "Morm. 9:32"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 4,
+    "answered": 11,
+    "asked": 11,
+    "marker_hits": 11
+   },
+   "in_print_before_1830": {
+    "state": "not found among the passages judged",
+    "earliest": null,
+    "sources": {
+     "humboldt1811": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 20,
+      "asked": 20,
+      "year": 1811
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "gospel_in_america": {
+   "chapter": 4,
+   "endnotes": [
+    43,
+    44,
+    53,
+    54,
+    55,
+    57,
+    58,
+    59,
+    60
+   ],
+   "bom_refs_vogel": [
+    "3 Ne. 11-26"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 5,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 93
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1787,
+     "clavigero1787"
+    ],
+    "sources": {
+     "smather1773": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1773
+     },
+     "clavigero1787": {
+      "state": "found",
+      "yes": 2,
+      "answered": 14,
+      "asked": 14,
+      "year": 1787
+     },
+     "belknap1792": {
+      "state": "found",
+      "yes": 1,
+      "answered": 2,
+      "asked": 2,
+      "year": 1792
+     },
+     "delrio1822": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1822
+     },
+     "esmith1825": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1823
+     },
+     "yates1824": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1824
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "christian_beliefs": {
+   "chapter": 4,
+   "endnotes": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "bom_refs_vogel": [
+    "Al. 11:28-29",
+    "Al. 14:5"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 2,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 566
+   },
+   "in_print_before_1830": {
+    "state": "not found among the passages judged",
+    "earliest": null,
+    "sources": {
+     "boudinot1816": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 5,
+      "asked": 5,
+      "year": 1816
+     },
+     "esmith1825": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 5,
+      "asked": 5,
+      "year": 1823
+     },
+     "james1823": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 10,
+      "asked": 10,
+      "year": 1823
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "triune_god": {
+   "chapter": 4,
+   "endnotes": [
+    52
+   ],
+   "bom_refs_vogel": [
+    "Mos. 15:1-5",
+    "3 Ne. 11:36"
+   ],
+   "in_1830_text": {
+    "state": "no passage to judge",
+    "yes": 0,
+    "answered": 0,
+    "asked": 0,
+    "marker_hits": 0
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1823,
+     "esmith1825"
+    ],
+    "sources": {
+     "esmith1825": {
+      "state": "found",
+      "yes": 16,
+      "answered": 20,
+      "asked": 20,
+      "year": 1823
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "white_bearded_teacher": {
+   "chapter": 4,
+   "endnotes": [
+    59,
+    60,
+    61,
+    62,
+    63
+   ],
+   "bom_refs_vogel": [
+    "Al. 13",
+    "3 Ne. 15:5",
+    "3 Ne. 15:21-24"
+   ],
+   "in_1830_text": {
+    "state": "not found among the passages judged",
+    "yes": 0,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 19
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1828,
+     "beaufoy1828"
+    ],
+    "sources": {
+     "clavigero1787": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 15,
+      "asked": 15,
+      "year": 1787
+     },
+     "delrio1822": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1822
+     },
+     "esmith1825": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 1,
+      "asked": 1,
+      "year": 1823
+     },
+     "beaufoy1828": {
+      "state": "found",
+      "yes": 2,
+      "answered": 3,
+      "asked": 3,
+      "year": 1828
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "other_sheep": {
+   "chapter": 4,
+   "endnotes": [
+    65
+   ],
+   "bom_refs_vogel": [
+    "3 Ne. 15:21-24"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 7,
+    "answered": 12,
+    "asked": 12,
+    "marker_hits": 12
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1697,
+     "sewall1697"
+    ],
+    "sources": {
+     "sewall1697": {
+      "state": "found",
+      "yes": 3,
+      "answered": 3,
+      "asked": 3,
+      "year": 1697
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "new_jerusalem_in_america": {
+   "chapter": 4,
+   "endnotes": [
+    66
+   ],
+   "bom_refs_vogel": [
+    "3 Ne. 20:15-22",
+    "3 Ne. 21:22-25",
+    "Eth. 13:1-12"
+   ],
+   "in_1830_text": {
+    "state": "found",
+    "yes": 8,
+    "answered": 8,
+    "asked": 8,
+    "marker_hits": 8
+   },
+   "in_print_before_1830": {
+    "state": "found",
+    "earliest": [
+     1697,
+     "sewall1697"
+    ],
+    "sources": {
+     "sewall1697": {
+      "state": "found",
+      "yes": 10,
+      "answered": 19,
+      "asked": 19,
+      "year": 1697
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  },
+  "land_given_to_others": {
+   "chapter": 4,
+   "endnotes": [
+    17,
+    18
+   ],
+   "bom_refs_vogel": [
+    "2 Ne. 1:10-11",
+    "1 Ne. 13"
+   ],
+   "in_1830_text": {
+    "state": "not found among the passages judged",
+    "yes": 0,
+    "answered": 15,
+    "asked": 15,
+    "marker_hits": 1491
+   },
+   "in_print_before_1830": {
+    "state": "not found among the passages judged",
+    "earliest": null,
+    "sources": {
+     "cotton1630": {
+      "state": "not found among the passages judged",
+      "yes": 0,
+      "answered": 20,
+      "asked": 20,
+      "year": 1630
+     }
+    }
+   },
+   "in_spalding_manuscript": null
+  }
+ },
+ "counts": {
+  "1830 text: found": 33,
+  "1830 text: no passage to judge": 2,
+  "1830 text: not found among the passages judged": 7,
+  "both found": 27,
+  "in print: found": 31,
+  "in print: not found among the passages judged": 11
+ },
+ "config_sha256": "9c04e192d77a5166df0c75f26aa39296b90efab34bf86cb835867337f71e376f",
+ "markers_sha256": "4f28cb55c72f54098c1ff23f6dd3ebc1c40bddca409053f1291455fc140c202e",
+ "git_commit": "f980d6abd49520fac431d0e4d55b95657f2589ea"
+}

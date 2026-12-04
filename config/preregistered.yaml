@@ -2353,6 +2353,15 @@ lab:                              # the research lab (exploratory tooling; reads
       holds_bar: 0.75              # of the items Roper calls confirmed, the share a standard must keep confirmed for the tally to "hold" under it (strict first, then loose); 0.75 as the lab's other judging bars
       strict_defined_for: [book_of_mormon, ss-manuscript-story-1885, mathews_behemoth_1839, hale_genius_of_oblivion_1823]   # books set in the Americas: the scale's place code means something for them; for the Old World chronicles only the loose standard and the code counts are compared
       compare_book_items: countable  # control things are compared with the Book of Mormon's countable items (each names a thing found in the text, like a control thing); all 227 reported beside
+    second_reading:                # BOM-113 follow-up (card data/private/lab/owner/2026-12-04-roper-second-reading/card.md, 2026-12-04, before any question): the same known and Roper questions answered again, blind
+      model: opus                  # a different model from the first reader (sonnet)
+      kappa_good: 0.6              # read in advance: "agree well" at or above
+      kappa_soft: 0.4              # "the codes are soft" below
+    other_settings:                # BOM-113 follow-up (same card): the strict rule asked for two other proposed settings; the eastern North America text is read from lab.anachronism_rules.second_setting.setting (BOM-137's wording)
+      model: sonnet                # as BOM-113's reader
+      great_lakes: "the Great Lakes region: the lands around the five Great Lakes, with western New York (the 'Great Lakes' setting some believers hold), about 600 BC to AD 421 (the book's main narrative; the Jaredite record in Ether begins much earlier)"
+      known_bar: 11                # of each setting's 12 known items (lab.anachronisms_more.KNOWN_SETTING), right before Roper's items are read
+      controls_same_region: [ss-manuscript-story-1885, mathews_behemoth_1839]   # controls claiming eastern North America, compared on their own-region answers (BOM-113's control_own)
   ancient_anachronisms:            # BOM-134 (lab): anachronisms in genuine ancient texts and decoys, read the Book of Mormon's way (simulated judging by an AI model); card data/private/lab/owner/2026-11-27-ancient-anachronisms/card.md
     seed: 20261127
     passage_words: 300             # a passage: this many whitespace words, on a grid of consecutive windows of the cleaned text
@@ -2540,6 +2549,20 @@ lab:                              # the research lab (exploratory tooling; reads
       second_reader_kappa_bar: 0.6 # Cohen's kappa, reader against second reader, SUPPORTS against anything else, over (real item x sampled section); required for check C; reported for controls (one section is too few to gate)
       tokens_per_char: 0.25        # rough input size for sizing the queue only (no tokenizer held)
       rule: "an item is supported in a text if any section says SUPPORTS; a CONTRADICTS in another section is reported beside it and does not cancel it; NOT_ADDRESSED everywhere is not supported. Without the Bible-quotation chapters (Book of Mormon only): a supported item counts if any supporting location's words are found in the text without those chapters; words found nowhere are reported as unlocated and not counted"
+    bible_world:                   # BOM-112 follow-up (card data/private/lab/owner/2026-12-04-dale-bible-world/card.md, 2026-12-04, before any question): the near_east field coded again, blind
+      models: [sonnet, opus]       # each codes separately; the first coder was the agent of 2026-11-21 (Claude Fable 5.2)
+      batch: 20                    # items per question (planted ones included)
+      seed: 20261204
+      planted_bar: 7               # of the 8 planted known items (lab.dalechecklist_bibleworld.PLANTED), right for a coder's answers to be used
+      kappa_good: 0.6
+      kappa_soft: 0.4
+    israel:                        # BOM-112 follow-up (card data/private/lab/owner/2026-12-04-israel-checklist/card.md, 2026-12-04, before any question): a checklist drawn from Day 1901, read with the third design
+      source: "data/corpus/lab/sources/setting/day_social_life_hebrews_1901/sociallifeofhebr00dayeuoft_djvu.txt"
+      draw_model: opus             # lists features per section, then merges
+      draw_section_words: 12000
+      category_counts: [33, 31, 19, 12, 13, 23]   # the Dales' Appendix A shape, in their category order (lab.dale_checklist.categories)
+      seed: 20261204               # the sample from the merged list
+      kjv_bar: 0.75                # positive control: the King James histories support at least this share of the Israel items
   three_worlds:                    # BOM-109 (lab; exploratory): where the Bible's world, Mesoamerica and the 1820s picture disagree
     present_min: 3                 # a text states a feature present with at least this many marker hits
     present_rate: 0.1              # and at least this many per 10,000 words

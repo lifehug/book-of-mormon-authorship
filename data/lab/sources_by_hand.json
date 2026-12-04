@@ -131,6 +131,30 @@
   "tests": "BOM-112",
   "url": "https://cdn.interpreterfoundation.org/jnlpdf/dale-v32-2019-pp77-186-PDF.pdf"
  },
+ "day_social_life_hebrews_1901": {
+  "bytes": 473386,
+  "date": "2026-12-04",
+  "group": "setting",
+  "note": "archive.org's own OCR text of the same scan (day_social_life_hebrews_1901_pdf), fetched by the AI agent with curl 2026-12-04; 71,803 words; the Israel checklist for BOM-112 is drawn from it",
+  "path": "data/corpus/lab/sources/setting/day_social_life_hebrews_1901/sociallifeofhebr00dayeuoft_djvu.txt",
+  "sha256": "ce69fe04d63cdbb122c29467e2f216b71b86929c43b2b2d03f9e25c3663741f0",
+  "state": "fetched",
+  "terms": "public domain (1901; archive.org: NOT_IN_COPYRIGHT)",
+  "tests": "BOM-112",
+  "url": "https://archive.org/download/sociallifeofhebr00dayeuoft/sociallifeofhebr00dayeuoft_djvu.txt"
+ },
+ "day_social_life_hebrews_1901_pdf": {
+  "bytes": 13297978,
+  "date": "2026-12-04",
+  "group": "setting",
+  "note": "Edward Day, The Social Life of the Hebrews (Scribner, Semitic Series, 1901); University of Toronto copy; fetched by the AI agent with curl 2026-12-04 for BOM-112's Israel checklist; whole scan",
+  "path": "data/corpus/lab/sources/setting/day_social_life_hebrews_1901/sociallifeofhebr00dayeuoft.pdf",
+  "sha256": "4cc64ff24ab2646d5bcf6011b884a097598122fa9da5a9cf387277e064ed22c4",
+  "state": "fetched",
+  "terms": "public domain (1901; archive.org: NOT_IN_COPYRIGHT)",
+  "tests": "BOM-112",
+  "url": "https://archive.org/download/sociallifeofhebr00dayeuoft/sociallifeofhebr00dayeuoft.pdf"
+ },
  "de_manhar_zohar_bereshith_1900": {
   "bytes": 1820158,
   "date": "2026-11-29",

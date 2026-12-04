@@ -1,0 +1,840 @@
+{
+ "label": "simulated judging by an AI model; the first coding is the agent's own, from memory",
+ "rule": "yes if the feature is stated or plainly shown in the King James Bible (Old or New Testament) or is a commonplace of the ancient Near East in the Bible's period (Israel, Egypt, Mesopotamia, Persia), so that a reader of the Bible could have met it; no if neither; unclear if only partly, or only under a loose reading.",
+ "planted": {
+  "sonnet": {
+   "right": 8,
+   "of": 8,
+   "bar": 7,
+   "passed": true
+  },
+  "opus": {
+   "right": 8,
+   "of": 8,
+   "bar": 7,
+   "passed": true
+  }
+ },
+ "counts": {
+  "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": {
+   "yes": 92,
+   "no": 9,
+   "unclear": 30
+  },
+  "sonnet (2026-12-04)": {
+   "yes": 102,
+   "no": 8,
+   "unclear": 21
+  },
+  "opus (2026-12-04)": {
+   "yes": 101,
+   "no": 3,
+   "unclear": 27
+  }
+ },
+ "agreement": {
+  "first (agent, 2026-11-21, Claude Fable 5.2, from memory) vs sonnet (2026-12-04)": {
+   "units": 131,
+   "agree_three_way": 105,
+   "kappa_three_way": 0.519,
+   "agree_yes_vs_not": 115,
+   "kappa_yes_vs_not": 0.685,
+   "cross_table": {
+    "yes|yes": 89,
+    "yes|no": 0,
+    "yes|unclear": 3,
+    "no|yes": 1,
+    "no|no": 3,
+    "no|unclear": 5,
+    "unclear|yes": 12,
+    "unclear|no": 5,
+    "unclear|unclear": 13
+   }
+  },
+  "first (agent, 2026-11-21, Claude Fable 5.2, from memory) vs opus (2026-12-04)": {
+   "units": 131,
+   "agree_three_way": 101,
+   "kappa_three_way": 0.441,
+   "agree_yes_vs_not": 110,
+   "kappa_yes_vs_not": 0.589,
+   "cross_table": {
+    "yes|yes": 86,
+    "yes|no": 0,
+    "yes|unclear": 6,
+    "no|yes": 1,
+    "no|no": 1,
+    "no|unclear": 7,
+    "unclear|yes": 14,
+    "unclear|no": 2,
+    "unclear|unclear": 14
+   }
+  },
+  "sonnet (2026-12-04) vs opus (2026-12-04)": {
+   "units": 131,
+   "agree_three_way": 109,
+   "kappa_three_way": 0.54,
+   "agree_yes_vs_not": 114,
+   "kappa_yes_vs_not": 0.628,
+   "cross_table": {
+    "yes|yes": 93,
+    "yes|no": 0,
+    "yes|unclear": 9,
+    "no|yes": 2,
+    "no|no": 2,
+    "no|unclear": 4,
+    "unclear|yes": 6,
+    "unclear|no": 1,
+    "unclear|unclear": 14
+   }
+  }
+ },
+ "kappa_read": {
+  "good": 0.6,
+  "soft": 0.4
+ },
+ "rows": {
+  "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": {
+   "drop_near_east": {
+    "n_positive": 39,
+    "log10_probability_fiction": -10.6,
+    "probability_fiction": "2.50e-11",
+    "verdict": "robust"
+   },
+   "drop_either_or_unclear": {
+    "n_positive": 8,
+    "log10_probability_fiction": 29.48,
+    "probability_fiction": "3.05e29",
+    "verdict": "fragile"
+   }
+  },
+  "sonnet (2026-12-04)": {
+   "drop_near_east": {
+    "n_positive": 29,
+    "log10_probability_fiction": 2.19,
+    "probability_fiction": "1.56e2",
+    "verdict": "fragile"
+   },
+   "drop_either_or_unclear": {
+    "n_positive": 8,
+    "log10_probability_fiction": 28.09,
+    "probability_fiction": "1.22e28",
+    "verdict": "fragile"
+   }
+  },
+  "opus (2026-12-04)": {
+   "drop_near_east": {
+    "n_positive": 30,
+    "log10_probability_fiction": -0.9,
+    "probability_fiction": "1.25e-1",
+    "verdict": "fragile"
+   },
+   "drop_either_or_unclear": {
+    "n_positive": 3,
+    "log10_probability_fiction": 35.18,
+    "probability_fiction": "1.53e35",
+    "verdict": "fragile"
+   }
+  },
+  "only items all three call yes dropped": {
+   "drop_near_east": {
+    "n_positive": 47,
+    "log10_probability_fiction": -20.0,
+    "probability_fiction": "1.00e-20",
+    "verdict": "robust"
+   },
+   "drop_either_or_unclear": {
+    "n_positive": 24,
+    "log10_probability_fiction": 7.19,
+    "probability_fiction": "1.56e7",
+    "verdict": "fragile"
+   }
+  },
+  "items any of the three calls yes dropped": {
+   "drop_near_east": {
+    "n_positive": 20,
+    "log10_probability_fiction": 11.19,
+    "probability_fiction": "1.56e11",
+    "verdict": "fragile"
+   },
+   "drop_either_or_unclear": {
+    "n_positive": 15,
+    "log10_probability_fiction": 19.69,
+    "probability_fiction": "4.88e19",
+    "verdict": "fragile"
+   }
+  }
+ },
+ "codes": {
+  "A:1.1": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.2": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.3": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.4": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.5": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.6": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "no",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "no"
+  },
+  "A:1.7": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.8": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.9": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.10": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.11": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.12": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.13": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.14": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.15": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.16": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.17": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.18": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.19": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.20": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.21": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.22": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.23": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.24": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.25": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.26": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "no",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.27": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.28": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.29": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.30": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.31": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:1.32": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:1.33": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:2.1": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "no",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.2": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.3": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.4": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.5": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.6": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.7": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "no",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:2.8": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.9": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.10": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.11": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.12": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.13": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.14": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.15": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.16": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.17": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:2.18": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.19": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.20": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "no",
+   "sonnet (2026-12-04)": "no",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:2.21": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.22": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "no",
+   "opus (2026-12-04)": "no"
+  },
+  "A:2.23": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.24": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.25": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.26": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.27": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:2.28": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.29": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:2.30": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "no",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:2.31": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:3.1": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.2": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "no",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.3": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "no",
+   "sonnet (2026-12-04)": "no",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:3.4": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.5": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:3.6": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.7": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.8": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.9": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:3.10": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.11": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.12": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:3.13": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.14": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.15": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:3.16": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.17": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.18": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:3.19": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:4.1": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:4.2": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:4.3": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:4.4": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "no",
+   "sonnet (2026-12-04)": "no",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:4.5": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:4.6": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:4.7": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:4.8": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:4.9": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:4.10": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:4.11": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:4.12": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:5.1": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:5.2": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "no",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:5.3": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:5.4": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:5.5": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "no",
+   "opus (2026-12-04)": "no"
+  },
+  "A:5.6": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:5.7": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:5.8": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:5.9": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:5.10": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:5.11": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "no",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:5.12": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:5.13": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.1": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.2": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.3": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.4": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:6.5": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.6": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.7": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:6.8": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.9": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.10": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.11": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.12": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.13": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.14": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:6.15": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:6.16": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:6.17": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "unclear",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:6.18": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.19": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.20": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "no",
+   "sonnet (2026-12-04)": "unclear",
+   "opus (2026-12-04)": "unclear"
+  },
+  "A:6.21": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.22": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  },
+  "A:6.23": {
+   "first (agent, 2026-11-21, Claude Fable 5.2, from memory)": "yes",
+   "sonnet (2026-12-04)": "yes",
+   "opus (2026-12-04)": "yes"
+  }
+ },
+ "state": {
+  "sonnet": {
+   "answered_items": 139,
+   "open": [],
+   "unreadable": []
+  },
+  "opus": {
+   "answered_items": 139,
+   "open": [],
+   "unreadable": []
+  }
+ },
+ "config_sha256": "e9967c2d6fb2e904ce36694d8e3ba32e777cb0c9367c10e016fbdf49619f9b41",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "6778b333972a381dddd8e5fc397cbe7621945bf7"
+}
