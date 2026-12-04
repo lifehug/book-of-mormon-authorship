@@ -79,7 +79,7 @@ compares against.
 | Test | The claim | Who | Before | Here | Status |
 | --- | --- | --- | --- | --- | --- |
 | BOM-118 | About 64 word uses and phrases had died out of English before the 1740s | Skousen and Carmack 2018 | dictionary citations, one item at a time | every item searched for its meaning across the whole library, with the same search on Bible-style books | Of 34 items I could test, 21 are still in use in 1740-1830, 2 turn up once, 11 not found; checked by two AI readings and my own, not by a person |
-| BOM-119 | The grammar is 1500s English: "did go" past tenses at 20% against under 2% in Bible-style books | Carmack 2015 to 2021 | five Bible-style books | every book in the library | **Done** |
+| BOM-119 | The grammar is 1500s English: "did go" past tenses at 20% against under 2% in Bible-style books | Carmack 2015 to 2021 | the King James Bible, Early English Books Online, four Bible-style books | all 207,471 library books of 1500 to 1830, Bible-style books, translations, Joseph Smith's other texts | **Reproduced: a 1500s rate, reached after 1700 by 29 of 179,722 books (mostly reprints, legal charges, hymns) and by nothing else Joseph Smith wrote; one 1822 mock-ancient book (*Chronicles of Eri*, vol. 2) reaches it** |
 | BOM-102 | It reads like a translation; it has Hebrew turns of phrase | Tvedtnes, Skousen and others | examples | real translations against Bible-style imitations | **Hebraisms done; translation check failed (rules' hits read by a model: still fails on if-and)** |
 | BOM-132 | Words like "parents" could not stand in Nephi's Hebrew | a reader of the first paper, 2026 | single words | every word the King James Old Testament never uses, against real translations from Hebrew and Greek, imitations and sermons; the Hebrew under each word | **Done: the book sits with the translations, near Jasher, far below every imitation; "parents" goes the other way** |
 | BOM-120 | "Therefore" and "wherefore" switch in the order the book was dictated | Metcalfe 1993 | the book and his revelations | the narrators, 600 long books by one author, 10 English Bibles and 236 translations, on 13 filler-word pairs | **Holds: the habit follows dictation order, not the narrators, and his revelations switch in the same weeks; two sharp switches are rare for authors and translators alike (only in books by more than one hand); this cannot separate "written in 1829" from "translated through Joseph Smith"** |
@@ -621,43 +621,71 @@ chapters; the one used is approximate.
 
 ### The grammar of the 1500s (BOM-119)
 
-**The claim.** Stanford Carmack's strongest number is about a small word. The Book of Mormon says
-"they did go" and "he did preach" where ordinary English says "they went" and "he preached", and it
-does so in about a fifth of its past tenses. That habit peaked in English around 1550 to 1600 and
-had mostly died by 1700. The King James Bible does it under 2 percent of the time. So, the argument
-goes, this is not Bible imitation; nobody imitating the Bible would produce it. His comparison was
-five Bible-style books, plus a 700-million-word database of early printed English. In later papers
-he added about nine more features of the same kind.
+**The claim.** The Book of Mormon says "they did go" and "he did preach" where ordinary English
+says "they went" and "he preached". It does this in about a fifth of its past tenses. Stanford
+Carmack, who has published on the book's grammar since the mid-2010s, often with Royal Skousen,
+points out that this habit belongs to a particular time. It peaked in English between about 1550
+and 1600 and had mostly gone by 1700. The King James Bible uses it in under 2 percent of its past
+tenses, so the book did not get it from the Bible.
 
-**Their way first.** I reproduced his numbers before anything else. Book of Mormon: 19.4 percent (he
-reports 20.2). King James Bible: 1.6 percent (he reports 1.7). Joseph Smith's 1832 history: none in
-98 past tenses (he reports none in 88). Those were the figures I had set out to match, within a
-stated margin, and they match.
+**Why it would matter.** The argument runs like this. Joseph Smith, a farmer's son in 1820s New
+York, spoke the English of his time, and he knew the King James Bible. If the book's grammar is
+neither his English nor the Bible's, but the English of a century before the Bible, it is hard to
+see where he would have got it. Carmack and Skousen take this as evidence that the English wording
+came to him, not from him. Carmack's comparisons are the King James Bible and the large collection of
+early printed English in Early English Books Online. In a 2018 paper he added about nine more
+features of the same kind and compared the book with four Bible-style books of 1774 to 1816, *The
+Late War* among them.
 
-There is a catch I have to own. The 20.2 percent is from his later book with Royal Skousen, as quoted
-in a summary. His own 2015 article says 27.2 percent, from a smaller count of past tenses. If I leave
-"came to pass" out of my past-tense count I get 23.3, closer but not 27. I have not worked out which
-way of counting gives which, so call that one partly reproduced.
+**What each reading expects.** For readers who take the book as an ancient record translated by
+the gift of God, there are two main views of how the English came about. On the "tight" view,
+which Skousen and Carmack hold, Joseph Smith read off an English text that was given to him word
+for word. That text could be in any kind of English, including the English of the 1500s, so an
+old habit is no surprise, and nothing else Joseph Smith wrote would be expected to share it. On the
+"loose" view, he received ideas and put them into his own words. Then the English should look like
+his own English, with a Bible colouring, and a 1500s habit is harder to place.
 
-**What I tried.** Then every book in the library, 207,471 of them printed from 1500 to 1830, counted
-the same way. The question: does any book printed after 1700, that is not a reprint of an older one,
-reach the Book of Mormon's rate? And on Carmack's other features, does any book of 1780 to 1830
-match on all of them together?
+For readers who take the book as written in the 1820s, the author was writing in Bible style, as
+others did. Such a writer would be expected to look like the other Bible-style books of his day,
+unless he had an unusual habit of his own, or chose to pile on an old-sounding form on purpose.
 
-**The check.** Three parts. Reproduce the published rates, as above. Show that the "did" rate
-separates books of 1540 to 1620 from books of 1760 to 1830 (bar 80 percent). And read 60 of the
-extracted "did" phrases to see whether the program finds the right thing (bar 90 percent).
+So the test can ask two things. How rare is this rate in books printed after 1700? And did anyone
+writing in Bible style in that period reach it?
 
-**When it failed.** The first version passed every check. The Book of Mormon came out at 17.8
-percent, inside my margin. But the raw count, 1,408 uses, was well short of Carmack's "over 1,700",
-so I looked at what was missing, and "did go" was not being counted at all. Two bugs in the verb
-list: it dropped two-letter words (losing "go") and every word ending in -ing (losing "bring" and
-"sing"). I fixed both. At the same time I loosened one setting that decides what counts as a verb,
-which let in words like "march" and "minister". That one was a judgment, not a bug. Then I reran all three checks. The rate
-separates early from late books 89 percent of the time. I read 60 fresh "did" phrases and 59 were
-right.
+**Their way first.** The first step was to count the way Carmack counts, and see whether his
+numbers come back.
 
-**The result.**
+| Text | Carmack | My count |
+| --- | --- | --- |
+| King James Bible | 1.7% (515 "did" against 29,780 simple past tenses) | 1.6% (522 against 31,515) |
+| Book of Mormon, "it came to pass" left out | 27.2% (1,846 against 4,951) | 23.3% |
+| Book of Mormon, his later figure (with Skousen) | 20.2% | 19.4% (1,619 against 6,725, every past tense counted) |
+| Joseph Smith's 1832 history | none in 88 past tenses | none in 98 |
+
+The King James Bible and the 1832 history match. The Book of Mormon matches his later figure. His
+2015 article gives 27.2 percent because it leaves the fixed phrase "it came to pass" out of the
+past tenses; he notes that counting it would bring the rate to 22.5. Leaving it out of mine gives
+23.3. The remaining gap is mostly in the "did" count: he finds 1,846 by hand, my program 1,619.
+So my count is the cautious one. If anything it understates the book's rate.
+
+**What I added.** Carmack compared the book with a handful of texts. I compared it with every book
+in the library, 207,471 of them printed from 1500 to 1830, counted the same way. Then three
+questions. How many books printed after 1700, other than reprints of older books, reach the Book of
+Mormon's rate? Do any Bible-style books, translations, or Joseph Smith's other texts reach it? And
+on Carmack's other features, does any book of 1780 to 1830 match the book on all of them together?
+
+**The check.** Before the book was placed, the count itself had to pass three tests. It had to
+reproduce the published rates, as above. It had to tell books of 1540 to 1620 from books of 1760 to
+1830: given one book from each period, the "did" rate had to pick the older one at least 80 percent
+of the time. It did, 89 percent. And 60 "did" phrases the program found, drawn at random, had to be
+read and found right at least 90 percent of the time. 59 of 60 were.
+
+The program counts a "did" only before a word on a list of verbs, 2,996 of them, built from the
+library itself, short verbs like "go" and "be" included.
+
+**The result.** One line per half-century: how many books reach the Book of Mormon's rate.
+
+<!-- fig:bom119_centuries -->
 
 | Printed | Books at or above the Book of Mormon's rate | Books counted |
 | --- | --- | --- |
@@ -669,47 +697,61 @@ right.
 | 1750 to 1799 | 14 | 45,013 |
 | 1800 to 1830 | 15 | 132,826 |
 
-Carmack is right about the shape. This is a 1500s and 1600s habit, and after 1700 it nearly
-vanishes: 29 books out of about 180,000. Even in its peak years the Book of Mormon is in the top 3
-percent.
+Carmack is right about the shape. This is a habit of the 1500s and 1600s, and after 1700 it nearly
+vanishes: 29 books out of 179,722. And the Book of Mormon is extreme even for its peak years. In
+1550 to 1599 the typical book uses "did" in 3 past tenses in a hundred, and the Book of Mormon is in
+the top 3 percent.[[ref:data/lab/reruns/emode_syntax/result.json]]
 
-What are the 29? Fourteen are reprints of books written before 1700: psalters, a prayer book, old
-sermons. Nine are the articles of impeachment against Warren Hastings and Burke's works that contain
-them, where "did" is the language of an indictment ("the said Warren Hastings did receive"). The
-rest are hymn books, a book of ballads written "in imitation of the antient", a book by William Combe
-of 1824 and a short comedy.
+Who are the 29 after 1700? Fourteen are reprints of books written before 1700: old psalters, the
+Book of Common Prayer, the sermons of Isaac Barrow, John Eliot's 1666 grammar of the Massachusett
+language. Nine are the articles of impeachment against Warren Hastings in the 1780s, and the
+volumes of Edmund Burke's works that contain them. There "did" is the language of a formal charge:
+"the said Warren Hastings did receive". The other six are hymn books, a book of ballads written in
+imitation of old ones, a verse tale by William Combe (1824) and a short comedy.
 
-And one more book, which matters most. *Chronicles of Eri* (1822) is written in Bible style and
-presented as a translation of ancient Irish records. Its second volume says "did" in 19.3 percent of
-its past tenses, level with the Book of Mormon. A summary of Carmack's work had already granted that
-it probably might. So one author writing mock-ancient scripture in the 1820s did produce this rate.
-Another, *The Chronicles of Andrew* (1815), reaches 13.4 percent on a short text.
+Then the Bible-style books, Joseph Smith's other texts, and the King James Bible:
 
-But the "did" rate is one feature of ten, and *Chronicles of Eri* has none of the others. No book
-printed between 1780 and 1830 matches the Book of Mormon on all ten together; the most any single
-book manages is three. That sounds stronger than it is. In my check, nine of the ten features barely
-told early books from late ones in the first place. Only the "did" rate really dates a book.
+<!-- fig:bom119_texts -->
 
-Three more comparisons:
+None of the 20 Bible-style books on the library's list reaches the rate (their median is 0.3
+percent), and none of 341 books marked as translations. Of 12,889 sermons printed from 1780 to 1830,
+ten reach it. Joseph Smith's other texts, from the revelations of 1828 to the Book of Abraham of
+1842, all sit between 0 and 1.6 percent.
 
-- **Bible-style books:** none of the 20 in the library list reaches the rate.
-- **Real translations:** none of the 341 marked as translations reaches it.
-- **Joseph Smith's other texts:** the revelations, the Book of Moses, the Abraham manuscripts, his
-  letters and his 1832 history all sit between 0 and 1.6 percent.
+One Bible-style book outside that list does come level. *The Chronicles of Eri* (1822), by Roger O'Connor, presents
+itself as a translation of ancient Irish records, in the style of the Bible. Its second volume
+uses "did" in 19.3 percent of its past tenses, level with the Book of Mormon. Its first volume uses
+it in under 4 percent. A shorter book, *The Chronicles of Andrew* (1815), reaches 13.4 percent on
+about 8,000 words. So a writer of mock-ancient scripture in the 1820s did produce this rate.[[ref:data/lab/reruns/emode_syntax/result.json]]
 
-That last one is the surprise. Whatever produced the "did" in the Book of Mormon, it is absent from
-everything else he dictated, including scripture dictated a year later.
+The "did" rate is one of Carmack's features, and *Eri* has none of the others. No book printed
+between 1780 and 1830 matches the Book of Mormon on all of them together; three books match on
+three, and none on more. That sounds stronger than it is. In the check, the other features barely
+told early books from late ones: given a pair, most picked the older book only 43 to 58 percent of
+the time, no better than a coin, and personal "which" ("the men which") 70 percent. Some are simply
+rare in every period. "If it so be" reaches the Book of Mormon's rate in one book of 1780 to 1830,
+but it does not date a book, because it was never common. Only the "did" rate does that.
 
-**What it means, and what it doesn't.** For defenders, the core holds: this is an old habit, rare
-after 1700, absent from Bible imitations as a group and from Joseph Smith's own other writing. For
-critics, the strongest form of the claim does not: an 1820s author of mock-ancient scripture reached
-the same rate, so it could be done. It says nothing about who composed the text or how. The
-past-tense count is an approximation, my count is about 5 percent short of Carmack's hand count, and
-which books are reprints was judged from titles and authors' dates, not by reading them. The library
-is thin for 1700 to 1780.
+**What it means, and what it doesn't.** The book's "did" rate is real, and it is a 1500s rate. After
+1700 it turns up in reprints of old books, in legal charges and in hymns, and almost nowhere else.
+Bible-style books as a group do not have it, and neither does anything else Joseph Smith dictated
+or wrote, including the Book of Moses, dictated about a year later in the same scriptural voice.
 
-**What's left.** Read the 15 later books that reach the rate, and *Chronicles of Eri*, to say what
-their "did" is. Compare Carmack's other features with his own published numbers, feature by feature.
+That fits the tight view of translation well: an English text given to him would not have to sound
+like him. It is harder to fit to the loose view, since the habit is not his. For the reading of the
+book as an 1820s work, it is the hard part: the author would have had a habit that is not in the
+Bible, not in his other writing, and not in other Bible imitations. What *The Chronicles of Eri*
+shows is that the habit was within reach of a writer in 1822 who wanted an ancient sound. It shows
+the rate could be produced in the period, not that it was produced that way here.
+
+It does not tell who composed the text or how. Several limits apply. The past-tense count is made by
+a program and is about 12 percent short of Carmack's hand count of "did". Which of the 29 later books
+are reprints was judged from their titles and their authors' dates, not by reading them. And the
+library is thin between 1700 and 1780, about 3,500 books against more than 175,000 after 1780.
+
+**What's left.** Read the 15 later books that reach the rate and are not reprints, and the second
+volume of *Eri*, to say what their "did" is doing. Compare Carmack's other features, one by one, with
+the counts he published for them.
 
 ### Heard or copied? The manuscript's corrections (BOM-127)
 
