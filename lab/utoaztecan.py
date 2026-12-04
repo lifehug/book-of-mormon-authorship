@@ -27,6 +27,10 @@ Usage::
     python -m lab.utoaztecan vocabulary # his Comparative Vocabulary (lab.utoaztecan_vocab)
     python -m lab.utoaztecan vocabulary-rerun  # one pair per meaning, multi-branch sets
     python -m lab.utoaztecan mappings   # rerun with only the meaning mappings judged right
+    python -m lab.utoaztecan yaqui-planted  # a Yaqui-only layer planted his way (utoaztecan_power)
+    python -m lab.utoaztecan short-check    # real loans at the claimed density; eleven targets
+    python -m lab.utoaztecan mappings-agree-jobs  # a seeded sample of mapping questions for opus
+    python -m lab.utoaztecan mappings-agree # agreement of the two models (simulated judging)
 """
 
 from __future__ import annotations
@@ -959,6 +963,24 @@ def alternatives(rows, ua, column, level, ua_gloss, entries, keyed, links) -> Co
     return counts
 
 
+def set_stratum(s: dict, idx: dict, tagged: str | None = None) -> str | None:
+    """Step 1's strand of one set: his tags, then his index label, then the chapter (kw or e)."""
+    if tagged is None:
+        tagged = codes_of("\n".join(s["lines"]))[0]
+    if tagged is not None:
+        return tagged
+    lang = idx.get("ne_language", "")
+    if lang.startswith("Sem-kw"):
+        return "kw"
+    if lang.startswith("Sem-p"):
+        return "p"
+    if lang.startswith(("Egyptian", "Coptic")):
+        return "e"
+    if s["chapter_stratum"] in ("kw", "e"):
+        return s["chapter_stratum"]
+    return None
+
+
 def his_way(cfg: dict) -> tuple[dict, list[dict], list[dict]]:
     """Step 1: (public counts, private per-set records, private judge questions)."""
     u = cfg["lab"]["utoaztecan"]
@@ -990,16 +1012,7 @@ def his_way(cfg: dict) -> tuple[dict, list[dict], list[dict]]:
         body = "\n".join(s["lines"])
         stratum, codes = codes_of(body)
         idx = index.get(num, [{}])[0]
-        if stratum is None:
-            lang = idx.get("ne_language", "")
-            if lang.startswith("Sem-kw"):
-                stratum = "kw"
-            elif lang.startswith("Sem-p"):
-                stratum = "p"
-            elif lang.startswith(("Egyptian", "Coptic")):
-                stratum = "e"
-            elif s["chapter_stratum"] in ("kw", "e"):
-                stratum = s["chapter_stratum"]
+        stratum = set_stratum(s, idx, stratum)
         rec = {
             "set": num,
             "chapter": s["chapter"],
@@ -1373,16 +1386,23 @@ def claimed_meanings(lines: list[str], data: Data) -> set[str]:
     """Concepticon meanings his English index (Appendix B) gives a Semitic or Egyptian source."""
     res = set()
     for entries in appendix_b(lines).values():
-        for e in entries:
-            hw = e["headword"].lower()
-            cands = [hw]
-            if ", " in hw:
-                a, b = hw.split(", ", 1)
-                cands.append(f"{b} {a}")
-            for c in cands:
-                for key in gloss_keys(c):
-                    if key in data.concept_keys:
-                        res.add(data.concept_keys[key])
+        res |= set_meanings(entries, data.concept_keys)
+    return res
+
+
+def set_meanings(entries: list[dict], concept_keys: dict[str, str]) -> set[str]:
+    """Concepticon meanings of one set's English-index headwords ("eye, evil" also "evil eye")."""
+    res = set()
+    for e in entries:
+        hw = e["headword"].lower()
+        cands = [hw]
+        if ", " in hw:
+            a, b = hw.split(", ", 1)
+            cands.append(f"{b} {a}")
+        for c in cands:
+            for key in gloss_keys(c):
+                if key in concept_keys:
+                    res.add(concept_keys[key])
     return res
 
 
@@ -1767,9 +1787,17 @@ def main(argv: list[str] | None = None) -> int:
             "vocabulary",
             "vocabulary-rerun",
             "mappings",
+            "yaqui-planted",
+            "short-check",
+            "mappings-agree-jobs",
+            "mappings-agree",
         ],
     )
     a = ap.parse_args(argv)
+    if a.cmd in ("yaqui-planted", "short-check", "mappings-agree-jobs", "mappings-agree"):
+        from lab import utoaztecan_power
+
+        return utoaztecan_power.main(a.cmd)
     if a.cmd == "vocabulary":
         from lab import utoaztecan_vocab
 

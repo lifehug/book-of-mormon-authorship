@@ -2921,6 +2921,48 @@ lab:                              # the research lab (exploratory tooling; reads
         pair_choice: most_branches_then_lowest_number   # one UA set per meaning, chosen before any list
         lead: 'nel:heb'            # holds only if p < alpha and excess above every control's (Semitic rules)
         modern_merge: {"ʕ": "’", "ђ": k, x: k, q: k, "ṭ": t, "ś": s, w: b}   # Modern Hebrew mergers, for the Biblical-era check
+    yaqui_planted:                 # BOM-117 task 1 (card section 2026-12-04, written before any result): Yaqui-only k from his sets; loans planted by his own Egyptian column
+      languages: [Yq, AYq]         # a 2015 set involves Yaqui when its text cites a form of either (Sonora or Arizona Yaqui, one language)
+      lower_languages: [Yq]        # beside: Sonora Yaqui alone (WOLD's Yaqui is Sonora Yaqui)
+      target: yaqui_coptic         # the one scored comparison; frame as scored (rule mappings, 663 meanings); checked-mapping frame beside
+      strand: [e]                  # primary k: his Egyptian strand (by step 1's rule); all strands reported beside
+      at: his_meanings             # loans planted at the meanings his Yaqui sets claim; seeded random meanings of the same count beside
+      seeds: [20261204, 20261205, 20261206, 20261207, 20261208]
+      plantings: 200               # per seed
+      shuffles: 2000               # permutations per planting (min p 0.0005, under the Holm level alpha/12)
+      bar: 0.8                     # detected (p below alpha / number of targets, Holm's first step) in at least this share
+      ua_class: {p: P, b: P, t: T, s: S, c: S, k: K, kw: K, q: K, g: K, m: M, n: N, ŋ: N, l: R, r: R, w: W, y: J, "’": "0", h: "0"}   # his Uto-Aztecan reflex symbols to sound classes
+    short_check:                   # BOM-117 task 2 (card section 2026-12-04): known answers made of real loans at the claimed density
+      seed: 20261204
+      draws: 50                    # seeded draws per pair and size
+      shuffles: 2000
+      native_values: ['5. no evidence for borrowing']   # WOLD forms counted as native (loans: loan_values, from the named donor in borrowings.csv)
+      pairs:                       # [WOLD borrower, WOLD donor name (prefix of Source_languoid), donor list]; borrower and donor unrelated
+        - [Yaqui, Spanish, 'nel:spa']
+        - [ImbaburaQuechua, Spanish, 'nel:spa']
+        - [Mapudungun, Spanish, 'nel:spa']
+        - [Otomi, Spanish, 'nel:spa']
+        - [ZinacantanTzotzil, Spanish, 'nel:spa']
+        - [Qeqchi, Spanish, 'nel:spa']
+        - [Wichi, Spanish, 'nel:spa']
+        - [SeliceRomani, Hungarian, 'nel:hun']
+        - [Japanese, Chinese, 'nel:cmn']
+        - [Sakha, Russian, 'nel:rus']
+        - [KildinSaami, Russian, 'nel:rus']
+        - [Swahili, Arabic, 'nel:arb']
+        - [Kanuri, Arabic, 'nel:arb']
+      multi_varieties: [Yaqui, ImbaburaQuechua, Mapudungun, Otomi, ZinacantanTzotzil, Qeqchi, Wichi]   # for the 46-variety targets: one donor, several borrowers, summed
+      multi_donor: [Spanish, 'nel:spa']
+      multi_min_share: 0.5         # a loan meaning of the multi frame: at least this share of the varieties borrowed it
+      min_pairs: 3                 # pairs that can be built at the size, else the check is not attempted there
+      detect_bar: 0.8              # real-loan draws found (p below alpha / number of targets) in at least this share, pooled
+      false_bar: 0.05              # no-loan draws (same pairs, never-met negatives, decoys) at p < alpha in at most this share, pooled
+      donor_strand: {'oshl:heb': semitic, 'nel:arb': semitic, 'asjp:ARAMAIC_ANCIENT': semitic, 'asjp:BIBLICAL_HEBREW': semitic, 'cdo:cop': e, 'asjp:LATE_EGYPTIAN': e, 'asjp:COPTIC': e}
+      strands: {semitic: [kw, p], e: [e]}   # k = claimed meanings in the frame from sets of the donor's strand (Yaqui targets: Yaqui sets only)
+    mappings_agree:                # BOM-117 task 3 (card section 2026-12-04; post hoc, after the sonnet answers): a second model on a seeded sample
+      per_language: 150            # Hebrew and Coptic mapping questions each
+      seed: 20261204
+      model: opus
   joined_phrases:                  # BOM-128 (lab; exploratory): King James phrases the book joins, dated by first appearance in print (card 2026-11-27-joined-phrases)
     ngram_sizes: [4, 5]            # King James word n-grams; rarity as BOM-124 (lab.new_testament_wording bg_* values)
     min_phrase_words: 4
