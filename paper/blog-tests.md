@@ -422,8 +422,10 @@ The second is John Welch's, from 1999 ("Weighing and Measuring in the Worlds of 
 Mormon"). Alma 11 sets out a system of weights and money. A senine of gold, a seon worth two
 senines, a shum worth two seons, a limnah worth all of them together. Silver has the same steps
 (senum, amnor, ezrom, onti), with smaller pieces below: a shiblon worth half a senum, a shiblum
-half of that, a leah half again. An antion of gold is worth three shiblons. Welch matched its features with five ancient Near Eastern systems, nine parallels
-in all, and read the match as a sign of ancient roots.
+half of that, a leah half again. An antion of gold is worth three shiblons. Welch laid its features
+beside five Old World systems: the laws of Eshnunna (with a Hittite rate beside them), the Greek
+ways of saying fractions, the Hebrew shekel and its pieces, the Egyptian grain measure and its
+fractions, and an Egyptian weight. He read the match as a sign of ancient roots.
 
 **What each reading expects.** On the twenties, believing readings differ. A reader who sets the
 book in Mesoamerica might expect some base-twenty counting to show, because the value of a number
@@ -432,13 +434,41 @@ since the book presents the Nephites as a people from Jerusalem who kept their f
 and records. Readers who date the book to the 1820s expect ordinary English habits, round numbers
 in tens and hundreds.
 
-On Alma 11, Welch's reading expects the system to fit ancient Near Eastern ones better than chance.
-The 1820s reading expects a made-up system, which would fit a real one only as often as any
-invented system does. That is the comparison nobody had made: how often does a made-up system match
-real ones as well as Alma 11 does?
+On Alma 11, Welch's reading expects the system to fit ancient Near Eastern ones better than chance,
+and better than the systems an American of the 1820s used. The 1820s reading expects a made-up
+system, which would fit a real one only as often as any invented system does, and would share most
+with the measures its writer knew. That is the comparison nobody had made: how often does a
+made-up system match real ones as well as Alma 11 does, and do the features Welch lists also turn
+up in English and American measures?
 
-**Their way first.** For the twenties there is nothing to reproduce. Welch's nine parallels are
-checked here as a published summary gives them; his own five-system search is not redone.
+**Their way first.** For the twenties there is nothing to reproduce. For Alma 11 I read Welch's
+article (the full text as Scripture Central posts it; its two sidebar tables are not in that
+posting) and listed every parallel he draws. I count nine of number and function, and three of
+names. The table checks Alma's side of each in the 1830 text, and then asks the question Welch did
+not: which other systems share it? The systems are a list of 21, each cited to a source we hold
+(below).[[ref:data/lab/setting/numbers/result_round2.json]]
+
+| Welch's parallel | His system | In the 1830 text | Ancient Old World systems sharing it (of 14) | British and American systems sharing it (of 6) |
+| --- | --- | --- | --- | --- |
+| A senum of silver equal to a measure of barley | Eshnunna, Hittite | yes | not a feature of a list of values | not a feature of a list of values |
+| The metal buys "every kind of grain" | Eshnunna | yes | not a feature of a list of values | not a feature of a list of values |
+| A set daily wage (a judge's senine a day) | Eshnunna | yes | not a feature of a list of values | not a feature of a list of values |
+| One and a half said as "three halves" (the antion) | Egyptian, Greek | yes | 1 | 0 |
+| Pieces worth a half and an eighth of the main unit | Hebrew | yes | 4 | 2 |
+| Each step a doubling or a halving | Egyptian grain measure | yes | 2 | 2 |
+| Six measures in that run of doublings | Egyptian grain measure | yes | 1 | 1 |
+| A whole worth the sum of lesser pieces (the limnah) | Egyptian grain measure | yes | 1 | 1 |
+| The relative steps match exactly | Egyptian weight (Smith's table) | yes | 6 of 8 values with the grain fractions | not compared |
+
+Alma's side of all nine is in the 1830 text. The number features are not peculiar to the ancient
+Near East. A run of doublings, pieces worth a half and an eighth, six steps in the run, a large
+piece worth the sum of smaller ones: each is in at most four of the 14 ancient systems, and in one
+or two of the six British and American ones, English corn measure and avoirdupois weight among
+them.
+The Roman as, with its twelfths, is the only system on the list that has a piece worth one and a
+half of another. Three parallels (barley, grain, a daily wage) are about how the money was used,
+not its numbers, and cannot be checked on a list of values. Welch's three name parallels are a
+question about names and are not tested here.
 
 **What I tried.** For the twenties: take every round number between 20 and 400 in a text and ask
 what share are also multiples of twenty. Then compare the Book of Mormon with native Mesoamerican
@@ -450,7 +480,14 @@ numbers.
 For Alma 11: write its values as ratios of the senine (1/8, 1/4, 1/2, 1, 1 1/2, 2, 4 and 7), score
 the fit to each real system of weights, coins or measures on one rule (values shared, divided by
 values in either), and then do the same for 20,000 made-up systems to see how often chance does as
-well.
+well. The first list of real systems was compiled from memory. It has been replaced by a list in
+which every system is cited and every value is checked against the source by a program: the 1911
+*Encyclopaedia Britannica* on weights and measures for most of the ancient systems, Smith's
+*Dictionary of Greek and Roman Antiquities* (1875) for Roman coins, the Coinage Act of 1792 for
+American coins, Kelly's *Universal Cambist* (London, 1821) for English measure, troy weight,
+sterling and Spanish money, Clavigero (1787) for Aztec counts of cacao, and Welch's own article
+for the Egyptian grain fractions and the Hebrew half and eighth shekel. Seven systems on the first
+list had no source in hand and were dropped.
 
 **The check.** One for each idea. For the twenties: the native texts had to come out clearly above
 the Bible and the modern books, or the measure cannot see base twenty through an English
@@ -458,12 +495,20 @@ translation at all. For the whole profile: hold each known text out in turn and 
 method puts it back in its own tradition, 75 percent of the time overall and at least half in each
 tradition.
 
-**When it failed.** The twenties check passed. The profile check did not: 71 percent against a bar
-of 75, and only 3 of 7 Mesoamerican pieces went home. The Mesoamerican side was too small, 694
-numbers in four texts, and one of them (a 1908 summary of the Popol Vuh) sorted with modern
-writing. The decoy said something worse. *The Late War*, a book of 1816 written in Bible style,
-landed with the Bible in 7 of its 8 parts. The profile was reading Bible style, not counting. So the
-Book of Mormon was not placed on the profile, and the profile was not redesigned after it failed.
+**When it failed, and the second try.** The twenties check passed. The profile check did not, at
+first: 71 percent against a bar of 75, and only 3 of 7 Mesoamerican pieces went home. The
+Mesoamerican side was too small, 694 numbers in four texts, and one of them (a 1908 summary of the
+Popol Vuh) sorted with modern writing. The decoy said something worse. *The Late War*, a book of
+1816 written in Bible style, landed with the Bible in 7 of its 8 parts. The profile was reading
+Bible style, not counting.
+
+The second try changed only the Mesoamerican side. Two held translations were added: Allen
+Christenson's *Popol Vuh* (2007, his translation only, without his notes) and Ralph Roys's
+*Chilam Balam of Chumayel* (1933). That doubled the native numbers. Everything else stayed as it was.
+Now the check passed: 79 percent overall, with 11 of 16 Mesoamerican pieces going home (69
+percent), the Bible and Josephus 82, modern books 86.[[ref:data/lab/setting/numbers/result_round2.json]]
+Roys's Chumayel went home in all 5 of its parts. Christenson went home in 2 of 4. *The Late War*
+still landed with the Bible in 7 of 8.
 
 **The result: twenties.**[[ref:data/lab/setting/numbers/result.json]]
 
@@ -475,41 +520,72 @@ born in Veracruz and read here in its 1787 English translation, carries some of 
 Josephus at 53. The Book of Mormon shows none of it: 19 of 47, 40 percent, below both the Bible
 and ordinary English books. These are small counts, 35 numbers on one side and 47 on the other,
 and much of the native figure comes from the translators writing time in scores ("four score
-years").
+years"). With Christenson and Roys added, the native share is 45 of 51, 88
+percent.[[ref:data/lab/setting/numbers/result_round2.json]]
 
-**The result: Alma 11.** Against the list of real systems, the best fit is 6 of the 8 values, in
-systems of 8 units: a tie between English dry and liquid measure and Roman coins. Roman weights
-share 7 of the 8 values but spread over 15 units. Hebrew weights share 3. The best Mesoamerican
-fit, Aztec counts of cacao beans, shares 2.
+**The result: the whole profile.** With the check passed, the book was placed. Five of its 7
+parts sit with the Bible and Josephus, one with Mesoamerica and one with modern books, so by the
+rule set beforehand (two parts in three) it sits with the Bible. Without the chapters it quotes
+from the Bible, 5 of 6. On the eight counting measures alone (how round its numbers are, which
+numbers it favours) it is mixed: 4 parts modern and 3 Bible.[[ref:data/lab/setting/numbers/result_round2.json]]
 
-<!-- fig:bom114_alma -->
+| Text | Parts with the Bible and Josephus | With Mesoamerica | With modern books |
+| --- | --- | --- | --- |
+| Book of Mormon | 5 | 1 | 1 |
+| *The Late War* (1816), held out | 7 | 0 | 1 |
+| Roys's *Chumayel*, held out | 0 | 5 | 0 |
 
-Whether a fit of 6 of 8 is impressive depends entirely on what "made up" means. One rule was fixed
-in advance: made-up systems built from the kinds of steps real systems use. Under that rule, 10
-percent of made-up systems fit some real system as well, against a bar of 5 percent, so by the
-rule set beforehand Alma 11 fits no better than a made-up system. Under a second rule, made-up
-systems built from any small ratios, none of 20,000 does. The two rules disagree because the
-whole fit is the run of doublings, from 1/8 up to 4, and doubling and halving is what most systems
-of measure do. The 1 1/2 and the 7 match almost nothing.
+The book sits where *The Late War* sits. So the placement says what the decoy says: the profile
+picks up a Bible-style way of writing numbers ("the thirty and fourth year", "threescore and ten"),
+which a translation in King James style and an 1820s book in that style would both have.
 
-The list of real systems was compiled for this test without citations, so this part is a pilot.
+**The result: Alma 11.** Against the cited list, the best fit is the system Welch pointed to: the
+Egyptian grain fractions, a heqat and its halves down to a sixty-fourth, share 6 of Alma's 8 values
+in a system of 7 (score 0.67). Next come English corn and wine measure (5 of 8 in a system of 7)
+and Roman coins (4 of 8 in a system of 4), both at 0.5. Avoirdupois weights share 7 of the 8,
+the 7 included (the seven-pound weight), but spread over 17 pieces. The best Mesoamerican fit,
+Aztec counts of cacao beans, shares 2.[[ref:data/lab/setting/numbers/result_round2.json]]
+
+<!-- fig:bom114_alma_cited -->
+
+| System | Setting | Values shared with Alma 11 | Pieces in the system | Score |
+| --- | --- | --- | --- | --- |
+| Egyptian grain fractions | ancient Old World | 6 | 7 | 0.67 |
+| English corn and wine measure (1821) | Britain and America | 5 | 7 | 0.50 |
+| Roman coins | ancient Old World | 4 | 4 | 0.50 |
+| Avoirdupois weights | Britain and America | 7 | 17 | 0.39 |
+| Hebrew shekel pieces | ancient Old World | 3 | 3 | 0.38 |
+| Aztec cacao counts | Mesoamerica | 2 | 4 | 0.20 |
+
+Under the rule fixed in advance, made-up systems built from the kinds of steps real systems use,
+597 of 20,000 fit some cited system as well as Alma 11 does: 3.0 percent, under the bar of 5
+percent. So on the cited list Alma 11 fits better than a made-up system. Under the second rule,
+made-up systems built from any small ratios, none of 20,000 does.[[ref:data/lab/setting/numbers/result_round2.json]]
+
+That reverses the first, uncited run, where 10 percent did as well. The change comes from which
+pieces each system lists. With its sourced values the Egyptian grain measure is the heqat and its
+fractions alone, a near copy of Alma's run of halvings, and English measure lost its half pint.
+On the first list, the Egyptian measure also carried two large units, and the fit was weaker. A
+verdict that turns on which pieces of a system are listed is a thin one.
 
 **What it means, and what it doesn't.** The book's round numbers do not lean to twenties. That is a
 fact about its counting in English, on small counts. It is what the 1820s reading expects and what
 a believing reading with Nephites keeping an Old World reckoning expects. It sits less easily with
 the idea that a Mesoamerican way of counting would show through the translation, as it does in
 Clavigero. It cannot rule that idea out: 47 numbers is few, and a people need not take up their
-neighbours' counting.
+neighbours' counting. Its whole number profile sits with the Bible, as *The Late War*'s does, so it
+measures the book's King James style, which every reading expects.
 
-On Alma 11, the ratios do not pick out an ancient system. English measures fit as well as anything
-Near Eastern, because the match is mostly doubling, which nearly every system shares. So the
-ratios alone cannot carry Welch's argument, and they do not count against it either. The test does
-not touch his other points, such as the names of the units.
+On Alma 11, the ratios now fit Welch's Egyptian grain fractions better than 97 percent of made-up
+systems do. That is what Welch's reading expects. The second-best fit is the English measure of the
+1820s, and every number feature Welch names is also in British weights or measures. So the fit
+points to the shape all these systems share, a run of halvings, more than to one place: a writer
+who knew pints, quarts and gallons, and a people who kept an Egyptian-style reckoning, would both
+produce it. The test does not touch his name parallels.
 
-**What's left.** A sourced list of weight and coin systems, each with a citation, and the Alma 11
-part run again on it, with Welch's own five systems and nine parallels taken from his article. More
-native Mesoamerican text for the profile check: Ralph Roys's 1933 translation of the Chilam Balam
-of Chumayel and Allen Christenson's Popol Vuh are both held.
+**What's left.** Robert Smith's table of the Egyptian weight steps (Welch's table 6), in the
+article's sidebar, which the free posting leaves out. It needs the article's PDF, which BYU's
+archive gives only to a person in a browser.
 
 ### The names (BOM-108)
 
@@ -1565,6 +1641,16 @@ measured the same way: the Bible and Josephus; the American wars of 1775 to 1815
 first readers knew; the Spanish conquest of Mexico; and the writing of the 1810s and 1820s about
 mound-builder forts and Indian wars.
 
+One side did publish a count. John Sorenson, in the 1990 volume (reprinted in his *Nephite Culture
+and Society*, 1997), assigned each Nephite military action to a month and found them bunched at the
+turn of the year, which he matched to the dry season of Mesoamerica. His Table 7.1 is a dot chart.
+Read off it, the counts for months I to XII are 5, 11, 5, 4, 4, 0, 0, 0, 0, 1, 12 and 6: 48 in all,
+though his text says 46. Against an even spread over twelve months that pattern is far from chance
+(Monte Carlo p about 1 in 100,000), and 43 of the 48 fall in his dry season, months XI to IV.[[ref:data/lab/setting/warfare/result_round2.json]]
+His count reproduces. But he says himself that most of his months are inferred, from where an event
+sits in a year's story or from spreading a year's events across twelve months. Only some are named
+in the text.
+
 **What I did.** Every text was cut into 500-word stretches, and a stretch was kept as a war
 passage if enough of its words are war words (battle, army, slain, siege, enemy and so on). In
 those passages I counted a fixed list of war terms in six kinds: weapons, armour, fortifications,
@@ -1640,6 +1726,111 @@ No comparison text packs them as close. The nearest are books about American ant
 very nearest, Priest's, was printed three years after the Book of Mormon. The nearest from before
 1830 is Haywood's history of Tennessee. The Bible's war books and Josephus never name all five.
 
+**Real earthworks, and Maya sites, as groups of their own.** The mound-builder group above mixed
+two kinds of book: lore about a vanished people and their wars, and descriptions of earthworks
+someone had walked. So I added the surveys as a group of their own: Caleb Atwater's survey of the
+Ohio antiquities (1820), Squier and Davis's *Ancient Monuments of the Mississippi Valley* (1848),
+Whittlesey's *Ancient Works in Ohio* (1850), Squier's *Aboriginal Monuments of the State of
+New-York* (1850) and MacLean's *The Mound Builders* (1879). And a matching group for the
+Mesoamerican reading, the free accounts of Maya and highland Guatemalan sites: Del Rio on Palenque
+(1822), Juarros on Guatemala (1823), and Stephens's four volumes of travels (1841 and 1843).
+
+Surveys are not war stories. The war-passage rule finds almost nothing in them: one war passage in
+all of Atwater. So these groups were compared on fortification passages instead: 500-word stretches
+holding at least three fortification words, in every text by the same rule, with each text's share
+of each fortification word as its profile.
+
+The check failed first. Held-out texts went home 67 percent of the time against a bar of 75, and
+the lore group sent home 1 of its 6 books. Its books split two ways: Haywood (1823) and Priest
+(1833) went with the surveys, because they describe the same earthworks; Clinton (1811) and Yates
+and Moulton (1824) went with the American wars, because they tell of Indian wars. By the rule set
+beforehand the book is not placed on this design, and that is the result of record.[[ref:data/lab/setting/warfare/result_round2.json]]
+
+After seeing that, and before placing the book, I tried one change: leave the lore group out. This
+is a decision made after the check, so what follows is exploratory. With five groups the check
+passed, 77 percent: the surveys went home 5 of 5, the American wars 8 of 8, the Bible and Josephus
+4 of 6, the Maya sites and the conquest 3 of 5 each.[[ref:data/lab/setting/warfare/result_round2.json]]
+
+| Group | How close the book's fortification passages are (1.0 = identical) |
+| --- | --- |
+| Conquest of Mexico | 0.83 |
+| Bible and Josephus | 0.78 |
+| Maya sites (Del Rio, Juarros, Stephens) | 0.66 |
+| Earthwork surveys (Atwater to MacLean) | 0.34 |
+| American wars, 1775 to 1815 | 0.26 |
+
+The book has 24 fortification passages. They sit nearest the conquest histories and the Bible, and
+far from the surveys.[[ref:data/lab/setting/warfare/result_round2.json]] The surveys' fortification words are mostly "mound" (43 percent of them)
+and "wall" (21), then "ditch" and "fort". The book's are wall (19 percent), tower (14), timbers and
+"fortification" (12 each), stronghold (9) and gate (8): the words of a defended town, as in the
+conquest histories and the Bible, more than the words of a field survey. The gap between first and
+second place is 0.045, larger than the smallest gap that held-out texts needed (0.026), so by that
+rule the conquest histories are nearer. Without the chapters quoted from the Bible the order is the
+same. The controls land elsewhere: *The Late War* and Spalding's novel both go with the American
+wars, their fortification words being mostly "fort" and "stronghold".[[ref:data/lab/setting/warfare/result_round2.json]]
+
+The five-feature cluster (ditch, bank of earth, timbers, pickets, towers) reads differently. Here the
+surveys come close to the book, though none as close.[[ref:data/lab/setting/warfare/result_round2.json]]
+
+| Text | Shortest stretch with all five |
+| --- | --- |
+| Book of Mormon (Alma, 1830 chapters 21 and 22) | 507 words |
+| Squier, *Aboriginal Monuments of New-York* (1850) | 743 |
+| Squier and Davis, *Ancient Monuments* (1848) | 1,113 |
+| Whittlesey, *Ancient Works in Ohio* (1850) | 1,382 |
+| MacLean, *The Mound Builders* (1879) | 2,445 |
+| Atwater's Ohio survey (1820) | never all five: no timbers |
+| Stephens, Central America, vol. 1 (1841) | 14,736 |
+| Del Rio, Juarros, Stephens's other three volumes | never all five |
+
+Real earthworks in the Ohio valley and New York had ditches, earth banks and, where the surveyors
+found traces, palisades. Squier's New York forts, many of them stockaded, come nearest. All of the
+close ones were printed after 1830. The only survey from before 1830, Atwater's, has ditches, banks
+of earth, pickets and towers but never timbers. The Maya accounts almost never bring the five
+together.
+
+**A native war text.** Four more native texts were added to the native group: Christenson's
+*Popol Vuh*, Roys's *Chumayel*, the *Codex Ramirez* (1884) and the *History of the Mexicans as Told
+by their Paintings* (1883). The group still does not form. Only the *Annals of the Cakchiquels*
+has the 5,000 words of war passages a text needs; the *Popol Vuh*, 40,800 words of translation, has
+1,000, and the others 500 to 3,000.[[ref:data/lab/setting/warfare/result_round2.json]] The native texts we hold are short, and little of them is
+war.
+
+**The seasons, by rule.** Sorenson's months are mostly his own inferences. The book itself names a
+month ("in the twelfth month") only twelve times, nine of them inside war passages: months I (2), II
+(3), VI (2), VII (1) and XI (1). Six of the nine fall in Sorenson's dry season. Nine is too few to
+tell a season from chance: against an even spread, p = 0.15, and the war months do not differ from
+the months the book names elsewhere (p = 0.56). Counting a month once per chapter gives the same
+answer (7 months, p = 0.50).[[ref:data/lab/setting/warfare/result_round2.json]]
+
+<!-- fig:bom115_seasons -->
+
+So the seasonal pattern lives in Sorenson's assignments, not in the months the text states. A
+reader who accepts his inferences gets his dry season; the text alone cannot confirm it or rule it
+out. And whether month I falls in late December, as his table assumes, is a further assumption.
+
+**The library passages nearest the fortification chapters.** The last check asks the library
+directly. I cut the book's 507-word fortification stretch (Alma, 1830 chapters 21 and 22) into four
+passages and searched the 278,728 works of the library's search set by meaning for the 100 passages
+nearest each. Copies of the Book of Mormon itself were left out; on the first run they filled 353 of
+the 374 places. The search was first checked on Haywood's own five-feature stretch (1823): all 15 of
+its passages found Haywood's book in their top five.[[ref:data/lab/setting/warfare/result_round2.json]]
+
+| Nearest works (best passage) | Printed | Score |
+| --- | --- | --- |
+| Malcomson, a sermon preached 14 July 1794 | 1795 | 0.83 |
+| Stackhouse, *A History of the Holy Bible* | 1817 | 0.82 |
+| Doddridge, *Works* | 1804 | 0.82 |
+| Josephus, *Genuine Works* (Whiston) | 1794 | 0.82 |
+| Josephus, *Whole Genuine Works* | 1817 | 0.82 |
+
+The 400 nearest passages come from 368 works. Their neighbours are the Bible, Josephus, Bible
+histories and sermons: sieges of walled cities. Of the 368 works, 12 have titles naming
+antiquities, aborigines, mounds or Indians, and none of them is among the 40 nearest passages. 93
+percent were printed before 1830, most in the 1810s and 1820s (77 and 105 passages), but the library
+itself is heaviest in those decades, so the dates show where the library is thick more than where
+the passage comes from.[[ref:data/lab/setting/warfare/result_round2.json]]
+
 **Army sizes.** The typical army in the Book of Mormon is 6,000 men: large round thousands, from
 eleven figures. The typical figure is 1,000 in the Bible and Josephus, 700 in the mound-builder
 writing, 500 in the American wars and 200 in the conquest of Mexico. Spalding's novel, from twenty
@@ -1647,18 +1838,23 @@ figures, has a typical army of 10,000.
 
 **What it means, and what it doesn't.** The book's wars are not the American wars of its own day,
 and a Bible-style account of those wars does not look like it. Beyond that, its war vocabulary is
-about equally close to the Bible, the mound-builder writing and the conquest of Mexico, so this
-test does not choose among the settings its readers propose. The one place it lines up with
-something unusual is the fortification cluster, and that something is writing about American
-antiquities. That fits Vogel's reading, and it fits the Heartland reading, which takes the same
-earthworks as Nephite. It is a weaker fit for the Mesoamerican reading, though the comparison
-group behind it is thin. All of this is words in war passages, not how anyone fought.
+about equally close to the Bible, the mound-builder writing and the conquest of Mexico, so the main
+test does not choose among the settings its readers propose.
 
-**What's left.** Descriptions of real earthworks as their own group: Atwater's full survey of the
-Ohio antiquities (1820) and the later Ohio surveys. Descriptions of Maya fortified sites as a
-matching group, so the Mesoamerican reading has its own comparison. A native war text of real
-size. Sorenson's count of the seasons of war (in *Warfare in the Book of Mormon*), rerun against an
-even spread. The library passages nearest the fortification chapters, with their print dates.
+The fortifications pull two ways. The five features Vogel listed come together in the book more
+tightly than anywhere else, and the nearest after it are surveys of real earthworks in New York and
+Ohio, all printed after 1830; the one survey from before, Atwater's, has four of the five. That fits
+Vogel's reading, and the Heartland reading, which takes the same earthworks as Nephite. But the
+book's fortification language as a whole, on an exploratory design, is far from the surveys and
+nearest the conquest histories and the Bible: walled towns with towers and gates. That fits a
+Mesoamerican or an Old World reading, and also a writer of the 1820s who knew his Bible and the
+histories of Cortés. Searched by meaning, the library's nearest passages are the Bible's and
+Josephus's sieges, not descriptions of mounds. Sorenson's seasons rest on his inferred months; the months the book names are
+too few to show a season. All of this is words, not how anyone fought.
+
+**What's left.** A native war text of real size: the native texts in English we hold or could
+find free are short, and little of them is war. Descriptions of Maya earthwork forts such as Becan
+(Ruppert and Denison, 1943) are not free.
 
 ### The inventory of things (BOM-111)
 
