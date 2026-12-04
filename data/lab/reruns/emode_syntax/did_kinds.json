@@ -1,0 +1,672 @@
+{
+ "settings": {
+  "seed": 20261204,
+  "per_text": 40,
+  "per_text_more": 120,
+  "more": [
+   "book_of_mormon",
+   "eri_vol2"
+  ],
+  "batch": 10,
+  "before": 30,
+  "after": 20,
+  "model": "sonnet",
+  "known_bar": 0.85,
+  "known_kind_bar": 0.667,
+  "reask_rounds": 3,
+  "ci_z": 1.96,
+  "later_prefix": "later:",
+  "texts": {
+   "book_of_mormon": "bom",
+   "kjv": "kjv",
+   "eri_vol2": "bible_style/chroniclesoferib02ocon",
+   "eri_vol1": "library/internet_archive:chronicleseri00ocogoog",
+   "andrew": "wordtree/Chronicles of Andrew - Jesse Denson - 1815"
+  }
+ },
+ "judging": "simulated judging by an AI model (lab.judge)",
+ "model": "sonnet",
+ "known_answer": {
+  "n": 42,
+  "answered": 42,
+  "unreadable_answers": 0,
+  "right": 41,
+  "share": 0.9762,
+  "per_kind": {
+   "narrative": {
+    "n": 7,
+    "right": 7,
+    "answered": 7,
+    "passed": true
+   },
+   "emphatic": {
+    "n": 7,
+    "right": 6,
+    "answered": 7,
+    "passed": true
+   },
+   "legal": {
+    "n": 7,
+    "right": 7,
+    "answered": 7,
+    "passed": true
+   },
+   "verse": {
+    "n": 7,
+    "right": 7,
+    "answered": 7,
+    "passed": true
+   },
+   "question_negation": {
+    "n": 7,
+    "right": 7,
+    "answered": 7,
+    "passed": true
+   },
+   "not_did_verb": {
+    "n": 7,
+    "right": 7,
+    "answered": 7,
+    "passed": true
+   }
+  },
+  "errors": {
+   "emphatic->not_did_verb": 1
+  },
+  "passed": true
+ },
+ "unreadable_answers_reasked": 1,
+ "texts": {
+  "book_of_mormon": {
+   "what": "book_of_mormon",
+   "year": null,
+   "did": 1621,
+   "past": 6743,
+   "did_rate": 0.1938,
+   "counts_match_result": false,
+   "drawn": 120,
+   "labelled": 120,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 108,
+    "emphatic": 8,
+    "legal": 0,
+    "verse": 0,
+    "question_negation": 3,
+    "not_did_verb": 1
+   },
+   "share_narrative": 0.9,
+   "share_narrative_ci": [
+    0.8333,
+    0.9419
+   ],
+   "narrative_rate": 0.1744,
+   "narrative_rate_ci": [
+    0.1615,
+    0.1825
+   ]
+  },
+  "kjv": {
+   "what": "kjv",
+   "year": null,
+   "did": 522,
+   "past": 31515,
+   "did_rate": 0.0163,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 31,
+    "emphatic": 2,
+    "legal": 0,
+    "verse": 0,
+    "question_negation": 5,
+    "not_did_verb": 2
+   },
+   "share_narrative": 0.775,
+   "share_narrative_ci": [
+    0.625,
+    0.8768
+   ],
+   "narrative_rate": 0.0126,
+   "narrative_rate_ci": [
+    0.0102,
+    0.0143
+   ]
+  },
+  "eri_vol2": {
+   "what": "eri_vol2",
+   "year": null,
+   "did": 1052,
+   "past": 4454,
+   "did_rate": 0.1911,
+   "counts_match_result": true,
+   "drawn": 120,
+   "labelled": 120,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 113,
+    "emphatic": 2,
+    "legal": 0,
+    "verse": 0,
+    "question_negation": 2,
+    "not_did_verb": 3
+   },
+   "share_narrative": 0.9417,
+   "share_narrative_ci": [
+    0.8845,
+    0.9715
+   ],
+   "narrative_rate": 0.1799,
+   "narrative_rate_ci": [
+    0.169,
+    0.1856
+   ]
+  },
+  "eri_vol1": {
+   "what": "eri_vol1",
+   "year": null,
+   "did": 149,
+   "past": 3808,
+   "did_rate": 0.0377,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 36,
+    "emphatic": 3,
+    "legal": 0,
+    "verse": 0,
+    "question_negation": 1,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.9,
+   "share_narrative_ci": [
+    0.7695,
+    0.9604
+   ],
+   "narrative_rate": 0.0339,
+   "narrative_rate_ci": [
+    0.029,
+    0.0362
+   ]
+  },
+  "andrew": {
+   "what": "andrew",
+   "year": null,
+   "did": 47,
+   "past": 303,
+   "did_rate": 0.1343,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 19,
+    "emphatic": 1,
+    "legal": 0,
+    "verse": 20,
+    "question_negation": 0,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.475,
+   "share_narrative_ci": [
+    0.3294,
+    0.625
+   ],
+   "narrative_rate": 0.0638,
+   "narrative_rate_ci": [
+    0.0442,
+    0.0839
+   ]
+  },
+  "internet_archive:bim_eighteenth-century_articles-of-charge-of-hi_great-britain-parliamen_1786_2": {
+   "what": "later: legal (Hastings impeachment articles)",
+   "year": 1786,
+   "did": 90,
+   "past": 241,
+   "did_rate": 0.2719,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 1,
+    "emphatic": 0,
+    "legal": 39,
+    "verse": 0,
+    "question_negation": 0,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.025,
+   "share_narrative_ci": [
+    0.0044,
+    0.1288
+   ],
+   "narrative_rate": 0.0068,
+   "narrative_rate_ci": [
+    0.0012,
+    0.035
+   ]
+  },
+  "internet_archive:bim_eighteenth-century_parliament-house-of-com_great-britain_1788": {
+   "what": "later: legal (Hastings impeachment articles)",
+   "year": 1788,
+   "did": 396,
+   "past": 1079,
+   "did_rate": 0.2685,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 0,
+    "emphatic": 0,
+    "legal": 40,
+    "verse": 0,
+    "question_negation": 0,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.0,
+   "share_narrative_ci": [
+    0.0,
+    0.0876
+   ],
+   "narrative_rate": 0.0,
+   "narrative_rate_ci": [
+    0.0,
+    0.0235
+   ]
+  },
+  "internet_archive:bim_eighteenth-century_articles-exhibited-by-t_great-britain_1788": {
+   "what": "later: legal (Hastings impeachment articles)",
+   "year": 1788,
+   "did": 390,
+   "past": 1131,
+   "did_rate": 0.2564,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 0,
+    "emphatic": 1,
+    "legal": 38,
+    "verse": 0,
+    "question_negation": 1,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.0,
+   "share_narrative_ci": [
+    0.0,
+    0.0876
+   ],
+   "narrative_rate": 0.0,
+   "narrative_rate_ci": [
+    0.0,
+    0.0225
+   ]
+  },
+  "internet_archive:bim_eighteenth-century_articles-exhibited-by-t_hastings-warren_1787": {
+   "what": "later: legal (Hastings impeachment articles)",
+   "year": 1787,
+   "did": 348,
+   "past": 1101,
+   "did_rate": 0.2402,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 0,
+    "emphatic": 1,
+    "legal": 38,
+    "verse": 0,
+    "question_negation": 1,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.0,
+   "share_narrative_ci": [
+    0.0,
+    0.0876
+   ],
+   "narrative_rate": 0.0,
+   "narrative_rate_ci": [
+    0.0,
+    0.021
+   ]
+  },
+  "internet_archive:divinesongsonmug00fros": {
+   "what": "later: Muggletonian hymns (compiled 1829; some older, not checked)",
+   "year": 1829,
+   "did": 547,
+   "past": 1807,
+   "did_rate": 0.2324,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 0,
+    "emphatic": 0,
+    "legal": 0,
+    "verse": 40,
+    "question_negation": 0,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.0,
+   "share_narrative_ci": [
+    0.0,
+    0.0876
+   ],
+   "narrative_rate": 0.0,
+   "narrative_rate_ci": [
+    0.0,
+    0.0204
+   ]
+  },
+  "internet_archive:richoldbachelord00comb": {
+   "what": "later: verse tale (Combe; style not checked)",
+   "year": 1824,
+   "did": 465,
+   "past": 1601,
+   "did_rate": 0.2251,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 1,
+    "emphatic": 0,
+    "legal": 0,
+    "verse": 37,
+    "question_negation": 2,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.025,
+   "share_narrative_ci": [
+    0.0044,
+    0.1288
+   ],
+   "narrative_rate": 0.0056,
+   "narrative_rate_ci": [
+    0.001,
+    0.029
+   ]
+  },
+  "internet_archive:bim_eighteenth-century_articles-of-charge-of-hi_hastings-warren_1786": {
+   "what": "later: legal (Hastings impeachment articles)",
+   "year": 1786,
+   "did": 148,
+   "past": 522,
+   "did_rate": 0.2209,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 2,
+    "emphatic": 1,
+    "legal": 36,
+    "verse": 0,
+    "question_negation": 1,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.05,
+   "share_narrative_ci": [
+    0.0138,
+    0.165
+   ],
+   "narrative_rate": 0.011,
+   "narrative_rate_ci": [
+    0.003,
+    0.0364
+   ]
+  },
+  "institutional_books:32044054763545": {
+   "what": "later: Muggletonian hymns (compiled 1829; some older, not checked)",
+   "year": 1829,
+   "did": 549,
+   "past": 1978,
+   "did_rate": 0.2173,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 0,
+    "emphatic": 0,
+    "legal": 0,
+    "verse": 40,
+    "question_negation": 0,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.0,
+   "share_narrative_ci": [
+    0.0,
+    0.0876
+   ],
+   "narrative_rate": 0.0,
+   "narrative_rate_ci": [
+    0.0,
+    0.019
+   ]
+  },
+  "internet_archive:bim_eighteenth-century_articles-exhibited-by-th_great-britain-parliamen_1788": {
+   "what": "later: legal (Hastings impeachment articles)",
+   "year": 1788,
+   "did": 719,
+   "past": 2618,
+   "did_rate": 0.2155,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 1,
+    "emphatic": 1,
+    "legal": 37,
+    "verse": 0,
+    "question_negation": 1,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.025,
+   "share_narrative_ci": [
+    0.0044,
+    0.1288
+   ],
+   "narrative_rate": 0.0054,
+   "narrative_rate_ci": [
+    0.0009,
+    0.0278
+   ]
+  },
+  "tcp:K051765.000": {
+   "what": "later: comedy (short)",
+   "year": 1755,
+   "did": 13,
+   "past": 51,
+   "did_rate": 0.2031,
+   "counts_match_result": true,
+   "drawn": 13,
+   "labelled": 13,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 5,
+    "emphatic": 4,
+    "legal": 0,
+    "verse": 1,
+    "question_negation": 2,
+    "not_did_verb": 1
+   },
+   "share_narrative": 0.3846,
+   "share_narrative_ci": [
+    0.1771,
+    0.6448
+   ],
+   "narrative_rate": 0.0781,
+   "narrative_rate_ci": [
+    0.036,
+    0.131
+   ]
+  },
+  "institutional_books:HXH31W": {
+   "what": "later: Burke's works (volume with the Hastings articles, not checked)",
+   "year": 1801,
+   "did": 652,
+   "past": 2623,
+   "did_rate": 0.1991,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 6,
+    "emphatic": 1,
+    "legal": 33,
+    "verse": 0,
+    "question_negation": 0,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.15,
+   "share_narrative_ci": [
+    0.0706,
+    0.2907
+   ],
+   "narrative_rate": 0.0299,
+   "narrative_rate_ci": [
+    0.0141,
+    0.0579
+   ]
+  },
+  "institutional_books:HW8SI4": {
+   "what": "later: Burke's works (volume with the Hastings articles, not checked)",
+   "year": 1808,
+   "did": 648,
+   "past": 2614,
+   "did_rate": 0.1987,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 0,
+    "emphatic": 1,
+    "legal": 39,
+    "verse": 0,
+    "question_negation": 0,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.0,
+   "share_narrative_ci": [
+    0.0,
+    0.0876
+   ],
+   "narrative_rate": 0.0,
+   "narrative_rate_ci": [
+    0.0,
+    0.0174
+   ]
+  },
+  "internet_archive:bim_eighteenth-century_celestial-harmony-or-so_1794": {
+   "what": "later: hymns (date of composition not checked)",
+   "year": 1794,
+   "did": 54,
+   "past": 218,
+   "did_rate": 0.1985,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 0,
+    "emphatic": 0,
+    "legal": 0,
+    "verse": 40,
+    "question_negation": 0,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.0,
+   "share_narrative_ci": [
+    0.0,
+    0.0876
+   ],
+   "narrative_rate": 0.0,
+   "narrative_rate_ci": [
+    0.0,
+    0.0174
+   ]
+  },
+  "internet_archive:bim_eighteenth-century_articles-of-charge-of-hi_great-britain-parliamen_1786_0": {
+   "what": "later: legal (Hastings impeachment articles)",
+   "year": 1786,
+   "did": 787,
+   "past": 3254,
+   "did_rate": 0.1948,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 3,
+    "emphatic": 2,
+    "legal": 35,
+    "verse": 0,
+    "question_negation": 0,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.075,
+   "share_narrative_ci": [
+    0.0258,
+    0.1986
+   ],
+   "narrative_rate": 0.0146,
+   "narrative_rate_ci": [
+    0.005,
+    0.0387
+   ]
+  },
+  "internet_archive:bib_fict_4103226": {
+   "what": "later: imitation of old ballads (W. H. Ireland)",
+   "year": 1801,
+   "did": 104,
+   "past": 432,
+   "did_rate": 0.194,
+   "counts_match_result": true,
+   "drawn": 40,
+   "labelled": 40,
+   "unreadable_left": 0,
+   "kinds": {
+    "narrative": 0,
+    "emphatic": 0,
+    "legal": 0,
+    "verse": 40,
+    "question_negation": 0,
+    "not_did_verb": 0
+   },
+   "share_narrative": 0.0,
+   "share_narrative_ci": [
+    0.0,
+    0.0876
+   ],
+   "narrative_rate": 0.0,
+   "narrative_rate_ci": [
+    0.0,
+    0.017
+   ]
+  }
+ },
+ "eri_vol2_vs_book": {
+  "share_narrative_difference": 0.0417,
+  "ci": [
+   -0.0264,
+   0.1098
+  ],
+  "eri_inside_book_ci": true,
+  "match_in_kind": true
+ },
+ "config_sha256": "68b9dc2143106014b04be3b932c2ea4538357c2a19f8e32a090a7c2d17ffd70f",
+ "commit": "01f1b021933cec3865ac48598a17c884b52631b3"
+}

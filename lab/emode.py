@@ -1259,29 +1259,29 @@ def _bom_ref(offset: int) -> str:
 
 
 def kinds_examples(cfg: dict, items: list[dict], labels: dict[str, int]) -> list[dict]:
-    """One short quote per kind per example text (first in sample order), public-domain open
-    copies only; written to a separate examples file, never into the result."""
+    """Up to three short quotes per kind per example text (in sample order), public-domain open
+    copies only, each with the kind the model gave it; a separate examples file, never the
+    result. "none found" is a cell with no candidates."""
     w = cfg["lab"]["emode"]["carmack_features"]["example_words"]
     got = []
     for key, label in EXAMPLE_TEXTS.items():
         for kind in (1, 2, 3, 4):
-            hit = next(
-                (it for it in items if it["text"] == key and labels.get(it["item"]) == kind), None
-            )
-            ref = None
-            if hit:
-                ref = (
-                    _bom_ref(hit["offset"])
-                    if key == "book_of_mormon"
-                    else f"{key} @{hit['offset']}"
-                )
+            hits = [it for it in items if it["text"] == key and labels.get(it["item"]) == kind]
             got.append(
                 {
                     "text": key,
                     "column": label,
                     "kind": KINDS[kind],
-                    "quote": _quote(hit["ctx"], w) if hit else None,
-                    "ref": ref,
+                    "found_in_sample": len(hits),
+                    "candidates": [
+                        {
+                            "quote": _quote(h["ctx"], w),
+                            "ref": _bom_ref(h["offset"])
+                            if key == "book_of_mormon"
+                            else f"{key} @{h['offset']}",
+                        }
+                        for h in hits[:3]
+                    ],
                 }
             )
     return got
