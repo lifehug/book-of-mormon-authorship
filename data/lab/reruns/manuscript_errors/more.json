@@ -1,0 +1,999 @@
+{
+ "config_sha256": "d5fc58d9097b1f1a10722658f8073b2cc5899ddd62c4ac54e5c9c82b08afcfb2",
+ "commit": "f6ef840bba30220e7b8b8b54f0b39bac3e7da86d",
+ "settings": {
+  "skousen_items": "data/private/lab/owner/2026-12-04-manuscript-errors-skousen-nt/skousen_items.json",
+  "cause_class": {
+   "heard": "sound_alike",
+   "seen": "visual",
+   "anticipation": "anticipation",
+   "name_spelled": "spelling"
+  },
+  "nt_copy_hand": "John Whitmer",
+  "copy_last_page": 54,
+  "ratio_min": 2.0,
+  "min_sound": 5
+ },
+ "skousen": {
+  "items": 31,
+  "corrections": 7,
+  "corrections_found": 5,
+  "agreement": {
+   "classified": 29,
+   "rule_matches_skousen": 2
+  },
+  "by_cause": {
+   "heard": {
+    "items": 7,
+    "classified": 7,
+    "rule_matches": 1,
+    "rule_classes": {
+     "grammar": 1,
+     "spelling": 1,
+     "other": 4,
+     "sound_alike": 1
+    }
+   },
+   "seen": {
+    "items": 21,
+    "classified": 20,
+    "rule_matches": 0,
+    "rule_classes": {
+     "spelling": 5,
+     "other": 13,
+     "grammar": 2
+    }
+   },
+   "anticipation": {
+    "items": 1,
+    "classified": 0,
+    "rule_matches": 0,
+    "rule_classes": {}
+   },
+   "name_spelled": {
+    "items": 2,
+    "classified": 2,
+    "rule_matches": 1,
+    "rule_classes": {
+     "visual": 1,
+     "spelling": 1
+    }
+   }
+  },
+  "rows": [
+   {
+    "ref": "Alma 56:41",
+    "ms": "original",
+    "corrected": true,
+    "written": [
+     "we",
+     "saw",
+     "the",
+     "lamanites"
+    ],
+    "intended": [],
+    "skousen": "anticipation",
+    "rule": null,
+    "how": "correction not found among the rule's events",
+    "agrees": null,
+    "events_found": {}
+   },
+   {
+    "ref": "Alma 33:15",
+    "ms": "original",
+    "corrected": true,
+    "written": [
+     "zenock"
+    ],
+    "intended": [
+     "zenoch"
+    ],
+    "skousen": "name_spelled",
+    "rule": "visual",
+    "how": "event",
+    "agrees": false,
+    "events_found": {
+     "visual": 1
+    }
+   },
+   {
+    "ref": "Helaman 1:15",
+    "ms": "original",
+    "corrected": true,
+    "written": [
+     "coriantummer"
+    ],
+    "intended": [
+     "coriantumr"
+    ],
+    "skousen": "name_spelled",
+    "rule": "spelling",
+    "how": "event",
+    "agrees": true,
+    "events_found": {
+     "spelling": 1
+    }
+   },
+   {
+    "ref": "Mosiah 15:9",
+    "ms": "printers",
+    "corrected": true,
+    "written": [
+     "sanctified"
+    ],
+    "intended": [
+     "satisfied"
+    ],
+    "skousen": "seen",
+    "rule": "spelling",
+    "how": "event",
+    "agrees": false,
+    "events_found": {
+     "spelling": 1
+    }
+   },
+   {
+    "ref": "Mosiah 27:37",
+    "ms": "printers",
+    "corrected": true,
+    "written": [
+     "deliver"
+    ],
+    "intended": [
+     "declare"
+    ],
+    "skousen": "seen",
+    "rule": null,
+    "how": "correction not found among the rule's events",
+    "agrees": null,
+    "events_found": {}
+   },
+   {
+    "ref": "Alma 34:10",
+    "ms": "printers",
+    "corrected": true,
+    "written": [
+     "sacrament"
+    ],
+    "intended": [
+     "sacrifice"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "event",
+    "agrees": false,
+    "events_found": {
+     "other": 1
+    }
+   },
+   {
+    "ref": "Helaman 4:25",
+    "ms": "printers",
+    "corrected": true,
+    "written": [
+     "cause"
+    ],
+    "intended": [
+     "cease"
+    ],
+    "skousen": "seen",
+    "rule": "spelling",
+    "how": "event",
+    "agrees": false,
+    "events_found": {
+     "spelling": 1
+    }
+   },
+   {
+    "ref": "1 Nephi 13:29",
+    "ms": "original",
+    "corrected": false,
+    "written": [
+     "and"
+    ],
+    "intended": [
+     "an"
+    ],
+    "skousen": "heard",
+    "rule": "grammar",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "1 Nephi 17:48",
+    "ms": "original",
+    "corrected": false,
+    "written": [
+     "weed"
+    ],
+    "intended": [
+     "reed"
+    ],
+    "skousen": "heard",
+    "rule": "spelling",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "Alma 55:8",
+    "ms": "original",
+    "corrected": false,
+    "written": [
+     "him"
+    ],
+    "intended": [
+     "them"
+    ],
+    "skousen": "heard",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "Alma 57:22",
+    "ms": "original",
+    "corrected": false,
+    "written": [
+     "meet"
+    ],
+    "intended": [
+     "beat"
+    ],
+    "skousen": "heard",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "1 Nephi 13:24",
+    "ms": "original",
+    "corrected": false,
+    "written": [
+     "land"
+    ],
+    "intended": [
+     "lamb"
+    ],
+    "skousen": "heard",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "1 Nephi 17:53",
+    "ms": "original",
+    "corrected": false,
+    "written": [
+     "shock"
+    ],
+    "intended": [
+     "shake"
+    ],
+    "skousen": "heard",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "1 Nephi 7:5",
+    "ms": "original",
+    "corrected": false,
+    "written": [
+     "hole"
+    ],
+    "intended": [
+     "whole"
+    ],
+    "skousen": "heard",
+    "rule": "sound_alike",
+    "how": "word pair through the rule",
+    "agrees": true,
+    "events_found": null
+   },
+   {
+    "ref": "Alma 30:52",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "also"
+    ],
+    "intended": [
+     "always"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "1 Nephi 15:36",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "rejected"
+    ],
+    "intended": [
+     "separated"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "Alma 39:13",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "retain"
+    ],
+    "intended": [
+     "repair"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "Alma 43:13",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "descendants"
+    ],
+    "intended": [
+     "dissenters"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "Alma 47:13",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "a"
+    ],
+    "intended": [
+     "the"
+    ],
+    "skousen": "seen",
+    "rule": "spelling",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "1 Nephi 8:31",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "feeling"
+    ],
+    "intended": [
+     "pressing"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "1 Nephi 12:18",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "word"
+    ],
+    "intended": [
+     "sword"
+    ],
+    "skousen": "seen",
+    "rule": "spelling",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "Alma 51:7",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "many"
+    ],
+    "intended": [
+     "among"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "2 Nephi 24:25",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "bring"
+    ],
+    "intended": [
+     "break"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "1 Nephi 15:16",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "remembered"
+    ],
+    "intended": [
+     "numbered"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "2 Nephi 7:2",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "their"
+    ],
+    "intended": [
+     "the"
+    ],
+    "skousen": "seen",
+    "rule": "grammar",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "2 Nephi 7:5",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "appointed"
+    ],
+    "intended": [
+     "opened"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "2 Nephi 23:4",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "hosts"
+    ],
+    "intended": [
+     "host"
+    ],
+    "skousen": "seen",
+    "rule": "grammar",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "Mosiah 17:10",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "until"
+    ],
+    "intended": [
+     "unto"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "Mosiah 17:13",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "scourged"
+    ],
+    "intended": [
+     "scorched"
+    ],
+    "skousen": "seen",
+    "rule": "spelling",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "2 Nephi 2:11",
+    "ms": "printers",
+    "corrected": false,
+    "written": [
+     "holiness"
+    ],
+    "intended": [
+     "happiness"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   },
+   {
+    "ref": "1 Nephi 13:32",
+    "ms": "original",
+    "corrected": false,
+    "written": [
+     "woundedness"
+    ],
+    "intended": [
+     "wickedness"
+    ],
+    "skousen": "seen",
+    "rule": "other",
+    "how": "word pair through the rule",
+    "agrees": false,
+    "events_found": null
+   }
+  ],
+  "mapping": {
+   "heard": "sound_alike",
+   "seen": "visual",
+   "anticipation": "anticipation",
+   "name_spelled": "spelling"
+  },
+  "note": "items listed by the building agent (an AI model) from the held Skousen texts before the rule was run on them; Skousen's complete sorting is not held"
+ },
+ "new_testament": {
+  "split": {
+   "copy_hand": "John Whitmer",
+   "copy_last_page": 54
+  },
+  "groups": {
+   "nt1_dictated": {
+    "events": 600,
+    "words": 24980,
+    "one_word_substitutions": 242,
+    "sound_alike": {
+     "k": 0,
+     "n": 242,
+     "share": 0.0,
+     "ci": [
+      0.0,
+      0.0156
+     ]
+    },
+    "sound_alike_there_their": 0,
+    "visual": {
+     "k": 2,
+     "n": 242,
+     "share": 0.0083,
+     "ci": [
+      0.0023,
+      0.0296
+     ]
+    },
+    "classes_one_word_substitutions": {
+     "sound_alike": 0,
+     "visual": 2,
+     "anticipation": 11,
+     "grammar": 93,
+     "spelling": 93,
+     "other": 43
+    }
+   },
+   "nt2_copy": {
+    "events": 742,
+    "words": 21891,
+    "one_word_substitutions": 229,
+    "sound_alike": {
+     "k": 2,
+     "n": 229,
+     "share": 0.0087,
+     "ci": [
+      0.0024,
+      0.0313
+     ]
+    },
+    "sound_alike_there_their": 0,
+    "visual": {
+     "k": 1,
+     "n": 229,
+     "share": 0.0044,
+     "ci": [
+      0.0008,
+      0.0243
+     ]
+    },
+    "classes_one_word_substitutions": {
+     "sound_alike": 2,
+     "visual": 1,
+     "anticipation": 11,
+     "grammar": 105,
+     "spelling": 55,
+     "other": 55
+    }
+   },
+   "nt2_dictated": {
+    "events": 2341,
+    "words": 63385,
+    "one_word_substitutions": 697,
+    "sound_alike": {
+     "k": 11,
+     "n": 697,
+     "share": 0.0158,
+     "ci": [
+      0.0088,
+      0.028
+     ]
+    },
+    "sound_alike_there_their": 1,
+    "visual": {
+     "k": 5,
+     "n": 697,
+     "share": 0.0072,
+     "ci": [
+      0.0031,
+      0.0167
+     ]
+    },
+    "classes_one_word_substitutions": {
+     "sound_alike": 11,
+     "visual": 5,
+     "anticipation": 22,
+     "grammar": 276,
+     "spelling": 229,
+     "other": 154
+    }
+   }
+  },
+  "dictated_pool_against_copy": {
+   "dictated": {
+    "k": 11,
+    "n": 939,
+    "share": 0.0117,
+    "ci": [
+     0.0066,
+     0.0209
+    ]
+   },
+   "copy": {
+    "k": 2,
+    "n": 229,
+    "share": 0.0087,
+    "ci": [
+     0.0024,
+     0.0313
+    ]
+   },
+   "ratio": 1.34,
+   "fisher_p_one_sided": 0.5156698854556914,
+   "verdict": "no",
+   "there_their": {
+    "dictated": 1,
+    "copy": 0
+   },
+   "without_there_their": {
+    "dictated": {
+     "k": 10,
+     "n": 939,
+     "share": 0.0106,
+     "ci": [
+      0.0058,
+      0.0195
+     ]
+    },
+    "copy": {
+     "k": 2,
+     "n": 229,
+     "share": 0.0087,
+     "ci": [
+      0.0024,
+      0.0313
+     ]
+    },
+    "fisher_p_one_sided": 0.5720936774768854
+   },
+   "visual_share": {
+    "dictated": {
+     "k": 7,
+     "n": 939,
+     "share": 0.0075,
+     "ci": [
+      0.0036,
+      0.0153
+     ]
+    },
+    "copy": {
+     "k": 1,
+     "n": 229,
+     "share": 0.0044,
+     "ci": [
+      0.0008,
+      0.0243
+     ]
+    }
+   }
+  },
+  "nt1_against_copy": {
+   "dictated": {
+    "k": 0,
+    "n": 242,
+    "share": 0.0,
+    "ci": [
+     0.0,
+     0.0156
+    ]
+   },
+   "copy": {
+    "k": 2,
+    "n": 229,
+    "share": 0.0087,
+    "ci": [
+     0.0024,
+     0.0313
+    ]
+   },
+   "ratio": 0.0,
+   "fisher_p_one_sided": 1.0,
+   "verdict": "cannot tell (fewer than 5 sound-alikes in the dictated pool)",
+   "there_their": {
+    "dictated": 0,
+    "copy": 0
+   },
+   "without_there_their": {
+    "dictated": {
+     "k": 0,
+     "n": 242,
+     "share": 0.0,
+     "ci": [
+      0.0,
+      0.0156
+     ]
+    },
+    "copy": {
+     "k": 2,
+     "n": 229,
+     "share": 0.0087,
+     "ci": [
+      0.0024,
+      0.0313
+     ]
+    },
+    "fisher_p_one_sided": 1.0
+   },
+   "visual_share": {
+    "dictated": {
+     "k": 2,
+     "n": 242,
+     "share": 0.0083,
+     "ci": [
+      0.0023,
+      0.0296
+     ]
+    },
+    "copy": {
+     "k": 1,
+     "n": 229,
+     "share": 0.0044,
+     "ci": [
+      0.0008,
+      0.0243
+     ]
+    }
+   }
+  },
+  "nt2_dictated_against_copy": {
+   "dictated": {
+    "k": 11,
+    "n": 697,
+    "share": 0.0158,
+    "ci": [
+     0.0088,
+     0.028
+    ]
+   },
+   "copy": {
+    "k": 2,
+    "n": 229,
+    "share": 0.0087,
+    "ci": [
+     0.0024,
+     0.0313
+    ]
+   },
+   "ratio": 1.82,
+   "fisher_p_one_sided": 0.33920010482807045,
+   "verdict": "no",
+   "there_their": {
+    "dictated": 1,
+    "copy": 0
+   },
+   "without_there_their": {
+    "dictated": {
+     "k": 10,
+     "n": 697,
+     "share": 0.0143,
+     "ci": [
+      0.0078,
+      0.0262
+     ]
+    },
+    "copy": {
+     "k": 2,
+     "n": 229,
+     "share": 0.0087,
+     "ci": [
+      0.0024,
+      0.0313
+     ]
+    },
+    "fisher_p_one_sided": 0.3978551643938065
+   },
+   "visual_share": {
+    "dictated": {
+     "k": 5,
+     "n": 697,
+     "share": 0.0072,
+     "ci": [
+      0.0031,
+      0.0167
+     ]
+    },
+    "copy": {
+     "k": 1,
+     "n": 229,
+     "share": 0.0044,
+     "ci": [
+      0.0008,
+      0.0243
+     ]
+    }
+   }
+  },
+  "per_hand": {
+   "nt1_dictated: John Whitmer": {
+    "one_word_substitutions": 2,
+    "sound_alike": {
+     "k": 0,
+     "n": 2,
+     "share": 0.0,
+     "ci": [
+      0.0,
+      0.6576
+     ]
+    },
+    "sound_alike_there_their": 0,
+    "words": 250
+   },
+   "nt1_dictated: Sidney Rigdon": {
+    "one_word_substitutions": 240,
+    "sound_alike": {
+     "k": 0,
+     "n": 240,
+     "share": 0.0,
+     "ci": [
+      0.0,
+      0.0158
+     ]
+    },
+    "sound_alike_there_their": 0,
+    "words": 24701
+   },
+   "nt1_dictated: Unidentified": {
+    "one_word_substitutions": 0,
+    "sound_alike": {
+     "k": 0,
+     "n": 0,
+     "share": null,
+     "ci": null
+    },
+    "sound_alike_there_their": 0,
+    "words": 29
+   },
+   "nt2_dictated: Sidney Rigdon": {
+    "one_word_substitutions": 512,
+    "sound_alike": {
+     "k": 10,
+     "n": 512,
+     "share": 0.0195,
+     "ci": [
+      0.0106,
+      0.0356
+     ]
+    },
+    "sound_alike_there_their": 1,
+    "words": 49685
+   },
+   "nt2_dictated: John Whitmer": {
+    "one_word_substitutions": 156,
+    "sound_alike": {
+     "k": 1,
+     "n": 156,
+     "share": 0.0064,
+     "ci": [
+      0.0011,
+      0.0354
+     ]
+    },
+    "sound_alike_there_their": 0,
+    "words": 10534
+   },
+   "nt2_dictated: Joseph Smith Jr.": {
+    "one_word_substitutions": 19,
+    "sound_alike": {
+     "k": 0,
+     "n": 19,
+     "share": 0.0,
+     "ci": [
+      0.0,
+      0.1682
+     ]
+    },
+    "sound_alike_there_their": 0,
+    "words": 1610
+   },
+   "nt2_dictated: Frederick G. Williams": {
+    "one_word_substitutions": 8,
+    "sound_alike": {
+     "k": 0,
+     "n": 8,
+     "share": 0.0,
+     "ci": [
+      0.0,
+      0.3244
+     ]
+    },
+    "sound_alike_there_their": 0,
+    "words": 815
+   },
+   "nt2_dictated: Unidentified": {
+    "one_word_substitutions": 2,
+    "sound_alike": {
+     "k": 0,
+     "n": 2,
+     "share": 0.0,
+     "ci": [
+      0.0,
+      0.6576
+     ]
+    },
+    "sound_alike_there_their": 0,
+    "words": 741
+   }
+  }
+ }
+}

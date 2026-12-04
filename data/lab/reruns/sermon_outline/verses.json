@@ -1,0 +1,4761 @@
+{
+ "judging": "simulated judging by an AI model (lab.judge): sonnet decides, opus is a blind second reading; models, not persons",
+ "config_sha256": "d5fc58d9097b1f1a10722658f8073b2cc5899ddd62c4ac54e5c9c82b08afcfb2",
+ "commit": "f6ef840bba30220e7b8b8b54f0b39bac3e7da86d",
+ "chapter": [
+  "2 Nephi",
+  28
+ ],
+ "verses": 32,
+ "points_sonnet": {
+  "texts_answered": 65,
+  "texts": 65,
+  "known_answer": {
+   "chapter_outline": {
+    "points": 12,
+    "matched": 12,
+    "in_order": 12,
+    "order_p": 0.001
+   },
+   "decoy_outline": {
+    "points": 12,
+    "matched": 4,
+    "in_order": 3
+   },
+   "passed": false
+  },
+  "chapin_outline": {
+   "points": 12,
+   "matched": 2,
+   "in_order": 2,
+   "order_p": 0.4835,
+   "place": 5,
+   "tied_with": 2,
+   "of": 61,
+   "verdict": "not scored: this reading's known-answer check missed (reported only)"
+  },
+  "scripture_inquiry": {
+   "points": 12,
+   "matched": 1,
+   "in_order": 1,
+   "order_p": 1.0,
+   "place": 8,
+   "tied_with": 10,
+   "of": 61
+  },
+  "top": [
+   {
+    "id": "internet_archive:bim_eighteenth-century_the-eternity-of-future-p_crouch-isaac_1786",
+    "points": 12,
+    "matched": 3,
+    "in_order": 3,
+    "order_p": 0.3566
+   },
+   {
+    "id": "internet_archive:sim_universalist_1821-09-01_3_10",
+    "points": 12,
+    "matched": 3,
+    "in_order": 2,
+    "order_p": 1.0
+   },
+   {
+    "id": "internet_archive:sim_christian-telescope-and-universalist-miscellany_1826-08-12_3_1",
+    "points": 12,
+    "matched": 3,
+    "in_order": 2,
+    "order_p": 0.8452
+   },
+   {
+    "id": "internet_archive:bim_eighteenth-century_mercy-triumphant-a-disc_maurice-william_1800",
+    "points": 12,
+    "matched": 3,
+    "in_order": 2,
+    "order_p": 0.8372
+   },
+   {
+    "id": "chapin",
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 0.4835
+   }
+  ],
+  "in_order_counts": {
+   "0": 43,
+   "1": 12,
+   "2": 6,
+   "3": 1
+  },
+  "rows": {
+   "target": {
+    "points": 12,
+    "matched": 12,
+    "in_order": 12,
+    "order_p": 0.001,
+    "verses": [
+     [
+      1,
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      14
+     ],
+     [
+      15,
+      16,
+      17
+     ],
+     [
+      18,
+      19
+     ],
+     [
+      19,
+      20,
+      21,
+      22
+     ],
+     [
+      21,
+      23,
+      24,
+      25
+     ]
+    ]
+   },
+   "chapter_1830": {
+    "points": 12,
+    "matched": 10,
+    "in_order": 10,
+    "order_p": 0.001,
+    "verses": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      8
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      15,
+      16,
+      17
+     ],
+     [
+      19,
+      20,
+      21,
+      22
+     ],
+     [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     [],
+     []
+    ]
+   },
+   "decoy": {
+    "points": 12,
+    "matched": 4,
+    "in_order": 3,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [
+      13,
+      14
+     ],
+     [
+      13
+     ],
+     [
+      12,
+      13
+     ],
+     [],
+     [],
+     [
+      13
+     ],
+     [],
+     [],
+     []
+    ]
+   },
+   "chapin": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 0.4835,
+    "verses": [
+     [],
+     [],
+     [],
+     [
+      4,
+      9,
+      12
+     ],
+     [],
+     [],
+     [
+      7,
+      8
+     ],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "scripture_inquiry": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [
+      12,
+      13,
+      14
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1825-10-15_7_17": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_civil-and-religious-intelligencer-or-the-gleanor_1817-01-06_1_8": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-07-28_3_48": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-09-15_4_3": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist-modern-universalism_1825-11-15_1_16": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1821-09-01_3_10": {
+    "points": 12,
+    "matched": 3,
+    "in_order": 2,
+    "order_p": 1.0,
+    "verses": [
+     [
+      21,
+      22
+     ],
+     [
+      22
+     ],
+     [
+      21,
+      25
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_the-eternity-of-future-p_crouch-isaac_1786": {
+    "points": 12,
+    "matched": 3,
+    "in_order": 3,
+    "order_p": 0.3566,
+    "verses": [
+     [
+      22,
+      23
+     ],
+     [
+      22
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      26,
+      31
+     ],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_philadelphia-universalist-magazine_1822-06_1_11": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:universalist_1826-08-26_8_10": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-03-08_4_37": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [
+      22
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      8
+     ],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_the-eternity-of-hell-tor_edwards-jonathan_1788": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      23
+     ],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_second-thoughts-on-the-s_berrow-capel_1782_7": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-03-17_3_29": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      12,
+      13,
+      14
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-06-30_3_44": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [
+      8
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-09-27_5_14": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1824-02-14_5_34": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:universalist_1826-11-11_8_21": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1821-08-25_3_9": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:workswordsofjesu00winc": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-02-01_4_32": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:universalist_1828-05-17_9_48": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1826-08-12_3_1": {
+    "points": 12,
+    "matched": 3,
+    "in_order": 2,
+    "order_p": 0.8452,
+    "verses": [
+     [],
+     [
+      12,
+      13
+     ],
+     [],
+     [],
+     [
+      4,
+      5,
+      6
+     ],
+     [],
+     [],
+     [
+      26,
+      31
+     ],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_civil-and-religious-intelligencer-or-the-gleanor_1817-03-10_1_16": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1819-07-10_1_2": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 0.5125,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      4,
+      26,
+      31
+     ],
+     [],
+     [],
+     [
+      31
+     ],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_philadelphia-universalist-magazine_1823-04_2_9": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1825-02-05_6_33": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      13
+     ],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1825-06-11_6_51": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-01-13_3_20": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1822-02-09_3_33": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-08-16_5_8": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_a-sermon-occasioned-by-_alexander-caleb_1800": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "institutional_books:32044086340833": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:reportoftrustees00hamp": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "institutional_books:HWH2AH": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "hathitrust:yale.39002053501772": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "tcp:N28496": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredn00emmo": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:repentrepentorli00rich": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [
+      7,
+      21
+     ],
+     [
+      7,
+      8
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:cu31924104014562": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      16
+     ],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:addressdelivered05ever": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_mercy-triumphant-a-disc_maurice-william_1800": {
+    "points": 12,
+    "matched": 3,
+    "in_order": 2,
+    "order_p": 0.8372,
+    "verses": [
+     [
+      26,
+      31
+     ],
+     [],
+     [],
+     [
+      4,
+      14
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      17,
+      23
+     ],
+     []
+    ]
+   },
+   "hathitrust:yale.39002005586855": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      7
+     ],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredi00dwig": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "hathitrust:yale.39002089549894": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:orationpronounce00bate": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:discoursepreache01baco": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:cihm_21024": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredi00spar_0": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      12,
+      13,
+      14,
+      15
+     ],
+     []
+    ]
+   },
+   "internet_archive:bim_early-english-books-1641-1700_staughton-william_1810": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermonpreachedat00rock": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      26,
+      31
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredb00bate": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      15,
+      16,
+      17,
+      18,
+      19
+     ],
+     []
+    ]
+   },
+   "internet_archive:cu31924104014729": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:discourseoccasio00park_0": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:address00maso": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:addressdelivered00bruc": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "hathitrust:mdp.39015088374122": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "institutional_books:HNQFAS": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:PastoralAddressOfTheRtRev": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      26,
+      27,
+      29
+     ],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermonondeathofr00bogu": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:lectureonusesofa00maca": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   }
+  }
+ },
+ "points_opus": {
+  "texts_answered": 65,
+  "texts": 65,
+  "known_answer": {
+   "chapter_outline": {
+    "points": 12,
+    "matched": 12,
+    "in_order": 11,
+    "order_p": 0.001
+   },
+   "decoy_outline": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 2
+   },
+   "passed": true
+  },
+  "chapin_outline": {
+   "points": 12,
+   "matched": 3,
+   "in_order": 2,
+   "order_p": 0.8521,
+   "place": 4,
+   "tied_with": 2,
+   "of": 61,
+   "verdict": "cannot tell"
+  },
+  "scripture_inquiry": {
+   "points": 12,
+   "matched": 1,
+   "in_order": 1,
+   "order_p": 1.0,
+   "place": 7,
+   "tied_with": 14,
+   "of": 61
+  },
+  "top": [
+   {
+    "id": "internet_archive:repentrepentorli00rich",
+    "points": 12,
+    "matched": 6,
+    "in_order": 4,
+    "order_p": 0.4006
+   },
+   {
+    "id": "internet_archive:bim_eighteenth-century_the-eternity-of-future-p_crouch-isaac_1786",
+    "points": 12,
+    "matched": 3,
+    "in_order": 3,
+    "order_p": 0.3566
+   },
+   {
+    "id": "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-03-17_3_29",
+    "points": 12,
+    "matched": 4,
+    "in_order": 2,
+    "order_p": 0.953
+   },
+   {
+    "id": "chapin",
+    "points": 12,
+    "matched": 3,
+    "in_order": 2,
+    "order_p": 0.8521
+   },
+   {
+    "id": "internet_archive:sim_universalist_1821-09-01_3_10",
+    "points": 12,
+    "matched": 3,
+    "in_order": 2,
+    "order_p": 1.0
+   }
+  ],
+  "in_order_counts": {
+   "0": 40,
+   "1": 15,
+   "2": 5,
+   "3": 1,
+   "4": 1
+  },
+  "rows": {
+   "target": {
+    "points": 12,
+    "matched": 12,
+    "in_order": 11,
+    "order_p": 0.001,
+    "verses": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      11,
+      14
+     ],
+     [
+      15,
+      16,
+      17
+     ],
+     [
+      18,
+      19
+     ],
+     [
+      20,
+      21,
+      22
+     ],
+     [
+      23,
+      24,
+      25
+     ]
+    ]
+   },
+   "chapter_1830": {
+    "points": 12,
+    "matched": 10,
+    "in_order": 10,
+    "order_p": 0.001,
+    "verses": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      8
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      15,
+      16,
+      17
+     ],
+     [
+      20,
+      21,
+      22
+     ],
+     [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     [],
+     []
+    ]
+   },
+   "decoy": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [
+      13
+     ],
+     [],
+     [],
+     [],
+     [],
+     [
+      13,
+      14
+     ],
+     [],
+     [],
+     []
+    ]
+   },
+   "chapin": {
+    "points": 12,
+    "matched": 3,
+    "in_order": 2,
+    "order_p": 0.8521,
+    "verses": [
+     [],
+     [],
+     [],
+     [
+      12
+     ],
+     [],
+     [
+      14
+     ],
+     [
+      7
+     ],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "scripture_inquiry": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [
+      12,
+      13,
+      14
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1825-10-15_7_17": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_civil-and-religious-intelligencer-or-the-gleanor_1817-01-06_1_8": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-07-28_3_48": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-09-15_4_3": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist-modern-universalism_1825-11-15_1_16": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1821-09-01_3_10": {
+    "points": 12,
+    "matched": 3,
+    "in_order": 2,
+    "order_p": 1.0,
+    "verses": [
+     [
+      8,
+      21,
+      22
+     ],
+     [
+      15
+     ],
+     [
+      8,
+      21
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_the-eternity-of-future-p_crouch-isaac_1786": {
+    "points": 12,
+    "matched": 3,
+    "in_order": 3,
+    "order_p": 0.3566,
+    "verses": [
+     [
+      22,
+      23
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      22,
+      23
+     ],
+     [
+      31
+     ],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_philadelphia-universalist-magazine_1822-06_1_11": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      27,
+      29,
+      30
+     ],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:universalist_1826-08-26_8_10": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-03-08_4_37": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_the-eternity-of-hell-tor_edwards-jonathan_1788": {
+    "points": 12,
+    "matched": 3,
+    "in_order": 2,
+    "order_p": 0.8252,
+    "verses": [
+     [
+      22,
+      23
+     ],
+     [
+      8
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      23
+     ],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_second-thoughts-on-the-s_berrow-capel_1782_7": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-03-17_3_29": {
+    "points": 12,
+    "matched": 4,
+    "in_order": 2,
+    "order_p": 0.953,
+    "verses": [
+     [
+      13
+     ],
+     [],
+     [
+      26,
+      30,
+      31
+     ],
+     [],
+     [
+      3
+     ],
+     [
+      12,
+      13,
+      14
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-06-30_3_44": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [
+      8
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-09-27_5_14": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1824-02-14_5_34": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:universalist_1826-11-11_8_21": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      22
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1821-08-25_3_9": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:workswordsofjesu00winc": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-02-01_4_32": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:universalist_1828-05-17_9_48": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1826-08-12_3_1": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      14
+     ],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_civil-and-religious-intelligencer-or-the-gleanor_1817-03-10_1_16": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1819-07-10_1_2": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      31
+     ],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_philadelphia-universalist-magazine_1823-04_2_9": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      12
+     ],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1825-02-05_6_33": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      13
+     ],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1825-06-11_6_51": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-01-13_3_20": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1822-02-09_3_33": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-08-16_5_8": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_a-sermon-occasioned-by-_alexander-caleb_1800": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "institutional_books:32044086340833": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:reportoftrustees00hamp": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "institutional_books:HWH2AH": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "hathitrust:yale.39002053501772": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "tcp:N28496": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredn00emmo": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:repentrepentorli00rich": {
+    "points": 12,
+    "matched": 6,
+    "in_order": 4,
+    "order_p": 0.4006,
+    "verses": [
+     [],
+     [
+      7,
+      21,
+      24,
+      25
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      19
+     ],
+     [],
+     [
+      17
+     ],
+     [],
+     [],
+     [
+      16
+     ],
+     [],
+     [
+      31
+     ],
+     []
+    ]
+   },
+   "internet_archive:cu31924104014562": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      23
+     ],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:addressdelivered05ever": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_mercy-triumphant-a-disc_maurice-william_1800": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 0.4895,
+    "verses": [
+     [
+      31
+     ],
+     [
+      32
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "hathitrust:yale.39002005586855": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredi00dwig": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      9,
+      12
+     ],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "hathitrust:yale.39002089549894": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:orationpronounce00bate": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [
+      24
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:discoursepreache01baco": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:cihm_21024": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredi00spar_0": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [
+      3,
+      4
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_early-english-books-1641-1700_staughton-william_1810": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [
+      13
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermonpreachedat00rock": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredb00bate": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      17,
+      19
+     ],
+     []
+    ]
+   },
+   "internet_archive:cu31924104014729": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:discourseoccasio00park_0": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:address00maso": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:addressdelivered00bruc": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "hathitrust:mdp.39015088374122": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      3,
+      4
+     ],
+     [],
+     [],
+     []
+    ]
+   },
+   "institutional_books:HNQFAS": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:PastoralAddressOfTheRtRev": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermonondeathofr00bogu": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:lectureonusesofa00maca": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   }
+  }
+ },
+ "points_both": {
+  "texts_answered": 65,
+  "texts": 65,
+  "known_answer": {
+   "chapter_outline": {
+    "points": 12,
+    "matched": 12,
+    "in_order": 12,
+    "order_p": 0.001
+   },
+   "decoy_outline": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 2
+   },
+   "passed": true
+  },
+  "chapin_outline": {
+   "points": 12,
+   "matched": 2,
+   "in_order": 1,
+   "order_p": 1.0,
+   "place": 4,
+   "tied_with": 0,
+   "of": 61,
+   "verdict": "cannot tell"
+  },
+  "scripture_inquiry": {
+   "points": 12,
+   "matched": 1,
+   "in_order": 1,
+   "order_p": 1.0,
+   "place": 4,
+   "tied_with": 7,
+   "of": 61
+  },
+  "top": [
+   {
+    "id": "internet_archive:sim_universalist_1821-09-01_3_10",
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 1.0
+   },
+   {
+    "id": "internet_archive:bim_eighteenth-century_the-eternity-of-future-p_crouch-isaac_1786",
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 0.5015
+   },
+   {
+    "id": "internet_archive:repentrepentorli00rich",
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 1.0
+   },
+   {
+    "id": "chapin",
+    "points": 12,
+    "matched": 2,
+    "in_order": 1,
+    "order_p": 1.0
+   },
+   {
+    "id": "scripture_inquiry",
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0
+   }
+  ],
+  "in_order_counts": {
+   "0": 50,
+   "1": 9,
+   "2": 3
+  },
+  "rows": {
+   "target": {
+    "points": 12,
+    "matched": 12,
+    "in_order": 12,
+    "order_p": 0.001,
+    "verses": [
+     [
+      1,
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      14
+     ],
+     [
+      15,
+      16,
+      17
+     ],
+     [
+      18,
+      19
+     ],
+     [
+      20,
+      21,
+      22
+     ],
+     [
+      23,
+      24,
+      25
+     ]
+    ]
+   },
+   "chapter_1830": {
+    "points": 12,
+    "matched": 10,
+    "in_order": 10,
+    "order_p": 0.001,
+    "verses": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      8
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      15,
+      16,
+      17
+     ],
+     [
+      20,
+      21,
+      22
+     ],
+     [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     [],
+     []
+    ]
+   },
+   "decoy": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [
+      13
+     ],
+     [],
+     [],
+     [],
+     [],
+     [
+      13
+     ],
+     [],
+     [],
+     []
+    ]
+   },
+   "chapin": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [
+      12
+     ],
+     [],
+     [],
+     [
+      7
+     ],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "scripture_inquiry": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [
+      12,
+      13,
+      14
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1825-10-15_7_17": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_civil-and-religious-intelligencer-or-the-gleanor_1817-01-06_1_8": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-07-28_3_48": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-09-15_4_3": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist-modern-universalism_1825-11-15_1_16": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1821-09-01_3_10": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 1.0,
+    "verses": [
+     [
+      21,
+      22
+     ],
+     [],
+     [
+      21
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_the-eternity-of-future-p_crouch-isaac_1786": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 0.5015,
+    "verses": [
+     [
+      22,
+      23
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      31
+     ],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_philadelphia-universalist-magazine_1822-06_1_11": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:universalist_1826-08-26_8_10": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-03-08_4_37": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_the-eternity-of-hell-tor_edwards-jonathan_1788": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      23
+     ],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_second-thoughts-on-the-s_berrow-capel_1782_7": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-03-17_3_29": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      12,
+      13,
+      14
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-06-30_3_44": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [
+      8
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-09-27_5_14": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1824-02-14_5_34": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:universalist_1826-11-11_8_21": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1821-08-25_3_9": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:workswordsofjesu00winc": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-02-01_4_32": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:universalist_1828-05-17_9_48": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1826-08-12_3_1": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_civil-and-religious-intelligencer-or-the-gleanor_1817-03-10_1_16": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1819-07-10_1_2": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      31
+     ],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_philadelphia-universalist-magazine_1823-04_2_9": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1825-02-05_6_33": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      13
+     ],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1825-06-11_6_51": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-01-13_3_20": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1822-02-09_3_33": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sim_universalist_1823-08-16_5_8": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_a-sermon-occasioned-by-_alexander-caleb_1800": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "institutional_books:32044086340833": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:reportoftrustees00hamp": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "institutional_books:HWH2AH": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "hathitrust:yale.39002053501772": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "tcp:N28496": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredn00emmo": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:repentrepentorli00rich": {
+    "points": 12,
+    "matched": 2,
+    "in_order": 2,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [
+      7,
+      21
+     ],
+     [
+      7,
+      8
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:cu31924104014562": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:addressdelivered05ever": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_eighteenth-century_mercy-triumphant-a-disc_maurice-william_1800": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [
+      31
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "hathitrust:yale.39002005586855": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredi00dwig": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "hathitrust:yale.39002089549894": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:orationpronounce00bate": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:discoursepreache01baco": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:cihm_21024": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredi00spar_0": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:bim_early-english-books-1641-1700_staughton-william_1810": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermonpreachedat00rock": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermondeliveredb00bate": {
+    "points": 12,
+    "matched": 1,
+    "in_order": 1,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      17,
+      19
+     ],
+     []
+    ]
+   },
+   "internet_archive:cu31924104014729": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:discourseoccasio00park_0": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:address00maso": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:addressdelivered00bruc": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "hathitrust:mdp.39015088374122": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "institutional_books:HNQFAS": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:PastoralAddressOfTheRtRev": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:sermonondeathofr00bogu": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "internet_archive:lectureonusesofa00maca": {
+    "points": 12,
+    "matched": 0,
+    "in_order": 0,
+    "order_p": 1.0,
+    "verses": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   }
+  }
+ },
+ "chapin_heads": {
+  "sonnet": {
+   "answered": 10,
+   "by_head": {
+    "proof 1": [
+     7,
+     8,
+     12
+    ],
+    "proof 2": [
+     7,
+     8,
+     12
+    ],
+    "proof 3": [
+     7,
+     8
+    ],
+    "lesson 1": [
+     8,
+     9,
+     12
+    ],
+    "lesson 2": [
+     7,
+     8,
+     22
+    ],
+    "lesson 3": [
+     12
+    ],
+    "lesson 4": [
+     9,
+     12,
+     15,
+     31
+    ],
+    "lesson 5": [],
+    "lesson 6": [
+     9,
+     12,
+     16,
+     17
+    ],
+    "lesson 7": [
+     8,
+     12,
+     21,
+     22
+    ]
+   },
+   "points": 10,
+   "matched": 9,
+   "in_order": 6,
+   "order_p": 0.3047
+  },
+  "opus": {
+   "answered": 10,
+   "by_head": {
+    "proof 1": [
+     7,
+     8,
+     9,
+     12
+    ],
+    "proof 2": [
+     12,
+     14
+    ],
+    "proof 3": [
+     7,
+     8,
+     9,
+     12
+    ],
+    "lesson 1": [
+     8,
+     9,
+     12
+    ],
+    "lesson 2": [
+     7,
+     8,
+     21,
+     22
+    ],
+    "lesson 3": [
+     12
+    ],
+    "lesson 4": [
+     12,
+     14,
+     15
+    ],
+    "lesson 5": [],
+    "lesson 6": [
+     9,
+     12,
+     14,
+     15,
+     16,
+     17
+    ],
+    "lesson 7": [
+     8,
+     21,
+     22
+    ]
+   },
+   "points": 10,
+   "matched": 9,
+   "in_order": 5,
+   "order_p": 0.6533
+  },
+  "agreement": {
+   "texts": 1,
+   "points": 10,
+   "kappa_point_verse_cells": 0.7497,
+   "kappa_point_matched_or_not": 1.0,
+   "point_matched_agreement": 1.0
+  }
+ },
+ "agreement_points": {
+  "texts": 65,
+  "points": 780,
+  "kappa_point_verse_cells": 0.6426,
+  "kappa_point_matched_or_not": 0.6931,
+  "point_matched_agreement": 0.9564
+ }
+}

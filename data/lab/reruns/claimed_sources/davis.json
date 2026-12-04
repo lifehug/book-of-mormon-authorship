@@ -1,0 +1,2065 @@
+{
+ "judging": "simulated judging by an AI model (lab.judge): elements sonnet, blind second reading opus; event lists sonnet with the study's prompt",
+ "config_sha256": "d5fc58d9097b1f1a10722658f8073b2cc5899ddd62c4ac54e5c9c82b08afcfb2",
+ "commit": "f6ef840bba30220e7b8b8b54f0b39bac3e7da86d",
+ "texts": {
+  "abinadi": {
+   "kind": "target",
+   "words": 7871
+  },
+  "decoy_alma_43": {
+   "kind": "decoy",
+   "words": 2263
+  },
+  "stephen_acts": {
+   "kind": "comparison",
+   "words": 2335
+  },
+  "faithful": {
+   "kind": "named",
+   "work_id": "tcp:A30170",
+   "words": 3778
+  },
+  "foxe_line_127": {
+   "kind": "foxe",
+   "heading": "THE death of Stephen was suc",
+   "line": 127,
+   "words": 2256
+  },
+  "foxe_line_463": {
+   "kind": "foxe",
+   "heading": "THE martyr",
+   "line": 463,
+   "words": 1381
+  },
+  "foxe_line_5640": {
+   "kind": "foxe",
+   "heading": "An Account of the Life, Sufferings, and Martyrdom of JOHN HUSS, who was burnt to Death at Constance",
+   "line": 5640,
+   "words": 806
+  },
+  "foxe_line_5662": {
+   "kind": "foxe",
+   "heading": "The Martyrdom of MR JOHN SCHERTER",
+   "line": 5662,
+   "words": 1689
+  },
+  "foxe_line_5750": {
+   "kind": "foxe",
+   "heading": "Life, Sufferings, and Martyrd",
+   "line": 5750,
+   "words": 1597
+  },
+  "foxe_line_19342": {
+   "kind": "foxe",
+   "heading": "An Account of THOMAS IVESON, Martyr.",
+   "line": 19342,
+   "words": 603
+  },
+  "foxe_line_19554": {
+   "kind": "foxe",
+   "heading": "The Examination and Answers of JOHN NEWMAN, before Dr. THORNTON and others.",
+   "line": 19554,
+   "words": 3514
+  },
+  "foxe_line_29558": {
+   "kind": "foxe",
+   "heading": "The History of THOMAS WHITTLE, Martyr.",
+   "line": 29558,
+   "words": 2410
+  },
+  "foxe_line_29605": {
+   "kind": "foxe",
+   "heading": "The Condemnation and Martyrdom of Mr. THOMAS WHITTLE.",
+   "line": 29605,
+   "words": 6627
+  },
+  "foxe_line_30574": {
+   "kind": "foxe",
+   "heading": "The History of five Martyrs, who were burnt at Canterbury, at two Stakes in one Fire.",
+   "line": 30574,
+   "words": 1006
+  },
+  "foxe_line_32782": {
+   "kind": "foxe",
+   "heading": "The HISTORY of JOHN MAUNDREL, WILLIAM COBERLY, and JOHN SPICER, Martyrs, persecuted in the Diocese of Salisbury.",
+   "line": 32782,
+   "words": 1464
+  },
+  "foxe_line_33824": {
+   "kind": "foxe",
+   "heading": "An Account of the Martyrdom of CATHERINE HUT, ELIZABETH THACKVEL, and JOAN HO",
+   "line": 33824,
+   "words": 1585
+  },
+  "foxe_line_36250": {
+   "kind": "foxe",
+   "heading": "condemnation, and so was he delivered to the charge of the secular power, and was burnt the same day in the afternoon, a",
+   "line": 36250,
+   "words": 1153
+  },
+  "foxe_line_36296": {
+   "kind": "foxe",
+   "heading": "The Burning of Mr. Julius Palmer (Fellow of Magdalen College Oxford) Mr Iohn G",
+   "line": 36296,
+   "words": 1806
+  },
+  "foxe_line_36749": {
+   "kind": "foxe",
+   "heading": "An Account of the Martyrdom of JOAN WASTE, a blind Woman, in the Town of Derby.",
+   "line": 36749,
+   "words": 2002
+  },
+  "foxe_line_37797": {
+   "kind": "foxe",
+   "heading": "An Account of Five godly Martyrs, burnt at one Fire in Smithfield, on the 12th Day of April,",
+   "line": 37797,
+   "words": 2511
+  },
+  "foxe_line_40629": {
+   "kind": "foxe",
+   "heading": "An Account of the Condemnation of Mr. RICHARD LUSH.",
+   "line": 40629,
+   "words": 1324
+  },
+  "foxe_line_40675": {
+   "kind": "foxe",
+   "heading": "An Account of the Martyrdom of SIMON MILLER and ELIZABETH COOPER, who were burnt at NORWICH.",
+   "line": 40675,
+   "words": 699
+  },
+  "foxe_line_41082": {
+   "kind": "foxe",
+   "heading": "An Account of the Examination of RICHARD CRASHFIELD, of Wymundham, condemned to Death for the Testimony of Jesus Christ.",
+   "line": 41082,
+   "words": 2092
+  },
+  "foxe_line_41764": {
+   "kind": "foxe",
+   "heading": "The Martyrdom of AGNES BONGEOR, and MARGARET THURSTON, two pious women, burnt at Colchester, for the sincere profession ",
+   "line": 41764,
+   "words": 1223
+  },
+  "foxe_line_42203": {
+   "kind": "foxe",
+   "heading": "An Account of the Martyrdom of JOHN HALLINGDALE, WILLIAM SPARROW, and RICHARD GIBSON.",
+   "line": 42203,
+   "words": 1488
+  },
+  "foxe_line_42253": {
+   "kind": "foxe",
+   "heading": "An Account of Mr. RICHARD GIBSON, Martyr.",
+   "line": 42253,
+   "words": 1016
+  },
+  "foxe_line_42299": {
+   "kind": "foxe",
+   "heading": "An account of the Martyrdom of JOHN ROUGH, Minister, and MARGARET MEARING, burned at London, December 22.",
+   "line": 42299,
+   "words": 2655
+  },
+  "foxe_line_42433": {
+   "kind": "foxe",
+   "heading": "An Account of the Sufferings and cruel Torments of CUTBERT SYMSON, Deacon of the Christian Congregation in London.",
+   "line": 42433,
+   "words": 2107
+  },
+  "foxe_line_42602": {
+   "kind": "foxe",
+   "heading": "An Account of the Martyrdom of WILLIAM SEAMAN, THOMAS CARMAN, and THOMAS HUDSON, at Norwich, in the County of Norfolk.",
+   "line": 42602,
+   "words": 3492
+  },
+  "foxe_line_42690": {
+   "kind": "foxe",
+   "heading": "The Examination and Condemnation of ROGER HOLLAND.",
+   "line": 42690,
+   "words": 4549
+  },
+  "foxe_line_43270": {
+   "kind": "foxe",
+   "heading": "An Account of Mrs. PREST, Martyr.",
+   "line": 43270,
+   "words": 3827
+  },
+  "foxe_line_43432": {
+   "kind": "foxe",
+   "heading": "The History and Condemnation of JOHN HUNT, and RICHARD WHITE, who escaped the Fire by the Death of Queen Mary.",
+   "line": 43432,
+   "words": 2511
+  },
+  "foxe_line_47231": {
+   "kind": "foxe",
+   "heading": "The Martyrdom of Lady LISLE.",
+   "line": 47231,
+   "words": 863
+  },
+  "foxe_line_47248": {
+   "kind": "foxe",
+   "heading": "THE sufferings of friends brought in this year from England and Wales, being chiefly for tithes, and those called church",
+   "line": 47248,
+   "words": 3431
+  }
+ },
+ "foxe_sections_found": 65,
+ "elements_first": {
+  "rows": {
+   "abinadi": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "count": 14,
+    "shared_with_abinadi": 14,
+    "shared_with_faithful": 13
+   },
+   "decoy_alma_43": {
+    "present": [],
+    "count": 0,
+    "shared_with_abinadi": 0,
+    "shared_with_faithful": 0
+   },
+   "stephen_acts": {
+    "present": [
+     3,
+     7,
+     12
+    ],
+    "count": 3,
+    "shared_with_abinadi": 3,
+    "shared_with_faithful": 3
+   },
+   "faithful": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14
+    ],
+    "count": 13,
+    "shared_with_abinadi": 13,
+    "shared_with_faithful": 13
+   },
+   "foxe_line_127": {
+    "present": [
+     1,
+     7,
+     8,
+     9,
+     10,
+     12
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_463": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     9
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_5640": {
+    "present": [],
+    "count": 0,
+    "shared_with_abinadi": 0,
+    "shared_with_faithful": 0
+   },
+   "foxe_line_5662": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_5750": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_19342": {
+    "present": [
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_19554": {
+    "present": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_29558": {
+    "present": [
+     1,
+     3,
+     7,
+     8
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_29605": {
+    "present": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 7,
+    "shared_with_abinadi": 7,
+    "shared_with_faithful": 7
+   },
+   "foxe_line_30574": {
+    "present": [
+     2,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_32782": {
+    "present": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 7,
+    "shared_with_abinadi": 7,
+    "shared_with_faithful": 7
+   },
+   "foxe_line_33824": {
+    "present": [
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_36250": {
+    "present": [
+     8,
+     10
+    ],
+    "count": 2,
+    "shared_with_abinadi": 2,
+    "shared_with_faithful": 2
+   },
+   "foxe_line_36296": {
+    "present": [],
+    "count": 0,
+    "shared_with_abinadi": 0,
+    "shared_with_faithful": 0
+   },
+   "foxe_line_36749": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_37797": {
+    "present": [
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_40629": {
+    "present": [
+     1,
+     3,
+     8,
+     10,
+     11
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_40675": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_41082": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_41764": {
+    "present": [
+     1,
+     3,
+     8,
+     10
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_42203": {
+    "present": [
+     1,
+     3,
+     7,
+     8
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_42253": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_42299": {
+    "present": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 7,
+    "shared_with_abinadi": 7,
+    "shared_with_faithful": 7
+   },
+   "foxe_line_42433": {
+    "present": [
+     1,
+     3
+    ],
+    "count": 2,
+    "shared_with_abinadi": 2,
+    "shared_with_faithful": 2
+   },
+   "foxe_line_42602": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_42690": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     10
+    ],
+    "count": 7,
+    "shared_with_abinadi": 7,
+    "shared_with_faithful": 7
+   },
+   "foxe_line_43270": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     10
+    ],
+    "count": 7,
+    "shared_with_abinadi": 7,
+    "shared_with_faithful": 7
+   },
+   "foxe_line_43432": {
+    "present": [
+     1,
+     2,
+     3,
+     7,
+     8
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_47231": {
+    "present": [],
+    "count": 0,
+    "shared_with_abinadi": 0,
+    "shared_with_faithful": 0
+   },
+   "foxe_line_47248": {
+    "present": [
+     1,
+     3
+    ],
+    "count": 2,
+    "shared_with_abinadi": 2,
+    "shared_with_faithful": 2
+   }
+  },
+  "known_answer": {
+   "faithful": 13,
+   "abinadi": 14,
+   "decoy": 0,
+   "passed": true
+  },
+  "faithful_place": {
+   "shared_with_abinadi": 13,
+   "place": 1,
+   "tied_with": 0,
+   "of": 32
+  },
+  "davis_sentence": {
+   "abinadi_shares_with_faithful": 13,
+   "foxe_sharing_as_many_with_faithful": 0,
+   "stephen_shares_with_faithful": 3,
+   "foxe_judged": 30,
+   "foxe_shared_with_faithful": {
+    "0": 3,
+    "2": 3,
+    "4": 6,
+    "5": 9,
+    "6": 4,
+    "7": 5
+   },
+   "foxe_shared_with_abinadi": {
+    "0": 3,
+    "2": 3,
+    "4": 6,
+    "5": 9,
+    "6": 4,
+    "7": 5
+   }
+  },
+  "element_by_element": {
+   "1": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 21
+   },
+   "2": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 7
+   },
+   "3": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": true,
+    "foxe_with_it": 25
+   },
+   "4": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 3
+   },
+   "5": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 0
+   },
+   "6": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 0
+   },
+   "7": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": true,
+    "foxe_with_it": 22
+   },
+   "8": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 25
+   },
+   "9": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 2
+   },
+   "10": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 20
+   },
+   "11": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 8
+   },
+   "12": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": true,
+    "foxe_with_it": 1
+   },
+   "13": {
+    "abinadi": true,
+    "faithful": false,
+    "stephen": false,
+    "foxe_with_it": 0
+   },
+   "14": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 0
+   }
+  }
+ },
+ "elements_second": {
+  "rows": {
+   "abinadi": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "count": 14,
+    "shared_with_abinadi": 14,
+    "shared_with_faithful": 13
+   },
+   "decoy_alma_43": {
+    "present": [],
+    "count": 0,
+    "shared_with_abinadi": 0,
+    "shared_with_faithful": 0
+   },
+   "stephen_acts": {
+    "present": [
+     3,
+     7
+    ],
+    "count": 2,
+    "shared_with_abinadi": 2,
+    "shared_with_faithful": 2
+   },
+   "faithful": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14
+    ],
+    "count": 13,
+    "shared_with_abinadi": 13,
+    "shared_with_faithful": 13
+   },
+   "foxe_line_127": {
+    "present": [
+     1,
+     7,
+     8,
+     9,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_463": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     9
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_5640": {
+    "present": [],
+    "count": 0,
+    "shared_with_abinadi": 0,
+    "shared_with_faithful": 0
+   },
+   "foxe_line_5662": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_5750": {
+    "present": [
+     1,
+     3,
+     6,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 7,
+    "shared_with_abinadi": 7,
+    "shared_with_faithful": 7
+   },
+   "foxe_line_19342": {
+    "present": [
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_19554": {
+    "present": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_29558": {
+    "present": [
+     1,
+     3,
+     7
+    ],
+    "count": 3,
+    "shared_with_abinadi": 3,
+    "shared_with_faithful": 3
+   },
+   "foxe_line_29605": {
+    "present": [
+     2,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_30574": {
+    "present": [
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_32782": {
+    "present": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_33824": {
+    "present": [
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_36250": {
+    "present": [
+     8,
+     10
+    ],
+    "count": 2,
+    "shared_with_abinadi": 2,
+    "shared_with_faithful": 2
+   },
+   "foxe_line_36296": {
+    "present": [],
+    "count": 0,
+    "shared_with_abinadi": 0,
+    "shared_with_faithful": 0
+   },
+   "foxe_line_36749": {
+    "present": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_37797": {
+    "present": [
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_40629": {
+    "present": [
+     1,
+     3,
+     8,
+     10,
+     11
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_40675": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_41082": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_41764": {
+    "present": [
+     1,
+     3,
+     8,
+     10,
+     14
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_42203": {
+    "present": [
+     1,
+     3,
+     7,
+     8
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_42253": {
+    "present": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_42299": {
+    "present": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 9,
+    "shared_with_abinadi": 9,
+    "shared_with_faithful": 9
+   },
+   "foxe_line_42433": {
+    "present": [
+     1,
+     3,
+     8
+    ],
+    "count": 3,
+    "shared_with_abinadi": 3,
+    "shared_with_faithful": 3
+   },
+   "foxe_line_42602": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_42690": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     10
+    ],
+    "count": 7,
+    "shared_with_abinadi": 7,
+    "shared_with_faithful": 7
+   },
+   "foxe_line_43270": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     10
+    ],
+    "count": 7,
+    "shared_with_abinadi": 7,
+    "shared_with_faithful": 7
+   },
+   "foxe_line_43432": {
+    "present": [
+     1,
+     2,
+     3,
+     7,
+     8
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_47231": {
+    "present": [
+     3,
+     8
+    ],
+    "count": 2,
+    "shared_with_abinadi": 2,
+    "shared_with_faithful": 2
+   },
+   "foxe_line_47248": {
+    "present": [
+     1,
+     3,
+     5
+    ],
+    "count": 3,
+    "shared_with_abinadi": 3,
+    "shared_with_faithful": 3
+   }
+  },
+  "known_answer": {
+   "faithful": 13,
+   "abinadi": 14,
+   "decoy": 0,
+   "passed": true
+  },
+  "faithful_place": {
+   "shared_with_abinadi": 13,
+   "place": 1,
+   "tied_with": 0,
+   "of": 32
+  },
+  "davis_sentence": {
+   "abinadi_shares_with_faithful": 13,
+   "foxe_sharing_as_many_with_faithful": 0,
+   "stephen_shares_with_faithful": 2,
+   "foxe_judged": 30,
+   "foxe_shared_with_faithful": {
+    "0": 2,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 10,
+    "6": 5,
+    "7": 3,
+    "9": 1
+   },
+   "foxe_shared_with_abinadi": {
+    "0": 2,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 10,
+    "6": 5,
+    "7": 3,
+    "9": 1
+   }
+  },
+  "element_by_element": {
+   "1": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 20
+   },
+   "2": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 8
+   },
+   "3": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": true,
+    "foxe_with_it": 26
+   },
+   "4": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 3
+   },
+   "5": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 2
+   },
+   "6": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 2
+   },
+   "7": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": true,
+    "foxe_with_it": 22
+   },
+   "8": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 26
+   },
+   "9": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 2
+   },
+   "10": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 20
+   },
+   "11": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 7
+   },
+   "12": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 0
+   },
+   "13": {
+    "abinadi": true,
+    "faithful": false,
+    "stephen": false,
+    "foxe_with_it": 0
+   },
+   "14": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 1
+   }
+  }
+ },
+ "elements_both": {
+  "rows": {
+   "abinadi": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "count": 14,
+    "shared_with_abinadi": 14,
+    "shared_with_faithful": 13
+   },
+   "decoy_alma_43": {
+    "present": [],
+    "count": 0,
+    "shared_with_abinadi": 0,
+    "shared_with_faithful": 0
+   },
+   "stephen_acts": {
+    "present": [
+     3,
+     7
+    ],
+    "count": 2,
+    "shared_with_abinadi": 2,
+    "shared_with_faithful": 2
+   },
+   "faithful": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14
+    ],
+    "count": 13,
+    "shared_with_abinadi": 13,
+    "shared_with_faithful": 13
+   },
+   "foxe_line_127": {
+    "present": [
+     1,
+     7,
+     8,
+     9,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_463": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     9
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_5640": {
+    "present": [],
+    "count": 0,
+    "shared_with_abinadi": 0,
+    "shared_with_faithful": 0
+   },
+   "foxe_line_5662": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_5750": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_19342": {
+    "present": [
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_19554": {
+    "present": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_29558": {
+    "present": [
+     1,
+     3,
+     7
+    ],
+    "count": 3,
+    "shared_with_abinadi": 3,
+    "shared_with_faithful": 3
+   },
+   "foxe_line_29605": {
+    "present": [
+     2,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_30574": {
+    "present": [
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_32782": {
+    "present": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 6,
+    "shared_with_abinadi": 6,
+    "shared_with_faithful": 6
+   },
+   "foxe_line_33824": {
+    "present": [
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_36250": {
+    "present": [
+     8,
+     10
+    ],
+    "count": 2,
+    "shared_with_abinadi": 2,
+    "shared_with_faithful": 2
+   },
+   "foxe_line_36296": {
+    "present": [],
+    "count": 0,
+    "shared_with_abinadi": 0,
+    "shared_with_faithful": 0
+   },
+   "foxe_line_36749": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_37797": {
+    "present": [
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_40629": {
+    "present": [
+     1,
+     3,
+     8,
+     10,
+     11
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_40675": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_41082": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_41764": {
+    "present": [
+     1,
+     3,
+     8,
+     10
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_42203": {
+    "present": [
+     1,
+     3,
+     7,
+     8
+    ],
+    "count": 4,
+    "shared_with_abinadi": 4,
+    "shared_with_faithful": 4
+   },
+   "foxe_line_42253": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_42299": {
+    "present": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     10,
+     11
+    ],
+    "count": 7,
+    "shared_with_abinadi": 7,
+    "shared_with_faithful": 7
+   },
+   "foxe_line_42433": {
+    "present": [
+     1,
+     3
+    ],
+    "count": 2,
+    "shared_with_abinadi": 2,
+    "shared_with_faithful": 2
+   },
+   "foxe_line_42602": {
+    "present": [
+     1,
+     3,
+     7,
+     8,
+     10
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_42690": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     10
+    ],
+    "count": 7,
+    "shared_with_abinadi": 7,
+    "shared_with_faithful": 7
+   },
+   "foxe_line_43270": {
+    "present": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     10
+    ],
+    "count": 7,
+    "shared_with_abinadi": 7,
+    "shared_with_faithful": 7
+   },
+   "foxe_line_43432": {
+    "present": [
+     1,
+     2,
+     3,
+     7,
+     8
+    ],
+    "count": 5,
+    "shared_with_abinadi": 5,
+    "shared_with_faithful": 5
+   },
+   "foxe_line_47231": {
+    "present": [],
+    "count": 0,
+    "shared_with_abinadi": 0,
+    "shared_with_faithful": 0
+   },
+   "foxe_line_47248": {
+    "present": [
+     1,
+     3
+    ],
+    "count": 2,
+    "shared_with_abinadi": 2,
+    "shared_with_faithful": 2
+   }
+  },
+  "known_answer": {
+   "faithful": 13,
+   "abinadi": 14,
+   "decoy": 0,
+   "passed": true
+  },
+  "faithful_place": {
+   "shared_with_abinadi": 13,
+   "place": 1,
+   "tied_with": 0,
+   "of": 32
+  },
+  "davis_sentence": {
+   "abinadi_shares_with_faithful": 13,
+   "foxe_sharing_as_many_with_faithful": 0,
+   "stephen_shares_with_faithful": 2,
+   "foxe_judged": 30,
+   "foxe_shared_with_faithful": {
+    "0": 3,
+    "2": 3,
+    "3": 1,
+    "4": 5,
+    "5": 11,
+    "6": 4,
+    "7": 3
+   },
+   "foxe_shared_with_abinadi": {
+    "0": 3,
+    "2": 3,
+    "3": 1,
+    "4": 5,
+    "5": 11,
+    "6": 4,
+    "7": 3
+   }
+  },
+  "element_by_element": {
+   "1": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 20
+   },
+   "2": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 6
+   },
+   "3": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": true,
+    "foxe_with_it": 25
+   },
+   "4": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 3
+   },
+   "5": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 0
+   },
+   "6": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 0
+   },
+   "7": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": true,
+    "foxe_with_it": 22
+   },
+   "8": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 24
+   },
+   "9": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 2
+   },
+   "10": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 20
+   },
+   "11": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 7
+   },
+   "12": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 0
+   },
+   "13": {
+    "abinadi": true,
+    "faithful": false,
+    "stephen": false,
+    "foxe_with_it": 0
+   },
+   "14": {
+    "abinadi": true,
+    "faithful": true,
+    "stephen": false,
+    "foxe_with_it": 0
+   }
+  }
+ },
+ "agreement": {
+  "texts": 34,
+  "cells": 476,
+  "raw": 0.9664,
+  "kappa": 0.926
+ },
+ "story_order": {
+  "event_match": 0.6998229622840881,
+  "abinadi_events": 48,
+  "open": [],
+  "rows": {
+   "stephen_acts": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 2
+   },
+   "faithful": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 21
+   },
+   "foxe_line_127": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 3
+   },
+   "foxe_line_463": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 22
+   },
+   "foxe_line_5640": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 4
+   },
+   "foxe_line_5662": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 23
+   },
+   "foxe_line_5750": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 24
+   },
+   "foxe_line_19342": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 10,
+    "rank": 5
+   },
+   "foxe_line_19554": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 6
+   },
+   "foxe_line_29558": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 7
+   },
+   "foxe_line_29605": {
+    "score": 1.5,
+    "matched": 2,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 1
+   },
+   "foxe_line_30574": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 25
+   },
+   "foxe_line_32782": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 8
+   },
+   "foxe_line_33824": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 26
+   },
+   "foxe_line_36250": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 9
+   },
+   "foxe_line_36296": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 27
+   },
+   "foxe_line_36749": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 28
+   },
+   "foxe_line_37797": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 21,
+    "rank": 10
+   },
+   "foxe_line_40629": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 11
+   },
+   "foxe_line_40675": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 29
+   },
+   "foxe_line_41082": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 12
+   },
+   "foxe_line_41764": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 30
+   },
+   "foxe_line_42203": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 13
+   },
+   "foxe_line_42253": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 14
+   },
+   "foxe_line_42299": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 23,
+    "rank": 15
+   },
+   "foxe_line_42433": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 20,
+    "rank": 16
+   },
+   "foxe_line_42602": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 31
+   },
+   "foxe_line_42690": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 36,
+    "rank": 17
+   },
+   "foxe_line_43270": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 18
+   },
+   "foxe_line_43432": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 19
+   },
+   "foxe_line_47231": {
+    "score": 0.0,
+    "matched": 0,
+    "order_p": 1.0,
+    "events": 5,
+    "rank": 32
+   },
+   "foxe_line_47248": {
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 23,
+    "rank": 20
+   }
+  },
+  "compared": 32,
+  "faithful": {
+   "score": 0.0,
+   "matched": 0,
+   "order_p": 1.0,
+   "events": 24,
+   "rank": 21,
+   "tied_with": 11,
+   "stands_out": false
+  },
+  "top": [
+   {
+    "id": "foxe_line_29605",
+    "score": 1.5,
+    "matched": 2,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 1
+   },
+   {
+    "id": "stephen_acts",
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 2
+   },
+   {
+    "id": "foxe_line_127",
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 24,
+    "rank": 3
+   },
+   {
+    "id": "foxe_line_5640",
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 12,
+    "rank": 4
+   },
+   {
+    "id": "foxe_line_19342",
+    "score": 1.0,
+    "matched": 1,
+    "order_p": 1.0,
+    "events": 10,
+    "rank": 5
+   }
+  ]
+ }
+}
