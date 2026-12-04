@@ -82,7 +82,7 @@ compares against.
 | BOM-119 | The grammar is 1500s English: "did go" past tenses at 20% against under 2% in Bible-style books | Carmack 2015 to 2021 | five Bible-style books | every book in the library | **Done** |
 | BOM-102 | It reads like a translation; it has Hebrew turns of phrase | Tvedtnes, Skousen and others | examples | real translations against Bible-style imitations | **Hebraisms done; translation check failed (rules' hits read by a model: still fails on if-and)** |
 | BOM-132 | Words like "parents" could not stand in Nephi's Hebrew | a reader of the first paper, 2026 | single words | every word the King James Old Testament never uses, against real translations from Hebrew and Greek, imitations and sermons; the Hebrew under each word | **Done: the book sits with the translations, near Jasher, far below every imitation; "parents" goes the other way** |
-| BOM-120 | "Therefore" and "wherefore" switch in the order the book was dictated | Metcalfe 1993 | the book alone | 264 long books by one author | **Done** |
+| BOM-120 | "Therefore" and "wherefore" switch in the order the book was dictated | Metcalfe 1993 | the book and his revelations | the narrators, 600 long books by one author, 10 English Bibles and 236 translations, on 13 filler-word pairs | **Holds: the habit follows dictation order, not the narrators, and his revelations switch in the same weeks; two sharp switches are rare for authors and translators alike (only in books by more than one hand); this cannot separate "written in 1829" from "translated through Joseph Smith"** |
 
 ### 2. Where did the words and ideas come from?
 
