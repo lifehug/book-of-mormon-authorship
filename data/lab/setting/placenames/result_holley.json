@@ -1,0 +1,746 @@
+{
+ "source": "Holley, Book of Mormon Authorship, 3rd ed. (1992), e-text pp. 62-63 and Figures 1-2 (Spalding Research Project); private copy",
+ "reading": "simulated reading by an AI model (sonnet, opus), not a person",
+ "list_rows": 29,
+ "known_answer": {
+  "sonnet": {
+   "lakes_read": true,
+   "names_read": [
+    "Oneida",
+    "Angola",
+    "Rama",
+    "Alma",
+    "Jerusalem",
+    "Moraviantown",
+    "Tecumseh"
+   ],
+   "passed": true,
+   "names_on_figure_1": 30,
+   "names_on_figure_2": 29
+  },
+  "opus": {
+   "lakes_read": true,
+   "names_read": [
+    "Oneida",
+    "Angola",
+    "Rama",
+    "Alma",
+    "Jerusalem",
+    "Moraviantown",
+    "Tecumseh"
+   ],
+   "passed": true,
+   "names_on_figure_1": 29,
+   "names_on_figure_2": 28
+  }
+ },
+ "rows": [
+  {
+   "modern": "Agathe, Saint",
+   "book_of_mormon": "Ogath",
+   "canada_mark": true,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Alma",
+   "book_of_mormon": "Alma",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": true,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Angola",
+   "book_of_mormon": "Angola",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": true,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Antrim",
+   "book_of_mormon": "Antum",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "morse_1821",
+    "morse_1823",
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Antioch",
+   "book_of_mormon": "Anti-Anti",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Boaz",
+   "book_of_mormon": "Boaz",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": true,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Conner",
+   "book_of_mormon": "Comner",
+   "canada_mark": true,
+   "in_fairs_29": false,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Ephrem, Saint",
+   "book_of_mormon": "Ephraim, Hill",
+   "canada_mark": true,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": true,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": true,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Hellam",
+   "book_of_mormon": "Helam",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": true,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Jacobsburg",
+   "book_of_mormon": "Jacobugath",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": false,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Jordan",
+   "book_of_mormon": "Jordan",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": true,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "morse_1821",
+    "morse_1823",
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Jerusalem",
+   "book_of_mormon": "Jerusalem",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": true,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "morse_1798",
+    "morse_1821",
+    "morse_1823",
+    "spafford_1813",
+    "spafford_1824",
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Kishkiminetas",
+   "book_of_mormon": "Kishkumen",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": false,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Lehigh",
+   "book_of_mormon": "Lehi",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "morse_1821",
+    "morse_1823",
+    "spafford_1824",
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Mantua",
+   "book_of_mormon": "Manti",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "morse_1821",
+    "morse_1823",
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Monroe",
+   "book_of_mormon": "Moroni",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": false,
+   "modern_in_period_gazetteers": [
+    "morse_1821",
+    "morse_1823",
+    "spafford_1824",
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Minoa",
+   "book_of_mormon": "Minon",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Moraviantown",
+   "book_of_mormon": "Morianton",
+   "canada_mark": true,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Morin",
+   "book_of_mormon": "Moron",
+   "canada_mark": true,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "morse_1821",
+    "morse_1823",
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": true,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Noah Lake",
+   "book_of_mormon": "Noah, Land of",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": true,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Oneida",
+   "book_of_mormon": "Onidah",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "morse_1798",
+    "morse_1821",
+    "morse_1823",
+    "spafford_1813",
+    "spafford_1824",
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Oneida Castle",
+   "book_of_mormon": "Onidah, Hill",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "morse_1798",
+    "morse_1821",
+    "morse_1823",
+    "spafford_1813",
+    "spafford_1824",
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Omer",
+   "book_of_mormon": "Omner",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Rama",
+   "book_of_mormon": "Ramah",
+   "canada_mark": true,
+   "in_fairs_29": true,
+   "passes_strict": true,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [
+    "morse_1821",
+    "morse_1823",
+    "worcester_1823"
+   ],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "Ripple Lake",
+   "book_of_mormon": "Ripliancum, Waters of",
+   "canada_mark": true,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": false,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Sodom",
+   "book_of_mormon": "Sidom",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": true,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": true,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Shiloh",
+   "book_of_mormon": "Shilom",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "modern": "lands of the Minonion",
+   "book_of_mormon": "Land of Minon",
+   "canada_mark": false,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": false,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    },
+    "opus": {
+     "modern_on_figure_1": false,
+     "book_on_figure_2": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "modern": "Tenecum (Tecumsah)",
+   "book_of_mormon": "Teancum",
+   "canada_mark": true,
+   "in_fairs_29": true,
+   "passes_strict": false,
+   "passes_loose": true,
+   "modern_in_period_gazetteers": [],
+   "on_maps": {
+    "sonnet": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    },
+    "opus": {
+     "modern_on_figure_1": true,
+     "book_on_figure_2": true,
+     "both": true
+    }
+   }
+  }
+ ],
+ "fair_pairs": 29,
+ "rows_in_fairs_29": 28,
+ "fair_pairs_not_on_holleys_list": [
+  "Connor / Comnor",
+  "Midian / Midian"
+ ],
+ "holleys_rows_not_in_fairs_29": [
+  "Conner / Comner"
+ ],
+ "passes_strict": 8,
+ "passes_loose": 24,
+ "modern_in_period_gazetteers": 13,
+ "on_maps": {
+  "sonnet": {
+   "modern_on_figure_1": 13,
+   "book_on_figure_2": 16,
+   "both": 13
+  },
+  "opus": {
+   "modern_on_figure_1": 14,
+   "book_on_figure_2": 16,
+   "both": 14
+  }
+ },
+ "agreement": {
+  "modern_on_figure_1": {
+   "kappa": 0.931,
+   "raw_agreement": 0.966
+  },
+  "book_on_figure_2": {
+   "kappa": 1.0,
+   "raw_agreement": 1.0
+  },
+  "both": {
+   "kappa": 0.931,
+   "raw_agreement": 0.966
+  }
+ },
+ "on_both_maps_by_both_readers": 13,
+ "config_sha256": "f0a9e09962c7a10bd87d99632673c118487b0799d3c5536fbbf168e6a4d3c2cd",
+ "commit": "149f43f830a8755844a7b7a3d439b1cbff84d76b"
+}

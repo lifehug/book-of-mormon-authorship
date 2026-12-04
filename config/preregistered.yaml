@@ -1150,6 +1150,18 @@ lab:                              # the research lab (exploratory tooling; reads
       africa: {marks: ["Africa"], english: false}
       spanish_america: {marks: ["Mexico", "Peru", "S. A.", "Brazil", "Guatimala", "Quito"], english: false}
     seed: 20261120
+    lean:                          # BOM-110 What's left (2026-12-04): the loose-rule lean against null lists
+      rule: loose                  # the main run's loose threshold (known answer (a))
+      gazetteers: [worcester_1823, morse_1821, morse_1823]
+      pools: [ngram_kjv, literary_coinages, kjv_places]
+      draws: 1000                  # null lists of 57 keys per pool, matched to the book's key lengths
+      first_in_at_least: 2         # New York first among English groups in at least this many gazetteers
+      seed: 20261204
+    holley:                        # BOM-110 What's left: Holley's printed list against his two maps
+      models: [sonnet, opus]       # blind readings of the maps (simulated reading by an AI model)
+      known_answer_lakes: [Lake Erie, Lake Ontario]
+      known_answer_names: [Oneida, Angola, Rama, Alma, Jerusalem, Moraviantown, Tecumseh]
+      known_answer_min: 3
   new_testament_wording:           # BOM-124 (lab; exploratory): exact New Testament-only phrases, with baselines
     ngram_sizes: [4, 5]            # word n-grams taken from the King James text
     bg_year_min: 1700              # background sample of library works (rarity filter)

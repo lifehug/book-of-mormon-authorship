@@ -1,0 +1,211 @@
+{
+ "settings": {
+  "rule": "loose",
+  "gazetteers": [
+   "worcester_1823",
+   "morse_1821",
+   "morse_1823"
+  ],
+  "pools": [
+   "ngram_kjv",
+   "literary_coinages",
+   "kjv_places"
+  ],
+  "draws": 1000,
+  "first_in_at_least": 2,
+  "seed": 20261204
+ },
+ "threshold": 0.35,
+ "not_attempted": {},
+ "pool_sizes": {
+  "ngram_kjv": 2914,
+  "literary_coinages": 482,
+  "kjv_places": 827
+ },
+ "book_of_mormon_keys": 57,
+ "gazetteers": {
+  "worcester_1823": {
+   "entries": 57397,
+   "groups_scored": 18,
+   "known_answer_planted": {
+    "draws": 20,
+    "new_york_first": 20,
+    "passed": true
+   },
+   "book_of_mormon": {
+    "local_share": 0.2142,
+    "english_groups": {
+     "pennsylvania": 0.1916,
+     "england": 0.1586,
+     "southern_states": 0.1823,
+     "ireland": 0.1681,
+     "scotland": 0.1596,
+     "virginia": 0.1342,
+     "new_england": 0.1877,
+     "ohio": 0.1721
+    },
+    "other_spelling_groups": {
+     "near_east": 0.2225,
+     "africa": 0.1704,
+     "germany": 0.0689,
+     "france": 0.1821,
+     "spanish_america": 0.1144,
+     "russia": 0.1133,
+     "india": 0.1328,
+     "spain_portugal": 0.1716,
+     "italy": 0.2063
+    },
+    "english_groups_at_or_above_local": 0,
+    "excess": 0.0441,
+    "first_among_english_groups": true
+   }
+  },
+  "morse_1821": {
+   "entries": 22164,
+   "groups_scored": 15,
+   "known_answer_planted": {
+    "draws": 20,
+    "new_york_first": 20,
+    "passed": true
+   },
+   "book_of_mormon": {
+    "local_share": 0.1765,
+    "english_groups": {
+     "pennsylvania": 0.1668,
+     "southern_states": 0.1611,
+     "scotland": 0.0868,
+     "new_england": 0.1512,
+     "england": 0.1612,
+     "ohio": 0.1563
+    },
+    "other_spelling_groups": {
+     "near_east": 0.1961,
+     "france": 0.2047,
+     "africa": 0.2098,
+     "spain_portugal": 0.1754,
+     "russia": 0.1114,
+     "germany": 0.1149,
+     "italy": 0.2267,
+     "india": 0.1563
+    },
+    "english_groups_at_or_above_local": 0,
+    "excess": 0.0178,
+    "first_among_english_groups": true
+   }
+  },
+  "morse_1823": {
+   "entries": 21689,
+   "groups_scored": 13,
+   "known_answer_planted": {
+    "draws": 20,
+    "new_york_first": 20,
+    "passed": true
+   },
+   "book_of_mormon": {
+    "local_share": 0.1732,
+    "english_groups": {
+     "pennsylvania": 0.1733,
+     "southern_states": 0.1604,
+     "ohio": 0.1747,
+     "new_england": 0.1407,
+     "england": 0.1963
+    },
+    "other_spelling_groups": {
+     "near_east": 0.2277,
+     "france": 0.1819,
+     "russia": 0.1414,
+     "germany": 0.1233,
+     "spain_portugal": 0.2149,
+     "italy": 0.2468,
+     "india": 0.1868
+    },
+    "english_groups_at_or_above_local": 3,
+    "excess": -0.0001,
+    "first_among_english_groups": false
+   }
+  }
+ },
+ "gazetteers_scored": [
+  "worcester_1823",
+  "morse_1821",
+  "morse_1823"
+ ],
+ "book_of_mormon": {
+  "new_york_first_in": {
+   "worcester_1823": true,
+   "morse_1821": true,
+   "morse_1823": false
+  },
+  "count": 2
+ },
+ "null": {
+  "ngram_kjv": {
+   "draws": 1000,
+   "count_distribution": {
+    "0": 634,
+    "1": 242,
+    "2": 98,
+    "3": 26
+   },
+   "at_least_2": 124,
+   "share_at_least": 0.124,
+   "share_at_least_95": [
+    0.105,
+    0.1459
+   ],
+   "at_least_the_books_count": 124,
+   "share_at_least_the_books_count": 0.124,
+   "new_york_first_share_by_gazetteer": {
+    "worcester_1823": 0.153,
+    "morse_1821": 0.087,
+    "morse_1823": 0.276
+   }
+  },
+  "literary_coinages": {
+   "draws": 1000,
+   "count_distribution": {
+    "0": 488,
+    "1": 400,
+    "2": 93,
+    "3": 19
+   },
+   "at_least_2": 112,
+   "share_at_least": 0.112,
+   "share_at_least_95": [
+    0.0939,
+    0.1331
+   ],
+   "at_least_the_books_count": 112,
+   "share_at_least_the_books_count": 0.112,
+   "new_york_first_share_by_gazetteer": {
+    "worcester_1823": 0.034,
+    "morse_1821": 0.138,
+    "morse_1823": 0.471
+   }
+  },
+  "kjv_places": {
+   "draws": 1000,
+   "count_distribution": {
+    "0": 369,
+    "1": 298,
+    "2": 217,
+    "3": 116
+   },
+   "at_least_2": 333,
+   "share_at_least": 0.333,
+   "share_at_least_95": [
+    0.3045,
+    0.3628
+   ],
+   "at_least_the_books_count": 333,
+   "share_at_least_the_books_count": 0.333,
+   "new_york_first_share_by_gazetteer": {
+    "worcester_1823": 0.3,
+    "morse_1821": 0.304,
+    "morse_1823": 0.476
+   }
+  }
+ },
+ "config_sha256": "708e0a5654fd6322babc42edacf8aac036f05129caf59232ccebe7d899e93b1a",
+ "commit": "149f43f830a8755844a7b7a3d439b1cbff84d76b"
+}

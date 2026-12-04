@@ -4,6 +4,7 @@ import random
 
 import numpy as np
 
+from lab import placenames
 from lab.placenames import (
     close,
     entry_keys,
@@ -67,3 +68,33 @@ def test_length_matched_and_percentile():
     assert sorted(map(len, got)) == [3, 4, 5] or sorted(map(len, got)) == [2, 3, 5]
     assert percentile(0.5, [0.1, 0.2, 0.5, 0.9]) == 62.5
     assert percentile(1.0, list(np.linspace(0, 0.9, 10))) == 100.0
+
+
+def test_split_row_reads_holleys_two_columns():
+    assert placenames.split_row("Monroe Moroni")["book_of_mormon"] == "Moroni"
+    r = placenames.split_row("Rama * Ramah")
+    assert (r["modern"], r["book_of_mormon"], r["canada_mark"]) == ("Rama", "Ramah", True)
+    r = placenames.split_row("Oneida Castle Onidah, Hill")
+    assert (r["modern"], r["book_of_mormon"]) == ("Oneida Castle", "Onidah, Hill")
+
+
+def test_on_reading_matches_a_main_word():
+    read = ["Lake Erie", "Moravianton", "Kishkiminetas Jct."]
+    assert placenames.on_reading("Moraviantown", read, 0.15)
+    assert placenames.on_reading("Kishkiminetas", read, 0.15)
+    assert not placenames.on_reading("Monroe", read, 0.15)
+
+
+def test_kappa_and_wilson():
+    assert placenames.kappa([True, False, True, False], [True, False, True, False]) == 1.0
+    assert placenames.kappa([True, True, False, False], [True, False, True, False]) == 0.0
+    lo, hi = placenames.wilson(50, 1000)
+    assert lo < 0.05 < hi
+
+
+def test_period_share_table_counts_keys_with_a_match_in_the_draw():
+    w = {"generic_words": [], "min_word_len": 3, "period_sample": 2, "period_draws": 3}
+    entries = [("Alma", "a"), ("Boaz", "a"), ("Zarah", "b"), ("Quill", "b")]
+    sets = {"x": [placenames.key("alma"), placenames.key("zarah")], "y": [placenames.key("nope")]}
+    t = placenames.period_share_table(entries, sets, 0.0, w, random.Random(1))
+    assert t["a"]["x"] == 0.5 and t["b"]["x"] == 0.5 and t["a"]["y"] == 0.0

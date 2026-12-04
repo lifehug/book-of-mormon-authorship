@@ -23,6 +23,9 @@ Usage::
     python -m lab.placenames cache    # read GeoNames once -> data/corpus/lab/placenames/ (30 s)
     python -m lab.placenames check    # known-answer checks only (3 min)
     python -m lab.placenames run      # -> data/lab/setting/placenames/result.json (4 min)
+    python -m lab.placenames lean     # loose-rule lean, null lists -> result_lean.json (10 min)
+    python -m lab.placenames holley-read --model sonnet   # a model reads Holley's maps (2 min)
+    python -m lab.placenames holley   # Holley's printed list against his maps -> result_holley.json
 """
 
 from __future__ import annotations
@@ -36,8 +39,10 @@ import math
 import random
 import re
 import subprocess
+import time
 import zipfile
 from collections import Counter
+from pathlib import Path
 
 import numpy as np
 import pyarrow.compute as pc
@@ -985,11 +990,483 @@ def run(cfg: dict, check_only: bool = False) -> dict:
     return res
 
 
+# ------------------------------------------------------------------ What's left (2026-12-04)
+# Card addendum: data/private/lab/owner/2026-12-04-place-names-whats-left/card.md.
+
+HOLLEY_DIR = Path("data/private/lab/sources/holley")
+HOLLEY_READS = Path("data/private/lab/owner/2026-12-04-place-names-whats-left")
+HOLLEY_MAPS = {"figure_1_modern": "Holley1.JPG", "figure_2_book_of_mormon": "Holley2.JPG"}
+MAP_PROMPT = (
+    "Open the image file {path} with the Read tool. It is a map. List every place name printed "
+    "on it (towns, lakes, rivers, regions, lands, seas, hills), exactly as printed, one per line, "
+    "each line starting with '- '. Include names in insets. No other text."
+)
+
+
+def main_run_thresholds() -> dict:
+    """The strict and loose thresholds the main run chose (known answer (a))."""
+    r = json.loads((OUT / "result.json").read_text())
+    return r["known_answer"]["variant_spellings"]["thresholds"]
+
+
+def lean(cfg: dict) -> dict:
+    """How often a list of 57 names with no tie to New York puts New York first among the
+    English-spelling groups in at least two of the three national gazetteers (loose rule)."""
+    w = cfg["lab"]["placenames"]
+    lw = w["lean"]
+    rng = random.Random(lw["seed"])
+    t = main_run_thresholds()[lw["rule"]]
+    res: dict = {"settings": lw, "threshold": t, "not_attempted": {}}
+    ncfg = copy.deepcopy(cfg)
+    ncfg["lab"]["names"]["invented_min_count"].update(w["invented_min_count"])
+    ref, missing, english = names.reference_sets(ncfg)
+    res["not_attempted"].update(missing)
+    kjv = set(ref["kjv"])
+    real = kjv | set(ref.get("classical", [])) | set(ref.get("census_1790", []))
+    world, ny, missing = period_sources(cfg)
+    res["not_attempted"].update(missing)
+    world = {g: e for g, e in world.items() if g in lw["gazetteers"]}
+    bom = sorted({key(n) for n in bom_places(cfg, english, kjv)["places"]})
+    lengths = [len(k) for k in bom]
+    inv = names.invented_sets(ncfg, english, real)
+    pools = {
+        "ngram_kjv": sorted({key(n) for n in ngram_names(ref["kjv"], w, rng)}),
+        "literary_coinages": sorted({key(n) for lst in inv.values() for n in lst}),
+        "kjv_places": sorted({key(n) for n in kjv_places(english)}),
+    }
+    pools = {k: v for k, v in pools.items() if k in lw["pools"]}
+    res["pool_sizes"] = {k: len(v) for k, v in pools.items()}
+    res["book_of_mormon_keys"] = len(bom)
+    generic = set(w["generic_words"])
+    both = set()
+    for src in ("spafford_1813", "spafford_1824"):
+        ks = {k for h in ny.get(src, []) for k in entry_keys(h, generic, w["min_word_len"])}
+        both = ks if not both else both & ks
+    one_word = {key(h) for h in ny.get("spafford_1824", []) if h.isalpha()}
+    pool = sorted(k for k in both & one_word if len(k) >= w["planted_min_len"] and k not in english)
+    sets: dict[str, list[str]] = {"book_of_mormon": bom}
+    for i in range(w["planted_draws"]):
+        sets[f"_planted_{i}"] = [one_edit(k, rng) for k in rng.sample(pool, w["planted_size"])]
+    for name, p in pools.items():
+        for i in range(lw["draws"]):
+            sets[f"{name}_{i}"] = length_matched(p, lengths, rng)
+    firsts: dict[str, dict[str, bool]] = {s: {} for s in sets}
+    res["gazetteers"] = {}
+    for gaz, entries in world.items():
+        table = period_share_table(entries, sets, t, w, rng)
+        planted = [
+            period_rank(table, s, w)["first_among_english_groups"]
+            for s in sets
+            if s.startswith("_planted_")
+        ]
+        ok = bool(planted) and sum(planted) / len(planted) >= w["planted_bar"]
+        res["gazetteers"][gaz] = {
+            "entries": len(entries),
+            "groups_scored": len(table),
+            "known_answer_planted": {
+                "draws": len(planted),
+                "new_york_first": sum(planted),
+                "passed": ok,
+            },
+        }
+        if not ok:
+            res["gazetteers"][gaz]["stopped"] = "planted check missed its bar; not scored"
+            continue
+        for s in sets:
+            firsts[s][gaz] = period_rank(table, s, w)["first_among_english_groups"]
+        res["gazetteers"][gaz]["book_of_mormon"] = period_rank(table, "book_of_mormon", w)
+    scored = [g for g in world if "stopped" not in res["gazetteers"][g]]
+    res["gazetteers_scored"] = scored
+    if len(scored) < len(lw["gazetteers"]):
+        res["stopped"] = "a gazetteer missed the planted check; the 2-of-3 count is not made"
+        return res
+    book_n = sum(firsts["book_of_mormon"].values())
+    res["book_of_mormon"] = {"new_york_first_in": firsts["book_of_mormon"], "count": book_n}
+    res["null"] = {}
+    for name in pools:
+        counts = [sum(firsts[f"{name}_{i}"].values()) for i in range(lw["draws"])]
+        n = len(counts)
+        at_least = sum(c >= lw["first_in_at_least"] for c in counts)
+        res["null"][name] = {
+            "draws": n,
+            "count_distribution": {str(k): counts.count(k) for k in range(len(scored) + 1)},
+            "at_least_" + str(lw["first_in_at_least"]): at_least,
+            "share_at_least": round(at_least / n, 4),
+            "share_at_least_95": wilson(at_least, n),
+            "at_least_the_books_count": sum(c >= book_n for c in counts),
+            "share_at_least_the_books_count": round(sum(c >= book_n for c in counts) / n, 4),
+            "new_york_first_share_by_gazetteer": {
+                g: round(sum(firsts[f"{name}_{i}"][g] for i in range(n)) / n, 4) for g in scored
+            },
+        }
+    return res
+
+
+def wilson(k: int, n: int, z: float = 1.96) -> list[float]:
+    """95% Wilson interval for k of n."""
+    if not n:
+        return [0.0, 0.0]
+    p = k / n
+    d = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / d
+    h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
+    return [round(max(0.0, c - h), 4), round(min(1.0, c + h), 4)]
+
+
+def period_share_table(entries, sets: dict[str, list[str]], t: float, w: dict, rng) -> dict:
+    """``period_scores`` for one gazetteer, vectorised for thousands of name sets: for each group
+    and draw of ``period_sample`` entries, which query keys have a match among the drawn entries;
+    a set's share is the mean over its keys, averaged over draws."""
+    generic = set(w["generic_words"])
+    queries = sorted({k for ks in sets.values() for k in ks})
+    qpos = {k: i for i, k in enumerate(queries)}
+    ekeys = [entry_keys(h, generic, w["min_word_len"]) for h, _g in entries]
+    uniq = sorted({k for ks in ekeys for k in ks})
+    pos = {k: i for i, k in enumerate(uniq)}
+    by_key: dict[int, list[int]] = {}
+    for e, ks in enumerate(ekeys):
+        for k in ks:
+            by_key.setdefault(pos[k], []).append(e)
+    m = match_ids(queries, uniq, t)
+    qhit = [
+        np.unique([e for i in ids for e in by_key.get(int(i), [])]).astype(np.int64) for ids in m
+    ]
+    flat = np.concatenate(qhit) if qhit else np.zeros(0, dtype=np.int64)
+    starts = np.cumsum([0] + [len(x) for x in qhit])[:-1]
+    has = np.array([len(x) > 0 for x in qhit])
+    names_ = list(sets)
+    width = max(len(v) for v in sets.values())
+    idx = np.full((len(names_), width), -1, dtype=np.int64)
+    for r, s in enumerate(names_):
+        idx[r, : len(sets[s])] = [qpos[k] for k in sets[s]]
+    valid = idx >= 0
+    groups: dict[str, list[int]] = {}
+    for e, (_h, g) in enumerate(entries):
+        if g is not None and ekeys[e]:
+            groups.setdefault(g, []).append(e)
+    table = {}
+    for g, members in groups.items():
+        if len(members) < w["period_sample"]:
+            continue
+        acc = np.zeros(len(names_))
+        for _ in range(w["period_draws"]):
+            chosen = np.zeros(len(entries), dtype=bool)
+            chosen[rng.sample(members, w["period_sample"])] = True
+            hitq = np.zeros(len(queries), dtype=bool)
+            if len(flat):
+                sums = np.add.reduceat(chosen[flat].astype(np.int64), starts[has])
+                hitq[has] = sums > 0
+            acc += (hitq[np.where(valid, idx, 0)] & valid).sum(1) / valid.sum(1)
+        table[g] = dict(zip(names_, np.round(acc / w["period_draws"], 4).tolist(), strict=True))
+    return {g: v for g, v in table.items()}
+
+
+def holley_list() -> list[dict]:
+    """Holley's printed list "Modern Maps / Book of Mormon" (3rd ed. pp. 62-63), by rule."""
+    import html as _html
+
+    raw = (HOLLEY_DIR / "vernP3.htm").read_text(errors="replace")
+    text = _html.unescape(re.sub(r"<[^>]+>", " ", raw))
+    lines = [re.sub(r"\s+", " ", x).strip() for x in text.splitlines()]
+    rows, on = [], False
+    for ln in lines:
+        if ln == "Modern Maps Book of Mormon":
+            on = True
+            continue
+        if not on or not ln or ln.startswith("-") or ln.startswith("[") or re.search(r"\d", ln):
+            continue
+        if ln.startswith("City of") or len(ln) > 60:
+            on = False
+            continue
+        m = re.match(r"^(.*?)\s*(\*)?\s+((?:[A-Z][\w-]+)(?:,? [\w ,-]+)?)$", ln)
+        if not m:
+            continue
+        rows.append(ln)
+    return [split_row(r) for r in rows]
+
+
+SPLITS = {  # Holley's rows whose column break the e-text's spacing does not show
+    "Agathe, Saint * Ogath": ("Agathe, Saint", "Ogath"),
+    "Ephrem, Saint * Ephraim, Hill": ("Ephrem, Saint", "Ephraim, Hill"),
+    "Noah Lake Noah, Land of": ("Noah Lake", "Noah, Land of"),
+    "Oneida Castle Onidah, Hill": ("Oneida Castle", "Onidah, Hill"),
+    "Ripple Lake * Ripliancum, Waters of": ("Ripple Lake", "Ripliancum, Waters of"),
+    "lands of the Minonion Land of Minon": ("lands of the Minonion", "Land of Minon"),
+    "Tenecum (Tecumsah) * Teancum": ("Tenecum (Tecumsah)", "Teancum"),
+    "Moraviantown * Morianton": ("Moraviantown", "Morianton"),
+}
+
+
+def split_row(line: str) -> dict:
+    canada = "*" in line
+    if line in SPLITS:
+        modern, book = SPLITS[line]
+    else:
+        parts = line.replace("*", " ").split()
+        modern, book = " ".join(parts[:-1]), parts[-1]
+        if len(parts) == 3 and parts[1][0].isupper() and "-" not in parts[2]:
+            modern, book = parts[0], " ".join(parts[1:])
+        if len(parts) == 2:
+            modern, book = parts
+    return {"row": line, "modern": modern, "book_of_mormon": book, "canada_mark": canada}
+
+
+def name_words(name: str) -> list[str]:
+    stop = {
+        "saint",
+        "lake",
+        "hill",
+        "land",
+        "of",
+        "waters",
+        "the",
+        "lands",
+        "castle",
+        "city",
+        "county",
+        "valley",
+        "jct",
+        "r",
+        "river",
+    }
+    return [names.norm(x) for x in re.findall(r"[A-Za-z]+", name) if names.norm(x) not in stop]
+
+
+def on_reading(name: str, read: list[str], t: float) -> bool:
+    """A list name is on a map reading when one of its main words matches a word printed there."""
+    ws = [key(x) for x in name_words(name) if len(x) >= 3]
+    got = {key(x) for r in read for x in name_words(r) if len(x) >= 3}
+    return any(close(a, b, t) for a in ws for b in got)
+
+
+def _claude_read(prompt: str, model: str, image_dir: Path) -> str | None:
+    """One reading with the Read tool allowed (images); None on a transient failure."""
+    from semantic.skeleton import _TRANSIENT
+
+    try:
+        done = subprocess.run(
+            [
+                "claude",
+                "-p",
+                "--model",
+                model,
+                "--system-prompt",
+                "You follow instructions exactly.",
+                "--tools",
+                "Read",
+                "--allowedTools",
+                "Read",
+                "--add-dir",
+                str(image_dir.resolve()),
+                "--strict-mcp-config",
+                "--disable-slash-commands",
+                "--setting-sources",
+                "",
+                prompt,
+            ],
+            capture_output=True,
+            text=True,
+            timeout=300,
+            stdin=subprocess.DEVNULL,
+        )
+    except Exception:  # noqa: BLE001
+        return None
+    text = done.stdout.strip()
+    if not text or done.returncode != 0 or (_TRANSIENT.search(text) and len(text) < 300):
+        return None
+    return text
+
+
+def holley_read(model: str, tries: int = 3) -> dict:
+    """One model's reading of each map; unreadable replies set aside and asked again."""
+    answers = HOLLEY_READS / f"map_reads_{model}.jsonl"
+    unreadable = HOLLEY_READS / f"map_reads_{model}_unreadable.jsonl"
+    done = {}
+    if answers.exists():
+        done = {json.loads(x)["id"]: json.loads(x) for x in answers.read_text().splitlines() if x}
+    for fig, fname in HOLLEY_MAPS.items():
+        if fig in done:
+            continue
+        path = (HOLLEY_DIR / fname).resolve()
+        for _ in range(tries):
+            reply = _claude_read(MAP_PROMPT.format(path=path), model, HOLLEY_DIR)
+            if reply is None:
+                time.sleep(30)
+                continue  # transient: never recorded
+            names_read = [
+                x.strip()[2:].strip() for x in reply.splitlines() if x.strip().startswith("- ")
+            ]
+            if not names_read:
+                with out(unreadable).open("a") as fh:
+                    fh.write(json.dumps({"id": fig, "model": model, "reply": reply}) + "\n")
+                continue
+            rec = {"id": fig, "model": model, "names": names_read}
+            with out(answers).open("a") as fh:
+                fh.write(json.dumps(rec) + "\n")
+            done[fig] = rec
+            break
+    return done
+
+
+def kappa(a: list[bool], b: list[bool]) -> float | None:
+    n = len(a)
+    if not n:
+        return None
+    po = sum(x == y for x, y in zip(a, b, strict=True)) / n
+    pa, pb = sum(a) / n, sum(b) / n
+    pe = pa * pb + (1 - pa) * (1 - pb)
+    return round((po - pe) / (1 - pe), 3) if pe < 1 else None
+
+
+def holley(cfg: dict) -> dict:
+    w = cfg["lab"]["placenames"]
+    hw = w["holley"]
+    th = main_run_thresholds()
+    rows = holley_list()
+    res: dict = {
+        "source": "Holley, Book of Mormon Authorship, 3rd ed. (1992), e-text pp. 62-63 and "
+        "Figures 1-2 (Spalding Research Project); private copy",
+        "reading": "simulated reading by an AI model ("
+        + ", ".join(hw["models"])
+        + "), not a person",
+        "list_rows": len(rows),
+    }
+    reads = {}
+    for model in hw["models"]:
+        f = HOLLEY_READS / f"map_reads_{model}.jsonl"
+        got = (
+            {json.loads(x)["id"]: json.loads(x) for x in f.read_text().splitlines() if x}
+            if f.exists()
+            else {}
+        )
+        if set(got) != set(HOLLEY_MAPS):
+            res.setdefault("not_attempted", {})[model] = "not attempted: map reading not on disk"
+            continue
+        fig1 = got["figure_1_modern"]["names"]
+        known = [n for n in hw["known_answer_names"] if on_reading(n, fig1, th["strict"])]
+        lakes = all(on_reading(n, fig1, th["strict"]) for n in hw["known_answer_lakes"])
+        ok = lakes and len(known) >= hw["known_answer_min"]
+        res.setdefault("known_answer", {})[model] = {
+            "lakes_read": lakes,
+            "names_read": known,
+            "passed": ok,
+            "names_on_figure_1": len(fig1),
+            "names_on_figure_2": len(got["figure_2_book_of_mormon"]["names"]),
+        }
+        if ok:
+            reads[model] = got
+    fair = {(names.norm(m), names.norm(b.split("-")[0])) for m, b, _ in HOLLEY}
+    fair_modern = {names.norm(m) for m, _b, _ in HOLLEY}
+    fair_book = {names.norm(b) for _m, b, _ in HOLLEY}
+    world, ny, _missing = period_sources(cfg)
+    generic = set(w["generic_words"])
+    period_all = {
+        src: {k for h, _g in entries for k in entry_keys(h, generic, w["min_word_len"])}
+        for src, entries in world.items()
+    }
+    for src, heads in ny.items():
+        period_all.setdefault(src, set()).update(
+            k for h in heads for k in entry_keys(h, generic, w["min_word_len"])
+        )
+    out_rows = []
+    for r in rows:
+        mk = [key(x) for x in name_words(r["modern"]) if len(x) >= w["min_word_len"]]
+        bk = [key(x) for x in name_words(r["book_of_mormon"]) if len(x) >= 2]
+        row = {
+            "modern": r["modern"],
+            "book_of_mormon": r["book_of_mormon"],
+            "canada_mark": r["canada_mark"],
+            "in_fairs_29": any(names.norm(x) in fair_modern for x in name_words(r["modern"]))
+            or any(names.norm(x) in fair_book for x in name_words(r["book_of_mormon"])),
+            "passes_strict": any(close(a, b, th["strict"]) for a in mk for b in bk),
+            "passes_loose": any(close(a, b, th["loose"]) for a in mk for b in bk),
+            "modern_in_period_gazetteers": sorted(
+                s for s, v in period_all.items() if any(k in v for k in mk)
+            ),
+            "on_maps": {},
+        }
+        for model, got in reads.items():
+            m1 = on_reading(r["modern"], got["figure_1_modern"]["names"], th["strict"])
+            m2 = on_reading(
+                r["book_of_mormon"], got["figure_2_book_of_mormon"]["names"], th["strict"]
+            )
+            row["on_maps"][model] = {
+                "modern_on_figure_1": m1,
+                "book_on_figure_2": m2,
+                "both": m1 and m2,
+            }
+        out_rows.append(row)
+    res["rows"] = out_rows
+    res["fair_pairs"] = len(HOLLEY)
+    res["rows_in_fairs_29"] = sum(r["in_fairs_29"] for r in out_rows)
+    covered = set()
+    for m, b, _ in HOLLEY:
+        for r in out_rows:
+            if names.norm(m) in [names.norm(x) for x in name_words(r["modern"])] or names.norm(
+                b.split("-")[0]
+            ) in [names.norm(x) for x in name_words(r["book_of_mormon"])]:
+                covered.add((m, b))
+    res["fair_pairs_not_on_holleys_list"] = sorted(
+        f"{m} / {b}" for m, b, _ in HOLLEY if (m, b) not in covered
+    )
+    res["holleys_rows_not_in_fairs_29"] = [
+        f"{r['modern']} / {r['book_of_mormon']}" for r in out_rows if not r["in_fairs_29"]
+    ]
+    res["passes_strict"] = sum(r["passes_strict"] for r in out_rows)
+    res["passes_loose"] = sum(r["passes_loose"] for r in out_rows)
+    res["modern_in_period_gazetteers"] = sum(
+        bool(r["modern_in_period_gazetteers"]) for r in out_rows
+    )
+    res["on_maps"] = {}
+    for model in reads:
+        res["on_maps"][model] = {
+            k: sum(r["on_maps"][model][k] for r in out_rows)
+            for k in ("modern_on_figure_1", "book_on_figure_2", "both")
+        }
+    if len(reads) == 2:
+        a, b = list(reads)
+        agree = {}
+        for k in ("modern_on_figure_1", "book_on_figure_2", "both"):
+            xa = [r["on_maps"][a][k] for r in out_rows]
+            xb = [r["on_maps"][b][k] for r in out_rows]
+            agree[k] = {
+                "kappa": kappa(xa, xb),
+                "raw_agreement": round(
+                    sum(x == y for x, y in zip(xa, xb, strict=True)) / len(xa), 3
+                ),
+            }
+        res["agreement"] = agree
+        res["on_both_maps_by_both_readers"] = sum(
+            r["on_maps"][a]["both"] and r["on_maps"][b]["both"] for r in out_rows
+        )
+    del fair
+    return res
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["cache", "check", "run"])
+    ap.add_argument("cmd", choices=["cache", "check", "run", "lean", "holley-read", "holley"])
+    ap.add_argument("--model", default="sonnet")
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd in ("lean", "holley"):
+        res = lean(cfg) if a.cmd == "lean" else holley(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        name = "result_lean.json" if a.cmd == "lean" else "result_holley.json"
+        out(OUT / name).write_text(json.dumps(res, indent=1) + "\n")
+        print(
+            json.dumps({k: v for k, v in res.items() if k not in ("settings", "rows")}, indent=1)[
+                :5000
+            ]
+        )
+        return 0
+    if a.cmd == "holley-read":
+        got = holley_read(a.model)
+        print(json.dumps({k: len(v["names"]) for k, v in got.items()}))
+        return 0
     if a.cmd == "cache":
         build_cache(cfg)
         return 0
