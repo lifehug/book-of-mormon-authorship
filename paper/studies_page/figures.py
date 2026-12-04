@@ -323,7 +323,98 @@ def bom120c() -> str:
     )
 
 
-FIGURES = {"bom120": bom120, "bom120b": bom120b, "bom120c": bom120c}
+LABELS = {"therefore_wherefore": "therefore / wherefore", "whosoever_whoso": "whosoever / whoso",
+          "while_whilst": "while / whilst", "among_amongst": "among / amongst",
+          "toward_towards": "toward / towards", "said_unto_to": "said unto / said to",
+          "hath_has": "hath / has", "doth_does": "doth / does", "ye_you_subject": "ye / you",
+          "upon_on": "upon / on", "afterward_afterwards": "afterward / afterwards",
+          "spake_spoke": "spake / spoke", "saith_says": "saith / says"}  # fmt: skip
+GROUPS = [
+    ("library_600", "Long single-author books"),
+    ("translations", "Library translations"),
+    ("matched_originals", "Originals matched to them"),
+    ("bibles", "English Bibles"),
+]
+
+
+def bom120d() -> str:
+    """Every filler pair in the book, and how often other texts switch on two pairs."""
+    r = json.loads((MOSIAH / "fillers.json").read_text())
+    pairs = r["book"]["whole"]["pairs"]
+    bars, need = r["bars"], r["settings"]["min_uses"]
+    rows = sorted(pairs.items(), key=lambda kv: -kv[1]["dictation_order"]["sharpness"])
+    x0, bw, rh, top = 170, 360, 20, 30
+    h = top + rh * len(rows) + 24
+    out = [
+        f'<svg viewBox="0 0 640 {h}" width="100%" role="img" aria-label="How sharply each '
+        'filler-word pair switches in the Book of Mormon, in dictation order">'
+    ]
+    out.append(
+        f'<text x="{x0}" y="14" font-weight="700">How sharp the switch is, in dictation '
+        "order</text>"
+    )
+    for k, (name, v) in enumerate(rows):
+        d = v["dictation_order"]
+        y = top + k * rh
+        ok = d["n"] >= need
+        fill = (
+            W
+            if d["sharpness"] >= bars["lower"]["sharpness"] and ok
+            else ("var(--s1)" if ok else "var(--surface-2)")
+        )
+        out.append(
+            f'<text x="{x0 - 8}" y="{y + 13}" text-anchor="end" '
+            f'fill="{"var(--text)" if ok else "var(--text-3)"}">{LABELS.get(name, name)}'
+            "</text>"
+        )
+        out.append(
+            f'<rect x="{x0}" y="{y + 3}" width="{max(bw * d["sharpness"], 1):.1f}" '
+            f'height="13" fill="{fill}"/>'
+        )
+        note = f"{d['n']} uses" + ("" if ok else ", too few")
+        if name in ("therefore_wherefore", "whosoever_whoso"):
+            b = v["break"]
+            note += f", breaks in {b['book']}"
+        out.append(
+            f'<text x="{x0 + bw * max(d["sharpness"], 0) + 6:.1f}" y="{y + 13}" '
+            f'fill="var(--text-3)" font-size="11">{note}</text>'
+        )
+    for key in ("strict", "lower"):
+        bx = x0 + bw * bars[key]["sharpness"]
+        out.append(
+            f'<line x1="{bx:.1f}" x2="{bx:.1f}" y1="{top - 4}" y2="{h - 22}" '
+            'stroke="var(--text)" stroke-dasharray="2 3"/>'
+        )
+    out.append(
+        f'<text x="{x0}" y="{h - 6}" fill="var(--text-3)" font-size="11">0 = no change; '
+        "1 = a complete switch. Dashed lines: the two bars.</text>"
+    )
+    out.append("</svg>")
+    g = r["groups"]
+    trs = "".join(
+        f'<tr><td>{lab}</td><td class="num">{g[k]["main"]["all"]["texts"]}</td>'
+        f'<td class="num">{g[k]["main"]["all"]["lower_2+"][0]}</td></tr>'
+        for k, lab in GROUPS
+        if k in g
+    )
+    return (
+        '<figure class="fig"><h4>Not just two words: thirteen filler pairs</h4>'
+        '<p class="sub">Each pair of interchangeable words, checked the same way in every text. '
+        "Magenta: as sharp as the book's whoso switch or sharper.</p>"
+        + "".join(out)
+        + '<div class="tablewrap"><table><tr><th>Texts</th><th class="num">read</th>'
+        '<th class="num">with two sharp switches</th></tr>'
+        + trs
+        + '<tr><td><b>Book of Mormon</b></td><td class="num">1</td><td class="num"><b>yes</b>'
+        "</td></tr></table></div>"
+        "<figcaption>A pair is read where a text uses it at least "
+        f"{need} times. The four other texts with two sharp switches are all volumes by more "
+        "than one hand (two translators of Rabelais; Böhme's translators; Burnet's two halves; "
+        "Hooker bound with Walton's life of him).</figcaption></figure>"
+    )
+
+
+FIGURES = {"bom120": bom120, "bom120b": bom120b, "bom120c": bom120c, "bom120d": bom120d}
 
 
 def _figure(name: str) -> str:

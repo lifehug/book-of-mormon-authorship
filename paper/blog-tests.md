@@ -219,17 +219,37 @@ a collection of Thomas Paine's political writings (1819), is weaker on both coun
 translators, also no. Ten English Bibles were read the same way, nine of them by single translators
 (Charles Thomson 1808, Robert Young 1862, Julia Smith 1876, Isaac Leeser 1853 and others), along
 with 83 long works the library's catalogue marks as translations. None comes close. The two real
-shifts that turned up follow something else. Julia Smith's Bible changes between the Old Testament
-and the New, so it tracks the source language. The King James Bible's habit follows the six
-companies of translators who divided the books among them, not the order of the books and not the
-original authors.
+shifts that turned up follow something else. Julia Smith's Bible changes near the turn from the Old
+Testament to the New, where her source language changes. The King James Bible's habit follows the
+six companies of translators who divided the books among them, not the order of the books and not
+the original authors.
 
 <!-- fig:bom120c -->
 
+**Not just these two words.** "Therefore" and "wherefore" are filler words, and so are "whoso" and
+"whosoever". A fair test should not pick the two pairs that happen to switch in this book and ask
+only about those. So the same check ran on a fixed list of thirteen interchangeable filler pairs,
+chosen before anything was counted: "therefore/wherefore", "whosoever/whoso", "while/whilst",
+"among/amongst", "toward/towards", "said unto/said to", "hath/has", "doth/does", "ye/you",
+"upon/on", "afterward/afterwards", "spake/spoke", "saith/says". Every text was read the same way:
+the book, the ten Bibles, 236 library translations, and 600 long books by single authors. A pair
+counts as switching sharply if it changes at least as sharply as the book's "whoso" switch.
+
+In the book, eleven of the thirteen are used often enough to read, and only the two already known
+switch sharply. The others stay level or drift a little. Among other texts, two sharp switches are
+rare: 2 of 600 single-author books, 2 of 236 translations, none of the Bibles. And each of those
+four is a volume put together by more than one hand: Rabelais by two translators, with the break
+where one hands over to the other; Böhme's works by several; Burnet's *Theory of the Earth*, whose
+halves came out separately; Hooker's works bound with Walton's life of him. Translators' habits do
+drift, sometimes several at once at a pause in the work, but gently.
+
+<!-- fig:bom120d -->
+
 **What it means, and what it doesn't.** The habit changes in the order the book was dictated, not by
 the writers it names, and two separate word habits do it at two points in the spring of 1829. That
-rules out the ancient narrators' own habits showing through into the English. It does not decide
-between the two readings. Both expect a switch in dictation order, because on both the English came
+rules out the ancient narrators' own habits showing through into the English. Checked on thirteen
+filler pairs, not just the two that switch, the book is still rare: two sharp switches turn up
+otherwise only in books made by more than one hand. It does not decide between the two readings. Both expect a switch in dictation order, because on both the English came
 through Joseph Smith in that order, and his revelations switch with it. And a switch this sharp is
 rare for authors and for translators alike, so neither comparison makes it ordinary for one reading
 and odd for the other. The translations could not settle it fully, because every full Bible took
@@ -254,6 +274,8 @@ expected to agree.
   `data/lab/reruns/mosiah_priority/whoso.json`
 - The Bibles and library translations: `python -m lab.wherefore translators` →
   `data/lab/reruns/mosiah_priority/translators.json`
+- The thirteen filler pairs in every text: `python -m lab.wherefore fillers` →
+  `data/lab/reruns/mosiah_priority/fillers.json`
 - Settings: the `wherefore` block of `config/preregistered.yaml`. Revelation Book 1 is a Joseph
   Smith Papers transcript, kept private; `docs/replication.md` says how to get the same access.
 
