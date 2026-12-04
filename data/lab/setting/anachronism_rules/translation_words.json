@@ -1,0 +1,4182 @@
+{
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-137 translation words).",
+ "check": {
+  "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-137 translation words).",
+  "answers": {
+   "check": {
+    "jobs": 12,
+    "answered": 12,
+    "open": 0,
+    "unreadable": 0
+   },
+   "agree": {
+    "jobs": 46,
+    "answered": 46,
+    "open": 0,
+    "unreadable": 0
+   }
+  },
+  "right": 47,
+  "of": 48,
+  "per_answer": {
+   "YES": [
+    24,
+    24
+   ],
+   "NO": [
+    23,
+    24
+   ]
+  },
+  "misses": [
+   {
+    "item": "rice",
+    "key": "NO",
+    "answer": "YES"
+   }
+  ],
+  "bar": 43,
+  "bar_per_answer": 20,
+  "items_passed": true,
+  "agreement": {
+   "items": 102,
+   "kappa": 0.6684,
+   "observed": 0.8431,
+   "bar": 0.6,
+   "model": "opus",
+   "complete": true
+  },
+  "passed": true
+ },
+ "answers": {
+  "jobs": 613,
+  "answered": 613,
+  "open": 0,
+  "unreadable": 0
+ },
+ "texts": {
+  "kjv_ot_histories": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "things": {
+    "before": 27,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 6.43,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     3.1,
+     10.48
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:YES": 6,
+    "TRANSLATION_WORD:YES": 21
+   },
+   "top_items": [
+    {
+     "item": "brass",
+     "answer": "YES",
+     "n": 5
+    },
+    {
+     "item": "camels",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "money",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "king of the philistines",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "hazel",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "chesnut tree",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "milch camels",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "colts",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "brasen grate",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "lookingglasses",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "brasen sockets",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "jubile",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "corn",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "standing corn",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "bow of steel",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "fir",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "molten brass",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "college",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "pillars of brass",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "brasen sea",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "king of the philistines",
+     "native": "canaanite city-state ruler of gerar (tel",
+     "n": 1
+    },
+    {
+     "item": "hazel",
+     "native": "almond (hebrew luz, prunus dulcis)",
+     "n": 1
+    },
+    {
+     "item": "chesnut tree",
+     "native": "plane tree (hebrew 'armon, platanus orientalis)",
+     "n": 1
+    },
+    {
+     "item": "camels",
+     "native": "dromedary camel",
+     "n": 1
+    },
+    {
+     "item": "camels",
+     "native": "domestic dromedary (attested in near eastern",
+     "n": 1
+    },
+    {
+     "item": "milch camels",
+     "native": "nursing she-camels (dromedaries kept for milk)",
+     "n": 1
+    },
+    {
+     "item": "colts",
+     "native": "young camels, or donkey foals",
+     "n": 1
+    },
+    {
+     "item": "brass",
+     "native": "bronze or copper (hebrew nehoshet)",
+     "n": 1
+    },
+    {
+     "item": "brasen grate",
+     "native": "bronze or copper grating or mesh",
+     "n": 1
+    },
+    {
+     "item": "lookingglasses",
+     "native": "polished bronze hand mirrors (egyptian)",
+     "n": 1
+    },
+    {
+     "item": "brasen sockets",
+     "native": "bronze or copper pillar bases",
+     "n": 1
+    },
+    {
+     "item": "brass",
+     "native": "bronze (copper-alloy metal, as in hebrew",
+     "n": 1
+    },
+    {
+     "item": "jubile",
+     "native": "mesopotamian royal debt-release and land-restoration edicts",
+     "n": 1
+    },
+    {
+     "item": "money",
+     "native": "silver by weight (hacksilver/ingots) used as",
+     "n": 1
+    },
+    {
+     "item": "corn",
+     "native": "barley or wheat (cereal grain)",
+     "n": 1
+    }
+   ]
+  },
+  "josephus_antiquities_1_11": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 121,
+   "words_scored": 36300,
+   "things": {
+    "before": 23,
+    "after": 2
+   },
+   "per_10k": {
+    "before": 6.34,
+    "after": 0.55
+   },
+   "ci95_per_10k": {
+    "before": [
+     3.58,
+     9.09
+    ],
+    "after": [
+     0.0,
+     1.38
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 2,
+    "IN_THE_STORY:YES": 14,
+    "TRANSLATION_WORD:YES": 7
+   },
+   "top_items": [
+    {
+     "item": "senate",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "hexameter verse",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "brass",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "camels' hair",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "bases of brass",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "tabernacle",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "athenian choas",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "holy city",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "sanhedrim",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "seven judges",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "high priest",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "public senate",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "mules",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "crosses",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "machines",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "bridge of boats",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "trimeters",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "pentameters",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "sextaries",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "traffic cities",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "hexameter verse",
+     "native": "hebrew/ugaritic poetic verse in stressed parallel",
+     "n": 1
+    },
+    {
+     "item": "brass",
+     "native": "copper or bronze (copper alloy), well",
+     "n": 1
+    },
+    {
+     "item": "camels' hair",
+     "native": "goat hair (spun and woven for",
+     "n": 1
+    },
+    {
+     "item": "bases of brass",
+     "native": "bronze (copper-alloy) column bases, as in",
+     "n": 1
+    },
+    {
+     "item": "tabernacle",
+     "native": "portable tent-shrine (mishkan), cf. attested tent",
+     "n": 1
+    },
+    {
+     "item": "holy city",
+     "native": "jerusalem, the temple city",
+     "n": 1
+    },
+    {
+     "item": "sanhedrim",
+     "native": "council of elders or judges in",
+     "n": 1
+    },
+    {
+     "item": "seven judges",
+     "native": "a local court of judges or",
+     "n": 1
+    },
+    {
+     "item": "high priest",
+     "native": "chief priest (ugaritic rb khnm; israelite",
+     "n": 1
+    },
+    {
+     "item": "senate",
+     "native": "council of elders (hebrew zeqenim)",
+     "n": 1
+    },
+    {
+     "item": "senate",
+     "native": "council of elders (zeqenim) of israel",
+     "n": 1
+    },
+    {
+     "item": "public senate",
+     "native": "council of elders of israel (assembly",
+     "n": 1
+    },
+    {
+     "item": "mules",
+     "native": "mule (donkey-horse hybrid), attested in the",
+     "n": 1
+    },
+    {
+     "item": "crosses",
+     "native": "stakes or poles for impaling or",
+     "n": 1
+    },
+    {
+     "item": "machines",
+     "native": "siege engines (battering rams, siege ramps,",
+     "n": 1
+    }
+   ]
+  },
+  "pope_iliad": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "things": {
+    "before": 66,
+    "after": 4
+   },
+   "per_10k": {
+    "before": 15.71,
+    "after": 0.95
+   },
+   "ci95_per_10k": {
+    "before": [
+     11.9,
+     20.0
+    ],
+    "after": [
+     0.24,
+     1.9
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 2,
+    "IN_THE_STORY:YES": 4,
+    "TRANSLATION_WORD:NO": 2,
+    "TRANSLATION_WORD:YES": 58
+   },
+   "top_items": [
+    {
+     "item": "steel",
+     "answer": "YES",
+     "n": 11
+    },
+    {
+     "item": "brass",
+     "answer": "YES",
+     "n": 8
+    },
+    {
+     "item": "faulchion",
+     "answer": "YES",
+     "n": 5
+    },
+    {
+     "item": "tyrant",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "gorgon",
+     "answer": "NO",
+     "n": 2
+    },
+    {
+     "item": "falchion",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "hell",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "vassals",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "cutlace",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "silken shade",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "athenian phalanx",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "heaps of brass",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "brass arms",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "arch'd columns",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "marble",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "domes",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "minerva's fane",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "beechen shade",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "spires",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "steel",
+     "answer": "NO",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "brass",
+     "native": "bronze (copper-tin alloy; greek chalkos)",
+     "n": 2
+    },
+    {
+     "item": "steel",
+     "native": "bronze sword or spear blade",
+     "n": 2
+    },
+    {
+     "item": "tyrant",
+     "native": "the mycenaean king (wanax), an autocratic",
+     "n": 1
+    },
+    {
+     "item": "vassals",
+     "native": "subordinate chieftains and retainers bound to",
+     "n": 1
+    },
+    {
+     "item": "cutlace",
+     "native": "bronze short sword or dagger (naue",
+     "n": 1
+    },
+    {
+     "item": "steel",
+     "native": "bronze (the helmet and blade metal)",
+     "n": 1
+    },
+    {
+     "item": "faulchion",
+     "native": "bronze sword (naue ii type or",
+     "n": 1
+    },
+    {
+     "item": "silken shade",
+     "native": "linen or woolen head veil (kalyptra)",
+     "n": 1
+    },
+    {
+     "item": "athenian phalanx",
+     "native": "close-ranked mycenaean infantry/spearmen battle line (massed",
+     "n": 1
+    },
+    {
+     "item": "faulchion",
+     "native": "bronze slashing sword (naue ii type)",
+     "n": 1
+    },
+    {
+     "item": "steel",
+     "native": "bronze spearhead (the poem's chalkos, bronze",
+     "n": 1
+    },
+    {
+     "item": "steel",
+     "native": "iron (rare, prized metal) or bronze",
+     "n": 1
+    },
+    {
+     "item": "heaps of brass",
+     "native": "bronze (copper-alloy) ingots and goods",
+     "n": 1
+    },
+    {
+     "item": "brass arms",
+     "native": "bronze armor and weapons (e.g. dendra",
+     "n": 1
+    },
+    {
+     "item": "arch'd columns",
+     "native": "wooden porch columns of mycenaean palace",
+     "n": 1
+    }
+   ]
+  },
+  "pope_odyssey": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "things": {
+    "before": 46,
+    "after": 2
+   },
+   "per_10k": {
+    "before": 10.95,
+    "after": 0.48
+   },
+   "ci95_per_10k": {
+    "before": [
+     8.1,
+     14.29
+    ],
+    "after": [
+     0.0,
+     1.19
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 1,
+    "IN_THE_STORY:YES": 3,
+    "TRANSLATION_WORD:NO": 1,
+    "TRANSLATION_WORD:YES": 41
+   },
+   "top_items": [
+    {
+     "item": "brass",
+     "answer": "YES",
+     "n": 6
+    },
+    {
+     "item": "dome",
+     "answer": "YES",
+     "n": 4
+    },
+    {
+     "item": "steel",
+     "answer": "YES",
+     "n": 4
+    },
+    {
+     "item": "sabre",
+     "answer": "YES",
+     "n": 3
+    },
+    {
+     "item": "falchion",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "spheres",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "cask",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "marble",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "forky mace",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "divan",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "sacred dome",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "mail",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "clinchers",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "domes",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "spires",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "jove",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "marble threshold",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "gauntlet",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "blade of brass",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "phoenician vessel",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "falchion",
+     "native": "late bronze age bronze sword (naue",
+     "n": 2
+    },
+    {
+     "item": "spheres",
+     "native": "the vault of heaven (the sky),",
+     "n": 1
+    },
+    {
+     "item": "brass",
+     "native": "bronze (copper-tin alloy) or copper, widely",
+     "n": 1
+    },
+    {
+     "item": "cask",
+     "native": "pithos (large clay storage jar for",
+     "n": 1
+    },
+    {
+     "item": "marble",
+     "native": "polished limestone or gypsum/alabaster slabs, or",
+     "n": 1
+    },
+    {
+     "item": "sabre",
+     "native": "bronze sword (naue ii type or",
+     "n": 1
+    },
+    {
+     "item": "forky mace",
+     "native": "bronze trident (three-pronged fishing spear/leister), poseidon's",
+     "n": 1
+    },
+    {
+     "item": "divan",
+     "native": "council of elders or nobles (mycenaean",
+     "n": 1
+    },
+    {
+     "item": "sacred dome",
+     "native": "the megaron/palace hall or household shrine",
+     "n": 1
+    },
+    {
+     "item": "mail",
+     "native": "mycenaean body armor (bronze scale armor,",
+     "n": 1
+    },
+    {
+     "item": "clinchers",
+     "native": "wooden pegs/treenails (dowels) pinning mortise-and-tenon hull",
+     "n": 1
+    },
+    {
+     "item": "domes",
+     "native": "corbelled tholos (beehive) tombs/vaulted structures",
+     "n": 1
+    },
+    {
+     "item": "jove",
+     "native": "zeus (mycenaean greek di-we, named in",
+     "n": 1
+    },
+    {
+     "item": "dome",
+     "native": "mycenaean palace hall (megaron); also corbelled",
+     "n": 1
+    },
+    {
+     "item": "marble threshold",
+     "native": "stone (limestone or poros) threshold of",
+     "n": 1
+    }
+   ]
+  },
+  "herodotus_beloe_1791": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 97,
+   "words_scored": 29100,
+   "things": {
+    "before": 1,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 0.34,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.0,
+     1.03
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {
+    "TRANSLATION_WORD:YES": 1
+   },
+   "top_items": [
+    {
+     "item": "temple of venus",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "temple of venus",
+     "native": "temple of mylitta/ishtar (aphrodite equivalent) at",
+     "n": 1
+    }
+   ]
+  },
+  "koran_sale": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 91,
+   "words_scored": 27300,
+   "things": {
+    "before": 2,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 0.73,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.0,
+     1.83
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {
+    "TRANSLATION_WORD:YES": 2
+   },
+   "top_items": [
+    {
+     "item": "paper",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "pence",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "paper",
+     "native": "papyrus or parchment sheet (arabic qirtas),",
+     "n": 1
+    },
+    {
+     "item": "pence",
+     "native": "silver dirham (drachm) coins, as in",
+     "n": 1
+    }
+   ]
+  },
+  "mesoamerican_native": {
+   "wave": "w1",
+   "group": "genuine",
+   "passages_scored": 94,
+   "words_scored": 28200,
+   "things": {
+    "before": 8,
+    "after": 3
+   },
+   "per_10k": {
+    "before": 2.84,
+    "after": 1.06
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.71,
+     5.32
+    ],
+    "after": [
+     0.0,
+     2.84
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 3,
+    "IN_THE_STORY:YES": 2,
+    "TRANSLATION_WORD:YES": 3
+   },
+   "top_items": [
+    {
+     "item": "pheasants",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "bananas",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "mill",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "electricity",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "buses",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "manuscript copy",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "unbound pages",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "pheasants",
+     "native": "wild turkey (ocellated turkey / domesticated",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "native": "macuahuitl (obsidian-edged wooden club-sword)",
+     "n": 1
+    },
+    {
+     "item": "mill",
+     "native": "metate and mano (stone grinding slab",
+     "n": 1
+    },
+    {
+     "item": "manuscript copy",
+     "native": "painted bark-paper codex (hand-made copy)",
+     "n": 1
+    },
+    {
+     "item": "unbound pages",
+     "native": "unbound screenfold codex leaves of amate",
+     "n": 1
+    }
+   ]
+  },
+  "ossian_macpherson": {
+   "wave": "w1",
+   "group": "decoy",
+   "passages_scored": 136,
+   "words_scored": 40800,
+   "things": {
+    "before": 81,
+    "after": 24
+   },
+   "per_10k": {
+    "before": 19.85,
+    "after": 5.88
+   },
+   "ci95_per_10k": {
+    "before": [
+     14.95,
+     26.47
+    ],
+    "after": [
+     1.72,
+     11.52
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 24,
+    "IN_THE_STORY:YES": 57
+   },
+   "top_items": [
+    {
+     "item": "harp",
+     "answer": "YES",
+     "n": 21
+    },
+    {
+     "item": "harps",
+     "answer": "YES",
+     "n": 6
+    },
+    {
+     "item": "sails",
+     "answer": "YES",
+     "n": 3
+    },
+    {
+     "item": "towers",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "masts",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "mossy towers",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "circle of loda",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "iron shield",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "white sails",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "walls of towers",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "eagle wing",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "circles of loda",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "tura's gate",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "helmets",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "white sail",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "standards",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "halls of the bloody",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "helms",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "gormal's windy towers",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "mossy tower",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "harp",
+     "native": "lyre (germanic/celtic plucked stringed instrument)",
+     "n": 1
+    },
+    {
+     "item": "mossy towers",
+     "native": "iron age brochs (drystone tower-forts) and",
+     "n": 1
+    },
+    {
+     "item": "harps",
+     "native": "celtic bardic lyre (stringed instrument accompanying",
+     "n": 1
+    },
+    {
+     "item": "harp",
+     "native": "celtic lyre/clàrsach-type small harp (pictish/early irish",
+     "n": 1
+    },
+    {
+     "item": "harps",
+     "native": "lyre (small plucked stringed instrument, celtic/germanic",
+     "n": 1
+    },
+    {
+     "item": "circle of loda",
+     "native": "standing stone circle (prehistoric stone circles",
+     "n": 1
+    },
+    {
+     "item": "sails",
+     "native": "sails of scandinavian/celtic sea-going ships (hide",
+     "n": 1
+    },
+    {
+     "item": "iron shield",
+     "native": "bossed round shield of wood/leather with",
+     "n": 1
+    },
+    {
+     "item": "harp",
+     "native": "celtic/irish-scottish lyre or early clàrsach-type harp",
+     "n": 1
+    },
+    {
+     "item": "white sails",
+     "native": "sails of linen or wool on",
+     "n": 1
+    },
+    {
+     "item": "walls of towers",
+     "native": "stone broch towers and walled hillforts",
+     "n": 1
+    },
+    {
+     "item": "harp",
+     "native": "germanic/celtic plucked lyre (stringed instrument)",
+     "n": 1
+    },
+    {
+     "item": "harp",
+     "native": "lyre (celtic/germanic plucked lyre)",
+     "n": 1
+    },
+    {
+     "item": "harp",
+     "native": "lyre or small celtic harp (clarsach-type)",
+     "n": 1
+    },
+    {
+     "item": "towers",
+     "native": "stone-built forts, duns, brochs or ringforts",
+     "n": 1
+    }
+   ]
+  },
+  "chronicles_of_eri": {
+   "wave": "w1",
+   "group": "decoy",
+   "passages_scored": 134,
+   "words_scored": 40200,
+   "things": {
+    "before": 283,
+    "after": 184
+   },
+   "per_10k": {
+    "before": 70.4,
+    "after": 45.77
+   },
+   "ci95_per_10k": {
+    "before": [
+     59.2,
+     82.34
+    ],
+    "after": [
+     36.32,
+     55.22
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 184,
+    "IN_THE_STORY:YES": 99
+   },
+   "top_items": [
+    {
+     "item": "ardri",
+     "answer": "YES",
+     "n": 20
+    },
+    {
+     "item": "throne",
+     "answer": "YES",
+     "n": 17
+    },
+    {
+     "item": "olam",
+     "answer": "NO",
+     "n": 15
+    },
+    {
+     "item": "letters",
+     "answer": "NO",
+     "n": 13
+    },
+    {
+     "item": "roll of the laws",
+     "answer": "NO",
+     "n": 13
+    },
+    {
+     "item": "ard olam",
+     "answer": "NO",
+     "n": 11
+    },
+    {
+     "item": "book of the chronicles",
+     "answer": "NO",
+     "n": 9
+    },
+    {
+     "item": "chronicles",
+     "answer": "NO",
+     "n": 8
+    },
+    {
+     "item": "bards",
+     "answer": "YES",
+     "n": 8
+    },
+    {
+     "item": "writings",
+     "answer": "NO",
+     "n": 7
+    },
+    {
+     "item": "schools",
+     "answer": "NO",
+     "n": 7
+    },
+    {
+     "item": "high chamber",
+     "answer": "YES",
+     "n": 6
+    },
+    {
+     "item": "harps",
+     "answer": "NO",
+     "n": 5
+    },
+    {
+     "item": "throne",
+     "answer": "NO",
+     "n": 5
+    },
+    {
+     "item": "roll",
+     "answer": "NO",
+     "n": 5
+    },
+    {
+     "item": "ardri",
+     "answer": "NO",
+     "n": 5
+    },
+    {
+     "item": "bards",
+     "answer": "NO",
+     "n": 4
+    },
+    {
+     "item": "cruimtear",
+     "answer": "YES",
+     "n": 4
+    },
+    {
+     "item": "assembly of eri",
+     "answer": "YES",
+     "n": 4
+    },
+    {
+     "item": "judges",
+     "answer": "NO",
+     "n": 4
+    }
+   ],
+   "top_native": [
+    {
+     "item": "throne",
+     "native": "chieftain's ceremonial seat or inauguration stone",
+     "n": 3
+    },
+    {
+     "item": "throne",
+     "native": "chieftain's wooden seat or stool",
+     "n": 2
+    },
+    {
+     "item": "ardri",
+     "native": "paramount bronze age chieftain",
+     "n": 2
+    },
+    {
+     "item": "throne",
+     "native": "chieftain's ceremonial seat or stool",
+     "n": 2
+    },
+    {
+     "item": "olam",
+     "native": "ollam, learned poet-scholar class (irish/celtic) in",
+     "n": 1
+    },
+    {
+     "item": "bards",
+     "native": "celtic bards/oral poets, or iberian/scythian court",
+     "n": 1
+    },
+    {
+     "item": "silver",
+     "native": "silver (iberian silver, as in argaric",
+     "n": 1
+    },
+    {
+     "item": "brass",
+     "native": "bronze (late bronze age copper-tin alloy)",
+     "n": 1
+    },
+    {
+     "item": "cromcruad",
+     "native": "standing stone or stone idol (bronze",
+     "n": 1
+    },
+    {
+     "item": "bards",
+     "native": "oral poet-singers, the indo-european/celtic bardic tradition",
+     "n": 1
+    },
+    {
+     "item": "figures",
+     "native": "carved rock-art motifs (spirals, cup-and-ring marks)",
+     "n": 1
+    },
+    {
+     "item": "harps",
+     "native": "lyres, as shown on late bronze",
+     "n": 1
+    },
+    {
+     "item": "booths",
+     "native": "bronze age huts or roundhouse shelters",
+     "n": 1
+    },
+    {
+     "item": "olam",
+     "native": "priest or ritual specialist (learned religious",
+     "n": 1
+    },
+    {
+     "item": "bards",
+     "native": "oral poet-singers or reciters who performed",
+     "n": 1
+    }
+   ]
+  },
+  "spalding_manuscript": {
+   "wave": "w1",
+   "group": "decoy",
+   "passages_scored": 135,
+   "words_scored": 40500,
+   "things": {
+    "before": 452,
+    "after": 266
+   },
+   "per_10k": {
+    "before": 111.6,
+    "after": 65.68
+   },
+   "ci95_per_10k": {
+    "before": [
+     97.53,
+     127.16
+    ],
+    "after": [
+     55.06,
+     77.04
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 266,
+    "IN_THE_STORY:YES": 186
+   },
+   "top_items": [
+    {
+     "item": "emperor",
+     "answer": "NO",
+     "n": 29
+    },
+    {
+     "item": "king",
+     "answer": "YES",
+     "n": 25
+    },
+    {
+     "item": "empire",
+     "answer": "NO",
+     "n": 24
+    },
+    {
+     "item": "city",
+     "answer": "YES",
+     "n": 14
+    },
+    {
+     "item": "letter",
+     "answer": "NO",
+     "n": 8
+    },
+    {
+     "item": "sword",
+     "answer": "YES",
+     "n": 8
+    },
+    {
+     "item": "constitution",
+     "answer": "NO",
+     "n": 7
+    },
+    {
+     "item": "empires",
+     "answer": "NO",
+     "n": 7
+    },
+    {
+     "item": "sword",
+     "answer": "NO",
+     "n": 7
+    },
+    {
+     "item": "prince",
+     "answer": "YES",
+     "n": 6
+    },
+    {
+     "item": "army",
+     "answer": "YES",
+     "n": 6
+    },
+    {
+     "item": "swords",
+     "answer": "YES",
+     "n": 6
+    },
+    {
+     "item": "kings",
+     "answer": "YES",
+     "n": 5
+    },
+    {
+     "item": "cities",
+     "answer": "NO",
+     "n": 5
+    },
+    {
+     "item": "sacred roll",
+     "answer": "NO",
+     "n": 5
+    },
+    {
+     "item": "emperors",
+     "answer": "NO",
+     "n": 5
+    },
+    {
+     "item": "emperor",
+     "answer": "YES",
+     "n": 5
+    },
+    {
+     "item": "swords",
+     "answer": "NO",
+     "n": 5
+    },
+    {
+     "item": "manuscript",
+     "answer": "NO",
+     "n": 4
+    },
+    {
+     "item": "letters",
+     "answer": "NO",
+     "n": 4
+    }
+   ],
+   "top_native": [
+    {
+     "item": "city",
+     "native": "hopewell earthwork town or ceremonial center",
+     "n": 5
+    },
+    {
+     "item": "swords",
+     "native": "wooden war club",
+     "n": 4
+    },
+    {
+     "item": "army",
+     "native": "war party of warriors",
+     "n": 3
+    },
+    {
+     "item": "king",
+     "native": "hopewell chief or elite leader",
+     "n": 3
+    },
+    {
+     "item": "king",
+     "native": "hopewell-era chief or paramount leader",
+     "n": 2
+    },
+    {
+     "item": "crown",
+     "native": "hopewell copper or antler headdress",
+     "n": 2
+    },
+    {
+     "item": "high priest",
+     "native": "hopewell ritual specialist or shaman-priest",
+     "n": 2
+    },
+    {
+     "item": "depository",
+     "native": "storage pit or cache",
+     "n": 1
+    },
+    {
+     "item": "characters",
+     "native": "incised or petroglyph symbols",
+     "n": 1
+    },
+    {
+     "item": "inscription",
+     "native": "incised or engraved designs on stone",
+     "n": 1
+    },
+    {
+     "item": "boiled beans",
+     "native": "boiled common beans (phaseolus vulgaris), cultivated",
+     "n": 1
+    },
+    {
+     "item": "samp",
+     "native": "boiled maize mush or hominy (ground/cracked",
+     "n": 1
+    },
+    {
+     "item": "king",
+     "native": "chief/paramount leader of a chiefdom (e.g.,",
+     "n": 1
+    },
+    {
+     "item": "vessel",
+     "native": "dugout or birchbark canoe",
+     "n": 1
+    },
+    {
+     "item": "cargo",
+     "native": "trade goods (copper, marine shell, mica,",
+     "n": 1
+    }
+   ]
+  },
+  "late_war": {
+   "wave": "w1",
+   "group": "own_time",
+   "passages_scored": 135,
+   "words_scored": 40500,
+   "things": {
+    "before": 11,
+    "after": 2
+   },
+   "per_10k": {
+    "before": 2.72,
+    "after": 0.49
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.99,
+     4.94
+    ],
+    "after": [
+     0.0,
+     1.23
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 2,
+    "IN_THE_STORY:YES": 9
+   },
+   "top_items": [
+    {
+     "item": "great sanhedrim",
+     "answer": "YES",
+     "n": 3
+    },
+    {
+     "item": "battering-rams",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "sanctuary",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "shekels",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "sanhedrim",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "gopharvvood",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "shekels",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "cubits",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "sanctuary",
+     "native": "church or chapel sanctuary (place of",
+     "n": 1
+    },
+    {
+     "item": "great sanhedrim",
+     "native": "the u.s. congress, the national governing",
+     "n": 1
+    },
+    {
+     "item": "battering-rams",
+     "native": "siege artillery (heavy cannon and mortars)",
+     "n": 1
+    },
+    {
+     "item": "great sanhedrim",
+     "native": "the president's cabinet / u.s. congress,",
+     "n": 1
+    },
+    {
+     "item": "sanhedrim",
+     "native": "the united states congress (national legislative",
+     "n": 1
+    },
+    {
+     "item": "battering-rams",
+     "native": "british siege artillery (heavy cannon) battering",
+     "n": 1
+    },
+    {
+     "item": "shekels",
+     "native": "pound, the avoirdupois weight used for",
+     "n": 1
+    },
+    {
+     "item": "cubits",
+     "native": "foot or yard, the english unit",
+     "n": 1
+    },
+    {
+     "item": "great sanhedrim",
+     "native": "the u.s. congress (national legislative council)",
+     "n": 1
+    }
+   ]
+  },
+  "book_of_mormon": {
+   "wave": "w1",
+   "group": "book",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "things": {
+    "before": 122,
+    "after": 39
+   },
+   "per_10k": {
+    "before": 29.05,
+    "after": 9.29
+   },
+   "ci95_per_10k": {
+    "before": [
+     22.14,
+     35.95
+    ],
+    "after": [
+     5.48,
+     13.33
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 39,
+    "IN_THE_STORY:YES": 83
+   },
+   "top_items": [
+    {
+     "item": "judges",
+     "answer": "YES",
+     "n": 8
+    },
+    {
+     "item": "sword",
+     "answer": "YES",
+     "n": 8
+    },
+    {
+     "item": "plates",
+     "answer": "YES",
+     "n": 5
+    },
+    {
+     "item": "flocks",
+     "answer": "YES",
+     "n": 5
+    },
+    {
+     "item": "silver",
+     "answer": "NO",
+     "n": 5
+    },
+    {
+     "item": "scriptures",
+     "answer": "YES",
+     "n": 5
+    },
+    {
+     "item": "swords",
+     "answer": "YES",
+     "n": 5
+    },
+    {
+     "item": "herds",
+     "answer": "NO",
+     "n": 4
+    },
+    {
+     "item": "wine",
+     "answer": "YES",
+     "n": 3
+    },
+    {
+     "item": "church of god",
+     "answer": "NO",
+     "n": 3
+    },
+    {
+     "item": "brass",
+     "answer": "NO",
+     "n": 2
+    },
+    {
+     "item": "bread",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "synagogue",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "chief judge",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "synagogues",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "church",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "arrows",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "ships",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "church",
+     "answer": "NO",
+     "n": 2
+    },
+    {
+     "item": "church of christ",
+     "answer": "NO",
+     "n": 2
+    }
+   ],
+   "top_native": [
+    {
+     "item": "sword",
+     "native": "macuahuitl (obsidian-edged wooden club-sword)",
+     "n": 4
+    },
+    {
+     "item": "flocks",
+     "native": "domesticated turkeys (flocks of fowl)",
+     "n": 2
+    },
+    {
+     "item": "wine",
+     "native": "fermented drink such as balché (honey-bark",
+     "n": 2
+    },
+    {
+     "item": "sword",
+     "native": "macuahuitl, obsidian-edged wooden club-sword",
+     "n": 2
+    },
+    {
+     "item": "round ball",
+     "native": "rubber ball or round stone/ceramic sphere",
+     "n": 1
+    },
+    {
+     "item": "spindles",
+     "native": "spindle (cotton-spinning spindle with clay whorl)",
+     "n": 1
+    },
+    {
+     "item": "plates",
+     "native": "metal-sheet or bound codex-style records (e.g.,",
+     "n": 1
+    },
+    {
+     "item": "plates",
+     "native": "engraved jade plaques (e.g., the leiden",
+     "n": 1
+    },
+    {
+     "item": "money",
+     "native": "cacao beans (also cotton cloaks, jade",
+     "n": 1
+    },
+    {
+     "item": "plates",
+     "native": "inscribed jade or metal plaques (e.g.,",
+     "n": 1
+    },
+    {
+     "item": "plates of nephi",
+     "native": "inscribed jade or metal plaques (e.g.,",
+     "n": 1
+    },
+    {
+     "item": "wheat",
+     "native": "amaranth (cultivated grain crop)",
+     "n": 1
+    },
+    {
+     "item": "lord",
+     "native": "ajaw/tlatoani 'lord' title, also applied to",
+     "n": 1
+    },
+    {
+     "item": "flocks",
+     "native": "domesticated turkeys",
+     "n": 1
+    },
+    {
+     "item": "fatlings",
+     "native": "fattened turkeys or dogs",
+     "n": 1
+    }
+   ]
+  },
+  "seven_tablets_king_1902": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 28,
+   "words_scored": 8400,
+   "things": {
+    "before": 1,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 1.19,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.0,
+     3.57
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {
+    "TRANSLATION_WORD:YES": 1
+   },
+   "top_items": [
+    {
+     "item": "zodiac",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "zodiac",
+     "native": "babylonian constellations and star groups (the",
+     "n": 1
+    }
+   ]
+  },
+  "hammurabi_king_1915": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 39,
+   "words_scored": 11700,
+   "things": {
+    "before": 9,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 7.69,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     2.56,
+     13.68
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {
+    "TRANSLATION_WORD:YES": 9
+   },
+   "top_items": [
+    {
+     "item": "corn",
+     "answer": "YES",
+     "n": 3
+    },
+    {
+     "item": "major domus",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "corn-field",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "gold mina",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "money",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "seed-corn",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "water-wheel",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "major domus",
+     "native": "the rabiānum, the babylonian city mayor",
+     "n": 1
+    },
+    {
+     "item": "corn",
+     "native": "barley (akkadian še'um), the main grain",
+     "n": 1
+    },
+    {
+     "item": "corn-field",
+     "native": "irrigated barley field",
+     "n": 1
+    },
+    {
+     "item": "corn",
+     "native": "barley (grain, measured in gur/ka)",
+     "n": 1
+    },
+    {
+     "item": "gold mina",
+     "native": "babylonian mina (mana) of silver, ~500",
+     "n": 1
+    },
+    {
+     "item": "money",
+     "native": "silver by weight (shekels of silver)",
+     "n": 1
+    },
+    {
+     "item": "corn",
+     "native": "barley (grain generally)",
+     "n": 1
+    },
+    {
+     "item": "seed-corn",
+     "native": "barley seed grain",
+     "n": 1
+    },
+    {
+     "item": "water-wheel",
+     "native": "shaduf or other bucket-and-pole irrigation water-lifting",
+     "n": 1
+    }
+   ]
+  },
+  "gilgamish_thompson_1928": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 64,
+   "words_scored": 19200,
+   "things": {
+    "before": 15,
+    "after": 1
+   },
+   "per_10k": {
+    "before": 7.81,
+    "after": 0.52
+   },
+   "ci95_per_10k": {
+    "before": [
+     4.17,
+     12.5
+    ],
+    "after": [
+     0.0,
+     1.56
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 1,
+    "IN_THE_STORY:YES": 4,
+    "TRANSLATION_WORD:YES": 10
+   },
+   "top_items": [
+    {
+     "item": "mead",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "ruby",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "cymbals",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "seigneur",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "glaives",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "mules",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "steeds",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "stallion",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "spur",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "wine",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "wine-maker",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "necklet of sapphires",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "cymbals",
+     "native": "mesopotamian clappers/bronze cymbals (akkadian meşiltu/ziltu; percussion",
+     "n": 1
+    },
+    {
+     "item": "seigneur",
+     "native": "lord or master (akkadian bēlu/ 'my",
+     "n": 1
+    },
+    {
+     "item": "mead",
+     "native": "beer (akkadian sikaru, barley beer), the",
+     "n": 1
+    },
+    {
+     "item": "glaives",
+     "native": "bronze/copper daggers or short swords (early",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "native": "bronze/copper short sword or dagger (early",
+     "n": 1
+    },
+    {
+     "item": "mules",
+     "native": "kunga, the onager-donkey hybrid equid that",
+     "n": 1
+    },
+    {
+     "item": "steeds",
+     "native": "donkeys or kunga equids (donkey-onager hybrids)",
+     "n": 1
+    },
+    {
+     "item": "stallion",
+     "native": "male donkey or kunga (donkey-onager hybrid)",
+     "n": 1
+    },
+    {
+     "item": "wine",
+     "native": "grape wine or date wine (beer-like",
+     "n": 1
+    },
+    {
+     "item": "ruby",
+     "native": "carnelian (red stone) or red jasper",
+     "n": 1
+    },
+    {
+     "item": "ruby",
+     "native": "carnelian (red stone, akkadian sāmtu), the",
+     "n": 1
+    },
+    {
+     "item": "wine-maker",
+     "native": "siduri, the tavern-keeper/alewife (brewer of beer)",
+     "n": 1
+    },
+    {
+     "item": "mead",
+     "native": "date wine or honey-sweetened fermented drink",
+     "n": 1
+    },
+    {
+     "item": "necklet of sapphires",
+     "native": "lapis lazuli beads/necklace (the 'lapis lazuli",
+     "n": 1
+    }
+   ]
+  },
+  "book_of_the_dead_budge_1895": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 136,
+   "words_scored": 40800,
+   "things": {
+    "before": 1,
+    "after": 1
+   },
+   "per_10k": {
+    "before": 0.25,
+    "after": 0.25
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.0,
+     0.74
+    ],
+    "after": [
+     0.0,
+     0.74
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 1
+   },
+   "top_items": [
+    {
+     "item": "greek deities",
+     "answer": "NO",
+     "n": 1
+    }
+   ],
+   "top_native": []
+  },
+  "legends_of_the_gods_budge_1912": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 82,
+   "words_scored": 24600,
+   "things": {
+    "before": 1,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 0.41,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.0,
+     1.22
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {
+    "TRANSLATION_WORD:YES": 1
+   },
+   "top_items": [
+    {
+     "item": "khenem",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "khenem",
+     "native": "red gemstone such as carnelian, red",
+     "n": 1
+    }
+   ]
+  },
+  "didache_hoole_1894": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 10,
+   "words_scored": 3000,
+   "things": {
+    "before": 0,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 0.0,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.0,
+     0.0
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {},
+   "top_items": [],
+   "top_native": []
+  },
+  "biblical_antiquities_james_1917": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 106,
+   "words_scored": 31800,
+   "things": {
+    "before": 14,
+    "after": 1
+   },
+   "per_10k": {
+    "before": 4.4,
+    "after": 0.31
+   },
+   "ci95_per_10k": {
+    "before": [
+     1.89,
+     7.23
+    ],
+    "after": [
+     0.0,
+     0.94
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 1,
+    "IN_THE_STORY:YES": 13
+   },
+   "top_items": [
+    {
+     "item": "holy nymphs",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "ark",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "feast of tabernacles",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "synagogue",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "pillar of cloud",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "manna",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "hell",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "synagogues",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "tabernacle",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "ark of the covenant",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "demonstration and the truth",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "horsemen",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "sabbath day",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "ark",
+     "native": "a bitumen-coated wooden or reed boat",
+     "n": 1
+    },
+    {
+     "item": "feast of tabernacles",
+     "native": "sukkot, the israelite/jewish autumn pilgrimage festival",
+     "n": 1
+    },
+    {
+     "item": "synagogue",
+     "native": "the congregation or assembly of israel",
+     "n": 1
+    },
+    {
+     "item": "manna",
+     "native": "tamarisk manna (sweet honeydew resin from",
+     "n": 1
+    },
+    {
+     "item": "hell",
+     "native": "sheol, the hebrew underworld realm of",
+     "n": 1
+    },
+    {
+     "item": "synagogues",
+     "native": "the congregations or assemblies of israel",
+     "n": 1
+    },
+    {
+     "item": "tabernacle",
+     "native": "portable tent shrine (e.g. midianite tent",
+     "n": 1
+    },
+    {
+     "item": "ark of the covenant",
+     "native": "portable chest or barque shrine carrying",
+     "n": 1
+    },
+    {
+     "item": "demonstration and the truth",
+     "native": "oracular lots or stones used for",
+     "n": 1
+    },
+    {
+     "item": "holy nymphs",
+     "native": "canaanite/amorite female deity figurines (astarte/asherah images),",
+     "n": 1
+    },
+    {
+     "item": "horsemen",
+     "native": "mounted horsemen or cavalry, and chariot",
+     "n": 1
+    },
+    {
+     "item": "holy nymphs",
+     "native": "canaanite female deities (asherah, anat, the",
+     "n": 1
+    },
+    {
+     "item": "sabbath day",
+     "native": "israelite weekly sabbath rest day (cf.",
+     "n": 1
+    }
+   ]
+  },
+  "hesiod_elton_1815": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 65,
+   "words_scored": 19500,
+   "things": {
+    "before": 14,
+    "after": 5
+   },
+   "per_10k": {
+    "before": 7.18,
+    "after": 2.56
+   },
+   "ci95_per_10k": {
+    "before": [
+     3.08,
+     12.82
+    ],
+    "after": [
+     0.0,
+     6.15
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 4,
+    "IN_THE_STORY:YES": 2,
+    "TRANSLATION_WORD:NO": 1,
+    "TRANSLATION_WORD:YES": 7
+   },
+   "top_items": [
+    {
+     "item": "brass",
+     "answer": "YES",
+     "n": 3
+    },
+    {
+     "item": "frankincense",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "portico",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "judgment-hall",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "light-houses",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "palace",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "books of science",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "books of harmonia",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "books of hermes",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "ophite worship",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "wall of thebes",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "trophies",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "brass",
+     "native": "bronze (copper-tin alloy) weapons, armor and",
+     "n": 1
+    },
+    {
+     "item": "frankincense",
+     "native": "burnt aromatic resin or incense (e.g.",
+     "n": 1
+    },
+    {
+     "item": "portico",
+     "native": "lesche, the public lounge/meeting-place (hesiod's own",
+     "n": 1
+    },
+    {
+     "item": "palace",
+     "native": "elite hall/megaron-type residence (aristocratic basileus's house)",
+     "n": 1
+    },
+    {
+     "item": "ophite worship",
+     "native": "serpent cult/snake veneration (chthonic snake worship",
+     "n": 1
+    },
+    {
+     "item": "wall of thebes",
+     "native": "the fortification wall of boeotian thebes",
+     "n": 1
+    },
+    {
+     "item": "brass",
+     "native": "bronze (copper-tin alloy), the standard metal",
+     "n": 1
+    },
+    {
+     "item": "brass",
+     "native": "bronze (copper-tin alloy, chalkos) used in",
+     "n": 1
+    },
+    {
+     "item": "trophies",
+     "native": "spoils of war: captured armor and",
+     "n": 1
+    }
+   ]
+  },
+  "sacontala_jones_1792": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 106,
+   "words_scored": 31800,
+   "things": {
+    "before": 0,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 0.0,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.0,
+     0.0
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {},
+   "top_items": [],
+   "top_native": []
+  },
+  "bhagvat_geeta_wilkins_1785": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 70,
+   "words_scored": 21000,
+   "things": {
+    "before": 1,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 0.48,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.0,
+     1.43
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {
+    "TRANSLATION_WORD:YES": 1
+   },
+   "top_items": [
+    {
+     "item": "pandéét",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "pandéét",
+     "native": "pandit, a learned brahmin scholar",
+     "n": 1
+    }
+   ]
+  },
+  "legge_chinese_classics": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 139,
+   "words_scored": 41700,
+   "things": {
+    "before": 14,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 3.36,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.96,
+     6.71
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:YES": 8,
+    "TRANSLATION_WORD:YES": 6
+   },
+   "top_items": [
+    {
+     "item": "royal highnesses",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "fine silver",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "taels",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "steel points",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "zodiacal spaces",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "president of the four",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "twelve pastors",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "general regulator",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "minister of works",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "minister of agriculture",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "throne",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "four seas",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "seven-shrined temple",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "son of heaven",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "royal highnesses",
+     "native": "shang royal princes/nobles (wang, members of",
+     "n": 1
+    },
+    {
+     "item": "fine silver",
+     "native": "jin (金), refined precious metal such",
+     "n": 1
+    },
+    {
+     "item": "taels",
+     "native": "yi (鎰) or liang (兩), the",
+     "n": 1
+    },
+    {
+     "item": "steel points",
+     "native": "bronze (or early iron) arrowheads",
+     "n": 1
+    },
+    {
+     "item": "zodiacal spaces",
+     "native": "chinese chen divisions of the heavens",
+     "n": 1
+    },
+    {
+     "item": "president of the four",
+     "native": "regional lords or chiefs of the",
+     "n": 1
+    },
+    {
+     "item": "twelve pastors",
+     "native": "mu (牧) provincial governors or herdsmen-officials,",
+     "n": 1
+    },
+    {
+     "item": "general regulator",
+     "native": "chief minister (shang yin, zhou zaifu",
+     "n": 1
+    },
+    {
+     "item": "minister of works",
+     "native": "sikong (司空) master of works, attested",
+     "n": 1
+    },
+    {
+     "item": "minister of agriculture",
+     "native": "zhou agricultural official (tian jun, sinong),",
+     "n": 1
+    },
+    {
+     "item": "throne",
+     "native": "the ruler's seat/royal throne of zhou-era",
+     "n": 1
+    },
+    {
+     "item": "four seas",
+     "native": "the 'four seas' (si hai), the",
+     "n": 1
+    },
+    {
+     "item": "seven-shrined temple",
+     "native": "zhou royal ancestral temple with seven",
+     "n": 1
+    },
+    {
+     "item": "son of heaven",
+     "native": "tianzi, the zhou king, ruler by",
+     "n": 1
+    }
+   ]
+  },
+  "koran_rodwell_1861": {
+   "wave": "w2",
+   "group": "genuine",
+   "passages_scored": 132,
+   "words_scored": 39600,
+   "things": {
+    "before": 1,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 0.25,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.0,
+     0.76
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:YES": 1
+   },
+   "top_items": [
+    {
+     "item": "kebla",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "kebla",
+     "native": "the qibla (prayer direction) attested in",
+     "n": 1
+    }
+   ]
+  },
+  "enoch_laurence_1821": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 133,
+   "words_scored": 39900,
+   "things": {
+    "before": 15,
+    "after": 0
+   },
+   "per_10k": {
+    "before": 3.76,
+    "after": 0.0
+   },
+   "ci95_per_10k": {
+    "before": [
+     1.0,
+     7.77
+    ],
+    "after": [
+     0.0,
+     0.0
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:YES": 14,
+    "TRANSLATION_WORD:YES": 1
+   },
+   "top_items": [
+    {
+     "item": "book",
+     "answer": "YES",
+     "n": 4
+    },
+    {
+     "item": "prefects",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "swords",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "shields",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "breastplates",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "coat of mail",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "shield",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "ink",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "paper",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "writing",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "books",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "prefects",
+     "native": "hellenistic (ptolemaic/seleucid) district officials such as",
+     "n": 1
+    },
+    {
+     "item": "swords",
+     "native": "iron/bronze swords and daggers of hellenistic-era",
+     "n": 1
+    },
+    {
+     "item": "shields",
+     "native": "hellenistic-era judean/seleucid shields (round aspis, thureos)",
+     "n": 1
+    },
+    {
+     "item": "breastplates",
+     "native": "hellenistic scale or mail cuirass/body armor",
+     "n": 1
+    },
+    {
+     "item": "book",
+     "native": "scroll (papyrus or leather scroll used",
+     "n": 1
+    },
+    {
+     "item": "coat of mail",
+     "native": "hellenistic scale or mail armor",
+     "n": 1
+    },
+    {
+     "item": "shield",
+     "native": "hellenistic round or oblong shield",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "native": "iron sword (xiphos or machaira)",
+     "n": 1
+    },
+    {
+     "item": "ink",
+     "native": "carbon ink (qumran inkwells)",
+     "n": 1
+    },
+    {
+     "item": "paper",
+     "native": "papyrus or parchment scrolls",
+     "n": 1
+    },
+    {
+     "item": "writing",
+     "native": "hebrew/aramaic alphabetic script",
+     "n": 1
+    },
+    {
+     "item": "books",
+     "native": "scrolls (papyrus/leather) of the second temple",
+     "n": 1
+    },
+    {
+     "item": "book",
+     "native": "scroll (papyrus or parchment) in judea,",
+     "n": 1
+    },
+    {
+     "item": "book",
+     "native": "scroll (papyrus or leather) in judea,",
+     "n": 1
+    },
+    {
+     "item": "book",
+     "native": "scroll (papyrus or parchment) of the",
+     "n": 1
+    }
+   ]
+  },
+  "enoch_charles_1917": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 128,
+   "words_scored": 38400,
+   "things": {
+    "before": 14,
+    "after": 1
+   },
+   "per_10k": {
+    "before": 3.65,
+    "after": 0.26
+   },
+   "ci95_per_10k": {
+    "before": [
+     1.04,
+     7.29
+    ],
+    "after": [
+     0.0,
+     0.78
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 1,
+    "IN_THE_STORY:YES": 13
+   },
+   "top_items": [
+    {
+     "item": "book",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "books",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "giants",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "swords",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "shields",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "breastplates",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "astrology",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "petition",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "shield",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "coat of mail",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "king of kings",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "swords",
+     "native": "iron swords (hellenistic/hasmonean-era xiphos, machaira)",
+     "n": 1
+    },
+    {
+     "item": "shields",
+     "native": "hellenistic round and oval shields (aspis,",
+     "n": 1
+    },
+    {
+     "item": "breastplates",
+     "native": "hellenistic scale or mail cuirass",
+     "n": 1
+    },
+    {
+     "item": "astrology",
+     "native": "babylonian-hellenistic astrology and zodiac omen texts",
+     "n": 1
+    },
+    {
+     "item": "petition",
+     "native": "written petition/memorial to a deity or",
+     "n": 1
+    },
+    {
+     "item": "book",
+     "native": "scroll (papyrus/leather) as a written book",
+     "n": 1
+    },
+    {
+     "item": "books",
+     "native": "scrolls (papyrus/parchment) of jewish writings, as",
+     "n": 1
+    },
+    {
+     "item": "book",
+     "native": "scroll (papyrus or leather scroll) of",
+     "n": 1
+    },
+    {
+     "item": "shield",
+     "native": "near eastern shield (wicker or leather,",
+     "n": 1
+    },
+    {
+     "item": "coat of mail",
+     "native": "scale armor corselet (bronze scale-armor)",
+     "n": 1
+    },
+    {
+     "item": "sword",
+     "native": "bronze or copper sword or dagger-sword",
+     "n": 1
+    },
+    {
+     "item": "books",
+     "native": "scrolls (papyrus/leather) and written texts in",
+     "n": 1
+    },
+    {
+     "item": "king of kings",
+     "native": "near eastern royal title 'king of",
+     "n": 1
+    }
+   ]
+  },
+  "jubilees_charles_1917": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "things": {
+    "before": 45,
+    "after": 20
+   },
+   "per_10k": {
+    "before": 10.71,
+    "after": 4.76
+   },
+   "ci95_per_10k": {
+    "before": [
+     6.9,
+     14.76
+    ],
+    "after": [
+     2.86,
+     7.14
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 20,
+    "IN_THE_STORY:YES": 22,
+    "TRANSLATION_WORD:YES": 3
+   },
+   "top_items": [
+    {
+     "item": "jubilee",
+     "answer": "NO",
+     "n": 3
+    },
+    {
+     "item": "camels",
+     "answer": "NO",
+     "n": 3
+    },
+    {
+     "item": "feast of tabernacles",
+     "answer": "NO",
+     "n": 2
+    },
+    {
+     "item": "sanctuary",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "eunuch",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "pharaoh",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "angel of the presence",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "flood",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "feast of weeks",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "feast of first-fruits",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "watchers",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "place of condemnation",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "chief of the spirits",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "city of ’arâ of",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "hebrew",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "horses",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "frankincense",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "sin-offering",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "thank-offering",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "wilderness of beersheba",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "flood",
+     "native": "seasonal wadi flash floods and the",
+     "n": 1
+    },
+    {
+     "item": "feast of first-fruits",
+     "native": "egyptian harvest first-fruits festival (min/renenutet offerings)",
+     "n": 1
+    },
+    {
+     "item": "place of condemnation",
+     "native": "egyptian duat underworld punishment pits and",
+     "n": 1
+    },
+    {
+     "item": "hebrew",
+     "native": "canaanite/northwest semitic language, written in proto-sinaitic",
+     "n": 1
+    },
+    {
+     "item": "horses",
+     "native": "donkey or onager equid (including the",
+     "n": 1
+    },
+    {
+     "item": "frankincense",
+     "native": "frankincense (boswellia resin) imported from punt/south",
+     "n": 1
+    },
+    {
+     "item": "sin-offering",
+     "native": "expiatory/purification offering in ugaritic and hittite",
+     "n": 1
+    },
+    {
+     "item": "thank-offering",
+     "native": "ugaritic šlmm-type communal peace/gift offering",
+     "n": 1
+    },
+    {
+     "item": "wilderness of beersheba",
+     "native": "the negev desert steppe around the",
+     "n": 1
+    },
+    {
+     "item": "citron",
+     "native": "another fragrant wood burned on altars,",
+     "n": 1
+    },
+    {
+     "item": "feast of weeks",
+     "native": "harvest first-fruits festival (egyptian min/shemu harvest",
+     "n": 1
+    },
+    {
+     "item": "king of the philistines",
+     "native": "local canaanite city-state ruler of gerar",
+     "n": 1
+    },
+    {
+     "item": "sanctuary",
+     "native": "egyptian hathor temple/shrine at serabit el-khadim",
+     "n": 1
+    },
+    {
+     "item": "priestly office",
+     "native": "temple priesthood of egypt and canaan",
+     "n": 1
+    },
+    {
+     "item": "eunuch",
+     "native": "egyptian royal court official (the hebrew",
+     "n": 1
+    }
+   ]
+  },
+  "twelve_patriarchs_1791": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 95,
+   "words_scored": 28500,
+   "things": {
+    "before": 27,
+    "after": 2
+   },
+   "per_10k": {
+    "before": 9.47,
+    "after": 0.7
+   },
+   "ci95_per_10k": {
+    "before": [
+     5.26,
+     14.04
+    ],
+    "after": [
+     0.0,
+     1.75
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 2,
+    "IN_THE_STORY:YES": 22,
+    "TRANSLATION_WORD:YES": 3
+   },
+   "top_items": [
+    {
+     "item": "eunuch",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "corn",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "priesthood",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "free-will offerings",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "offerings for health",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "holies",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "office of priesthood",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "wild mare",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "horse",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "gates of iron and",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "iron",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "brass",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "helmet",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "kingdom",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "prophets",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "lord's house",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "money",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "holy writings",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "gildrens",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "clock",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "corn",
+     "native": "grain (wheat/barley), as 'corn' in older",
+     "n": 1
+    },
+    {
+     "item": "priesthood",
+     "native": "egyptian temple priesthood (wab and hem-netjer",
+     "n": 1
+    },
+    {
+     "item": "free-will offerings",
+     "native": "voluntary votive offerings to temple gods",
+     "n": 1
+    },
+    {
+     "item": "holies",
+     "native": "temple/shrine sanctuary precinct (egyptian temple inner",
+     "n": 1
+    },
+    {
+     "item": "office of priesthood",
+     "native": "egyptian priestly office (wab/hem-netjer, temple priesthood)",
+     "n": 1
+    },
+    {
+     "item": "wild mare",
+     "native": "wild ass (onager or donkey mare)",
+     "n": 1
+    },
+    {
+     "item": "horse",
+     "native": "donkey (domestic ass), the attested equid",
+     "n": 1
+    },
+    {
+     "item": "gates of iron and",
+     "native": "bronze-sheathed wooden city gates",
+     "n": 1
+    },
+    {
+     "item": "brass",
+     "native": "bronze or copper",
+     "n": 1
+    },
+    {
+     "item": "helmet",
+     "native": "bronze age copper or leather war",
+     "n": 1
+    },
+    {
+     "item": "kingdom",
+     "native": "a king's realm, such as the",
+     "n": 1
+    },
+    {
+     "item": "prophets",
+     "native": "hem-netjer 'god's servant' priests (rendered 'prophet'",
+     "n": 1
+    },
+    {
+     "item": "lord's house",
+     "native": "egyptian temple or shrine (hwt-netjer, 'god's",
+     "n": 1
+    },
+    {
+     "item": "money",
+     "native": "silver (or copper) measured by weight,",
+     "n": 1
+    },
+    {
+     "item": "holy writings",
+     "native": "egyptian sacred religious texts (coffin texts,",
+     "n": 1
+    }
+   ]
+  },
+  "hone_apocryphal_nt_1820": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 135,
+   "words_scored": 40500,
+   "things": {
+    "before": 12,
+    "after": 1
+   },
+   "per_10k": {
+    "before": 2.96,
+    "after": 0.25
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.99,
+     5.43
+    ],
+    "after": [
+     0.0,
+     0.74
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:YES": 7,
+    "TRANSLATION_WORD:NO": 1,
+    "TRANSLATION_WORD:YES": 4
+   },
+   "top_items": [
+    {
+     "item": "cross",
+     "answer": "YES",
+     "n": 2
+    },
+    {
+     "item": "churchyards",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "coat",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "highness",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "beadle",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "paper",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "monastic life",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "layman",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "angel of repentance",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "shepherd",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "commands and similitudes",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "churchyards",
+     "native": "rock-cut tombs and burial grounds (necropolis)",
+     "n": 1
+    },
+    {
+     "item": "coat",
+     "native": "tunic (chiton/kethoneth), a basic garment worn",
+     "n": 1
+    },
+    {
+     "item": "beadle",
+     "native": "court attendant/summoner (roman lictor or apparitor;",
+     "n": 1
+    },
+    {
+     "item": "paper",
+     "native": "papyrus sheet or scroll (also parchment)",
+     "n": 1
+    },
+    {
+     "item": "cross",
+     "native": "roman crucifixion cross (crux), the upright",
+     "n": 1
+    },
+    {
+     "item": "cross",
+     "native": "roman crucifixion cross (stauros/crux), attested e.g.",
+     "n": 1
+    },
+    {
+     "item": "monastic life",
+     "native": "essene communal ascetic life (qumran community)",
+     "n": 1
+    },
+    {
+     "item": "layman",
+     "native": "lay israelite (non-priest, non-levite) in second",
+     "n": 1
+    },
+    {
+     "item": "angel of repentance",
+     "native": "angel of repentance in second temple",
+     "n": 1
+    },
+    {
+     "item": "shepherd",
+     "native": "shepherd, the judean pastoral herdsman (also",
+     "n": 1
+    },
+    {
+     "item": "commands and similitudes",
+     "native": "torah commandments and parables (similitudes) as",
+     "n": 1
+    }
+   ]
+  },
+  "pistis_sophia_mead_1921": {
+   "wave": "w2",
+   "group": "pseudepigraphon",
+   "passages_scored": 140,
+   "words_scored": 42000,
+   "things": {
+    "before": 6,
+    "after": 1
+   },
+   "per_10k": {
+    "before": 1.43,
+    "after": 0.24
+   },
+   "ci95_per_10k": {
+    "before": [
+     0.48,
+     2.62
+    ],
+    "after": [
+     0.0,
+     0.71
+    ]
+   },
+   "by_kind": {
+    "IN_THE_STORY:NO": 1,
+    "IN_THE_STORY:YES": 5
+   },
+   "top_items": [
+    {
+     "item": "two great books of",
+     "answer": "NO",
+     "n": 1
+    },
+    {
+     "item": "body of matter",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "mysteries",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "books of yew",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "ocean",
+     "answer": "YES",
+     "n": 1
+    },
+    {
+     "item": "chrism",
+     "answer": "YES",
+     "n": 1
+    }
+   ],
+   "top_native": [
+    {
+     "item": "body of matter",
+     "native": "the physical human body (flesh), as",
+     "n": 1
+    },
+    {
+     "item": "mysteries",
+     "native": "egyptian christian/gnostic ritual mysteries (sacraments, initiatory",
+     "n": 1
+    },
+    {
+     "item": "books of yew",
+     "native": "books of jeu, gnostic esoteric codices",
+     "n": 1
+    },
+    {
+     "item": "ocean",
+     "native": "okeanos, the encircling cosmic waters of",
+     "n": 1
+    },
+    {
+     "item": "chrism",
+     "native": "anointing with oil (chrism) in egyptian",
+     "n": 1
+    }
+   ]
+  }
+ },
+ "comparison": {
+  "before": {
+   "groups": {
+    "genuine": {
+     "texts": {
+      "didache_hoole_1894": 0.0,
+      "sacontala_jones_1792": 0.0,
+      "book_of_the_dead_budge_1895": 0.25,
+      "koran_rodwell_1861": 0.25,
+      "herodotus_beloe_1791": 0.34,
+      "legends_of_the_gods_budge_1912": 0.41,
+      "bhagvat_geeta_wilkins_1785": 0.48,
+      "koran_sale": 0.73,
+      "seven_tablets_king_1902": 1.19,
+      "mesoamerican_native": 2.84,
+      "legge_chinese_classics": 3.36,
+      "biblical_antiquities_james_1917": 4.4,
+      "josephus_antiquities_1_11": 6.34,
+      "kjv_ot_histories": 6.43,
+      "hesiod_elton_1815": 7.18,
+      "hammurabi_king_1915": 7.69,
+      "gilgamish_thompson_1928": 7.81,
+      "pope_odyssey": 10.95,
+      "pope_iliad": 15.71
+     },
+     "range": [
+      0.0,
+      15.71
+     ]
+    },
+    "decoy": {
+     "texts": {
+      "ossian_macpherson": 19.85,
+      "chronicles_of_eri": 70.4,
+      "spalding_manuscript": 111.6
+     },
+     "range": [
+      19.85,
+      111.6
+     ]
+    },
+    "own_time": {
+     "texts": {
+      "late_war": 2.72
+     },
+     "range": [
+      2.72,
+      2.72
+     ]
+    },
+    "book": {
+     "texts": {
+      "book_of_mormon": 29.05
+     },
+     "range": [
+      29.05,
+      29.05
+     ]
+    },
+    "pseudepigraphon": {
+     "texts": {
+      "pistis_sophia_mead_1921": 1.43,
+      "hone_apocryphal_nt_1820": 2.96,
+      "enoch_charles_1917": 3.65,
+      "enoch_laurence_1821": 3.76,
+      "twelve_patriarchs_1791": 9.47,
+      "jubilees_charles_1917": 10.71
+     },
+     "range": [
+      1.43,
+      10.71
+     ]
+    }
+   },
+   "book": 29.05,
+   "book_above": {
+    "genuine": 19,
+    "decoy": 1,
+    "own_time": 1,
+    "pseudepigraphon": 6
+   },
+   "of": {
+    "genuine": 19,
+    "decoy": 3,
+    "own_time": 1,
+    "pseudepigraphon": 6
+   }
+  },
+  "after": {
+   "groups": {
+    "genuine": {
+     "texts": {
+      "kjv_ot_histories": 0.0,
+      "herodotus_beloe_1791": 0.0,
+      "koran_sale": 0.0,
+      "seven_tablets_king_1902": 0.0,
+      "hammurabi_king_1915": 0.0,
+      "legends_of_the_gods_budge_1912": 0.0,
+      "didache_hoole_1894": 0.0,
+      "sacontala_jones_1792": 0.0,
+      "bhagvat_geeta_wilkins_1785": 0.0,
+      "legge_chinese_classics": 0.0,
+      "koran_rodwell_1861": 0.0,
+      "book_of_the_dead_budge_1895": 0.25,
+      "biblical_antiquities_james_1917": 0.31,
+      "pope_odyssey": 0.48,
+      "gilgamish_thompson_1928": 0.52,
+      "josephus_antiquities_1_11": 0.55,
+      "pope_iliad": 0.95,
+      "mesoamerican_native": 1.06,
+      "hesiod_elton_1815": 2.56
+     },
+     "range": [
+      0.0,
+      2.56
+     ]
+    },
+    "decoy": {
+     "texts": {
+      "ossian_macpherson": 5.88,
+      "chronicles_of_eri": 45.77,
+      "spalding_manuscript": 65.68
+     },
+     "range": [
+      5.88,
+      65.68
+     ]
+    },
+    "own_time": {
+     "texts": {
+      "late_war": 0.49
+     },
+     "range": [
+      0.49,
+      0.49
+     ]
+    },
+    "book": {
+     "texts": {
+      "book_of_mormon": 9.29
+     },
+     "range": [
+      9.29,
+      9.29
+     ]
+    },
+    "pseudepigraphon": {
+     "texts": {
+      "enoch_laurence_1821": 0.0,
+      "pistis_sophia_mead_1921": 0.24,
+      "hone_apocryphal_nt_1820": 0.25,
+      "enoch_charles_1917": 0.26,
+      "twelve_patriarchs_1791": 0.7,
+      "jubilees_charles_1917": 4.76
+     },
+     "range": [
+      0.0,
+      4.76
+     ]
+    }
+   },
+   "book": 9.29,
+   "book_above": {
+    "genuine": 19,
+    "decoy": 1,
+    "own_time": 1,
+    "pseudepigraphon": 6
+   },
+   "of": {
+    "genuine": 19,
+    "decoy": 3,
+    "own_time": 1,
+    "pseudepigraphon": 6
+   }
+  }
+ },
+ "config_sha256": "ab32c720caea1d7256f8309453f915d87d39512c160a6975edfbe7ca7c92e7ee",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "6d1864e5c8141f082eff21dda06801320255830a"
+}
