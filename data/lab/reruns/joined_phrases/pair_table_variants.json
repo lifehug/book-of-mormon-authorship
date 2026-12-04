@@ -1,0 +1,521 @@
+{
+ "config_sha256": "6465d13328a3269883c90fd40aaf14765ed820eaf42ec958decd8c1160757c22",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "98443f7253d13651cf4f0bdc2ad2a2b86b0f832d",
+ "what": "counting only, no verdict: works holding both phrases within 25 words (default set 1640-1829, Book of Mormon copies out); any listed spelling of each phrase counts (table_variants)",
+ "variants": {
+  "for to morrow we die": [
+   "for tomorrow we die",
+   "for to morrow we shall die",
+   "for tomorrow we shall die"
+  ]
+ },
+ "works_by_decade": {
+  "1640": 9193,
+  "1650": 5880,
+  "1660": 5034,
+  "1670": 4778,
+  "1680": 8307,
+  "1690": 7136,
+  "1700": 1284,
+  "1710": 363,
+  "1720": 379,
+  "1730": 331,
+  "1740": 470,
+  "1750": 438,
+  "1760": 693,
+  "1770": 959,
+  "1780": 18788,
+  "1790": 31289,
+  "1800": 28996,
+  "1810": 43840,
+  "1820": 72149
+ },
+ "library_works": 240307,
+ "unreadable_not_attempted": 0,
+ "pairs": [
+  {
+   "a": "eat drink and be merry",
+   "b": "for to morrow we die",
+   "works": 41,
+   "by_decade": {
+    "1640": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1650": {
+     "works": 1,
+     "per_1000": 0.17
+    },
+    "1660": {
+     "works": 1,
+     "per_1000": 0.199
+    },
+    "1670": {
+     "works": 2,
+     "per_1000": 0.419
+    },
+    "1680": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1690": {
+     "works": 2,
+     "per_1000": 0.28
+    },
+    "1700": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1710": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1720": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1730": {
+     "works": 1,
+     "per_1000": 3.021
+    },
+    "1740": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1750": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1760": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1770": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1780": {
+     "works": 1,
+     "per_1000": 0.053
+    },
+    "1790": {
+     "works": 5,
+     "per_1000": 0.16
+    },
+    "1800": {
+     "works": 3,
+     "per_1000": 0.103
+    },
+    "1810": {
+     "works": 13,
+     "per_1000": 0.297
+    },
+    "1820": {
+     "works": 12,
+     "per_1000": 0.166
+    }
+   },
+   "earliest": {
+    "work_id": "tcp:A34900",
+    "year": 1654
+   },
+   "by_spelling": {
+    "eat drink and be merry | for to morrow we die": {
+     "works": 35,
+     "earliest": 1695
+    },
+    "eat drink and be merry | for tomorrow we die": {
+     "works": 1,
+     "earliest": 1827
+    },
+    "eat drink and be merry | for to morrow we shall die": {
+     "works": 4,
+     "earliest": 1654
+    },
+    "eat drink and be merry | for tomorrow we shall die": {
+     "works": 1,
+     "earliest": 1668
+    }
+   },
+   "works_exact_spelling_only": 35
+  },
+  {
+   "a": "dig a pit for",
+   "b": "eat drink and be merry",
+   "works": 0,
+   "by_decade": {
+    "1640": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1650": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1660": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1670": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1680": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1690": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1700": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1710": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1720": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1730": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1740": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1750": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1760": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1770": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1780": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1790": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1800": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1810": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1820": {
+     "works": 0,
+     "per_1000": 0.0
+    }
+   },
+   "earliest": null,
+   "by_spelling": {
+    "dig a pit for | eat drink and be merry": {
+     "works": 0,
+     "earliest": null
+    }
+   },
+   "works_exact_spelling_only": 0
+  },
+  {
+   "a": "dig a pit for",
+   "b": "for to morrow we die",
+   "works": 0,
+   "by_decade": {
+    "1640": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1650": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1660": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1670": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1680": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1690": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1700": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1710": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1720": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1730": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1740": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1750": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1760": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1770": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1780": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1790": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1800": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1810": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1820": {
+     "works": 0,
+     "per_1000": 0.0
+    }
+   },
+   "earliest": null,
+   "by_spelling": {
+    "dig a pit for | for to morrow we die": {
+     "works": 0,
+     "earliest": null
+    },
+    "dig a pit for | for tomorrow we die": {
+     "works": 0,
+     "earliest": null
+    },
+    "dig a pit for | for to morrow we shall die": {
+     "works": 0,
+     "earliest": null
+    },
+    "dig a pit for | for tomorrow we shall die": {
+     "works": 0,
+     "earliest": null
+    }
+   },
+   "works_exact_spelling_only": 0
+  },
+  {
+   "a": "seek deep to hide their",
+   "b": "the blood of the saints",
+   "works": 0,
+   "by_decade": {
+    "1640": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1650": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1660": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1670": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1680": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1690": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1700": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1710": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1720": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1730": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1740": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1750": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1760": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1770": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1780": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1790": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1800": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1810": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1820": {
+     "works": 0,
+     "per_1000": 0.0
+    }
+   },
+   "earliest": null,
+   "by_spelling": {
+    "seek deep to hide their | the blood of the saints": {
+     "works": 0,
+     "earliest": null
+    }
+   },
+   "works_exact_spelling_only": 0
+  },
+  {
+   "a": "be thrust down to hell",
+   "b": "turn aside the just for a thing of nought",
+   "works": 0,
+   "by_decade": {
+    "1640": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1650": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1660": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1670": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1680": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1690": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1700": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1710": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1720": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1730": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1740": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1750": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1760": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1770": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1780": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1790": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1800": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1810": {
+     "works": 0,
+     "per_1000": 0.0
+    },
+    "1820": {
+     "works": 0,
+     "per_1000": 0.0
+    }
+   },
+   "earliest": null,
+   "by_spelling": {
+    "be thrust down to hell | turn aside the just for a thing of nought": {
+     "works": 0,
+     "earliest": null
+    }
+   },
+   "works_exact_spelling_only": 0
+  }
+ ]
+}

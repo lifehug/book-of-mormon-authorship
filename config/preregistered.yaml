@@ -3093,6 +3093,8 @@ lab:                              # the research lab (exploratory tooling; reads
       - [dig a pit for, for to morrow we die]
       - [seek deep to hide their, the blood of the saints]
       - [be thrust down to hell, turn aside the just for a thing of nought]
+    table_variants:                # `python -m lab.joined table --variants` (2026-12-04): spellings counted as the same phrase; hyphens already split ("to-morrow" = "to morrow")
+      for to morrow we die: [for tomorrow we die, for to morrow we shall die, for tomorrow we shall die]
   new_senses:                      # BOM-129 (lab; exploratory): New Testament phrases in a new sense against period usage (card 2026-11-27-new-senses); simulated judging
     context_words: 60              # words each side of the phrase in every passage shown to the judge
     max_verses: 3                  # King James verses shown with a phrase

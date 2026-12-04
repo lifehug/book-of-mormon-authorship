@@ -148,3 +148,24 @@ def test_design4_onset_by_rate():
     # a weak early holder under a quarter of the peak does not set the onset
     assert joined.onset({1650: 1, 1700: 10}, tot, dd)[:2] == (1700, 1700)
     assert joined.onset({1650: 1}, tot, dd)[0] is None  # one holder: not dated
+
+
+def test_spellings_and_variant_search():
+    import pytest
+
+    from lab import joined as jn
+    from metadata import config
+
+    var = jn.settings(config.load())["table_variants"]
+    die = tuple("for to morrow we die".split())
+    forms = jn.spellings(die, var)
+    assert forms[0] == die and tuple("for tomorrow we die".split()) in forms
+    assert all(len(f) >= 4 for f in forms)
+    assert jn.tokens("to-morrow") == ["to", "morrow"]  # hyphens split already
+    with pytest.raises(SystemExit):
+        jn.spellings(die, {"for to morrow we die": ["we die"]})
+    merry = tuple("eat drink and be merry".split())
+    pairs = [(merry, f) for f in forms]
+    phrases, ids = jn.phrase_table(pairs)
+    text = jn.tokens("Let us eat, drink, and be merry, for tomorrow we die.")
+    assert jn.holds(text, phrases, ids, 25) == [1]  # only the "tomorrow" spelling

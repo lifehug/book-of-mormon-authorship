@@ -23,6 +23,7 @@ Usage::
     python -m lab.joined run        # the check, then the Book of Mormon (second library pass)
     python -m lab.joined seed       # step 1 only: the joins in 1830 2 Nephi XII, one by one
     python -m lab.joined table      # counting only: the listed 2 Nephi 28 pairs by decade
+    python -m lab.joined table --variants   # the same, spelling variants counted ("tomorrow")
 """
 
 from __future__ import annotations
@@ -1081,33 +1082,62 @@ def seed_joins(cfg: dict) -> dict:
     }  # fmt: skip
 
 
-def pair_table(cfg: dict) -> dict:
+def spellings(phrase: tuple, variants: dict) -> list[tuple]:
+    """The phrase and its listed spelling variants (``table_variants``), each at least 4 words."""
+    forms = [phrase] + [tuple(v.split()) for v in variants.get(" ".join(phrase), [])]
+    if any(len(f) < 4 for f in forms):
+        raise SystemExit(f"a variant of {' '.join(phrase)!r} is under 4 words: not searchable")
+    return forms
+
+
+def pair_table(cfg: dict, variants: bool = False) -> dict:
     """Counting only, no verdict: library works holding each listed 2 Nephi 28 pair within the
-    window, by decade, as a count and per 1,000 works, with the earliest holder."""
+    window, by decade, as a count and per 1,000 works, with the earliest holder. With
+    ``variants``, a work counts when it holds any spelling of each phrase (``table_variants``),
+    and each spelling pair's own count is kept."""
     d = settings(cfg)
     rows = library_rows(d)
     meta = {r["work_id"]: r for r in rows}
     totals = decade_totals(rows)
     pairs = [(tuple(a.split()), tuple(b.split())) for a, b in d["table_pairs"]]
-    lp = library_pass("table", pairs, rows, d)
+    var = d.get("table_variants", {}) if variants else {}
+    forms = {
+        (a, b): [(x, y) for x in spellings(a, var) for y in spellings(b, var)] for a, b in pairs
+    }
+    searched = list(dict.fromkeys(f for fs in forms.values() for f in fs))
+    lp = library_pass("table_variants" if variants else "table", searched, rows, d)
     by = holders_by_join(lp["held"])
     skip = own_copies({"exclude_title": d["bom_exclude_title"]}, rows, d)
+
+    def holders(x: tuple, y: tuple) -> set[str]:
+        return {w for w in by.get(join_key(x, y), []) + by.get(join_key(y, x), []) if w not in skip}
+
     out_rows = []
     for a, b in pairs:
-        k = join_key(a, b) if join_key(a, b) in by else join_key(b, a)
-        ws = sorted((meta[w]["year"], w) for w in by.get(k, []) if w not in skip)
+        each = {join_key(x, y): holders(x, y) for x, y in forms[(a, b)]}
+        ws = sorted((meta[w]["year"], w) for w in set().union(*each.values()))
         c: dict[int, int] = defaultdict(int)
         for y, _w in ws:
             c[y // 10 * 10] += 1
-        out_rows.append({
+        row = {
             "a": " ".join(a), "b": " ".join(b), "works": len(ws),
             "by_decade": {str(x): {"works": c.get(x, 0),
                                    "per_1000": round(1000 * c.get(x, 0) / totals[x], 3)}
                           for x in DECADES},
             "earliest": {"work_id": ws[0][1], "year": ws[0][0]} if ws else None,
-        })  # fmt: skip
-    return {"what": "counting only, no verdict: works holding both phrases within "
-            f"{d['window']} words (default set 1640-1829, Book of Mormon copies out)",
+        }  # fmt: skip
+        if variants:
+            row["by_spelling"] = {
+                k: {"works": len(v), "earliest": min((meta[w]["year"] for w in v), default=None)}
+                for k, v in each.items()
+            }
+            row["works_exact_spelling_only"] = len(each[join_key(a, b)])
+        out_rows.append(row)
+    what = ("counting only, no verdict: works holding both phrases within "
+            f"{d['window']} words (default set 1640-1829, Book of Mormon copies out)")  # fmt: skip
+    if variants:
+        what += "; any listed spelling of each phrase counts (table_variants)"
+    return {"what": what, "variants": var,
             "works_by_decade": {str(x): totals.get(x, 0) for x in DECADES},
             "library_works": lp["works"], "unreadable_not_attempted": len(lp["unreadable"]),
             "pairs": out_rows}  # fmt: skip
@@ -1120,12 +1150,14 @@ def write(res: dict, name: str) -> None:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument("cmd", choices=["tune", "check", "run", "seed", "table"])
+    ap.add_argument("--variants", action="store_true",
+                    help="table: count the spelling variants in table_variants too")  # fmt: skip
     a = ap.parse_args(argv)
     cfg = config.load()
     sfx = f"_v{settings(cfg)['design']}" if settings(cfg).get("design", 1) >= 2 else ""
     if a.cmd == "table":
-        res = {**config.stamp(), **pair_table(cfg)}
-        write(res, "pair_table.json")
+        res = {**config.stamp(), **pair_table(cfg, a.variants)}
+        write(res, "pair_table_variants.json" if a.variants else "pair_table.json")
         print(json.dumps(res["pairs"], indent=1)[:4000])
         return 0
     if a.cmd == "seed":
