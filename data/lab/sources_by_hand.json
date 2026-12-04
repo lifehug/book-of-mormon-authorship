@@ -515,6 +515,18 @@
   "tests": "BOM-123",
   "url": "derived"
  },
+ "parry2020_preserved_in_translation_ch1_chiasmus.pdf": {
+  "bytes": 4007183,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Parry, Preserved in Translation (RSC 2020), chapter 1 Chiasmus (page https://rsc.byu.edu/preserved-translation/chiasmus). Fetched by an agent with curl 2026-12-04 for BOM-107. Parry's 2007 complete list (https://scholarsarchive.byu.edu/mi/61) is behind a Cloudflare check and was not fetched.",
+  "path": "data/private/lab/sources/papers/parry2020_preserved_in_translation_ch1_chiasmus.pdf",
+  "sha256": "f07288b6ce5a62477e5403e0b70f932d8e301e97ef1c11c2dec3d4b09d73477e",
+  "state": "fetched",
+  "terms": "copyright BYU Religious Studies Center; free online; private copy",
+  "tests": "BOM-107",
+  "url": "https://rsc.byu.edu/sites/default/files/pub_content/pdf/1%20Chiasmus.pdf"
+ },
  "phipps1977_lectures_on_faith_thesis.pdf": {
   "bytes": 3221336,
   "date": "2026-11-20",
@@ -779,6 +791,18 @@
   "tests": "BOM-123",
   "url": "derived"
  },
+ "welch1969_chiasmus_in_the_book_of_mormon.pdf": {
+  "bytes": 692504,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Welch 1969, BYU Studies 10/1 (landing page https://scholarsarchive.byu.edu/byusq/vol10/iss1/10). Fetched by an agent with curl 2026-12-04 for BOM-107 (published chiasms as test items).",
+  "path": "data/private/lab/sources/papers/welch1969_chiasmus_in_the_book_of_mormon.pdf",
+  "sha256": "cda243532b4c09570c022faa07c9ff4c906750e7c9d5d3dc2885f1a7c91ba7a5",
+  "state": "fetched",
+  "terms": "copyright BYU Studies; archived by Book of Mormon Central with permission; private copy",
+  "tests": "BOM-107",
+  "url": "https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/welch/2015-10-21/john_w._welch_chiasmus_in_the_book_of_mormon_1969.pdf"
+ },
  "welch1995_chiasmus_criteria.pdf": {
   "bytes": 2045804,
   "date": "2026-11-20",
@@ -790,6 +814,30 @@
   "terms": "copyright the authors or journal; private copy",
   "tests": "BOM-107",
   "url": "https://scholarsarchive.byu.edu/jbms/vol4/iss2/1"
+ },
+ "welch1999_weighing_pdf": {
+  "bytes": 11473800,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Saved by the owner from BYU ScholarsArchive in a browser, 2026-12-04 (the archive refuses programs). JBMS 8/2 (1999) 36-45, 86, with the sidebar tables 1-5; the article cites a table 6 that is not printed.",
+  "path": "data/private/lab/sources/papers/welch1999_weighing_and_measuring.pdf",
+  "sha256": "bf7206a12885ea49ff900bb756973f6cec9d86d442f85b403b2c972f40bb5e81",
+  "state": "fetched",
+  "terms": "copyright Neal A. Maxwell Institute / BYU; posted free for reading; private copy, numbers only",
+  "tests": "BOM-114",
+  "url": "https://scholarsarchive.byu.edu/jbms/vol8/iss2/6"
+ },
+ "welch1999_weighing_pdf_text": {
+  "bytes": 60975,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "pdftotext -layout of welch1999_weighing_pdf; parent welch1999_weighing_pdf",
+  "path": "data/private/lab/sources/papers/welch1999_weighing_and_measuring.txt",
+  "sha256": "082ec46e2771a3bf4e33800335e4dc3bce4c8c7ae66166a14124ce57ecc0573f",
+  "state": "fetched",
+  "terms": "derived from welch1999_weighing_pdf (private)",
+  "tests": "BOM-114",
+  "url": "derived"
  },
  "wilkins_bhagvat_geeta_1785": {
   "bytes": 2750248,
