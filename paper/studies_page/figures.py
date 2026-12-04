@@ -259,13 +259,16 @@ def bom120c() -> str:
         f'<text x="14" y="{y0 + ph / 2}" text-anchor="middle" '
         f'transform="rotate(-90 14 {y0 + ph / 2})">how strong</text>'
     )
-    for key, fill in (("matched_originals", "none"), ("translations", "var(--neutral)")):
-        for f in lib[key]["therefore_wherefore"]["fits"]:
-            out.append(
-                f'<circle cx="{px(f["sharpness"]):.1f}" '
-                f'cy="{py(f["deviance_per_occurrence"]):.1f}" r="3" fill="{fill}" '
-                'stroke="var(--neutral)"/>'
-            )
+    originals = json.loads((MOSIAH / "result.json").read_text())["library"]["works"]
+    fits = [("none", f) for f in originals]
+    fits += [("none", f) for f in lib["matched_originals"]["therefore_wherefore"]["fits"]]
+    fits += [("var(--neutral)", f) for f in lib["translations"]["therefore_wherefore"]["fits"]]
+    for fill, f in fits:
+        out.append(
+            f'<circle cx="{px(f["sharpness"]):.1f}" '
+            f'cy="{py(f["deviance_per_occurrence"]):.1f}" r="3" fill="{fill}" '
+            'stroke="var(--neutral)"/>'
+        )
     for b in r["bibles"].values():
         o = b["therefore_wherefore"]["order"]
         out.append(
@@ -273,6 +276,19 @@ def bom120c() -> str:
             f' r="5" fill="{T}"><title>{b["translator"]}, {b["year"]}: sharpness '
             f"{o['sharpness']}</title></circle>"
         )
+    near = max(
+        originals,
+        key=lambda f: min(
+            f["sharpness"] / tgt["sharpness"],
+            f["deviance_per_occurrence"] / tgt["deviance_per_occurrence"],
+        ),
+    )
+    nx, ny = px(near["sharpness"]), py(near["deviance_per_occurrence"])
+    out.append(
+        f'<circle cx="{nx:.1f}" cy="{ny:.1f}" r="4" fill="none" stroke="var(--text)"/>'
+        f'<text x="{nx + 2:.1f}" y="{ny + 18:.1f}" text-anchor="middle">nearest book: '
+        f"Paine, Political Miscellanies ({near['year']})</text>"
+    )
     bx, by = px(tgt["sharpness"]), py(tgt["deviance_per_occurrence"])
     out.append(
         f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="7" fill="{W}"/>'
@@ -281,8 +297,11 @@ def bom120c() -> str:
     )
     js = r["bibles"].get("julia_smith_1876", {}).get("therefore_wherefore", {}).get("order")
     if js:
-        jx, jy = px(js["sharpness"]) + 8, py(js["deviance_per_occurrence"]) + 4
-        out.append(f'<text x="{jx:.1f}" y="{jy:.1f}">Julia Smith (Old to New Testament)</text>')
+        jx, jy = px(js["sharpness"]) - 8, py(js["deviance_per_occurrence"]) - 8
+        out.append(
+            f'<text x="{jx:.1f}" y="{jy:.1f}" text-anchor="end">Julia Smith\'s Bible '
+            "(Old to New Testament)</text>"
+        )
     out.append("</svg>")
     t = lib["translations"]["therefore_wherefore"]
     m = lib["matched_originals"]["therefore_wherefore"]
@@ -297,7 +316,8 @@ def bom120c() -> str:
         + "".join(out)
         + f"<figcaption>As sharp and strong as the book: Bible translations 0 of "
         f"{len(r['bibles'])}, library translations {t['as_sharp_and_strong']} of "
-        f"{t['with_enough_occurrences']}, matched originals {m['as_sharp_and_strong']} of "
+        f"{t['with_enough_occurrences']}, single-author originals 0 of {len(originals)}, and "
+        f"originals matched to the translations {m['as_sharp_and_strong']} of "
         f"{m['with_enough_occurrences']}. Strength: how much better one break fits than one "
         "rate, per use.</figcaption></figure>"
     )

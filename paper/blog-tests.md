@@ -214,7 +214,8 @@ first chapter has "therefore" 13 times and "wherefore" 7; its later chapters 11 
 Mormon, in Mormon's voice but dictated last, has "wherefore" 5 times and "therefore" not at all.
 
 **Is a switch like this normal?** For authors, no. Of 264 long single-author books in the library
-that use the two words at least 100 times, none switches as sharply and as strongly. For
+that use the two words at least 100 times, none switches as sharply and as strongly. The nearest,
+a collection of Thomas Paine's political writings (1819), is weaker on both counts. For
 translators, also no. Ten English Bibles were read the same way, nine of them by single translators
 (Charles Thomson 1808, Robert Young 1862, Julia Smith 1876, Isaac Leeser 1853 and others), along
 with 83 long works the library's catalogue marks as translations. None comes close. The two real
@@ -240,8 +241,21 @@ the same way.
 *Mormon Genesis* (2018), pages 351 to 356, which count the same words in the same text and are
 expected to agree.
 
-Commands: `python -m lab.wherefore run`, `metcalfe`, `revelations`, `whoso`, `translators`
-(`data/lab/reruns/mosiah_priority/`).
+**Check it yourself.** Every number above comes from one of these runs. The code is
+`lab/wherefore.py`; each line is a command and the file it writes.
+
+- Metcalfe's tables recounted, and the 1830 book by book: `python -m lab.wherefore metcalfe` →
+  `data/lab/reruns/mosiah_priority/metcalfe.json`
+- His revelation column, from Revelation Book 1: `python -m lab.wherefore revelations` →
+  `data/lab/reruns/mosiah_priority/revelations.json`
+- The break-finder's check, the three explanations, and the 264 library books:
+  `python -m lab.wherefore run` → `data/lab/reruns/mosiah_priority/result.json`
+- Foster's "whosoever" and "whoso": `python -m lab.wherefore whoso` →
+  `data/lab/reruns/mosiah_priority/whoso.json`
+- The Bibles and library translations: `python -m lab.wherefore translators` →
+  `data/lab/reruns/mosiah_priority/translators.json`
+- Settings: the `wherefore` block of `config/preregistered.yaml`. Revelation Book 1 is a Joseph
+  Smith Papers transcript, kept private; `docs/replication.md` says how to get the same access.
 
 ### Claimed sources, ranked (BOM-126)
 

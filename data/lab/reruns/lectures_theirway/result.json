@@ -63,7 +63,7 @@
    "or",
    "upon",
    "at",
-   true,
+   "on",
    "would",
    "if",
    "things",
@@ -442,7 +442,7 @@
     "man": "parley_pratt",
     "class": "sample",
     "words_raw": 51615,
-    "words_masked": 36531
+    "words_masked": 36508
    },
    "oc01": {
     "man": "oliver_cowdery",
@@ -615,7 +615,7 @@
    },
    "parley_pratt": {
     "masked_words": {
-     "sample": 36531,
+     "sample": 36508,
      "extra": 0
     },
     "blocks": 6,
@@ -804,7 +804,7 @@
    "or",
    "upon",
    "at",
-   true,
+   "on",
    "would",
    "if",
    "things",
@@ -828,8 +828,8 @@
    "JS-PP": {
     "favours": "parley_pratt",
     "over": "joseph_smith",
-    "odds": 12.72,
-    "words_used": 16
+    "odds": 4.63,
+    "words_used": 17
    },
    "JS-OC": {
     "favours": "joseph_smith",
@@ -846,8 +846,8 @@
    "SR-PP": {
     "favours": "sidney_rigdon",
     "over": "parley_pratt",
-    "odds": 7.39,
-    "words_used": 20
+    "odds": 20.34,
+    "words_used": 21
    },
    "SR-OC": {
     "favours": "sidney_rigdon",
@@ -864,14 +864,14 @@
    "PP-OC": {
     "favours": "parley_pratt",
     "over": "oliver_cowdery",
-    "odds": 3.54,
-    "words_used": 16
+    "odds": 1.46,
+    "words_used": 17
    },
    "PP-WP": {
     "favours": "parley_pratt",
     "over": "ww_phelps",
-    "odds": 1.96,
-    "words_used": 16
+    "odds": 1.4,
+    "words_used": 17
    },
    "OC-WP": {
     "favours": "ww_phelps",
@@ -890,8 +890,8 @@
    "JS-PP": {
     "favours": "parley_pratt",
     "over": "joseph_smith",
-    "odds": 5.1,
-    "words_used": 6
+    "odds": 1.85,
+    "words_used": 7
    },
    "JS-OC": {
     "favours": "oliver_cowdery",
@@ -908,8 +908,8 @@
    "SR-PP": {
     "favours": "sidney_rigdon",
     "over": "parley_pratt",
-    "odds": 6.22,
-    "words_used": 5
+    "odds": 17.11,
+    "words_used": 6
    },
    "SR-OC": {
     "favours": "sidney_rigdon",
@@ -924,10 +924,10 @@
     "words_used": 7
    },
    "PP-OC": {
-    "favours": "parley_pratt",
-    "over": "oliver_cowdery",
-    "odds": 1.12,
-    "words_used": 2
+    "favours": "oliver_cowdery",
+    "over": "parley_pratt",
+    "odds": 2.16,
+    "words_used": 3
    },
    "PP-WP": {
     "favours": "parley_pratt",
@@ -1062,26 +1062,26 @@
     "joseph_smith": {
      "blocks": 4,
      "pairs": 16,
-     "true_author_wins": 14,
-     "share": 0.875
+     "true_author_wins": 13,
+     "share": 0.812
     },
     "sidney_rigdon": {
      "blocks": 4,
      "pairs": 16,
-     "true_author_wins": 11,
-     "share": 0.688
+     "true_author_wins": 12,
+     "share": 0.75
     },
     "parley_pratt": {
      "blocks": 4,
      "pairs": 16,
-     "true_author_wins": 11,
-     "share": 0.688
+     "true_author_wins": 10,
+     "share": 0.625
     },
     "oliver_cowdery": {
      "blocks": 3,
      "pairs": 12,
-     "true_author_wins": 8,
-     "share": 0.667
+     "true_author_wins": 7,
+     "share": 0.583
     },
     "ww_phelps": {
      "blocks": 4,
@@ -1090,7 +1090,7 @@
      "share": 0.875
     }
    },
-   "share_all": 0.763,
+   "share_all": 0.737,
    "smith_vs_rigdon": {
     "blocks": 8,
     "correct": 8
@@ -1499,6 +1499,6 @@
    "science"
   ]
  },
- "config_sha256": "7a654e58bff4404f232a8fc65ab4ed452b230acdc9b8caf540e62bc3a3faac05",
- "commit": "6a1f1368fed288e81f4cf1104b61179f170255e2"
+ "config_sha256": "d93de1f43aa36865da8974fdce7b7147bc674e59710dbdbdca886bcfcea6a966",
+ "commit": "ae498f203e74b951b2495d8b4116b51d01cf2ba2"
 }

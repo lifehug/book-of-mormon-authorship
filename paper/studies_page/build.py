@@ -124,11 +124,29 @@ def sentences(s, n):
     return " ".join(parts[:n])
 
 
+REPO = "https://github.com/lifehug/book-of-mormon-authorship/blob/master/"
+ROOT = __import__("pathlib").Path(__file__).resolve().parents[2]
+
+
+def _link(m):
+    """``data/...`` or ``lab/x.py`` in a code span becomes a link to that file on GitHub; a
+    ``python -m lab.x`` command links to its module. Private paths (data/private) stay plain."""
+    code = m.group(1)
+    raw = html.unescape(code)
+    mod = re.match(r"(?:python -m )?(lab|eval|sweep|metadata)\.(\w+)", raw)
+    path = raw.strip().rstrip("/") if not mod else f"{mod.group(1)}/{mod.group(2)}.py"
+    path = path.split(" ")[0]
+    if path.startswith("data/private") or not (ROOT / path).exists():
+        return m.group(0)
+    return f'<a href="{REPO}{path}"><code>{code}</code></a>'
+
+
 def full_html(md_text):
     h = md.render(md_text)
     h = re.sub(r"<table>", '<div class="tablewrap"><table>', h)
     h = h.replace("</table>", "</table></div>")
     h = re.sub(r"<h3>", "<h4>", h).replace("</h3>", "</h4>")
+    h = re.sub(r"<code>([^<]+)</code>", _link, h)
     return figures.place(h)
 
 
