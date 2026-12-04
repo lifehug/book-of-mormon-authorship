@@ -1,0 +1,266 @@
+{
+ "card": "data/private/lab/owner/2026-12-04-nt-wording-grades/card.md (part 3)",
+ "known_answer": {
+  "thomson_nt_windows": 1000,
+  "thomson_ot_windows": 1000,
+  "threshold": -0.0161,
+  "auc": 0.9943,
+  "auc_bar": 0.9,
+  "thomson_nt_flagged": 0.981,
+  "flag_bar": 0.5,
+  "thomson_ot_flagged": 0.05,
+  "passed": true
+ },
+ "model": "BAAI/bge-small-en-v1.5",
+ "book": {
+  "after": {
+   "words": 17520,
+   "windows": 438,
+   "paraphrase_windows": 101,
+   "paraphrase_per_10k": 57.648,
+   "flagged_with_exact": 173,
+   "share_flagged": 0.6256
+  },
+  "before": {
+   "words": 193480,
+   "windows": 4837,
+   "paraphrase_windows": 979,
+   "paraphrase_per_10k": 50.6,
+   "flagged_with_exact": 1416,
+   "share_flagged": 0.4951
+  },
+  "ether": {
+   "words": 16680,
+   "windows": 417,
+   "paraphrase_windows": 85,
+   "paraphrase_per_10k": 50.959,
+   "flagged_with_exact": 90,
+   "share_flagged": 0.4197
+  },
+  "visit": {
+   "words": 26720,
+   "windows": 668,
+   "paraphrase_windows": 109,
+   "paraphrase_per_10k": 40.793,
+   "flagged_with_exact": 309,
+   "share_flagged": 0.6257
+  },
+  "pre_christian": {
+   "words": 210160,
+   "windows": 5254,
+   "paraphrase_windows": 1063,
+   "paraphrase_per_10k": 50.581,
+   "flagged_with_exact": 1507,
+   "share_flagged": 0.4892
+  },
+  "visit_and_after": {
+   "words": 44240,
+   "windows": 1106,
+   "paraphrase_windows": 194,
+   "paraphrase_per_10k": 43.852,
+   "flagged_with_exact": 494,
+   "share_flagged": 0.6221
+  }
+ },
+ "step_3_nephi_onward": 0.867,
+ "named": {
+  "bible_style": {
+   "Chronicles of Andrew - Jesse Denson - 1815": {
+    "words": 8200,
+    "windows": 205,
+    "paraphrase_windows": 47,
+    "paraphrase_per_10k": 57.317,
+    "flagged_with_exact": 10,
+    "share_flagged": 0.278
+   },
+   "Chronicles of Nathan Ben Saddi - 1758": {
+    "words": 3080,
+    "windows": 77,
+    "paraphrase_windows": 22,
+    "paraphrase_per_10k": 71.429,
+    "flagged_with_exact": 10,
+    "share_flagged": 0.4156
+   },
+   "History of Anti-Christ - Elias Smith - 1811": {
+    "words": 15720,
+    "windows": 393,
+    "paraphrase_windows": 146,
+    "paraphrase_per_10k": 92.875,
+    "flagged_with_exact": 164,
+    "share_flagged": 0.7888
+   },
+   "The Book of Preferment - Horace Walpole - 1742": {
+    "words": 3000,
+    "windows": 75,
+    "paraphrase_windows": 18,
+    "paraphrase_per_10k": 60.0,
+    "flagged_with_exact": 16,
+    "share_flagged": 0.4533
+   },
+   "The First Book of the American Chronicles - John Leacock - 1775": {
+    "words": 14640,
+    "windows": 366,
+    "paraphrase_windows": 81,
+    "paraphrase_per_10k": 55.328,
+    "flagged_with_exact": 40,
+    "share_flagged": 0.3306
+   },
+   "americanrevoluti00snow": {
+    "words": 40000,
+    "windows": 1000,
+    "paraphrase_windows": 281,
+    "paraphrase_per_10k": 70.25,
+    "flagged_with_exact": 88,
+    "share_flagged": 0.369
+   },
+   "bib_fict_4103140": {
+    "words": 39320,
+    "windows": 983,
+    "paraphrase_windows": 155,
+    "paraphrase_per_10k": 39.42,
+    "flagged_with_exact": 30,
+    "share_flagged": 0.1882
+   },
+   "bim_eighteenth-century_the-chronicle-of-the-kin_dodsley-robert_1741": {
+    "words": 8120,
+    "windows": 203,
+    "paraphrase_windows": 71,
+    "paraphrase_per_10k": 87.438,
+    "flagged_with_exact": 16,
+    "share_flagged": 0.4286
+   },
+   "bookofnullificat00char": {
+    "words": 15120,
+    "windows": 378,
+    "paraphrase_windows": 122,
+    "paraphrase_per_10k": 80.688,
+    "flagged_with_exact": 77,
+    "share_flagged": 0.5265
+   },
+   "chroniclesoferib02ocon": {
+    "words": 40000,
+    "windows": 1000,
+    "paraphrase_windows": 359,
+    "paraphrase_per_10k": 89.75,
+    "flagged_with_exact": 63,
+    "share_flagged": 0.422
+   },
+   "firstbooknapole00gruagoog": {
+    "words": 22560,
+    "windows": 564,
+    "paraphrase_windows": 177,
+    "paraphrase_per_10k": 78.457,
+    "flagged_with_exact": 42,
+    "share_flagged": 0.3883
+   },
+   "firstbookofameri00unse": {
+    "words": 9760,
+    "windows": 244,
+    "paraphrase_windows": 59,
+    "paraphrase_per_10k": 60.451,
+    "flagged_with_exact": 22,
+    "share_flagged": 0.332
+   },
+   "late_war_1816": {
+    "words": 40000,
+    "windows": 1000,
+    "paraphrase_windows": 292,
+    "paraphrase_per_10k": 73.0,
+    "flagged_with_exact": 96,
+    "share_flagged": 0.388
+   }
+  },
+  "moses": {
+   "ot_revision_1": {
+    "words": 25520,
+    "windows": 638,
+    "paraphrase_windows": 42,
+    "paraphrase_per_10k": 16.458,
+    "flagged_with_exact": 68,
+    "share_flagged": 0.1724
+   },
+   "ot_revision_2": {
+    "words": 40000,
+    "windows": 1000,
+    "paraphrase_windows": 87,
+    "paraphrase_per_10k": 21.75,
+    "flagged_with_exact": 82,
+    "share_flagged": 0.169
+   }
+  },
+  "revelations": {
+   "js_later_revelations": {
+    "words": 40000,
+    "windows": 1000,
+    "paraphrase_windows": 204,
+    "paraphrase_per_10k": 51.0,
+    "flagged_with_exact": 418,
+    "share_flagged": 0.622
+   },
+   "js_revelation_book_1": {
+    "words": 40000,
+    "windows": 1000,
+    "paraphrase_windows": 223,
+    "paraphrase_per_10k": 55.75,
+    "flagged_with_exact": 427,
+    "share_flagged": 0.65
+   }
+  },
+  "translators": {
+   "josephus_antiquities_later_times": {
+    "words": 40000,
+    "windows": 1000,
+    "paraphrase_windows": 229,
+    "paraphrase_per_10k": 57.25,
+    "flagged_with_exact": 89,
+    "share_flagged": 0.318
+   },
+   "josephus_antiquities_old_testament_times": {
+    "words": 40000,
+    "windows": 1000,
+    "paraphrase_windows": 299,
+    "paraphrase_per_10k": 74.75,
+    "flagged_with_exact": 87,
+    "share_flagged": 0.386
+   },
+   "josephus_wars": {
+    "words": 40000,
+    "windows": 1000,
+    "paraphrase_windows": 350,
+    "paraphrase_per_10k": 87.5,
+    "flagged_with_exact": 93,
+    "share_flagged": 0.443
+   },
+   "koran_sale": {
+    "words": 40000,
+    "windows": 1000,
+    "paraphrase_windows": 470,
+    "paraphrase_per_10k": 117.5,
+    "flagged_with_exact": 43,
+    "share_flagged": 0.513
+   }
+  }
+ },
+ "bible_style_median": 71.429,
+ "sermons": {
+  "n": 300,
+  "p5": 57.25,
+  "p25": 104.25,
+  "p50": 122.25,
+  "p75": 140.562,
+  "p95": 168.0
+ },
+ "non_religious": {
+  "n": 200,
+  "p5": 81.695,
+  "p25": 102.5,
+  "p50": 116.75,
+  "p75": 128.25,
+  "p95": 145.75
+ },
+ "pre_christian_percentile_among_sermons": 4.0,
+ "config_sha256": "c39e758dcaca699318996646cd1bcc490e3bf5eb061cb9768dda80ca0498b0c9",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "317ec9c8527a3f7dc404ec98fcf550467dc934ba"
+}
