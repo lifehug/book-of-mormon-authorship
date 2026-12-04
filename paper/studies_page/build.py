@@ -79,7 +79,7 @@ CLAIM = {
 }
 # ---- outcome labels (the editor's reading of each section; to be checked by the owner)
 NOT_TESTABLE = {"BOM-103", "BOM-109", "BOM-116", "BOM-131", "BOM-128"}
-PARTLY = {"BOM-102", "BOM-114"}
+PARTLY = {"BOM-102"}
 RUNNING = {"BOM-117": "Answered; more running"}
 NEW = {
     "BOM-109"

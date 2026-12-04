@@ -442,8 +442,8 @@ made-up system match real ones as well as Alma 11 does, and do the features Welc
 up in English and American measures?
 
 **Their way first.** For the twenties there is nothing to reproduce. For Alma 11 I read Welch's
-article (the full text as Scripture Central posts it; its two sidebar tables are not in that
-posting) and listed every parallel he draws. I count nine of number and function, and three of
+article, as printed in the *Journal of Book of Mormon Studies* (1999), and listed every parallel
+he draws. I count nine of number and function, and three of
 names. The table checks Alma's side of each in the 1830 text, and then asks the question Welch did
 not: which other systems share it? The systems are a list of 21, each cited to a source we hold
 (below).[[ref:data/lab/setting/numbers/result_round2.json]]
@@ -583,9 +583,14 @@ points to the shape all these systems share, a run of halvings, more than to one
 who knew pints, quarts and gallons, and a people who kept an Egyptian-style reckoning, would both
 produce it. The test does not touch his name parallels.
 
-**What's left.** Robert Smith's table of the Egyptian weight steps (Welch's table 6), in the
-article's sidebar, which the free posting leaves out. It needs the article's PDF, which BYU's
-archive gives only to a person in a browser.
+**Smith's table.** Welch's text says the match with Egyptian weights "is developed further on
+table 6", but the printed article has only tables 1 to 5. What it gives instead, on page 42, is
+Robert Smith's pairing: the Nephite leah as the Egyptian *kite* weight of about 0.31 ounces, and the
+gold limnah as the "light" mina of about 17.6 ounces. In Alma 11 the limnah is worth seven senines
+and the leah an eighth of a senum, so a limnah is 56 leahs. The two weights Smith names give 17.6 ÷
+0.31 = 56.8. So the arithmetic holds to about one percent. That fits Smith's pairing. It is also a
+single ratio chosen from many possible pairs of ancient weights, so it does not stand as a test on
+its own.
 
 ### The names (BOM-108)
 
@@ -3663,7 +3668,7 @@ It does not show that no reference could work. These references were built mostl
 eighteenth-century political satire in Bible style, not from revelation. Only the smallest model
 size was tried. The Book of Mormon was not touched, because the check said no.
 
-**What's left.** A reference built from writers in revelation voice rather than satire, at a larger
+**Later phase.** A reference built from writers in revelation voice rather than satire, at a larger
 model size.
 
 ### Can a model be trained to ignore the voice? (BOM-101)
@@ -3793,7 +3798,7 @@ library's labels hardly hold the case in point. "Religious" there means sermons;
 has both a Bible-style book and an ordinary one. Only three of the 45,364 pairs had a Bible-style
 book in them.
 
-**What's left.** A full-size run, about five hours on a rented GPU (roughly 15 to 20 dollars),
+**Later phase.** A full-size run, about five hours on a rented GPU (roughly 15 to 20 dollars),
 with training pairs built around writers who wrote in scripture voice and in an ordinary one.
 Every snapshot is kept.
 
