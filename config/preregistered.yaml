@@ -1585,6 +1585,78 @@ lab:                              # the research lab (exploratory tooling; reads
       - "sources/bible_style/wordtree_books/pseudo_biblical/History of Anti-Christ - Elias Smith - 1811.md"
       - "sources/bible_style/wordtree_books/pseudo_biblical/The Late War - Gilbert Hunt - 1816.md"
       - "sources/bible_style/chroniclesoferib02ocon/text.txt"
+  voices_more:                     # BOM-121 What's left (card 2026-12-04-voices-more); every other setting is lab.voices's
+    seed: 20261204
+    pair_draws: 200                # who-where: window pairs drawn per pair of cells (its value is the median)
+    known_isaiah_bar: 0.90         # known answer: share of draws where Isaiah-2 Nephi is further from Nephi-2 Nephi than Nephi-1 Nephi is
+    hilton_words: 5000             # Hilton (1990): texts of this many words
+    hilton_texts: 3                # per speaker (Nephi, Alma)
+    letters_k: [3, 5]              # writers per set in the novels told in letters
+    letters_parse_bar: 0.80        # share of a novel's letter words that must go to a listed writer
+    letters_known_bar: 0.70        # known answer: leads of different authors spread more than one novel's writers
+    novels:                        # files under data/corpus/lab/sources/letters (Project Gutenberg); start = a letter's first line; head = the writer is named before " to " in the first line after it; sig = in the last three lines (the signature); writers in order, first match wins; same = "the same" / continuation: the writer before
+      clarissa:
+        author: Samuel Richardson
+        year: 1748
+        files: [richardson_clarissa_1.txt, richardson_clarissa_2.txt, richardson_clarissa_3.txt, richardson_clarissa_4.txt, richardson_clarissa_5.txt, richardson_clarissa_6.txt, richardson_clarissa_7.txt, richardson_clarissa_8.txt, richardson_clarissa_9.txt]
+        start: '^LETTER [IVXLC]+\.?\s*$'
+        mode: head
+        writers: [[clarissa, 'CLARISSA|CL\. HARLOWE'], [lovelace, 'LOVELACE'], [belford, 'BELFORD'], [anna_howe, 'MISS HOWE|ANNA HOWE'], [norton, 'NORTON'], [morden, 'MORDEN'], [brand, 'BRAND']]
+      evelina:
+        author: Frances Burney
+        year: 1778
+        files: [burney_evelina.txt]
+        start: '^LETTER [IVXLC]+\b'
+        mode: head
+        writers: [[evelina, 'EVELINA'], [villars, 'VILLARS'], [lady_howard, 'LADY HOWARD'], [belmont, 'BELMONT'], [mirvan, 'MIRVAN']]
+      humphry_clinker:
+        author: Tobias Smollett
+        year: 1771
+        files: [smollett_humphry_clinker.txt]
+        start: '^(TO|To)\s'
+        mode: sig
+        writers: [[bramble, 'MAT+\.?\s+BRAMBLE|\bM\.\s+BRAMBLE'], [jery, 'J(ER)?\.\s+MELFORD'], [lydia, 'LYDIA\s+MELFORD'], [tabitha, 'TAB(ITHA|\.)\s+(BRAMBLE|LISMAHAGO)|\bT\.\s+BRAMBLE'], [win, 'W(IN)?\.\s+(JENKINS|LOYD)|WINIFRED\s+JENKINS']]   # parse rules read off the signatures before any spread (2026-12-04): Tabitha signs Lismahago and Win signs Loyd after marrying
+      coquette:
+        author: Hannah Webster Foster
+        year: 1797
+        files: [foster_coquette.txt]
+        start: '^LETTER [IVXLC]+\.?\s*$'
+        mode: sig
+        writers: [[eliza, 'ELIZA WHARTON'], [julia, 'JULIA GRANBY'], [sanford, 'SANFORD'], [boyer, 'BOYER'], [lucy, 'LUCY FREEMAN|LUCY SUMNER'], [selby, 'SELBY']]
+      emily_montague:
+        author: Frances Brooke
+        year: 1769
+        files: [brooke_emily_montague.txt]
+        start: '^LETTER \d+\.?\s*$'
+        mode: sig
+        writers: [[ed_rivers, 'ED\.\s+RIVERS|EDWARD RIVERS'], [arabella, 'A\.\s+FERMOR|A\.\s+FITZGERALD|ARABELLA|YOURS,\s+A\.\s*F\.'], [emily, 'EMILY MONTAGUE|EMILY RIVERS|YOUR EMILY\b'], [william_fermor, 'W(ILLIA)?M\.?\s+FERMOR'], [j_fitzgerald, 'J\.\s+FITZGERALD'], [temple, 'J(OHN)?\.?\s+TEMPLE'], [lucy, 'LUCY TEMPLE|LUCY RIVERS'], [melmoth, 'MELMOTH']]
+      barford_abbey:
+        author: Susannah Gunning
+        year: 1768
+        files: [gunning_barford_abbey.txt]
+        start: '^LETTER [IVXLC]+\.?\s*$'
+        mode: head
+        writers: [[warley, 'WARLEY'], [risby, 'RISBY'], [molesworth, 'MOLESWORTH'], [darcey, 'DARCEY'], [delves, 'DELVES'], [powis, 'MISS POWIS']]
+      power_of_sympathy:
+        author: William Hill Brown
+        year: 1789
+        files: [brown_power_of_sympathy.txt]
+        start: '^\s*LETTER [IVXLC]+\.?\s*$'
+        mode: head
+        writers: [[myra, 'MYRA'], [harriot, 'HARRIOT'], [holmes, 'HOLMES'], [harrington, 'HARRINGTON'], [worthy, 'WORTHY']]
+      lady_susan:
+        author: Jane Austen
+        year: 1794
+        files: [austen_lady_susan.txt]
+        start: '^[IVXLC]+\s*$'
+        mode: head
+        writers: [[lady_susan, 'LADY SUSAN'], [mrs_vernon, 'MRS\. VERNON'], [sir_reginald, 'SIR REGINALD'], [lady_de_courcy, 'LADY DE COURCY'], [reginald, 'DE COURCY'], [mrs_johnson, 'JOHNSON'], [frederica, 'MISS VERNON']]
+    same: '^_?(FROM\s+)?THE\s+SAME\b|IN\s+CONTINUATION'
+    stop: '^(CONCLUSION|THE END|FINIS)\b'
+    enc_windows: 3                 # encoders: windows embedded per voice (fixed pool; sets draw among them)
+    enc_book_windows: 6            # per book speaker, and random stretches of the book
+    alm_heldout_tokens: 1536       # author models: the held-out chunk after the small dose (3 windows of alm.score_window)
+    alm_floor_voices: 5            # author models: random-stretch voices of the book and of each within-play play
   debates:                         # BOM-103 (lab; exploratory): print dates of the nearest passages to the debate passages
     year_min: 1640                 # gallery: religious works printed in these years
     year_max: 1829

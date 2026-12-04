@@ -625,6 +625,22 @@ _RECEIVED = {
 }
 
 
+# BOM-121 What's left (2026-12-04): novels told in letters by one author each, from Project
+# Gutenberg (public domain), for a prose comparison with labelled speakers. name: ebook number.
+_LETTERS = {
+    **{f"richardson_clarissa_{v}.txt": n for v, n in enumerate(
+        (9296, 9798, 9881, 10462, 10799, 11364, 11889, 12180, 12398), 1)},
+    "burney_evelina.txt": 6053,
+    "smollett_humphry_clinker.txt": 2160,
+    "foster_coquette.txt": 12431,
+    "brooke_emily_montague.txt": 16300,
+    "gunning_barford_abbey.txt": 13314,
+    "brown_power_of_sympathy.txt": 69250,
+    "austen_lady_susan.txt": 946,
+    "sansay_secret_history.txt": 59533,
+}  # fmt: skip
+
+
 def _sources() -> list[dict]:
     rows = []
 
@@ -837,6 +853,9 @@ def _sources() -> list[dict]:
     for name, (kind, url) in _RECEIVED.items():
         terms = PD + (" (scan and OCR text)" if kind == "ia" else "; Project Gutenberg")
         add(name, "received", "BOM-125", kind, url, terms)
+    for name, n in _LETTERS.items():  # BOM-121: plain-text files, as the cache serves them
+        add(name, "letters", "BOM-121", "file",
+            f"https://www.gutenberg.org/cache/epub/{n}/pg{n}.txt", PD + "; Project Gutenberg")  # fmt: skip
     # Lorber's Great Gospel of John, volume 1, in a modern English translation posted free on the
     # Internet Archive (the translation's copyright is not stated): private copy, numbers only.
     add("ggj.01_201909", "received", "BOM-125", "ia", f"{IA}/details/ggj.01_201909",

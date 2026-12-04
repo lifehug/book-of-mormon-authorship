@@ -1,0 +1,559 @@
+{
+ "not_attempted": {},
+ "novels": {
+  "clarissa": {
+   "author": "Samuel Richardson",
+   "year": 1748,
+   "letters": 465,
+   "words": 952481,
+   "assigned_share": 0.9664,
+   "parse_passed": true,
+   "writers": {
+    "lovelace": 375048,
+    "clarissa": 297725,
+    "belford": 118912,
+    "anna_howe": 96649,
+    "morden": 14697,
+    "norton": 9916,
+    "brand": 7578
+   }
+  },
+  "evelina": {
+   "author": "Frances Burney",
+   "year": 1778,
+   "letters": 84,
+   "words": 155467,
+   "assigned_share": 1.0,
+   "parse_passed": true,
+   "writers": {
+    "evelina": 140832,
+    "villars": 10483,
+    "lady_howard": 3224,
+    "belmont": 928
+   }
+  },
+  "humphry_clinker": {
+   "author": "Tobias Smollett",
+   "year": 1771,
+   "letters": 88,
+   "words": 151708,
+   "assigned_share": 0.8632,
+   "parse_passed": true,
+   "writers": {
+    "jery": 63516,
+    "bramble": 50666,
+    "lydia": 9162,
+    "win": 5463,
+    "tabitha": 2153
+   }
+  },
+  "coquette": {
+   "author": "Hannah Webster Foster",
+   "year": 1797,
+   "letters": 74,
+   "words": 53073,
+   "assigned_share": 0.9795,
+   "parse_passed": true,
+   "writers": {
+    "eliza": 22546,
+    "julia": 9489,
+    "sanford": 7314,
+    "boyer": 6588,
+    "lucy": 4368,
+    "selby": 1680
+   }
+  },
+  "emily_montague": {
+   "author": "Frances Brooke",
+   "year": 1769,
+   "letters": 228,
+   "words": 113450,
+   "assigned_share": 0.8191,
+   "parse_passed": true,
+   "writers": {
+    "ed_rivers": 38278,
+    "arabella": 23431,
+    "emily": 15502,
+    "william_fermor": 8213,
+    "temple": 2695,
+    "melmoth": 1990,
+    "j_fitzgerald": 1834,
+    "lucy": 989
+   }
+  },
+  "barford_abbey": {
+   "author": "Susannah Gunning",
+   "year": 1768,
+   "letters": 45,
+   "words": 53438,
+   "assigned_share": 0.9617,
+   "parse_passed": true,
+   "writers": {
+    "warley": 20908,
+    "molesworth": 10525,
+    "risby": 8000,
+    "darcey": 6639,
+    "delves": 3632,
+    "powis": 1685
+   }
+  },
+  "power_of_sympathy": {
+   "author": "William Hill Brown",
+   "year": 1789,
+   "letters": 65,
+   "words": 33994,
+   "assigned_share": 1.0,
+   "parse_passed": true,
+   "writers": {
+    "holmes": 12884,
+    "harrington": 9132,
+    "worthy": 6411,
+    "harriot": 3629,
+    "myra": 1938
+   }
+  },
+  "lady_susan": {
+   "author": "Jane Austen",
+   "year": 1794,
+   "letters": 41,
+   "words": 22009,
+   "assigned_share": 1.0,
+   "parse_passed": true,
+   "writers": {
+    "mrs_vernon": 9264,
+    "lady_susan": 7945,
+    "reginald": 1648,
+    "mrs_johnson": 1536,
+    "sir_reginald": 729,
+    "lady_de_courcy": 625,
+    "frederica": 262
+   }
+  }
+ },
+ "by_k": {
+  "3": {
+   "novels_with_k_writers": [
+    "barford_abbey",
+    "clarissa",
+    "coquette",
+    "emily_montague",
+    "evelina",
+    "humphry_clinker",
+    "power_of_sympathy"
+   ],
+   "novels_with_a_lead": [
+    "barford_abbey",
+    "clarissa",
+    "coquette",
+    "emily_montague",
+    "evelina",
+    "humphry_clinker",
+    "lady_susan",
+    "power_of_sympathy"
+   ],
+   "per_novel": {
+    "clarissa": {
+     "writers": [
+      "lovelace",
+      "clarissa",
+      "belford"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.85,
+      "q2.5": 0.7232,
+      "median": 0.8465,
+      "q97.5": 1.0022
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.8399,
+      "q2.5": 0.7142,
+      "median": 0.8329,
+      "q97.5": 0.9924
+     },
+     "ratio": 1.016
+    },
+    "evelina": {
+     "writers": [
+      "evelina",
+      "villars",
+      "lady_howard"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.8445,
+      "q2.5": 0.7349,
+      "median": 0.8429,
+      "q97.5": 0.9511
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.8218,
+      "q2.5": 0.668,
+      "median": 0.8212,
+      "q97.5": 0.9647
+     },
+     "ratio": 1.026
+    },
+    "humphry_clinker": {
+     "writers": [
+      "jery",
+      "bramble",
+      "lydia"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.7523,
+      "q2.5": 0.663,
+      "median": 0.7478,
+      "q97.5": 0.8555
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.7239,
+      "q2.5": 0.5691,
+      "median": 0.7229,
+      "q97.5": 0.8585
+     },
+     "ratio": 1.034
+    },
+    "coquette": {
+     "writers": [
+      "eliza",
+      "julia",
+      "sanford"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.7296,
+      "q2.5": 0.6535,
+      "median": 0.7293,
+      "q97.5": 0.8044
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.677,
+      "q2.5": 0.4935,
+      "median": 0.6892,
+      "q97.5": 0.7889
+     },
+     "ratio": 1.058
+    },
+    "emily_montague": {
+     "writers": [
+      "ed_rivers",
+      "arabella",
+      "emily"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.7778,
+      "q2.5": 0.6572,
+      "median": 0.7701,
+      "q97.5": 0.9267
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.747,
+      "q2.5": 0.5565,
+      "median": 0.7446,
+      "q97.5": 0.9154
+     },
+     "ratio": 1.034
+    },
+    "barford_abbey": {
+     "writers": [
+      "warley",
+      "molesworth",
+      "risby"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.715,
+      "q2.5": 0.6447,
+      "median": 0.7152,
+      "q97.5": 0.785
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.6831,
+      "q2.5": 0.5124,
+      "median": 0.6955,
+      "q97.5": 0.7761
+     },
+     "ratio": 1.028
+    },
+    "power_of_sympathy": {
+     "writers": [
+      "holmes",
+      "harrington",
+      "worthy"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.6943,
+      "q2.5": 0.6074,
+      "median": 0.6923,
+      "q97.5": 0.7991
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.6566,
+      "q2.5": 0.4605,
+      "median": 0.669,
+      "q97.5": 0.7842
+     },
+     "ratio": 1.035
+    }
+   },
+   "within_novel": {
+    "n": 7000,
+    "mean": 0.7662,
+    "q2.5": 0.6402,
+    "median": 0.7531,
+    "q97.5": 0.9387
+   },
+   "random_stretches": {
+    "n": 7000,
+    "mean": 0.7356,
+    "q2.5": 0.5269,
+    "median": 0.7294,
+    "q97.5": 0.9351
+   },
+   "different_authors_leads": {
+    "n": 1000,
+    "mean": 0.883,
+    "q2.5": 0.7616,
+    "median": 0.8833,
+    "q97.5": 1.014
+   },
+   "known_answer": {
+    "auc_different_authors_over_one_novel": 0.8687,
+    "bar": 0.7,
+    "passed": true
+   },
+   "book": {
+    "speakers": {
+     "mormon": 97555,
+     "nephi": 29897,
+     "alma": 20724
+    },
+    "spread": {
+     "n": 1000,
+     "mean": 1.0948,
+     "q2.5": 0.9169,
+     "median": 1.093,
+     "q97.5": 1.274
+    },
+    "random_stretches": {
+     "n": 1000,
+     "mean": 0.9961,
+     "q2.5": 0.7844,
+     "median": 0.9952,
+     "q97.5": 1.2087
+    },
+    "ratio": 1.098,
+    "share_of_novel_sets_below_book": 0.9997,
+    "novels_with_higher_ratio": 0
+   }
+  },
+  "5": {
+   "novels_with_k_writers": [
+    "barford_abbey",
+    "clarissa",
+    "coquette",
+    "emily_montague",
+    "humphry_clinker"
+   ],
+   "novels_with_a_lead": [
+    "barford_abbey",
+    "clarissa",
+    "coquette",
+    "emily_montague",
+    "evelina",
+    "humphry_clinker",
+    "lady_susan",
+    "power_of_sympathy"
+   ],
+   "per_novel": {
+    "clarissa": {
+     "writers": [
+      "lovelace",
+      "clarissa",
+      "belford",
+      "anna_howe",
+      "morden"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.8655,
+      "q2.5": 0.7828,
+      "median": 0.862,
+      "q97.5": 0.9655
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.8365,
+      "q2.5": 0.7409,
+      "median": 0.8316,
+      "q97.5": 0.9525
+     },
+     "ratio": 1.036
+    },
+    "humphry_clinker": {
+     "writers": [
+      "jery",
+      "bramble",
+      "lydia",
+      "win",
+      "tabitha"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.7957,
+      "q2.5": 0.7416,
+      "median": 0.7945,
+      "q97.5": 0.8502
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.7237,
+      "q2.5": 0.6424,
+      "median": 0.7224,
+      "q97.5": 0.8019
+     },
+     "ratio": 1.1
+    },
+    "coquette": {
+     "writers": [
+      "eliza",
+      "julia",
+      "sanford",
+      "boyer",
+      "lucy"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.7342,
+      "q2.5": 0.6858,
+      "median": 0.7336,
+      "q97.5": 0.7848
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.6742,
+      "q2.5": 0.5774,
+      "median": 0.6771,
+      "q97.5": 0.7509
+     },
+     "ratio": 1.083
+    },
+    "emily_montague": {
+     "writers": [
+      "ed_rivers",
+      "arabella",
+      "emily",
+      "william_fermor",
+      "temple"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.8115,
+      "q2.5": 0.7211,
+      "median": 0.8106,
+      "q97.5": 0.9101
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.7498,
+      "q2.5": 0.64,
+      "median": 0.7489,
+      "q97.5": 0.8682
+     },
+     "ratio": 1.082
+    },
+    "barford_abbey": {
+     "writers": [
+      "warley",
+      "molesworth",
+      "risby",
+      "darcey",
+      "delves"
+     ],
+     "spread": {
+      "n": 1000,
+      "mean": 0.71,
+      "q2.5": 0.661,
+      "median": 0.7096,
+      "q97.5": 0.7617
+     },
+     "random_stretches": {
+      "n": 1000,
+      "mean": 0.6813,
+      "q2.5": 0.5927,
+      "median": 0.6863,
+      "q97.5": 0.7488
+     },
+     "ratio": 1.034
+    }
+   },
+   "within_novel": {
+    "n": 5000,
+    "mean": 0.7834,
+    "q2.5": 0.6781,
+    "median": 0.7771,
+    "q97.5": 0.9206
+   },
+   "random_stretches": {
+    "n": 5000,
+    "mean": 0.7331,
+    "q2.5": 0.6078,
+    "median": 0.7209,
+    "q97.5": 0.8988
+   },
+   "different_authors_leads": {
+    "n": 1000,
+    "mean": 0.8822,
+    "q2.5": 0.7944,
+    "median": 0.8798,
+    "q97.5": 0.9803
+   },
+   "known_answer": {
+    "auc_different_authors_over_one_novel": 0.8812,
+    "bar": 0.7,
+    "passed": true
+   },
+   "book": {
+    "speakers": {
+     "mormon": 97555,
+     "nephi": 29897,
+     "alma": 20724,
+     "moroni": 16812,
+     "lord": 11688
+    },
+    "spread": {
+     "n": 1000,
+     "mean": 1.0667,
+     "q2.5": 0.9564,
+     "median": 1.0676,
+     "q97.5": 1.1883
+    },
+    "random_stretches": {
+     "n": 1000,
+     "mean": 0.996,
+     "q2.5": 0.8484,
+     "median": 0.9969,
+     "q97.5": 1.1293
+    },
+    "ratio": 1.071,
+    "share_of_novel_sets_below_book": 1.0,
+    "novels_with_higher_ratio": 3
+   }
+  }
+ },
+ "config_sha256": "77c99e560a3fac9f58aa5f8233845f82fe97190b57f51e6f4557e22daa51dcfa",
+ "commit": "77a79262708e3af1894a0c2f1c60f13a0d4eb277",
+ "card": "data/private/lab/owner/2026-12-04-voices-more/card.md",
+ "labelling_note": "speaker labels are a model's labelling (simulated)"
+}

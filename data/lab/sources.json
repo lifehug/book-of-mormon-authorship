@@ -642,6 +642,17 @@
   "tests": "BOM-115",
   "url": "https://archive.org/details/astatisticaland00bailgoog"
  },
+ "austen_lady_susan.txt": {
+  "bytes": 150509,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/austen_lady_susan.txt",
+  "sha256": "5ca38cdb4638227ed900b9766ffb85821d7f9f1bd5ce510289ad1db666ddfbe1",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/946/pg946.txt"
+ },
  "aztec_glyphs_personal": {
   "bytes": 11214047,
   "date": "2026-11-20",
@@ -661,6 +672,26 @@
   "terms": "CC BY-NC-SA 3.0",
   "tests": "BOM-108 BOM-110",
   "url": "https://aztecglyphs.wired-humanities.org/advsearch-all-grid?field_semantic_categories_new_ta_tid=128&page={n}|29"
+ },
+ "b22012060_0001": {
+  "bytes": 1130042,
+  "date": "2026-12-04",
+  "group": "metrology",
+  "path": "data/corpus/lab/sources/metrology/b22012060_0001",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text; Kelly, The Universal Cambist, vol. 1, London 1821)",
+  "tests": "BOM-114",
+  "url": "https://archive.org/details/b22012060_0001"
+ },
+ "b22012060_0002": {
+  "bytes": 882050,
+  "date": "2026-12-04",
+  "group": "metrology",
+  "path": "data/corpus/lab/sources/metrology/b22012060_0002",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text; Kelly, The Universal Cambist, vol. 2, London 1821)",
+  "tests": "BOM-114",
+  "url": "https://archive.org/details/b22012060_0002"
  },
  "bancroft_native_races_v2_1875/nativeracesofpac02banc_djvu.txt": {
   "bytes": 2064519,
@@ -747,6 +778,56 @@
   "tests": "BOM-108",
   "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data"
  },
+ "bim_eighteenth-century_a-sermon-preachd-januar_sacheverell-henry_1715_0": {
+  "bytes": 41270,
+  "date": "2026-12-04",
+  "group": "speech",
+  "path": "data/corpus/lab/sources/speech/bim_eighteenth-century_a-sermon-preachd-januar_sacheverell-henry_1715_0",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-106",
+  "url": "https://archive.org/details/bim_eighteenth-century_a-sermon-preachd-januar_sacheverell-henry_1715_0"
+ },
+ "bim_eighteenth-century_christ-all-in-all-opene_crisp-stephen_1761": {
+  "bytes": 51569,
+  "date": "2026-12-04",
+  "group": "speech",
+  "path": "data/corpus/lab/sources/speech/bim_eighteenth-century_christ-all-in-all-opene_crisp-stephen_1761",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-106",
+  "url": "https://archive.org/details/bim_eighteenth-century_christ-all-in-all-opene_crisp-stephen_1761"
+ },
+ "bim_eighteenth-century_discourses-delivered-in-_story-thomas_1738": {
+  "bytes": 168061,
+  "date": "2026-12-04",
+  "group": "speech",
+  "path": "data/corpus/lab/sources/speech/bim_eighteenth-century_discourses-delivered-in-_story-thomas_1738",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-106",
+  "url": "https://archive.org/details/bim_eighteenth-century_discourses-delivered-in-_story-thomas_1738"
+ },
+ "bim_eighteenth-century_discourses-delivered-in-_story-thomas_1744": {
+  "bytes": 177977,
+  "date": "2026-12-04",
+  "group": "speech",
+  "path": "data/corpus/lab/sources/speech/bim_eighteenth-century_discourses-delivered-in-_story-thomas_1744",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-106",
+  "url": "https://archive.org/details/bim_eighteenth-century_discourses-delivered-in-_story-thomas_1744"
+ },
+ "bim_eighteenth-century_eighteen-sermons-preache_whitefield-george_1771": {
+  "bytes": 610585,
+  "date": "2026-12-04",
+  "group": "speech",
+  "path": "data/corpus/lab/sources/speech/bim_eighteenth-century_eighteen-sermons-preache_whitefield-george_1771",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-106",
+  "url": "https://archive.org/details/bim_eighteenth-century_eighteen-sermons-preache_whitefield-george_1771"
+ },
  "bim_eighteenth-century_isaiah-a-new-translatio_1778": {
   "bytes": 1242899,
   "date": "2026-11-27",
@@ -756,6 +837,16 @@
   "terms": "public domain (scan and OCR text; Lowth, Isaiah, 1778)",
   "tests": "BOM-133",
   "url": "https://archive.org/details/bim_eighteenth-century_isaiah-a-new-translatio_1778"
+ },
+ "bim_eighteenth-century_joshuas-resolution-to-s_thompson-jonah_1745": {
+  "bytes": 48281,
+  "date": "2026-12-04",
+  "group": "speech",
+  "path": "data/corpus/lab/sources/speech/bim_eighteenth-century_joshuas-resolution-to-s_thompson-jonah_1745",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-106",
+  "url": "https://archive.org/details/bim_eighteenth-century_joshuas-resolution-to-s_thompson-jonah_1745"
  },
  "bim_eighteenth-century_miscellaneous-discourses_wotton-william_1718_1": {
   "bytes": 763664,
@@ -787,6 +878,26 @@
   "tests": "BOM-133",
   "url": "https://archive.org/details/bim_eighteenth-century_prayers-for-shabbath-ro_1766"
  },
+ "bim_eighteenth-century_scotlands-sin-danger-_williamson-david_1720": {
+  "bytes": 95724,
+  "date": "2026-12-04",
+  "group": "speech",
+  "path": "data/corpus/lab/sources/speech/bim_eighteenth-century_scotlands-sin-danger-_williamson-david_1720",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-106",
+  "url": "https://archive.org/details/bim_eighteenth-century_scotlands-sin-danger-_williamson-david_1720"
+ },
+ "bim_eighteenth-century_sermons-preached-by-seve_1775": {
+  "bytes": 369714,
+  "date": "2026-12-04",
+  "group": "speech",
+  "path": "data/corpus/lab/sources/speech/bim_eighteenth-century_sermons-preached-by-seve_1775",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-106",
+  "url": "https://archive.org/details/bim_eighteenth-century_sermons-preached-by-seve_1775"
+ },
  "bim_eighteenth-century_the-chronicle-of-the-kin_dodsley-robert_1741": {
   "bytes": 51132,
   "date": "2026-11-18",
@@ -796,6 +907,36 @@
   "terms": "public domain (scan and OCR text)",
   "tests": "BOM-102 BOM-106 BOM-107",
   "url": "https://archive.org/details/bim_eighteenth-century_the-chronicle-of-the-kin_dodsley-robert_1741"
+ },
+ "bim_eighteenth-century_the-harmony-of-divine-an_1723": {
+  "bytes": 348732,
+  "date": "2026-12-04",
+  "group": "speech",
+  "path": "data/corpus/lab/sources/speech/bim_eighteenth-century_the-harmony-of-divine-an_1723",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-106",
+  "url": "https://archive.org/details/bim_eighteenth-century_the-harmony-of-divine-an_1723"
+ },
+ "bim_eighteenth-century_the-privilege-and-duty-o_walker-william_1777": {
+  "bytes": 64092,
+  "date": "2026-12-04",
+  "group": "speech",
+  "path": "data/corpus/lab/sources/speech/bim_eighteenth-century_the-privilege-and-duty-o_walker-william_1777",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-106",
+  "url": "https://archive.org/details/bim_eighteenth-century_the-privilege-and-duty-o_walker-william_1777"
+ },
+ "bim_eighteenth-century_two-sermons-and-a-praye_kidd-benjamin_1767": {
+  "bytes": 60136,
+  "date": "2026-12-04",
+  "group": "speech",
+  "path": "data/corpus/lab/sources/speech/bim_eighteenth-century_two-sermons-and-a-praye_kidd-benjamin_1767",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text)",
+  "tests": "BOM-106",
+  "url": "https://archive.org/details/bim_eighteenth-century_two-sermons-and-a-praye_kidd-benjamin_1767"
  },
  "bom_gutenberg_versified.txt": {
   "bytes": 1467913,
@@ -893,6 +1034,28 @@
   "tests": "BOM-109 BOM-111 BOM-112 BOM-114 BOM-115",
   "url": "https://aleph.pglaf.org/1/4/9/9/14993/14993.txt"
  },
+ "brooke_emily_montague.txt": {
+  "bytes": 665369,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/brooke_emily_montague.txt",
+  "sha256": "3c5701b484f7b8acff86419bbbc9569fb3e2f422fbb077ba18d0df0dff3cef9f",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/16300/pg16300.txt"
+ },
+ "brown_power_of_sympathy.txt": {
+  "bytes": 251893,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/brown_power_of_sympathy.txt",
+  "sha256": "e882941e1196bcc1d3ab427563e0bf3455dee7c73b6bcd467c0ed27c64605244",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/69250/pg69250.txt"
+ },
  "budge_book_of_the_bee_1886": {
   "bytes": 987277,
   "date": "2026-11-29",
@@ -952,6 +1115,17 @@
   "terms": "public domain (US; Budge 1912); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
   "tests": "BOM-134",
   "url": "https://sacred-texts.com/egy/leg/index.htm"
+ },
+ "burney_evelina.txt": {
+  "bytes": 907804,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/burney_evelina.txt",
+  "sha256": "4ab5ec985886f8457276a16820b49495e280ded8430065fd15404e77dd3feb55",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/6053/pg6053.txt"
  },
  "burroughs_gods_of_mars.txt": {
   "bytes": 455155,
@@ -1214,6 +1388,17 @@
   "tests": "BOM-99 BOM-105",
   "url": "https://archive.org/details/codeofhandsomela01hand"
  },
+ "coinage_act_1792.json": {
+  "bytes": 58256,
+  "date": "2026-12-04",
+  "group": "metrology",
+  "path": "data/corpus/lab/sources/metrology/coinage_act_1792.json",
+  "sha256": "1d3f05ad4062f58a21c1fe35369df921c028b70895d48656d7fb5d5e34f10914",
+  "state": "fetched",
+  "terms": "public domain (US statute; Wikisource)",
+  "tests": "BOM-114",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=United_States_Statutes_at_Large/Volume_1/2nd_Congress/1st_Session/Chapter_16"
+ },
  "coptic_lexicon_v1.2_2020.xml": {
   "bytes": 12342431,
   "date": "2026-11-22",
@@ -1448,6 +1633,28 @@
   "tests": "BOM-125",
   "url": "https://archive.org/details/dwellerontwoplan00oli"
  },
+ "eb1911_as.json": {
+  "bytes": 18331,
+  "date": "2026-12-04",
+  "group": "metrology",
+  "path": "data/corpus/lab/sources/metrology/eb1911_as.json",
+  "sha256": "a0dee33b6d3e44c3269eeecc152525358618154f81eb82131c8d7c28a765a0df",
+  "state": "fetched",
+  "terms": "public domain (Encyclopaedia Britannica 1911; Wikisource, CC BY-SA)",
+  "tests": "BOM-114",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=1911_Encyclop%C3%A6dia_Britannica/As"
+ },
+ "eb1911_weights_and_measures.json": {
+  "bytes": 340178,
+  "date": "2026-12-04",
+  "group": "metrology",
+  "path": "data/corpus/lab/sources/metrology/eb1911_weights_and_measures.json",
+  "sha256": "a64d8462e6ce8d3b7962216fd873bbb1701344e1ede740e30f9888745e53c3d8",
+  "state": "fetched",
+  "terms": "public domain (Encyclopaedia Britannica 1911, Petrie and Chaney; Wikisource, CC BY-SA)",
+  "tests": "BOM-114",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=1911_Encyclop%C3%A6dia_Britannica/Weights_and_Measures"
+ },
  "echoes_and_evidences_2002.pdf": {
   "bytes": 12736759,
   "date": "2026-11-18",
@@ -1603,6 +1810,18 @@
   "tests": "BOM-104",
   "url": "http://centerplace.org/history/ems/v2n24.htm"
  },
+ "eng-Brenton": {
+  "bytes": 8326190,
+  "date": "2026-12-04",
+  "group": "translation",
+  "note": "Fetched by the agent with curl on 2026-12-04 from eBible.org (verse-per-line archive, unedited, sha256 cc62f6d4...47dc3) with the eBible details page; extracted/ holds the archive's _vpl.txt and _about.htm, unzipped beside it (derived). The Septuagint witness for BOM-122's ancient-witness test, in place of Thomson 1808, whose OCR has lost most verse numbers (card addendum A2).",
+  "path": "data/corpus/lab/sources/translation/eng-Brenton",
+  "sha256": "139fa267136bbcdebbea297231a04e4d43db502f1dc212d1fb6c78ad7e18c644",
+  "state": "fetched",
+  "terms": "public domain (Brenton's 1844/1851 English Septuagint; eBible.org: 'now in the Public Domain')",
+  "tests": "BOM-122",
+  "url": "https://eBible.org/Scriptures/eng-Brenton_vpl.zip"
+ },
  "eng-kjv2006_usfm.zip": {
   "bytes": 2466537,
   "date": "2026-11-27",
@@ -1676,6 +1895,17 @@
   "terms": "public domain (scan and OCR text)",
   "tests": "BOM-108 BOM-110",
   "url": "https://archive.org/details/footprintsofredm00rutt"
+ },
+ "foster_coquette.txt": {
+  "bytes": 361106,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/foster_coquette.txt",
+  "sha256": "5f68ba8f5e6b232545fd6e6967bfae85d450e5a5ea8467771dd9451865337d25",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/12431/pg12431.txt"
  },
  "frederick2015_new_testament_in_bom.pdf": {
   "bytes": 825456,
@@ -1858,6 +2088,17 @@
   "terms": "public domain (scan and OCR text)",
   "tests": "BOM-108 BOM-110",
   "url": "https://archive.org/details/guaman-poma-de-ayala-felipe.-nueva-coronica.-tomo-i-ocr-1980"
+ },
+ "gunning_barford_abbey.txt": {
+  "bytes": 316945,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/gunning_barford_abbey.txt",
+  "sha256": "f77597f6c236afe5b1bc347994ad15440920f7a4c4741ea25b68fe7d91614085",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/13314/pg13314.txt"
  },
  "hale_iroquois_book_of_rites_1883": {
   "bytes": 594576,
@@ -2306,6 +2547,26 @@
   "terms": "public domain (scan and OCR text)",
   "tests": "BOM-122",
   "url": "https://archive.org/details/in.ernet.dli.2015.218309"
+ },
+ "incidentsoftrave11843step": {
+  "bytes": 708729,
+  "date": "2026-12-04",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/incidentsoftrave11843step",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text; Stephens, Incidents of Travel in Yucatan, vol. 1, 1843)",
+  "tests": "BOM-115",
+  "url": "https://archive.org/details/incidentsoftrave11843step"
+ },
+ "incidentsoftrave21843step": {
+  "bytes": 752503,
+  "date": "2026-12-04",
+  "group": "setting",
+  "path": "data/corpus/lab/sources/setting/incidentsoftrave21843step",
+  "state": "fetched",
+  "terms": "public domain (scan and OCR text; Stephens, Incidents of Travel in Yucatan, vol. 2, 1843)",
+  "tests": "BOM-115",
+  "url": "https://archive.org/details/incidentsoftrave21843step"
  },
  "index.htm": {
   "bytes": 6322,
@@ -3466,7 +3727,7 @@
  },
  "oldbailey_corpus_2": {
   "bytes": 288757884,
-  "date": "2026-11-18",
+  "date": "2026-12-04",
   "group": "speech",
   "path": "data/corpus/lab/sources/speech/oldbailey_corpus_2",
   "state": "fetched",
@@ -3476,7 +3737,7 @@
  },
  "oldbailey_online_xml": {
   "bytes": 315237866,
-  "date": "2026-11-18",
+  "date": "2026-12-04",
   "group": "speech",
   "path": "data/corpus/lab/sources/speech/oldbailey_online_xml",
   "state": "fetched",
@@ -3897,6 +4158,105 @@
   "tests": "BOM-104",
   "url": "https://scholarsarchive.byu.edu/facpub/1480"
  },
+ "richardson_clarissa_1.txt": {
+  "bytes": 610874,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/richardson_clarissa_1.txt",
+  "sha256": "d2f8303aa54998a3b1d29f295c01cc090a36e36dc1662099d956e68e1bea1d0e",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/9296/pg9296.txt"
+ },
+ "richardson_clarissa_2.txt": {
+  "bytes": 610902,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/richardson_clarissa_2.txt",
+  "sha256": "af8c9159bd32b52b8364f6eecc45efb687b673df54551882f9b919b6ceaa2535",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/9798/pg9798.txt"
+ },
+ "richardson_clarissa_3.txt": {
+  "bytes": 607170,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/richardson_clarissa_3.txt",
+  "sha256": "8dea578a68c17ffce3ca5e5718a045bd848b33a3abbe21a8383f343921418466",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/9881/pg9881.txt"
+ },
+ "richardson_clarissa_4.txt": {
+  "bytes": 624619,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/richardson_clarissa_4.txt",
+  "sha256": "339c907db8d0e97564c4db247bd099c24b8658b47f69fd5608101858a09c6ffa",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/10462/pg10462.txt"
+ },
+ "richardson_clarissa_5.txt": {
+  "bytes": 612857,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/richardson_clarissa_5.txt",
+  "sha256": "df4a2247e057439893a063e796b098c7b3555a8a4c093fd18d456afeea6f0675",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/10799/pg10799.txt"
+ },
+ "richardson_clarissa_6.txt": {
+  "bytes": 607930,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/richardson_clarissa_6.txt",
+  "sha256": "93e531f22034ddf5c78a67ebd32b97a4b19434a088d4f95ecf2afa04d83ebecb",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/11364/pg11364.txt"
+ },
+ "richardson_clarissa_7.txt": {
+  "bytes": 626999,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/richardson_clarissa_7.txt",
+  "sha256": "4b18e643d2f7d9287eedb6e834ec6d63762b377213849f82c2f1676515d955fd",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/11889/pg11889.txt"
+ },
+ "richardson_clarissa_8.txt": {
+  "bytes": 610392,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/richardson_clarissa_8.txt",
+  "sha256": "54571799ef897cdcb049a07a48d5b939dcf91e38b6972433be75ee0ff5b31da8",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/12180/pg12180.txt"
+ },
+ "richardson_clarissa_9.txt": {
+  "bytes": 596863,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/richardson_clarissa_9.txt",
+  "sha256": "7acf7b0be1b544518067d361f30e3bd10a735386cef2f78a907cff4ec48a203a",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/12398/pg12398.txt"
+ },
  "rigdon_appeal_1840": {
   "bytes": 11611282,
   "date": "2026-11-18",
@@ -4062,6 +4422,17 @@
   "tests": "BOM-102",
   "url": "https://rsc.byu.edu/preserved-translation/conditional-clauses"
  },
+ "sansay_secret_history.txt": {
+  "bytes": 222748,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/sansay_secret_history.txt",
+  "sha256": "f8273468c7077bfc6bbceb0becf9c6311b2cc1bc8eb8d2c8c12f5bcfe8bd1549",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/59533/pg59533.txt"
+ },
  "saville_anonymous_conqueror_1917/narrativeofsomet00saviuoft_djvu.txt": {
   "bytes": 79489,
   "date": "2026-11-28",
@@ -4152,6 +4523,17 @@
   "tests": "BOM-118 BOM-119",
   "url": "https://scholarsarchive.byu.edu/byusq/vol57/iss3/5"
  },
+ "smith1875_denarius.html": {
+  "bytes": 23447,
+  "date": "2026-12-04",
+  "group": "metrology",
+  "path": "data/corpus/lab/sources/metrology/smith1875_denarius.html",
+  "sha256": "7d13b4b72e85dab93445683c4fd877d9863f03cc8e86ce737d77c0a96186e40b",
+  "state": "fetched",
+  "terms": "public domain (Smith, Dictionary of Greek and Roman Antiquities, 1875; LacusCurtius)",
+  "tests": "BOM-114",
+  "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Denarius.html"
+ },
  "smith_chaldean_account_of_genesis_1876": {
   "bytes": 695863,
   "date": "2026-11-29",
@@ -4163,6 +4545,28 @@
   "terms": "public domain (US; George Smith 1876); Internet Sacred Text Archive HTML; site meta 'Public Domain and Creative Commons'; site terms: non-commercial copying with attribution",
   "tests": "none yet",
   "url": "https://sacred-texts.com/ane/caog/index.htm"
+ },
+ "smollett_humphry_clinker.txt": {
+  "bytes": 887418,
+  "date": "2026-12-04",
+  "group": "letters",
+  "path": "data/corpus/lab/sources/letters/smollett_humphry_clinker.txt",
+  "sha256": "536f6d96f2ef9c49afe0f9e70cacf3c7fd2ff712d39d15867bbd37cd0156fda4",
+  "state": "fetched",
+  "terms": "public domain; Project Gutenberg",
+  "tests": "BOM-121",
+  "url": "https://www.gutenberg.org/cache/epub/2160/pg2160.txt"
+ },
+ "sorenson1997_seasonality_of_warfare.pdf": {
+  "bytes": 1990071,
+  "date": "2026-12-04",
+  "group": "sorenson",
+  "path": "data/private/lab/sources/sorenson/sorenson1997_seasonality_of_warfare.pdf",
+  "sha256": "91fa1febcc9beca6c18993c269b351a96ed3e4bcc205d7fc60e028f5c5c6fb48",
+  "state": "fetched",
+  "terms": "copyright the author; the chapter as reprinted in Nephite Culture and Society (1997), posted free by Scripture Central; private copy",
+  "tests": "BOM-115",
+  "url": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/n_l_sorenson_nephite_culture_and_society_1997_857dbf3381/n_l_sorenson_nephite_culture_and_society_1997_857dbf3381.pdf"
  },
  "sorenson2000_mormons_map.pdf": {
   "bytes": 22698628,
@@ -4754,6 +5158,17 @@
   "terms": "copyright the authors or journal; private copy",
   "tests": "BOM-107",
   "url": "https://scholarsarchive.byu.edu/jbms/vol4/iss2/1"
+ },
+ "welch1999_weighing_and_measuring.html": {
+  "bytes": 220900,
+  "date": "2026-12-04",
+  "group": "papers",
+  "path": "data/private/lab/sources/papers/welch1999_weighing_and_measuring.html",
+  "sha256": "6f3133a87b403893b05e9b13cbbf8d451af42a8b99f8c5a04edf448563d22666",
+  "state": "fetched",
+  "terms": "copyright the author or journal; posted free by Scripture Central (full text without the sidebar tables); private copy",
+  "tests": "BOM-114",
+  "url": "https://scripturecentral.org/archive/periodicals/journal-article/weighing-and-measuring-worlds-book-mormon"
  },
  "westernpartsstate00clinrich": {
   "bytes": 31760,
