@@ -24,6 +24,9 @@ Usage::
     python -m lab.emode did-kinds-jobs   # sampled "did" passages + questions -> private card folder
     python -m lab.emode did-kinds-score  # -> did_kinds.json (+ did_kinds_examples.json)
     python -m lab.emode carmack-features # -> carmack_features.json (+ _examples.json) (1 min)
+    python -m lab.emode two-features-jobs   # agentive "of", -th plural candidates -> private card
+    python -m lab.emode two-features-second-jobs  # blind second reading (opus) -> private card
+    python -m lab.emode two-features-score  # -> two_features.json (+ two_features_examples.json)
 """
 
 from __future__ import annotations
@@ -1612,6 +1615,608 @@ def feature_examples(cfg: dict) -> list[dict]:
     return got
 
 
+# ----------------------------------------------------------------------------- two features read
+# BOM-119 follow-up (2026-12-04). Agentive "of" and the "-th" plural cannot be counted by rule:
+# candidates are found by rule and a model reads every one (simulated judging, lab.judge), after a
+# known-answer check. Card: data/private/lab/owner/2026-12-04-emode-two-features/card.md; settings
+# lab.emode.two_features.
+
+TWO_CARD = NOTES / "owner" / "2026-12-04-emode-two-features"
+TWO_KINDS = {
+    "agent": {1: "agent_animate", 2: "agent_inanimate", 3: "not_agent"},
+    "th": {
+        1: "plural_noun",
+        2: "plural_relative",
+        3: "plural_pronoun",
+        4: "singular",
+        5: "not_verb",
+    },
+}
+TWO_PROMPT = {
+    "agent": """You are reading English texts printed between 1600 and 1830. Each passage below \
+has one word in "-ed" followed by "of" or "by", marked like this: ⟦commanded of⟧. Decide which \
+kind it is.
+
+1 = AGENT, A LIVING BEING. The "-ed" word is a passive participle, and "of" or "by" names who \
+did the action, and that doer is a living being: a person or people, God, the Lord, an angel, a \
+spirit, a devil, an animal. "Moses was commanded of the Lord", "despised of men", "the city was \
+besieged by the armies", "beloved of the people".
+2 = AGENT, NOT A LIVING BEING. A passive participle, and "of" or "by" names what did the action, \
+but it is a thing, a force or an event: "destroyed by fire", "driven by the wind".
+3 = NOT AN AGENT. "Of" or "by" does not name the doer of a passive: "possessed of great riches" \
+(owning), "composed of", "accused of murder", "ashamed of", "passed by the house", "walked by \
+night", "spoke of", an active verb, a noun, or too garbled to tell.
+
+Answer with one line per passage and nothing else, in the form
+<passage number>: <kind number>
+
+Passages:
+""",
+    "th": """You are reading English texts printed between 1600 and 1830. Each passage below has \
+one word ending in "-th" marked like this: ⟦goeth⟧. Find the subject of that marked verb, and \
+decide which kind it is.
+
+1 = PLURAL NOUN SUBJECT. The subject is a plural noun phrase: "men drinketh", "the waters \
+roareth", "all the nations trembleth"; or nouns joined by "and" that name separate things or \
+people ("the rulers and the priests teacheth").
+2 = PLURAL RELATIVE. The subject is "that", "which" or "who" standing for something plural: \
+"them that sleepeth", "the men which buildeth", "all they that shaketh hands".
+3 = PRONOUN NOT HE/SHE/IT. The subject is they, we, ye, you, I or thou, right before the verb or \
+earlier in a joined predicate: "they yieldeth", "we knoweth", "they humble themselves and \
+believeth", "I have put ... and hath covered".
+4 = SINGULAR. The subject is third person singular, the ordinary use: "the Lord knoweth", "he \
+that believeth", "every one that asketh". A collective noun ("the people", \
+"the wicked", "the host", "the multitude") is singular unless the passage itself treats it \
+as plural, with a plural pronoun or plural verb nearby. Count as singular also two abstract \
+nouns joined by "and" that read as one idea ("thy wisdom and counsel, which reacheth"), and a \
+verb placed before subjects joined by "and" when the nearest one is singular ("so doth the \
+prince and his people").
+5 = NOT A VERB. The marked word is not a verb ("teeth", "twentieth", a name), or the passage is \
+too garbled to tell.
+
+Answer with one line per passage and nothing else, in the form
+<passage number>: <kind number>
+
+Passages:
+""",
+}
+_TWO_LINE = re.compile(r"^\s*\[?(\d{1,2})\]?\s*[:.)=-]\s*\[?([1-5])\b", re.M)
+
+
+def eth_stems(w: str) -> list[str]:
+    """Possible base forms of an "-eth" word: believeth -> believe, runneth -> run, denieth ->
+    deny, goeth -> go."""
+    if not w.endswith("eth") or len(w) < 5:
+        return []
+    b = w[:-3]
+    got = [b, b + "e"]
+    if len(b) > 2 and b[-1] == b[-2]:
+        got.append(b[:-1])
+    if b.endswith("i"):
+        got.append(b[:-1] + "y")
+    return got
+
+
+def two_candidates(text: str, lex: frozenset, t: dict) -> dict[str, list[dict]]:
+    """Every rule candidate of each feature: offset, the marked words, the passage around it."""
+    norm = text.lower().replace("’", "'").replace("ſ", "s")
+    shown = text if len(norm) == len(text) else norm
+    spans = [m.span() for m in TOKEN.finditer(norm)]
+    toks = [norm[a:b] for a, b in spans]
+    got: dict[str, list[dict]] = {"agent": [], "th": []}
+    skip = set(t["th_not_after"])
+    extra = set(t["th_extra"])
+    preps = set(t["agent_preps"])
+    for i, w in enumerate(toks):
+        width = 0
+        if (
+            i + 1 < len(toks)
+            and toks[i + 1] in preps
+            and (w.endswith("ed") or w.endswith("'d"))
+            and len(w) >= t["agent_min_len"]
+        ):
+            feat, width = "agent", 1
+        elif (w in extra or any(s in lex for s in eth_stems(w))) and (
+            not i or toks[i - 1] not in skip
+        ):
+            feat = "th"
+        else:
+            continue
+        a = spans[max(0, i - t["before"])][0]
+        b = spans[min(len(spans) - 1, i + width + t["after"])][1]
+        s, e = spans[i][0], spans[i + width][1]
+        ctx = shown[a:s] + "⟦" + shown[s:e] + "⟧" + shown[e:b]
+        ctx = re.sub(r"\n\s*\n+", "\n", re.sub(r"[ \t]+", " ", ctx)).strip()
+        got[feat].append(
+            {"offset": s, "word": w, "prep": toks[i + 1] if width else None, "ctx": ctx}
+        )
+    return got
+
+
+def two_items(cfg: dict) -> list[dict]:
+    """Every candidate in every text (private: quotes text)."""
+    t = cfg["lab"]["emode"]["two_features"]
+    lex = load_lexicon()
+    items = []
+    for key in t["texts"]:
+        spec = cfg["lab"]["emode"]["carmack_features"]["texts"][key]
+        for feat, cands in two_candidates(load_named(spec), lex, t).items():
+            items += [
+                {"item": f"{feat}:{key}@{c['offset']}", "feature": feat, "text": key, **c}
+                for c in cands
+            ]
+    return items
+
+
+def _two_batches(items: list[dict], size: int, prefix: str, seed: str, feat: str) -> list[dict]:
+    items = list(items)
+    random.Random(seed).shuffle(items)
+    jobs = []
+    for n in range(0, len(items), size):
+        chunk = items[n : n + size]
+        body = "\n\n".join(f"[{j}]\n{it['ctx']}" for j, it in enumerate(chunk, 1))
+        jobs.append(
+            {
+                "id": f"{prefix}-b{n // size + 1:04d}",
+                "prompt": TWO_PROMPT[feat] + body,
+                "items": [it["item"] for it in chunk],
+            }
+        )
+    return jobs
+
+
+def parse_two(reply: str, n: int, kinds: int) -> dict[int, int]:
+    """Passage number -> kind for lines giving exactly one valid kind; others unreadable."""
+    seen: dict[int, set[int]] = {}
+    for num, kind in _TWO_LINE.findall(reply):
+        if 1 <= int(num) <= n and 1 <= int(kind) <= kinds:
+            seen.setdefault(int(num), set()).add(int(kind))
+    return {num: next(iter(ks)) for num, ks in seen.items() if len(ks) == 1}
+
+
+def two_labels(jobs_path: Path, answers_path: Path, feat: str) -> tuple[dict[str, int], int]:
+    """Item -> kind from every answered batch (first readable answer wins), and how many passage
+    answers were unreadable (each reply logged to logs/lab)."""
+    if not answers_path.exists():
+        return {}, 0
+    jobs = {j["id"]: j for j in map(json.loads, jobs_path.read_text().splitlines()) if j}
+    labels: dict[str, int] = {}
+    bad = 0
+    for line in answers_path.read_text().splitlines():
+        if not line.strip():
+            continue
+        a = json.loads(line)
+        if a["id"] not in jobs:
+            continue
+        items = jobs[a["id"]]["items"]
+        got = parse_two(a["reply"], len(items), len(TWO_KINDS[feat]))
+        for j, item in enumerate(items, 1):
+            if j in got:
+                labels.setdefault(item, got[j])
+            else:
+                bad += 1
+        if len(got) < len(items):
+            with out(Path("logs/lab/two_features_unreadable.jsonl")).open("a") as fh:
+                fh.write(json.dumps({"id": a["id"], "reply": a["reply"]}) + "\n")
+    return labels, bad
+
+
+def _answered(ap: Path) -> set[str]:
+    if not ap.exists():
+        return set()
+    return {json.loads(x)["id"] for x in ap.read_text().splitlines() if x.strip()}
+
+
+def two_features_jobs(cfg: dict) -> dict:
+    """Known-answer and main questions per feature; on a rerun, re-ask passages whose answer was
+    unreadable (new batch ids, so lab.judge asks them)."""
+    t = cfg["lab"]["emode"]["two_features"]
+    items_path = TWO_CARD / "items.jsonl"
+    if not items_path.exists():
+        items = two_items(cfg)
+        out(items_path).write_text("".join(json.dumps(i, ensure_ascii=False) + "\n" for i in items))
+    items = [json.loads(x) for x in items_path.read_text().splitlines() if x]
+    res: dict = {"items": dict(Counter(f"{i['feature']}:{i['text']}" for i in items))}
+    for feat in TWO_KINDS:
+        known = [
+            {**r, "item": r["id"], "ctx": r["text"]}
+            for r in map(json.loads, (TWO_CARD / t["known_files"][feat]).read_text().splitlines())
+        ]
+        main = [i for i in items if i["feature"] == feat]
+        for part, pool in (("known", known), ("main", main)):
+            name = f"{part}_{feat}"
+            jp, ap = TWO_CARD / f"jobs_{name}.jsonl", TWO_CARD / f"answers_{name}.jsonl"
+            if not jp.exists():
+                jobs = _two_batches(pool, t["batch"], name, f"{t['seed']}:{name}", feat)
+                out(jp).write_text("".join(json.dumps(j, ensure_ascii=False) + "\n" for j in jobs))
+                res[f"{name}_jobs"] = len(jobs)
+                continue
+            jobs = [json.loads(x) for x in jp.read_text().splitlines() if x]
+            if not {j["id"] for j in jobs} <= _answered(ap):
+                res[f"{name}_open"] = len({j["id"] for j in jobs} - _answered(ap))
+                continue  # answer what is open first
+            labels, _ = two_labels(jp, ap, feat)
+            rounds = sum(1 for j in jobs if j["id"].endswith("-b0001")) - 1
+            left = [it for it in pool if it["item"] not in labels]
+            if left and rounds < t["reask_rounds"]:
+                new = _two_batches(
+                    left,
+                    t["batch"],
+                    f"{name}-reask{rounds + 1}",
+                    f"{t['seed']}:{name}:{rounds}",
+                    feat,
+                )
+                with out(jp).open("a") as fh:
+                    fh.writelines(json.dumps(j, ensure_ascii=False) + "\n" for j in new)
+                res[f"{name}_reask"] = len(left)
+    return res
+
+
+def two_known(cfg: dict, feat: str) -> dict:
+    t = cfg["lab"]["emode"]["two_features"]
+    want = {
+        r["id"]: r["kind"]
+        for r in map(json.loads, (TWO_CARD / t["known_files"][feat]).read_text().splitlines())
+    }
+    name = f"known_{feat}"
+    labels, bad = two_labels(
+        TWO_CARD / f"jobs_{name}.jsonl", TWO_CARD / f"answers_{name}.jsonl", feat
+    )
+    kinds = TWO_KINDS[feat]
+    per = {}
+    for k, label in kinds.items():
+        ids = [i for i, w in want.items() if w == k]
+        right = sum(labels.get(i) == k for i in ids)
+        per[label] = {
+            "n": len(ids),
+            "right": right,
+            "passed": right >= t["known_kind_bar"] * len(ids) - 1e-9,
+        }
+    right = sum(labels.get(i) == w for i, w in want.items())
+    errors = Counter(
+        f"{kinds[w]}->{kinds.get(labels.get(i), 'unread')}"
+        for i, w in want.items()
+        if labels.get(i) != w
+    )
+    return {
+        "n": len(want),
+        "answered": len(labels),
+        "unreadable_answers": bad,
+        "right": right,
+        "share": round(right / len(want), 4),
+        "per_kind": per,
+        "errors": dict(errors),
+        "passed": right >= t["known_bar"] * len(want) and all(p["passed"] for p in per.values()),
+    }
+
+
+def _counted(feat: str, kind: int | None) -> bool:
+    return kind == 1 if feat == "agent" else kind in (1, 2, 3)
+
+
+def two_second_jobs(cfg: dict) -> dict:
+    """The blind second reading (card addendum): every passage the first reading counted, and a
+    seeded sample of the rest; re-asks unreadable answers on a rerun."""
+    t = cfg["lab"]["emode"]["two_features"]
+    items = [json.loads(x) for x in (TWO_CARD / "items.jsonl").read_text().splitlines() if x]
+    res: dict = {}
+    for feat in TWO_KINDS:
+        first, _ = two_labels(
+            TWO_CARD / f"jobs_main_{feat}.jsonl", TWO_CARD / f"answers_main_{feat}.jsonl", feat
+        )
+        mine = [i for i in items if i["feature"] == feat and i["item"] in first]
+        counted = [i for i in mine if _counted(feat, first[i["item"]])]
+        rest = [i for i in mine if not _counted(feat, first[i["item"]])]
+        rng = random.Random(f"{t['second_seed']}:{feat}")
+        pool = counted + rng.sample(rest, min(t["second_sample"], len(rest)))
+        name = f"second_{feat}"
+        jp, ap = TWO_CARD / f"jobs_{name}.jsonl", TWO_CARD / f"answers_{name}.jsonl"
+        if not jp.exists():
+            jobs = _two_batches(pool, t["batch"], name, f"{t['second_seed']}:{name}", feat)
+            out(jp).write_text("".join(json.dumps(j, ensure_ascii=False) + "\n" for j in jobs))
+            res[f"{name}_jobs"] = len(jobs)
+            res[f"{name}_items"] = len(pool)
+            continue
+        jobs = [json.loads(x) for x in jp.read_text().splitlines() if x]
+        asked_items = {i for j in jobs for i in j["items"]}
+        pool = [i for i in pool if i["item"] in asked_items]
+        if not {j["id"] for j in jobs} <= _answered(ap):
+            res[f"{name}_open"] = len({j["id"] for j in jobs} - _answered(ap))
+            continue
+        labels, _ = two_labels(jp, ap, feat)
+        rounds = sum(1 for j in jobs if j["id"].endswith("-b0001")) - 1
+        left = [i for i in pool if i["item"] not in labels]
+        if left and rounds < t["reask_rounds"]:
+            new = _two_batches(
+                left, t["batch"], f"{name}-reask{rounds + 1}", f"{t['second_seed']}:{rounds}", feat
+            )
+            with out(jp).open("a") as fh:
+                fh.writelines(json.dumps(j, ensure_ascii=False) + "\n" for j in new)
+            res[f"{name}_reask"] = len(left)
+    return res
+
+
+def kappa(a: list, b: list) -> float | None:
+    """Cohen's kappa of two equal-length label lists."""
+    n = len(a)
+    if not n:
+        return None
+    po = sum(x == y for x, y in zip(a, b, strict=True)) / n
+    ca, cb = Counter(a), Counter(b)
+    pe = sum(ca[k] * cb[k] for k in set(ca) | set(cb)) / (n * n)
+    return round((po - pe) / (1 - pe), 4) if pe < 1 else None
+
+
+def two_second(cfg: dict, items: list[dict], first: dict) -> dict:
+    """Agreement of the two readings and the counts both agree on, per text."""
+    t = cfg["lab"]["emode"]["two_features"]
+    z = cfg["lab"]["emode"]["did_kinds"]["ci_z"]
+    res: dict = {"model": t["second_model"], "features": {}, "texts": {}}
+    for feat in TWO_KINDS:
+        name = f"second_{feat}"
+        jp, ap = TWO_CARD / f"jobs_{name}.jsonl", TWO_CARD / f"answers_{name}.jsonl"
+        if not jp.exists():
+            return {"stopped": "second reading not asked yet"}
+        second, bad = two_labels(jp, ap, feat)
+        asked = {i for j in map(json.loads, jp.read_text().splitlines()) for i in j["items"]}
+        both = [i for i in items if i["item"] in asked and i["item"] in second]
+        f1 = [first[feat][i["item"]] for i in both]
+        f2 = [second[i["item"]] for i in both]
+        c1 = [_counted(feat, k) for k in f1]
+        c2 = [_counted(feat, k) for k in f2]
+        sample = [k for k, x in enumerate(c1) if not x]
+        res["features"][feat] = {
+            "asked": len(asked),
+            "read_by_both": len(both),
+            "unreadable_answers_reasked": bad,
+            "kappa_counted_or_not": kappa(c1, c2),
+            "kappa_kinds": kappa(f1, f2),
+            "first_counted_second_agrees": sum(c1[k] and c2[k] for k in range(len(both))),
+            "first_counted": sum(c1),
+            "sample_not_counted": len(sample),
+            "sample_not_counted_second_would_count": sum(c2[k] for k in sample),
+        }
+        for i, k1, k2 in zip(both, f1, f2, strict=True):
+            row = (
+                res["texts"]
+                .setdefault(i["text"], {})
+                .setdefault(
+                    feat, Counter() if feat == "th" else {"of": 0, "by": 0, "commanded": Counter()}
+                )
+            )
+            if feat == "agent" and k1 == 1 and k2 == 1:
+                row[i["prep"]] += 1
+                if i["word"] == "commanded":
+                    row["commanded"][i["prep"]] += 1
+            elif feat == "th" and _counted(feat, k1) and _counted(feat, k2):
+                row["th_plural"] += 1
+                row["after_noun"] += int(k1 == 1 and k2 == 1)
+    for row in res["texts"].values():
+        a = row.get("agent")
+        if a:
+            of, by = a["of"], a["by"]
+            row["agent"] = {
+                "agent_of": of,
+                "agent_by": by,
+                "agent_of_share": round(of / (of + by), 4) if of + by else None,
+                "agent_of_share_ci": wilson(of, of + by, z),
+                "commanded_of": a["commanded"]["of"],
+                "commanded_by": a["commanded"]["by"],
+            }
+        if "th" in row:
+            row["th"] = {"th_plural": row["th"]["th_plural"], "after_noun": row["th"]["after_noun"]}
+    pb = [k for k in ("leacock", "snowden", "linning", "hunt") if k in res["texts"]]
+    of = sum(res["texts"][k].get("agent", {}).get("agent_of", 0) for k in pb)
+    by = sum(res["texts"][k].get("agent", {}).get("agent_by", 0) for k in pb)
+    res["four_books_agent"] = {
+        "agent_of": of,
+        "agent_by": by,
+        "agent_of_share": round(of / (of + by), 4) if of + by else None,
+        "agent_of_share_ci": wilson(of, of + by, z),
+    }
+    res["four_books_th_plural"] = sum(res["texts"][k].get("th", {}).get("th_plural", 0) for k in pb)
+    return res
+
+
+# Carmack, Interpreter 28 (2018): agentive "of" share (value, n) pp. 188-189; -th plural pp. 205-207
+CARMACK_TWO = {
+    "agent_of_share": {
+        "kjv": (0.72, None),
+        "book_of_mormon": (0.46, None),
+        "leacock": (0.0, 10),
+        "snowden": (0.07, 43),
+        "linning": (0.15, 27),
+        "hunt": (0.025, 40),
+    },
+    "commanded_of": {"kjv": 0, "book_of_mormon": 9},
+    "commanded_by": {"kjv": 4, "book_of_mormon": 3},
+    "th_plural": {"book_of_mormon": 150, "leacock": 5, "snowden": 2, "linning": 0, "hunt": 0},
+    "th_plural_after_pronoun": {
+        "book_of_mormon": 13,
+        "leacock": 0,
+        "snowden": 0,
+        "linning": 0,
+        "hunt": 0,
+    },
+}
+
+
+def two_features_score(cfg: dict) -> dict:
+    t = cfg["lab"]["emode"]["two_features"]
+    z = cfg["lab"]["emode"]["did_kinds"]["ci_z"]
+    res: dict = {
+        "settings": t,
+        "judging": "simulated judging by an AI model (lab.judge)",
+        "model": t["model"],
+        "known_answer": {f: two_known(cfg, f) for f in TWO_KINDS},
+    }
+    items = [json.loads(x) for x in (TWO_CARD / "items.jsonl").read_text().splitlines() if x]
+    labels, bad = {}, {}
+    for feat in TWO_KINDS:
+        name = f"main_{feat}"
+        labels[feat], bad[feat] = two_labels(
+            TWO_CARD / f"jobs_{name}.jsonl", TWO_CARD / f"answers_{name}.jsonl", feat
+        )
+    res["unreadable_answers_reasked"] = bad
+    words = {
+        key: sum(
+            1
+            for w in tokens(load_named(cfg["lab"]["emode"]["carmack_features"]["texts"][key]))
+            if w not in STOPS
+        )
+        for key in t["texts"]
+    }
+    texts = {}
+    for key in t["texts"]:
+        row: dict = {"words": words[key]}
+        for feat, kinds in TWO_KINDS.items():
+            if not res["known_answer"][feat]["passed"]:
+                row[feat] = {"stopped": "known-answer check not passed; not scored"}
+                continue
+            mine = [i for i in items if i["feature"] == feat and i["text"] == key]
+            lab_ = labels[feat]
+            got = [(i, lab_[i["item"]]) for i in mine if i["item"] in lab_]
+            c = Counter(k for _, k in got)
+            r: dict = {
+                "candidates": len(mine),
+                "labelled": len(got),
+                "unreadable_left": len(mine) - len(got),
+                "kinds": {kinds[k]: c[k] for k in kinds},
+            }
+            if feat == "agent":
+                of = sum(1 for i, k in got if k == 1 and i["prep"] == "of")
+                by = sum(1 for i, k in got if k == 1 and i["prep"] == "by")
+                r["agent_of"], r["agent_by"] = of, by
+                r["agent_of_share"] = round(of / (of + by), 4) if of + by else None
+                r["agent_of_share_ci"] = wilson(of, of + by, z)
+                cmd = Counter(i["prep"] for i, k in got if k == 1 and i["word"] == "commanded")
+                r["commanded_of"], r["commanded_by"] = cmd["of"], cmd["by"]
+            else:
+                n = c[1] + c[2] + c[3]
+                r["th_plural"] = n
+                r["th_plural_after_noun"] = c[1]
+                r["th_plural_per_10k_words"] = round(1e4 * n / words[key], 3)
+                r["th_plural_verbs"] = dict(
+                    Counter(i["word"] for i, k in got if k in (1, 2, 3)).most_common(10)
+                )
+            row[feat] = r
+        texts[key] = row
+    pb = [k for k in ("leacock", "snowden", "linning", "hunt") if k in texts]
+    if all("candidates" in texts[k].get("agent", {}) for k in pb):
+        of = sum(texts[k]["agent"]["agent_of"] for k in pb)
+        by = sum(texts[k]["agent"]["agent_by"] for k in pb)
+        res["four_books_agent"] = {
+            "agent_of": of,
+            "agent_by": by,
+            "agent_of_share": round(of / (of + by), 4) if of + by else None,
+            "agent_of_share_ci": wilson(of, of + by, z),
+        }
+    if all("candidates" in texts[k].get("th", {}) for k in pb):
+        res["four_books_th_plural"] = sum(texts[k]["th"]["th_plural"] for k in pb)
+    res["texts"] = texts
+    res["second_reading"] = two_second(cfg, items, labels)
+    cmp_rows = []
+    second_texts = res["second_reading"].get("texts", {})
+    tol = cfg["lab"]["emode"]["carmack_features"]
+    ours_of = {
+        "agent_of_share": ("agent", "agent_of_share", "share"),
+        "commanded_of": ("agent", "commanded_of", "count"),
+        "commanded_by": ("agent", "commanded_by", "count"),
+        "th_plural": ("th", "th_plural", "count"),
+    }
+    for feat, pubs in CARMACK_TWO.items():
+        for key, pub in pubs.items():
+            value, n = pub if isinstance(pub, tuple) else (pub, None)
+            if feat == "th_plural_after_pronoun":
+                mine = agreed = None  # counted by rule in carmack_features.json
+                kind = "count"
+            else:
+                f, field, kind = ours_of[feat]
+                mine = texts.get(key, {}).get(f, {}).get(field)
+                agreed = second_texts.get(key, {}).get(f, {}).get(field)
+
+            def same(v, value=value, kind=kind):
+                if v is None:
+                    return None
+                if kind == "share":
+                    return abs(value - v) <= tol["share_tolerance"]
+                return abs(value - v) <= max(tol["count_floor"], tol["count_tolerance"] * value)
+
+            cmp_rows.append(
+                {
+                    "feature": feat,
+                    "text": key,
+                    "published": value,
+                    "published_n": n,
+                    "ours_first_reading": mine,
+                    "reproduced_first_reading": same(mine),
+                    "ours_both_readings": agreed,
+                    "reproduced": same(agreed),
+                }
+            )
+    res["carmack"] = [r for r in cmp_rows if r["feature"] != "th_plural_after_pronoun"]
+    res["reproduced"] = sum(r["reproduced"] is True for r in res["carmack"])  # both readings
+    res["not_reproduced"] = sum(r["reproduced"] is False for r in res["carmack"])
+    shown = {}
+    for feat in TWO_KINDS:  # for the examples: a case the second reading contradicts is not shown
+        jp = TWO_CARD / f"jobs_second_{feat}.jsonl"
+        second = (
+            two_labels(jp, TWO_CARD / f"answers_second_{feat}.jsonl", feat)[0]
+            if jp.exists()
+            else {}
+        )
+        shown[feat] = {i: k for i, k in labels[feat].items() if second.get(i, k) == k}
+    res["examples"] = two_examples(items, shown)
+    return res
+
+
+TWO_EXAMPLE_TEXTS = ("book_of_mormon", "kjv", "leacock", "snowden", "linning", "hunt")
+
+
+def two_examples(items: list[dict], labels: dict) -> list[dict]:
+    """The first labelled case of each kind in each text: a short public-domain quote."""
+    got = []
+    for feat, kinds in TWO_KINDS.items():
+        for key in TWO_EXAMPLE_TEXTS:
+            for k, name in kinds.items():
+                hit = next(
+                    (
+                        i
+                        for i in items
+                        if i["feature"] == feat
+                        and i["text"] == key
+                        and labels[feat].get(i["item"]) == k
+                        and (feat != "agent" or k != 1 or i["prep"] == "of")
+                    ),
+                    None,
+                )
+                q = None
+                if hit:
+                    ctx = hit["ctx"].replace("\n", " ")
+                    a = ctx.index("⟦")
+                    left = ctx[:a].split(" ")[-10:]
+                    right = ctx[a:].split(" ")[:10]
+                    q = (
+                        "... "
+                        + " ".join(left + right).replace("⟦", "**").replace("⟧", "**")
+                        + " ..."
+                    )
+                    if hit["text"] == "book_of_mormon":
+                        q_ref = _bom_ref(hit["offset"])
+                    else:
+                        q_ref = key
+                got.append(
+                    {
+                        "feature": feat,
+                        "text": key,
+                        "kind": name,
+                        "quote": q,
+                        "ref": q_ref if hit else None,
+                    }
+                )
+    return got
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument(
@@ -1624,6 +2229,9 @@ def main(argv: list[str] | None = None) -> int:
             "did-kinds-jobs",
             "did-kinds-score",
             "carmack-features",
+            "two-features-jobs",
+            "two-features-second-jobs",
+            "two-features-score",
         ],
     )
     a = ap.parse_args(argv)
@@ -1631,9 +2239,17 @@ def main(argv: list[str] | None = None) -> int:
     if a.cmd == "did-kinds-jobs":
         print(json.dumps(did_kinds_jobs(cfg), indent=1))
         return 0
-    if a.cmd in ("did-kinds-score", "carmack-features"):
+    if a.cmd == "two-features-jobs":
+        print(json.dumps(two_features_jobs(cfg), indent=1))
+        return 0
+    if a.cmd == "two-features-second-jobs":
+        print(json.dumps(two_second_jobs(cfg), indent=1))
+        return 0
+    if a.cmd in ("did-kinds-score", "carmack-features", "two-features-score"):
         if a.cmd == "did-kinds-score":
             res, name = did_kinds_score(cfg), "did_kinds"
+        elif a.cmd == "two-features-score":
+            res, name = two_features_score(cfg), "two_features"
         else:
             res, name = carmack_features(cfg), "carmack_features"
             res["examples"] = feature_examples(cfg)

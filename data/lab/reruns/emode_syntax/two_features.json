@@ -1,0 +1,694 @@
+{
+ "settings": {
+  "texts": [
+   "kjv",
+   "book_of_mormon",
+   "leacock",
+   "snowden",
+   "linning",
+   "hunt"
+  ],
+  "agent_preps": [
+   "of",
+   "by"
+  ],
+  "agent_min_len": 4,
+  "th_extra": [
+   "doth",
+   "hath",
+   "saith"
+  ],
+  "th_not_after": [
+   "he",
+   "she",
+   "it"
+  ],
+  "before": 30,
+  "after": 15,
+  "batch": 20,
+  "seed": 20261204,
+  "model": "sonnet",
+  "known_bar": 0.85,
+  "known_kind_bar": 0.667,
+  "reask_rounds": 3,
+  "known_files": {
+   "agent": "known_agent.jsonl",
+   "th": "known_th_v2.jsonl"
+  },
+  "second_model": "opus",
+  "second_sample": 200,
+  "second_seed": 202612042
+ },
+ "judging": "simulated judging by an AI model (lab.judge)",
+ "model": "sonnet",
+ "known_answer": {
+  "agent": {
+   "n": 24,
+   "answered": 24,
+   "unreadable_answers": 0,
+   "right": 23,
+   "share": 0.9583,
+   "per_kind": {
+    "agent_animate": {
+     "n": 8,
+     "right": 8,
+     "passed": true
+    },
+    "agent_inanimate": {
+     "n": 8,
+     "right": 7,
+     "passed": true
+    },
+    "not_agent": {
+     "n": 8,
+     "right": 8,
+     "passed": true
+    }
+   },
+   "errors": {
+    "agent_inanimate->agent_animate": 1
+   },
+   "passed": true
+  },
+  "th": {
+   "n": 30,
+   "answered": 30,
+   "unreadable_answers": 0,
+   "right": 30,
+   "share": 1.0,
+   "per_kind": {
+    "plural_noun": {
+     "n": 6,
+     "right": 6,
+     "passed": true
+    },
+    "plural_relative": {
+     "n": 6,
+     "right": 6,
+     "passed": true
+    },
+    "plural_pronoun": {
+     "n": 6,
+     "right": 6,
+     "passed": true
+    },
+    "singular": {
+     "n": 6,
+     "right": 6,
+     "passed": true
+    },
+    "not_verb": {
+     "n": 6,
+     "right": 6,
+     "passed": true
+    }
+   },
+   "errors": {},
+   "passed": true
+  }
+ },
+ "unreadable_answers_reasked": {
+  "agent": 63,
+  "th": 87
+ },
+ "four_books_agent": {
+  "agent_of": 22,
+  "agent_by": 182,
+  "agent_of_share": 0.1078,
+  "agent_of_share_ci": [
+   0.0723,
+   0.1579
+  ]
+ },
+ "four_books_th_plural": 20,
+ "texts": {
+  "kjv": {
+   "words": 932227,
+   "agent": {
+    "candidates": 906,
+    "labelled": 906,
+    "unreadable_left": 0,
+    "kinds": {
+     "agent_animate": 334,
+     "agent_inanimate": 78,
+     "not_agent": 494
+    },
+    "agent_of": 235,
+    "agent_by": 99,
+    "agent_of_share": 0.7036,
+    "agent_of_share_ci": [
+     0.6525,
+     0.75
+    ],
+    "commanded_of": 0,
+    "commanded_by": 8
+   },
+   "th": {
+    "candidates": 8081,
+    "labelled": 8081,
+    "unreadable_left": 0,
+    "kinds": {
+     "plural_noun": 38,
+     "plural_relative": 24,
+     "plural_pronoun": 21,
+     "singular": 7931,
+     "not_verb": 67
+    },
+    "th_plural": 83,
+    "th_plural_after_noun": 38,
+    "th_plural_per_10k_words": 0.89,
+    "th_plural_verbs": {
+     "hath": 34,
+     "cometh": 3,
+     "goeth": 2,
+     "dwelleth": 2,
+     "abideth": 2,
+     "faileth": 2,
+     "beareth": 2,
+     "doth": 2,
+     "covereth": 1,
+     "lieth": 1
+    }
+   }
+  },
+  "book_of_mormon": {
+   "words": 268193,
+   "agent": {
+    "candidates": 476,
+    "labelled": 476,
+    "unreadable_left": 0,
+    "kinds": {
+     "agent_animate": 252,
+     "agent_inanimate": 43,
+     "not_agent": 181
+    },
+    "agent_of": 75,
+    "agent_by": 177,
+    "agent_of_share": 0.2976,
+    "agent_of_share_ci": [
+     0.2445,
+     0.3568
+    ],
+    "commanded_of": 10,
+    "commanded_by": 3
+   },
+   "th": {
+    "candidates": 1798,
+    "labelled": 1798,
+    "unreadable_left": 0,
+    "kinds": {
+     "plural_noun": 90,
+     "plural_relative": 57,
+     "plural_pronoun": 62,
+     "singular": 1583,
+     "not_verb": 6
+    },
+    "th_plural": 209,
+    "th_plural_after_noun": 90,
+    "th_plural_per_10k_words": 7.793,
+    "th_plural_verbs": {
+     "hath": 89,
+     "doth": 24,
+     "saith": 14,
+     "sayeth": 8,
+     "cometh": 6,
+     "ascendeth": 4,
+     "sufficeth": 3,
+     "bringeth": 3,
+     "knoweth": 3,
+     "leadeth": 2
+    }
+   }
+  },
+  "leacock": {
+   "words": 14660,
+   "agent": {
+    "candidates": 14,
+    "labelled": 14,
+    "unreadable_left": 0,
+    "kinds": {
+     "agent_animate": 5,
+     "agent_inanimate": 3,
+     "not_agent": 6
+    },
+    "agent_of": 0,
+    "agent_by": 5,
+    "agent_of_share": 0.0,
+    "agent_of_share_ci": [
+     0.0,
+     0.4345
+    ],
+    "commanded_of": 0,
+    "commanded_by": 0
+   },
+   "th": {
+    "candidates": 66,
+    "labelled": 66,
+    "unreadable_left": 0,
+    "kinds": {
+     "plural_noun": 4,
+     "plural_relative": 5,
+     "plural_pronoun": 4,
+     "singular": 53,
+     "not_verb": 0
+    },
+    "th_plural": 13,
+    "th_plural_after_noun": 4,
+    "th_plural_per_10k_words": 8.868,
+    "th_plural_verbs": {
+     "causeth": 2,
+     "goeth": 1,
+     "witnesseth": 1,
+     "beginneth": 1,
+     "boasteth": 1,
+     "stirreth": 1,
+     "dwelleth": 1,
+     "converseth": 1,
+     "sleepeth": 1,
+     "hath": 1
+    }
+   }
+  },
+  "snowden": {
+   "words": 50926,
+   "agent": {
+    "candidates": 155,
+    "labelled": 155,
+    "unreadable_left": 0,
+    "kinds": {
+     "agent_animate": 78,
+     "agent_inanimate": 22,
+     "not_agent": 55
+    },
+    "agent_of": 11,
+    "agent_by": 67,
+    "agent_of_share": 0.141,
+    "agent_of_share_ci": [
+     0.0806,
+     0.2351
+    ],
+    "commanded_of": 0,
+    "commanded_by": 8
+   },
+   "th": {
+    "candidates": 69,
+    "labelled": 69,
+    "unreadable_left": 0,
+    "kinds": {
+     "plural_noun": 3,
+     "plural_relative": 1,
+     "plural_pronoun": 0,
+     "singular": 65,
+     "not_verb": 0
+    },
+    "th_plural": 4,
+    "th_plural_after_noun": 3,
+    "th_plural_per_10k_words": 0.785,
+    "th_plural_verbs": {
+     "feareth": 1,
+     "causeth": 1,
+     "groweth": 1,
+     "feigneth": 1
+    }
+   }
+  },
+  "linning": {
+   "words": 22563,
+   "agent": {
+    "candidates": 48,
+    "labelled": 48,
+    "unreadable_left": 0,
+    "kinds": {
+     "agent_animate": 30,
+     "agent_inanimate": 10,
+     "not_agent": 8
+    },
+    "agent_of": 7,
+    "agent_by": 23,
+    "agent_of_share": 0.2333,
+    "agent_of_share_ci": [
+     0.1179,
+     0.4093
+    ],
+    "commanded_of": 0,
+    "commanded_by": 1
+   },
+   "th": {
+    "candidates": 88,
+    "labelled": 88,
+    "unreadable_left": 0,
+    "kinds": {
+     "plural_noun": 1,
+     "plural_relative": 0,
+     "plural_pronoun": 1,
+     "singular": 86,
+     "not_verb": 0
+    },
+    "th_plural": 2,
+    "th_plural_after_noun": 1,
+    "th_plural_per_10k_words": 0.886,
+    "th_plural_verbs": {
+     "divergeth": 1,
+     "hath": 1
+    }
+   }
+  },
+  "hunt": {
+   "words": 49970,
+   "agent": {
+    "candidates": 152,
+    "labelled": 152,
+    "unreadable_left": 0,
+    "kinds": {
+     "agent_animate": 91,
+     "agent_inanimate": 12,
+     "not_agent": 49
+    },
+    "agent_of": 4,
+    "agent_by": 87,
+    "agent_of_share": 0.044,
+    "agent_of_share_ci": [
+     0.0172,
+     0.1076
+    ],
+    "commanded_of": 0,
+    "commanded_by": 37
+   },
+   "th": {
+    "candidates": 140,
+    "labelled": 140,
+    "unreadable_left": 0,
+    "kinds": {
+     "plural_noun": 0,
+     "plural_relative": 1,
+     "plural_pronoun": 0,
+     "singular": 137,
+     "not_verb": 2
+    },
+    "th_plural": 1,
+    "th_plural_after_noun": 0,
+    "th_plural_per_10k_words": 0.2,
+    "th_plural_verbs": {
+     "lieth": 1
+    }
+   }
+  }
+ },
+ "second_reading": {
+  "model": "opus",
+  "features": {
+   "agent": {
+    "asked": 990,
+    "read_by_both": 990,
+    "unreadable_answers_reasked": 0,
+    "kappa_counted_or_not": 0.5387,
+    "kappa_kinds": 0.5435,
+    "first_counted_second_agrees": 601,
+    "first_counted": 790,
+    "sample_not_counted": 200,
+    "sample_not_counted_second_would_count": 8
+   },
+   "th": {
+    "asked": 512,
+    "read_by_both": 512,
+    "unreadable_answers_reasked": 0,
+    "kappa_counted_or_not": 0.6549,
+    "kappa_kinds": 0.7226,
+    "first_counted_second_agrees": 221,
+    "first_counted": 312,
+    "sample_not_counted": 200,
+    "sample_not_counted_second_would_count": 0
+   }
+  },
+  "texts": {
+   "kjv": {
+    "agent": {
+     "agent_of": 146,
+     "agent_by": 67,
+     "agent_of_share": 0.6854,
+     "agent_of_share_ci": [
+      0.6203,
+      0.7441
+     ],
+     "commanded_of": 0,
+     "commanded_by": 3
+    },
+    "th": {
+     "th_plural": 20,
+     "after_noun": 15
+    }
+   },
+   "book_of_mormon": {
+    "agent": {
+     "agent_of": 59,
+     "agent_by": 153,
+     "agent_of_share": 0.2783,
+     "agent_of_share_ci": [
+      0.2223,
+      0.3422
+     ],
+     "commanded_of": 10,
+     "commanded_by": 3
+    },
+    "th": {
+     "th_plural": 186,
+     "after_noun": 78
+    }
+   },
+   "leacock": {
+    "agent": {
+     "agent_of": 0,
+     "agent_by": 4,
+     "agent_of_share": 0.0,
+     "agent_of_share_ci": [
+      0.0,
+      0.4899
+     ],
+     "commanded_of": 0,
+     "commanded_by": 0
+    },
+    "th": {
+     "th_plural": 10,
+     "after_noun": 2
+    }
+   },
+   "snowden": {
+    "agent": {
+     "agent_of": 5,
+     "agent_by": 65,
+     "agent_of_share": 0.0714,
+     "agent_of_share_ci": [
+      0.0309,
+      0.1566
+     ],
+     "commanded_of": 0,
+     "commanded_by": 8
+    },
+    "th": {
+     "th_plural": 4,
+     "after_noun": 3
+    }
+   },
+   "linning": {
+    "agent": {
+     "agent_of": 4,
+     "agent_by": 21,
+     "agent_of_share": 0.16,
+     "agent_of_share_ci": [
+      0.064,
+      0.3465
+     ],
+     "commanded_of": 0,
+     "commanded_by": 1
+    },
+    "th": {
+     "th_plural": 1,
+     "after_noun": 1
+    }
+   },
+   "hunt": {
+    "agent": {
+     "agent_of": 0,
+     "agent_by": 77,
+     "agent_of_share": 0.0,
+     "agent_of_share_ci": [
+      0.0,
+      0.0475
+     ],
+     "commanded_of": 0,
+     "commanded_by": 37
+    },
+    "th": {
+     "th_plural": 0,
+     "after_noun": 0
+    }
+   }
+  },
+  "four_books_agent": {
+   "agent_of": 9,
+   "agent_by": 167,
+   "agent_of_share": 0.0511,
+   "agent_of_share_ci": [
+    0.0271,
+    0.0943
+   ]
+  },
+  "four_books_th_plural": 15
+ },
+ "carmack": [
+  {
+   "feature": "agent_of_share",
+   "text": "kjv",
+   "published": 0.72,
+   "published_n": null,
+   "ours_first_reading": 0.7036,
+   "reproduced_first_reading": true,
+   "ours_both_readings": 0.6854,
+   "reproduced": true
+  },
+  {
+   "feature": "agent_of_share",
+   "text": "book_of_mormon",
+   "published": 0.46,
+   "published_n": null,
+   "ours_first_reading": 0.2976,
+   "reproduced_first_reading": false,
+   "ours_both_readings": 0.2783,
+   "reproduced": false
+  },
+  {
+   "feature": "agent_of_share",
+   "text": "leacock",
+   "published": 0.0,
+   "published_n": 10,
+   "ours_first_reading": 0.0,
+   "reproduced_first_reading": true,
+   "ours_both_readings": 0.0,
+   "reproduced": true
+  },
+  {
+   "feature": "agent_of_share",
+   "text": "snowden",
+   "published": 0.07,
+   "published_n": 43,
+   "ours_first_reading": 0.141,
+   "reproduced_first_reading": false,
+   "ours_both_readings": 0.0714,
+   "reproduced": true
+  },
+  {
+   "feature": "agent_of_share",
+   "text": "linning",
+   "published": 0.15,
+   "published_n": 27,
+   "ours_first_reading": 0.2333,
+   "reproduced_first_reading": false,
+   "ours_both_readings": 0.16,
+   "reproduced": true
+  },
+  {
+   "feature": "agent_of_share",
+   "text": "hunt",
+   "published": 0.025,
+   "published_n": 40,
+   "ours_first_reading": 0.044,
+   "reproduced_first_reading": true,
+   "ours_both_readings": 0.0,
+   "reproduced": true
+  },
+  {
+   "feature": "commanded_of",
+   "text": "kjv",
+   "published": 0,
+   "published_n": null,
+   "ours_first_reading": 0,
+   "reproduced_first_reading": true,
+   "ours_both_readings": 0,
+   "reproduced": true
+  },
+  {
+   "feature": "commanded_of",
+   "text": "book_of_mormon",
+   "published": 9,
+   "published_n": null,
+   "ours_first_reading": 10,
+   "reproduced_first_reading": true,
+   "ours_both_readings": 10,
+   "reproduced": true
+  },
+  {
+   "feature": "commanded_by",
+   "text": "kjv",
+   "published": 4,
+   "published_n": null,
+   "ours_first_reading": 8,
+   "reproduced_first_reading": false,
+   "ours_both_readings": 3,
+   "reproduced": true
+  },
+  {
+   "feature": "commanded_by",
+   "text": "book_of_mormon",
+   "published": 3,
+   "published_n": null,
+   "ours_first_reading": 3,
+   "reproduced_first_reading": true,
+   "ours_both_readings": 3,
+   "reproduced": true
+  },
+  {
+   "feature": "th_plural",
+   "text": "book_of_mormon",
+   "published": 150,
+   "published_n": null,
+   "ours_first_reading": 209,
+   "reproduced_first_reading": false,
+   "ours_both_readings": 186,
+   "reproduced": false
+  },
+  {
+   "feature": "th_plural",
+   "text": "leacock",
+   "published": 5,
+   "published_n": null,
+   "ours_first_reading": 13,
+   "reproduced_first_reading": false,
+   "ours_both_readings": 10,
+   "reproduced": false
+  },
+  {
+   "feature": "th_plural",
+   "text": "snowden",
+   "published": 2,
+   "published_n": null,
+   "ours_first_reading": 4,
+   "reproduced_first_reading": true,
+   "ours_both_readings": 4,
+   "reproduced": true
+  },
+  {
+   "feature": "th_plural",
+   "text": "linning",
+   "published": 0,
+   "published_n": null,
+   "ours_first_reading": 2,
+   "reproduced_first_reading": true,
+   "ours_both_readings": 1,
+   "reproduced": true
+  },
+  {
+   "feature": "th_plural",
+   "text": "hunt",
+   "published": 0,
+   "published_n": null,
+   "ours_first_reading": 1,
+   "reproduced_first_reading": true,
+   "ours_both_readings": 0,
+   "reproduced": true
+  }
+ ],
+ "reproduced": 12,
+ "not_reproduced": 3,
+ "config_sha256": "d5fc58d9097b1f1a10722658f8073b2cc5899ddd62c4ac54e5c9c82b08afcfb2",
+ "commit": "07c855c437588c1d68c983484c5bf2dd53fca952"
+}
