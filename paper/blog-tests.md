@@ -138,127 +138,84 @@ compares against.
 
 ### "Therefore" and "wherefore" (BOM-120)
 
-**The claim.** Brent Metcalfe noticed in 1993 that the book says "therefore" in one long stretch
-and "wherefore" in another, and that the stretches follow the order of dictation, not the order
-of the pages. Mosiah was dictated first, after the first 116 pages were lost. 1 Nephi was dictated
-last. Metcalfe read it as a sign of one writer whose habit changed. Later, Eccel (2018) reported a
-sharp break rather than a slow drift, and Wunderli (2013) used the same switch as evidence for
-Joseph Smith. It is an argument for a nineteenth-century
-author, but it rests on a fact anyone can count.
+**The claim.** The Book of Mormon uses "therefore" in some books and "wherefore" in others. In
+1993 Brent Metcalfe pointed out that the split follows the order the book was dictated, not the
+order of its pages, and that Joseph Smith's revelations from the same months switch the same way.
+He read it as one person's habit changing in the spring of 1829. Wunderli (2013) and Eccel (2018)
+have made the same argument since.
 
-**Their way first.** I now have Metcalfe's chapter, "The Priority of Mosiah", in *New Approaches
-to the Book of Mormon* (1993), pages 395 to 444. His method is simple. He counted the two words
-book by book. Then he printed the counts twice: once in page order, once starting from Mosiah
-(Tables 1 and 2, page 410). In page order the "wherefore" books sit at both ends with a
-"therefore" stretch in the middle. Starting from Mosiah, it becomes one change, from "therefore"
-to "wherefore". He set those counts beside Joseph Smith's revelations from the same months, which
-also go from all "therefore" to all "wherefore". Then he refined the counts (Table 3, page 413).
-He took out the uses copied from the King James Bible, 42 of them, each listed by verse, and put
-back eight that the manuscripts had and later printings dropped. He also split Ether into thirds
-(page 412) and counted eleven passages he takes as Mormon's own (page 415). No blocks, no
-statistics, no other books. His conclusion: dictation began at Mosiah, Ether was the turning
-point in late May 1829, and the habit was Smith's.
+**The order of dictation.** It is not worked out from these two words. Joseph Smith dictated the
+first part of the book in 1828, and those 116 pages were lost that June. He started again in April
+1829, with Oliver Cowdery as scribe, and went on from Mosiah through to Moroni. The opening books,
+1 Nephi to Words of Mormon (the "small plates"), were dictated last, in June 1829, to stand in for
+the lost pages. Historians on both sides accept this order. It rests on the historical record: who
+was writing for him and when, the revelation of spring 1829 that tells him not to retranslate the
+lost part, the title page filed for copyright on 11 June 1829, and the manuscripts. Here it is
+taken as given.
 
-Do his numbers come back? Yes, and more closely than I expected. One thing surprised me. His
-book table matches the 1920 edition exactly, every book. So he counted a modern text, not the
-1830, even though the totals he cites on page 409 (668 and 420) are for the 1830. In the 1830
-text every book is within 2 of his, and the gaps are differences between editions. Later
-printings dropped or swapped a word in 14 chapters.
+**Their way first.** Metcalfe counted the two words book by book and printed the counts twice: in
+page order and in dictation order. In page order the "wherefore" books sit at both ends with a
+"therefore" stretch in between. In dictation order there is one change, from "therefore" to
+"wherefore", partway through Ether, in late May 1829. He set aside the 42 uses copied from the
+King James Bible, since those are the Bible's wording, not the dictator's. And he counted the
+revelations: "therefore" only, 29 times, before June 1829; "wherefore" only, 23 times, after.
 
-| Book (dictation order) | his "therefore", "wherefore" | 1920 text | 1830 text |
-| --- | --- | --- | --- |
-| Mosiah | 123, 1 | 123, 1 | 123, 1 |
-| Alma | 286, 3 | 286, 3 | 288, 3 |
-| Helaman | 63, 0 | 63, 0 | 63, 0 |
-| 3 Nephi | 98, 3 | 98, 3 | 98, 3 |
-| 4 Nephi | 5, 0 | 5, 0 | 5, 0 |
-| Mormon | 22, 0 | 22, 0 | 22, 0 |
-| Ether | 24, 63 | 24, 63 | 24, 62 |
-| Title Page | 0, 2 | (1830) | 0, 2 |
-| Moroni | 0, 38 | 0, 38 | 0, 38 |
-| 1 Nephi | 13, 98 | 13, 98 | 14, 100 |
-| 2 Nephi | 28, 138 | 28, 138 | 29, 139 |
-| Jacob | 1, 52 | 1, 52 | 1, 53 |
-| Enos, Jarom, Omni | 0, 15 | 0, 15 | 0, 15 |
-| Words of Mormon | 0, 4 | 0, 4 | 0, 5 |
+His book counts come back. In the 1830 edition every book is within two uses of his figures, and
+the small differences are edition changes (his counts match a 1920 edition exactly). His refined
+table, with the Bible quotations out, also comes back, cell for cell but one.
 
-His refined table comes back too. Following his own steps on the 1920 text, every cell matches
-but one. He has 289 for Alma, but his own starting count plus his own two additions makes 288.
-Of his 42 Bible verses, 41 hold the word where he says. The other is a misprint ("14:14" for
-2 Nephi 15:14, which does hold it). Ether by thirds matches exactly in the 1920 text and is one "wherefore"
-short in the last third of the 1830. His list of Mormon's
-passages, ten of eleven exactly and the last off by one.
+His revelation column was counted again from the earliest surviving copy of the revelations,
+Revelation Book 1, the manuscript book in which they were first collected, with each revelation
+dated by the Joseph Smith Papers. Before June 1829, six revelations use "therefore" 11 times and
+"wherefore" not once. From June 1829 to the end of 1830, twenty-six revelations use "wherefore" 34
+times and "therefore" 6. The switch is there, in the same weeks as the book's. It is not quite
+"exclusively": a few "therefore" come back in late 1830. Metcalfe counted the printed versions
+over a shorter span, and several 1829 revelations he used are not in Revelation Book 1.
 
-Two corrections came out of this, both mine. First, the table I printed here before was the
-count *without* the long Bible chapters, labelled as if it were the whole count. That is why it
-had 2 Nephi at 8 "therefore" when the book has 29. Second, my count for Mormon was 3 short,
-19 against his 22. The cause was in the project's own 1830 table. One long passage of 3,152
-words, where Moroni takes over his father's record, is labelled as a chapter heading. Any count
-of "body text only" leaves it out. Counting all the book's text fixes it. I reran my break-finder
-that way too. The break stays in the same place inside Ether, the before and after shares move
-by about a point, and no library book matches it. My first attempt at his refined table also had
-a mistake, and I found it only from the result. I added his eight restored words to the 1830
-count, but seven of those eight are already in the 1830 text. They are the words later printings
-dropped, so that counted them twice. I redid it his way, on the text he actually used.
+<!-- fig:bom120 -->
 
-I did not redo his revelation column. Our copy of Revelation Book 1 is stored page by page,
-not revelation by revelation, so I can't yet date each count.
+**What I added.** Two questions were still open. Could the book's narrators explain the split as
+well as dictation order does? Mormon, Moroni and the small-plates writers are different
+characters, and a writer might give each his own habit. And how often does any long book by one
+author change a habit this sharply?
 
-One more thing I had wrong. I wrote that Metcalfe "stopped at the counts" and left the narrator
-question open. He didn't. His Figures 2 to 4 take the passages written in Mormon's own voice
-and show they switch in dictation order too. That answers the narrator explanation in its own
-way. What he did not have is a formal comparison of the two explanations, or any other book to
-compare against.
+So the text was cut into blocks of 2,000 words. A program found the single break that best splits
+them into a "before" rate and an "after" rate, and three explanations were compared: one break in
+dictation order, one break in page order, and one rate for each narrator. Then the same
+break-finder ran on long books by single authors from the library.
 
-**What I tried.** Before I had his chapter, I thought Metcalfe stopped at the counts. He didn't
-quite, as above, but two questions were still open. Could the narrators explain it as well as
-dictation order does, in a formal comparison? And how often does any long book by one
-author switch a habit this sharply? So I cut the text into blocks, found the single break that
-best splits it into a "before" rate and an "after" rate, and compared three explanations: one
-break in dictation order, one break in printed order, and one rate per narrator (Mormon, Moroni,
-the small-plates writers). Then I ran the same break-finder on long single-author books from the
-library, which is the comparison nobody had.
+**The check.** First the break-finder had to find breaks we planted. Pairs of library books that
+favour different words were joined end to end, and it had to find the join in 90 percent of
+pairs. At first it found 74 percent. The misses were real switches inside a few of the books
+themselves: so few library books lean to "wherefore" that the same ones kept being used, and three
+of them change their own habit partway through. Shuffling each book's blocks before the join
+makes the join the only break. On that, it found the join in 186 of 200 pairs, 93 percent.
 
-**The check.** Before trusting the break-finder, I gave it a case with a known answer. I took
-pairs of library books that favour different words, joined them end to end, and asked it to find
-the join. The bar was 90 percent.
+**The result.** One break explains the book. Before it, "wherefore" is 2 percent of the two words;
+after it, 88 percent. The break falls partway through Ether. With the long Bible quotations taken
+out it is sharper still: 0.9 percent before, 89.9 after.
 
-**When it failed.** The first version of that check found the join in 147 of 200 pairs, 73.5
-percent. Under the bar. Looking at the misses told me why. Only 6 of 281 library books use
-"wherefore" for 40 percent or more of the two words, so the 200 pairs kept reusing the same few
-books, and three of those have a switch of their own inside them. The method was finding a real
-switch, just not the one I had planted. That is exactly what the library comparison is supposed
-to measure, so it is not a failure to find breaks. I changed the check: each book's blocks are
-shuffled before the join, so the join is the only break in the pair. The
-revised check found the join in 186 of 200 pairs, 93 percent, and passed.
+Dictation order beats the narrators. On the fit score (lower is better; a gap of 10 or more
+decides), one break in dictation order scores 485, one rate per narrator 529, and one break in
+page order 902. The plainest evidence is inside a single narrator. Ether's first chapter has
+"therefore" 13 times and "wherefore" 7; its later chapters 11 and 55. Words of Mormon, written in
+Mormon's voice but dictated last, has "wherefore" 5 times and "therefore" not at all.
 
-**The result.** One break explains the book. Before it, "wherefore" is 2 percent of the two words.
-After it, 88 percent. The break falls partway through Ether. Taking out the long Bible-quoting
-chapters makes it sharper still (0.9 percent before, 89.9 after).
-
-Dictation order beats the narrators. On the score I use (a difference of 10 or more
-decides it), the dictation-order break scores 485, one rate per narrator 529, and one break in
-printed order 902. Lower is better. The plainest evidence is inside single narrators. Ether's
-first 1830 chapter has 7 "wherefore" and 13 "therefore"; its later chapters 55 and 11. Words of
-Mormon, which Mormon wrote but which was dictated last, has 5 and 0.
-
-Then the comparison. I sampled 600 long single-author books and kept the 264 that use the two
-words at least 100 times. None of the 264 switches as sharply and as strongly as the Book of
-Mormon. Five switch as sharply, but on very few uses. The nearest is a collection of Thomas
-Paine's political pieces, and its switch is weaker on both counts.
+Then the library. Of 600 long single-author books sampled, 264 use the two words at least 100
+times. None of the 264 switches as sharply and as strongly as the Book of Mormon. Five switch as
+sharply, but on very few uses. The nearest is a collection of Thomas Paine's political writings,
+and its switch is weaker on both counts.
 
 **What it means, and what it doesn't.** The habit really does change in dictation order, and a
-change that clean is unusual for a long book. That part of Metcalfe's argument holds. What it
-cannot tell you is who was choosing the words. A habit that changes in dictation order fits one
-person dictating whose habit changed in the spring of 1829. It fits just as well any account in
-which the English wording was produced in that order, whoever or whatever produced it. And the
-dictation order itself comes from the historical record; it is taken as given here, not tested.
-The library comparison is printed books by one author, not other dictated texts.
+change this clean is rare in a long book. Joseph Smith's revelations change the same way in the
+same weeks. That part of Metcalfe's argument holds. What it cannot tell you is who was choosing the
+words. It fits one person dictating whose habit changed that spring. It fits as well any account in
+which the English wording was produced in that order, whoever or whatever produced it. The order
+of dictation comes from the historical record and is not tested here. And the library comparison
+is printed books by one author, not other dictated texts.
 
-**What's left.** His revelation column, which needs a table of the 1828-1830 revelations by
-date. The whoso/whosoever pair (his page 408, from Foster 1983). Eccel's figures in *Mormon
-Genesis*, which I still haven't bought. And the mislabelled 3,152-word passage in the project's
-1830 table, which is the study's to fix, not the lab's.
+**What's left.** The "whoso" and "whosoever" pair, which Metcalfe also lists (from Foster 1983).
+Eccel's figures in *Mormon Genesis* (2018), not yet compared.
 
 ### Claimed sources, ranked (BOM-126)
 

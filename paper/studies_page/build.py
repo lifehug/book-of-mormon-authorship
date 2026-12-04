@@ -16,6 +16,9 @@ import sys
 
 from markdown_it import MarkdownIt
 
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
+import figures  # noqa: E402
+
 SRC, OUT = sys.argv[1], sys.argv[2]
 md = MarkdownIt("commonmark", {"typographer": True}).enable(
     ["table", "replacements", "smartquotes"]
@@ -126,7 +129,7 @@ def full_html(md_text):
     h = re.sub(r"<table>", '<div class="tablewrap"><table>', h)
     h = h.replace("</table>", "</table></div>")
     h = re.sub(r"<h3>", "<h4>", h).replace("</h3>", "</h4>")
-    return h
+    return figures.place(h)
 
 
 items = []
@@ -179,7 +182,8 @@ for x in items:
         ("What I found", found),
         ("What it means", inline(x["means"])),
     ]
-    simple = ['<div class="eli5box"><dl>']
+    figs = re.findall(r"<!-- fig:\w+ -->", s["md"])
+    simple = ['<div class="eli5box">', *(figures.place(f) for f in figs), "<dl>"]
     simple += [f'<div class="r"><dt>{dt}</dt><dd>{dd}</dd></div>' for dt, dd in pairs if dd]
     simple.append("</dl></div>")
     out.append(
