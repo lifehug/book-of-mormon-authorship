@@ -53,3 +53,29 @@ def test_one_edit_and_splice():
     assert splice("nephabim", pre, suf, 3)
     assert not splice("zzzabim", pre, suf, 3)
     assert not splice("moriah", pre, suf, 3, own=1)
+
+
+def test_sound_rules_put_spellings_in_one_inventory():
+    from lab.names import (
+        dolgo,
+        egyptian_sounds,
+        english_sounds,
+        german_sounds,
+        maya_sounds,
+        nahuatl_sounds,
+        semitic_sounds,
+    )
+
+    assert english_sounds("Nephi") == "nefi"
+    assert english_sounds("Christopher") == "kristofer"
+    assert english_sounds("Ishmael").startswith("ix")
+    assert semitic_sounds("Ḥašab-Yahū") == "haxabyahu"
+    assert semitic_sounds("Bak[y]_ā(ʾ)") == "baka"
+    assert semitic_sounds("Raḫimu-Adad") == "razimuadad"
+    assert egyptian_sounds("ptḥ") == "peteh"
+    assert egyptian_sounds("ꜥnḫ") == "anez"
+    assert nahuatl_sounds("Xochitl") == "xocitl"
+    assert nahuatl_sounds("Cuauhtemoc") == "kwawtemok"
+    assert maya_sounds("Kʼinich") == "kinic"
+    assert german_sounds("Schemida") == "xemida"
+    assert dolgo("joxua") == dolgo("koxua") == "kasaa"

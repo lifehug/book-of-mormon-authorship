@@ -143,6 +143,18 @@
   "tests": "BOM-134",
   "url": "https://sacred-texts.com/bib/jub/index.htm"
  },
+ "cmudict_master": {
+  "bytes": 3620242,
+  "date": "2026-12-04",
+  "group": "names",
+  "note": "Fetched by the AI assistant with curl on 2026-12-04 from the cmusphinx/cmudict GitHub repository (master): cmudict.dict (135,166 entries, sha256 81917843...) and its LICENSE (https://raw.githubusercontent.com/cmusphinx/cmudict/master/LICENSE). Used to check BOM-108's English spelling-to-sound rules on names the dictionary holds.",
+  "path": "data/corpus/lab/sources/names/cmudict",
+  "sha256": "535ff44f69cf4b757c78a0398b83820fa5055ddd7706ce087e1e4bbee287550b",
+  "state": "fetched",
+  "terms": "BSD-style (Carnegie Mellon University; redistribution permitted with notice; LICENSE kept beside it)",
+  "tests": "BOM-108",
+  "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict"
+ },
  "dale2019_worlds_greatest_guesser.pdf": {
   "bytes": 734819,
   "date": "2026-11-21",

@@ -1,0 +1,3737 @@
+{
+ "settings": {
+  "seed": 20261204,
+  "cmu_bar": 0.75,
+  "spelling_bar": 0.5,
+  "list_shown": 400,
+  "bible_style_books": {
+   "anti_christ_1811": [
+    "wordtree/History of Anti-Christ - Elias Smith - 1811"
+   ],
+   "chronicles_john_1812": [
+    "wordtree/The First Book of the Chronicles of John - 1812"
+   ],
+   "chronicles_andrew_1815": [
+    "wordtree/Chronicles of Andrew - Jesse Denson - 1815"
+   ],
+   "late_war_1816": [
+    "wordtree/The Late War - Gilbert Hunt - 1816"
+   ],
+   "eri": [
+    "library/internet_archive:chronicleseri00ocogoog",
+    "bible_style/chroniclesoferib02ocon"
+   ],
+   "muttonville_1830": [
+    "wordtree/A Chronicle of the Chiefs of Muttonville - White Griswold - 1830"
+   ],
+   "nullification_1830": [
+    "bible_style/bookofnullificat00char"
+   ]
+  },
+  "bible_style_min_count": {
+   "default": 2,
+   "eri": 5
+  },
+  "scan_words": [
+   "google",
+   "digitized"
+  ]
+ },
+ "inventory": "a e i o u p b t d k g f v s(s,z) m n(n,ng) l r w h y(glide) j(judge) c(church) x(ship) q(th) z(kh)",
+ "rules": {
+  "kjv": "english",
+  "classical": "english",
+  "census_1790": "english",
+  "census_given": "english",
+  "native_places": "english",
+  "treaty_signers": "english",
+  "hebrew_inscr": "semitic",
+  "cuneiform_ctij": "semitic",
+  "sumerian": "semitic",
+  "egyptian": "egyptian",
+  "nahuatl": "nahuatl",
+  "maya": "maya",
+  "kjv_names_scholarly": "semitic",
+  "kjv_names_german_bible": "german"
+ },
+ "not_attempted": {},
+ "rules_check": {
+  "kjv": {
+   "in_dictionary": 690,
+   "same_consonant_classes": 645,
+   "share": 0.9348,
+   "examples_differing": [
+    {
+     "name": "ahasuerus",
+     "rules": "ahasuerus",
+     "dictionary": "ahaxaweras"
+    },
+    {
+     "name": "alleluia",
+     "rules": "aleluia",
+     "dictionary": "aleluya"
+    },
+    {
+     "name": "bartholomew",
+     "rules": "barqolomu",
+     "dictionary": "barqalamyu"
+    },
+    {
+     "name": "beulah",
+     "rules": "bula",
+     "dictionary": "byula"
+    },
+    {
+     "name": "caesar",
+     "rules": "kaesar",
+     "dictionary": "siser"
+    },
+    {
+     "name": "christian",
+     "rules": "kristian",
+     "dictionary": "kriscan"
+    },
+    {
+     "name": "christians",
+     "rules": "kristians",
+     "dictionary": "kriscans"
+    },
+    {
+     "name": "cornelius",
+     "rules": "kornelius",
+     "dictionary": "kornilyas"
+    },
+    {
+     "name": "daniel",
+     "rules": "daniel",
+     "dictionary": "danyal"
+    },
+    {
+     "name": "distributing",
+     "rules": "distributin",
+     "dictionary": "distribyutin"
+    },
+    {
+     "name": "egyptian",
+     "rules": "ejiptian",
+     "dictionary": "ijipxan"
+    },
+    {
+     "name": "egyptians",
+     "rules": "ejiptians",
+     "dictionary": "ijipxans"
+    },
+    {
+     "name": "emmanuel",
+     "rules": "emanuel",
+     "dictionary": "imanyual"
+    },
+    {
+     "name": "epicurean",
+     "rules": "epikurin",
+     "dictionary": "epakyurian"
+    },
+    {
+     "name": "eunice",
+     "rules": "unis",
+     "dictionary": "yunas"
+    }
+   ]
+  },
+  "census_given": {
+   "in_dictionary": 717,
+   "same_consonant_classes": 674,
+   "share": 0.94,
+   "examples_differing": [
+    {
+     "name": "amelia",
+     "rules": "amelia",
+     "dictionary": "amilya"
+    },
+    {
+     "name": "bartholomew",
+     "rules": "barqolomu",
+     "dictionary": "barqalamyu"
+    },
+    {
+     "name": "bastian",
+     "rules": "bastian",
+     "dictionary": "bascin"
+    },
+    {
+     "name": "bridget",
+     "rules": "bridjet",
+     "dictionary": "brijat"
+    },
+    {
+     "name": "celia",
+     "rules": "selia",
+     "dictionary": "silya"
+    },
+    {
+     "name": "charlotte",
+     "rules": "carlote",
+     "dictionary": "xarlat"
+    },
+    {
+     "name": "christian",
+     "rules": "kristian",
+     "dictionary": "kriscan"
+    },
+    {
+     "name": "conradt",
+     "rules": "konradt",
+     "dictionary": "kanrat"
+    },
+    {
+     "name": "coonradt",
+     "rules": "kunradt",
+     "dictionary": "kunrat"
+    },
+    {
+     "name": "cornelius",
+     "rules": "kornelius",
+     "dictionary": "kornilyas"
+    },
+    {
+     "name": "daniel",
+     "rules": "daniel",
+     "dictionary": "danyal"
+    },
+    {
+     "name": "emanuel",
+     "rules": "emanuel",
+     "dictionary": "imanyual"
+    },
+    {
+     "name": "eunice",
+     "rules": "unis",
+     "dictionary": "yunas"
+    },
+    {
+     "name": "hercules",
+     "rules": "herkules",
+     "dictionary": "herkyalis"
+    },
+    {
+     "name": "hugh",
+     "rules": "hu",
+     "dictionary": "hyu"
+    }
+   ]
+  },
+  "passed": true
+ },
+ "list_sizes": {
+  "kjv": 4381,
+  "classical": 2380,
+  "census_1790": 12985,
+  "census_given": 1003,
+  "native_places": 1870,
+  "treaty_signers": 2692,
+  "hebrew_inscr": 744,
+  "cuneiform_ctij": 1351,
+  "sumerian": 926,
+  "egyptian": 9528,
+  "nahuatl": 209,
+  "maya": 206,
+  "kjv_names_scholarly": 1242,
+  "kjv_names_german_bible": 1140
+ },
+ "left_out_too_small": {},
+ "bible_style_names": {
+  "anti_christ_1811": {
+   "names": 5,
+   "list": [
+    "archbishops",
+    "cerenthius",
+    "curates",
+    "dominic",
+    "rectors"
+   ]
+  },
+  "chronicles_john_1812": {
+   "names": 0,
+   "list": []
+  },
+  "chronicles_andrew_1815": {
+   "names": 8,
+   "list": [
+    "kentuckians",
+    "mimms",
+    "muscogie",
+    "oakfusky",
+    "ottapolee",
+    "packenham",
+    "tallapoosa",
+    "talledega"
+   ]
+  },
+  "late_war_1816": {
+   "names": 66,
+   "list": [
+    "appling",
+    "autossee",
+    "bainbridge",
+    "barrataria",
+    "bladensburgh",
+    "boerstler",
+    "bohon",
+    "carden",
+    "cassin",
+    "castine",
+    "chasseur",
+    "chesapeake",
+    "chippawa",
+    "chrystie",
+    "clure",
+    "cochrane",
+    "columbian",
+    "congreve",
+    "crany",
+    "croghan",
+    "dacres",
+    "decatur",
+    "diron",
+    "downie",
+    "epervier",
+    "exmouth",
+    "fayal",
+    "frenchtown",
+    "gallatin",
+    "guerriere",
+    "haerlem",
+    "hibernia",
+    "hillyar",
+    "java",
+    "junon",
+    "keane",
+    "macdonough",
+    "macomb",
+    "michilimackinack",
+    "mimms",
+    "misoda",
+    "mooers",
+    "nautilus",
+    "neufchatel",
+    "ogdensburgh",
+    "pakenham",
+    "petapsco",
+    "pittsburgh",
+    "plantagenet",
+    "potomac",
+    "prevost",
+    "queenstown",
+    "raisin",
+    "rattlesnake",
+    "reindeer",
+    "riall",
+    "sheaffe",
+    "sylph",
+    "tallapoosie",
+    "tallisee",
+    "tecumseh",
+    "tigress",
+    "tweedale",
+    "upas",
+    "yankees",
+    "yeo"
+   ]
+  },
+  "eri": {
+   "names": 265,
+   "list": [
+    "achaioi",
+    "adamair",
+    "ailb",
+    "airgeadmair",
+    "airt",
+    "akaioi",
+    "almuin",
+    "amergein",
+    "aodmagnmaca",
+    "aoimag",
+    "aongus",
+    "ardfear",
+    "ardmenia",
+    "ardmionn",
+    "ardscealact",
+    "ardtain",
+    "bacad",
+    "badoirn",
+    "barbel",
+    "bearna",
+    "bille",
+    "binn",
+    "blat",
+    "bosluat",
+    "braid",
+    "brathar",
+    "breac",
+    "breas",
+    "breint",
+    "breo",
+    "breoccean",
+    "breotan",
+    "bresail",
+    "brigantes",
+    "buas",
+    "buasce",
+    "cairhre",
+    "caladun",
+    "calma",
+    "carneac",
+    "catarac",
+    "cathac",
+    "cathair",
+    "cathluan",
+    "ceadal",
+    "cealgac",
+    "ceann",
+    "ceas",
+    "ceiltig",
+    "celts",
+    "ceseol",
+    "cier",
+    "ciermna",
+    "ciombaot",
+    "ciomhaot",
+    "clanna",
+    "cloden",
+    "cluastig",
+    "cobta",
+    "cobtac",
+    "colg",
+    "congal",
+    "conla",
+    "conmaol",
+    "conuig",
+    "coriat",
+    "cosgrac",
+    "craftine",
+    "criomtan",
+    "cromcruad",
+    "cruimtear",
+    "cruining",
+    "cruithen",
+    "cuill",
+    "cuir",
+    "cumar",
+    "daire",
+    "danan",
+    "degad",
+    "dobh",
+    "docta",
+    "doncad",
+    "dromt",
+    "dronag",
+    "druidism",
+    "duac",
+    "dunmianac",
+    "duor",
+    "eansa",
+    "eisfeine",
+    "eitfeine",
+    "ellen",
+    "ellenes",
+    "enadamair",
+    "enar",
+    "engasc",
+    "eocaicl",
+    "eocaid",
+    "eoeaid",
+    "erac",
+    "erbot",
+    "erimionn",
+    "eteerial",
+    "eunda",
+    "euphonia",
+    "factna",
+    "failbe",
+    "failhe",
+    "fearcorb",
+    "fearcorh",
+    "feargus",
+    "fearmar",
+    "fearmor",
+    "feilimid",
+    "feine",
+    "felimid",
+    "feotar",
+    "fiaca",
+    "fiacna",
+    "fionn",
+    "firgneat",
+    "fodla",
+    "fuar",
+    "fuidir",
+    "gaelag",
+    "gaelen",
+    "gaelrag",
+    "geimarig",
+    "geintir",
+    "germanni",
+    "germannic",
+    "gialcad",
+    "golam",
+    "gomari",
+    "gomeri",
+    "grian",
+    "guydhelian",
+    "hatha",
+    "iaca",
+    "iarcad",
+    "ibei",
+    "iberi",
+    "iberian",
+    "iher",
+    "illurike",
+    "imtad",
+    "inis",
+    "iumain",
+    "iuredac",
+    "jber",
+    "kimmerioi",
+    "kumero",
+    "lahra",
+    "laigean",
+    "laisne",
+    "laogaire",
+    "lhuyd",
+    "liafail",
+    "liqfail",
+    "lonrac",
+    "lugad",
+    "luigne",
+    "lurg",
+    "magh",
+    "maginis",
+    "magn",
+    "magnas",
+    "mamah",
+    "maol",
+    "marcac",
+    "marcad",
+    "meirt",
+    "meirtar",
+    "melga",
+    "meorcean",
+    "messipotamia",
+    "mogcorb",
+    "mogfeihe",
+    "morda",
+    "moriat",
+    "mumain",
+    "murcad",
+    "murdac",
+    "muredac",
+    "mwnain",
+    "naoi",
+    "nargal",
+    "neartan",
+    "neilte",
+    "nida",
+    "noid",
+    "nuad",
+    "ogard",
+    "ogeageis",
+    "ogygeia",
+    "oilliol",
+    "olain",
+    "olamain",
+    "oldanmact",
+    "oliola",
+    "ordac",
+    "oslot",
+    "ostro",
+    "parentalis",
+    "pelasgian",
+    "pelasgoi",
+    "peucini",
+    "phoinix",
+    "pyrrhene",
+    "raolt",
+    "reactad",
+    "roigne",
+    "roiteactac",
+    "roiteasac",
+    "rolad",
+    "ruidruide",
+    "saal",
+    "samur",
+    "saorlam",
+    "sarmata",
+    "sarmatae",
+    "sasson",
+    "scandinavian",
+    "scandt",
+    "scartan",
+    "sciot",
+    "scoti",
+    "scythae",
+    "scythic",
+    "seadna",
+    "seanaman",
+    "seatam",
+    "seorl",
+    "sgadan",
+    "siar",
+    "silures",
+    "sior",
+    "siorna",
+    "smior",
+    "sobairce",
+    "sohairce",
+    "sru",
+    "stoma",
+    "suin",
+    "sydon",
+    "tainistact",
+    "taltan",
+    "tarlat",
+    "tatars",
+    "tatla",
+    "teacmor",
+    "teth",
+    "thorad",
+    "thorl",
+    "tighernmas",
+    "tirlorg",
+    "tobrad",
+    "togher",
+    "tohrad",
+    "ugoine",
+    "ulladr",
+    "urla",
+    "usgar",
+    "vllad",
+    "wye"
+   ]
+  },
+  "muttonville_1830": {
+   "names": 3,
+   "list": [
+    "houndsburg",
+    "lemmy",
+    "nabby"
+   ]
+  },
+  "nullification_1830": {
+   "names": 9,
+   "list": [
+    "coosawhatchie",
+    "disunion",
+    "disunionist",
+    "hhe",
+    "mallary",
+    "nullification",
+    "nullificatiox",
+    "nullifier",
+    "yankees"
+   ]
+  }
+ },
+ "book_of_mormon_in_sounds": {
+  "abinadi": "abinadi",
+  "abinadom": "abinadom",
+  "abish": "abix",
+  "ablom": "ablom",
+  "agosh": "agox",
+  "ahah": "aha",
+  "akish": "akix",
+  "alma": "alma",
+  "amaleki": "amaleki",
+  "amalickiah": "amalikia",
+  "amaron": "amaron",
+  "amgid": "amgid",
+  "aminadi": "aminadi",
+  "amlici": "amlisi",
+  "ammaron": "amaron",
+  "ammonihah": "amoniha",
+  "ammoron": "amoron",
+  "amnigaddah": "amnigada",
+  "amnihu": "amnihu",
+  "amoron": "amoron",
+  "amulek": "amulek",
+  "amulon": "amulon",
+  "ani": "ani",
+  "anti": "anti",
+  "antiomno": "antiomno",
+  "antionah": "antiona",
+  "antionum": "antionum",
+  "antiparah": "antipara",
+  "antipus": "antipus",
+  "antum": "antum",
+  "archeantus": "arcintus",
+  "cezoram": "sesoram",
+  "chemish": "cemix",
+  "cohor": "kohor",
+  "com": "kom",
+  "comnor": "komnor",
+  "corianton": "korianton",
+  "coriantor": "koriantor",
+  "coriantum": "koriantum",
+  "coriantumr": "koriantumr",
+  "corihor": "korihor",
+  "corom": "korom",
+  "cumeni": "kumeni",
+  "emer": "emer",
+  "emron": "emron",
+  "ethem": "eqem",
+  "gaddianton": "gadianton",
+  "gadiandi": "gadiandi",
+  "gadianton": "gadianton",
+  "gadiomnah": "gadiomna",
+  "gazelem": "gaselem",
+  "gid": "gid",
+  "giddianhi": "gidiani",
+  "giddonah": "gidona",
+  "gidgiddonah": "gidgidona",
+  "gidgiddoni": "gidgidoni",
+  "gilgah": "gilga",
+  "gimgimno": "gimgimno",
+  "hagoth": "hagoq",
+  "hearthom": "hirqom",
+  "helaman": "helaman",
+  "helorum": "helorum",
+  "hermounts": "hermaunts",
+  "heshlon": "hexlon",
+  "himni": "himni",
+  "irreantum": "irintum",
+  "isabel": "isabel",
+  "jacobugath": "jakobugaq",
+  "jacom": "jakom",
+  "jarom": "jarom",
+  "jashon": "jaxon",
+  "jershon": "jerxon",
+  "joneam": "jonim",
+  "josh": "jox",
+  "kib": "kib",
+  "kim": "kim",
+  "kishkumen": "kixkumen",
+  "korihor": "korihor",
+  "kumen": "kumen",
+  "kumenonhi": "kumenoni",
+  "lachoneus": "laconus",
+  "lamah": "lama",
+  "laman": "laman",
+  "lamoni": "lamoni",
+  "lehonti": "lehonti",
+  "lib": "lib",
+  "limhah": "lima",
+  "limher": "limer",
+  "limhi": "limi",
+  "luram": "luram",
+  "mahah": "maha",
+  "manti": "manti",
+  "mathoni": "maqoni",
+  "mathonihah": "maqoniha",
+  "melek": "melek",
+  "middoni": "midoni",
+  "minon": "minon",
+  "mocum": "mokum",
+  "moriancumer": "moriankumer",
+  "morianton": "morianton",
+  "moriantum": "moriantum",
+  "mormon": "mormon",
+  "moron": "moron",
+  "moroni": "moroni",
+  "moronihah": "moroniha",
+  "mosiah": "mosia",
+  "mulek": "mulek",
+  "muloki": "muloki",
+  "nahom": "nahom",
+  "nehor": "nehor",
+  "nephihah": "nefiha",
+  "neum": "num",
+  "ogath": "ogaq",
+  "omner": "omner",
+  "omni": "omni",
+  "onidah": "onida",
+  "onihah": "oniha",
+  "orihah": "oriha",
+  "paanchi": "paanci",
+  "pachus": "pacus",
+  "pacumeni": "pakumeni",
+  "pagag": "pagag",
+  "pahoran": "pahoran",
+  "rabbanah": "rabana",
+  "rameumptom": "ramumptom",
+  "riplah": "ripla",
+  "riplakish": "riplakix",
+  "ripliancum": "ripliankum",
+  "sam": "sam",
+  "sariah": "saria",
+  "seantum": "sintum",
+  "sebus": "sebus",
+  "seezoram": "sisoram",
+  "shared": "xared",
+  "shazer": "xaser",
+  "shelem": "xelem",
+  "shemlon": "xemlon",
+  "shemnon": "xemnon",
+  "sherem": "xerem",
+  "sherrizah": "xerisa",
+  "shez": "xes",
+  "shiblom": "xiblom",
+  "shim": "xim",
+  "shimnilom": "ximnilom",
+  "shiz": "xis",
+  "shule": "xul",
+  "shurr": "xur",
+  "sidom": "sidom",
+  "siron": "siron",
+  "teancum": "tinkum",
+  "teomner": "teomner",
+  "tubaloth": "tubaloq",
+  "zarahemla": "sarahemla",
+  "zeezrom": "sisrom",
+  "zemnarihah": "semnariha",
+  "zenephi": "senefi",
+  "zeniff": "senif",
+  "zenock": "senok",
+  "zenos": "senos",
+  "zerahemnah": "serahemna",
+  "zeram": "seram",
+  "zerin": "serin",
+  "zoram": "soram"
+ },
+ "designs": {
+  "sounds": {
+   "sets": {
+    "census_1790": 12138,
+    "classical": 2235,
+    "cuneiform_ctij": 1053,
+    "egyptian": 7038,
+    "hebrew_inscr": 709,
+    "kjv": 4116,
+    "maya": 161,
+    "nahuatl": 183,
+    "native_places": 1553,
+    "sumerian": 767,
+    "treaty_signers": 2281
+   },
+   "chance": 0.091,
+   "held_out_recall": {
+    "census_1790": 0.482,
+    "classical": 0.551,
+    "cuneiform_ctij": 0.673,
+    "egyptian": 0.829,
+    "hebrew_inscr": 0.619,
+    "kjv": 0.394,
+    "maya": 0.579,
+    "nahuatl": 0.853,
+    "native_places": 0.486,
+    "sumerian": 0.652,
+    "treaty_signers": 0.382
+   },
+   "mean_recall": 0.591,
+   "confusion_rows_true_cols_assigned": {
+    "census_1790": {
+     "census_1790": 0.482,
+     "classical": 0.105,
+     "cuneiform_ctij": 0.03,
+     "egyptian": 0.037,
+     "hebrew_inscr": 0.018,
+     "kjv": 0.09,
+     "maya": 0.034,
+     "nahuatl": 0.028,
+     "native_places": 0.065,
+     "sumerian": 0.029,
+     "treaty_signers": 0.083
+    },
+    "classical": {
+     "census_1790": 0.085,
+     "classical": 0.551,
+     "cuneiform_ctij": 0.031,
+     "egyptian": 0.029,
+     "hebrew_inscr": 0.014,
+     "kjv": 0.133,
+     "maya": 0.004,
+     "nahuatl": 0.013,
+     "native_places": 0.06,
+     "sumerian": 0.024,
+     "treaty_signers": 0.056
+    },
+    "cuneiform_ctij": {
+     "census_1790": 0.008,
+     "classical": 0.02,
+     "cuneiform_ctij": 0.673,
+     "egyptian": 0.022,
+     "hebrew_inscr": 0.063,
+     "kjv": 0.023,
+     "maya": 0.009,
+     "nahuatl": 0.005,
+     "native_places": 0.015,
+     "sumerian": 0.145,
+     "treaty_signers": 0.016
+    },
+    "egyptian": {
+     "census_1790": 0.012,
+     "classical": 0.017,
+     "cuneiform_ctij": 0.026,
+     "egyptian": 0.829,
+     "hebrew_inscr": 0.008,
+     "kjv": 0.033,
+     "maya": 0.011,
+     "nahuatl": 0.008,
+     "native_places": 0.015,
+     "sumerian": 0.018,
+     "treaty_signers": 0.022
+    },
+    "hebrew_inscr": {
+     "census_1790": 0.022,
+     "classical": 0.021,
+     "cuneiform_ctij": 0.085,
+     "egyptian": 0.01,
+     "hebrew_inscr": 0.619,
+     "kjv": 0.053,
+     "maya": 0.066,
+     "nahuatl": 0.015,
+     "native_places": 0.019,
+     "sumerian": 0.069,
+     "treaty_signers": 0.022
+    },
+    "kjv": {
+     "census_1790": 0.077,
+     "classical": 0.166,
+     "cuneiform_ctij": 0.062,
+     "egyptian": 0.047,
+     "hebrew_inscr": 0.056,
+     "kjv": 0.394,
+     "maya": 0.029,
+     "nahuatl": 0.018,
+     "native_places": 0.044,
+     "sumerian": 0.048,
+     "treaty_signers": 0.059
+    },
+    "maya": {
+     "census_1790": 0.046,
+     "classical": 0.02,
+     "cuneiform_ctij": 0.027,
+     "egyptian": 0.028,
+     "hebrew_inscr": 0.074,
+     "kjv": 0.027,
+     "maya": 0.579,
+     "nahuatl": 0.081,
+     "native_places": 0.035,
+     "sumerian": 0.035,
+     "treaty_signers": 0.047
+    },
+    "nahuatl": {
+     "census_1790": 0.015,
+     "classical": 0.012,
+     "cuneiform_ctij": 0.01,
+     "egyptian": 0.009,
+     "hebrew_inscr": 0.009,
+     "kjv": 0.01,
+     "maya": 0.022,
+     "nahuatl": 0.853,
+     "native_places": 0.023,
+     "sumerian": 0.004,
+     "treaty_signers": 0.032
+    },
+    "native_places": {
+     "census_1790": 0.052,
+     "classical": 0.068,
+     "cuneiform_ctij": 0.02,
+     "egyptian": 0.028,
+     "hebrew_inscr": 0.026,
+     "kjv": 0.047,
+     "maya": 0.034,
+     "nahuatl": 0.06,
+     "native_places": 0.486,
+     "sumerian": 0.029,
+     "treaty_signers": 0.151
+    },
+    "sumerian": {
+     "census_1790": 0.013,
+     "classical": 0.017,
+     "cuneiform_ctij": 0.165,
+     "egyptian": 0.014,
+     "hebrew_inscr": 0.045,
+     "kjv": 0.025,
+     "maya": 0.02,
+     "nahuatl": 0.004,
+     "native_places": 0.02,
+     "sumerian": 0.652,
+     "treaty_signers": 0.025
+    },
+    "treaty_signers": {
+     "census_1790": 0.093,
+     "classical": 0.067,
+     "cuneiform_ctij": 0.03,
+     "egyptian": 0.033,
+     "hebrew_inscr": 0.021,
+     "kjv": 0.06,
+     "maya": 0.037,
+     "nahuatl": 0.064,
+     "native_places": 0.174,
+     "sumerian": 0.039,
+     "treaty_signers": 0.382
+    }
+   },
+   "passed_held_out": true,
+   "spelling_check": {
+    "kjv_names_scholarly_sent_to": {
+     "census_1790": [
+      0.038,
+      0.022,
+      0.062
+     ],
+     "classical": [
+      0.029,
+      0.016,
+      0.044
+     ],
+     "cuneiform_ctij": [
+      0.116,
+      0.091,
+      0.143
+     ],
+     "hebrew_inscr": [
+      0.468,
+      0.426,
+      0.519
+     ],
+     "kjv": [
+      0.085,
+      0.059,
+      0.113
+     ],
+     "maya": [
+      0.085,
+      0.058,
+      0.109
+     ],
+     "native_places": [
+      0.027,
+      0.014,
+      0.043
+     ],
+     "sumerian": [
+      0.083,
+      0.058,
+      0.113
+     ],
+     "treaty_signers": [
+      0.034,
+      0.019,
+      0.051
+     ]
+    },
+    "kjv_names_german_bible_sent_to": {
+     "census_1790": [
+      0.063,
+      0.04,
+      0.09
+     ],
+     "classical": [
+      0.042,
+      0.025,
+      0.065
+     ],
+     "cuneiform_ctij": [
+      0.16,
+      0.126,
+      0.193
+     ],
+     "egyptian": [
+      0.069,
+      0.05,
+      0.09
+     ],
+     "hebrew_inscr": [
+      0.211,
+      0.166,
+      0.254
+     ],
+     "kjv": [
+      0.173,
+      0.133,
+      0.218
+     ],
+     "maya": [
+      0.09,
+      0.062,
+      0.119
+     ],
+     "nahuatl": [
+      0.036,
+      0.018,
+      0.055
+     ],
+     "native_places": [
+      0.035,
+      0.019,
+      0.05
+     ],
+     "sumerian": [
+      0.073,
+      0.047,
+      0.1
+     ],
+     "treaty_signers": [
+      0.047,
+      0.026,
+      0.072
+     ]
+    },
+    "most_common": "hebrew_inscr",
+    "passed": false
+   },
+   "left_out_too_small": {},
+   "stopped": "the held-out or the spelling check missed; no conclusion about the lists' languages is drawn from this design",
+   "shares_for_the_record": {
+    "book_of_mormon": {
+     "names": 159,
+     "share": {
+      "census_1790": [
+       0.095,
+       0.038,
+       0.164
+      ],
+      "classical": [
+       0.192,
+       0.107,
+       0.283
+      ],
+      "cuneiform_ctij": [
+       0.07,
+       0.025,
+       0.126
+      ],
+      "egyptian": [
+       0.046,
+       0.006,
+       0.088
+      ],
+      "hebrew_inscr": [
+       0.075,
+       0.025,
+       0.138
+      ],
+      "kjv": [
+       0.245,
+       0.145,
+       0.353
+      ],
+      "maya": [
+       0.044,
+       0.006,
+       0.088
+      ],
+      "nahuatl": [
+       0.004,
+       0.0,
+       0.025
+      ],
+      "native_places": [
+       0.076,
+       0.019,
+       0.157
+      ],
+      "sumerian": [
+       0.076,
+       0.031,
+       0.139
+      ],
+      "treaty_signers": [
+       0.078,
+       0.025,
+       0.151
+      ]
+     }
+    },
+    "invented_pooled": {
+     "names": 270,
+     "share": {
+      "census_1790": [
+       0.213,
+       0.13,
+       0.282
+      ],
+      "classical": [
+       0.184,
+       0.111,
+       0.252
+      ],
+      "cuneiform_ctij": [
+       0.04,
+       0.011,
+       0.074
+      ],
+      "egyptian": [
+       0.01,
+       0.0,
+       0.03
+      ],
+      "hebrew_inscr": [
+       0.051,
+       0.022,
+       0.089
+      ],
+      "kjv": [
+       0.156,
+       0.085,
+       0.234
+      ],
+      "maya": [
+       0.046,
+       0.015,
+       0.085
+      ],
+      "nahuatl": [
+       0.035,
+       0.011,
+       0.067
+      ],
+      "native_places": [
+       0.102,
+       0.055,
+       0.163
+      ],
+      "sumerian": [
+       0.063,
+       0.026,
+       0.111
+      ],
+      "treaty_signers": [
+       0.099,
+       0.044,
+       0.17
+      ]
+     }
+    },
+    "spalding": {
+     "names": 42,
+     "share": {
+      "census_1790": [
+       0.137,
+       0.024,
+       0.286
+      ],
+      "classical": [
+       0.136,
+       0.023,
+       0.31
+      ],
+      "cuneiform_ctij": [
+       0.028,
+       0.0,
+       0.096
+      ],
+      "egyptian": [
+       0.017,
+       0.0,
+       0.072
+      ],
+      "hebrew_inscr": [
+       0.095,
+       0.0,
+       0.214
+      ],
+      "kjv": [
+       0.128,
+       0.0,
+       0.286
+      ],
+      "maya": [
+       0.083,
+       0.0,
+       0.239
+      ],
+      "nahuatl": [
+       0.015,
+       0.0,
+       0.071
+      ],
+      "native_places": [
+       0.167,
+       0.048,
+       0.333
+      ],
+      "sumerian": [
+       0.064,
+       0.0,
+       0.167
+      ],
+      "treaty_signers": [
+       0.13,
+       0.024,
+       0.286
+      ]
+     }
+    },
+    "swift": {
+     "names": 37,
+     "share": {
+      "census_1790": [
+       0.213,
+       0.054,
+       0.378
+      ],
+      "classical": [
+       0.145,
+       0.027,
+       0.297
+      ],
+      "cuneiform_ctij": [
+       0.111,
+       0.0,
+       0.271
+      ],
+      "egyptian": [
+       0.026,
+       0.0,
+       0.108
+      ],
+      "hebrew_inscr": [
+       0.092,
+       0.0,
+       0.216
+      ],
+      "kjv": [
+       0.096,
+       0.0,
+       0.243
+      ],
+      "maya": [
+       0.033,
+       0.0,
+       0.108
+      ],
+      "nahuatl": [
+       0.03,
+       0.0,
+       0.108
+      ],
+      "native_places": [
+       0.08,
+       0.0,
+       0.189
+      ],
+      "sumerian": [
+       0.11,
+       0.027,
+       0.244
+      ],
+      "treaty_signers": [
+       0.064,
+       0.0,
+       0.189
+      ]
+     }
+    },
+    "ossian": {
+     "names": 191,
+     "share": {
+      "census_1790": [
+       0.228,
+       0.136,
+       0.325
+      ],
+      "classical": [
+       0.202,
+       0.115,
+       0.293
+      ],
+      "cuneiform_ctij": [
+       0.03,
+       0.005,
+       0.073
+      ],
+      "egyptian": [
+       0.004,
+       0.0,
+       0.021
+      ],
+      "hebrew_inscr": [
+       0.035,
+       0.005,
+       0.084
+      ],
+      "kjv": [
+       0.174,
+       0.094,
+       0.262
+      ],
+      "maya": [
+       0.044,
+       0.016,
+       0.084
+      ],
+      "nahuatl": [
+       0.038,
+       0.01,
+       0.084
+      ],
+      "native_places": [
+       0.092,
+       0.031,
+       0.162
+      ],
+      "sumerian": [
+       0.054,
+       0.016,
+       0.1
+      ],
+      "treaty_signers": [
+       0.099,
+       0.042,
+       0.173
+      ]
+     }
+    },
+    "spenser": {
+     "names": 214,
+     "share": {
+      "census_1790": [
+       0.287,
+       0.215,
+       0.374
+      ],
+      "classical": [
+       0.286,
+       0.196,
+       0.374
+      ],
+      "cuneiform_ctij": [
+       0.039,
+       0.014,
+       0.079
+      ],
+      "egyptian": [
+       0.033,
+       0.009,
+       0.07
+      ],
+      "hebrew_inscr": [
+       0.013,
+       0.0,
+       0.042
+      ],
+      "kjv": [
+       0.131,
+       0.07,
+       0.196
+      ],
+      "maya": [
+       0.01,
+       0.0,
+       0.028
+      ],
+      "nahuatl": [
+       0.013,
+       0.0,
+       0.033
+      ],
+      "native_places": [
+       0.077,
+       0.033,
+       0.126
+      ],
+      "sumerian": [
+       0.026,
+       0.0,
+       0.061
+      ],
+      "treaty_signers": [
+       0.084,
+       0.042,
+       0.14
+      ]
+     }
+    },
+    "bible_style_1810s_1820s": {
+     "names": 349,
+     "share": {
+      "census_1790": [
+       0.232,
+       0.178,
+       0.289
+      ],
+      "classical": [
+       0.171,
+       0.12,
+       0.229
+      ],
+      "cuneiform_ctij": [
+       0.056,
+       0.023,
+       0.089
+      ],
+      "egyptian": [
+       0.028,
+       0.011,
+       0.049
+      ],
+      "hebrew_inscr": [
+       0.032,
+       0.009,
+       0.057
+      ],
+      "kjv": [
+       0.127,
+       0.074,
+       0.192
+      ],
+      "maya": [
+       0.025,
+       0.009,
+       0.049
+      ],
+      "nahuatl": [
+       0.04,
+       0.017,
+       0.069
+      ],
+      "native_places": [
+       0.114,
+       0.074,
+       0.161
+      ],
+      "sumerian": [
+       0.087,
+       0.054,
+       0.126
+      ],
+      "treaty_signers": [
+       0.088,
+       0.043,
+       0.132
+      ]
+     }
+    },
+    "bible_style/anti_christ_1811": {
+     "names": 5,
+     "share": {
+      "census_1790": [
+       0.131,
+       0.0,
+       0.6
+      ],
+      "classical": [
+       0.552,
+       0.0,
+       1.0
+      ],
+      "cuneiform_ctij": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "egyptian": [
+       0.012,
+       0.0,
+       0.2
+      ],
+      "hebrew_inscr": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "kjv": [
+       0.123,
+       0.0,
+       0.6
+      ],
+      "maya": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "nahuatl": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "native_places": [
+       0.142,
+       0.0,
+       0.6
+      ],
+      "sumerian": [
+       0.002,
+       0.0,
+       0.0
+      ],
+      "treaty_signers": [
+       0.038,
+       0.0,
+       0.4
+      ]
+     }
+    },
+    "bible_style/chronicles_andrew_1815": {
+     "names": 8,
+     "share": {
+      "census_1790": [
+       0.054,
+       0.0,
+       0.375
+      ],
+      "classical": [
+       0.05,
+       0.0,
+       0.375
+      ],
+      "cuneiform_ctij": [
+       0.009,
+       0.0,
+       0.125
+      ],
+      "egyptian": [
+       0.005,
+       0.0,
+       0.003
+      ],
+      "hebrew_inscr": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "kjv": [
+       0.114,
+       0.0,
+       0.378
+      ],
+      "maya": [
+       0.022,
+       0.0,
+       0.25
+      ],
+      "nahuatl": [
+       0.054,
+       0.0,
+       0.375
+      ],
+      "native_places": [
+       0.26,
+       0.0,
+       0.75
+      ],
+      "sumerian": [
+       0.024,
+       0.0,
+       0.25
+      ],
+      "treaty_signers": [
+       0.407,
+       0.0,
+       0.875
+      ]
+     }
+    },
+    "bible_style/late_war_1816": {
+     "names": 66,
+     "share": {
+      "census_1790": [
+       0.308,
+       0.197,
+       0.425
+      ],
+      "classical": [
+       0.137,
+       0.045,
+       0.258
+      ],
+      "cuneiform_ctij": [
+       0.04,
+       0.0,
+       0.106
+      ],
+      "egyptian": [
+       0.015,
+       0.0,
+       0.061
+      ],
+      "hebrew_inscr": [
+       0.032,
+       0.0,
+       0.106
+      ],
+      "kjv": [
+       0.113,
+       0.045,
+       0.227
+      ],
+      "maya": [
+       0.067,
+       0.0,
+       0.136
+      ],
+      "nahuatl": [
+       0.06,
+       0.0,
+       0.136
+      ],
+      "native_places": [
+       0.121,
+       0.03,
+       0.227
+      ],
+      "sumerian": [
+       0.019,
+       0.0,
+       0.076
+      ],
+      "treaty_signers": [
+       0.088,
+       0.015,
+       0.197
+      ]
+     }
+    },
+    "bible_style/eri": {
+     "names": 262,
+     "share": {
+      "census_1790": [
+       0.221,
+       0.149,
+       0.298
+      ],
+      "classical": [
+       0.169,
+       0.103,
+       0.237
+      ],
+      "cuneiform_ctij": [
+       0.059,
+       0.027,
+       0.096
+      ],
+      "egyptian": [
+       0.033,
+       0.008,
+       0.065
+      ],
+      "hebrew_inscr": [
+       0.033,
+       0.008,
+       0.069
+      ],
+      "kjv": [
+       0.134,
+       0.08,
+       0.202
+      ],
+      "maya": [
+       0.015,
+       0.0,
+       0.038
+      ],
+      "nahuatl": [
+       0.037,
+       0.011,
+       0.069
+      ],
+      "native_places": [
+       0.108,
+       0.061,
+       0.164
+      ],
+      "sumerian": [
+       0.111,
+       0.069,
+       0.164
+      ],
+      "treaty_signers": [
+       0.079,
+       0.034,
+       0.13
+      ]
+     }
+    },
+    "bible_style/muttonville_1830": {
+     "names": 3,
+     "share": {
+      "census_1790": [
+       0.332,
+       0.0,
+       1.0
+      ],
+      "classical": [
+       0.097,
+       0.0,
+       0.667
+      ],
+      "cuneiform_ctij": [
+       0.287,
+       0.0,
+       0.667
+      ],
+      "egyptian": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "hebrew_inscr": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "kjv": [
+       0.092,
+       0.0,
+       0.667
+      ],
+      "maya": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "nahuatl": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "native_places": [
+       0.012,
+       0.0,
+       0.008
+      ],
+      "sumerian": [
+       0.08,
+       0.0,
+       0.667
+      ],
+      "treaty_signers": [
+       0.102,
+       0.0,
+       0.667
+      ]
+     }
+    },
+    "bible_style/nullification_1830": {
+     "names": 8,
+     "share": {
+      "census_1790": [
+       0.129,
+       0.0,
+       0.503
+      ],
+      "classical": [
+       0.247,
+       0.0,
+       0.75
+      ],
+      "cuneiform_ctij": [
+       0.037,
+       0.0,
+       0.375
+      ],
+      "egyptian": [
+       0.001,
+       0.0,
+       0.0
+      ],
+      "hebrew_inscr": [
+       0.091,
+       0.0,
+       0.375
+      ],
+      "kjv": [
+       0.049,
+       0.0,
+       0.253
+      ],
+      "maya": [
+       0.034,
+       0.0,
+       0.375
+      ],
+      "nahuatl": [
+       0.083,
+       0.0,
+       0.375
+      ],
+      "native_places": [
+       0.184,
+       0.0,
+       0.625
+      ],
+      "sumerian": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "treaty_signers": [
+       0.146,
+       0.0,
+       0.5
+      ]
+     }
+    },
+    "book_of_mormon_letters_shuffled": {
+     "names": 159,
+     "share": {
+      "census_1790": [
+       0.078,
+       0.025,
+       0.151
+      ],
+      "classical": [
+       0.118,
+       0.057,
+       0.189
+      ],
+      "cuneiform_ctij": [
+       0.07,
+       0.019,
+       0.126
+      ],
+      "egyptian": [
+       0.069,
+       0.019,
+       0.126
+      ],
+      "hebrew_inscr": [
+       0.075,
+       0.019,
+       0.132
+      ],
+      "kjv": [
+       0.132,
+       0.063,
+       0.214
+      ],
+      "maya": [
+       0.068,
+       0.025,
+       0.126
+      ],
+      "nahuatl": [
+       0.035,
+       0.006,
+       0.069
+      ],
+      "native_places": [
+       0.122,
+       0.057,
+       0.195
+      ],
+      "sumerian": [
+       0.095,
+       0.044,
+       0.151
+      ],
+      "treaty_signers": [
+       0.137,
+       0.063,
+       0.22
+      ]
+     }
+    }
+   }
+  },
+  "sound_classes": {
+   "sets": {
+    "census_1790": 5784,
+    "classical": 1745,
+    "cuneiform_ctij": 927,
+    "egyptian": 4928,
+    "hebrew_inscr": 623,
+    "kjv": 2631,
+    "nahuatl": 183,
+    "native_places": 1375,
+    "sumerian": 733,
+    "treaty_signers": 1938
+   },
+   "chance": 0.1,
+   "held_out_recall": {
+    "census_1790": 0.448,
+    "classical": 0.456,
+    "cuneiform_ctij": 0.445,
+    "egyptian": 0.523,
+    "hebrew_inscr": 0.591,
+    "kjv": 0.204,
+    "nahuatl": 0.725,
+    "native_places": 0.417,
+    "sumerian": 0.413,
+    "treaty_signers": 0.23
+   },
+   "mean_recall": 0.445,
+   "confusion_rows_true_cols_assigned": {
+    "census_1790": {
+     "census_1790": 0.448,
+     "classical": 0.11,
+     "cuneiform_ctij": 0.047,
+     "egyptian": 0.035,
+     "hebrew_inscr": 0.032,
+     "kjv": 0.09,
+     "nahuatl": 0.059,
+     "native_places": 0.063,
+     "sumerian": 0.057,
+     "treaty_signers": 0.06
+    },
+    "classical": {
+     "census_1790": 0.096,
+     "classical": 0.456,
+     "cuneiform_ctij": 0.073,
+     "egyptian": 0.047,
+     "hebrew_inscr": 0.009,
+     "kjv": 0.123,
+     "nahuatl": 0.026,
+     "native_places": 0.054,
+     "sumerian": 0.068,
+     "treaty_signers": 0.048
+    },
+    "cuneiform_ctij": {
+     "census_1790": 0.025,
+     "classical": 0.052,
+     "cuneiform_ctij": 0.445,
+     "egyptian": 0.095,
+     "hebrew_inscr": 0.045,
+     "kjv": 0.074,
+     "nahuatl": 0.03,
+     "native_places": 0.035,
+     "sumerian": 0.142,
+     "treaty_signers": 0.057
+    },
+    "egyptian": {
+     "census_1790": 0.012,
+     "classical": 0.052,
+     "cuneiform_ctij": 0.084,
+     "egyptian": 0.523,
+     "hebrew_inscr": 0.022,
+     "kjv": 0.083,
+     "nahuatl": 0.031,
+     "native_places": 0.063,
+     "sumerian": 0.057,
+     "treaty_signers": 0.073
+    },
+    "hebrew_inscr": {
+     "census_1790": 0.041,
+     "classical": 0.025,
+     "cuneiform_ctij": 0.081,
+     "egyptian": 0.049,
+     "hebrew_inscr": 0.591,
+     "kjv": 0.069,
+     "nahuatl": 0.034,
+     "native_places": 0.016,
+     "sumerian": 0.069,
+     "treaty_signers": 0.024
+    },
+    "kjv": {
+     "census_1790": 0.082,
+     "classical": 0.193,
+     "cuneiform_ctij": 0.105,
+     "egyptian": 0.126,
+     "hebrew_inscr": 0.044,
+     "kjv": 0.204,
+     "nahuatl": 0.038,
+     "native_places": 0.061,
+     "sumerian": 0.091,
+     "treaty_signers": 0.056
+    },
+    "nahuatl": {
+     "census_1790": 0.037,
+     "classical": 0.024,
+     "cuneiform_ctij": 0.033,
+     "egyptian": 0.015,
+     "hebrew_inscr": 0.014,
+     "kjv": 0.028,
+     "nahuatl": 0.725,
+     "native_places": 0.066,
+     "sumerian": 0.012,
+     "treaty_signers": 0.047
+    },
+    "native_places": {
+     "census_1790": 0.053,
+     "classical": 0.075,
+     "cuneiform_ctij": 0.04,
+     "egyptian": 0.077,
+     "hebrew_inscr": 0.017,
+     "kjv": 0.061,
+     "nahuatl": 0.061,
+     "native_places": 0.417,
+     "sumerian": 0.058,
+     "treaty_signers": 0.141
+    },
+    "sumerian": {
+     "census_1790": 0.037,
+     "classical": 0.049,
+     "cuneiform_ctij": 0.172,
+     "egyptian": 0.093,
+     "hebrew_inscr": 0.04,
+     "kjv": 0.079,
+     "nahuatl": 0.016,
+     "native_places": 0.048,
+     "sumerian": 0.413,
+     "treaty_signers": 0.054
+    },
+    "treaty_signers": {
+     "census_1790": 0.091,
+     "classical": 0.082,
+     "cuneiform_ctij": 0.072,
+     "egyptian": 0.122,
+     "hebrew_inscr": 0.025,
+     "kjv": 0.064,
+     "nahuatl": 0.067,
+     "native_places": 0.195,
+     "sumerian": 0.055,
+     "treaty_signers": 0.23
+    }
+   },
+   "passed_held_out": false,
+   "spelling_check": {
+    "kjv_names_scholarly_sent_to": {
+     "census_1790": [
+      0.07,
+      0.048,
+      0.099
+     ],
+     "classical": [
+      0.031,
+      0.018,
+      0.048
+     ],
+     "cuneiform_ctij": [
+      0.108,
+      0.074,
+      0.144
+     ],
+     "egyptian": [
+      0.077,
+      0.052,
+      0.101
+     ],
+     "hebrew_inscr": [
+      0.427,
+      0.387,
+      0.477
+     ],
+     "kjv": [
+      0.1,
+      0.067,
+      0.145
+     ],
+     "nahuatl": [
+      0.053,
+      0.035,
+      0.074
+     ],
+     "native_places": [
+      0.02,
+      0.009,
+      0.034
+     ],
+     "sumerian": [
+      0.083,
+      0.06,
+      0.107
+     ],
+     "treaty_signers": [
+      0.031,
+      0.018,
+      0.048
+     ]
+    },
+    "kjv_names_german_bible_sent_to": {
+     "census_1790": [
+      0.064,
+      0.041,
+      0.092
+     ],
+     "classical": [
+      0.053,
+      0.032,
+      0.075
+     ],
+     "cuneiform_ctij": [
+      0.181,
+      0.132,
+      0.233
+     ],
+     "egyptian": [
+      0.111,
+      0.079,
+      0.147
+     ],
+     "hebrew_inscr": [
+      0.22,
+      0.166,
+      0.279
+     ],
+     "kjv": [
+      0.126,
+      0.08,
+      0.173
+     ],
+     "nahuatl": [
+      0.073,
+      0.053,
+      0.095
+     ],
+     "native_places": [
+      0.038,
+      0.022,
+      0.055
+     ],
+     "sumerian": [
+      0.099,
+      0.075,
+      0.129
+     ],
+     "treaty_signers": [
+      0.035,
+      0.017,
+      0.056
+     ]
+    },
+    "most_common": "hebrew_inscr",
+    "passed": false
+   },
+   "left_out_too_small": {
+    "maya": 185
+   },
+   "stopped": "the held-out or the spelling check missed; no conclusion about the lists' languages is drawn from this design",
+   "shares_for_the_record": {
+    "book_of_mormon": {
+     "names": 159,
+     "share": {
+      "census_1790": [
+       0.085,
+       0.031,
+       0.17
+      ],
+      "classical": [
+       0.146,
+       0.069,
+       0.227
+      ],
+      "cuneiform_ctij": [
+       0.074,
+       0.019,
+       0.145
+      ],
+      "egyptian": [
+       0.115,
+       0.05,
+       0.195
+      ],
+      "hebrew_inscr": [
+       0.103,
+       0.031,
+       0.182
+      ],
+      "kjv": [
+       0.172,
+       0.069,
+       0.289
+      ],
+      "nahuatl": [
+       0.015,
+       0.0,
+       0.057
+      ],
+      "native_places": [
+       0.088,
+       0.031,
+       0.176
+      ],
+      "sumerian": [
+       0.149,
+       0.063,
+       0.258
+      ],
+      "treaty_signers": [
+       0.053,
+       0.006,
+       0.126
+      ]
+     }
+    },
+    "invented_pooled": {
+     "names": 270,
+     "share": {
+      "census_1790": [
+       0.277,
+       0.193,
+       0.378
+      ],
+      "classical": [
+       0.11,
+       0.048,
+       0.2
+      ],
+      "cuneiform_ctij": [
+       0.103,
+       0.055,
+       0.167
+      ],
+      "egyptian": [
+       0.042,
+       0.011,
+       0.089
+      ],
+      "hebrew_inscr": [
+       0.026,
+       0.004,
+       0.059
+      ],
+      "kjv": [
+       0.133,
+       0.074,
+       0.211
+      ],
+      "nahuatl": [
+       0.06,
+       0.026,
+       0.104
+      ],
+      "native_places": [
+       0.07,
+       0.026,
+       0.108
+      ],
+      "sumerian": [
+       0.12,
+       0.07,
+       0.182
+      ],
+      "treaty_signers": [
+       0.059,
+       0.022,
+       0.104
+      ]
+     }
+    },
+    "spalding": {
+     "names": 42,
+     "share": {
+      "census_1790": [
+       0.193,
+       0.048,
+       0.358
+      ],
+      "classical": [
+       0.074,
+       0.0,
+       0.215
+      ],
+      "cuneiform_ctij": [
+       0.05,
+       0.0,
+       0.167
+      ],
+      "egyptian": [
+       0.058,
+       0.0,
+       0.19
+      ],
+      "hebrew_inscr": [
+       0.03,
+       0.0,
+       0.12
+      ],
+      "kjv": [
+       0.133,
+       0.0,
+       0.335
+      ],
+      "nahuatl": [
+       0.045,
+       0.0,
+       0.119
+      ],
+      "native_places": [
+       0.154,
+       0.024,
+       0.31
+      ],
+      "sumerian": [
+       0.105,
+       0.024,
+       0.262
+      ],
+      "treaty_signers": [
+       0.158,
+       0.023,
+       0.334
+      ]
+     }
+    },
+    "swift": {
+     "names": 37,
+     "share": {
+      "census_1790": [
+       0.253,
+       0.107,
+       0.459
+      ],
+      "classical": [
+       0.158,
+       0.027,
+       0.298
+      ],
+      "cuneiform_ctij": [
+       0.094,
+       0.0,
+       0.244
+      ],
+      "egyptian": [
+       0.042,
+       0.0,
+       0.162
+      ],
+      "hebrew_inscr": [
+       0.06,
+       0.0,
+       0.136
+      ],
+      "kjv": [
+       0.114,
+       0.0,
+       0.298
+      ],
+      "nahuatl": [
+       0.023,
+       0.0,
+       0.082
+      ],
+      "native_places": [
+       0.08,
+       0.0,
+       0.19
+      ],
+      "sumerian": [
+       0.103,
+       0.0,
+       0.217
+      ],
+      "treaty_signers": [
+       0.072,
+       0.0,
+       0.216
+      ]
+     }
+    },
+    "ossian": {
+     "names": 191,
+     "share": {
+      "census_1790": [
+       0.308,
+       0.188,
+       0.429
+      ],
+      "classical": [
+       0.103,
+       0.021,
+       0.194
+      ],
+      "cuneiform_ctij": [
+       0.114,
+       0.047,
+       0.194
+      ],
+      "egyptian": [
+       0.037,
+       0.005,
+       0.084
+      ],
+      "hebrew_inscr": [
+       0.019,
+       0.0,
+       0.073
+      ],
+      "kjv": [
+       0.137,
+       0.058,
+       0.236
+      ],
+      "nahuatl": [
+       0.069,
+       0.031,
+       0.121
+      ],
+      "native_places": [
+       0.048,
+       0.01,
+       0.095
+      ],
+      "sumerian": [
+       0.128,
+       0.063,
+       0.204
+      ],
+      "treaty_signers": [
+       0.036,
+       0.005,
+       0.089
+      ]
+     }
+    },
+    "spenser": {
+     "names": 214,
+     "share": {
+      "census_1790": [
+       0.255,
+       0.182,
+       0.318
+      ],
+      "classical": [
+       0.248,
+       0.182,
+       0.332
+      ],
+      "cuneiform_ctij": [
+       0.088,
+       0.042,
+       0.145
+      ],
+      "egyptian": [
+       0.042,
+       0.009,
+       0.079
+      ],
+      "hebrew_inscr": [
+       0.008,
+       0.0,
+       0.033
+      ],
+      "kjv": [
+       0.13,
+       0.07,
+       0.206
+      ],
+      "nahuatl": [
+       0.036,
+       0.009,
+       0.07
+      ],
+      "native_places": [
+       0.06,
+       0.023,
+       0.103
+      ],
+      "sumerian": [
+       0.084,
+       0.037,
+       0.145
+      ],
+      "treaty_signers": [
+       0.049,
+       0.009,
+       0.103
+      ]
+     }
+    },
+    "bible_style_1810s_1820s": {
+     "names": 349,
+     "share": {
+      "census_1790": [
+       0.235,
+       0.163,
+       0.307
+      ],
+      "classical": [
+       0.119,
+       0.077,
+       0.175
+      ],
+      "cuneiform_ctij": [
+       0.094,
+       0.054,
+       0.146
+      ],
+      "egyptian": [
+       0.084,
+       0.043,
+       0.123
+      ],
+      "hebrew_inscr": [
+       0.041,
+       0.014,
+       0.077
+      ],
+      "kjv": [
+       0.124,
+       0.072,
+       0.183
+      ],
+      "nahuatl": [
+       0.062,
+       0.032,
+       0.097
+      ],
+      "native_places": [
+       0.093,
+       0.052,
+       0.135
+      ],
+      "sumerian": [
+       0.094,
+       0.052,
+       0.135
+      ],
+      "treaty_signers": [
+       0.053,
+       0.02,
+       0.089
+      ]
+     }
+    },
+    "bible_style/anti_christ_1811": {
+     "names": 5,
+     "share": {
+      "census_1790": [
+       0.053,
+       0.0,
+       0.4
+      ],
+      "classical": [
+       0.54,
+       0.0,
+       1.0
+      ],
+      "cuneiform_ctij": [
+       0.011,
+       0.0,
+       0.2
+      ],
+      "egyptian": [
+       0.127,
+       0.0,
+       0.6
+      ],
+      "hebrew_inscr": [
+       0.003,
+       0.0,
+       0.0
+      ],
+      "kjv": [
+       0.155,
+       0.0,
+       0.6
+      ],
+      "nahuatl": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "native_places": [
+       0.082,
+       0.0,
+       0.6
+      ],
+      "sumerian": [
+       0.017,
+       0.0,
+       0.2
+      ],
+      "treaty_signers": [
+       0.012,
+       0.0,
+       0.2
+      ]
+     }
+    },
+    "bible_style/chronicles_andrew_1815": {
+     "names": 8,
+     "share": {
+      "census_1790": [
+       0.024,
+       0.0,
+       0.25
+      ],
+      "classical": [
+       0.043,
+       0.0,
+       0.253
+      ],
+      "cuneiform_ctij": [
+       0.236,
+       0.0,
+       0.625
+      ],
+      "egyptian": [
+       0.012,
+       0.0,
+       0.125
+      ],
+      "hebrew_inscr": [
+       0.021,
+       0.0,
+       0.25
+      ],
+      "kjv": [
+       0.081,
+       0.0,
+       0.375
+      ],
+      "nahuatl": [
+       0.049,
+       0.0,
+       0.375
+      ],
+      "native_places": [
+       0.236,
+       0.0,
+       0.628
+      ],
+      "sumerian": [
+       0.084,
+       0.0,
+       0.375
+      ],
+      "treaty_signers": [
+       0.214,
+       0.0,
+       0.625
+      ]
+     }
+    },
+    "bible_style/late_war_1816": {
+     "names": 66,
+     "share": {
+      "census_1790": [
+       0.332,
+       0.182,
+       0.47
+      ],
+      "classical": [
+       0.154,
+       0.061,
+       0.258
+      ],
+      "cuneiform_ctij": [
+       0.069,
+       0.015,
+       0.152
+      ],
+      "egyptian": [
+       0.033,
+       0.0,
+       0.121
+      ],
+      "hebrew_inscr": [
+       0.022,
+       0.0,
+       0.091
+      ],
+      "kjv": [
+       0.122,
+       0.03,
+       0.258
+      ],
+      "nahuatl": [
+       0.056,
+       0.0,
+       0.136
+      ],
+      "native_places": [
+       0.101,
+       0.015,
+       0.212
+      ],
+      "sumerian": [
+       0.041,
+       0.0,
+       0.121
+      ],
+      "treaty_signers": [
+       0.069,
+       0.0,
+       0.152
+      ]
+     }
+    },
+    "bible_style/eri": {
+     "names": 262,
+     "share": {
+      "census_1790": [
+       0.226,
+       0.145,
+       0.298
+      ],
+      "classical": [
+       0.102,
+       0.053,
+       0.157
+      ],
+      "cuneiform_ctij": [
+       0.096,
+       0.05,
+       0.168
+      ],
+      "egyptian": [
+       0.093,
+       0.053,
+       0.138
+      ],
+      "hebrew_inscr": [
+       0.048,
+       0.011,
+       0.092
+      ],
+      "kjv": [
+       0.124,
+       0.069,
+       0.202
+      ],
+      "nahuatl": [
+       0.07,
+       0.038,
+       0.111
+      ],
+      "native_places": [
+       0.088,
+       0.046,
+       0.141
+      ],
+      "sumerian": [
+       0.11,
+       0.069,
+       0.16
+      ],
+      "treaty_signers": [
+       0.043,
+       0.015,
+       0.08
+      ]
+     }
+    },
+    "bible_style/muttonville_1830": {
+     "names": 3,
+     "share": {
+      "census_1790": [
+       0.308,
+       0.0,
+       0.667
+      ],
+      "classical": [
+       0.013,
+       0.0,
+       0.333
+      ],
+      "cuneiform_ctij": [
+       0.215,
+       0.0,
+       1.0
+      ],
+      "egyptian": [
+       0.167,
+       0.0,
+       0.667
+      ],
+      "hebrew_inscr": [
+       0.002,
+       0.0,
+       0.0
+      ],
+      "kjv": [
+       0.007,
+       0.0,
+       0.0
+      ],
+      "nahuatl": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "native_places": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "sumerian": [
+       0.243,
+       0.0,
+       1.0
+      ],
+      "treaty_signers": [
+       0.045,
+       0.0,
+       0.342
+      ]
+     }
+    },
+    "bible_style/nullification_1830": {
+     "names": 8,
+     "share": {
+      "census_1790": [
+       0.021,
+       0.0,
+       0.25
+      ],
+      "classical": [
+       0.172,
+       0.0,
+       0.625
+      ],
+      "cuneiform_ctij": [
+       0.187,
+       0.0,
+       0.625
+      ],
+      "egyptian": [
+       0.123,
+       0.0,
+       0.5
+      ],
+      "hebrew_inscr": [
+       0.007,
+       0.0,
+       0.125
+      ],
+      "kjv": [
+       0.077,
+       0.0,
+       0.375
+      ],
+      "nahuatl": [
+       0.031,
+       0.0,
+       0.25
+      ],
+      "native_places": [
+       0.224,
+       0.0,
+       0.628
+      ],
+      "sumerian": [
+       0.028,
+       0.0,
+       0.25
+      ],
+      "treaty_signers": [
+       0.13,
+       0.0,
+       0.625
+      ]
+     }
+    },
+    "book_of_mormon_letters_shuffled": {
+     "names": 159,
+     "share": {
+      "census_1790": [
+       0.071,
+       0.019,
+       0.145
+      ],
+      "classical": [
+       0.114,
+       0.05,
+       0.189
+      ],
+      "cuneiform_ctij": [
+       0.084,
+       0.025,
+       0.145
+      ],
+      "egyptian": [
+       0.094,
+       0.038,
+       0.164
+      ],
+      "hebrew_inscr": [
+       0.093,
+       0.031,
+       0.17
+      ],
+      "kjv": [
+       0.109,
+       0.038,
+       0.189
+      ],
+      "nahuatl": [
+       0.037,
+       0.006,
+       0.082
+      ],
+      "native_places": [
+       0.098,
+       0.044,
+       0.157
+      ],
+      "sumerian": [
+       0.198,
+       0.113,
+       0.289
+      ],
+      "treaty_signers": [
+       0.1,
+       0.038,
+       0.183
+      ]
+     }
+    }
+   }
+  }
+ },
+ "english_spelling_with_bible_style": {
+  "passed_held_out": true,
+  "mean_recall": 0.679,
+  "shares": {
+   "book_of_mormon": {
+    "names": 163,
+    "share": {
+     "census_1790": [
+      0.112,
+      0.061,
+      0.172
+     ],
+     "classical": [
+      0.196,
+      0.116,
+      0.264
+     ],
+     "kjv": [
+      0.553,
+      0.466,
+      0.644
+     ],
+     "native_places": [
+      0.057,
+      0.018,
+      0.117
+     ],
+     "treaty_signers": [
+      0.082,
+      0.037,
+      0.141
+     ]
+    }
+   },
+   "invented_pooled": {
+    "names": 274,
+    "share": {
+     "census_1790": [
+      0.331,
+      0.27,
+      0.402
+     ],
+     "classical": [
+      0.229,
+      0.168,
+      0.292
+     ],
+     "kjv": [
+      0.191,
+      0.135,
+      0.259
+     ],
+     "native_places": [
+      0.108,
+      0.066,
+      0.153
+     ],
+     "treaty_signers": [
+      0.14,
+      0.084,
+      0.19
+     ]
+    }
+   },
+   "spalding": {
+    "names": 43,
+    "share": {
+     "census_1790": [
+      0.268,
+      0.116,
+      0.466
+     ],
+     "classical": [
+      0.129,
+      0.023,
+      0.28
+     ],
+     "kjv": [
+      0.16,
+      0.047,
+      0.326
+     ],
+     "native_places": [
+      0.24,
+      0.093,
+      0.419
+     ],
+     "treaty_signers": [
+      0.204,
+      0.069,
+      0.372
+     ]
+    }
+   },
+   "swift": {
+    "names": 37,
+    "share": {
+     "census_1790": [
+      0.367,
+      0.189,
+      0.568
+     ],
+     "classical": [
+      0.111,
+      0.026,
+      0.217
+     ],
+     "kjv": [
+      0.177,
+      0.053,
+      0.324
+     ],
+     "native_places": [
+      0.173,
+      0.054,
+      0.298
+     ],
+     "treaty_signers": [
+      0.171,
+      0.053,
+      0.351
+     ]
+    }
+   },
+   "ossian": {
+    "names": 194,
+    "share": {
+     "census_1790": [
+      0.343,
+      0.268,
+      0.418
+     ],
+     "classical": [
+      0.272,
+      0.186,
+      0.345
+     ],
+     "kjv": [
+      0.203,
+      0.139,
+      0.278
+     ],
+     "native_places": [
+      0.063,
+      0.026,
+      0.119
+     ],
+     "treaty_signers": [
+      0.119,
+      0.057,
+      0.186
+     ]
+    }
+   },
+   "spenser": {
+    "names": 217,
+    "share": {
+     "census_1790": [
+      0.374,
+      0.304,
+      0.452
+     ],
+     "classical": [
+      0.377,
+      0.309,
+      0.461
+     ],
+     "kjv": [
+      0.107,
+      0.051,
+      0.166
+     ],
+     "native_places": [
+      0.07,
+      0.028,
+      0.115
+     ],
+     "treaty_signers": [
+      0.072,
+      0.032,
+      0.12
+     ]
+    }
+   },
+   "bible_style_1810s_1820s": {
+    "names": 354,
+    "share": {
+     "census_1790": [
+      0.325,
+      0.262,
+      0.384
+     ],
+     "classical": [
+      0.226,
+      0.167,
+      0.285
+     ],
+     "kjv": [
+      0.157,
+      0.107,
+      0.212
+     ],
+     "native_places": [
+      0.136,
+      0.093,
+      0.184
+     ],
+     "treaty_signers": [
+      0.156,
+      0.104,
+      0.209
+     ]
+    }
+   },
+   "bible_style/anti_christ_1811": {
+    "names": 5,
+    "share": {
+     "census_1790": [
+      0.048,
+      0.0,
+      0.4
+     ],
+     "classical": [
+      0.692,
+      0.2,
+      1.0
+     ],
+     "kjv": [
+      0.133,
+      0.0,
+      0.6
+     ],
+     "native_places": [
+      0.101,
+      0.0,
+      0.6
+     ],
+     "treaty_signers": [
+      0.026,
+      0.0,
+      0.4
+     ]
+    }
+   },
+   "bible_style/chronicles_andrew_1815": {
+    "names": 8,
+    "share": {
+     "census_1790": [
+      0.069,
+      0.0,
+      0.5
+     ],
+     "classical": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "kjv": [
+      0.083,
+      0.0,
+      0.375
+     ],
+     "native_places": [
+      0.337,
+      0.0,
+      0.75
+     ],
+     "treaty_signers": [
+      0.511,
+      0.125,
+      0.875
+     ]
+    }
+   },
+   "bible_style/late_war_1816": {
+    "names": 66,
+    "share": {
+     "census_1790": [
+      0.402,
+      0.272,
+      0.53
+     ],
+     "classical": [
+      0.176,
+      0.076,
+      0.273
+     ],
+     "kjv": [
+      0.091,
+      0.015,
+      0.182
+     ],
+     "native_places": [
+      0.165,
+      0.075,
+      0.258
+     ],
+     "treaty_signers": [
+      0.166,
+      0.076,
+      0.273
+     ]
+    }
+   },
+   "bible_style/eri": {
+    "names": 265,
+    "share": {
+     "census_1790": [
+      0.314,
+      0.241,
+      0.393
+     ],
+     "classical": [
+      0.24,
+      0.166,
+      0.31
+     ],
+     "kjv": [
+      0.183,
+      0.128,
+      0.245
+     ],
+     "native_places": [
+      0.124,
+      0.083,
+      0.177
+     ],
+     "treaty_signers": [
+      0.139,
+      0.087,
+      0.196
+     ]
+    }
+   },
+   "bible_style/muttonville_1830": {
+    "names": 3,
+    "share": {
+     "census_1790": [
+      0.613,
+      0.0,
+      1.0
+     ],
+     "classical": [
+      0.04,
+      0.0,
+      0.667
+     ],
+     "kjv": [
+      0.013,
+      0.0,
+      0.333
+     ],
+     "native_places": [
+      0.003,
+      0.0,
+      0.0
+     ],
+     "treaty_signers": [
+      0.33,
+      0.0,
+      1.0
+     ]
+    }
+   },
+   "bible_style/nullification_1830": {
+    "names": 9,
+    "share": {
+     "census_1790": [
+      0.228,
+      0.0,
+      0.667
+     ],
+     "classical": [
+      0.216,
+      0.0,
+      0.667
+     ],
+     "kjv": [
+      0.047,
+      0.0,
+      0.333
+     ],
+     "native_places": [
+      0.205,
+      0.0,
+      0.667
+     ],
+     "treaty_signers": [
+      0.305,
+      0.0,
+      0.778
+     ]
+    }
+   }
+  }
+ },
+ "recombination": {
+  "book_of_mormon": {
+   "names": 163,
+   "mean_length": 6.56,
+   "one_edit": [
+    0.368,
+    0.294,
+    0.442
+   ],
+   "splice": [
+    0.307,
+    0.239,
+    0.368
+   ],
+   "either": [
+    0.577,
+    0.503,
+    0.65
+   ]
+  },
+  "invented_pooled": {
+   "names": 274,
+   "mean_length": 6.57,
+   "one_edit": [
+    0.131,
+    0.091,
+    0.175
+   ],
+   "splice": [
+    0.182,
+    0.139,
+    0.234
+   ],
+   "either": [
+    0.288,
+    0.237,
+    0.343
+   ]
+  },
+  "spalding": {
+   "names": 43,
+   "mean_length": 6.35,
+   "one_edit": [
+    0.14,
+    0.047,
+    0.256
+   ],
+   "splice": [
+    0.279,
+    0.139,
+    0.395
+   ],
+   "either": [
+    0.349,
+    0.209,
+    0.488
+   ]
+  },
+  "swift": {
+   "names": 37,
+   "mean_length": 8.46,
+   "one_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "splice": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "either": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "ossian": {
+   "names": 194,
+   "mean_length": 6.26,
+   "one_edit": [
+    0.155,
+    0.113,
+    0.201
+   ],
+   "splice": [
+    0.196,
+    0.149,
+    0.248
+   ],
+   "either": [
+    0.33,
+    0.273,
+    0.392
+   ]
+  },
+  "spenser": {
+   "names": 217,
+   "mean_length": 7.51,
+   "one_edit": [
+    0.055,
+    0.028,
+    0.083
+   ],
+   "splice": [
+    0.097,
+    0.06,
+    0.138
+   ],
+   "either": [
+    0.143,
+    0.101,
+    0.189
+   ]
+  },
+  "bible_style_1810s_1820s": {
+   "names": 354,
+   "mean_length": 6.68,
+   "one_edit": [
+    0.133,
+    0.096,
+    0.164
+   ],
+   "splice": [
+    0.121,
+    0.09,
+    0.158
+   ],
+   "either": [
+    0.24,
+    0.198,
+    0.28
+   ]
+  },
+  "bible_style/anti_christ_1811": {
+   "names": 5,
+   "mean_length": 8.4,
+   "one_edit": [
+    0.2,
+    0.0,
+    0.6
+   ],
+   "splice": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "either": [
+    0.2,
+    0.0,
+    0.6
+   ]
+  },
+  "bible_style/chronicles_andrew_1815": {
+   "names": 8,
+   "mean_length": 8.62,
+   "one_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "splice": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "either": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "bible_style/late_war_1816": {
+   "names": 66,
+   "mean_length": 7.58,
+   "one_edit": [
+    0.091,
+    0.03,
+    0.152
+   ],
+   "splice": [
+    0.136,
+    0.061,
+    0.213
+   ],
+   "either": [
+    0.227,
+    0.136,
+    0.333
+   ]
+  },
+  "bible_style/eri": {
+   "names": 265,
+   "mean_length": 6.27,
+   "one_edit": [
+    0.151,
+    0.109,
+    0.196
+   ],
+   "splice": [
+    0.125,
+    0.091,
+    0.166
+   ],
+   "either": [
+    0.257,
+    0.215,
+    0.31
+   ]
+  },
+  "bible_style/muttonville_1830": {
+   "names": 3,
+   "mean_length": 6.67,
+   "one_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "splice": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "either": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "bible_style/nullification_1830": {
+   "names": 9,
+   "mean_length": 9.33,
+   "one_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "splice": [
+    0.111,
+    0.0,
+    0.336
+   ],
+   "either": [
+    0.111,
+    0.0,
+    0.336
+   ]
+  },
+  "kjv": {
+   "names": 2000,
+   "mean_length": 6.88,
+   "one_edit": [
+    0.57,
+    0.549,
+    0.59
+   ],
+   "splice": [
+    0.556,
+    0.535,
+    0.577
+   ],
+   "either": [
+    0.81,
+    0.792,
+    0.828
+   ]
+  }
+ },
+ "wilcox_in_sounds": {
+  "english_base_words": 13240,
+  "profiles": {
+   "book_of_mormon": {
+    "vector": [
+     0.0573,
+     0.11815,
+     0.06388,
+     0.06584,
+     0.00766,
+     0.01083,
+     0.0055
+    ],
+    "names": 159,
+    "variance_of_name_means": 0.0005498,
+    "mean_length": 5.93
+   },
+   "census_given": {
+    "vector": [
+     0.05076,
+     0.1153,
+     0.06611,
+     0.07466,
+     0.00818,
+     0.01056,
+     0.00639
+    ],
+    "names": 1003,
+    "variance_of_name_means": 0.0006006,
+    "mean_length": 5.38
+   },
+   "spalding": {
+    "vector": [
+     0.04328,
+     0.15865,
+     0.04842,
+     0.06951,
+     0.01159,
+     0.01055,
+     0.00474
+    ],
+    "names": 42,
+    "variance_of_name_means": 0.0004757,
+    "mean_length": 5.88
+   },
+   "bible_style_1810s_1820s": {
+    "vector": [
+     0.05772,
+     0.11236,
+     0.06482,
+     0.06957,
+     0.00847,
+     0.00867,
+     0.00589
+    ],
+    "names": 349,
+    "variance_of_name_means": 0.0005984,
+    "mean_length": 6.0
+   },
+   "eri": {
+    "vector": [
+     0.05968,
+     0.10824,
+     0.06444,
+     0.06851,
+     0.00809,
+     0.00799,
+     0.00536
+    ],
+    "names": 262,
+    "variance_of_name_means": 0.0005601,
+    "mean_length": 5.71
+   },
+   "kjv": {
+    "vector": [
+     0.0519,
+     0.12844,
+     0.05997,
+     0.08269,
+     0.00835,
+     0.00954,
+     0.00579
+    ],
+    "names": 4381,
+    "variance_of_name_means": 0.0006511,
+    "mean_length": 6.09
+   }
+  },
+  "distances": {
+   "book_of_mormon ~ census_given": 0.01161,
+   "book_of_mormon ~ spalding": 0.04588,
+   "book_of_mormon ~ eri": 0.01094,
+   "book_of_mormon ~ kjv": 0.02089,
+   "census_given ~ spalding": 0.04784,
+   "census_given ~ eri": 0.01333,
+   "census_given ~ kjv": 0.01666,
+   "bible_style_1810s_1820s ~ book_of_mormon": 0.00735,
+   "bible_style_1810s_1820s ~ census_given": 0.00941,
+   "bible_style_1810s_1820s ~ spalding": 0.05133,
+   "bible_style_1810s_1820s ~ eri": 0.00479,
+   "bible_style_1810s_1820s ~ kjv": 0.02211,
+   "eri ~ spalding": 0.05556,
+   "eri ~ kjv": 0.02631,
+   "kjv ~ spalding": 0.03615
+  },
+  "note": "position-specific sound probabilities against English words (CMU), first 4 sounds and sound pairs; Wilcox's measure on open tools"
+ },
+ "config_sha256": "d66898bae6fb505d0813305889740b4f9641a1e032fe985abb301f337e11469f",
+ "commit": "4977020c3a03f1e225571ea8e0da4fceb180b70d"
+}

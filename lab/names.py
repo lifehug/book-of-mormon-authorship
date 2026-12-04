@@ -17,6 +17,7 @@ Usage::
     python -m lab.names lists     # parse every name list; sizes and what was not attempted
     python -m lab.names check     # known-answer checks only (held-out names; spelling)
     python -m lab.names run       # -> data/lab/names/result.json
+    python -m lab.names sounds    # every list in one sound form -> data/lab/names/sounds.json
 """
 
 from __future__ import annotations
@@ -947,9 +948,490 @@ def run(cfg: dict) -> dict:
     return res
 
 
+# --------------------------------------------------------------------------- sounds (2026-12-04)
+# Every list in one sound-based form (card addendum data/private/lab/owner/2026-12-04-names-sounds).
+# One inventory of 26 sounds, each written as one letter so the same character model applies:
+# vowels a e i o u; p b t d k g f v; s (s, z); m n (n, ng); l r w h; y (glide); j (judge);
+# c (church); x (ship, measure); q (th); z (kh, as in loch).
+
+CMU = N / "cmudict" / "cmudict.dict"
+ARPA = {
+    "AA": "a", "AE": "a", "AH": "a", "AO": "o", "AW": "au", "AY": "ai", "EH": "e", "ER": "er",
+    "EY": "e", "IH": "i", "IY": "i", "OW": "o", "OY": "oi", "UH": "u", "UW": "u", "B": "b",
+    "CH": "c", "D": "d", "DH": "q", "F": "f", "G": "g", "HH": "h", "JH": "j", "K": "k", "L": "l",
+    "M": "m", "N": "n", "NG": "n", "P": "p", "R": "r", "S": "s", "SH": "x", "T": "t", "TH": "q",
+    "V": "v", "W": "w", "Y": "y", "Z": "s", "ZH": "x",
+}  # fmt: skip
+# Dolgopolsky's ten consonant classes (as in LingPy's "dolgo" model) plus one vowel class.
+DOLGO = str.maketrans(
+    {
+        **dict.fromkeys("pbf", "p"),
+        **dict.fromkeys("tdq", "t"),
+        **dict.fromkeys("sx", "s"),
+        **dict.fromkeys("kgcjz", "k"),
+        **dict.fromkeys("lr", "r"),
+        **dict.fromkeys("vw", "w"),
+        **dict.fromkeys("aeiou", "a"),
+    }
+)
+VOWELS = frozenset("aeiou")
+
+
+def dolgo(s: str) -> str:
+    return s.translate(DOLGO)
+
+
+def _dedouble(s: str) -> str:
+    """Doubled consonant sounds said once (a doubled letter is one sound in all these spellings)."""
+    return re.sub(r"([^aeiou])\1+", r"\1", s)
+
+
+def english_sounds(name: str) -> str:
+    """English letter-to-sound rules for a name, as an English reader of the 1820s would say it."""
+    w = norm(name)
+    n = len(w)
+    got: list[str] = []
+    i = 0
+    while i < n:
+        c, rest = w[i], w[i:]
+        nxt = w[i + 1] if i + 1 < n else ""
+        if i and c == w[i - 1] and c not in "aeiou":
+            i += 1
+            continue
+        for sp, snd in (("tch", "c"), ("sch", "sk"), ("ph", "f"), ("th", "q"), ("sh", "x")):
+            if rest.startswith(sp):
+                got.append(snd)
+                i += len(sp)
+                break
+        else:
+            if rest.startswith("ch"):
+                after = w[i + 2] if i + 2 < n else ""
+                got.append("k" if after in "rl" or not after else "c")
+                i += 2
+            elif rest.startswith("gh"):
+                got.append("g" if i == 0 else "")
+                i += 2
+            elif rest.startswith(("ck", "qu", "wh")):
+                got.append({"ck": "k", "qu": "kw", "wh": "w"}[rest[:2]])
+                i += 2
+            elif i == 0 and rest[:2] in ("wr", "kn", "gn", "ps", "pn"):
+                got.append(rest[1])
+                i += 2
+            elif rest.startswith("ng"):
+                got.append("ng" if i + 2 < n and w[i + 2] in "aeiouy" else "n")
+                i += 2
+            elif c in "aeiou" or (c == "y" and i > 0):
+                for dg, snd in (
+                    ("ee", "i"), ("ea", "i"), ("ai", "e"), ("ay", "e"), ("ei", "e"), ("ey", "e"),
+                    ("oo", "u"), ("ou", "au"), ("ow", "o"), ("oa", "o"), ("au", "o"), ("aw", "o"),
+                    ("oi", "oi"), ("oy", "oi"), ("ew", "u"), ("eu", "u"),
+                ):  # fmt: skip
+                    if rest.startswith(dg):
+                        got.append(snd)
+                        i += 2
+                        break
+                else:
+                    silent = (
+                        c == "e"
+                        and i == n - 1
+                        and n > 3
+                        and w[i - 1] not in "aeiouy"
+                        and w[i - 2] in "aeiouy"
+                    )
+                    got.append("" if silent else ("i" if c == "y" else c))
+                    i += 1
+            else:
+                if c == "c":
+                    snd = "s" if nxt in ("e", "i", "y") else "k"
+                elif c == "g":
+                    snd = "j" if nxt in ("e", "y") else "g"
+                elif c == "x":
+                    snd = "s" if i == 0 else "ks"
+                elif c == "z":
+                    snd = "s"
+                elif c == "y":
+                    snd = "y"
+                elif c == "w":
+                    snd = "w" if nxt in VOWELS else ""
+                elif c == "h":
+                    snd = "" if not nxt or (got and got[-1][-1:] not in VOWELS and i > 0) else "h"
+                else:
+                    snd = c
+                got.append(snd)
+                i += 1
+    return _dedouble("".join(got))
+
+
+def _strip_marks(s: str) -> str:
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+
+
+def semitic_sounds(raw: str) -> str:
+    """Scholarly transliteration (Hebrew, Akkadian, Sumerian): letter values as Semitists write."""
+    s = raw.lower()
+    s = re.sub(r"\[[^\]]*\]|\([^)]*\)", "", s)  # letters written but not said (DAHPN)
+    s = s.replace("z", "s").replace("q", "k").replace("c", "k").replace("j", "y")
+    for a, b in (("š", "x"), ("ś", "s"), ("ḥ", "h"), ("ḫ", "z"), ("ṣ", "s"), ("ṭ", "t"),
+                 ("ŋ", "n"), ("ʾ", ""), ("ʿ", "")):  # fmt: skip
+        s = s.replace(a, b)
+    s = _strip_marks(s)
+    return _dedouble(re.sub(r"[^a-z]", "", s))
+
+
+def egyptian_sounds(raw: str) -> str:
+    """Egyptological pronunciation: aleph and ayin as a, j as i, w as u between consonants, an e
+    between two consonants."""
+    s = re.sub(r"\(\?\)|\[|\]|[.⸗=_:()?]", "", raw.lower())
+    units: list[str] = []
+    table = {"ꜣ": "A", "ꜥ": "A", "j": "I", "y": "I", "i": "I", "w": "W", "ḥ": "h", "ḫ": "z",
+             "ẖ": "z", "ḏ": "j", "ṯ": "c", "š": "x", "q": "k", "z": "s", "ʾ": "A"}  # fmt: skip
+    for ch in unicodedata.normalize("NFC", s):
+        if ch in table:
+            units.append(table[ch])
+        else:
+            b = _strip_marks(ch)
+            if b and "a" <= b <= "z":
+                units.append(table.get(b, b))
+    got: list[str] = []
+    for k, u in enumerate(units):
+        nxt = units[k + 1] if k + 1 < len(units) else ""
+        if u == "W":
+            u = "w" if nxt in ("A", "I") else "u"
+        u = {"A": "a", "I": "i"}.get(u, u)
+        if got and got[-1] not in VOWELS and u not in VOWELS:
+            got.append("e")
+        got.append(u)
+    return _dedouble("".join(got))
+
+
+def _rules(s: str, rules: tuple[tuple[str, str], ...]) -> str:
+    got, i = [], 0
+    while i < len(s):
+        for a, b in rules:
+            if s.startswith(a, i):
+                got.append(b)
+                i += len(a)
+                break
+        else:
+            got.append(s[i])
+            i += 1
+    return "".join(got)
+
+
+def nahuatl_sounds(raw: str) -> str:
+    """Spanish colonial spelling of Nahuatl."""
+    s = norm(html.unescape(raw)).replace("ch", "C")
+    s = re.sub(r"c(?=[ei])", "s", s)
+    s = re.sub(r"hu(?=[aeio])|(?<=[aeio])uh", "w", s)
+    s = re.sub(r"cu(?=[aeio])", "kw", s)
+    s = _rules(s, (("tz", "ts"), ("qu", "k"), ("ll", "l"), ("c", "k"), ("z", "s")))
+    return _dedouble(s.replace("C", "c"))
+
+
+def maya_sounds(raw: str) -> str:
+    """The modern epigraphers' alphabet for Maya."""
+    s = norm(raw)
+    s = _rules(s, (("ch", "c"), ("tz", "ts"), ("j", "h"), ("z", "s")))
+    return _dedouble(s)
+
+
+def german_sounds(raw: str) -> str:
+    """German Bible spelling (DAHPN's Elberfelder column)."""
+    s = norm(raw.replace("ä", "e").replace("ö", "e").replace("ü", "i"))
+    s = _rules(
+        s,
+        (("sch", "x"), ("ch", "z"), ("tz", "ts"), ("ph", "f"), ("th", "t"), ("ck", "k"),
+         ("qu", "kv"), ("ei", "ai"), ("ie", "i"), ("eu", "oi"), ("z", "ts"), ("j", "y"),
+         ("w", "v"), ("v", "f"), ("y", "i")),
+    )  # fmt: skip
+    s = re.sub(r"(?<=[aeiou])h(?![aeiou])", "", s)
+    return _dedouble(s)
+
+
+SOUND_RULES = {  # list -> which rules, and whether they read the raw (unfolded) spelling
+    "kjv": "english",
+    "classical": "english",
+    "census_1790": "english",
+    "census_given": "english",
+    "native_places": "english",
+    "treaty_signers": "english",
+    "hebrew_inscr": "semitic",
+    "cuneiform_ctij": "semitic",
+    "sumerian": "semitic",
+    "egyptian": "egyptian",
+    "nahuatl": "nahuatl",
+    "maya": "maya",
+    "kjv_names_scholarly": "semitic",
+    "kjv_names_german_bible": "german",
+}
+SOUND_FN = {
+    "english": english_sounds,
+    "semitic": semitic_sounds,
+    "egyptian": egyptian_sounds,
+    "nahuatl": nahuatl_sounds,
+    "maya": maya_sounds,
+    "german": german_sounds,
+}
+
+
+def raw_words(names) -> list[str]:
+    """Distinct raw words (multi-word names split as in ``words``), spelling kept."""
+    seen = {}
+    for raw in names:
+        for w in re.split(r"[\s/,;]+", raw):
+            if norm(w):
+                seen[w] = None
+    return list(seen)
+
+
+def to_sounds(names: list[str], rule: str, min_len: int) -> list[str]:
+    got = {}
+    for n in names:
+        s = SOUND_FN[rule](n)
+        if len(s) >= min_len:
+            got[s] = None
+    return list(got)
+
+
+def raw_lists(cfg: dict) -> dict[str, list[str]]:
+    """The lists not in English spelling, as raw words (diacritics kept, for the sound rules)."""
+    got = {}
+    for name, fn in (
+        ("hebrew_inscr", load_hebrew_inscr),
+        ("cuneiform_ctij", load_ctij),
+        ("sumerian", load_sumerian),
+        ("egyptian", load_egyptian),
+        ("nahuatl", load_nahuatl),
+        ("maya", lambda: load_maya(english_vocabulary(cfg["lab"]["names"]["english_min_count"]))),
+        ("kjv_names_scholarly", lambda: _dahpn(N / "dahpn_all.json", "bib", "transkription")),
+        ("kjv_names_german_bible", lambda: _dahpn(N / "dahpn_all.json", "bib", "elberfelder")),
+    ):
+        got[name] = raw_words(fn())
+    return got
+
+
+def cmu_sounds(english: set[str] | None = None) -> dict[str, str]:
+    """Word -> its first CMU pronunciation in the 26 sounds (stress marks dropped)."""
+    got = {}
+    for line in CMU.read_text(errors="replace").splitlines():
+        if not line or line.startswith(";;;"):
+            continue
+        word, *phones = line.split("#")[0].split()
+        if "(" in word or not word.isalpha():
+            continue
+        if english is not None and word not in english:
+            continue
+        got[word] = _dedouble("".join(ARPA[re.sub(r"\d", "", p)] for p in phones))
+    return got
+
+
+def _consonants(s: str) -> str:
+    return re.sub(r"a+", "", dolgo(s))
+
+
+def rules_check(sets: dict[str, list[str]], cmu: dict[str, str], bar: float) -> dict:
+    """The English rules against the CMU dictionary: same consonant-class sequence?"""
+    res = {}
+    for label in ("kjv", "census_given"):
+        held = [n for n in sets.get(label, []) if n in cmu]
+        same = [n for n in held if _consonants(english_sounds(n)) == _consonants(cmu[n])]
+        miss = [n for n in held if n not in set(same)]
+        res[label] = {
+            "in_dictionary": len(held),
+            "same_consonant_classes": len(same),
+            "share": round(len(same) / len(held), 4) if held else None,
+            "examples_differing": [
+                {"name": n, "rules": english_sounds(n), "dictionary": cmu[n]} for n in miss[:15]
+            ],
+        }
+    shares = [r["share"] for r in res.values() if r["share"] is not None]
+    res["passed"] = bool(shares) and min(shares) >= bar
+    return res
+
+
+def bible_style_invented(cfg: dict, english: set[str], real: set[str]) -> dict:
+    """The names rule on the Bible-style books of the 1810s and 1820s (card addendum): per book
+    what it yields; elsewhere = the reference books and the four other inventors' texts."""
+    s = cfg["lab"]["names"]["sounds"]
+    from lab.emode import load_named  # the same loaders as BOM-119
+
+    found = {}
+    elsewhere_texts = [
+        (N / f).read_text(errors="replace")
+        for f in (
+            "josephus_antiquities_whiston.txt",
+            "koran_sale.txt",
+            "arabian_nights_scott.txt",
+            "morgan_freemasonry.txt",
+            "americangazettee00mors/text.txt",
+            "classicaldiction00lemp/text.txt",
+            "themanuscriptsto00spauuoft/text.txt",
+            "swift_gulliver.txt",
+            "ossian_fragments_1760.txt",
+            "spenser_faerie_queene_1.txt",
+        )
+        if (N / f).exists()
+    ]
+    elsewhere = {t.lower() for x in elsewhere_texts for t in TOKEN.findall(x)}
+    for key, spec in s["bible_style_books"].items():
+        text = "\n".join(load_named(p) for p in spec)
+        text = re.sub(r"-\s*\n\s*", "", text)
+        min_count = s["bible_style_min_count"].get(key, s["bible_style_min_count"]["default"])
+        got = set(names_by_rule(text, english, min_count, cfg["lab"]["names"]["len_min_any"]))
+        got = {x for x in got if x not in real and x not in elsewhere and x not in s["scan_words"]}
+        found[key] = sorted(x for x in got if not _inflected(x, got))
+    return found
+
+
+def sounds(cfg: dict) -> dict:
+    w = cfg["lab"]["names"]
+    s = w["sounds"]
+    sets, missing, english = reference_sets(cfg)
+    raw = raw_lists(cfg)
+    cmu = cmu_sounds()
+    res: dict = {
+        "settings": s,
+        "inventory": "a e i o u p b t d k g f v s(s,z) m n(n,ng) l r w h y(glide) j(judge) "
+        "c(church) x(ship) q(th) z(kh)",
+        "rules": {k: v for k, v in SOUND_RULES.items()},
+        "not_attempted": missing,
+        "rules_check": rules_check(sets, cmu, s["cmu_bar"]),
+    }
+    eng = {k: v for k, v in sets.items() if SOUND_RULES.get(k) == "english"}
+    snd = {k: to_sounds(v, "english", w["len_min_any"]) for k, v in eng.items()}
+    for k, v in raw.items():
+        snd[k] = to_sounds(v, SOUND_RULES[k], w["len_min_any"])
+    res["list_sizes"] = {k: len(v) for k, v in snd.items()}
+    spelling = {k: snd.pop(k) for k in ("kjv_names_scholarly", "kjv_names_german_bible")}
+    snd.pop("census_given", None)
+    usable = {
+        k: v
+        for k, v in snd.items()
+        if sum(w["len_min"] <= len(n) <= w["len_max"] for n in v) >= w["min_set"]
+    }
+    res["left_out_too_small"] = {k: len(v) for k, v in snd.items() if k not in usable}
+    # invented lists and the book, in English spelling -> sounds
+    kjv = set(sets["kjv"])
+    real = kjv | set(sets.get("classical", [])) | set(sets.get("census_1790", []))
+    invented = invented_sets(cfg, english, real)
+    bible = bible_style_invented(cfg, english, real)
+    bom = bom_names(cfg, english, kjv)["coined"]
+    pooled = sorted({n for k in ("spalding", "swift", "ossian") for n in invented.get(k, [])})
+    bs_pooled = sorted({n for v in bible.values() for n in v})
+    letters_targets = {
+        "book_of_mormon": bom,
+        "invented_pooled": pooled,
+        **{k: v for k, v in invented.items()},
+        "bible_style_1810s_1820s": bs_pooled,
+        **{f"bible_style/{k}": v for k, v in bible.items() if v},
+    }
+    res["bible_style_names"] = {
+        k: {"names": len(v), "list": v if k != "eri" else v[: s["list_shown"]]}
+        for k, v in bible.items()
+    }
+    targets = {
+        k: to_sounds(v, "english", w["len_min_any"]) for k, v in letters_targets.items() if v
+    }
+    targets["book_of_mormon_letters_shuffled"] = shuffled(targets["book_of_mormon"], w["seed"])
+    res["book_of_mormon_in_sounds"] = {
+        n: english_sounds(n) for n in bom[: s["list_shown"]]
+    }  # names only; how the rules say them
+    designs = {}
+    for d, tr in (("sounds", lambda x: x), ("sound_classes", dolgo)):
+        ref = {k: sorted({tr(n) for n in v}) for k, v in usable.items()}
+        need = w["match_n"] + w["test_n"]
+        small = {
+            k: len(v)
+            for k, v in ref.items()
+            if sum(w["len_min"] <= len(n) <= w["len_max"] for n in v) < need
+        }
+        ref = {k: v for k, v in ref.items() if k not in small}
+        tg = {k: [tr(n) for n in v] for k, v in {**spelling, **targets}.items()}
+        r = design(ref, tg, w, s["seed"] + (0 if d == "sounds" else 1))
+        r["passed_held_out"] = passed(r, w)
+        sh = r["targets"]["kjv_names_scholarly"]["share"]
+        top = max(sh, key=lambda k: sh[k][0])
+        r["spelling_check"] = {
+            "kjv_names_scholarly_sent_to": {k: v for k, v in sh.items() if v[0] >= 0.02},
+            "kjv_names_german_bible_sent_to": {
+                k: v
+                for k, v in r["targets"]["kjv_names_german_bible"]["share"].items()
+                if v[0] >= 0.02
+            },
+            "most_common": top,
+            "passed": top == "kjv" and sh["kjv"][0] >= s["spelling_bar"],
+        }
+        block = {k: v for k, v in r.items() if k != "targets"}
+        block["left_out_too_small"] = small
+        if r["passed_held_out"] and r["spelling_check"]["passed"]:
+            block["shares"] = {
+                k: {"names": v["names"], "share": v["share"]}
+                for k, v in r["targets"].items()
+                if k not in spelling
+            }
+            b, p = r["targets"]["book_of_mormon"]["share"], r["targets"]["invented_pooled"]["share"]
+            top_b = lead(b)
+            block["verdict"] = {
+                "closest_set": top_b,
+                "invented_names_closest_set": lead(p),
+                "distinct_from_invention": bool(top_b)
+                and (b[top_b][1] > p[top_b][2] or b[top_b][2] < p[top_b][1]),
+            }
+        else:
+            block["stopped"] = (
+                "the held-out or the spelling check missed; no conclusion about the lists' "
+                "languages is drawn from this design"
+            )
+            block["shares_for_the_record"] = {
+                k: {"names": v["names"], "share": v["share"]}
+                for k, v in r["targets"].items()
+                if k not in spelling
+            }
+        designs[d] = block
+    res["designs"] = designs
+    # the English-spelling design (as in result.json) with the new invention baseline
+    eng_ref = {k: v for k, v in sets.items() if k in ENGLISH_DESIGN}
+    we = {**w, "match_n": w["english_match_n"], "test_n": w["english_test_n"]}
+    r = design(eng_ref, letters_targets, we, s["seed"] + 2)
+    res["english_spelling_with_bible_style"] = {
+        "passed_held_out": passed(r, w),
+        "mean_recall": r["mean_recall"],
+        "shares": {k: {"names": v["names"], "share": v["share"]} for k, v in r["targets"].items()},
+    }
+    lists = {
+        **{k: v for k, v in letters_targets.items() if v},
+        "kjv": sets["kjv"],
+    }
+    res["recombination"] = recombination(lists, kjv, w, s["seed"] + 3)
+    # Wilcox's method in sounds: positional sound probabilities against English words (CMU)
+    base = list(cmu_sounds(english).values())
+    groups = {
+        "book_of_mormon": targets["book_of_mormon"],
+        "census_given": to_sounds(sets.get("census_given", []), "english", w["len_min_any"]),
+        "spalding": targets.get("spalding", []),
+        "bible_style_1810s_1820s": targets.get("bible_style_1810s_1820s", []),
+        "eri": targets.get("bible_style/eri", []),
+        "kjv": snd["kjv"],
+    }
+    prof = {g: positional(n, base, w["wilcox_positions"]) for g, n in groups.items() if n}
+    res["wilcox_in_sounds"] = {
+        "english_base_words": len(base),
+        "profiles": prof,
+        "distances": {
+            f"{a} ~ {b}": round(math.dist(prof[a]["vector"], prof[b]["vector"]), 5)
+            for a in prof
+            for b in prof
+            if a < b
+        },
+        "note": "position-specific sound probabilities against English words (CMU), first "
+        f"{w['wilcox_positions']} sounds and sound pairs; Wilcox's measure on open tools",
+    }
+    return res
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["lists", "check", "run"])
+    ap.add_argument("cmd", choices=["lists", "check", "run", "sounds"])
     a = ap.parse_args(argv)
     cfg = config.load()
     if a.cmd == "lists":
@@ -965,6 +1447,26 @@ def main(argv: list[str] | None = None) -> int:
         real = set(sets["kjv"]) | set(sets.get("classical", [])) | set(sets.get("census_1790", []))
         for s, v in invented_sets(cfg, english, real).items():
             print(f"{s:20} {len(v):6} invented by rule: {v}")
+        return 0
+    if a.cmd == "sounds":
+        res = sounds(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        out(OUT / "sounds.json").write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
+        brief = {
+            "rules_check_passed": res["rules_check"]["passed"],
+            **{
+                d: {
+                    k: v[k]
+                    for k in ("mean_recall", "passed_held_out", "spelling_check", "verdict")
+                    if k in v
+                }
+                for d, v in res["designs"].items()
+            },
+        }
+        print(json.dumps(brief, indent=1))
         return 0
     if a.cmd == "check":
         res = check(cfg, reference_sets(cfg)[0])

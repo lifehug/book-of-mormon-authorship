@@ -1033,6 +1033,21 @@ lab:                              # the research lab (exploratory tooling; reads
     splice_min: 3                  # recombination: each spliced part has at least this many letters
     recombination_sample: 2000     # names per reference set for the recombination baseline
     wilcox_positions: 4            # letter analogue of Wilcox: first four positions
+    sounds:                        # BOM-108 addendum (2026-12-04): every list in one sound-based form; Bible-style invention baseline (card data/private/lab/owner/2026-12-04-names-sounds)
+      seed: 20261204
+      cmu_bar: 0.75                # English rules against the CMU dictionary: same consonant classes for this share of names held there
+      spelling_bar: 0.5            # King James names in scholarly transcription: to the King James list, the most common set and at least this share
+      list_shown: 400              # names written out in the result, at most, per list
+      bible_style_books:           # the Bible-style books of the 1810s and 1820s (BOM-119 / BOM-102 lists), as lab.emode text names
+        anti_christ_1811: ["wordtree/History of Anti-Christ - Elias Smith - 1811"]
+        chronicles_john_1812: ["wordtree/The First Book of the Chronicles of John - 1812"]
+        chronicles_andrew_1815: ["wordtree/Chronicles of Andrew - Jesse Denson - 1815"]
+        late_war_1816: ["wordtree/The Late War - Gilbert Hunt - 1816"]
+        eri: ["library/internet_archive:chronicleseri00ocogoog", "bible_style/chroniclesoferib02ocon"]   # Chronicles of Eri (1822), vols 1 and 2, open copies
+        muttonville_1830: ["wordtree/A Chronicle of the Chiefs of Muttonville - White Griswold - 1830"]
+        nullification_1830: [bible_style/bookofnullificat00char]
+      bible_style_min_count: {default: 2, eri: 5}   # capitalised mid-sentence this often (more for Eri's heavy OCR, as for Ossian)
+      scan_words: [google, digitized]   # the scanner's own words on every page of a Google copy
   judge:                           # lab: paced model judging on the owner's Claude subscription (owner, 2026-11-20); simulated judging, labelled so
     model: haiku                   # the small model; a test may name another for a check
     per_hour: 300                  # most calls an hour
@@ -1469,6 +1484,26 @@ lab:                              # the research lab (exploratory tooling; reads
       share_tolerance: 0.05        # a published share counts as reproduced within 5 points (set before counting)
       count_tolerance: 0.2         # a published count, within 20%
       count_floor: 2               # or within 2, for small counts
+    two_features:                  # BOM-119 follow-up (2026-12-04): agentive "of" and the -th plural, every rule candidate read (simulated judging; card data/private/lab/owner/2026-12-04-emode-two-features)
+      texts: [kjv, book_of_mormon, leacock, snowden, linning, hunt]   # keys of carmack_features.texts
+      agent_preps: [of, by]        # an -ed word right before one of these is an agentive candidate
+      agent_min_len: 4             # letters in the -ed word, at least
+      th_extra: [doth, hath, saith]   # -th forms whose stem is not found by the -eth rule
+      th_not_after: [he, she, it]  # an -eth right after these is certain singular; not asked
+      before: 30                   # tokens shown before the candidate
+      after: 15                    # and after
+      batch: 20                    # passages to a question
+      seed: 20261204               # shuffles passages across batches
+      model: sonnet
+      known_bar: 0.85              # known-answer check, overall, per feature
+      known_kind_bar: 0.667        # and of each kind
+      reask_rounds: 3              # unreadable answers asked again, at most this many rounds
+      known_files:                 # known-answer sets in the card folder
+        agent: known_agent.jsonl
+        th: known_th_v2.jsonl      # revised 2026-12-04 after the first check missed by one (see the card's run notes)
+      second_model: opus           # post hoc (2026-12-04, after the first reading): blind second reading of every counted case (card addendum)
+      second_sample: 200           # and of this many not-counted cases per feature, seeded
+      second_seed: 202612042
   manuscript_errors:               # BOM-127 (lab; exploratory): the manuscript's corrections, heard or copied
     window: 5                      # anticipation / perseveration: the struck word recurs within this many words
     anticipation_min_len: 4        # struck word at least this many letters (short words recur by chance)
