@@ -60,6 +60,7 @@ details.t>summary:focus-visible{outline:2px solid var(--text);outline-offset:2px
 .lab.nt{background:var(--surface-2);border-color:var(--surface-2);color:var(--text-2)}
 .lab.pa{background:var(--surface);color:var(--text)}
 .lab.run{background:var(--lime);border-color:var(--lime);color:#000}
+.lab.nd{background:var(--surface);border:1px dashed var(--text-3);color:var(--text-2)}
 .kind{border:0;background:none;padding:0 2px;color:var(--text-3)}
 .id{font-size:.72rem;color:var(--text-3)}
 .body{padding:0 0 1.5rem}
@@ -104,7 +105,8 @@ h2.hide,.acc.hide{display:none}
 
 <div class="tiles">
   <div class="tile"><b>{{N}}</b><span>tests run, or running now</span></div>
-  <div class="tile"><b>{{OK}}</b><span>gave an answer</span></div>
+  <div class="tile"><b>{{OK}}</b><span>done: answered, nothing left open</span></div>
+  <div class="tile"><b>{{ND}}</b><span>not done: something still open (see each test's "What's left")</span></div>
   <div class="tile"><b>{{NT}}</b><span>couldn't be tested: the method failed on cases with a known answer</span></div>
   <div class="tile"><b>{{PA}}</b><span>partly answered</span></div>
 </div>
@@ -125,6 +127,7 @@ h2.hide,.acc.hide{display:none}
     <button class="btn" data-f="rd" aria-pressed="false">Readers' claims</button>
     <button class="btn" data-f="nq" aria-pressed="false">New questions</button>
     <button class="btn" data-f="nt" aria-pressed="false">Couldn't be tested</button>
+    <button class="btn" data-f="nd" aria-pressed="false">Not done</button>
   </div>
   <button class="btn" id="openall" aria-pressed="false">Open all</button>
 </div>

@@ -211,6 +211,8 @@ for s in sections:
     r = rows.get(key, {})
     claim = CLAIM.get(s["ids"][0]) or r.get("claim") or s["title"]
     lab, cls = label(s["ids"])
+    if "**What's left" in s["md"] and cls != "run":
+        lab, cls = "Not done", "nd"
     means = para(s["md"], ["**What it means, and what it doesn't.**", "**What it means.**"])
     status = re.sub(r"\*\*", "", r.get("status", "")).strip()
     kd, kcls = ("New question", "nq") if s["ids"][0] in NEW else kind(r.get("who", ""), s["ids"])
@@ -233,7 +235,7 @@ order = {g: k for k, g in enumerate(groups)}
 items.sort(key=lambda x: order.get(x["group"], 99))
 
 n = len(items)
-cnt = {c: sum(1 for x in items if x["cls"] == c) for c in ("ok", "pa", "nt", "run")}
+cnt = {c: sum(1 for x in items if x["cls"] == c) for c in ("ok", "pa", "nt", "run", "nd")}
 kc = {c: sum(1 for x in items if x["kcls"] == c) for c in ("pc", "rd", "nq")}
 
 out = []
@@ -326,6 +328,7 @@ page = (
     .replace("{{PA}}", str(cnt["pa"]))
     .replace("{{NT}}", str(cnt["nt"]))
     .replace("{{RUN}}", str(cnt["run"]))
+    .replace("{{ND}}", str(cnt["nd"]))
     .replace("{{PC}}", str(kc["pc"]))
     .replace("{{RD}}", str(kc["rd"]))
     .replace("{{NQ}}", str(kc["nq"]))

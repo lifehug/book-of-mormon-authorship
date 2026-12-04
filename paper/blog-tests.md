@@ -4878,8 +4878,8 @@ at last saved" as the false teaching of its opponents, and that sounds like the 
 which both readings expect the chapter to address. Whether print of the time used the phrase in the
 book's sense is the next test (BOM-129).
 
-**What's left.** A judge that can separate commentaries that mostly agree would need pairs of notes
-that clearly disagree, and on Luke 12 there are few.
+One limit stays with this design: a judge that could separate commentaries that mostly agree would
+need pairs of notes that clearly disagree, and on Luke 12 there are few.
 
 ### Would a real ancient text have zero anachronisms? (BOM-134)
 
@@ -5079,7 +5079,7 @@ The limits of the evidence:
 - The translation-word kind cannot be given to any text without an extant original. That is why
   the fakes and the book show none. *Ossian* also claimed to be a translation.
 
-**What's left.** Two things, and the next two sections take them up. Seven genuine texts and three
+**Next.** Two things, and the next two sections take them up. Seven genuine texts and three
 modern fakes leave out the closest comparison: books that are truly ancient but claim to be older
 than they are. BOM-136 adds them, with twelve more genuine texts from Babylon to China. And the
 count treats every mention alike, a sword in a battle and a sword in a prophecy. BOM-137 sorts each
@@ -5362,7 +5362,7 @@ The limits of the evidence:
   the book. They need not raise them equally.
 - The *Didache* is too short for a range.
 
-**What's left.** Both of the last two points are about *how* an item is used: in a note, in a
+**Next.** Both of the last two points are about *how* an item is used: in a note, in a
 vision, or in the story's own world. BOM-137 sorts every item on that question and counts again.
 
 ### Things the people have, or words in a vision? (BOM-137)
