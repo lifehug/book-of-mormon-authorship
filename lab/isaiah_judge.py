@@ -22,6 +22,10 @@ Usage::
     python -m lab.isaiah_judge score-clarke-gap  # -> result_clarke_gap.json (main result unchanged)
     python -m lab.isaiah_judge clarke-gap-2      # post hoc: the still-hidden verses, other scans
     python -m lab.isaiah_judge score-clarke-gap-2  # -> result_clarke_gap2.json (both rounds)
+    python -m lab.isaiah_judge clarke-gap-3      # post hoc: the last hidden verses, London 1839
+    python -m lab.isaiah_judge score-clarke-gap-3  # -> result_clarke_gap3.json (all rounds)
+    python -m lab.isaiah_judge second            # blind second reading of the yeses (opus)
+    python -m lab.isaiah_judge score-second      # -> result_second_reading.json
 """
 
 from __future__ import annotations
@@ -676,12 +680,166 @@ def score_clarke_gap2(cfg: dict) -> dict:
     return res
 
 
+# ------------------------------------------- a third round: the London 1839 printing (post hoc)
+# 2026-12-04, after result_clarke_gap2.json (card 2026-12-04-isaiah-witnesses B): the 22 readings
+# no scan located so far are looked for in two scans of the London 1839 printing
+# (``clarke_gap3.scans``), exactly as round two.
+GAP3_JOBS = isaiah.NOTES / "owner" / "2026-12-04-isaiah-witnesses" / "jobs_clarke_gap3.jsonl"
+GAP3_ANSWERS = GAP3_JOBS.with_name("answers_clarke_gap3.jsonl")
+GAP3_LOCATED = isaiah.OUT / "clarke_gap3_located.json"
+GAP3_OUT = isaiah.OUT / "result_clarke_gap3.json"
+
+
+def clarke_gap3(cfg: dict) -> dict:
+    """Questions at the 1839 scans for the readings round two left unlocated."""
+    from lab.sources import OPEN
+
+    d = settings(cfg)
+    g3 = d["clarke_gap3"]
+    isa = isaiah.Isaiah()
+    bom = isaiah.two_sets(isaiah.bom_queries(isa, d), isa, d)["strict"]
+    rd = bom["readings"]
+    missing = set(json.loads(GAP2_LOCATED.read_text())["not_located"])
+    gap = [r for r in rd if r["rid"] in missing]
+    clarke = d["clarke_isaiah"]
+    asked = {j["id"] for n in ("jobs_first.jsonl", "jobs_rest.jsonl", GAP_JOBS.name, GAP2_JOBS.name)
+             for j in _load(CARD / n)}  # fmt: skip
+    used = {int(i.rsplit("|", 1)[1]) for i in asked if i.startswith(f"decoy|{clarke}|")}
+    decoys = [r for r in decoy_readings(bom["decoys"], rd) if r["rid"] not in used]
+    scans = [(s, scan_tokens(OPEN / g3["group"] / s / "text.txt")) for s in g3["scans"]]
+    res = gap2_jobs(gap, decoys, isa.verse_words, scans, d, d["random_seed"])
+    out(GAP3_JOBS).write_text("".join(json.dumps(j) + "\n" for j in res.pop("jobs")))
+    res = {"post_hoc": "2026-12-04, after result_clarke_gap2.json (the London 1839 printing)",
+           "strict_readings": len(rd), "gap": len(gap), **res,
+           "jobs_file": str(GAP3_JOBS)}  # fmt: skip
+    out(GAP3_LOCATED).write_text(json.dumps(res, indent=1) + "\n")
+    return res
+
+
+def score_clarke_gap3(cfg: dict) -> dict:
+    """``score_gap`` over all three post hoc rounds together; earlier files unchanged."""
+    d = settings(cfg)
+    main_ = json.loads(PUBLIC.read_text())
+    ls = [json.loads(p.read_text()) for p in (GAP_LOCATED, GAP2_LOCATED, GAP3_LOCATED)]
+    located = {"gap": ls[0]["gap"], "located": [x for x in ls for x in x["located"]],
+               "not_located": ls[2]["not_located"]}  # fmt: skip
+    detail = json.loads(isaiah.OUT2["result"].read_text())["book_of_mormon"]["strict"][
+        "readings_detail"
+    ]
+    tw = json.loads(TOWNSEND_OUT.read_text())["rows"]
+    rids = [r["changes"][r["primary"]].get("rid") for r in tw
+            if r["primary_class"] == "not_asked_of_clarke"]  # fmt: skip
+    ans = _answers_of(GAP_ANSWERS) | _answers_of(GAP2_ANSWERS) | _answers_of(GAP3_ANSWERS)
+    res = score_gap(main_, located, _load(GAP_JOBS) + _load(GAP2_JOBS) + _load(GAP3_JOBS), ans,
+                    detail, [r for r in rids if r is not None], d)  # fmt: skip
+    res["post_hoc"] = "2026-12-04, all three rounds of Clarke's lost verses; main result unchanged"
+    res["scans"] = {"1825 (library)": len(ls[0]["located"])} | {
+        s["scan"]: s["located"] for x in ls[1:] for s in x["per_scan"]}  # fmt: skip
+    yes3 = {int(j["id"].rsplit("|", 1)[1]) for j in _load(GAP3_JOBS)
+            if not j["id"].startswith("decoy|") and ans.get(j["id"]) == "YES"}  # fmt: skip
+    res["third_round_yes"] = [x for x in res.get("gap_yes", []) if x["rid"] in yes3]
+    return res
+
+
+# ------------------------------------------------- a second reading of the yeses (card C)
+SECOND_JOBS = GAP3_JOBS.with_name("jobs_notes_second.jsonl")
+SECOND_ANSWERS = GAP3_JOBS.with_name("answers_notes_second.jsonl")
+SECOND_OUT = isaiah.OUT / "result_second_reading.json"
+
+
+def all_real_answers() -> tuple[dict[str, str | None], dict[str, str]]:
+    """Every first-reading answer on a real reading (all rounds) and its prompt."""
+    ans = answers() | _answers_of(GAP_ANSWERS) | _answers_of(GAP2_ANSWERS)
+    ans |= _answers_of(GAP3_ANSWERS)
+    prompts = {}
+    for p in (CARD / "jobs_first.jsonl", CARD / "jobs_rest.jsonl", GAP_JOBS, GAP2_JOBS,
+              GAP3_JOBS):  # fmt: skip
+        if p.exists():
+            prompts |= {j["id"]: j["prompt"] for j in _load(p)}
+    real = {i: a for i, a in ans.items() if not i.startswith("decoy|") and i in prompts}
+    return real, prompts
+
+
+def second_jobs(cfg: dict) -> dict:
+    """Every YES on a real reading and as many NOs (seeded), asked again blind."""
+    d = settings(cfg)
+    real, prompts = all_real_answers()
+    yes = sorted(i for i, a in real.items() if a == "YES")
+    no = sorted(i for i, a in real.items() if a == "NO")
+    rng = random.Random(d["second_reading"]["seed"])
+    pick = yes + rng.sample(no, min(len(yes), len(no)))
+    rng.shuffle(pick)
+    out(SECOND_JOBS).write_text(
+        "".join(json.dumps({"id": i, "prompt": prompts[i]}) + "\n" for i in pick)
+    )
+    return {"yes": len(yes), "no_drawn": len(pick) - len(yes), "jobs": len(pick)}
+
+
+def kappa(a: list[bool], b: list[bool]) -> float | None:
+    n = len(a)
+    if not n:
+        return None
+    po = sum(x == y for x, y in zip(a, b, strict=True)) / n
+    pa, pb = sum(a) / n, sum(b) / n
+    pe = pa * pb + (1 - pa) * (1 - pb)
+    return round((po - pe) / (1 - pe), 4) if pe < 1 else None
+
+
+def score_second(cfg: dict) -> dict:
+    """Agreement of the second reading with the first, and Clarke's standing under it."""
+    d = settings(cfg)
+    real, _ = all_real_answers()
+    ids = [j["id"] for j in _load(SECOND_JOBS)]
+    two: dict[str, str | None] = {}
+    for f in sorted(SECOND_ANSWERS.parent.glob("answers_notes_second*.jsonl")):
+        if "unreadable" not in f.name:  # the answers file and its parallel parts
+            two |= {k: v for k, v in _answers_of(f).items() if v}
+    both = [i for i in ids if real.get(i) and two.get(i)]
+    a = [real[i] == "YES" for i in both]
+    b = [two[i] == "YES" for i in both]
+    clarke = d["clarke_isaiah"] + "|"
+    res: dict = {
+        "judging": f"blind second reading by another AI model ({d['second_reading']['model']}); "
+        f"first reading {d['model']}; a model, not a person, did this check",
+        "asked": len(ids), "read_by_both": len(both), "open": len(ids) - len(both),
+        "kappa_yes_or_not": kappa(a, b),
+        "first_yes": sum(a), "first_yes_confirmed": sum(x and y for x, y in zip(a, b, strict=True)),
+        "first_no_drawn": len(a) - sum(a),
+        "first_no_turned_yes": sum((not x) and y for x, y in zip(a, b, strict=True)),
+    }  # fmt: skip
+    cy = [i for i in both if i.startswith(clarke) and real[i] == "YES"]
+    res["clarke_yes_first"] = len(cy)
+    res["clarke_yes_confirmed"] = sum(1 for i in cy if two[i] == "YES")
+    # every work's yes count with the second model's answer wherever it read the item
+    works: dict[str, list[int]] = {}
+    for i, x in real.items():
+        w = i.rsplit("|", 1)[0]
+        v = two.get(i, x) if i in both else x
+        c = works.setdefault(w, [0, 0])
+        c[0] += 1
+        c[1] += v == "YES"
+    k = works.get(d["clarke_isaiah"], [0, 0])
+    oth = [v for w, v in works.items() if w != d["clarke_isaiah"]]
+    oa, oy = sum(v[0] for v in oth), sum(v[1] for v in oth)
+    rate = k[1] / k[0] if k[0] else 0
+    res["with_second_reading"] = {
+        "note": "first-reading answers, replaced by the second model's wherever it read the item "
+        "(all first yeses and an equal draw of noes)",
+        "clarke_asked": k[0], "clarke_yes": k[1], "others_asked": oa, "others_yes": oy,
+        "rank_among_works": 1 + sum(1 for v in oth if v[0] and v[1] / v[0] > rate),
+        "p_above_others": fisher_greater(k[1], k[0] - k[1], oy, oa - oy),
+    }  # fmt: skip
+    res["by_work"] = {w: {"asked": v[0], "yes": v[1]} for w, v in sorted(works.items())}
+    return res
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument(
         "cmd",
         choices=["jobs", "check", "score", "townsend", "clarke-gap", "score-clarke-gap",
-                 "clarke-gap-2", "score-clarke-gap-2"],
+                 "clarke-gap-2", "score-clarke-gap-2", "clarke-gap-3", "score-clarke-gap-3",
+                 "second", "score-second"],
     )  # fmt: skip
     a = ap.parse_args(argv)
     cfg = config.load()
@@ -701,6 +859,23 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps({k: v for k, v in res.items() if k not in ("located", "not_located")}
                          | {"located": len(res["located"]),
                             "not_located": len(res["not_located"])}, indent=1))  # fmt: skip
+    elif a.cmd == "clarke-gap-3":
+        res = clarke_gap3(cfg)
+        print(json.dumps({k: v for k, v in res.items() if k not in ("located", "not_located")}
+                         | {"located": len(res["located"]),
+                            "not_located": res["not_located"]}, indent=1))  # fmt: skip
+    elif a.cmd == "score-clarke-gap-3":
+        res = score_clarke_gap3(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        out(GAP3_OUT).write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps(res, indent=1))
+    elif a.cmd == "second":
+        print(json.dumps(second_jobs(cfg), indent=1))
+    elif a.cmd == "score-second":
+        res = score_second(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        out(SECOND_OUT).write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps({k: v for k, v in res.items() if k != "by_work"}, indent=1))
     elif a.cmd == "score-clarke-gap-2":
         res = score_clarke_gap2(cfg)
         res["config_sha256"] = config.sha256_of_config()

@@ -1,0 +1,250 @@
+{
+ "judging": "simulated judging by an AI model (lab.judge, model sonnet); the text is never named",
+ "known_answer": {
+  "cases": [
+   {
+    "case": "Mosiah 16:7-8, 10 / 1 Cor 15 (case study 1)",
+    "accept": [
+     "PRECISE"
+    ],
+    "answer": "PRECISE",
+    "inside": true
+   },
+   {
+    "case": "1 Nephi 6:5 / John 15:19, 17:14, 16 (case study 2)",
+    "accept": [
+     "PROBABLE"
+    ],
+    "answer": "POSSIBLE",
+    "inside": false
+   },
+   {
+    "case": "Mosiah 13:34 / Philippians 2:7 (case study 3)",
+    "accept": [
+     "POSSIBLE"
+    ],
+    "answer": "PROBABLE",
+    "inside": false
+   },
+   {
+    "case": "Jacob 4:5 / John 1:12 (case study 4)",
+    "accept": [
+     "POSSIBLE",
+     "NONE"
+    ],
+    "answer": "PROBABLE",
+    "inside": false
+   },
+   {
+    "case": "Mosiah 25:20 / Luke 5:1 (case study 5)",
+    "accept": [
+     "NONE"
+    ],
+    "answer": "NONE",
+    "inside": true
+   },
+   {
+    "case": "1 Nephi 1:14 / Revelation 15:3 (shared terminology)",
+    "accept": [
+     "PROBABLE",
+     "PRECISE"
+    ],
+    "answer": "PROBABLE",
+    "inside": true
+   },
+   {
+    "case": "Alma 5:48 / John 1 (proximity)",
+    "accept": [
+     "PROBABLE",
+     "PRECISE"
+    ],
+    "answer": "PRECISE",
+    "inside": true
+   },
+   {
+    "case": "Alma 19:13 / John 1:12 (proximity, the weak case)",
+    "accept": [
+     "POSSIBLE",
+     "NONE"
+    ],
+    "answer": "POSSIBLE",
+    "inside": true
+   }
+  ],
+  "inside": 5,
+  "bar": 7,
+  "open": 0,
+  "passed": false
+ },
+ "label": "a model's grading by Frederick's criteria, NOT calibrated to his grades: the known-answer check missed (card addendum 2a)",
+ "book_sample": {
+  "n": 200,
+  "precise": {
+   "k": 0,
+   "share": 0.0,
+   "ci95": [
+    0.0,
+    0.0188
+   ]
+  },
+  "probable": {
+   "k": 11,
+   "share": 0.055,
+   "ci95": [
+    0.031,
+    0.0958
+   ]
+  },
+  "possible": {
+   "k": 30,
+   "share": 0.15,
+   "ci95": [
+    0.1071,
+    0.2061
+   ]
+  },
+  "none": {
+   "k": 159,
+   "share": 0.795,
+   "ci95": [
+    0.7337,
+    0.8451
+   ]
+  }
+ },
+ "sermon_sample": {
+  "n": 100,
+  "precise": {
+   "k": 45,
+   "share": 0.45,
+   "ci95": [
+    0.3561,
+    0.5476
+   ]
+  },
+  "probable": {
+   "k": 13,
+   "share": 0.13,
+   "ci95": [
+    0.0776,
+    0.2098
+   ]
+  },
+  "possible": {
+   "k": 7,
+   "share": 0.07,
+   "ci95": [
+    0.0343,
+    0.1375
+   ]
+  },
+  "none": {
+   "k": 35,
+   "share": 0.35,
+   "ci95": [
+    0.2636,
+    0.4475
+   ]
+  }
+ },
+ "book_hits_pool": 4104,
+ "book_pool_split": {
+  "precise": 0,
+  "probable": 226,
+  "possible": 616,
+  "none": 3263
+ },
+ "second_reading": {
+  "model": "opus",
+  "read_by_both": 300,
+  "open": 0,
+  "kappa": 0.5966,
+  "kappa_linear_weighted": 0.7701,
+  "exact_agreement": 0.77,
+  "known_inside_second_model": 6,
+  "known_second_model": [
+   "PRECISE",
+   "PROBABLE",
+   "PROBABLE",
+   "PRECISE",
+   "NONE",
+   "PRECISE",
+   "PRECISE",
+   "POSSIBLE"
+  ],
+  "book_sample_second_model": {
+   "n": 200,
+   "precise": {
+    "k": 6,
+    "share": 0.03,
+    "ci95": [
+     0.0138,
+     0.0639
+    ]
+   },
+   "probable": {
+    "k": 18,
+    "share": 0.09,
+    "ci95": [
+     0.0577,
+     0.1378
+    ]
+   },
+   "possible": {
+    "k": 27,
+    "share": 0.135,
+    "ci95": [
+     0.0945,
+     0.1893
+    ]
+   },
+   "none": {
+    "k": 149,
+    "share": 0.745,
+    "ci95": [
+     0.6804,
+     0.8004
+    ]
+   }
+  },
+  "sermon_sample_second_model": {
+   "n": 100,
+   "precise": {
+    "k": 55,
+    "share": 0.55,
+    "ci95": [
+     0.4524,
+     0.6439
+    ]
+   },
+   "probable": {
+    "k": 11,
+    "share": 0.11,
+    "ci95": [
+     0.0625,
+     0.1863
+    ]
+   },
+   "possible": {
+    "k": 8,
+    "share": 0.08,
+    "ci95": [
+     0.0411,
+     0.15
+    ]
+   },
+   "none": {
+    "k": 26,
+    "share": 0.26,
+    "ci95": [
+     0.184,
+     0.3537
+    ]
+   }
+  }
+ },
+ "config_sha256": "ab32c720caea1d7256f8309453f915d87d39512c160a6975edfbe7ca7c92e7ee",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "2c82e985ffa7ac5a435a2278659d5929b22edc4a"
+}

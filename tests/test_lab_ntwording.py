@@ -95,3 +95,28 @@ def test_fit_order_finds_the_switch_and_groups_beat_it_when_true():
     g = fit_groups(low + high, lambda p: p["book"])
     assert g["groups"]["3 Nephi"]["per_10k"] == 500.0
     assert g["bic"] < f["bic"]  # the same split with no place to choose costs less
+
+
+def test_quotation_runs_mark_words_inside_long_king_james_runs():
+    from lab.ntwording import kjv_runs, marked
+
+    grams = kjv_runs(ROWS, 4)
+    words = "and so verily i say unto you that we went".split()
+    m = marked(words, grams, 4)
+    assert m == [False, False, True, True, True, True, True, True, False, False]
+
+
+def test_pieces_follow_the_list_in_use():
+    from lab import ntwording as nw
+
+    words = "and so verily i say unto you that we went".split()
+    nw.KJV_RUNS.clear()
+    nw.IN_USE.clear()
+    nw.IN_USE.add(("2 Nephi", 9))
+    assert nw.pieces("2 Nephi", 9, words) == [(True, words)]
+    assert nw.pieces("Alma", 1, words) == [(False, words)]
+    nw.KJV_RUNS.update({"n": 4, "grams": nw.kjv_runs(ROWS, 4)})
+    got = nw.pieces("Alma", 1, words)
+    assert [q for q, _ in got] == [False, True, False]
+    assert got[1][1] == "verily i say unto you that".split()
+    nw.KJV_RUNS.clear()

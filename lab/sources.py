@@ -110,7 +110,16 @@ _IA = {
     # BOM-122 (2026-12-04): two more scans of Adam Clarke's commentary volume holding Isaiah,
     # New York, Lane & Sandford 1843 and Lane & Tippett 1846, for the verses the 1825 scan in
     # the library garbles (lab.isaiah_judge clarke-gap-2).
-    "commentary": {"BOM-122": ["holybiblecontai04clar", "holybiblecontain184604clar"]},
+    # and (2026-12-04, card 2026-12-04-isaiah-witnesses B) the London 1839 printing (Tegg; Isaiah in
+    # volume 2), two Digital Library of India scans, for the 22 readings still hidden.
+    "commentary": {
+        "BOM-122": [
+            "holybiblecontai04clar",
+            "holybiblecontain184604clar",
+            "dli.ministry.14219",
+            "in.ernet.dli.2015.218309",
+        ]
+    },
 }
 _JSP = {
     "ot_revision_1": "old-testament-revision-1",

@@ -1,0 +1,185 @@
+{
+ "post_hoc": "2026-12-04, after result_clarke_gap2.json (the London 1839 printing)",
+ "strict_readings": 523,
+ "gap": 22,
+ "located": [
+  {
+   "rid": 9,
+   "ref": "48:5",
+   "share": 0.9189,
+   "at": 518375,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 10,
+   "ref": "48:5",
+   "share": 0.9189,
+   "at": 518385,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 11,
+   "ref": "48:5",
+   "share": 0.9189,
+   "at": 518388,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 12,
+   "ref": "48:5",
+   "share": 0.9189,
+   "at": 518389,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 48,
+   "ref": "48:16",
+   "share": 0.6857,
+   "at": 518931,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 49,
+   "ref": "48:16",
+   "share": 0.6857,
+   "at": 518949,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 50,
+   "ref": "48:16",
+   "share": 0.6857,
+   "at": 518951,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 51,
+   "ref": "48:16",
+   "share": 0.6857,
+   "at": 518952,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 156,
+   "ref": "51:13",
+   "share": 0.5238,
+   "at": 524874,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 161,
+   "ref": "51:17",
+   "share": 0.8387,
+   "at": 525008,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 162,
+   "ref": "51:17",
+   "share": 0.8387,
+   "at": 524992,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 176,
+   "ref": "55:2",
+   "share": 0.5882,
+   "at": 531032,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 177,
+   "ref": "55:2",
+   "share": 0.5882,
+   "at": 531039,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 178,
+   "ref": "55:2",
+   "share": 0.5882,
+   "at": 531047,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 225,
+   "ref": "3:11",
+   "share": 0.7222,
+   "at": 438770,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 226,
+   "ref": "3:11",
+   "share": 0.7222,
+   "at": 438759,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 227,
+   "ref": "3:11",
+   "share": 0.7222,
+   "at": 438760,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 228,
+   "ref": "3:11",
+   "share": 0.7222,
+   "at": 438768,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 242,
+   "ref": "3:26",
+   "share": 0.7143,
+   "at": 440631,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 243,
+   "ref": "3:26",
+   "share": 0.7143,
+   "at": 440632,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 349,
+   "ref": "9:14",
+   "share": 0.8,
+   "at": 453862,
+   "scan": "dli.ministry.14219"
+  },
+  {
+   "rid": 350,
+   "ref": "9:14",
+   "share": 0.8,
+   "at": 453862,
+   "scan": "dli.ministry.14219"
+  }
+ ],
+ "not_located": [],
+ "per_scan": [
+  {
+   "scan": "dli.ministry.14219",
+   "asked_for": 22,
+   "located": 22,
+   "decoys": 20,
+   "isaiah_span": [
+    432859,
+    548355
+   ]
+  },
+  {
+   "scan": "in.ernet.dli.2015.218309",
+   "asked_for": 0,
+   "located": 0,
+   "decoys": 20,
+   "isaiah_span": [
+    440473,
+    556974
+   ]
+  }
+ ],
+ "jobs_file": "data/private/lab/owner/2026-12-04-isaiah-witnesses/jobs_clarke_gap3.jsonl"
+}

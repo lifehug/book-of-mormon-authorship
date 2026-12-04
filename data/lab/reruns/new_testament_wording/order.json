@@ -10,36 +10,36 @@
  },
  "background_works": 400,
  "outside_quotation": {
-  "words": 247519,
-  "hits": 5083,
+  "words": 254438,
+  "hits": 5363,
   "fits": {
    "one_rate": {
-    "bic": 49574.18,
+    "bic": 52021.96,
     "groups": {
      "all": {
-      "hits": 5083,
-      "words": 247519,
-      "per_10k": 205.4
+      "hits": 5363,
+      "words": 254438,
+      "per_10k": 210.8
      }
     }
    },
    "calendar": {
-    "bic": 49517.31,
+    "bic": 51904.44,
     "groups": {
      "before 3 Nephi": {
-      "hits": 4043,
-      "words": 207729,
-      "per_10k": 194.6
+      "hits": 4104,
+      "words": 210164,
+      "per_10k": 195.3
      },
      "3 Nephi on": {
-      "hits": 1040,
-      "words": 39790,
-      "per_10k": 261.4
+      "hits": 1259,
+      "words": 44274,
+      "per_10k": 284.4
      }
     }
    },
    "narrator": {
-    "bic": 49564.83,
+    "bic": 52024.87,
     "groups": {
      "small plates writers": {
       "hits": 1309,
@@ -47,9 +47,9 @@
       "per_10k": 236.4
      },
      "Mormon": {
-      "hits": 3240,
-      "words": 166058,
-      "per_10k": 195.1
+      "hits": 3520,
+      "words": 172977,
+      "per_10k": 203.5
      },
      "Moroni": {
       "hits": 534,
@@ -59,34 +59,34 @@
     }
    },
    "page_order_break": {
-    "blocks": 124,
-    "hits": 5083,
-    "bic": 49554.03,
-    "deviance": 44.99,
-    "break_block": 69,
+    "blocks": 128,
+    "hits": 5363,
+    "bic": 51962.56,
+    "deviance": 84.29,
+    "break_block": 102,
     "break_at": {
-     "book": "Alma",
-     "chapter_1830": 19
+     "book": "3 Nephi",
+     "chapter_1830": 4
     },
-    "per_10k_before": 222.0,
-    "per_10k_after": 184.0
+    "per_10k_before": 197.0,
+    "per_10k_after": 265.0
    },
    "dictation_order_break": {
-    "blocks": 124,
-    "hits": 5083,
-    "bic": 49500.52,
-    "deviance": 98.49,
-    "break_block": 71,
+    "blocks": 128,
+    "hits": 5363,
+    "bic": 51916.34,
+    "deviance": 130.51,
+    "break_block": 72,
     "break_at": {
      "book": "3 Nephi",
      "chapter_1830": 3
     },
-    "per_10k_before": 181.0,
-    "per_10k_after": 238.0
+    "per_10k_before": 182.0,
+    "per_10k_after": 248.0
    }
   },
-  "lowest_bic": "dictation_order_break",
-  "bic_gap_to_next": 16.79,
+  "lowest_bic": "calendar",
+  "bic_gap_to_next": 11.9,
   "decided": true
  },
  "all": {
@@ -170,23 +170,15 @@
   "decided": true
  },
  "same_counts_as_result_json": {
-  "chapters": 104,
-  "differ": 1,
-  "differing": [
-   {
-    "book": "Mormon",
-    "chapter_1830": 4,
-    "saved_hits": 6,
-    "saved_words": 221,
-    "hits": 82,
-    "words": 3282
-   }
-  ],
+  "chapters": 107,
+  "differ": 0,
+  "differing": [],
   "differ_with_the_same_words": 0,
   "agree": true
  },
- "config_sha256": "536c58fbcc1c2995a71b8bd0046e8f21264c756ca6104f4ea34205f58faa059a",
+ "config_sha256": "2faecaf6c071820f3fb47cd4f136bdae48f4186f6690c681cc632edcbdbc17ec",
  "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
  "registered": true,
- "git_commit": "802429767ba4aacb9bbfda9e550f0a94975e03f4"
+ "git_commit": "77a79262708e3af1894a0c2f1c60f13a0d4eb277",
+ "quotation_list": "checked"
 }

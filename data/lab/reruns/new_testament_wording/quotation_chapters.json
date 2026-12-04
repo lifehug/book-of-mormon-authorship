@@ -1,0 +1,1149 @@
+{
+ "card": "data/private/lab/owner/2026-12-04-nt-wording-grades/card.md (part 1)",
+ "rule": "a chapter is a quotation chapter if at least 50% of its body words lie in runs of at least 8 words found in one King James book",
+ "known_answer": {
+  "must_be_quotation": [
+   [
+    "2 Nephi",
+    9
+   ],
+   [
+    "2 Nephi",
+    10
+   ],
+   [
+    "3 Nephi",
+    6
+   ]
+  ],
+  "must_not": [
+   [
+    "1 Nephi",
+    1
+   ]
+  ],
+  "missed": [],
+  "wrongly_marked": [],
+  "passed": true
+ },
+ "checked_list": [
+  [
+   "1 Nephi",
+   6
+  ],
+  [
+   "2 Nephi",
+   5
+  ],
+  [
+   "2 Nephi",
+   8
+  ],
+  [
+   "2 Nephi",
+   9
+  ],
+  [
+   "2 Nephi",
+   10
+  ],
+  [
+   "3 Nephi",
+   6
+  ],
+  [
+   "3 Nephi",
+   11
+  ]
+ ],
+ "approximate_list": [
+  [
+   "1 Nephi",
+   6
+  ],
+  [
+   "2 Nephi",
+   5
+  ],
+  [
+   "2 Nephi",
+   8
+  ],
+  [
+   "2 Nephi",
+   9
+  ],
+  [
+   "2 Nephi",
+   10
+  ],
+  [
+   "3 Nephi",
+   5
+  ],
+  [
+   "3 Nephi",
+   6
+  ],
+  [
+   "3 Nephi",
+   10
+  ],
+  [
+   "3 Nephi",
+   11
+  ],
+  [
+   "Mosiah",
+   8
+  ]
+ ],
+ "added": [],
+ "dropped": [
+  [
+   "3 Nephi",
+   5
+  ],
+  [
+   "3 Nephi",
+   10
+  ],
+  [
+   "Mosiah",
+   8
+  ]
+ ],
+ "words_in_kjv_runs_outside_quotation_chapters": 7710,
+ "chapters": [
+  {
+   "book": "1 Nephi",
+   "chapter_1830": 1,
+   "words": 4883,
+   "in_kjv_runs": 103,
+   "share": 0.0211,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "1 Nephi",
+   "chapter_1830": 2,
+   "words": 2683,
+   "in_kjv_runs": 89,
+   "share": 0.0332,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "1 Nephi",
+   "chapter_1830": 3,
+   "words": 6317,
+   "in_kjv_runs": 135,
+   "share": 0.0214,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "1 Nephi",
+   "chapter_1830": 4,
+   "words": 1493,
+   "in_kjv_runs": 10,
+   "share": 0.0067,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "1 Nephi",
+   "chapter_1830": 5,
+   "words": 6490,
+   "in_kjv_runs": 113,
+   "share": 0.0174,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "1 Nephi",
+   "chapter_1830": 6,
+   "words": 1836,
+   "in_kjv_runs": 1248,
+   "share": 0.6797,
+   "quotation": true,
+   "approximate_list": true
+  },
+  {
+   "book": "1 Nephi",
+   "chapter_1830": 7,
+   "words": 1509,
+   "in_kjv_runs": 99,
+   "share": 0.0656,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 1,
+   "words": 3001,
+   "in_kjv_runs": 26,
+   "share": 0.0087,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 2,
+   "words": 1172,
+   "in_kjv_runs": 16,
+   "share": 0.0137,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 3,
+   "words": 1306,
+   "in_kjv_runs": 16,
+   "share": 0.0123,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 4,
+   "words": 1181,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 5,
+   "words": 2120,
+   "in_kjv_runs": 1106,
+   "share": 0.5217,
+   "quotation": true,
+   "approximate_list": true
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 6,
+   "words": 2401,
+   "in_kjv_runs": 48,
+   "share": 0.02,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 7,
+   "words": 967,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 8,
+   "words": 2631,
+   "in_kjv_runs": 1876,
+   "share": 0.713,
+   "quotation": true,
+   "approximate_list": true
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 9,
+   "words": 3778,
+   "in_kjv_runs": 3551,
+   "share": 0.9399,
+   "quotation": true,
+   "approximate_list": true
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 10,
+   "words": 1476,
+   "in_kjv_runs": 1319,
+   "share": 0.8936,
+   "quotation": true,
+   "approximate_list": true
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 11,
+   "words": 4659,
+   "in_kjv_runs": 443,
+   "share": 0.0951,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 12,
+   "words": 2756,
+   "in_kjv_runs": 200,
+   "share": 0.0726,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 13,
+   "words": 989,
+   "in_kjv_runs": 20,
+   "share": 0.0202,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 14,
+   "words": 430,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "2 Nephi",
+   "chapter_1830": 15,
+   "words": 647,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Jacob",
+   "chapter_1830": 1,
+   "words": 718,
+   "in_kjv_runs": 9,
+   "share": 0.0125,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Jacob",
+   "chapter_1830": 2,
+   "words": 1995,
+   "in_kjv_runs": 18,
+   "share": 0.009,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Jacob",
+   "chapter_1830": 3,
+   "words": 4695,
+   "in_kjv_runs": 24,
+   "share": 0.0051,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Jacob",
+   "chapter_1830": 4,
+   "words": 517,
+   "in_kjv_runs": 23,
+   "share": 0.0445,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Jacob",
+   "chapter_1830": 5,
+   "words": 1246,
+   "in_kjv_runs": 18,
+   "share": 0.0144,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Enos",
+   "chapter_1830": 1,
+   "words": 1172,
+   "in_kjv_runs": 8,
+   "share": 0.0068,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Jarom",
+   "chapter_1830": 1,
+   "words": 735,
+   "in_kjv_runs": 8,
+   "share": 0.0109,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Omni",
+   "chapter_1830": 1,
+   "words": 1401,
+   "in_kjv_runs": 9,
+   "share": 0.0064,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Words of Mormon",
+   "chapter_1830": 1,
+   "words": 859,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 1,
+   "words": 4204,
+   "in_kjv_runs": 17,
+   "share": 0.004,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 2,
+   "words": 1613,
+   "in_kjv_runs": 8,
+   "share": 0.005,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 3,
+   "words": 738,
+   "in_kjv_runs": 16,
+   "share": 0.0217,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 4,
+   "words": 309,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 5,
+   "words": 2496,
+   "in_kjv_runs": 69,
+   "share": 0.0276,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 6,
+   "words": 1857,
+   "in_kjv_runs": 16,
+   "share": 0.0086,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 7,
+   "words": 3227,
+   "in_kjv_runs": 441,
+   "share": 0.1367,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 8,
+   "words": 2435,
+   "in_kjv_runs": 506,
+   "share": 0.2078,
+   "quotation": false,
+   "approximate_list": true
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 9,
+   "words": 5304,
+   "in_kjv_runs": 83,
+   "share": 0.0156,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 10,
+   "words": 625,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 11,
+   "words": 5835,
+   "in_kjv_runs": 65,
+   "share": 0.0111,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 12,
+   "words": 722,
+   "in_kjv_runs": 8,
+   "share": 0.0111,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mosiah",
+   "chapter_1830": 13,
+   "words": 1974,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 1,
+   "words": 3952,
+   "in_kjv_runs": 56,
+   "share": 0.0142,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 2,
+   "words": 1034,
+   "in_kjv_runs": 25,
+   "share": 0.0242,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 3,
+   "words": 2791,
+   "in_kjv_runs": 37,
+   "share": 0.0133,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 4,
+   "words": 393,
+   "in_kjv_runs": 16,
+   "share": 0.0407,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 5,
+   "words": 1447,
+   "in_kjv_runs": 16,
+   "share": 0.0111,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 6,
+   "words": 1259,
+   "in_kjv_runs": 16,
+   "share": 0.0127,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 7,
+   "words": 1516,
+   "in_kjv_runs": 38,
+   "share": 0.0251,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 8,
+   "words": 2913,
+   "in_kjv_runs": 27,
+   "share": 0.0093,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 9,
+   "words": 2296,
+   "in_kjv_runs": 8,
+   "share": 0.0035,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 10,
+   "words": 3193,
+   "in_kjv_runs": 35,
+   "share": 0.011,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 11,
+   "words": 1020,
+   "in_kjv_runs": 17,
+   "share": 0.0167,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 12,
+   "words": 6483,
+   "in_kjv_runs": 57,
+   "share": 0.0088,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 13,
+   "words": 2834,
+   "in_kjv_runs": 40,
+   "share": 0.0141,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 14,
+   "words": 4700,
+   "in_kjv_runs": 34,
+   "share": 0.0072,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 15,
+   "words": 2562,
+   "in_kjv_runs": 29,
+   "share": 0.0113,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 16,
+   "words": 9080,
+   "in_kjv_runs": 57,
+   "share": 0.0063,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 17,
+   "words": 3270,
+   "in_kjv_runs": 66,
+   "share": 0.0202,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 18,
+   "words": 659,
+   "in_kjv_runs": 8,
+   "share": 0.0121,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 19,
+   "words": 3891,
+   "in_kjv_runs": 65,
+   "share": 0.0167,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 20,
+   "words": 3509,
+   "in_kjv_runs": 40,
+   "share": 0.0114,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 21,
+   "words": 6729,
+   "in_kjv_runs": 83,
+   "share": 0.0123,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 22,
+   "words": 1736,
+   "in_kjv_runs": 40,
+   "share": 0.023,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 23,
+   "words": 1686,
+   "in_kjv_runs": 16,
+   "share": 0.0095,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 24,
+   "words": 2847,
+   "in_kjv_runs": 24,
+   "share": 0.0084,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 25,
+   "words": 2216,
+   "in_kjv_runs": 9,
+   "share": 0.0041,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 26,
+   "words": 5463,
+   "in_kjv_runs": 91,
+   "share": 0.0167,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 27,
+   "words": 2252,
+   "in_kjv_runs": 9,
+   "share": 0.004,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 28,
+   "words": 860,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 29,
+   "words": 2217,
+   "in_kjv_runs": 67,
+   "share": 0.0302,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Alma",
+   "chapter_1830": 30,
+   "words": 622,
+   "in_kjv_runs": 8,
+   "share": 0.0129,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Helaman",
+   "chapter_1830": 1,
+   "words": 2017,
+   "in_kjv_runs": 32,
+   "share": 0.0159,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Helaman",
+   "chapter_1830": 2,
+   "words": 6479,
+   "in_kjv_runs": 75,
+   "share": 0.0116,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Helaman",
+   "chapter_1830": 3,
+   "words": 4610,
+   "in_kjv_runs": 72,
+   "share": 0.0156,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Helaman",
+   "chapter_1830": 4,
+   "words": 2437,
+   "in_kjv_runs": 33,
+   "share": 0.0135,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Helaman",
+   "chapter_1830": 5,
+   "words": 4947,
+   "in_kjv_runs": 63,
+   "share": 0.0127,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 1,
+   "words": 2110,
+   "in_kjv_runs": 42,
+   "share": 0.0199,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 2,
+   "words": 3811,
+   "in_kjv_runs": 72,
+   "share": 0.0189,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 3,
+   "words": 2342,
+   "in_kjv_runs": 8,
+   "share": 0.0034,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 4,
+   "words": 2661,
+   "in_kjv_runs": 72,
+   "share": 0.0271,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 5,
+   "words": 3308,
+   "in_kjv_runs": 1096,
+   "share": 0.3313,
+   "quotation": false,
+   "approximate_list": true
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 6,
+   "words": 920,
+   "in_kjv_runs": 815,
+   "share": 0.8859,
+   "quotation": true,
+   "approximate_list": true
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 7,
+   "words": 1647,
+   "in_kjv_runs": 179,
+   "share": 0.1087,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 8,
+   "words": 2231,
+   "in_kjv_runs": 118,
+   "share": 0.0529,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 9,
+   "words": 3622,
+   "in_kjv_runs": 802,
+   "share": 0.2214,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 10,
+   "words": 1176,
+   "in_kjv_runs": 478,
+   "share": 0.4065,
+   "quotation": false,
+   "approximate_list": true
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 11,
+   "words": 1059,
+   "in_kjv_runs": 728,
+   "share": 0.6874,
+   "quotation": true,
+   "approximate_list": true
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 12,
+   "words": 1455,
+   "in_kjv_runs": 36,
+   "share": 0.0247,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 13,
+   "words": 2254,
+   "in_kjv_runs": 76,
+   "share": 0.0337,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "3 Nephi",
+   "chapter_1830": 14,
+   "words": 130,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "4 Nephi",
+   "chapter_1830": 1,
+   "words": 1950,
+   "in_kjv_runs": 41,
+   "share": 0.021,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mormon",
+   "chapter_1830": 1,
+   "words": 2897,
+   "in_kjv_runs": 50,
+   "share": 0.0173,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mormon",
+   "chapter_1830": 2,
+   "words": 1893,
+   "in_kjv_runs": 27,
+   "share": 0.0143,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mormon",
+   "chapter_1830": 3,
+   "words": 1372,
+   "in_kjv_runs": 8,
+   "share": 0.0058,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Mormon",
+   "chapter_1830": 4,
+   "words": 3282,
+   "in_kjv_runs": 143,
+   "share": 0.0436,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Ether",
+   "chapter_1830": 1,
+   "words": 4431,
+   "in_kjv_runs": 112,
+   "share": 0.0253,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Ether",
+   "chapter_1830": 2,
+   "words": 225,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Ether",
+   "chapter_1830": 3,
+   "words": 3201,
+   "in_kjv_runs": 61,
+   "share": 0.0191,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Ether",
+   "chapter_1830": 4,
+   "words": 3600,
+   "in_kjv_runs": 148,
+   "share": 0.0411,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Ether",
+   "chapter_1830": 5,
+   "words": 1539,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Ether",
+   "chapter_1830": 6,
+   "words": 3687,
+   "in_kjv_runs": 58,
+   "share": 0.0157,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Moroni",
+   "chapter_1830": 1,
+   "words": 146,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Moroni",
+   "chapter_1830": 2,
+   "words": 119,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Moroni",
+   "chapter_1830": 3,
+   "words": 120,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Moroni",
+   "chapter_1830": 4,
+   "words": 153,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Moroni",
+   "chapter_1830": 5,
+   "words": 91,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Moroni",
+   "chapter_1830": 6,
+   "words": 336,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Moroni",
+   "chapter_1830": 7,
+   "words": 1927,
+   "in_kjv_runs": 55,
+   "share": 0.0285,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Moroni",
+   "chapter_1830": 8,
+   "words": 1063,
+   "in_kjv_runs": 26,
+   "share": 0.0245,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Moroni",
+   "chapter_1830": 9,
+   "words": 1025,
+   "in_kjv_runs": 0,
+   "share": 0.0,
+   "quotation": false,
+   "approximate_list": false
+  },
+  {
+   "book": "Moroni",
+   "chapter_1830": 10,
+   "words": 1153,
+   "in_kjv_runs": 29,
+   "share": 0.0252,
+   "quotation": false,
+   "approximate_list": false
+  }
+ ],
+ "config_sha256": "77c99e560a3fac9f58aa5f8233845f82fe97190b57f51e6f4557e22daa51dcfa",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "77a79262708e3af1894a0c2f1c60f13a0d4eb277"
+}

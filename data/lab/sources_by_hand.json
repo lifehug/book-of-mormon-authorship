@@ -191,6 +191,30 @@
   "tests": "BOM-107",
   "url": "https://scholarsarchive.byu.edu/byusq/vol49/iss4/8"
  },
+ "eng-Brenton": {
+  "bytes": 8326190,
+  "date": "2026-12-04",
+  "group": "translation",
+  "note": "Fetched by the agent with curl on 2026-12-04 from eBible.org (verse-per-line archive, unedited, sha256 cc62f6d4...47dc3) with the eBible details page; extracted/ holds the archive's _vpl.txt and _about.htm, unzipped beside it (derived). The Septuagint witness for BOM-122's ancient-witness test, in place of Thomson 1808, whose OCR has lost most verse numbers (card addendum A2).",
+  "path": "data/corpus/lab/sources/translation/eng-Brenton",
+  "sha256": "139fa267136bbcdebbea297231a04e4d43db502f1dc212d1fb6c78ad7e18c644",
+  "state": "fetched",
+  "terms": "public domain (Brenton's 1844/1851 English Septuagint; eBible.org: 'now in the Public Domain')",
+  "tests": "BOM-122",
+  "url": "https://eBible.org/Scriptures/eng-Brenton_vpl.zip"
+ },
+ "engwebster": {
+  "bytes": 20460591,
+  "date": "2026-12-04",
+  "group": "translation",
+  "note": "Fetched by the agent with curl on 2026-12-04 from eBible.org (verse-per-line archive, unedited) with its details page; extracted/ holds the unzipped archive (derived). BOM-122's post hoc English-revision control (card addendum A3).",
+  "path": "data/corpus/lab/sources/translation/engwebster",
+  "sha256": "b359f032be36d8f974f3d9ff14601feafc943e01620ecd61b60a583fb114d880",
+  "state": "fetched",
+  "terms": "public domain (Noah Webster's 1833 revision of the King James Bible; eBible.org)",
+  "tests": "BOM-122",
+  "url": "https://eBible.org/Scriptures/engwebster_vpl.zip"
+ },
  "frederick2015_new_testament_in_bom.pdf": {
   "bytes": 825456,
   "date": "2026-11-20",
@@ -442,6 +466,18 @@
   "terms": "copyright Signature Books 1993; private",
   "tests": "BOM-120",
   "url": "not recorded (macOS kept https://archive.org/)"
+ },
+ "miller_great_isaiah_scroll": {
+  "bytes": 722257,
+  "date": "2026-12-04",
+  "group": "isaiah_scroll",
+  "note": "Fetched by the agent with curl on 2026-12-04 (User-Agent bom-authorship-research/1.0, 1 s apart): Miller's word-for-word English translation of the Great Isaiah Scroll 1QIsa-a (qa-tran.htm, the whole scroll with chapter and verse marks), the scroll directory, the introduction, and the 54 column pages (qum-1 to qum-54, each with the column's Q/M variant notes). HTML only; the page images were not fetched. Witness for BOM-122's ancient-witness test.",
+  "path": "data/private/lab/sources/isaiah_scroll",
+  "sha256": "e5ab2b26bfc46d4e07855525aaf54f9a9451d757ebd5ab3005eb24cebc85f7e7",
+  "state": "fetched",
+  "terms": "copyright Fred P. Miller 2001 (all text and translation); freely offered online; private copy, not redistributed",
+  "tests": "BOM-122",
+  "url": "https://ao.net/~fmoeller/qa-tran.htm"
  },
  "mooney_myths_of_the_cherokee_1900": {
   "bytes": 1459470,

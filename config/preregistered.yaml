@@ -1185,6 +1185,30 @@ lab:                              # the research lab (exploratory tooling; reads
     top_books: 12                  # New Testament books listed as top suppliers
     order_block_words: 2000        # `python -m lab.ntwording order` (2026-12-04): words per block for BOM-120's one-break fit (as lab.wherefore.block_words)
     order_bic_gap: 10              # BIC difference that decides between two explanations (as BOM-120)
+    # 2026-12-04, card addendum data/private/lab/owner/2026-12-04-nt-wording-grades/card.md (written before any count below)
+    quotation_list: checked        # quotation chapters used by run/order: approximate (lab.wherefore.QUOTED) or checked (quotation_chapters.json); checked from 2026-12-04 (card part 1)
+    quote_run: 8                   # part 1: a word is quotation if inside a run of at least this many words found in one King James book
+    quote_share: 0.5               # a chapter is a quotation chapter if at least this share of its body words are
+    quote_known_yes: [[2 Nephi, 9], [2 Nephi, 10], [3 Nephi, 6]]   # known answer: 1830 chapters that are quotation from first word to last (Isaiah 6-12; 13-14; Matthew 6:25-7:27)
+    quote_known_no: [[1 Nephi, 1]] # known answer: narrative
+    grades:                        # part 2: Frederick's grades on a sample (simulated judging by an AI model)
+      seed: 20261204
+      sample_book: 200             # hits drawn from the pre-Christian hits outside quotation (primary threshold)
+      sample_sermons: 100          # hits drawn from the 300 sermons
+      context_words: 60            # words of the passage either side of the hit
+      max_verses: 4                # New Testament verses shown per hit
+      model: sonnet
+      second_model: opus           # blind second reading of all of them
+      known_bar: 7                 # of Frederick's 8 worked cases inside his accepted grades
+    paraphrase:                    # part 3: New Testament paraphrase by meaning (semantic.index_model)
+      window_words: 40             # windows of this many words, end to end
+      max_words: 40000             # each text read to this many words at most (the book's sections in full)
+      known_percentile: 95         # threshold: this percentile of the lean over Thomson's Old Testament windows
+      known_auc_bar: 0.9           # Thomson's New Testament over his Old Testament windows
+      known_flag_bar: 0.5          # share of Thomson's New Testament windows that must be flagged
+      thomson_nt: holybiblecontain04thom   # Thomson 1808, New Testament (from the Greek); lab.sources group translation
+      thomson_ot: [holybiblecontain01thom, holybiblecontain02thom, holybiblecontain03thom]   # Thomson's Septuagint
+      nt_start: "THE GOSPEL"       # Thomson's New Testament text starts at the first of this
   hebrew_vocabulary:               # BOM-132 (lab; exploratory): English words the King James Old Testament never uses; card data/private/lab/owner/2026-11-27-hebrew-vocabulary/card.md (amendment 1)
     lexicon: data/lexicon/period_words.tsv      # amendment 1.2: only these words count as outside the Old Testament
     name_lexicon: data/lexicon/english_words.txt  # amendment 1.3: a word capitalised wherever it occurs and not here is a name
@@ -2222,6 +2246,28 @@ lab:                              # the research lab (exploratory tooling; reads
       scheme_of_life_and_salvation: '\bscheme of life and salvation\b'
       if_the_question_is_asked: '\bif the question (is|be|should be) (asked|put)\b'
       rational_beings: '\brational beings?\b'
+        clarke_gap3:               # 2026-12-04, POST HOC (card 2026-12-04-isaiah-witnesses B): the 22 readings still hidden after clarke_gap2, in the London 1839 printing (Tegg; Isaiah in vol. 2), as clarke_gap2
+          group: commentary
+          scans: [dli.ministry.14219, in.ernet.dli.2015.218309]   # two Digital Library of India scans of the same volume, in this order
+        second_reading:            # 2026-12-04 (card C): every YES on a real reading and as many NOs (seeded), asked again blind by another model; a model, not a person
+          model: opus
+          seed: 20261204
+    witnesses:                     # 2026-12-04 (card data/private/lab/owner/2026-12-04-isaiah-witnesses/card.md, A): the changes against the Septuagint (Thomson 1808) and 1QIsa-a (Miller); lab.isaiah_witness
+      model: sonnet                # first reading (simulated judging by an AI model)
+      second_model: opus           # blind second reading of every SECOND and as many others
+      draw_seed: 20261204          # made-up changes, question order, second-reading draw (not lab.isaiah.seed, the alignment anchor)
+      context_words: 4             # King James words shown either side of the one point of difference
+      window_words: 40             # Thomson located by meaning: windows of this many words (the study's index model)
+      window_step: 10              # a window every this many words
+      pad_words: 40                # words of Thomson shown either side of the located window
+      locator_bar: 0.9             # share of Isaiah's verses Thomson's locator must place in canonical order, or Thomson is not used
+      min_overlap: 0.3             # a parsed Miller verse counts if it shares this share of the King James verse's content words (lab.isaiah content_min_len, stop_words)
+      thomson_start: "A vision which Esaias"   # Thomson's Isaiah begins here in holybiblecontain03thom/text.txt
+      thomson_end: "JEREMIA"       # and ends at the first of this after it
+      bar_known_second: 0.8        # known answer: documented witness readings answered SECOND
+      bar_made_up_not_second: 0.9  # made-up changes answered other than SECOND
+      alpha: 0.05                  # one-sided Fisher, real SECOND share above made-up
+      control_sample: 300          # card addendum A3 (post hoc): Webster 1833's changes drawn (draw_seed) as an English-revision control
       science: '\bscience\b'
       putting_together: '\bputting (\w+ ){1,4}together\b'
       future_felicity: '\b(future|eternal) felicity\b'

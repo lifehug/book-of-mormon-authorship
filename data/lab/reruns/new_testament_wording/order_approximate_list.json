@@ -1,0 +1,184 @@
+{
+ "settings": {
+  "ngram_sizes": [
+   4,
+   5
+  ],
+  "bg_max_share": 0.05,
+  "order_block_words": 2000,
+  "order_bic_gap": 10
+ },
+ "background_works": 400,
+ "outside_quotation": {
+  "words": 247519,
+  "hits": 5083,
+  "fits": {
+   "one_rate": {
+    "bic": 49574.18,
+    "groups": {
+     "all": {
+      "hits": 5083,
+      "words": 247519,
+      "per_10k": 205.4
+     }
+    }
+   },
+   "calendar": {
+    "bic": 49517.31,
+    "groups": {
+     "before 3 Nephi": {
+      "hits": 4043,
+      "words": 207729,
+      "per_10k": 194.6
+     },
+     "3 Nephi on": {
+      "hits": 1040,
+      "words": 39790,
+      "per_10k": 261.4
+     }
+    }
+   },
+   "narrator": {
+    "bic": 49564.83,
+    "groups": {
+     "small plates writers": {
+      "hits": 1309,
+      "words": 55363,
+      "per_10k": 236.4
+     },
+     "Mormon": {
+      "hits": 3240,
+      "words": 166058,
+      "per_10k": 195.1
+     },
+     "Moroni": {
+      "hits": 534,
+      "words": 26098,
+      "per_10k": 204.6
+     }
+    }
+   },
+   "page_order_break": {
+    "blocks": 124,
+    "hits": 5083,
+    "bic": 49554.03,
+    "deviance": 44.99,
+    "break_block": 69,
+    "break_at": {
+     "book": "Alma",
+     "chapter_1830": 19
+    },
+    "per_10k_before": 222.0,
+    "per_10k_after": 184.0
+   },
+   "dictation_order_break": {
+    "blocks": 124,
+    "hits": 5083,
+    "bic": 49500.52,
+    "deviance": 98.49,
+    "break_block": 71,
+    "break_at": {
+     "book": "3 Nephi",
+     "chapter_1830": 3
+    },
+    "per_10k_before": 181.0,
+    "per_10k_after": 238.0
+   }
+  },
+  "lowest_bic": "dictation_order_break",
+  "bic_gap_to_next": 16.79,
+  "decided": true
+ },
+ "all": {
+  "words": 268258,
+  "hits": 5468,
+  "fits": {
+   "one_rate": {
+    "bic": 53410.52,
+    "groups": {
+     "all": {
+      "hits": 5468,
+      "words": 268258,
+      "per_10k": 203.8
+     }
+    }
+   },
+   "calendar": {
+    "bic": 53252.81,
+    "groups": {
+     "before 3 Nephi": {
+      "hits": 4148,
+      "words": 222005,
+      "per_10k": 186.8
+     },
+     "3 Nephi on": {
+      "hits": 1320,
+      "words": 46253,
+      "per_10k": 285.4
+     }
+    }
+   },
+   "narrator": {
+    "bic": 53435.24,
+    "groups": {
+     "small plates writers": {
+      "hits": 1353,
+      "words": 67204,
+      "per_10k": 201.3
+     },
+     "Mormon": {
+      "hits": 3581,
+      "words": 174956,
+      "per_10k": 204.7
+     },
+     "Moroni": {
+      "hits": 534,
+      "words": 26098,
+      "per_10k": 204.6
+     }
+    }
+   },
+   "page_order_break": {
+    "blocks": 135,
+    "hits": 5468,
+    "bic": 53314.58,
+    "deviance": 120.95,
+    "break_block": 108,
+    "break_at": {
+     "book": "3 Nephi",
+     "chapter_1830": 4
+    },
+    "per_10k_before": 189.0,
+    "per_10k_after": 267.0
+   },
+   "dictation_order_break": {
+    "blocks": 135,
+    "hits": 5468,
+    "bic": 53362.59,
+    "deviance": 72.94,
+    "break_block": 72,
+    "break_at": {
+     "book": "3 Nephi",
+     "chapter_1830": 3
+    },
+    "per_10k_before": 182.0,
+    "per_10k_after": 229.0
+   }
+  },
+  "lowest_bic": "calendar",
+  "bic_gap_to_next": 61.77,
+  "decided": true
+ },
+ "same_counts_as_result_json": {
+  "chapters": 104,
+  "differ": 0,
+  "differing": [],
+  "differ_with_the_same_words": 0,
+  "agree": true
+ },
+ "config_sha256": "2faecaf6c071820f3fb47cd4f136bdae48f4186f6690c681cc632edcbdbc17ec",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "e9ae92ae408a68781dca1db7cc6b3fc34891a2b3",
+ "quotation_list": "approximate"
+}

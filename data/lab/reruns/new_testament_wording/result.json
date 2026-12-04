@@ -588,7 +588,56 @@
   ],
   "bible_style_min_words": 3000,
   "josephus_split": "XII",
-  "top_books": 12
+  "top_books": 12,
+  "order_block_words": 2000,
+  "order_bic_gap": 10,
+  "quotation_list": "checked",
+  "quote_run": 8,
+  "quote_share": 0.5,
+  "quote_known_yes": [
+   [
+    "2 Nephi",
+    9
+   ],
+   [
+    "2 Nephi",
+    10
+   ],
+   [
+    "3 Nephi",
+    6
+   ]
+  ],
+  "quote_known_no": [
+   [
+    "1 Nephi",
+    1
+   ]
+  ],
+  "grades": {
+   "seed": 20261204,
+   "sample_book": 200,
+   "sample_sermons": 100,
+   "context_words": 60,
+   "max_verses": 4,
+   "model": "sonnet",
+   "second_model": "opus",
+   "known_bar": 7
+  },
+  "paraphrase": {
+   "window_words": 40,
+   "max_words": 40000,
+   "known_percentile": 95,
+   "known_auc_bar": 0.9,
+   "known_flag_bar": 0.5,
+   "thomson_nt": "holybiblecontain04thom",
+   "thomson_ot": [
+    "holybiblecontain01thom",
+    "holybiblecontain02thom",
+    "holybiblecontain03thom"
+   ],
+   "nt_start": "THE GOSPEL"
+  }
  },
  "library_coverage_by_decade": {
   "works_with_text": {
@@ -630,53 +679,53 @@
  "results": {
   "0.01": {
    "bom_pre_christian_outside_quotation": {
-    "words": 207729,
-    "nt_hits": 3188,
-    "nt_per_10k": 153.469,
-    "nt_words_covered_share": 0.07378,
-    "ot_hits": 6297,
-    "ot_per_10k": 303.135
+    "words": 210164,
+    "nt_hits": 3231,
+    "nt_per_10k": 153.737,
+    "nt_words_covered_share": 0.07404,
+    "ot_hits": 6360,
+    "ot_per_10k": 302.621
    },
    "bom_headline": {
     "before_outside_quotation": {
-     "words": 191046,
-     "nt_hits": 2980,
-     "nt_per_10k": 155.983,
-     "nt_words_covered_share": 0.07513,
-     "ot_hits": 5677,
-     "ot_per_10k": 297.154
+     "words": 193481,
+     "nt_hits": 3023,
+     "nt_per_10k": 156.243,
+     "nt_words_covered_share": 0.0754,
+     "ot_hits": 5740,
+     "ot_per_10k": 296.67
     },
     "before_quotation_chapters": {
-     "words": 14276,
-     "nt_hits": 79,
-     "nt_per_10k": 55.338,
-     "nt_words_covered_share": 0.02823,
-     "ot_hits": 705,
-     "ot_per_10k": 493.836
+     "words": 11841,
+     "nt_hits": 36,
+     "nt_per_10k": 30.403,
+     "nt_words_covered_share": 0.01427,
+     "ot_hits": 642,
+     "ot_per_10k": 542.184
     },
     "visit_outside_quotation": {
-     "words": 22263,
-     "nt_hits": 537,
-     "nt_per_10k": 241.207,
-     "nt_words_covered_share": 0.13327,
-     "ot_hits": 748,
-     "ot_per_10k": 335.983
+     "words": 26747,
+     "nt_hits": 736,
+     "nt_per_10k": 275.171,
+     "nt_words_covered_share": 0.17337,
+     "ot_hits": 880,
+     "ot_per_10k": 329.009
     },
     "visit_quotation_chapters": {
-     "words": 6463,
-     "nt_hits": 256,
-     "nt_per_10k": 396.101,
-     "nt_words_covered_share": 0.39254,
-     "ot_hits": 178,
-     "ot_per_10k": 275.414
+     "words": 1979,
+     "nt_hits": 57,
+     "nt_per_10k": 288.024,
+     "nt_words_covered_share": 0.4381,
+     "ot_hits": 46,
+     "ot_per_10k": 232.441
     },
     "after_outside_quotation": {
-     "words": 14466,
-     "nt_hits": 251,
-     "nt_per_10k": 173.51,
-     "nt_words_covered_share": 0.08641,
-     "ot_hits": 342,
-     "ot_per_10k": 236.416
+     "words": 17527,
+     "nt_hits": 314,
+     "nt_per_10k": 179.152,
+     "nt_words_covered_share": 0.09311,
+     "ot_hits": 417,
+     "ot_per_10k": 237.919
     },
     "ether_outside_quotation": {
      "words": 16683,
@@ -687,44 +736,44 @@
      "ot_per_10k": 371.636
     },
     "pre_christian_outside_quotation": {
-     "words": 207729,
-     "nt_hits": 3188,
-     "nt_per_10k": 153.469,
-     "nt_words_covered_share": 0.07378,
-     "ot_hits": 6297,
-     "ot_per_10k": 303.135
+     "words": 210164,
+     "nt_hits": 3231,
+     "nt_per_10k": 153.737,
+     "nt_words_covered_share": 0.07404,
+     "ot_hits": 6360,
+     "ot_per_10k": 302.621
     },
     "visit_and_after_outside_quotation": {
-     "words": 36729,
-     "nt_hits": 788,
-     "nt_per_10k": 214.544,
-     "nt_words_covered_share": 0.11481,
-     "ot_hits": 1090,
-     "ot_per_10k": 296.768
+     "words": 44274,
+     "nt_hits": 1050,
+     "nt_per_10k": 237.16,
+     "nt_words_covered_share": 0.1416,
+     "ot_hits": 1297,
+     "ot_per_10k": 292.948
     }
    },
    "step_3_nephi_onward": {
-    "ratio": 1.375,
+    "ratio": 1.518,
     "ci95": [
-     1.049,
-     1.758
+     1.157,
+     1.943
     ],
-    "pre_per_10k": 155.983,
-    "post_per_10k": 214.544,
-    "verdict": "cannot tell"
+    "pre_per_10k": 156.243,
+    "post_per_10k": 237.16,
+    "verdict": "step up"
    },
    "step_with_ether_in_before": {
-    "ratio": 1.398,
+    "ratio": 1.543,
     "ci95": [
-     1.057,
-     1.801
+     1.147,
+     2.003
     ],
-    "pre_per_10k": 153.469,
-    "post_per_10k": 214.544,
-    "verdict": "cannot tell"
+    "pre_per_10k": 153.737,
+    "post_per_10k": 237.16,
+    "verdict": "step up"
    },
    "placement": {
-    "pre_christian_nt_per_10k": 153.469,
+    "pre_christian_nt_per_10k": 153.737,
     "percentile_among_sermons": 93.0,
     "sermons": {
      "n": 300,
@@ -743,7 +792,7 @@
      "p95": 45.714
     },
     "ratio_to_josephus_old_testament_times": 3.11,
-    "ratio_to_sale_koran": 4.03,
+    "ratio_to_sale_koran": 4.04,
     "ratio_to_bible_style_median": 4.08,
     "bible_style_median": 37.635,
     "ratio_to_book_of_moses_ot_revision_1": 1.85,
@@ -751,57 +800,57 @@
     "sermon_verdict": "within sermon range",
     "translator_verdict": "like a translator's"
    },
-   "step_verdict": "cannot tell"
+   "step_verdict": "step up"
   },
   "0.05": {
    "bom_pre_christian_outside_quotation": {
-    "words": 207729,
-    "nt_hits": 4043,
-    "nt_per_10k": 194.629,
-    "nt_words_covered_share": 0.09474,
-    "ot_hits": 7294,
-    "ot_per_10k": 351.131
+    "words": 210164,
+    "nt_hits": 4104,
+    "nt_per_10k": 195.276,
+    "nt_words_covered_share": 0.09519,
+    "ot_hits": 7360,
+    "ot_per_10k": 350.203
    },
    "bom_headline": {
     "before_outside_quotation": {
-     "words": 191046,
-     "nt_hits": 3792,
-     "nt_per_10k": 198.486,
-     "nt_words_covered_share": 0.0967,
-     "ot_hits": 6600,
-     "ot_per_10k": 345.467
+     "words": 193481,
+     "nt_hits": 3853,
+     "nt_per_10k": 199.141,
+     "nt_words_covered_share": 0.09717,
+     "ot_hits": 6666,
+     "ot_per_10k": 344.53
     },
     "before_quotation_chapters": {
-     "words": 14276,
-     "nt_hits": 105,
-     "nt_per_10k": 73.55,
-     "nt_words_covered_share": 0.03699,
-     "ot_hits": 709,
-     "ot_per_10k": 496.638
+     "words": 11841,
+     "nt_hits": 44,
+     "nt_per_10k": 37.159,
+     "nt_words_covered_share": 0.01706,
+     "ot_hits": 643,
+     "ot_per_10k": 543.028
     },
     "visit_outside_quotation": {
-     "words": 22263,
-     "nt_hits": 626,
-     "nt_per_10k": 281.184,
-     "nt_words_covered_share": 0.15672,
-     "ot_hits": 824,
-     "ot_per_10k": 370.121
+     "words": 26747,
+     "nt_hits": 845,
+     "nt_per_10k": 315.923,
+     "nt_words_covered_share": 0.19853,
+     "ot_hits": 966,
+     "ot_per_10k": 361.162
     },
     "visit_quotation_chapters": {
-     "words": 6463,
-     "nt_hits": 280,
-     "nt_per_10k": 433.235,
-     "nt_words_covered_share": 0.41993,
-     "ot_hits": 188,
-     "ot_per_10k": 290.887
+     "words": 1979,
+     "nt_hits": 61,
+     "nt_per_10k": 308.236,
+     "nt_words_covered_share": 0.45124,
+     "ot_hits": 46,
+     "ot_per_10k": 232.441
     },
     "after_outside_quotation": {
-     "words": 14466,
-     "nt_hits": 338,
-     "nt_per_10k": 233.651,
-     "nt_words_covered_share": 0.11862,
-     "ot_hits": 409,
-     "ot_per_10k": 282.732
+     "words": 17527,
+     "nt_hits": 414,
+     "nt_per_10k": 236.207,
+     "nt_words_covered_share": 0.12518,
+     "ot_hits": 501,
+     "ot_per_10k": 285.845
     },
     "ether_outside_quotation": {
      "words": 16683,
@@ -812,44 +861,44 @@
      "ot_per_10k": 415.992
     },
     "pre_christian_outside_quotation": {
-     "words": 207729,
-     "nt_hits": 4043,
-     "nt_per_10k": 194.629,
-     "nt_words_covered_share": 0.09474,
-     "ot_hits": 7294,
-     "ot_per_10k": 351.131
+     "words": 210164,
+     "nt_hits": 4104,
+     "nt_per_10k": 195.276,
+     "nt_words_covered_share": 0.09519,
+     "ot_hits": 7360,
+     "ot_per_10k": 350.203
     },
     "visit_and_after_outside_quotation": {
-     "words": 36729,
-     "nt_hits": 964,
-     "nt_per_10k": 262.463,
-     "nt_words_covered_share": 0.14171,
-     "ot_hits": 1233,
-     "ot_per_10k": 335.702
+     "words": 44274,
+     "nt_hits": 1259,
+     "nt_per_10k": 284.366,
+     "nt_words_covered_share": 0.16949,
+     "ot_hits": 1467,
+     "ot_per_10k": 331.346
     }
    },
    "step_3_nephi_onward": {
-    "ratio": 1.322,
+    "ratio": 1.428,
     "ci95": [
-     1.035,
-     1.65
+     1.116,
+     1.806
     ],
-    "pre_per_10k": 198.486,
-    "post_per_10k": 262.463,
+    "pre_per_10k": 199.141,
+    "post_per_10k": 284.366,
     "verdict": "cannot tell"
    },
    "step_with_ether_in_before": {
-    "ratio": 1.349,
+    "ratio": 1.456,
     "ci95": [
-     1.045,
-     1.695
+     1.116,
+     1.842
     ],
-    "pre_per_10k": 194.629,
-    "post_per_10k": 262.463,
+    "pre_per_10k": 195.276,
+    "post_per_10k": 284.366,
     "verdict": "cannot tell"
    },
    "placement": {
-    "pre_christian_nt_per_10k": 194.629,
+    "pre_christian_nt_per_10k": 195.276,
     "percentile_among_sermons": 93.0,
     "sermons": {
      "n": 300,
@@ -867,9 +916,9 @@
      "p75": 19.84,
      "p95": 70.358
     },
-    "ratio_to_josephus_old_testament_times": 2.64,
-    "ratio_to_sale_koran": 3.42,
-    "ratio_to_bible_style_median": 3.63,
+    "ratio_to_josephus_old_testament_times": 2.65,
+    "ratio_to_sale_koran": 3.43,
+    "ratio_to_bible_style_median": 3.65,
     "bible_style_median": 53.573,
     "ratio_to_book_of_moses_ot_revision_1": 1.89,
     "ratio_to_book_of_moses_outside_old_testament_5grams": 0.89,
@@ -940,20 +989,20 @@
       "ot_per_10k": 352.294
      },
      "outside_quotation": {
-      "words": 22263,
-      "nt_hits": 626,
-      "nt_per_10k": 281.184,
-      "nt_words_covered_share": 0.15672,
-      "ot_hits": 824,
-      "ot_per_10k": 370.121
+      "words": 26747,
+      "nt_hits": 845,
+      "nt_per_10k": 315.923,
+      "nt_words_covered_share": 0.19853,
+      "ot_hits": 966,
+      "ot_per_10k": 361.162
      },
      "quotation": {
-      "words": 6463,
-      "nt_hits": 280,
-      "nt_per_10k": 433.235,
-      "nt_words_covered_share": 0.41993,
-      "ot_hits": 188,
-      "ot_per_10k": 290.887
+      "words": 1979,
+      "nt_hits": 61,
+      "nt_per_10k": 308.236,
+      "nt_words_covered_share": 0.45124,
+      "ot_hits": 46,
+      "ot_per_10k": 232.441
      }
     },
     "4 Nephi": {
@@ -1084,20 +1133,20 @@
     },
     "Mormon": {
      "all": {
-      "words": 6383,
-      "nt_hits": 99,
-      "nt_per_10k": 155.099,
-      "nt_words_covered_share": 0.07739,
-      "ot_hits": 220,
-      "ot_per_10k": 344.666
+      "words": 9444,
+      "nt_hits": 175,
+      "nt_per_10k": 185.303,
+      "nt_words_covered_share": 0.10292,
+      "ot_hits": 312,
+      "ot_per_10k": 330.368
      },
      "outside_quotation": {
-      "words": 6383,
-      "nt_hits": 99,
-      "nt_per_10k": 155.099,
-      "nt_words_covered_share": 0.07739,
-      "ot_hits": 220,
-      "ot_per_10k": 344.666
+      "words": 9444,
+      "nt_hits": 175,
+      "nt_per_10k": 185.303,
+      "nt_words_covered_share": 0.10292,
+      "ot_hits": 312,
+      "ot_per_10k": 330.368
      }
     },
     "Moroni": {
@@ -1128,20 +1177,12 @@
       "ot_per_10k": 371.422
      },
      "outside_quotation": {
-      "words": 28904,
-      "nt_hits": 537,
-      "nt_per_10k": 185.787,
-      "nt_words_covered_share": 0.09237,
-      "ot_hits": 1098,
-      "ot_per_10k": 379.878
-     },
-     "quotation": {
-      "words": 2435,
-      "nt_hits": 61,
-      "nt_per_10k": 250.513,
-      "nt_words_covered_share": 0.13388,
-      "ot_hits": 66,
-      "ot_per_10k": 271.047
+      "words": 31339,
+      "nt_hits": 598,
+      "nt_per_10k": 190.817,
+      "nt_words_covered_share": 0.0956,
+      "ot_hits": 1164,
+      "ot_per_10k": 371.422
      }
     },
     "Omni": {
@@ -1310,6 +1351,12 @@
     },
     {
      "book": "3 Nephi",
+     "chapter_1830": 5,
+     "words": 3308,
+     "nt_hits": 189
+    },
+    {
+     "book": "3 Nephi",
      "chapter_1830": 7,
      "words": 1647,
      "nt_hits": 72
@@ -1325,6 +1372,12 @@
      "chapter_1830": 9,
      "words": 3622,
      "nt_hits": 128
+    },
+    {
+     "book": "3 Nephi",
+     "chapter_1830": 10,
+     "words": 1176,
+     "nt_hits": 30
     },
     {
      "book": "3 Nephi",
@@ -1659,8 +1712,8 @@
     {
      "book": "Mormon",
      "chapter_1830": 4,
-     "words": 221,
-     "nt_hits": 6
+     "words": 3282,
+     "nt_hits": 82
     },
     {
      "book": "Moroni",
@@ -1763,6 +1816,12 @@
      "chapter_1830": 7,
      "words": 3227,
      "nt_hits": 51
+    },
+    {
+     "book": "Mosiah",
+     "chapter_1830": 8,
+     "words": 2435,
+     "nt_hits": 61
     },
     {
      "book": "Mosiah",
@@ -7085,121 +7144,121 @@
    ],
    "nt_book_suppliers": {
     "pre_christian_outside_quotation": {
-     "hits": 4043,
+     "hits": 4104,
      "top_by_credit": [
       {
        "book": "ACT",
-       "credit": 561.05,
+       "credit": 569.76,
        "share_of_hits": 0.1388,
        "share_of_nt_words": 0.1346,
        "enrichment": 1.03
       },
       {
        "book": "LUK",
-       "credit": 555.05,
-       "share_of_hits": 0.1373,
+       "credit": 563.74,
+       "share_of_hits": 0.1374,
        "share_of_nt_words": 0.1439,
        "enrichment": 0.95
       },
       {
        "book": "JOH",
-       "credit": 539.42,
-       "share_of_hits": 0.1334,
+       "credit": 549.44,
+       "share_of_hits": 0.1339,
        "share_of_nt_words": 0.1059,
        "enrichment": 1.26
       },
       {
        "book": "MAT",
-       "credit": 502.07,
-       "share_of_hits": 0.1242,
+       "credit": 508.65,
+       "share_of_hits": 0.1239,
        "share_of_nt_words": 0.1313,
-       "enrichment": 0.95
+       "enrichment": 0.94
       },
       {
        "book": "MAR",
-       "credit": 332.84,
-       "share_of_hits": 0.0823,
+       "credit": 335.89,
+       "share_of_hits": 0.0818,
        "share_of_nt_words": 0.0841,
-       "enrichment": 0.98
+       "enrichment": 0.97
       },
       {
        "book": "REV",
-       "credit": 323.74,
-       "share_of_hits": 0.0801,
+       "credit": 329.38,
+       "share_of_hits": 0.0803,
        "share_of_nt_words": 0.0664,
        "enrichment": 1.21
       },
       {
        "book": "1CO",
-       "credit": 222.65,
-       "share_of_hits": 0.0551,
+       "credit": 225.33,
+       "share_of_hits": 0.0549,
        "share_of_nt_words": 0.0525,
        "enrichment": 1.05
       },
       {
        "book": "ROM",
-       "credit": 181.62,
-       "share_of_hits": 0.0449,
+       "credit": 182.37,
+       "share_of_hits": 0.0444,
        "share_of_nt_words": 0.0522,
-       "enrichment": 0.86
+       "enrichment": 0.85
       },
       {
        "book": "HEB",
-       "credit": 135.05,
-       "share_of_hits": 0.0334,
+       "credit": 138.09,
+       "share_of_hits": 0.0336,
        "share_of_nt_words": 0.0382,
-       "enrichment": 0.87
+       "enrichment": 0.88
       },
       {
        "book": "2CO",
-       "credit": 108.28,
+       "credit": 109.78,
        "share_of_hits": 0.0268,
        "share_of_nt_words": 0.0336,
        "enrichment": 0.8
       },
       {
        "book": "GAL",
-       "credit": 87.4,
-       "share_of_hits": 0.0216,
+       "credit": 90.24,
+       "share_of_hits": 0.022,
        "share_of_nt_words": 0.0171,
-       "enrichment": 1.26
+       "enrichment": 1.29
       },
       {
        "book": "1JO",
        "credit": 64.02,
-       "share_of_hits": 0.0158,
+       "share_of_hits": 0.0156,
        "share_of_nt_words": 0.0139,
-       "enrichment": 1.14
+       "enrichment": 1.12
       }
      ],
      "groups": {
       "gospels_and_acts": {
-       "credit": 2490.43,
-       "share_of_hits": 0.616,
+       "credit": 2527.48,
+       "share_of_hits": 0.6159,
        "share_of_nt_words": 0.5998,
        "enrichment": 1.03
       },
       "paul": {
-       "credit": 889.3,
-       "share_of_hits": 0.22,
+       "credit": 901.51,
+       "share_of_hits": 0.2197,
        "share_of_nt_words": 0.2401,
-       "enrichment": 0.92
+       "enrichment": 0.91
       },
       "hebrews": {
-       "credit": 135.05,
-       "share_of_hits": 0.0334,
+       "credit": 138.09,
+       "share_of_hits": 0.0336,
        "share_of_nt_words": 0.0382,
-       "enrichment": 0.87
+       "enrichment": 0.88
       },
       "general_epistles": {
-       "credit": 204.46,
+       "credit": 207.52,
        "share_of_hits": 0.0506,
        "share_of_nt_words": 0.0557,
        "enrichment": 0.91
       },
       "revelation": {
-       "credit": 323.74,
-       "share_of_hits": 0.0801,
+       "credit": 329.38,
+       "share_of_hits": 0.0803,
        "share_of_nt_words": 0.0664,
        "enrichment": 1.21
       }
@@ -7207,98 +7266,98 @@
      "all": [
       {
        "book": "MAT",
-       "credit": 502.07,
-       "share_of_hits": 0.1242,
+       "credit": 508.65,
+       "share_of_hits": 0.1239,
        "share_of_nt_words": 0.1313,
-       "enrichment": 0.95
+       "enrichment": 0.94
       },
       {
        "book": "MAR",
-       "credit": 332.84,
-       "share_of_hits": 0.0823,
+       "credit": 335.89,
+       "share_of_hits": 0.0818,
        "share_of_nt_words": 0.0841,
-       "enrichment": 0.98
+       "enrichment": 0.97
       },
       {
        "book": "LUK",
-       "credit": 555.05,
-       "share_of_hits": 0.1373,
+       "credit": 563.74,
+       "share_of_hits": 0.1374,
        "share_of_nt_words": 0.1439,
        "enrichment": 0.95
       },
       {
        "book": "JOH",
-       "credit": 539.42,
-       "share_of_hits": 0.1334,
+       "credit": 549.44,
+       "share_of_hits": 0.1339,
        "share_of_nt_words": 0.1059,
        "enrichment": 1.26
       },
       {
        "book": "ACT",
-       "credit": 561.05,
+       "credit": 569.76,
        "share_of_hits": 0.1388,
        "share_of_nt_words": 0.1346,
        "enrichment": 1.03
       },
       {
        "book": "ROM",
-       "credit": 181.62,
-       "share_of_hits": 0.0449,
+       "credit": 182.37,
+       "share_of_hits": 0.0444,
        "share_of_nt_words": 0.0522,
-       "enrichment": 0.86
+       "enrichment": 0.85
       },
       {
        "book": "1CO",
-       "credit": 222.65,
-       "share_of_hits": 0.0551,
+       "credit": 225.33,
+       "share_of_hits": 0.0549,
        "share_of_nt_words": 0.0525,
        "enrichment": 1.05
       },
       {
        "book": "2CO",
-       "credit": 108.28,
+       "credit": 109.78,
        "share_of_hits": 0.0268,
        "share_of_nt_words": 0.0336,
        "enrichment": 0.8
       },
       {
        "book": "GAL",
-       "credit": 87.4,
-       "share_of_hits": 0.0216,
+       "credit": 90.24,
+       "share_of_hits": 0.022,
        "share_of_nt_words": 0.0171,
-       "enrichment": 1.26
+       "enrichment": 1.29
       },
       {
        "book": "EPH",
-       "credit": 59.95,
+       "credit": 60.59,
        "share_of_hits": 0.0148,
        "share_of_nt_words": 0.0167,
-       "enrichment": 0.89
+       "enrichment": 0.88
       },
       {
        "book": "PHI",
-       "credit": 31.61,
-       "share_of_hits": 0.0078,
+       "credit": 33.01,
+       "share_of_hits": 0.008,
        "share_of_nt_words": 0.0121,
-       "enrichment": 0.65
+       "enrichment": 0.67
       },
       {
        "book": "COL",
-       "credit": 63.45,
-       "share_of_hits": 0.0157,
+       "credit": 63.79,
+       "share_of_hits": 0.0155,
        "share_of_nt_words": 0.011,
-       "enrichment": 1.43
+       "enrichment": 1.42
       },
       {
        "book": "1TH",
-       "credit": 37.91,
+       "credit": 38.72,
        "share_of_hits": 0.0094,
        "share_of_nt_words": 0.0102,
-       "enrichment": 0.92
+       "enrichment": 0.93
       },
       {
        "book": "2TH",
-       "credit": 17.39,
+       "credit": 17.64,
        "share_of_hits": 0.0043,
        "share_of_nt_words": 0.0057,
        "enrichment": 0.76
@@ -7306,626 +7365,626 @@
       {
        "book": "1TI",
        "credit": 26.38,
-       "share_of_hits": 0.0065,
+       "share_of_hits": 0.0064,
        "share_of_nt_words": 0.0124,
        "enrichment": 0.52
       },
       {
        "book": "2TI",
-       "credit": 33.21,
-       "share_of_hits": 0.0082,
+       "credit": 34.21,
+       "share_of_hits": 0.0083,
        "share_of_nt_words": 0.0092,
-       "enrichment": 0.89
+       "enrichment": 0.9
       },
       {
        "book": "TIT",
        "credit": 12.56,
        "share_of_hits": 0.0031,
        "share_of_nt_words": 0.005,
-       "enrichment": 0.63
+       "enrichment": 0.62
       },
       {
        "book": "PHM",
        "credit": 6.89,
        "share_of_hits": 0.0017,
        "share_of_nt_words": 0.0024,
-       "enrichment": 0.72
+       "enrichment": 0.7
       },
       {
        "book": "HEB",
-       "credit": 135.05,
-       "share_of_hits": 0.0334,
+       "credit": 138.09,
+       "share_of_hits": 0.0336,
        "share_of_nt_words": 0.0382,
-       "enrichment": 0.87
+       "enrichment": 0.88
       },
       {
        "book": "JAM",
-       "credit": 27.14,
-       "share_of_hits": 0.0067,
+       "credit": 27.89,
+       "share_of_hits": 0.0068,
        "share_of_nt_words": 0.0128,
        "enrichment": 0.53
       },
       {
        "book": "1PE",
-       "credit": 61.62,
-       "share_of_hits": 0.0152,
+       "credit": 62.76,
+       "share_of_hits": 0.0153,
        "share_of_nt_words": 0.0137,
        "enrichment": 1.11
       },
       {
        "book": "2PE",
-       "credit": 30.52,
-       "share_of_hits": 0.0076,
+       "credit": 30.69,
+       "share_of_hits": 0.0075,
        "share_of_nt_words": 0.0086,
-       "enrichment": 0.88
+       "enrichment": 0.87
       },
       {
        "book": "1JO",
        "credit": 64.02,
-       "share_of_hits": 0.0158,
+       "share_of_hits": 0.0156,
        "share_of_nt_words": 0.0139,
-       "enrichment": 1.14
+       "enrichment": 1.12
       },
       {
        "book": "2JO",
-       "credit": 9.9,
-       "share_of_hits": 0.0024,
+       "credit": 10.9,
+       "share_of_hits": 0.0027,
        "share_of_nt_words": 0.0017,
-       "enrichment": 1.48
+       "enrichment": 1.61
       },
       {
        "book": "3JO",
        "credit": 4.17,
        "share_of_hits": 0.001,
        "share_of_nt_words": 0.0016,
-       "enrichment": 0.63
+       "enrichment": 0.62
       },
       {
        "book": "JUD",
        "credit": 7.09,
-       "share_of_hits": 0.0018,
+       "share_of_hits": 0.0017,
        "share_of_nt_words": 0.0034,
-       "enrichment": 0.52
+       "enrichment": 0.51
       },
       {
        "book": "REV",
-       "credit": 323.74,
-       "share_of_hits": 0.0801,
+       "credit": 329.38,
+       "share_of_hits": 0.0803,
        "share_of_nt_words": 0.0664,
        "enrichment": 1.21
       }
      ]
     },
     "visit_and_after_outside_quotation": {
-     "hits": 964,
+     "hits": 1259,
      "top_by_credit": [
       {
-       "book": "JOH",
-       "credit": 153.74,
-       "share_of_hits": 0.1595,
-       "share_of_nt_words": 0.1059,
-       "enrichment": 1.51
-      },
-      {
-       "book": "ACT",
-       "credit": 127.66,
-       "share_of_hits": 0.1324,
-       "share_of_nt_words": 0.1346,
-       "enrichment": 0.98
-      },
-      {
        "book": "MAT",
-       "credit": 126.81,
-       "share_of_hits": 0.1316,
+       "credit": 219.22,
+       "share_of_hits": 0.1741,
        "share_of_nt_words": 0.1313,
-       "enrichment": 1.0
+       "enrichment": 1.33
+      },
+      {
+       "book": "JOH",
+       "credit": 205.78,
+       "share_of_hits": 0.1634,
+       "share_of_nt_words": 0.1059,
+       "enrichment": 1.54
       },
       {
        "book": "LUK",
-       "credit": 113.59,
-       "share_of_hits": 0.1178,
+       "credit": 151.08,
+       "share_of_hits": 0.12,
        "share_of_nt_words": 0.1439,
-       "enrichment": 0.82
-      },
-      {
-       "book": "MAR",
-       "credit": 67.3,
-       "share_of_hits": 0.0698,
-       "share_of_nt_words": 0.0841,
        "enrichment": 0.83
       },
       {
+       "book": "ACT",
+       "credit": 147.07,
+       "share_of_hits": 0.1168,
+       "share_of_nt_words": 0.1346,
+       "enrichment": 0.87
+      },
+      {
+       "book": "MAR",
+       "credit": 93.75,
+       "share_of_hits": 0.0745,
+       "share_of_nt_words": 0.0841,
+       "enrichment": 0.89
+      },
+      {
        "book": "REV",
-       "credit": 64.32,
-       "share_of_hits": 0.0667,
+       "credit": 75.44,
+       "share_of_hits": 0.0599,
        "share_of_nt_words": 0.0664,
-       "enrichment": 1.0
+       "enrichment": 0.9
       },
       {
        "book": "1CO",
-       "credit": 61.6,
-       "share_of_hits": 0.0639,
+       "credit": 69.98,
+       "share_of_hits": 0.0556,
        "share_of_nt_words": 0.0525,
-       "enrichment": 1.22
+       "enrichment": 1.06
       },
       {
        "book": "ROM",
-       "credit": 56.56,
-       "share_of_hits": 0.0587,
+       "credit": 61.48,
+       "share_of_hits": 0.0488,
        "share_of_nt_words": 0.0522,
-       "enrichment": 1.12
-      },
-      {
-       "book": "EPH",
-       "credit": 23.5,
-       "share_of_hits": 0.0244,
-       "share_of_nt_words": 0.0167,
-       "enrichment": 1.46
+       "enrichment": 0.94
       },
       {
        "book": "2CO",
-       "credit": 23.15,
-       "share_of_hits": 0.024,
+       "credit": 27.98,
+       "share_of_hits": 0.0222,
        "share_of_nt_words": 0.0336,
-       "enrichment": 0.71
+       "enrichment": 0.66
+      },
+      {
+       "book": "EPH",
+       "credit": 26.75,
+       "share_of_hits": 0.0212,
+       "share_of_nt_words": 0.0167,
+       "enrichment": 1.27
       },
       {
        "book": "1JO",
-       "credit": 22.05,
-       "share_of_hits": 0.0229,
+       "credit": 23.97,
+       "share_of_hits": 0.019,
        "share_of_nt_words": 0.0139,
-       "enrichment": 1.64
+       "enrichment": 1.37
       },
       {
        "book": "HEB",
-       "credit": 21.3,
-       "share_of_hits": 0.0221,
+       "credit": 22.63,
+       "share_of_hits": 0.018,
        "share_of_nt_words": 0.0382,
-       "enrichment": 0.58
+       "enrichment": 0.47
       }
      ],
      "groups": {
       "gospels_and_acts": {
-       "credit": 589.1,
-       "share_of_hits": 0.6111,
+       "credit": 816.9,
+       "share_of_hits": 0.6488,
        "share_of_nt_words": 0.5998,
-       "enrichment": 1.02
+       "enrichment": 1.08
       },
       "paul": {
-       "credit": 222.81,
-       "share_of_hits": 0.2311,
+       "credit": 261.72,
+       "share_of_hits": 0.2079,
        "share_of_nt_words": 0.2401,
-       "enrichment": 0.96
+       "enrichment": 0.87
       },
       "hebrews": {
-       "credit": 21.3,
-       "share_of_hits": 0.0221,
+       "credit": 22.63,
+       "share_of_hits": 0.018,
        "share_of_nt_words": 0.0382,
-       "enrichment": 0.58
+       "enrichment": 0.47
       },
       "general_epistles": {
-       "credit": 66.47,
-       "share_of_hits": 0.069,
+       "credit": 82.3,
+       "share_of_hits": 0.0654,
        "share_of_nt_words": 0.0557,
-       "enrichment": 1.24
+       "enrichment": 1.17
       },
       "revelation": {
-       "credit": 64.32,
-       "share_of_hits": 0.0667,
+       "credit": 75.44,
+       "share_of_hits": 0.0599,
        "share_of_nt_words": 0.0664,
-       "enrichment": 1.0
+       "enrichment": 0.9
       }
      },
      "all": [
       {
        "book": "MAT",
-       "credit": 126.81,
-       "share_of_hits": 0.1316,
+       "credit": 219.22,
+       "share_of_hits": 0.1741,
        "share_of_nt_words": 0.1313,
-       "enrichment": 1.0
+       "enrichment": 1.33
       },
       {
        "book": "MAR",
-       "credit": 67.3,
-       "share_of_hits": 0.0698,
+       "credit": 93.75,
+       "share_of_hits": 0.0745,
        "share_of_nt_words": 0.0841,
-       "enrichment": 0.83
+       "enrichment": 0.89
       },
       {
        "book": "LUK",
-       "credit": 113.59,
-       "share_of_hits": 0.1178,
+       "credit": 151.08,
+       "share_of_hits": 0.12,
        "share_of_nt_words": 0.1439,
-       "enrichment": 0.82
+       "enrichment": 0.83
       },
       {
        "book": "JOH",
-       "credit": 153.74,
-       "share_of_hits": 0.1595,
+       "credit": 205.78,
+       "share_of_hits": 0.1634,
        "share_of_nt_words": 0.1059,
-       "enrichment": 1.51
+       "enrichment": 1.54
       },
       {
        "book": "ACT",
-       "credit": 127.66,
-       "share_of_hits": 0.1324,
+       "credit": 147.07,
+       "share_of_hits": 0.1168,
        "share_of_nt_words": 0.1346,
-       "enrichment": 0.98
+       "enrichment": 0.87
       },
       {
        "book": "ROM",
-       "credit": 56.56,
-       "share_of_hits": 0.0587,
+       "credit": 61.48,
+       "share_of_hits": 0.0488,
        "share_of_nt_words": 0.0522,
-       "enrichment": 1.12
+       "enrichment": 0.94
       },
       {
        "book": "1CO",
-       "credit": 61.6,
-       "share_of_hits": 0.0639,
+       "credit": 69.98,
+       "share_of_hits": 0.0556,
        "share_of_nt_words": 0.0525,
-       "enrichment": 1.22
-      },
-      {
-       "book": "2CO",
-       "credit": 23.15,
-       "share_of_hits": 0.024,
-       "share_of_nt_words": 0.0336,
-       "enrichment": 0.71
-      },
-      {
-       "book": "GAL",
-       "credit": 15.03,
-       "share_of_hits": 0.0156,
-       "share_of_nt_words": 0.0171,
-       "enrichment": 0.91
-      },
-      {
-       "book": "EPH",
-       "credit": 23.5,
-       "share_of_hits": 0.0244,
-       "share_of_nt_words": 0.0167,
-       "enrichment": 1.46
-      },
-      {
-       "book": "PHI",
-       "credit": 4.79,
-       "share_of_hits": 0.005,
-       "share_of_nt_words": 0.0121,
-       "enrichment": 0.41
-      },
-      {
-       "book": "COL",
-       "credit": 11.16,
-       "share_of_hits": 0.0116,
-       "share_of_nt_words": 0.011,
        "enrichment": 1.06
       },
       {
+       "book": "2CO",
+       "credit": 27.98,
+       "share_of_hits": 0.0222,
+       "share_of_nt_words": 0.0336,
+       "enrichment": 0.66
+      },
+      {
+       "book": "GAL",
+       "credit": 22.21,
+       "share_of_hits": 0.0176,
+       "share_of_nt_words": 0.0171,
+       "enrichment": 1.03
+      },
+      {
+       "book": "EPH",
+       "credit": 26.75,
+       "share_of_hits": 0.0212,
+       "share_of_nt_words": 0.0167,
+       "enrichment": 1.27
+      },
+      {
+       "book": "PHI",
+       "credit": 6.16,
+       "share_of_hits": 0.0049,
+       "share_of_nt_words": 0.0121,
+       "enrichment": 0.4
+      },
+      {
+       "book": "COL",
+       "credit": 13.66,
+       "share_of_hits": 0.0108,
+       "share_of_nt_words": 0.011,
+       "enrichment": 0.99
+      },
+      {
        "book": "1TH",
-       "credit": 9.47,
-       "share_of_hits": 0.0098,
+       "credit": 10.05,
+       "share_of_hits": 0.008,
        "share_of_nt_words": 0.0102,
-       "enrichment": 0.97
+       "enrichment": 0.78
       },
       {
        "book": "2TH",
-       "credit": 2.49,
-       "share_of_hits": 0.0026,
+       "credit": 4.24,
+       "share_of_hits": 0.0034,
        "share_of_nt_words": 0.0057,
-       "enrichment": 0.46
+       "enrichment": 0.6
       },
       {
        "book": "1TI",
-       "credit": 4.99,
-       "share_of_hits": 0.0052,
+       "credit": 7.19,
+       "share_of_hits": 0.0057,
        "share_of_nt_words": 0.0124,
-       "enrichment": 0.42
+       "enrichment": 0.46
       },
       {
        "book": "2TI",
-       "credit": 5.56,
-       "share_of_hits": 0.0058,
+       "credit": 6.26,
+       "share_of_hits": 0.005,
        "share_of_nt_words": 0.0092,
-       "enrichment": 0.62
+       "enrichment": 0.54
       },
       {
        "book": "TIT",
-       "credit": 0.59,
-       "share_of_hits": 0.0006,
+       "credit": 0.84,
+       "share_of_hits": 0.0007,
        "share_of_nt_words": 0.005,
-       "enrichment": 0.12
+       "enrichment": 0.13
       },
       {
        "book": "PHM",
-       "credit": 3.92,
-       "share_of_hits": 0.0041,
+       "credit": 4.92,
+       "share_of_hits": 0.0039,
        "share_of_nt_words": 0.0024,
-       "enrichment": 1.7
-      },
-      {
-       "book": "HEB",
-       "credit": 21.3,
-       "share_of_hits": 0.0221,
-       "share_of_nt_words": 0.0382,
-       "enrichment": 0.58
-      },
-      {
-       "book": "JAM",
-       "credit": 8.83,
-       "share_of_hits": 0.0092,
-       "share_of_nt_words": 0.0128,
-       "enrichment": 0.72
-      },
-      {
-       "book": "1PE",
-       "credit": 12.72,
-       "share_of_hits": 0.0132,
-       "share_of_nt_words": 0.0137,
-       "enrichment": 0.96
-      },
-      {
-       "book": "2PE",
-       "credit": 7.0,
-       "share_of_hits": 0.0073,
-       "share_of_nt_words": 0.0086,
-       "enrichment": 0.84
-      },
-      {
-       "book": "1JO",
-       "credit": 22.05,
-       "share_of_hits": 0.0229,
-       "share_of_nt_words": 0.0139,
        "enrichment": 1.64
       },
       {
+       "book": "HEB",
+       "credit": 22.63,
+       "share_of_hits": 0.018,
+       "share_of_nt_words": 0.0382,
+       "enrichment": 0.47
+      },
+      {
+       "book": "JAM",
+       "credit": 13.33,
+       "share_of_hits": 0.0106,
+       "share_of_nt_words": 0.0128,
+       "enrichment": 0.83
+      },
+      {
+       "book": "1PE",
+       "credit": 15.8,
+       "share_of_hits": 0.0126,
+       "share_of_nt_words": 0.0137,
+       "enrichment": 0.91
+      },
+      {
+       "book": "2PE",
+       "credit": 12.5,
+       "share_of_hits": 0.0099,
+       "share_of_nt_words": 0.0086,
+       "enrichment": 1.15
+      },
+      {
+       "book": "1JO",
+       "credit": 23.97,
+       "share_of_hits": 0.019,
+       "share_of_nt_words": 0.0139,
+       "enrichment": 1.37
+      },
+      {
        "book": "2JO",
-       "credit": 7.95,
-       "share_of_hits": 0.0082,
+       "credit": 8.58,
+       "share_of_hits": 0.0068,
        "share_of_nt_words": 0.0017,
-       "enrichment": 4.99
+       "enrichment": 4.12
       },
       {
        "book": "3JO",
-       "credit": 2.5,
-       "share_of_hits": 0.0026,
+       "credit": 2.7,
+       "share_of_hits": 0.0021,
        "share_of_nt_words": 0.0016,
-       "enrichment": 1.59
+       "enrichment": 1.31
       },
       {
        "book": "JUD",
        "credit": 5.42,
-       "share_of_hits": 0.0056,
+       "share_of_hits": 0.0043,
        "share_of_nt_words": 0.0034,
-       "enrichment": 1.67
+       "enrichment": 1.28
       },
       {
        "book": "REV",
-       "credit": 64.32,
-       "share_of_hits": 0.0667,
+       "credit": 75.44,
+       "share_of_hits": 0.0599,
        "share_of_nt_words": 0.0664,
-       "enrichment": 1.0
+       "enrichment": 0.9
       }
      ]
     },
     "quotation_chapters_before": {
-     "hits": 105,
+     "hits": 44,
      "top_by_credit": [
       {
        "book": "ACT",
-       "credit": 15.29,
-       "share_of_hits": 0.1456,
+       "credit": 6.58,
+       "share_of_hits": 0.1496,
        "share_of_nt_words": 0.1346,
-       "enrichment": 1.08
-      },
-      {
-       "book": "LUK",
-       "credit": 13.02,
-       "share_of_hits": 0.124,
-       "share_of_nt_words": 0.1439,
-       "enrichment": 0.86
-      },
-      {
-       "book": "JOH",
-       "credit": 13.02,
-       "share_of_hits": 0.124,
-       "share_of_nt_words": 0.1059,
-       "enrichment": 1.17
+       "enrichment": 1.11
       },
       {
        "book": "REV",
-       "credit": 11.39,
-       "share_of_hits": 0.1085,
+       "credit": 5.75,
+       "share_of_hits": 0.1307,
        "share_of_nt_words": 0.0664,
-       "enrichment": 1.63
+       "enrichment": 1.97
+      },
+      {
+       "book": "LUK",
+       "credit": 4.33,
+       "share_of_hits": 0.0985,
+       "share_of_nt_words": 0.1439,
+       "enrichment": 0.68
       },
       {
        "book": "MAT",
-       "credit": 10.42,
-       "share_of_hits": 0.0992,
+       "credit": 3.83,
+       "share_of_hits": 0.0871,
        "share_of_nt_words": 0.1313,
-       "enrichment": 0.76
+       "enrichment": 0.66
       },
       {
        "book": "1CO",
-       "credit": 6.43,
-       "share_of_hits": 0.0613,
+       "credit": 3.75,
+       "share_of_hits": 0.0852,
        "share_of_nt_words": 0.0525,
-       "enrichment": 1.17
+       "enrichment": 1.62
       },
       {
-       "book": "HEB",
-       "credit": 6.04,
-       "share_of_hits": 0.0576,
-       "share_of_nt_words": 0.0382,
-       "enrichment": 1.51
-      },
-      {
-       "book": "MAR",
-       "credit": 4.04,
-       "share_of_hits": 0.0385,
-       "share_of_nt_words": 0.0841,
-       "enrichment": 0.46
-      },
-      {
-       "book": "2CO",
-       "credit": 4.0,
-       "share_of_hits": 0.0381,
-       "share_of_nt_words": 0.0336,
-       "enrichment": 1.13
-      },
-      {
-       "book": "GAL",
-       "credit": 3.59,
-       "share_of_hits": 0.0342,
-       "share_of_nt_words": 0.0171,
-       "enrichment": 2.0
-      },
-      {
-       "book": "ROM",
-       "credit": 3.5,
-       "share_of_hits": 0.0333,
-       "share_of_nt_words": 0.0522,
+       "book": "JOH",
+       "credit": 3.0,
+       "share_of_hits": 0.0682,
+       "share_of_nt_words": 0.1059,
        "enrichment": 0.64
       },
       {
+       "book": "HEB",
+       "credit": 3.0,
+       "share_of_hits": 0.0682,
+       "share_of_nt_words": 0.0382,
+       "enrichment": 1.79
+      },
+      {
+       "book": "ROM",
+       "credit": 2.75,
+       "share_of_hits": 0.0625,
+       "share_of_nt_words": 0.0522,
+       "enrichment": 1.2
+      },
+      {
+       "book": "2CO",
+       "credit": 2.5,
+       "share_of_hits": 0.0568,
+       "share_of_nt_words": 0.0336,
+       "enrichment": 1.69
+      },
+      {
+       "book": "PHM",
+       "credit": 2.0,
+       "share_of_hits": 0.0455,
+       "share_of_nt_words": 0.0024,
+       "enrichment": 19.06
+      },
+      {
        "book": "JAM",
-       "credit": 2.25,
-       "share_of_hits": 0.0214,
+       "credit": 1.5,
+       "share_of_hits": 0.0341,
        "share_of_nt_words": 0.0128,
-       "enrichment": 1.68
+       "enrichment": 2.67
+      },
+      {
+       "book": "MAR",
+       "credit": 1.0,
+       "share_of_hits": 0.0227,
+       "share_of_nt_words": 0.0841,
+       "enrichment": 0.27
       }
      ],
      "groups": {
       "gospels_and_acts": {
-       "credit": 55.79,
-       "share_of_hits": 0.5313,
+       "credit": 18.74,
+       "share_of_hits": 0.4259,
        "share_of_nt_words": 0.5998,
-       "enrichment": 0.89
+       "enrichment": 0.71
       },
       "paul": {
-       "credit": 24.2,
-       "share_of_hits": 0.2305,
+       "credit": 12.0,
+       "share_of_hits": 0.2727,
        "share_of_nt_words": 0.2401,
-       "enrichment": 0.96
+       "enrichment": 1.14
       },
       "hebrews": {
-       "credit": 6.04,
-       "share_of_hits": 0.0575,
+       "credit": 3.0,
+       "share_of_hits": 0.0682,
        "share_of_nt_words": 0.0382,
-       "enrichment": 1.51
+       "enrichment": 1.78
       },
       "general_epistles": {
-       "credit": 7.56,
-       "share_of_hits": 0.072,
+       "credit": 4.5,
+       "share_of_hits": 0.1023,
        "share_of_nt_words": 0.0557,
-       "enrichment": 1.29
+       "enrichment": 1.84
       },
       "revelation": {
-       "credit": 11.39,
-       "share_of_hits": 0.1085,
+       "credit": 5.75,
+       "share_of_hits": 0.1307,
        "share_of_nt_words": 0.0664,
-       "enrichment": 1.63
+       "enrichment": 1.97
       }
      },
      "all": [
       {
        "book": "MAT",
-       "credit": 10.42,
-       "share_of_hits": 0.0992,
+       "credit": 3.83,
+       "share_of_hits": 0.0871,
        "share_of_nt_words": 0.1313,
-       "enrichment": 0.76
+       "enrichment": 0.66
       },
       {
        "book": "MAR",
-       "credit": 4.04,
-       "share_of_hits": 0.0385,
+       "credit": 1.0,
+       "share_of_hits": 0.0227,
        "share_of_nt_words": 0.0841,
-       "enrichment": 0.46
+       "enrichment": 0.27
       },
       {
        "book": "LUK",
-       "credit": 13.02,
-       "share_of_hits": 0.124,
+       "credit": 4.33,
+       "share_of_hits": 0.0985,
        "share_of_nt_words": 0.1439,
-       "enrichment": 0.86
+       "enrichment": 0.68
       },
       {
        "book": "JOH",
-       "credit": 13.02,
-       "share_of_hits": 0.124,
+       "credit": 3.0,
+       "share_of_hits": 0.0682,
        "share_of_nt_words": 0.1059,
-       "enrichment": 1.17
-      },
-      {
-       "book": "ACT",
-       "credit": 15.29,
-       "share_of_hits": 0.1456,
-       "share_of_nt_words": 0.1346,
-       "enrichment": 1.08
-      },
-      {
-       "book": "ROM",
-       "credit": 3.5,
-       "share_of_hits": 0.0333,
-       "share_of_nt_words": 0.0522,
        "enrichment": 0.64
       },
       {
+       "book": "ACT",
+       "credit": 6.58,
+       "share_of_hits": 0.1496,
+       "share_of_nt_words": 0.1346,
+       "enrichment": 1.11
+      },
+      {
+       "book": "ROM",
+       "credit": 2.75,
+       "share_of_hits": 0.0625,
+       "share_of_nt_words": 0.0522,
+       "enrichment": 1.2
+      },
+      {
        "book": "1CO",
-       "credit": 6.43,
-       "share_of_hits": 0.0613,
+       "credit": 3.75,
+       "share_of_hits": 0.0852,
        "share_of_nt_words": 0.0525,
-       "enrichment": 1.17
+       "enrichment": 1.62
       },
       {
        "book": "2CO",
-       "credit": 4.0,
-       "share_of_hits": 0.0381,
+       "credit": 2.5,
+       "share_of_hits": 0.0568,
        "share_of_nt_words": 0.0336,
-       "enrichment": 1.13
+       "enrichment": 1.69
       },
       {
        "book": "GAL",
-       "credit": 3.59,
-       "share_of_hits": 0.0342,
+       "credit": 0.75,
+       "share_of_hits": 0.017,
        "share_of_nt_words": 0.0171,
-       "enrichment": 2.0
+       "enrichment": 1.0
       },
       {
        "book": "EPH",
-       "credit": 0.64,
-       "share_of_hits": 0.0061,
+       "credit": 0.0,
+       "share_of_hits": 0.0,
        "share_of_nt_words": 0.0167,
-       "enrichment": 0.37
+       "enrichment": 0.0
       },
       {
        "book": "PHI",
-       "credit": 1.4,
-       "share_of_hits": 0.0133,
+       "credit": 0.0,
+       "share_of_hits": 0.0,
        "share_of_nt_words": 0.0121,
-       "enrichment": 1.1
+       "enrichment": 0.0
       },
       {
        "book": "COL",
-       "credit": 0.33,
-       "share_of_hits": 0.0032,
+       "credit": 0.0,
+       "share_of_hits": 0.0,
        "share_of_nt_words": 0.011,
-       "enrichment": 0.29
+       "enrichment": 0.0
       },
       {
        "book": "1TH",
-       "credit": 1.06,
-       "share_of_hits": 0.0101,
+       "credit": 0.25,
+       "share_of_hits": 0.0057,
        "share_of_nt_words": 0.0102,
-       "enrichment": 0.99
+       "enrichment": 0.56
       },
       {
        "book": "2TH",
-       "credit": 0.25,
-       "share_of_hits": 0.0024,
+       "credit": 0.0,
+       "share_of_hits": 0.0,
        "share_of_nt_words": 0.0057,
-       "enrichment": 0.42
+       "enrichment": 0.0
       },
       {
        "book": "1TI",
@@ -7936,10 +7995,10 @@
       },
       {
        "book": "2TI",
-       "credit": 1.0,
-       "share_of_hits": 0.0095,
+       "credit": 0.0,
+       "share_of_hits": 0.0,
        "share_of_nt_words": 0.0092,
-       "enrichment": 1.03
+       "enrichment": 0.0
       },
       {
        "book": "TIT",
@@ -7951,37 +8010,37 @@
       {
        "book": "PHM",
        "credit": 2.0,
-       "share_of_hits": 0.019,
+       "share_of_hits": 0.0455,
        "share_of_nt_words": 0.0024,
-       "enrichment": 7.99
+       "enrichment": 19.06
       },
       {
        "book": "HEB",
-       "credit": 6.04,
-       "share_of_hits": 0.0576,
+       "credit": 3.0,
+       "share_of_hits": 0.0682,
        "share_of_nt_words": 0.0382,
-       "enrichment": 1.51
+       "enrichment": 1.79
       },
       {
        "book": "JAM",
-       "credit": 2.25,
-       "share_of_hits": 0.0214,
+       "credit": 1.5,
+       "share_of_hits": 0.0341,
        "share_of_nt_words": 0.0128,
-       "enrichment": 1.68
+       "enrichment": 2.67
       },
       {
        "book": "1PE",
-       "credit": 2.14,
-       "share_of_hits": 0.0204,
+       "credit": 1.0,
+       "share_of_hits": 0.0227,
        "share_of_nt_words": 0.0137,
-       "enrichment": 1.49
+       "enrichment": 1.66
       },
       {
        "book": "2PE",
-       "credit": 1.17,
-       "share_of_hits": 0.0111,
+       "credit": 1.0,
+       "share_of_hits": 0.0227,
        "share_of_nt_words": 0.0086,
-       "enrichment": 1.29
+       "enrichment": 2.64
       },
       {
        "book": "1JO",
@@ -7992,10 +8051,10 @@
       },
       {
        "book": "2JO",
-       "credit": 1.0,
-       "share_of_hits": 0.0095,
+       "credit": 0.0,
+       "share_of_hits": 0.0,
        "share_of_nt_words": 0.0017,
-       "enrichment": 5.76
+       "enrichment": 0.0
       },
       {
        "book": "3JO",
@@ -8007,16 +8066,16 @@
       {
        "book": "JUD",
        "credit": 1.0,
-       "share_of_hits": 0.0095,
+       "share_of_hits": 0.0227,
        "share_of_nt_words": 0.0034,
-       "enrichment": 2.83
+       "enrichment": 6.75
       },
       {
        "book": "REV",
-       "credit": 11.39,
-       "share_of_hits": 0.1085,
+       "credit": 5.75,
+       "share_of_hits": 0.1307,
        "share_of_nt_words": 0.0664,
-       "enrichment": 1.63
+       "enrichment": 1.97
       }
      ]
     }
@@ -8039,53 +8098,53 @@
   },
   "0.2": {
    "bom_pre_christian_outside_quotation": {
-    "words": 207729,
-    "nt_hits": 4270,
-    "nt_per_10k": 205.556,
-    "nt_words_covered_share": 0.10043,
-    "ot_hits": 7656,
-    "ot_per_10k": 368.557
+    "words": 210164,
+    "nt_hits": 4332,
+    "nt_per_10k": 206.125,
+    "nt_words_covered_share": 0.10085,
+    "ot_hits": 7724,
+    "ot_per_10k": 367.523
    },
    "bom_headline": {
     "before_outside_quotation": {
-     "words": 191046,
-     "nt_hits": 4004,
-     "nt_per_10k": 209.583,
-     "nt_words_covered_share": 0.1025,
-     "ot_hits": 6942,
-     "ot_per_10k": 363.368
+     "words": 193481,
+     "nt_hits": 4066,
+     "nt_per_10k": 210.15,
+     "nt_words_covered_share": 0.10293,
+     "ot_hits": 7010,
+     "ot_per_10k": 362.309
     },
     "before_quotation_chapters": {
-     "words": 14276,
-     "nt_hits": 106,
-     "nt_per_10k": 74.25,
-     "nt_words_covered_share": 0.03755,
-     "ot_hits": 712,
-     "ot_per_10k": 498.739
+     "words": 11841,
+     "nt_hits": 44,
+     "nt_per_10k": 37.159,
+     "nt_words_covered_share": 0.01714,
+     "ot_hits": 644,
+     "ot_per_10k": 543.873
     },
     "visit_outside_quotation": {
-     "words": 22263,
-     "nt_hits": 650,
-     "nt_per_10k": 291.964,
-     "nt_words_covered_share": 0.16287,
-     "ot_hits": 874,
-     "ot_per_10k": 392.58
+     "words": 26747,
+     "nt_hits": 872,
+     "nt_per_10k": 326.018,
+     "nt_words_covered_share": 0.2047,
+     "ot_hits": 1018,
+     "ot_per_10k": 380.603
     },
     "visit_quotation_chapters": {
-     "words": 6463,
-     "nt_hits": 283,
-     "nt_per_10k": 437.877,
-     "nt_words_covered_share": 0.42426,
-     "ot_hits": 190,
-     "ot_per_10k": 293.981
+     "words": 1979,
+     "nt_hits": 61,
+     "nt_per_10k": 308.236,
+     "nt_words_covered_share": 0.45124,
+     "ot_hits": 46,
+     "ot_per_10k": 232.441
     },
     "after_outside_quotation": {
-     "words": 14466,
-     "nt_hits": 355,
-     "nt_per_10k": 245.403,
-     "nt_words_covered_share": 0.12719,
-     "ot_hits": 431,
-     "ot_per_10k": 297.94
+     "words": 17527,
+     "nt_hits": 434,
+     "nt_per_10k": 247.618,
+     "nt_words_covered_share": 0.13322,
+     "ot_hits": 530,
+     "ot_per_10k": 302.391
     },
     "ether_outside_quotation": {
      "words": 16683,
@@ -8096,44 +8155,44 @@
      "ot_per_10k": 427.981
     },
     "pre_christian_outside_quotation": {
-     "words": 207729,
-     "nt_hits": 4270,
-     "nt_per_10k": 205.556,
-     "nt_words_covered_share": 0.10043,
-     "ot_hits": 7656,
-     "ot_per_10k": 368.557
+     "words": 210164,
+     "nt_hits": 4332,
+     "nt_per_10k": 206.125,
+     "nt_words_covered_share": 0.10085,
+     "ot_hits": 7724,
+     "ot_per_10k": 367.523
     },
     "visit_and_after_outside_quotation": {
-     "words": 36729,
-     "nt_hits": 1005,
-     "nt_per_10k": 273.626,
-     "nt_words_covered_share": 0.14882,
-     "ot_hits": 1305,
-     "ot_per_10k": 355.305
+     "words": 44274,
+     "nt_hits": 1306,
+     "nt_per_10k": 294.981,
+     "nt_words_covered_share": 0.1764,
+     "ot_hits": 1548,
+     "ot_per_10k": 349.641
     }
    },
    "step_3_nephi_onward": {
-    "ratio": 1.306,
+    "ratio": 1.404,
     "ci95": [
-     1.016,
-     1.623
+     1.099,
+     1.765
     ],
-    "pre_per_10k": 209.583,
-    "post_per_10k": 273.626,
+    "pre_per_10k": 210.15,
+    "post_per_10k": 294.981,
     "verdict": "cannot tell"
    },
    "step_with_ether_in_before": {
-    "ratio": 1.331,
+    "ratio": 1.431,
     "ci95": [
-     1.033,
-     1.672
+     1.101,
+     1.806
     ],
-    "pre_per_10k": 205.556,
-    "post_per_10k": 273.626,
+    "pre_per_10k": 206.125,
+    "post_per_10k": 294.981,
     "verdict": "cannot tell"
    },
    "placement": {
-    "pre_christian_nt_per_10k": 205.556,
+    "pre_christian_nt_per_10k": 206.125,
     "percentile_among_sermons": 92.7,
     "sermons": {
      "n": 300,
@@ -8151,12 +8210,12 @@
      "p75": 26.573,
      "p95": 84.067
     },
-    "ratio_to_josephus_old_testament_times": 2.54,
-    "ratio_to_sale_koran": 3.15,
-    "ratio_to_bible_style_median": 3.36,
+    "ratio_to_josephus_old_testament_times": 2.55,
+    "ratio_to_sale_koran": 3.16,
+    "ratio_to_bible_style_median": 3.37,
     "bible_style_median": 61.1,
-    "ratio_to_book_of_moses_ot_revision_1": 1.95,
-    "ratio_to_book_of_moses_outside_old_testament_5grams": 0.91,
+    "ratio_to_book_of_moses_ot_revision_1": 1.96,
+    "ratio_to_book_of_moses_outside_old_testament_5grams": 0.92,
     "sermon_verdict": "within sermon range",
     "translator_verdict": "like a translator's"
    },
@@ -8164,53 +8223,53 @@
   },
   "1.0": {
    "bom_pre_christian_outside_quotation": {
-    "words": 207729,
-    "nt_hits": 4288,
-    "nt_per_10k": 206.423,
-    "nt_words_covered_share": 0.10079,
-    "ot_hits": 7743,
-    "ot_per_10k": 372.745
+    "words": 210164,
+    "nt_hits": 4350,
+    "nt_per_10k": 206.981,
+    "nt_words_covered_share": 0.10121,
+    "ot_hits": 7812,
+    "ot_per_10k": 371.71
    },
    "bom_headline": {
     "before_outside_quotation": {
-     "words": 191046,
-     "nt_hits": 4021,
-     "nt_per_10k": 210.473,
-     "nt_words_covered_share": 0.10288,
-     "ot_hits": 7023,
-     "ot_per_10k": 367.608
+     "words": 193481,
+     "nt_hits": 4083,
+     "nt_per_10k": 211.028,
+     "nt_words_covered_share": 0.1033,
+     "ot_hits": 7092,
+     "ot_per_10k": 366.548
     },
     "before_quotation_chapters": {
-     "words": 14276,
-     "nt_hits": 106,
-     "nt_per_10k": 74.25,
-     "nt_words_covered_share": 0.03755,
-     "ot_hits": 713,
-     "ot_per_10k": 499.44
+     "words": 11841,
+     "nt_hits": 44,
+     "nt_per_10k": 37.159,
+     "nt_words_covered_share": 0.01714,
+     "ot_hits": 644,
+     "ot_per_10k": 543.873
     },
     "visit_outside_quotation": {
-     "words": 22263,
-     "nt_hits": 650,
-     "nt_per_10k": 291.964,
-     "nt_words_covered_share": 0.16292,
-     "ot_hits": 883,
-     "ot_per_10k": 396.622
+     "words": 26747,
+     "nt_hits": 872,
+     "nt_per_10k": 326.018,
+     "nt_words_covered_share": 0.20473,
+     "ot_hits": 1027,
+     "ot_per_10k": 383.968
     },
     "visit_quotation_chapters": {
-     "words": 6463,
-     "nt_hits": 283,
-     "nt_per_10k": 437.877,
-     "nt_words_covered_share": 0.42426,
-     "ot_hits": 190,
-     "ot_per_10k": 293.981
+     "words": 1979,
+     "nt_hits": 61,
+     "nt_per_10k": 308.236,
+     "nt_words_covered_share": 0.45124,
+     "ot_hits": 46,
+     "ot_per_10k": 232.441
     },
     "after_outside_quotation": {
-     "words": 14466,
-     "nt_hits": 356,
-     "nt_per_10k": 246.094,
-     "nt_words_covered_share": 0.12747,
-     "ot_hits": 434,
-     "ot_per_10k": 300.014
+     "words": 17527,
+     "nt_hits": 435,
+     "nt_per_10k": 248.189,
+     "nt_words_covered_share": 0.13345,
+     "ot_hits": 533,
+     "ot_per_10k": 304.102
     },
     "ether_outside_quotation": {
      "words": 16683,
@@ -8221,45 +8280,45 @@
      "ot_per_10k": 431.577
     },
     "pre_christian_outside_quotation": {
-     "words": 207729,
-     "nt_hits": 4288,
-     "nt_per_10k": 206.423,
-     "nt_words_covered_share": 0.10079,
-     "ot_hits": 7743,
-     "ot_per_10k": 372.745
+     "words": 210164,
+     "nt_hits": 4350,
+     "nt_per_10k": 206.981,
+     "nt_words_covered_share": 0.10121,
+     "ot_hits": 7812,
+     "ot_per_10k": 371.71
     },
     "visit_and_after_outside_quotation": {
-     "words": 36729,
-     "nt_hits": 1006,
-     "nt_per_10k": 273.898,
-     "nt_words_covered_share": 0.14896,
-     "ot_hits": 1317,
-     "ot_per_10k": 358.572
+     "words": 44274,
+     "nt_hits": 1307,
+     "nt_per_10k": 295.207,
+     "nt_words_covered_share": 0.17651,
+     "ot_hits": 1560,
+     "ot_per_10k": 352.351
     }
    },
    "step_3_nephi_onward": {
-    "ratio": 1.301,
+    "ratio": 1.399,
     "ci95": [
-     1.014,
-     1.616
+     1.097,
+     1.757
     ],
-    "pre_per_10k": 210.473,
-    "post_per_10k": 273.898,
+    "pre_per_10k": 211.028,
+    "post_per_10k": 295.207,
     "verdict": "cannot tell"
    },
    "step_with_ether_in_before": {
-    "ratio": 1.327,
+    "ratio": 1.426,
     "ci95": [
-     1.029,
-     1.667
+     1.097,
+     1.801
     ],
-    "pre_per_10k": 206.423,
-    "post_per_10k": 273.898,
+    "pre_per_10k": 206.981,
+    "post_per_10k": 295.207,
     "verdict": "cannot tell"
    },
    "placement": {
-    "pre_christian_nt_per_10k": 206.423,
-    "percentile_among_sermons": 92.3,
+    "pre_christian_nt_per_10k": 206.981,
+    "percentile_among_sermons": 93.0,
     "sermons": {
      "n": 300,
      "p5": 20.823,
@@ -8276,9 +8335,9 @@
      "p75": 28.882,
      "p95": 84.6
     },
-    "ratio_to_josephus_old_testament_times": 2.52,
-    "ratio_to_sale_koran": 3.12,
-    "ratio_to_bible_style_median": 3.35,
+    "ratio_to_josephus_old_testament_times": 2.53,
+    "ratio_to_sale_koran": 3.13,
+    "ratio_to_bible_style_median": 3.36,
     "bible_style_median": 61.543,
     "ratio_to_book_of_moses_ot_revision_1": 1.96,
     "ratio_to_book_of_moses_outside_old_testament_5grams": 0.92,
@@ -8291,6 +8350,39 @@
  "primary_threshold": 0.05,
  "candidate_ngrams": 1102426,
  "background_works": 400,
- "config_sha256": "bcbeb07ed292828b94ccc9eb95c11ca1a62da5d4719c7ef171df413b7d5511e7",
- "commit": "711331d3251c61909570ecb9ebe51325d1979907"
+ "config_sha256": "2faecaf6c071820f3fb47cd4f136bdae48f4186f6690c681cc632edcbdbc17ec",
+ "commit": "77a79262708e3af1894a0c2f1c60f13a0d4eb277",
+ "quotation_list": {
+  "which": "checked",
+  "chapters": [
+   [
+    "1 Nephi",
+    6
+   ],
+   [
+    "2 Nephi",
+    5
+   ],
+   [
+    "2 Nephi",
+    8
+   ],
+   [
+    "2 Nephi",
+    9
+   ],
+   [
+    "2 Nephi",
+    10
+   ],
+   [
+    "3 Nephi",
+    6
+   ],
+   [
+    "3 Nephi",
+    11
+   ]
+  ]
+ }
 }

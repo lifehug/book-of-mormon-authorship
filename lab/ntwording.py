@@ -16,6 +16,9 @@ Usage::
     python -m lab.ntwording check     # known-answer checks only (leave-one-book-out; sermons)
     python -m lab.ntwording run       # -> data/lab/reruns/new_testament_wording/result.json
     python -m lab.ntwording order     # calendar, dictation order or narrator? -> .../order.json
+    python -m lab.ntwording quotations  # checked quotation list -> .../quotation_chapters.json
+    python -m lab.ntwording run --list approximate   # the old list -> result_approximate_list.json
+    python -m lab.ntwording run --list words   # post hoc, word by word -> result_words_list.json
 """
 
 from __future__ import annotations
@@ -47,6 +50,27 @@ BIBLE_STYLE = FAST / "sources" / "bible_style"
 DICTATED = NOTES / "sources" / "dictated"
 WORD = re.compile(r"[a-z]+")
 GAP = 10  # words between pieces joined into one stream, so a run cannot bridge them
+# The quotation chapters in use; ``main`` sets it from ``quotation_list`` (``quoted_set``). With
+# ``--list words`` (post hoc, 2026-12-04) quotation is marked word by word instead: KJV_RUNS holds
+# the King James runs and every word inside one is quotation, wherever it stands.
+IN_USE: set[tuple[str, int]] = set(QUOTED)
+KJV_RUNS: dict = {}
+
+
+def pieces(book: str, ch: int, w: list[str]) -> list[tuple[bool, list[str]]]:
+    """A paragraph's words as (is quotation, words) pieces under the list in use."""
+    if not KJV_RUNS:
+        return [((book, ch) in IN_USE, w)]
+    m = marked(w, KJV_RUNS["grams"], KJV_RUNS["n"])
+    res: list[tuple[bool, list[str]]] = []
+    for i, word in enumerate(w):
+        if res and res[-1][0] == m[i]:
+            res[-1][1].append(word)
+        else:
+            res.append((m[i], [word]))
+    return res
+
+
 GROUPS = {
     "gospels_and_acts": {"MAT", "MAR", "LUK", "JOH", "ACT"},
     "paul": {"ROM", "1CO", "2CO", "GAL", "EPH", "PHI", "COL", "1TH", "2TH", "1TI", "2TI"}
@@ -407,9 +431,9 @@ def bom_units(uni: Universe, sizes: list[int]) -> dict[tuple[str, int, bool], St
         lab = labels.get(r["seq"])
         if lab is None:
             continue
-        key = (r["book"], lab["chapter_1830"], (r["book"], lab["chapter_1830"]) in QUOTED)
-        w = tokens(r["text"])
-        units.setdefault(key, Stream()).add(len(w), scan(w, uni, sizes))
+        for quoted, w in pieces(r["book"], lab["chapter_1830"], tokens(r["text"])):
+            key = (r["book"], lab["chapter_1830"], quoted)
+            units.setdefault(key, Stream()).add(len(w), scan(w, uni, sizes))
     return units
 
 
@@ -877,18 +901,18 @@ def bom_paragraphs(uni: Universe, sizes: list[int], allowed: list[bool]) -> list
         lab = labels.get(r["seq"])
         if lab is None:
             continue
-        w = tokens(r["text"])
-        nts = []
-        for pos, n, gid in scan(w, uni, sizes):
-            m = uni.masks[gid]
-            if allowed[gid] and m & uni.NT and not m & uni.OT:
-                nts.append((pos, pos + n, gid))
-        rows.append({
-            "seq": r["seq"], "book": r["book"], "chapter_1830": lab["chapter_1830"],
-            "quoted": (r["book"], lab["chapter_1830"]) in QUOTED, "narrator": lab["narrator"],
-            "dictation": lab["dictation_position"], "words": len(w),
-            "hits": [s for s, _e, _g in merge_runs(nts)],
-        })  # fmt: skip
+        for quoted, w in pieces(r["book"], lab["chapter_1830"], tokens(r["text"])):
+            nts = []
+            for pos, n, gid in scan(w, uni, sizes):
+                m = uni.masks[gid]
+                if allowed[gid] and m & uni.NT and not m & uni.OT:
+                    nts.append((pos, pos + n, gid))
+            rows.append({
+                "seq": r["seq"], "book": r["book"], "chapter_1830": lab["chapter_1830"],
+                "quoted": quoted, "narrator": lab["narrator"],
+                "dictation": lab["dictation_position"], "words": len(w),
+                "hits": [s for s, _e, _g in merge_runs(nts)],
+            })  # fmt: skip
     return rows
 
 
@@ -1032,16 +1056,134 @@ def check_chapters(chap: dict[tuple, list[int]], saved: Path = OUT / "result.jso
             "differ_with_the_same_words": len(same_words), "agree": not same_words}  # fmt: skip
 
 
+# ------------------------------------------------------------- the checked quotation list
+# 2026-12-04, card addendum data/private/lab/owner/2026-12-04-nt-wording-grades/card.md part 1.
+QUOTE_OUT = OUT / "quotation_chapters.json"
+
+
+def kjv_runs(kjv_rows: list[dict], n: int) -> set[tuple[str, ...]]:
+    """Every run of ``n`` words inside one King James book, across verse ends (any testament)."""
+    grams: set[tuple[str, ...]] = set()
+    stream: dict[str, list[str]] = {}
+    for r in kjv_rows:
+        stream.setdefault(r["book"], []).extend(tokens(r["text"]))
+    for words in stream.values():
+        grams.update(tuple(words[i : i + n]) for i in range(len(words) - n + 1))
+    return grams
+
+
+def marked(words: list[str], grams: set[tuple[str, ...]], n: int) -> list[bool]:
+    """Which words lie inside a run of at least ``n`` words found in the King James text."""
+    m = [False] * len(words)
+    for i in range(len(words) - n + 1):
+        if tuple(words[i : i + n]) in grams:
+            m[i : i + n] = [True] * n
+    return m
+
+
+def chapter_words() -> dict[tuple[str, int], list[list[str]]]:
+    """The 1830 body paragraphs' words by (book, 1830 chapter), in order."""
+    labels = {
+        r["seq"]: r for r in map(json.loads, LABELS.read_text().splitlines()) if r["kind"] == "body"
+    }
+    res: dict[tuple[str, int], list[list[str]]] = {}
+    for r in map(json.loads, EDITION.read_text().splitlines()):
+        lab = labels.get(r["seq"])
+        if lab is not None:
+            res.setdefault((r["book"], lab["chapter_1830"]), []).append(tokens(r["text"]))
+    return res
+
+
+def quotation_chapters(cfg: dict) -> dict:
+    """Each 1830 chapter's share of words in long King James runs; the chapters at or above the
+    bar are the checked quotation list. Known answer first (card part 1)."""
+    w = cfg["lab"]["new_testament_wording"]
+    n, bar = w["quote_run"], w["quote_share"]
+    grams = kjv_runs([json.loads(x) for x in KJV.read_text().splitlines()], n)
+    rows, para_left = [], 0
+    for (book, ch), paras in chapter_words().items():
+        tot = sum(len(p) for p in paras)
+        hit = sum(sum(marked(p, grams, n)) for p in paras)
+        share = hit / tot if tot else 0.0
+        rows.append({"book": book, "chapter_1830": ch, "words": tot, "in_kjv_runs": hit,
+                     "share": round(share, 4), "quotation": share >= bar,
+                     "approximate_list": (book, ch) in QUOTED})  # fmt: skip
+        if share < bar:
+            para_left += hit
+    want_yes = [tuple(x) for x in w["quote_known_yes"]]
+    want_no = [tuple(x) for x in w["quote_known_no"]]
+    by = {(r["book"], r["chapter_1830"]): r for r in rows}
+    ka = {"must_be_quotation": [list(k) for k in want_yes],
+          "must_not": [list(k) for k in want_no],
+          "missed": [list(k) for k in want_yes if not by[k]["quotation"]],
+          "wrongly_marked": [list(k) for k in want_no if by[k]["quotation"]]}  # fmt: skip
+    ka["passed"] = not ka["missed"] and not ka["wrongly_marked"]
+    checked = sorted([r["book"], r["chapter_1830"]] for r in rows if r["quotation"])
+    approx = sorted([b, c] for b, c in QUOTED)
+    return {
+        "card": "data/private/lab/owner/2026-12-04-nt-wording-grades/card.md (part 1)",
+        "rule": f"a chapter is a quotation chapter if at least {bar:.0%} of its body words lie in "
+        f"runs of at least {n} words found in one King James book",
+        "known_answer": ka,
+        "checked_list": checked if ka["passed"] else None,
+        "approximate_list": approx,
+        "added": [x for x in checked if x not in approx],
+        "dropped": [x for x in approx if x not in checked],
+        "words_in_kjv_runs_outside_quotation_chapters": para_left,
+        "chapters": rows,
+    }
+
+
+def cfg_list(cfg: dict) -> str:
+    return cfg["lab"]["new_testament_wording"].get("quotation_list", "approximate")
+
+
+def quoted_set(cfg: dict) -> set[tuple[str, int]]:
+    """The quotation chapters the run uses: the checked list (``quotation_chapters.json``) when
+    ``quotation_list`` is ``checked``, else the approximate ``lab.wherefore.QUOTED``."""
+    if cfg["lab"]["new_testament_wording"].get("quotation_list", "approximate") == "approximate":
+        return set(QUOTED)
+    q = json.loads(QUOTE_OUT.read_text())
+    if not q["known_answer"]["passed"]:
+        raise SystemExit("quotation_chapters.json: the known answer did not pass; no checked list")
+    return {(b, c) for b, c in q["checked_list"]}
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["check", "run", "order"])
+    ap.add_argument("cmd", choices=["check", "run", "order", "quotations"])
+    ap.add_argument(
+        "--list",
+        choices=["approximate", "checked", "words"],
+        default=None,
+        help="quotation chapters to use (default: quotation_list in the config); "
+        "words: every word in a long King James run, wherever it is (post hoc)",
+    )
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd == "quotations":
+        res = quotation_chapters(cfg) | config.stamp()
+        out(QUOTE_OUT).write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps({k: v for k, v in res.items() if k != "chapters"}, indent=1))
+        return 0
+    which = a.list or cfg["lab"]["new_testament_wording"].get("quotation_list", "approximate")
+    cfg["lab"]["new_testament_wording"]["quotation_list"] = which
+    IN_USE.clear()
+    if which == "words":
+        w_ = cfg["lab"]["new_testament_wording"]
+        KJV_RUNS.update({"n": w_["quote_run"], "grams": kjv_runs(
+            [json.loads(x) for x in KJV.read_text().splitlines()], w_["quote_run"])})  # fmt: skip
+    else:
+        IN_USE.update(quoted_set(cfg))
+    suffix = "" if which == cfg_list(config.load()) else f"_{which}_list"
     if a.cmd == "order":
         res = order(cfg)
-        res["same_counts_as_result_json"] = check_chapters(res.pop("_chapters"))
+        res["same_counts_as_result_json"] = check_chapters(
+            res.pop("_chapters"), OUT / f"result{suffix}.json"
+        )
         res |= config.stamp()
-        out(OUT / "order.json").write_text(json.dumps(res, indent=1) + "\n")
+        res["quotation_list"] = which
+        out(OUT / f"order{suffix}.json").write_text(json.dumps(res, indent=1) + "\n")
         print(json.dumps(res, indent=1)[:5000])
         return 0
     if a.cmd == "check":
@@ -1062,7 +1204,8 @@ def main(argv: list[str] | None = None) -> int:
     res["commit"] = subprocess.run(
         ["git", "rev-parse", "HEAD"], capture_output=True, text=True
     ).stdout.strip()
-    out(OUT / "result.json").write_text(json.dumps(res, indent=1) + "\n")
+    res["quotation_list"] = {"which": which, "chapters": sorted([b, c] for b, c in IN_USE)}
+    out(OUT / f"result{suffix}.json").write_text(json.dumps(res, indent=1) + "\n")
     summary = {k: v for k, v in res.items() if k not in ("settings", "results")}
     print(json.dumps(summary, indent=1)[:3000])
     for thr, r in res.get("results", {}).items():

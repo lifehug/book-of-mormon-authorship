@@ -1,0 +1,73 @@
+{
+ "judging": "blind second reading by another AI model (opus); first reading sonnet; a model, not a person, did this check",
+ "asked": 212,
+ "read_by_both": 212,
+ "open": 0,
+ "kappa_yes_or_not": 0.5849,
+ "first_yes": 106,
+ "first_yes_confirmed": 62,
+ "first_no_drawn": 106,
+ "first_no_turned_yes": 0,
+ "clarke_yes_first": 13,
+ "clarke_yes_confirmed": 7,
+ "with_second_reading": {
+  "note": "first-reading answers, replaced by the second model's wherever it read the item (all first yeses and an equal draw of noes)",
+  "clarke_asked": 523,
+  "clarke_yes": 7,
+  "others_asked": 4754,
+  "others_yes": 55,
+  "rank_among_works": 5,
+  "p_above_others": 0.4180842804778477
+ },
+ "by_work": {
+  "hathitrust:ia.ark:/13960/t05x2f80c": {
+   "asked": 430,
+   "yes": 5
+  },
+  "hathitrust:ia.ark:/13960/t53f4vx8d": {
+   "asked": 423,
+   "yes": 9
+  },
+  "hathitrust:mdp.39015009053300": {
+   "asked": 449,
+   "yes": 4
+  },
+  "hathitrust:yale.39002005600409": {
+   "asked": 423,
+   "yes": 8
+  },
+  "institutional_books:32044048289649": {
+   "asked": 484,
+   "yes": 1
+  },
+  "institutional_books:AH4DPZ": {
+   "asked": 439,
+   "yes": 4
+  },
+  "institutional_books:AH578M": {
+   "asked": 406,
+   "yes": 3
+  },
+  "internet_archive:bim_eighteenth-century_the-holy-bible-containi_1796": {
+   "asked": 445,
+   "yes": 10
+  },
+  "internet_archive:bub_gb_5RiB7IGBkYQC": {
+   "asked": 397,
+   "yes": 0
+  },
+  "internet_archive:holybible0000vari_r5n8": {
+   "asked": 421,
+   "yes": 8
+  },
+  "internet_archive:holybiblecontain0003adam": {
+   "asked": 523,
+   "yes": 7
+  },
+  "internet_archive:holybiblecontaini02edin": {
+   "asked": 437,
+   "yes": 3
+  }
+ },
+ "config_sha256": "a2cdda37dac8137377d81ea1f58326211599bc23ca5ffbecf50a17d090968ed3"
+}
