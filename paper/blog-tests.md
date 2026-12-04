@@ -178,14 +178,14 @@ order and in dictation order. In page order the "wherefore" books sit at both en
 May 1829. He set aside the 42 uses copied from the King James Bible, which are the Bible's wording,
 not the dictator's. His book counts come back: in the 1830 edition every book is within two uses of
 his figures (his counts match a 1920 edition exactly), and his refined table comes back cell for
-cell but one.
+cell but one.[[ref:data/lab/reruns/mosiah_priority/metcalfe.json]]
 
 He also counted the revelations: "therefore" only, 29 times, before June 1829; "wherefore" only, 23
 times, after. Counted again from the earliest surviving copy, Revelation Book 1, with each
 revelation dated by the Joseph Smith Papers: before June 1829, six revelations use "therefore" 11
 times and "wherefore" never. From June 1829 to the end of 1830, twenty-six revelations use
 "wherefore" 34 times and "therefore" 6. The switch is there, in the same weeks as the book's. It is
-not quite "exclusively", and several 1829 revelations he used are not in Revelation Book 1.
+not quite "exclusively", and several 1829 revelations he used are not in Revelation Book 1.[[ref:data/lab/reruns/mosiah_priority/revelations.json]]
 
 <!-- fig:bom120 -->
 
@@ -195,7 +195,7 @@ dictation order, a little earlier: in Helaman, among Samuel the Lamanite's chapt
 break "whoso" is 1.6 percent of the two words; after it, 72 percent, and 86 percent once the long
 Bible quotations are set aside (the Sermon on the Mount carries the King James "whosoever"). The
 change happens inside a single narrator: Mormon's own narration goes from "whosoever" to "whoso" as
-it goes from Helaman to his own book. The revelations are too sparse to show it.
+it goes from Helaman to his own book. The revelations are too sparse to show it.[[ref:data/lab/reruns/mosiah_priority/whoso.json]]
 
 <!-- fig:bom120b -->
 
@@ -211,7 +211,7 @@ One break explains the book. Before it, "wherefore" is 2 percent of the two word
 percent. Dictation order beats the narrators (485 against 529 on the fit score, lower is better, a
 gap of 10 deciding) and page order (902). The plainest evidence is inside single narrators. Ether's
 first chapter has "therefore" 13 times and "wherefore" 7; its later chapters 11 and 55. Words of
-Mormon, in Mormon's voice but dictated last, has "wherefore" 5 times and "therefore" not at all.
+Mormon, in Mormon's voice but dictated last, has "wherefore" 5 times and "therefore" not at all.[[ref:data/lab/reruns/mosiah_priority/result.json]]
 
 **Is a switch like this normal?** For authors, no. Of 264 long single-author books in the library
 that use the two words at least 100 times, none switches as sharply and as strongly. The nearest,
@@ -222,7 +222,7 @@ with 83 long works the library's catalogue marks as translations. None comes clo
 shifts that turned up follow something else. Julia Smith's Bible changes near the turn from the Old
 Testament to the New, where her source language changes. The King James Bible's habit follows the
 six companies of translators who divided the books among them, not the order of the books and not
-the original authors.
+the original authors.[[ref:data/lab/reruns/mosiah_priority/translators.json]]
 
 <!-- fig:bom120c -->
 
@@ -241,7 +241,7 @@ rare: 2 of 600 single-author books, 2 of 236 translations, none of the Bibles. A
 four is a volume put together by more than one hand: Rabelais by two translators, with the break
 where one hands over to the other; Böhme's works by several; Burnet's *Theory of the Earth*, whose
 halves came out separately; Hooker's works bound with Walton's life of him. Translators' habits do
-drift, sometimes several at once at a pause in the work, but gently.
+drift, sometimes several at once at a pause in the work, but gently.[[ref:data/lab/reruns/mosiah_priority/fillers.json]]
 
 <!-- fig:bom120d -->
 
@@ -260,24 +260,6 @@ the same way.
 **What's left.** That comparison, if a text like it can be found. Eccel's normalised counts in
 *Mormon Genesis* (2018), pages 351 to 356, which count the same words in the same text and are
 expected to agree.
-
-**Check it yourself.** Every number above comes from one of these runs. The code is
-`lab/wherefore.py`; each line is a command and the file it writes.
-
-- Metcalfe's tables recounted, and the 1830 book by book: `python -m lab.wherefore metcalfe` →
-  `data/lab/reruns/mosiah_priority/metcalfe.json`
-- His revelation column, from Revelation Book 1: `python -m lab.wherefore revelations` →
-  `data/lab/reruns/mosiah_priority/revelations.json`
-- The break-finder's check, the three explanations, and the 264 library books:
-  `python -m lab.wherefore run` → `data/lab/reruns/mosiah_priority/result.json`
-- Foster's "whosoever" and "whoso": `python -m lab.wherefore whoso` →
-  `data/lab/reruns/mosiah_priority/whoso.json`
-- The Bibles and library translations: `python -m lab.wherefore translators` →
-  `data/lab/reruns/mosiah_priority/translators.json`
-- The thirteen filler pairs in every text: `python -m lab.wherefore fillers` →
-  `data/lab/reruns/mosiah_priority/fillers.json`
-- Settings: the `wherefore` block of `config/preregistered.yaml`. Revelation Book 1 is a Joseph
-  Smith Papers transcript, kept private; `docs/replication.md` says how to get the same access.
 
 ### Claimed sources, ranked (BOM-126)
 

@@ -19,6 +19,8 @@ from markdown_it import MarkdownIt
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
 import figures  # noqa: E402
 
+REF = re.compile(r"\[\[ref:([^\]]+)\]\]")
+
 SRC, OUT = sys.argv[1], sys.argv[2]
 md = MarkdownIt("commonmark", {"typographer": True}).enable(
     ["table", "replacements", "smartquotes"]
@@ -141,8 +143,61 @@ def _link(m):
     return f'<a href="{REPO}{path}"><code>{code}</code></a>'
 
 
-def full_html(md_text):
-    h = md.render(md_text)
+TREE = "https://github.com/lifehug/book-of-mormon-authorship/blob/"
+
+
+def _git(*args):
+    import subprocess
+
+    return subprocess.run(["git", *args], capture_output=True, text=True, cwd=ROOT).stdout.strip()
+
+
+def _ref_meta(path: str) -> dict:
+    """Where a result file came from: the commit that last wrote it, its date, and the code that
+    wrote it (the module named in the run guide's row for that file)."""
+    sha, date = (_git("log", "-1", "--format=%H %as", "--", path).split() + ["", ""])[:2]
+    code = None
+    guide = (ROOT / "eval/README.md").read_text(encoding="utf-8")
+    for row in guide.splitlines():
+        if row.startswith("|") and path in row:
+            m = re.search(r"python -m ((?:lab|eval|sweep)\.\w+)", row)
+            if m:
+                code = m.group(1).replace(".", "/") + ".py"
+                break
+    return {"sha": sha, "date": date, "code": code}
+
+
+def refs(md_text: str, sec_id: str) -> tuple[str, str]:
+    """``[[ref:path]]`` markers become numbered superscripts; returns (text, references list)."""
+    order: list[str] = []
+
+    def num(m):
+        path = m.group(1).strip()
+        if path not in order:
+            order.append(path)
+        k = order.index(path) + 1
+        return f'<sup class="ref"><a href="#{sec_id}-r{k}">{k}</a></sup>'
+
+    text = REF.sub(num, md_text)
+    if not order:
+        return text, ""
+    items = []
+    for k, path in enumerate(order, 1):
+        meta = _ref_meta(path)
+        name = path.rsplit("/", 1)[-1]
+        at = meta["sha"] or "master"
+        bits = [f'<a href="{TREE}{at}/{path}">{html.escape(name)}</a>']
+        if meta["code"]:
+            bits.append(f'code: <a href="{TREE}{at}/{meta["code"]}">{meta["code"]}</a>')
+        if meta["sha"]:
+            bits.append(f"run {meta['date']}, commit {meta['sha'][:7]}")
+        items.append(f'<li id="{sec_id}-r{k}">' + " &middot; ".join(bits) + "</li>")
+    return text, '<ol class="refs">' + "".join(items) + "</ol>"
+
+
+def full_html(md_text, sec_id=""):
+    md_text, reflist = refs(md_text, sec_id)
+    h = md.render(md_text) + reflist
     h = re.sub(r"<table>", '<div class="tablewrap"><table>', h)
     h = h.replace("</table>", "</table></div>")
     h = re.sub(r"<h3>", "<h4>", h).replace("</h3>", "</h4>")
@@ -169,7 +224,7 @@ for s in sections:
             "kcls": kcls,
             "lab": lab,
             "cls": cls,
-            "means": sentences(means, 3),
+            "means": sentences(REF.sub("", means), 3),
             "status": status,
         }
     )
@@ -213,7 +268,8 @@ for x in items:
         f'<span class="id">{ids}</span></span></summary>\n'
         f'<div class="body">\n<p class="sec">{inline(s["title"])}</p>\n'
         + "".join(simple)
-        + f'\n<div class="full">\n{full_html(s["md"])}\n</div>\n</div></details>'
+        + f'\n<div class="full">\n{full_html(s["md"], s["ids"][0].lower())}\n</div>'
+        + "\n</div></details>"
     )
 out.append("</div>")
 
