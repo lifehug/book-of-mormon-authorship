@@ -1,5 +1,7 @@
 """BOM-103 third design: topic rules, profile distances, placement, verdict and era helpers."""
 
+import json
+
 import numpy as np
 
 from lab.debates3 import (
@@ -128,3 +130,16 @@ def test_agreement_kappa_and_unreadable():
     second.append({"id": "t|E1|w|9#2", "reply": "maybe"})
     a = agreement(first, second)
     assert a["items"] == 9 and a["unreadable"] == 1 and a["kappa"] == 1.0
+
+
+def test_book_secret_settings_and_check_items():
+    from lab import debates3
+    from metadata import config
+
+    sb = debates3.settings(config.load())["book_secret"]
+    assert sb["check_bar"] <= 12
+    assert set(sb["body_eras"].values()) <= set(debates3.settings(config.load())["eras"])
+    path = debates3.SECRET / "check_items.json"
+    if path.exists():  # private repository cloned
+        keys = [p["key"] for p in json.loads(path.read_text())["passages"]]
+        assert len(keys) == 12 and keys.count("YES") == 6

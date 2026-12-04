@@ -2323,6 +2323,23 @@ lab:                              # the research lab (exploratory tooling; reads
       abridgment: [Mosiah, Alma, Helaman, 3 Nephi, 4 Nephi, Mormon]
       ether: [Ether]
       moroni: [Moroni]
+  anachronism_rules:               # BOM-137 follow-ups (lab, 2026-12-04, owner "do it"; simulated judging by an AI model); set before any answer
+    translation_words:             # card data/private/lab/owner/2026-12-04-translation-words/card.md
+      model: sonnet                # one question per BOM-137 passage with items it coded THING, every text
+      second_model: opus           # agreement: the same questions on real passages
+      agreement_seed: 20261204
+      agreement_items: 100         # real passages drawn by seed until at least this many items
+      kappa_bar: 0.6               # Cohen's kappa over YES/NO, second model against the first
+      check_bar: 43                # of the 48 composed items (check_items.json in the card folder)
+      check_bar_per_answer: 20     # of 24, for YES and for NO
+      native_words_public: 6       # the native thing named: at most this many words in public files
+      bootstrap: 2000
+    second_setting:                # card data/private/lab/owner/2026-12-04-heartland-setting/card.md
+      model: sonnet                # BOM-134's coding prompt, the book's own-text items, the setting changed; then BOM-137's use question
+      setting: "eastern North America: the Mississippi and Ohio valleys and the Great Lakes region (the 'heartland' setting), about 600 BC to AD 421 (the book's main narrative; the Jaredite record in Ether begins much earlier)"
+      check_bar: 29                # of the 32 composed item codes (16 items, each under both settings; check_items.json)
+      switch_bar: 7                # of the 8 items whose answer changes with the setting, right under both
+      bootstrap: 2000
   dale_checklist:                  # BOM-112 first part (lab; exploratory): Dale and Dale 2019 keyed; arithmetic redone; control questions prepared (simulated AI judging, not run)
     source: "Dale and Dale 2019, Joseph Smith: The World's Greatest Guesser, Interpreter (header: 31 (2019); file name: v32), pp. 77-186; https://cdn.interpreterfoundation.org/jnlpdf/dale-v32-2019-pp77-186-PDF.pdf"
     first_pdf_page_journal: 75     # the PDF's n-th page (0-based) is journal page 75 + n (PDF page 3 carries header 78)
@@ -2766,6 +2783,11 @@ lab:                              # the research lab (exploratory tooling; reads
     precision_min: 0.8             # a rule below this is rewritten once or dropped, recorded, and Part A rerun
     precision_agree_n: 300         # 2026-12-03 (post hoc, after the sonnet answers): precision questions asked again of a second model (seeded sample) for agreement
     precision_agree_model: opus
+    book_secret:                   # 2026-12-04 (owner "do it"): the book's own catches under the freemasonry rule, read with the precision question (card data/private/lab/owner/2026-12-04-secret-passages/card.md)
+      model: sonnet
+      second_model: opus           # the same 40 questions again; reported, not a bar
+      check_bar: 11                # of the 12 composed passages (check_items.json)
+      body_eras: {england_1640_1659: E1, print_1740_1769: E3, evans_1770_1799: E4, ocr_1815_1829: E6}   # step 1's bodies corrected by the era's rule precision (precision_v3.json)
     translation_years: [1815, 1829]   # control: catalog-marked translations (lab.translation.translation_title) printed in these years
     translation_written_before: 1700  # whose catalogued author died before this year
     translations_n: 20

@@ -25,6 +25,8 @@ Usage::
     python -m lab.debates3 precision    # rule-precision samples and judge jobs (not run) -> private folder
     python -m lab.debates3 precision-score  # read the judged precision answers -> data/lab/debates/precision_v3.json
     python -m lab.debates3 precision-agree  # a seeded sample of those questions for a second model (post hoc)
+    python -m lab.debates3 secret-jobs  # the book's own secret-society catches, check and second model (private)
+    python -m lab.debates3 secret-score # read them -> data/lab/debates/book_secret_v3.json
     python -m lab.debates3 partb        # Part B judge jobs (only after the check passed; not run) -> private folder
     python -m lab.debates3 partb-score  # read Part B answers, if any -> data/lab/debates/partb_v3.json
 """  # noqa: E501
@@ -978,6 +980,118 @@ def precision_score(cfg: dict) -> int:
     return 0 if res["complete"] else 1
 
 
+# ------------------------------------------------------------------------------- the book's catches
+SECRET = NOTES / "owner" / "2026-12-04-secret-passages"  # card, check items, jobs and answers
+SECRET_TOPIC = "freemasonry"
+
+
+def book_secret_passages(cfg: dict) -> list[dict]:
+    """Every passage of the 1830 text (King James passages kept, as in step 1's 14.5 per 100,000)
+    that the secret-society rule catches, normalised as the library passages were."""
+    from semantic.search import bom_queries
+
+    d, s = settings(cfg), cfg["semantic"]
+    compiled = compile_topics(d["topics"])
+    ti = list(d["topics"]).index(SECRET_TOPIC)
+    qs = [q for q in bom_queries(s["passage_words"]) if q["words"] >= s["min_passage_words"]]
+    rows = []
+    for i, q in enumerate(qs):
+        low = norm(q["text"])
+        if ti in topics_of(low, compiled, d["min_hits"]):
+            rows.append({"id": f"bom|{i}", "text": low, "kjv_share": round(q["kjv_share"], 3)})
+    return rows
+
+
+def secret_jobs(cfg: dict) -> dict:
+    """The check (composed passages, key in ``check_items.json``), the book's catches, and the
+    same catches for the second model (id + ``#2``); the question is the precision run's own."""
+    ci = json.loads((SECRET / "check_items.json").read_text())
+    check = [{"id": p["id"], "prompt": judge_prompt(SECRET_TOPIC, norm(p["text"]))}
+             for p in ci["passages"]]  # fmt: skip
+    rows = book_secret_passages(cfg)
+    main = [{"id": r["id"], "prompt": judge_prompt(SECRET_TOPIC, r["text"])} for r in rows]
+    agree = [{**j, "id": j["id"] + "#2"} for j in main]
+    for name, js in (("check", check), ("main", main), ("agree", agree)):
+        out(SECRET / f"jobs_{name}.jsonl").write_text(
+            "".join(json.dumps(j, ensure_ascii=False) + "\n" for j in js))  # fmt: skip
+    return {"check": len(check), "main": len(main), "agree": len(agree)}
+
+
+def secret_read(name: str) -> dict:
+    """Readable YES/NO by id; unreadable replies logged with raw text, never counted."""
+    jobs = {j["id"] for j in read_jsonl(SECRET / f"jobs_{name}.jsonl")}
+    got, bad = {}, {}
+    for a in read_jsonl(SECRET / f"answers_{name}.jsonl"):
+        if a["id"] not in jobs:
+            continue
+        v = parse_yes_no(a.get("reply"))
+        if v is None:
+            bad[a["id"]] = a.get("reply")
+        else:
+            got[a["id"]] = v
+    unread = sorted(set(bad) - set(got))
+    if unread:
+        out(LOGS / f"debates3_secret_unparsed_{name}.jsonl").write_text(
+            "".join(json.dumps({"id": i, "reply": bad[i]}) + "\n" for i in unread))  # fmt: skip
+    return {"jobs": len(jobs), "answers": got, "unreadable": unread,
+            "open": sorted(jobs - set(got) - set(bad))}  # fmt: skip
+
+
+def secret_score(cfg: dict) -> dict:
+    """The check, then the share of the book's catches really about oath-bound secret societies
+    and the corrected rate (simulated judging); the library's bodies corrected by era precision."""
+    d = settings(cfg)
+    sb = d["book_secret"]
+    r = {n: secret_read(n) for n in ("check", "main", "agree")}
+    st = {n: {"jobs": x["jobs"], "answered": len(x["answers"]), "open": len(x["open"]),
+              "unreadable": len(x["unreadable"])} for n, x in r.items()}  # fmt: skip
+    if any(x["open"] or x["unreadable"] for x in r.values()):
+        return {"refused": "answers open or unreadable", "answers": st}
+    ci = json.loads((SECRET / "check_items.json").read_text())
+    misses = [p["id"] for p in ci["passages"] if r["check"]["answers"][p["id"]] != p["key"]]
+    right = len(ci["passages"]) - len(misses)
+    passed = right >= sb["check_bar"]
+    rep = json.loads((OUT / "replication_v3.json").read_text())["campbell"]
+    book = rep["book"]["whole_1830_text"]
+    main = r["main"]["answers"]
+    yes = sorted(i for i, v in main.items() if v == "YES")
+    pairs = [(v, r["agree"]["answers"][i + "#2"]) for i, v in main.items()]
+    n = len(pairs)
+    po = sum(x == y for x, y in pairs) / n
+    p1, p2 = sum(x == "YES" for x, _ in pairs) / n, sum(y == "YES" for _, y in pairs) / n
+    pe = p1 * p2 + (1 - p1) * (1 - p2)
+    both = sum(x == y == "YES" for x, y in pairs)
+    prec = json.loads((OUT / "precision_v3.json").read_text())["topics"][SECRET_TOPIC]
+    bodies = {}
+    for b, e in sb["body_eras"].items():
+        med = rep["per_topic"][SECRET_TOPIC][b]["median_per_100k"]
+        y, k = prec["by_era"][e]
+        bodies[b] = {
+            "era": e,
+            "rule_per_100k": med,
+            "era_precision": [y, k],
+            "corrected_per_100k": round(med * y / k, 2) if k else None,
+        }
+    return {
+        "judging": JUDGING + "; BOM-103 follow-up, 2026-12-04",
+        "question": "the precision run's own (judge_prompt, topic freemasonry)",
+        "answers": st,
+        "check": {"right": right, "of": len(ci["passages"]), "bar": sb["check_bar"],
+                  "misses": misses, "passed": bool(passed)},
+        "book": {"words": book["words"], "caught": len(main), "yes": len(yes), "yes_ids": yes,
+                 "precision": round(len(yes) / len(main), 3) if main else None,
+                 "rule_per_100k": book["per_100k_words"][SECRET_TOPIC],
+                 "corrected_per_100k": round(len(yes) / book["words"] * 1e5, 2),
+                 "yes_both_models": both,
+                 "both_per_100k": round(both / book["words"] * 1e5, 2)},
+        "agreement": {"model": sb["second_model"], "items": n, "observed": round(po, 3),
+                      "kappa": round((po - pe) / (1 - pe), 3) if pe < 1 else 1.0,
+                      "yes_first": round(p1, 3), "yes_second": round(p2, 3)},
+        "library_precision": {"overall": prec["precision"], "by_era": prec["by_era"]},
+        "library_bodies": bodies,
+    }  # fmt: skip
+
+
 # ------------------------------------------------------------------------------------ part B
 PART_B_QUESTIONS = {
     "infant_baptism": ("Which side does this passage take on baptizing infants?",
@@ -1036,7 +1150,7 @@ def scan_state(rows: list[dict], scan: dict) -> dict:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     cmds = ["topics", "scan", "replicate", "check", "run", "precision", "precision-score",
-            "precision-agree", "partb", "partb-score"]  # fmt: skip
+            "precision-agree", "partb", "partb-score", "secret-jobs", "secret-score"]  # fmt: skip
     ap.add_argument("cmd", choices=cmds)
     a = ap.parse_args(argv)
     cfg = config.load()
@@ -1049,6 +1163,17 @@ def main(argv: list[str] | None = None) -> int:
         out(AGREE_JOBS).write_text("".join(json.dumps(j, ensure_ascii=False) + "\n" for j in js))
         print(f"{len(js)} questions -> {AGREE_JOBS}")
         return 0
+    if a.cmd == "secret-jobs":
+        print(json.dumps(secret_jobs(cfg)))
+        return 0
+    if a.cmd == "secret-score":
+        res = secret_score(cfg)
+        if "refused" in res:
+            print("refused:", res["refused"], json.dumps(res["answers"]))
+            return 1
+        write(OUT / "book_secret_v3.json", stamp(res, cfg))
+        print(json.dumps({k: res[k] for k in ("check", "book", "agreement")}, indent=1))
+        return 0 if res["check"]["passed"] else 1
     if a.cmd == "topics":
         allt, camp = topics_file(cfg)
         write(OUT / "topics_v3.json", stamp(allt, cfg))
