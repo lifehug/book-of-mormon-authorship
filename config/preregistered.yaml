@@ -1968,6 +1968,31 @@ lab:                              # the research lab (exploratory tooling; reads
         barsoom_later_1913: {source: files, paths: [data/corpus/lab/sources/geography2/burroughs_gods_of_mars.txt, data/corpus/lab/sources/geography2/burroughs_thuvia_maid_of_mars.txt], groups: [invented]}
         roots_of_the_mountains_1889: {source: files, paths: [data/corpus/lab/sources/geography2/morris_roots_of_the_mountains.txt], groups: [invented]}
         worm_ouroboros_1922: {source: files, paths: [data/corpus/lab/sources/geography2/eddison_worm_ouroboros.txt], groups: [invented]}
+    whats_left:                    # BOM-116 What's left (lab; exploratory), set 2026-12-04 before any reading. Card data/private/lab/owner/2026-12-04-geography-whats-left/card.md. lab.geography2_more
+      chunk_words: 1200            # scholars' texts: passages of about this many words, whole lines
+      first_model: sonnet
+      second_model: opus           # blind second reading of every passage (owner's rule of 2026-12-04: a different model)
+      kappa_bar: 0.7               # below it, a scholar's main table is the relations both readers keyed
+      known_text: clark_1989
+      known_bar: 0.7               # share of clark_key.json's features the first reading of Clark's article must recover
+      scholars:
+        sorenson_2000: {path: data/private/lab/sources/sorenson/sorenson2000_mormons_map.pdf, author: "John L. Sorenson (Mormon's Map, 2000)", start: '\bchapter 1\b', end: '\n\s*1\. Joseph Smith, History of the Church'}
+        clark_1989: {path: data/private/lab/sources/papers/clark1989_key.html, author: "John E. Clark (A Key for Evaluating Nephite Geographies, 1989)", start: 'A Key for Evaluating Nephite Geographies\s*\n\s*John E\. Clark', end: '\n\s*Notes John L\. Sorenson'}
+      maps_panel:                  # invented worlds drawn on maps by their authors; screened by invented_added.screen_pattern at its screen_bar
+        second_model: opus
+        max_questions: 4000        # texts read in order of screen rate until this many judge questions
+        groups: {wessex: renamed_real}   # every other world: invented
+        replaces: {oz: [oz_wizard, oz_land]}   # a world counts once
+        candidates:
+          wessex: [hardy_far_from_the_madding_crowd, hardy_return_of_the_native, hardy_mayor_of_casterbridge, hardy_tess, hardy_jude, hardy_woodlanders, hardy_under_the_greenwood_tree, hardy_trumpet_major, hardy_two_on_a_tower, hardy_wessex_tales, hardy_pair_of_blue_eyes]
+          barsetshire: [trollope_warden, trollope_barchester_towers, trollope_doctor_thorne, trollope_framley_parsonage, trollope_small_house_at_allington, trollope_last_chronicle_of_barset]
+          oz: [baum_ozma_of_oz, baum_dorothy_and_the_wizard, baum_road_to_oz, baum_emerald_city_of_oz, baum_patchwork_girl_of_oz, baum_tik_tok_of_oz, baum_scarecrow_of_oz, baum_rinkitink_in_oz, baum_lost_princess_of_oz, baum_tin_woodman_of_oz, baum_magic_of_oz, baum_glinda_of_oz]
+          poictesme: [cabell_jurgen, cabell_figures_of_earth, cabell_silver_stallion, cabell_domnei]
+          glass_town: [bronte_twelve_adventurers]
+          elfland: [dunsany_king_of_elflands_daughter]
+          wondrous_isles: [morris_water_of_the_wondrous_isles]
+          glittering_plain: [morris_glittering_plain]
+          child_christopher: [morris_child_christopher]
   dictated:                        # BOM-125 (lab; exploratory): complexity of the book against other long dictated or "received" texts (Hales 2019)
     seed: 20261121
     sample_sizes: [20000, 5000]    # words per window; the first is the main run, the second lets shorter texts and the Joseph Smith dictations in

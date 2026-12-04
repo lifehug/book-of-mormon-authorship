@@ -1,0 +1,21 @@
+{
+ "texts": {
+  "sorenson_2000": {
+   "passages": 28,
+   "words": 32295
+  },
+  "clark_1989": {
+   "passages": 14,
+   "words": 15255
+  }
+ },
+ "not_attempted": {},
+ "questions_per_reading": 42,
+ "models": {
+  "first": "sonnet",
+  "second": "opus"
+ },
+ "config_sha256": "8ed0043757261b5059b22b9716e2a9708e7f5fb06691c9dc42083d310f603898",
+ "commit": "7439b6a714c6e52de6d027813177457561cc425b",
+ "date": "2026-12-04"
+}

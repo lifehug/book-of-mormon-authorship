@@ -595,6 +595,49 @@ def _pg(i: int, suffix: str) -> str:
     return f"{PG}{'/'.join(digits[:-1]) if len(digits) > 1 else '0'}/{digits}/{digits}{suffix}"
 
 
+# BOM-116 maps panel (card 2026-12-04-geography-whats-left): (file stem, Project Gutenberg number,
+# suffix) of the candidates whose authors drew their worlds on maps.
+MAPS_PANEL = (
+    ("hardy_far_from_the_madding_crowd", 107, "-0.txt"),
+    ("hardy_return_of_the_native", 122, "-0.txt"),
+    ("hardy_mayor_of_casterbridge", 143, "-0.txt"),
+    ("hardy_tess", 110, "-0.txt"),
+    ("hardy_jude", 153, "-0.txt"),
+    ("hardy_woodlanders", 482, "-0.txt"),
+    ("hardy_under_the_greenwood_tree", 2662, "-0.txt"),
+    ("hardy_trumpet_major", 2864, ".txt"),
+    ("hardy_two_on_a_tower", 3146, ".txt"),
+    ("hardy_wessex_tales", 3056, "-0.txt"),
+    ("hardy_pair_of_blue_eyes", 224, "-0.txt"),
+    ("trollope_warden", 619, ".txt"),
+    ("trollope_barchester_towers", 3409, "-0.txt"),
+    ("trollope_doctor_thorne", 3166, "-0.txt"),
+    ("trollope_framley_parsonage", 2860, "-0.txt"),
+    ("trollope_small_house_at_allington", 4599, ".txt"),
+    ("trollope_last_chronicle_of_barset", 3045, "-0.txt"),
+    ("baum_ozma_of_oz", 486, "-0.txt"),
+    ("baum_dorothy_and_the_wizard", 420, "-0.txt"),
+    ("baum_road_to_oz", 485, "-0.txt"),
+    ("baum_emerald_city_of_oz", 517, ".txt"),
+    ("baum_patchwork_girl_of_oz", 955, "-0.txt"),
+    ("baum_tik_tok_of_oz", 956, ".txt"),
+    ("baum_scarecrow_of_oz", 957, "-0.txt"),
+    ("baum_rinkitink_in_oz", 958, "-0.txt"),
+    ("baum_lost_princess_of_oz", 959, "-0.txt"),
+    ("baum_tin_woodman_of_oz", 960, ".txt"),
+    ("baum_magic_of_oz", 419, ".txt"),
+    ("baum_glinda_of_oz", 961, "-0.txt"),
+    ("cabell_jurgen", 8771, "-0.txt"),
+    ("cabell_figures_of_earth", 11639, "-0.txt"),
+    ("cabell_silver_stallion", 67744, "-0.txt"),
+    ("cabell_domnei", 9663, ".txt"),
+    ("bronte_twelve_adventurers", 73858, "-0.txt"),
+    ("dunsany_king_of_elflands_daughter", 61077, "-0.txt"),
+    ("morris_water_of_the_wondrous_isles", 8778, "-0.txt"),
+    ("morris_glittering_plain", 2565, ".txt"),
+    ("morris_child_christopher", 234, ".txt"),
+)
+
 _RECEIVED = {
     "milton_paradise_lost.txt": ("file", _pg(26, "-0.txt")),
     "swedenborg_heaven_and_hell.txt": ("file", _pg(17368, ".txt")),
@@ -966,6 +1009,9 @@ def _sources() -> list[dict]:
             ("morris_roots_of_the_mountains", 6050, "-0.txt"),
             ("eddison_worm_ouroboros", 67090, "-0.txt"),
         )],
+        # the maps panel (2026-12-04; card 2026-12-04-geography-whats-left): worlds their
+        # authors drew on maps, screened by the same direction-phrase rule before any reading
+        *[(f"{n}.txt", "geography2", "file", _pg(i, x), PD) for n, i, x in MAPS_PANEL],
         ("wp_bom_hypothetical_setting.json", "setting", "file",
          WP + "Hypothetical_setting_of_the_Book_of_Mormon", "CC BY-SA"),
     ):  # fmt: skip

@@ -143,6 +143,44 @@ but unregistered, and `tests/test_lab_sources_registered.py` fails the build on 
 | seaborn_symzonia_1820.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/seaborn_symzonia_1820.txt` | 264,054 | public domain | https://aleph.pglaf.org/5/4/4/8/54485/54485-0.txt |
 | verne_mysterious_island.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/verne_mysterious_island.txt` | 1,151,796 | public domain | https://aleph.pglaf.org/1/2/6/1268/1268-0.txt |
 | verne_off_on_a_comet.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/verne_off_on_a_comet.txt` | 600,820 | public domain | https://aleph.pglaf.org/1/3/5/1353/1353-0.txt |
+| baum_dorothy_and_the_wizard.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_dorothy_and_the_wizard.txt` | 230,567 | public domain | https://aleph.pglaf.org/4/2/420/420-0.txt |
+| baum_emerald_city_of_oz.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_emerald_city_of_oz.txt` | 298,326 | public domain | https://aleph.pglaf.org/5/1/517/517.txt |
+| baum_glinda_of_oz.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_glinda_of_oz.txt` | 218,264 | public domain | https://aleph.pglaf.org/9/6/961/961-0.txt |
+| baum_lost_princess_of_oz.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_lost_princess_of_oz.txt` | 290,178 | public domain | https://aleph.pglaf.org/9/5/959/959-0.txt |
+| baum_magic_of_oz.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_magic_of_oz.txt` | 238,521 | public domain | https://aleph.pglaf.org/4/1/419/419.txt |
+| baum_ozma_of_oz.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_ozma_of_oz.txt` | 215,310 | public domain | https://aleph.pglaf.org/4/8/486/486-0.txt |
+| baum_patchwork_girl_of_oz.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_patchwork_girl_of_oz.txt` | 312,979 | public domain | https://aleph.pglaf.org/9/5/955/955-0.txt |
+| baum_rinkitink_in_oz.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_rinkitink_in_oz.txt` | 269,038 | public domain | https://aleph.pglaf.org/9/5/958/958-0.txt |
+| baum_road_to_oz.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_road_to_oz.txt` | 219,658 | public domain | https://aleph.pglaf.org/4/8/485/485-0.txt |
+| baum_scarecrow_of_oz.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_scarecrow_of_oz.txt` | 249,505 | public domain | https://aleph.pglaf.org/9/5/957/957-0.txt |
+| baum_tik_tok_of_oz.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_tik_tok_of_oz.txt` | 292,907 | public domain | https://aleph.pglaf.org/9/5/956/956.txt |
+| baum_tin_woodman_of_oz.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/baum_tin_woodman_of_oz.txt` | 266,469 | public domain | https://aleph.pglaf.org/9/6/960/960.txt |
+| bronte_twelve_adventurers.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/bronte_twelve_adventurers.txt` | 292,250 | public domain | https://aleph.pglaf.org/7/3/8/5/73858/73858-0.txt |
+| cabell_domnei.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/cabell_domnei.txt` | 230,993 | public domain | https://aleph.pglaf.org/9/6/6/9663/9663.txt |
+| cabell_figures_of_earth.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/cabell_figures_of_earth.txt` | 434,832 | public domain | https://aleph.pglaf.org/1/1/6/3/11639/11639-0.txt |
+| cabell_jurgen.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/cabell_jurgen.txt` | 545,860 | public domain | https://aleph.pglaf.org/8/7/7/8771/8771-0.txt |
+| cabell_silver_stallion.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/cabell_silver_stallion.txt` | 445,860 | public domain | https://aleph.pglaf.org/6/7/7/4/67744/67744-0.txt |
+| dunsany_king_of_elflands_daughter.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/dunsany_king_of_elflands_daughter.txt` | 374,430 | public domain | https://aleph.pglaf.org/6/1/0/7/61077/61077-0.txt |
+| hardy_far_from_the_madding_crowd.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/hardy_far_from_the_madding_crowd.txt` | 810,679 | public domain | https://aleph.pglaf.org/1/0/107/107-0.txt |
+| hardy_jude.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/hardy_jude.txt` | 839,115 | public domain | https://aleph.pglaf.org/1/5/153/153-0.txt |
+| hardy_mayor_of_casterbridge.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/hardy_mayor_of_casterbridge.txt` | 680,659 | public domain | https://aleph.pglaf.org/1/4/143/143-0.txt |
+| hardy_pair_of_blue_eyes.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/hardy_pair_of_blue_eyes.txt` | 788,840 | public domain | https://aleph.pglaf.org/2/2/224/224-0.txt |
+| hardy_return_of_the_native.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/hardy_return_of_the_native.txt` | 819,250 | public domain | https://aleph.pglaf.org/1/2/122/122-0.txt |
+| hardy_tess.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/hardy_tess.txt` | 875,702 | public domain | https://aleph.pglaf.org/1/1/110/110-0.txt |
+| hardy_trumpet_major.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/hardy_trumpet_major.txt` | 668,050 | public domain | https://aleph.pglaf.org/2/8/6/2864/2864.txt |
+| hardy_two_on_a_tower.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/hardy_two_on_a_tower.txt` | 567,239 | public domain | https://aleph.pglaf.org/3/1/4/3146/3146.txt |
+| hardy_under_the_greenwood_tree.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/hardy_under_the_greenwood_tree.txt` | 363,305 | public domain | https://aleph.pglaf.org/2/6/6/2662/2662-0.txt |
+| hardy_wessex_tales.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/hardy_wessex_tales.txt` | 488,754 | public domain | https://aleph.pglaf.org/3/0/5/3056/3056-0.txt |
+| hardy_woodlanders.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/hardy_woodlanders.txt` | 773,808 | public domain | https://aleph.pglaf.org/4/8/482/482-0.txt |
+| morris_child_christopher.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/morris_child_christopher.txt` | 278,347 | public domain | https://aleph.pglaf.org/2/3/234/234.txt |
+| morris_glittering_plain.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/morris_glittering_plain.txt` | 269,887 | public domain | https://aleph.pglaf.org/2/5/6/2565/2565.txt |
+| morris_water_of_the_wondrous_isles.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/morris_water_of_the_wondrous_isles.txt` | 801,588 | public domain | https://aleph.pglaf.org/8/7/7/8778/8778-0.txt |
+| trollope_barchester_towers.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/trollope_barchester_towers.txt` | 1,093,002 | public domain | https://aleph.pglaf.org/3/4/0/3409/3409-0.txt |
+| trollope_doctor_thorne.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/trollope_doctor_thorne.txt` | 1,205,914 | public domain | https://aleph.pglaf.org/3/1/6/3166/3166-0.txt |
+| trollope_framley_parsonage.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/trollope_framley_parsonage.txt` | 1,178,417 | public domain | https://aleph.pglaf.org/2/8/6/2860/2860-0.txt |
+| trollope_last_chronicle_of_barset.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/trollope_last_chronicle_of_barset.txt` | 1,891,589 | public domain | https://aleph.pglaf.org/3/0/4/3045/3045-0.txt |
+| trollope_small_house_at_allington.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/trollope_small_house_at_allington.txt` | 1,430,227 | public domain | https://aleph.pglaf.org/4/5/9/4599/4599.txt |
+| trollope_warden.txt | geography2 | BOM-116 | `data/corpus/lab/sources/geography2/trollope_warden.txt` | 426,950 | public domain | https://aleph.pglaf.org/6/1/619/619.txt |
 | miller_great_isaiah_scroll | isaiah_scroll | BOM-122 | `data/private/lab/sources/isaiah_scroll` | 722,257 | copyright Fred P. Miller 2001 (all text and translation); freely offered online; private c | https://ao.net/~fmoeller/qa-tran.htm |
 | js_letter_1831_02_22_harris | js_letters | BOM-104 | `data/private/lab/sources/js_letters/js_letter_1831_02_22_harris` | 288,052 | copyright Intellectual Reserve; private, not redistributed | https://www.josephsmithpapers.org/paper-summary/letter-to-martin-harris-22-february-1831/1 |
 | js_letter_1833_05_02_partridge | js_letters | BOM-104 | `data/private/lab/sources/js_letters/js_letter_1833_05_02_partridge` | 418,807 | copyright Intellectual Reserve; private, not redistributed | https://www.josephsmithpapers.org/paper-summary/letter-to-edward-partridge-2-may-1833/1 |

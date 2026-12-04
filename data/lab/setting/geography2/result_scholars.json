@@ -1,0 +1,353 @@
+{
+ "label": "keyed by a model from the scholars' texts (simulated judging by an AI model): sonnet first, a blind second reading by opus; exploratory",
+ "texts": {
+  "sorenson_2000": {
+   "first": {
+    "passages_answered": 28,
+    "unreadable": 0,
+    "open": 0,
+    "dropped_name_not_in_passage": 1,
+    "relations": 114
+   },
+   "second": {
+    "passages_answered": 28,
+    "unreadable": 0,
+    "open": 0,
+    "dropped_name_not_in_passage": 1,
+    "relations": 179
+   },
+   "agreement": {
+    "items": 308,
+    "observed_agreement": 0.3799,
+    "kappa": 0.2714
+   },
+   "agreed_relations": 75,
+   "by_kind": {
+    "near": 19,
+    "sea": 18,
+    "neck": 3,
+    "water": 6,
+    "direction": 41,
+    "strip": 2,
+    "river": 4,
+    "higher": 12,
+    "days": 7,
+    "flows": 2
+   },
+   "kappa_passed": false,
+   "main_table": "agreed"
+  },
+  "clark_1989": {
+   "first": {
+    "passages_answered": 14,
+    "unreadable": 0,
+    "open": 0,
+    "dropped_name_not_in_passage": 0,
+    "relations": 151
+   },
+   "second": {
+    "passages_answered": 14,
+    "unreadable": 0,
+    "open": 0,
+    "dropped_name_not_in_passage": 0,
+    "relations": 189
+   },
+   "agreement": {
+    "items": 262,
+    "observed_agreement": 0.5725,
+    "kappa": 0.508
+   },
+   "agreed_relations": 120,
+   "by_kind": {
+    "neck": 4,
+    "water": 3,
+    "near": 28,
+    "direction": 53,
+    "strip": 4,
+    "days": 16,
+    "sea": 21,
+    "higher": 15,
+    "river": 6,
+    "flows": 1
+   },
+   "kappa_passed": false,
+   "main_table": "agreed"
+  }
+ },
+ "known_answer": {
+  "features": 29,
+  "found": 17,
+  "share": 0.5862,
+  "bar": 0.7,
+  "points_rebuilt": 7,
+  "points": {
+   "1_isthmus": false,
+   "2_coastlines": true,
+   "3_wilderness": false,
+   "4_valleys": true,
+   "5_river": true,
+   "6_lake": true,
+   "7_zarahemla": true,
+   "8_nephi": true,
+   "9_bountiful": false,
+   "10_cumorah": true
+  },
+  "passed": false
+ },
+ "book_table": {
+  "relations": 81,
+  "by_kind": {
+   "water": 11,
+   "river": 3,
+   "higher": 7,
+   "near": 16,
+   "direction": 18,
+   "days": 3,
+   "sea": 19,
+   "strip": 2,
+   "neck": 2
+  }
+ },
+ "scores": {
+  "sorenson_2000": {
+   "first_reading": {
+    "scholar_in_model": {
+     "relations": 114,
+     "counts": {
+      "absent, places named": 38,
+      "stated": 38,
+      "absent, a place not named": 37,
+      "other value": 1
+     },
+     "coverage": 0.3333,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    },
+    "model_in_scholar": {
+     "relations": 61,
+     "counts": {
+      "stated": 33,
+      "absent, places named": 27,
+      "other value": 1
+     },
+     "coverage": 0.541,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    },
+    "scholar_in_model_on_model_places": {
+     "relations": 77,
+     "counts": {
+      "absent, places named": 38,
+      "stated": 38,
+      "other value": 1
+     },
+     "coverage": 0.4935,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    }
+   },
+   "agreed": {
+    "scholar_in_model": {
+     "relations": 75,
+     "counts": {
+      "stated": 28,
+      "absent, a place not named": 23,
+      "absent, places named": 23,
+      "other value": 1
+     },
+     "coverage": 0.3733,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    },
+    "model_in_scholar": {
+     "relations": 48,
+     "counts": {
+      "absent, places named": 23,
+      "stated": 24,
+      "other value": 1
+     },
+     "coverage": 0.5,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    },
+    "scholar_in_model_on_model_places": {
+     "relations": 52,
+     "counts": {
+      "stated": 28,
+      "absent, places named": 23,
+      "other value": 1
+     },
+     "coverage": 0.5385,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    }
+   }
+  },
+  "clark_1989": {
+   "first_reading": {
+    "scholar_in_model": {
+     "relations": 151,
+     "counts": {
+      "stated": 44,
+      "absent, places named": 51,
+      "absent, a place not named": 55,
+      "other value": 1
+     },
+     "coverage": 0.2914,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    },
+    "model_in_scholar": {
+     "relations": 60,
+     "counts": {
+      "stated": 36,
+      "absent, places named": 22,
+      "other value": 2
+     },
+     "coverage": 0.6,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    },
+    "scholar_in_model_on_model_places": {
+     "relations": 96,
+     "counts": {
+      "stated": 44,
+      "absent, places named": 51,
+      "other value": 1
+     },
+     "coverage": 0.4583,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    }
+   },
+   "agreed": {
+    "scholar_in_model": {
+     "relations": 120,
+     "counts": {
+      "stated": 39,
+      "absent, places named": 44,
+      "absent, a place not named": 36,
+      "other value": 1
+     },
+     "coverage": 0.325,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    },
+    "model_in_scholar": {
+     "relations": 56,
+     "counts": {
+      "absent, places named": 23,
+      "stated": 33
+     },
+     "coverage": 0.5893,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    },
+    "scholar_in_model_on_model_places": {
+     "relations": 84,
+     "counts": {
+      "stated": 39,
+      "absent, places named": 44,
+      "other value": 1
+     },
+     "coverage": 0.4643,
+     "contradicted_share": 0.0,
+     "contradictions": []
+    }
+   }
+  }
+ },
+ "scholar_vs_scholar": {
+  "first_reading": {
+   "sorenson_2000_in_clark_1989": {
+    "relations": 92,
+    "counts": {
+     "absent, places named": 42,
+     "stated": 48,
+     "other value": 1,
+     "contradicted": 1
+    },
+    "coverage": 0.5217,
+    "contradicted_share": 0.0109,
+    "contradictions": [
+     {
+      "relation": [
+       "direction",
+       "manti",
+       "zeezrom",
+       "E"
+      ],
+      "refs": [
+       "Alma 56:9-10"
+      ],
+      "other": [
+       "W"
+      ],
+      "other_refs": [
+       "Alma 56:14"
+      ]
+     }
+    ]
+   },
+   "clark_1989_in_sorenson_2000": {
+    "relations": 113,
+    "counts": {
+     "stated": 48,
+     "absent, places named": 63,
+     "contradicted": 1,
+     "other value": 1
+    },
+    "coverage": 0.4248,
+    "contradicted_share": 0.0088,
+    "contradictions": [
+     {
+      "relation": [
+       "direction",
+       "manti",
+       "zeezrom",
+       "W"
+      ],
+      "refs": [
+       "Alma 56:14"
+      ],
+      "other": [
+       "E"
+      ],
+      "other_refs": [
+       "Alma 56:9-10"
+      ]
+     }
+    ]
+   }
+  },
+  "agreed": {
+   "sorenson_2000_in_clark_1989": {
+    "relations": 58,
+    "counts": {
+     "stated": 36,
+     "absent, places named": 21,
+     "other value": 1
+    },
+    "coverage": 0.6207,
+    "contradicted_share": 0.0,
+    "contradictions": []
+   },
+   "clark_1989_in_sorenson_2000": {
+    "relations": 82,
+    "counts": {
+     "stated": 38,
+     "absent, places named": 42,
+     "other value": 2
+    },
+    "coverage": 0.4634,
+    "contradicted_share": 0.0,
+    "contradictions": []
+   }
+  }
+ },
+ "scholar_vs_scholar_note": "each scholar's relations on places the other names, looked up in the other's table; the model's line to compare is model_in_scholar and scholar_in_model restricted the same way",
+ "reading_only": "the known-answer check missed its bar: the scholar tables are reported as a reading only, and no comparison is called a result",
+ "config_sha256": "c39e758dcaca699318996646cd1bcc490e3bf5eb061cb9768dda80ca0498b0c9",
+ "commit": "317ec9c8527a3f7dc404ec98fcf550467dc934ba",
+ "date": "2026-12-04"
+}

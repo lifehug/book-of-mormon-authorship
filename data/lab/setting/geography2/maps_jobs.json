@@ -1,0 +1,37 @@
+{
+ "texts": {
+  "elfland_maps": {
+   "groups": [
+    "invented"
+   ],
+   "words": 69709,
+   "windows": 212,
+   "coded_windows": 167,
+   "second": 33,
+   "fixed_place_list": 27
+  },
+  "oz_maps": {
+   "groups": [
+    "invented"
+   ],
+   "words": 49186,
+   "windows": 136,
+   "coded_windows": 62,
+   "second": 12,
+   "fixed_place_list": 23
+  }
+ },
+ "not_read_over_cap": [],
+ "not_attempted": {},
+ "questions": {
+  "first": 229,
+  "second": 45
+ },
+ "models": {
+  "first": "sonnet",
+  "second": "opus"
+ },
+ "config_sha256": "8ed0043757261b5059b22b9716e2a9708e7f5fb06691c9dc42083d310f603898",
+ "commit": "7439b6a714c6e52de6d027813177457561cc425b",
+ "date": "2026-12-04"
+}

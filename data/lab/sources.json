@@ -704,6 +704,61 @@
   "tests": "BOM-109",
   "url": "https://archive.org/download/nativeracesofpac02banc/nativeracesofpac02banc_djvu.txt"
  },
+ "baum_dorothy_and_the_wizard.txt": {
+  "bytes": 230567,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_dorothy_and_the_wizard.txt",
+  "sha256": "e3564c9bd3efa3253c1fad3a453cdac03aaeb8855334a9cfbdc84d110c098aa7",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/4/2/420/420-0.txt"
+ },
+ "baum_emerald_city_of_oz.txt": {
+  "bytes": 298326,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_emerald_city_of_oz.txt",
+  "sha256": "b56dd61b9b839813ff4438116785cfff315e95fcb72b83d825a9382ae7eca1e3",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/5/1/517/517.txt"
+ },
+ "baum_glinda_of_oz.txt": {
+  "bytes": 218264,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_glinda_of_oz.txt",
+  "sha256": "5d49d50cabe38811a30b968893ccc9143350019ee0998ba28e3da155317dcc5c",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/9/6/961/961-0.txt"
+ },
+ "baum_lost_princess_of_oz.txt": {
+  "bytes": 290178,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_lost_princess_of_oz.txt",
+  "sha256": "7b398151e6eedbea999b2eac6cecf27f3d9da8c67085c0d5915b06707483405e",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/9/5/959/959-0.txt"
+ },
+ "baum_magic_of_oz.txt": {
+  "bytes": 238521,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_magic_of_oz.txt",
+  "sha256": "d4066ac4fdcf63737c5ecd83b1b7cf50feec5fdc0e15b6c2afc6856ebb10a6a5",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/4/1/419/419.txt"
+ },
  "baum_marvelous_land_of_oz.txt": {
   "bytes": 269453,
   "date": "2026-11-22",
@@ -714,6 +769,83 @@
   "terms": "public domain",
   "tests": "BOM-116",
   "url": "https://aleph.pglaf.org/5/54/54-0.txt"
+ },
+ "baum_ozma_of_oz.txt": {
+  "bytes": 215310,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_ozma_of_oz.txt",
+  "sha256": "9a8eab4325b8e5c22cd927a552df3b8b348fe5c77566c32c9e509d9996dcc292",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/4/8/486/486-0.txt"
+ },
+ "baum_patchwork_girl_of_oz.txt": {
+  "bytes": 312979,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_patchwork_girl_of_oz.txt",
+  "sha256": "36d9b4574c181e36e67ad974579df533f45291a1ea0f3d501067fbb33ead5b33",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/9/5/955/955-0.txt"
+ },
+ "baum_rinkitink_in_oz.txt": {
+  "bytes": 269038,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_rinkitink_in_oz.txt",
+  "sha256": "031317eb1fcd02c0d9b55b3aa9fb6afcb9c25095ef8949b736ff2f068d951e02",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/9/5/958/958-0.txt"
+ },
+ "baum_road_to_oz.txt": {
+  "bytes": 219658,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_road_to_oz.txt",
+  "sha256": "b410d3d16ef9671cf7d8899d70095df56572bf34dbb431cef917f24f413d60b2",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/4/8/485/485-0.txt"
+ },
+ "baum_scarecrow_of_oz.txt": {
+  "bytes": 249505,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_scarecrow_of_oz.txt",
+  "sha256": "505efa0ed8558a9009f600b38f5260025a6d6cd37e33560d08b7191aed14ebd0",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/9/5/957/957-0.txt"
+ },
+ "baum_tik_tok_of_oz.txt": {
+  "bytes": 292907,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_tik_tok_of_oz.txt",
+  "sha256": "a0741a8ae1c30bded7ba84f265557bac2c649993e47b21c07b4170e7cc7c6369",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/9/5/956/956.txt"
+ },
+ "baum_tin_woodman_of_oz.txt": {
+  "bytes": 266469,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/baum_tin_woodman_of_oz.txt",
+  "sha256": "1251f24427e6e564cbb7b55e1f02418dcc955de60f3efd86d1896539c5f8b7d6",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/9/6/960/960.txt"
  },
  "baum_wonderful_wizard_of_oz.txt": {
   "bytes": 217558,
@@ -1034,6 +1166,17 @@
   "tests": "BOM-109 BOM-111 BOM-112 BOM-114 BOM-115",
   "url": "https://aleph.pglaf.org/1/4/9/9/14993/14993.txt"
  },
+ "bronte_twelve_adventurers.txt": {
+  "bytes": 292250,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/bronte_twelve_adventurers.txt",
+  "sha256": "aace04d4db6a188491076aa649458f0946e7c4545e1eb7d4adb5425ec4883774",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/7/3/8/5/73858/73858-0.txt"
+ },
  "brooke_emily_montague.txt": {
   "bytes": 665369,
   "date": "2026-12-04",
@@ -1203,6 +1346,50 @@
   "terms": "public domain",
   "tests": "BOM-116",
   "url": "https://aleph.pglaf.org/7/72/72-0.txt"
+ },
+ "cabell_domnei.txt": {
+  "bytes": 230993,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/cabell_domnei.txt",
+  "sha256": "ad753eb7fd5bd6f86db970673586ec4a99cf8518002bf9bd6b1ca7c498d4e0a2",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/9/6/6/9663/9663.txt"
+ },
+ "cabell_figures_of_earth.txt": {
+  "bytes": 434832,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/cabell_figures_of_earth.txt",
+  "sha256": "fa9a76c6bf994380891e5e61099c562a5aeb31d01657b7c5c091e689ac55e52b",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/1/1/6/3/11639/11639-0.txt"
+ },
+ "cabell_jurgen.txt": {
+  "bytes": 545860,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/cabell_jurgen.txt",
+  "sha256": "4cbda519a3e2deb751047b80a9f166443d3caaf6c193f047e39875eefa36bf08",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/8/7/7/8771/8771-0.txt"
+ },
+ "cabell_silver_stallion.txt": {
+  "bytes": 445860,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/cabell_silver_stallion.txt",
+  "sha256": "1dc350ea19ab530a832b7a4dc524c4117f65a04f186363778453f2eae487bf10",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/6/7/7/4/67744/67744-0.txt"
  },
  "carmack2015_past_tense_syntax.pdf": {
   "bytes": 650872,
@@ -1622,6 +1809,17 @@
   "terms": "copyright the authors; private copy",
   "tests": "BOM-107",
   "url": "https://aclanthology.org/W17-0205.pdf"
+ },
+ "dunsany_king_of_elflands_daughter.txt": {
+  "bytes": 374430,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/dunsany_king_of_elflands_daughter.txt",
+  "sha256": "9dc2cf2848ed4e317b9941163b13979c3271ae4f02867e50efa1f3b4ac0cf130",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/6/1/0/7/61077/61077-0.txt"
  },
  "dwellerontwoplan00oli": {
   "bytes": 1044065,
@@ -2142,6 +2340,127 @@
   "terms": "public domain (scan and OCR text)",
   "tests": "BOM-108 BOM-110",
   "url": "https://archive.org/details/handbookamindians02hodgrich"
+ },
+ "hardy_far_from_the_madding_crowd.txt": {
+  "bytes": 810679,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/hardy_far_from_the_madding_crowd.txt",
+  "sha256": "155f617e301b7e6561eda781d550513bb13066e3b33e22c95f6a75efb8041043",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/1/0/107/107-0.txt"
+ },
+ "hardy_jude.txt": {
+  "bytes": 839115,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/hardy_jude.txt",
+  "sha256": "001524350a3e2ab7ee89ad0123b676f7f8b5af88e3db053cc2f61b513a029f8b",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/1/5/153/153-0.txt"
+ },
+ "hardy_mayor_of_casterbridge.txt": {
+  "bytes": 680659,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/hardy_mayor_of_casterbridge.txt",
+  "sha256": "8823ea7ea359f406d998389309219968b0020ced3128bd30cf4ae09a40a55a1b",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/1/4/143/143-0.txt"
+ },
+ "hardy_pair_of_blue_eyes.txt": {
+  "bytes": 788840,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/hardy_pair_of_blue_eyes.txt",
+  "sha256": "1df88c8ad73f7bf3a87fa801edb777a26b4acea3c60cb2a669f3879da1541f2e",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/2/2/224/224-0.txt"
+ },
+ "hardy_return_of_the_native.txt": {
+  "bytes": 819250,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/hardy_return_of_the_native.txt",
+  "sha256": "03c4e1372f8cc2ccaf91909646431de5532acf12794e4c4524073fd8f9ac5e2f",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/1/2/122/122-0.txt"
+ },
+ "hardy_tess.txt": {
+  "bytes": 875702,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/hardy_tess.txt",
+  "sha256": "b26f6a144f85398484dda6b2a4b482e6388d5bb5f9c5a0a05f2b1168e5c4a05c",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/1/1/110/110-0.txt"
+ },
+ "hardy_trumpet_major.txt": {
+  "bytes": 668050,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/hardy_trumpet_major.txt",
+  "sha256": "fbf338eb75e5733607da5c8598252d3f3e264dd5794a2a25bb59201f20b46b5b",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/2/8/6/2864/2864.txt"
+ },
+ "hardy_two_on_a_tower.txt": {
+  "bytes": 567239,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/hardy_two_on_a_tower.txt",
+  "sha256": "1994f5e72ac9d621ea9b390d23a7958688e912af01222b60c64bb3052945d27d",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/3/1/4/3146/3146.txt"
+ },
+ "hardy_under_the_greenwood_tree.txt": {
+  "bytes": 363305,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/hardy_under_the_greenwood_tree.txt",
+  "sha256": "e7199034f77939a75cef1226c0b5584db772d850530190eb804b5576b9846f3b",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/2/6/6/2662/2662-0.txt"
+ },
+ "hardy_wessex_tales.txt": {
+  "bytes": 488754,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/hardy_wessex_tales.txt",
+  "sha256": "1176459e219e4c94b4872124577ed479a67b3401f22625137f636a0080f8ba74",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/3/0/5/3056/3056-0.txt"
+ },
+ "hardy_woodlanders.txt": {
+  "bytes": 773808,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/hardy_woodlanders.txt",
+  "sha256": "6b32ad4d806b4bdcb6eca23693702078bfbfd07b59f48af5568e53f974842751",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/4/8/482/482-0.txt"
  },
  "hasitzka_coptic_names.pdf": {
   "bytes": 1771983,
@@ -3547,6 +3866,28 @@
   "tests": "BOM-102",
   "url": "https://github.com/openscriptures/morphhb"
  },
+ "morris_child_christopher.txt": {
+  "bytes": 278347,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/morris_child_christopher.txt",
+  "sha256": "b9097ed298d31a5c67135f6672b11e782b8adad23900a778e1d6f261ca8f219f",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/2/3/234/234.txt"
+ },
+ "morris_glittering_plain.txt": {
+  "bytes": 269887,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/morris_glittering_plain.txt",
+  "sha256": "e732a8abe783ce4b8326444c0dad1a7ac344f90e1c5c830bbaf46220a4c96bb0",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/2/5/6/2565/2565.txt"
+ },
  "morris_roots_of_the_mountains.txt": {
   "bytes": 864278,
   "date": "2026-12-02",
@@ -3568,6 +3909,17 @@
   "terms": "public domain",
   "tests": "BOM-116",
   "url": "https://aleph.pglaf.org/2/5/5/4/25547/25547-0.txt"
+ },
+ "morris_water_of_the_wondrous_isles.txt": {
+  "bytes": 801588,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/morris_water_of_the_wondrous_isles.txt",
+  "sha256": "1919b6e32e4dbc5eed5cf3cc1eb882d207ae13e38fd12a6b33df4ce64f481abf",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/8/7/7/8778/8778-0.txt"
  },
  "moundbuildersbei00macl": {
   "bytes": 462875,
@@ -4904,6 +5256,72 @@
   "terms": "Trismegistos data services, open; robots.txt pace (one request every 3 s) kept",
   "tests": "BOM-108",
   "url": "https://www.trismegistos.org/dataservices/rdf/per/?format=json&id="
+ },
+ "trollope_barchester_towers.txt": {
+  "bytes": 1093002,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/trollope_barchester_towers.txt",
+  "sha256": "6b31ff8b15e50058af29427da4712856f8e0b4451ec8fc212240c5c80fe7e06a",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/3/4/0/3409/3409-0.txt"
+ },
+ "trollope_doctor_thorne.txt": {
+  "bytes": 1205914,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/trollope_doctor_thorne.txt",
+  "sha256": "91c4274e88d6567f76632193b548920fe64356985bb4faf071fbd05df4f3f2a0",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/3/1/6/3166/3166-0.txt"
+ },
+ "trollope_framley_parsonage.txt": {
+  "bytes": 1178417,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/trollope_framley_parsonage.txt",
+  "sha256": "d38d28d714450f0411d044d47c6d5b38e4e5d2bdff5735d3492de734a84d9ff0",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/2/8/6/2860/2860-0.txt"
+ },
+ "trollope_last_chronicle_of_barset.txt": {
+  "bytes": 1891589,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/trollope_last_chronicle_of_barset.txt",
+  "sha256": "0fa4a6af6a7558c56d3dac36c759a5124021b8b6de80bc9b846fc0d65b6ecba9",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/3/0/4/3045/3045-0.txt"
+ },
+ "trollope_small_house_at_allington.txt": {
+  "bytes": 1430227,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/trollope_small_house_at_allington.txt",
+  "sha256": "b36210cdd4056eaa6af1e36bf18f6f4904ca5bfea5a27d1d919e907620202034",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/4/5/9/4599/4599.txt"
+ },
+ "trollope_warden.txt": {
+  "bytes": 426950,
+  "date": "2026-12-04",
+  "group": "geography2",
+  "path": "data/corpus/lab/sources/geography2/trollope_warden.txt",
+  "sha256": "25e78cc8049caf4958d0256ba097146f109c850b163b8faa280a492b102c2c56",
+  "state": "fetched",
+  "terms": "public domain",
+  "tests": "BOM-116",
+  "url": "https://aleph.pglaf.org/6/1/619/619.txt"
  },
  "trueexplanationo00soutiala": {
   "bytes": 842301,
