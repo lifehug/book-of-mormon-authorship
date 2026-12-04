@@ -214,8 +214,29 @@ which the English wording was produced in that order, whoever or whatever produc
 of dictation comes from the historical record and is not tested here. And the library comparison
 is printed books by one author, not other dictated texts.
 
-**What's left.** The "whoso" and "whosoever" pair, which Metcalfe also lists (from Foster 1983).
-Eccel's figures in *Mormon Genesis* (2018), not yet compared.
+**A second habit, earlier in the spring.** Metcalfe also printed a pair that Arthur Foster noticed
+in 1983: "whosoever" and "whoso". The book uses "whosoever" in Mosiah and Alma, and "whoso" from 3
+Nephi on. Foster's counts come back, book by book, from the same modern edition he used (Alma 34
+"whosoever", for example); in the 1830 text every book is within four.
+
+Through the same comparison, this pair switches too, in dictation order and not by narrator. The
+break falls in Helaman, among Samuel the Lamanite's chapters, a little earlier in the dictation than
+the switch in Ether. Before it, "whoso" is 1.6 percent of the two words; after it, 72 percent, and
+86 percent once the Sermon on the Mount and the other long Bible quotations are set aside (they
+carry the King James "whosoever"). Dictation order beats one rate per narrator (53 against 80 on
+the same score) and printed order (94). The switch happens inside a single narrator: Mormon's own
+narration goes from "whosoever" to "whoso" as he goes from Helaman to his own book.
+
+<!-- fig:bom120b -->
+
+The revelations are too sparse to show it: "whosoever" five times before June 1829, and after it
+"whosoever" four times and "whoso" three. Metcalfe said the same.
+
+So two separate word habits change in the order the book was dictated, at two different points in
+the spring of 1829. Neither follows the narrators.
+
+**What's left.** Eccel's normalised counts in *Mormon Genesis* (2018), pages 351 to 356. They count
+the same words in the same text, so they are expected to agree; they have not been compared.
 
 ### Claimed sources, ranked (BOM-126)
 

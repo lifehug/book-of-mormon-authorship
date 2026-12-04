@@ -1,0 +1,357 @@
+{
+ "pair": {
+  "earlier": "whosoever",
+  "later": "whoso"
+ },
+ "whole": {
+  "words": 268933,
+  "printed_order": {
+   "n": 118,
+   "wherefore": 42,
+   "therefore": 76,
+   "break_block": 115,
+   "blocks": 135,
+   "share_before": 0.2424,
+   "share_after": 0.9474,
+   "sharpness": 0.7049,
+   "deviance": 36.15,
+   "deviance_per_occurrence": 0.3063,
+   "bic": 131.81
+  },
+  "dictation_order": {
+   "n": 118,
+   "wherefore": 42,
+   "therefore": 76,
+   "break_block": 68,
+   "blocks": 135,
+   "share_before": 0.0164,
+   "share_after": 0.7193,
+   "sharpness": 0.7029,
+   "deviance": 75.77,
+   "deviance_per_occurrence": 0.6421,
+   "bic": 92.19
+  },
+  "by_narrator": {
+   "groups": {
+    "small plates writers": [
+     9,
+     0,
+     1.0
+    ],
+    "Mormon": [
+     18,
+     75,
+     0.1935
+    ],
+    "Moroni": [
+     15,
+     1,
+     0.9375
+    ]
+   },
+   "bic": 113.18
+  },
+  "by_book": {
+   "1 Nephi": [
+    5,
+    0
+   ],
+   "2 Nephi": [
+    3,
+    0
+   ],
+   "Jacob": [
+    1,
+    0
+   ],
+   "Enos": [
+    0,
+    0
+   ],
+   "Jarom": [
+    0,
+    0
+   ],
+   "Omni": [
+    0,
+    0
+   ],
+   "Words of Mormon": [
+    0,
+    0
+   ],
+   "Mosiah": [
+    0,
+    21
+   ],
+   "Alma": [
+    0,
+    30
+   ],
+   "Helaman": [
+    1,
+    9
+   ],
+   "3 Nephi": [
+    17,
+    15
+   ],
+   "4 Nephi": [
+    0,
+    0
+   ],
+   "Mormon": [
+    3,
+    1
+   ],
+   "Ether": [
+    10,
+    0
+   ],
+   "Moroni": [
+    2,
+    0
+   ]
+  },
+  "verdict": {
+   "bic_dictation_break": 92.19,
+   "bic_narrator": 113.18,
+   "bic_printed_break": 131.81,
+   "order_against_narrator": "order"
+  }
+ },
+ "without_quoted_chapters": {
+  "words": 248183,
+  "printed_order": {
+   "n": 97,
+   "wherefore": 33,
+   "therefore": 64,
+   "break_block": 95,
+   "blocks": 125,
+   "share_before": 0.1324,
+   "share_after": 0.8276,
+   "sharpness": 0.6952,
+   "deviance": 44.57,
+   "deviance_per_occurrence": 0.4595,
+   "bic": 93.54
+  },
+  "dictation_order": {
+   "n": 97,
+   "wherefore": 33,
+   "therefore": 64,
+   "break_block": 67,
+   "blocks": 125,
+   "share_before": 0.0167,
+   "share_after": 0.8649,
+   "sharpness": 0.8482,
+   "deviance": 84.91,
+   "deviance_per_occurrence": 0.8754,
+   "bic": 53.2
+  },
+  "by_narrator": {
+   "groups": {
+    "small plates writers": [
+     8,
+     0,
+     1.0
+    ],
+    "Mormon": [
+     10,
+     63,
+     0.137
+    ],
+    "Moroni": [
+     15,
+     1,
+     0.9375
+    ]
+   },
+   "bic": 79.53
+  },
+  "by_book": {
+   "1 Nephi": [
+    5,
+    0
+   ],
+   "2 Nephi": [
+    2,
+    0
+   ],
+   "Jacob": [
+    1,
+    0
+   ],
+   "Enos": [
+    0,
+    0
+   ],
+   "Jarom": [
+    0,
+    0
+   ],
+   "Omni": [
+    0,
+    0
+   ],
+   "Words of Mormon": [
+    0,
+    0
+   ],
+   "Mosiah": [
+    0,
+    20
+   ],
+   "Alma": [
+    0,
+    30
+   ],
+   "Helaman": [
+    1,
+    9
+   ],
+   "3 Nephi": [
+    9,
+    4
+   ],
+   "4 Nephi": [
+    0,
+    0
+   ],
+   "Mormon": [
+    3,
+    1
+   ],
+   "Ether": [
+    10,
+    0
+   ],
+   "Moroni": [
+    2,
+    0
+   ]
+  },
+  "verdict": {
+   "bic_dictation_break": 53.2,
+   "bic_narrator": 79.53,
+   "bic_printed_break": 93.54,
+   "order_against_narrator": "order"
+  }
+ },
+ "foster_as_printed": {
+  "Mosiah": {
+   "his": [
+    20,
+    0
+   ],
+   "ours_1830": [
+    21,
+    0
+   ]
+  },
+  "Alma": {
+   "his": [
+    34,
+    0
+   ],
+   "ours_1830": [
+    30,
+    0
+   ]
+  },
+  "Helaman": {
+   "his": [
+    9,
+    1
+   ],
+   "ours_1830": [
+    9,
+    1
+   ]
+  },
+  "3 Nephi": {
+   "his": [
+    15,
+    17
+   ],
+   "ours_1830": [
+    15,
+    17
+   ]
+  },
+  "Mormon": {
+   "his": [
+    1,
+    3
+   ],
+   "ours_1830": [
+    1,
+    3
+   ]
+  },
+  "Ether": {
+   "his": [
+    0,
+    11
+   ],
+   "ours_1830": [
+    0,
+    10
+   ]
+  },
+  "Moroni": {
+   "his": [
+    0,
+    2
+   ],
+   "ours_1830": [
+    0,
+    2
+   ]
+  },
+  "1 Nephi": {
+   "his": [
+    0,
+    5
+   ],
+   "ours_1830": [
+    0,
+    5
+   ]
+  },
+  "2 Nephi": {
+   "his": [
+    0,
+    3
+   ],
+   "ours_1830": [
+    0,
+    3
+   ]
+  },
+  "Jacob": {
+   "his": [
+    0,
+    1
+   ],
+   "ours_1830": [
+    0,
+    1
+   ]
+  }
+ },
+ "revelations": {
+  "before": {
+   "therefore": 5,
+   "wherefore": 0,
+   "words": 2336,
+   "revelations": 6
+  },
+  "after": {
+   "therefore": 4,
+   "wherefore": 3,
+   "words": 10977,
+   "revelations": 26
+  }
+ },
+ "config_sha256": "a4885c5143b1f3782ad9e688f1684e2ab8309dab39731f4c74a76901b3bf45f1"
+}

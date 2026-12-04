@@ -14,6 +14,7 @@ Usage::
     python -m lab.wherefore run       # -> data/lab/reruns/mosiah_priority/result.json
     python -m lab.wherefore metcalfe  # his tables recounted -> .../mosiah_priority/metcalfe.json
     python -m lab.wherefore revelations  # his revelation column -> .../revelations.json
+    python -m lab.wherefore whoso     # Foster's whosoever/whoso, same comparison -> .../whoso.json
 """
 
 from __future__ import annotations
@@ -39,12 +40,16 @@ WORD = re.compile(r"[a-z]+")
 SMALL = {"Nephi", "Jacob", "Enos", "Jarom", "Omni", "Amaron", "Chemish", "Abinadom", "Amaleki"}
 
 
-def blocks(words: list[str], size: int) -> list[tuple[int, int]]:
-    """(wherefore, therefore) counts in consecutive blocks of ``size`` words."""
+PAIR = ("wherefore", "therefore")  # (the later word, the earlier word)
+FOSTER_PAIR = ("whoso", "whosoever")
+
+
+def blocks(words: list[str], size: int, pair: tuple[str, str] = PAIR) -> list[tuple[int, int]]:
+    """(later word, earlier word) counts in consecutive blocks of ``size`` words."""
     rows = []
     for i in range(0, len(words), size):
         part = words[i : i + size]
-        rows.append((part.count("wherefore"), part.count("therefore")))
+        rows.append((part.count(pair[0]), part.count(pair[1])))
     return rows
 
 
@@ -92,7 +97,9 @@ def grouped(groups: dict[str, tuple[int, int]]) -> dict:
     return {"groups": shares, "bic": round(-2 * ll + len(groups) * math.log(max(n, 1)), 2)}
 
 
-def bom(size: int, drop_quotes: bool, kinds: tuple[str, ...] = ("body",)) -> dict:
+def bom(
+    size: int, drop_quotes: bool, kinds: tuple[str, ...] = ("body",), pair: tuple[str, str] = PAIR
+) -> dict:
     labels = {
         r["seq"]: r for r in map(json.loads, LABELS.read_text().splitlines()) if r["kind"] in kinds
     }
@@ -115,13 +122,13 @@ def bom(size: int, drop_quotes: bool, kinds: tuple[str, ...] = ("body",)) -> dic
         g = "small plates writers" if narr in SMALL else narr
         for key, table in ((g, by_narr), (book, by_book)):
             c = table.setdefault(key, [0, 0])
-            c[0] += words.count("wherefore")
-            c[1] += words.count("therefore")
+            c[0] += words.count(pair[0])
+            c[1] += words.count(pair[1])
     # Moroni's own writing and Mormon's last words are where the two explanations part.
     return {
         "words": sum(len(p[4]) for p in paras),
-        "printed_order": one_break(blocks(seq(lambda p: p[0]), size)),
-        "dictation_order": one_break(blocks(seq(lambda p: (p[1], p[0])), size)),
+        "printed_order": one_break(blocks(seq(lambda p: p[0]), size, pair)),
+        "dictation_order": one_break(blocks(seq(lambda p: (p[1], p[0])), size, pair)),
         "by_narrator": grouped({k: tuple(v) for k, v in by_narr.items()}),
         "by_book": {k: v for k, v in by_book.items()},
     }
@@ -564,7 +571,53 @@ def metcalfe(cfg: dict) -> dict:
     }
 
 
-def revelation_rows(cfg: dict) -> list[dict]:
+# Foster 1983 as Metcalfe prints it (Figure 1, p. 409): ("whosoever", "whoso") per book, his
+# "priority of Mosiah" order.
+FOSTER = {"Mosiah": (20, 0), "Alma": (34, 0), "Helaman": (9, 1), "3 Nephi": (15, 17),
+          "Mormon": (1, 3), "Ether": (0, 11), "Moroni": (0, 2), "1 Nephi": (0, 5),
+          "2 Nephi": (0, 3), "Jacob": (0, 1)}  # fmt: skip
+
+
+def _verdict(fit: dict) -> dict:
+    d, n = fit["dictation_order"]["bic"], fit["by_narrator"]["bic"]
+    p = fit["printed_order"]["bic"]
+    return {"bic_dictation_break": d, "bic_narrator": n, "bic_printed_break": p,
+            "order_against_narrator": "order" if n - d >= 10 else "narrator" if d - n >= 10
+            else "cannot tell"}  # fmt: skip
+
+
+def whoso(cfg: dict) -> dict:
+    """Foster's pair ("whosoever" then "whoso") through the same comparison as BOM-120's pair."""
+    size = cfg["lab"]["wherefore"]["block_words"]
+    later, earlier = FOSTER_PAIR
+    res: dict = {"pair": {"earlier": earlier, "later": later}}
+    for name, drop in (("whole", False), ("without_quoted_chapters", True)):
+        fit = bom(size, drop, ("body", "synopsis"), FOSTER_PAIR)
+        res[name] = {**fit, "verdict": _verdict(fit)}
+    books = edition_books_pair(FOSTER_PAIR)
+    res["foster_as_printed"] = {
+        b: {"his": list(v), "ours_1830": [books.get(b, [0, 0])[1], books.get(b, [0, 0])[0]]}
+        for b, v in FOSTER.items()
+    }
+    rows = revelation_rows(cfg, FOSTER_PAIR)
+    w = cfg["lab"]["wherefore"]
+    res["revelations"] = revelation_periods(rows, w["revelations_cut"], w["revelations_end"])
+    return res
+
+
+def edition_books_pair(pair: tuple[str, str]) -> dict:
+    """[later, earlier] per book, all text of each book in the 1830 edition."""
+    by: dict[str, list[int]] = {}
+    for r in map(json.loads, EDITION.read_text().splitlines()):
+        if r["book"]:
+            c = by.setdefault(r["book"], [0, 0])
+            ws = WORD.findall(r["text"].lower())
+            c[0] += ws.count(pair[0])
+            c[1] += ws.count(pair[1])
+    return by
+
+
+def revelation_rows(cfg: dict, pair: tuple[str, str] = PAIR) -> list[dict]:
     """Each dated entry of Revelation Book 1 (the JSP transcript, private) with its counts of the
     two words: title, date, words, counts. Entries the study counts for another author (rule 5)
     are marked; the text itself never leaves this function."""
@@ -585,7 +638,7 @@ def revelation_rows(cfg: dict) -> list[dict]:
             continue
         words = [w.lower() for w, _ in jsp.transcript_words(s["html"] or "")]
         rows.append({"title": s["title"], "date": s["toc_date"], "words": len(words),
-                     "therefore": words.count("therefore"), "wherefore": words.count("wherefore"),
+                     "therefore": words.count(pair[1]), "wherefore": words.count(pair[0]),
                      "other_author": s["link_id"] in other})  # fmt: skip
     return rows
 
@@ -626,9 +679,19 @@ def _quantiles(xs: list[float]) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["check", "run", "metcalfe", "revelations"])
+    ap.add_argument("cmd", choices=["check", "run", "metcalfe", "revelations", "whoso"])
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd == "whoso":
+        res = whoso(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        out(OUT / "whoso.json").write_text(json.dumps(res, indent=1) + "\n")
+        for k in ("whole", "without_quoted_chapters"):
+            r = res[k]
+            print(k, r["dictation_order"]["share_before"], r["dictation_order"]["share_after"],
+                  r["verdict"])  # fmt: skip
+        print(json.dumps(res["foster_as_printed"]), json.dumps(res["revelations"]))
+        return 0
     if a.cmd == "revelations":
         res = revelations(cfg)
         res["config_sha256"] = config.sha256_of_config()

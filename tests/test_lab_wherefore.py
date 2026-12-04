@@ -82,3 +82,11 @@ def test_revelation_periods_split_and_skip_other_author():
     p = revelation_periods(rows, "1829-06-01", "1830-12-31")
     assert p["before"] == {"therefore": 2, "wherefore": 0, "words": 600, "revelations": 1}
     assert p["after"] == {"therefore": 0, "wherefore": 1, "words": 500, "revelations": 1}
+
+
+def test_blocks_count_any_pair():
+    from lab.wherefore import FOSTER_PAIR, blocks
+
+    words = ["whosoever", "x", "whoso", "whoso", "therefore", "y"]
+    assert blocks(words, 3, FOSTER_PAIR) == [(1, 1), (1, 0)]
+    assert blocks(words, 3) == [(0, 0), (0, 1)]
