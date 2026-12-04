@@ -805,14 +805,45 @@ So a Palmyra region that stood out would point to local borrowing. An ordinary o
 map as evidence, without telling the other readings apart.
 
 **Their way first.** I scored the 29 pairs as the FAIR response lists them, read through an AI
-summary of that page; Holley's own booklet is not among the sources here, and no person has
-checked the list against his map. Every pair was scored by one fixed spelling rule. Nine pass.
+summary of that page. Every pair was scored by one fixed spelling rule. Nine pass.
 Seven of the nine are Bible names, spelled the same or nearly so in both lists: Jerusalem, Jordan, Boaz, Midian,
 Ramah, Helam and Noah. The other two are Angola and Alma, both towns named after 1830 by the dates
 the response gives. Under a looser rule 24 pass. Five fail even then: Tecumseh and Teancum, Monroe
 and Moroni, Kiskiminetas and Kishkumen, Jacobsburg and Jacobugath, Ripple Lake and Ripliancum.
 Fifteen of the 29 modern names appear in gazetteers printed before 1830, and six as New York
 entries, Oneida among them.
+
+**Holley's own list, against his own maps.** A summary of a reply is a weak way to know what
+Holley printed. His third edition (1992) is posted free to read, with his list ("Modern Maps /
+Book of Mormon") and his two maps of the Great Lakes: one with the modern names, one with the
+book's names laid on the same ground. I took the list straight from his text, by rule. It has 29
+rows, and 28 of them are FAIR's pairs. FAIR's list has Midian, which Holley's printed list does
+not; Holley's has Oneida twice (the town and Oneida Castle), and spells one pair Conner and
+Comner where FAIR has Connor and Comnor.[[ref:data/lab/setting/placenames/result_holley.json]]
+
+Then the maps. Two models each read both maps and listed every name printed on them, blind to
+each other and to the list. This was a simulated reading by an AI model (sonnet, then opus), not a
+person. Both passed a plain check first: each found both lakes and all seven of the names any
+reader sees at once (Oneida, Angola, Rama, Alma, Jerusalem, Moraviantown, Tecumseh). The two
+readings agree on 28 of the 29 rows (kappa 0.93). The one difference is Morin, which one model
+read as "Morik".[[ref:data/lab/setting/placenames/result_holley.json]]
+
+Only about half of Holley's list is on his maps. Thirteen rows are on both maps by both readings
+(fourteen by opus's). The other fifteen are on the list only.
+
+| | On both of Holley's maps | On his list only |
+| --- | --- | --- |
+| Rows | 13 (14 by one reading) | 15 |
+| Pass the strict rule | Alma, Angola, Jerusalem, Rama | Boaz, Hellam, Jordan, Noah |
+| Fail even the loose rule | Kishkiminetas, Jacobsburg | Monroe, Ripple Lake, the Minonion lands |
+| The rest | Agathe, Lehigh, Moraviantown, Oneida (twice), Shiloh, Tenecum; Morin in one reading | Antrim, Antioch, Conner, Ephrem, Mantua, Minoa, Omer, Sodom |
+
+Scored by the same rule, Holley's printed list gives what FAIR's gave: 8 rows pass the strict
+rule (FAIR's 9 less Midian) and 24 the loose one. Of the 13 pairs Holley drew on his maps, four
+pass the strict rule, and three of those (Alma, Jerusalem, Rama) are Bible names or close to them.
+Two small differences come from his own spelling. He prints Tecumseh as "Tenecum (Tecumsah)",
+which brings it within the loose rule of Teancum. And his list says "Ephrem, Saint" where his map
+says "St. Ephraim".[[ref:data/lab/setting/placenames/result_holley.json]]
 
 **What I added: a count of what chance gives.** I took the book's own place names, set aside the
 147 it shares with the Bible, and kept the 57 that are its own. Then I counted how many of the 57
@@ -866,9 +897,25 @@ The period gazetteers agree under the strict rule: none of the 57 names has a cl
 the New York entries of Spafford's two gazetteers or the three national ones. Under the loose rule
 there is a lean. In two of the three national gazetteers, New York has more loose matches to the
 book's names than any other English-speaking state or country. For comparison, the four literary
-control lists (Swift, Spalding, Ossian, Spenser) put New York first in 2 of their 12 list-and-gazetteer cases, and random lists of
-Bible-sounding names in 3 to 10 draws of 100. A lean seen only under a rule that matches unrelated
-names 2 times in 1,000 is weak, and the strict rule does not show it.
+control lists (Swift, Spalding, Ossian, Spenser) put New York first in 2 of their 12 list-and-gazetteer cases.
+
+So I tested the lean on its own. I drew 1,000 lists of 57 names with no tie to New York, each
+matched to the lengths of the book's names, and ran them through the same three gazetteers and
+the same loose rule. How often does such a list put New York first in at least two of the three?
+
+| Lists of 57 names | New York first in 2 or 3 of the gazetteers | 95% range |
+| --- | --- | --- |
+| The Book of Mormon's | yes (2 of 3) | one list |
+| Invented names that sound like the Bible's | 12% of 1,000 | 11 to 15% |
+| Swift's, Spalding's, Ossian's and Spenser's coinages | 11% of 1,000 | 9 to 13% |
+| Real Bible place names | 33% of 1,000 | 30 to 36% |
+
+<!-- fig:bom110_lean -->
+
+About one list in eight does what the book's list does, with names made up from nothing in New
+York. Real Bible place names do it one time in three, because New York's towns took Bible names.
+So the lean is what chance gives under the loose rule. The strict rule does not show it at
+all.[[ref:data/lab/setting/placenames/result_lean.json]]
 
 **What it means, and what it doesn't.** As a whole, the Great Lakes map is what chance gives: the
 book's own place names match towns near Palmyra no more often than towns anywhere else, and less
@@ -877,11 +924,8 @@ local towns. It does not show where the names did come from, and it does not sep
 origin from an 1820s one that did not draw on local names. A count of this kind cannot see one or
 two real borrowings among 57 names; Oneida and Onidah is a single pair, and no count can speak to
 it. The regional comparison uses today's map, with the period gazetteers as a check, and the
-matching is spelling reduced to sound by one rule.
-
-**What's left.** Holley's own list, checked by a person against his published map. The loose-rule
-lean toward New York in the 1820s national gazetteers, tested on its own: how often does a list of
-57 unrelated names put New York first in two of three gazetteers?
+matching is spelling reduced to sound by one rule. Holley's maps were checked by two models
+reading them, not by a person.
 
 ### New Testament wording before Christ (BOM-124)
 
@@ -2343,6 +2387,108 @@ are missing too (fortress, oil, lamp, camel, incense), so the book is not simply
 inventory either. And five words name things no one can classify: cureloms, cumoms, neas, sheum
 and ziff.
 
+**A published list: Kirchhoff's.** The item list above came from a model's knowledge. A published
+list is better evidence, and there is a classic one. In 1943 Paul Kirchhoff defined Mesoamerica by
+its traits: a first group typical of Mesoamerica, a second shared with other parts of the
+Americas, and a third known by its absence. I keyed every element he prints, 91 in all, in his
+Spanish. Two models then read each one, blind to each other (simulated judging by an AI model,
+Sonnet and then Opus): is it a material thing, and what English words name it? They agreed on all
+91 (kappa 1.0): 60 are things, from the planting stick (*coa*) and the *chinampa* to cacao,
+pyrite mirrors, the obsidian-edged sword and the ball court. The rest are practices: the
+260-day count, self-sacrifice, merchants who are also spies. On the Mesoamerican reading these are the things the record's
+people had, and a translator would have given them some English name; the models were asked for
+exactly those names ("obsidian sword", "cotton armour", "chocolate", "steam bath").[[ref:data/lab/setting/inventory/result_more.json]]
+
+Kirchhoff's list is not built to place a text among four worlds, and it did not. Held out in turn,
+68 percent of the comparison texts landed in their own world, against the bar of 75; ordinary
+English books of the period drifted to the Bible's world or Mexico, because a list of Mesoamerican
+traits gives them almost nothing to go on. So the book was not placed with it. The plain count
+still works:[[ref:data/lab/setting/inventory/result_more.json]]
+
+| Texts | Kirchhoff's first group, per 10,000 words | His other two groups |
+| --- | --- | --- |
+| Native Mesoamerican texts (5) | 7.0 to 19.3 | 2.1 to 28.9 |
+| Spanish chronicles (3) | 2.3 to 6.6 | 5.8 to 14.4 |
+| Landa (Gates 1937) | 8.7 | 27.0 |
+| American writing about Indians (10) | 0.58 to 10.7 | 2.2 to 9.5 |
+| Bible and Josephus (5) | 0.22 to 1.5 | 1.2 to 3.4 |
+| **Book of Mormon** | **0.78** | **0.97** |
+
+The book's 21 mentions of Kirchhoff's typical things are all of one kind: 13 shields and 8 mentions of copper.
+Those are the models' English for his "shields with two handles" and "copper tubes for drilling
+stone", and the same plain words (shield, copper, quail, paper) give the Bible its count. Kept to the words both models gave,
+only the shields remain. On a published list, as on the model's, the book sits with the Bible and
+Josephus, below every Mesoamerican text and below Landa.
+
+<!-- fig:bom111_kirchhoff -->
+
+**Landa: a third kind of Mesoamerican text.** The native texts and the conquest chronicles named
+different things. Diego de Landa's account of Yucatán (written about 1566; William Gates's
+translation of 1937, 47,437 words without Gates's notes) is a third kind: a Spanish friar
+describing the Maya at length, their fields, houses, feasts and books. Held out of every world, it
+lands in Mesoamerica (0.44, against 0.30 for ordinary books and 0.19 for the Bible), in
+99.4 percent of resamples and in 8 of its 9 pieces. It names 23.0 New World things per
+10,000 words: inside the native texts' range (15 to 49) and above every chronicle (4.6 to
+14).[[ref:data/lab/setting/inventory/result_more.json]]
+
+Landa also sits between the two kinds the check found. A Mesoamerican profile built from Landa alone
+recognises all five native texts, though none of the three chronicles, which go to ordinary
+books. Profiles built from the native texts alone, or from the chronicles alone, both place Landa
+in Mesoamerica. So Landa sits between the two kinds, nearer the native texts. Adding him to the
+Mesoamerican world does not move the book: Bible 0.50, Mesoamerica 0.18.[[ref:data/lab/setting/inventory/result_more.json]]
+
+Tozzer's 1941 edition of Landa was read too, but its translation is printed among about a
+thousand notes, and the rule meant to drop them kept three times as many words as Gates's
+translation of the same text. It was not used.
+
+**Which of the book's things are things?** Many of the book's item words are not things in its
+own world. The fruit of the tree of life is in Lehi's dream. The vineyard is Zenos's allegory. The
+Lamb is the Lamb of God. On every reading, words like these say nothing about what the people
+had; what is left after they go should say more. If the book is an ancient record, what is left
+might fit the setting better. If it was written in the 1820s, it should stay the Bible's.
+
+So a model went through every item word in the book, 3,901 of them, passage by passage, and gave
+each the first of BOM-137's six uses that applies (simulated judging by an AI model, Sonnet): in a
+note, quoted from another book, in a vision or prophecy, a figure of speech, a name, or a thing
+the story's own people have, use, make or meet.[[ref:data/lab/setting/inventory/result_more.json]]
+
+| Use | Item words | Share |
+| --- | --- | --- |
+| A thing the people have or use | 2,119 | 54% |
+| Quoted (mostly Isaiah and Zenos) | 701 | 18% |
+| In a vision or prophecy | 644 | 17% |
+| A figure of speech | 382 | 10% |
+| A name ("the house of Israel") | 55 | 1% |
+| An editor's note | 0 | 0% |
+
+Side by side, the words that change most, and the commonest that do not:
+
+| Word | In the book | Read as a thing |
+| --- | --- | --- |
+| vineyard | 104 | 1 |
+| lamb | 79 | 1 |
+| tree | 133 | 6 |
+| fruit | 169 | 12 |
+| house | 236 | 62 |
+| city | 387 | 348 |
+| church | 258 | 212 |
+| sword | 157 | 124 |
+
+A second model (Opus) read 400 of the item words again, blind to the first reading. The two
+agreed at kappa 0.92 on the six uses and 0.96 on "thing or not", against a bar of 0.6. The
+composed check from BOM-137, 48 made-up items with known uses, went less well: 44 of 48 right,
+but only 4 of the 8 names. The model called "Cumorah", "Nephites", "Philadelphians" and
+"Mississippi" things. That misses the bar of 6 of 8 for every use, so this reading did not pass
+its own check, and the figure below rests on it. The misses all lean toward "thing", so if
+anything too much is kept.[[ref:data/lab/setting/inventory/result_more.json]]
+
+Counting only the things, the book is still closest to the Bible and Josephus: 0.39, against 0.32
+for ordinary books, 0.25 for the American writing and 0.17 for Mesoamerica. The Bible comes first
+in 96.5 percent of resamples of the item list, and in 8 of the book's 12 pieces. The comparison
+texts were not sorted. Their own vineyards and lambs still count, which pulls the Bible's profile
+away from a sorted book, and the book lands there anyway. Nothing New World appears among the
+things either, because none appeared at all.[[ref:data/lab/setting/inventory/result_more.json]]
+
 **What it means, and what it doesn't.** The book's vocabulary of things is the Bible's, with no
 New World items at all, and a translator's habit of renaming does not close the gap. That is Coe's
 point, held up across about 2,000 items instead of six, and it holds for a North American setting
@@ -2351,13 +2497,11 @@ the American writing of its own day about Indians, which names such things often
 does not show is what the people in the story had. A word is not a thing, and this compares
 vocabularies, not archaeology. A book written in Bible style has its own reason to use the Bible's
 nouns, whatever its source, and on a translation that followed Bible usage throughout, the
-stand-in test would not catch it. The item list comes from a model's knowledge, not a published
-source. Only eight texts stand for Mesoamerica, and they split by register.
-
-**What's left.** An item list from published sources rather than a model's knowledge (Kirchhoff's
-1943 list of Mesoamerican traits is one). Landa's account of the Yucatán as a third kind of
-Mesoamerican text, between the native texts and the conquest chronicles. The book's figurative
-items sorted by hand.
+stand-in test would not catch it. A published list (Kirchhoff's) gives the same picture as the model's,
+though it cannot place texts on its own. Landa, a third kind of Mesoamerican text, lands in
+Mesoamerica and leaves the book where it was. Taking out the book's visions, quotations and
+figures leaves it with the Bible too, on a sorting that a second model confirmed but that missed
+part of its composed check. Only eight texts stand for Mesoamerica, nine with Landa, and they still split by kind.
 
 ### Do the speakers have their own voices? (BOM-121)
 
@@ -3022,8 +3166,83 @@ only weakly, with kappa from 0.63 (Pellucidar) down to about zero (*The Roots of
 Morris's medieval world of dales, fords and burgs is hard to pin down even for a careful reader.
 So "this map contradicts itself" is partly the reader's uncertainty, not the author's.
 
+One more search went after the strongest case: worlds whose authors drew them on a map, and
+wrote about them at length. Hardy drew Wessex for his novels, Trollope drew Barsetshire, Baum
+printed a map of Oz in 1914, and Branwell Brontë drew the Glass Town that he and Charlotte wrote
+about as children. Cabell's Poictesme, Dunsany's Elfland and three more of Morris's worlds were
+added as long invented worlds of the same era. I screened 38 books by the same phrase count:
+eleven Wessex novels and story collections, six
+Barsetshire novels, twelve later Oz books, four of Cabell's, Charlotte Brontë's Glass Town stories,
+Dunsany's *The King of Elfland's Daughter* and three more of Morris.[[ref:data/lab/setting/geography2/maps_screen.json]]
+Only two cleared the bar: Dunsany at 3.9 phrases per 10,000 words, and *Rinkitink in Oz* at exactly
+3.5. The rest stated directions rarely. The best of Hardy managed 1.3, and Trollope's Barsetshire
+novels 0.1 to 0.4.
+
+| World | Books screened | Best screen rate (bar 3.5) | Read | Consistency statements (12 needed) |
+| --- | --- | --- | --- | --- |
+| Hardy's Wessex | 11 | 1.3 | no | not read |
+| Trollope's Barsetshire | 6 | 0.4 | no | not read |
+| Baum's Oz, later books | 12 | 3.5 | *Rinkitink in Oz* only | 9 |
+| Cabell's Poictesme | 4 | 0.8 | no | not read |
+| Brontë's Glass Town | 1 | 2.4 | no | not read |
+| Dunsany's Elfland | 1 | 3.9 | yes | 3 |
+| Morris, three more books | 3 | 2.0 | no | not read |
+
+The two that were read said almost nothing a contradiction could be counted on: *Rinkitink* gave 9
+consistency statements and Dunsany 3, with no chance to contradict in either. Two readers barely
+agreed on what they said (kappa 0.14 and 0.00; the second reading here was by opus).[[ref:data/lab/setting/geography2/result_maps_panel.json]]
+Across all three panels, still only three invented worlds have a measurable rate: Hall's southern
+continent, the later Barsoom books and *The Mysterious Island*. Six are needed. Real and invented
+maps still do not separate (AUC 0.71). This is the finding. Even worlds their authors drew on
+maps, told over hundreds of pages, do not put their geography into words densely enough to be
+caught contradicting themselves this way. The map stays on the endpaper; the story only travels
+across it.[[ref:data/lab/setting/geography2/result_maps_panel.json]]
+
 The Book of Mormon gave 29 statements, 2 chances to contradict, and no contradictions. With no
 working comparison, that cannot be called either usual or unusual.
+
+**Two scholars' readings beside the model's.** Everything above rests on one model's reading of
+the book. Two careful human readings of the same map exist and are free to read: John Sorenson's
+*Mormon's Map* (2000) and John Clark's 1989 key. Both build the map from the text alone, before
+putting it anywhere on Earth. So I turned each into a table of the same kind as the model's: every
+relation between two of the book's places that the author says the text states, such as "Manti is
+south of Zarahemla" or "the land of Nephi is up from Zarahemla". Then I asked how much of each
+scholar's table the model's own reading of the book also states, and how much it contradicts.
+
+The keying itself was done by models, not by hand: sonnet read each passage of the two scholars,
+and opus read every passage again without seeing the first answer. That is simulated judging by an
+AI model, and two checks were set on it first. The two readings had to agree (kappa of at least
+0.7), and the first reading of Clark's article had to recover at least 70 percent of his ten
+points as I had keyed them by hand earlier. Both missed. The two models agreed with a kappa of 0.51
+on Clark and 0.27 on Sorenson, whose long book argues, hedges and revises as it goes. The keying
+recovered 17 of the 29 features of Clark's ten points (59 percent) and rebuilt 7 of the 10
+points. So what follows is a reading, not a result, and it uses only the relations both models
+keyed.[[ref:data/lab/setting/geography2/result_scholars.json]]
+
+| | Sorenson, *Mormon's Map* | Clark, 1989 key |
+| --- | --- | --- |
+| Relations keyed by both models | 75 | 120 |
+| On places the model's reading also names | 52 | 84 |
+| Of those, also stated by the model | 28 (54%) | 39 (46%) |
+| Of those, contradicted by the model | 0 | 0 |
+| The model's relations on this scholar's places | 48 | 56 |
+| Of those, also stated by the scholar | 24 (50%) | 33 (59%) |
+
+The yardstick is the two scholars against each other. Of Sorenson's relations on places Clark
+names, Clark states 62 percent; of Clark's on Sorenson's places, Sorenson states 46 percent. In
+the first readings they contradict each other once: Sorenson's text, as keyed, puts the city of
+Zeezrom west of Manti and Clark's east of it, both from Alma 56. The model's reading contradicts
+neither scholar anywhere.[[ref:data/lab/setting/geography2/result_scholars.json]]
+
+<!-- fig:bom116_scholars -->
+
+So where the model's reading and the scholars' talk about the same places, the model reads the
+map much as the scholars read each other: about half of either one's relations show up in the
+other, and none is turned around. What the model misses is coverage. About a third of each
+scholar's relations involve a place the model's table never names at all (23 of Sorenson's 75,
+36 of Clark's 120). A believer who reads the map as Sorenson does and a reader who thinks the map was imagined should both expect
+this: a careful reader of a consistent text finds the same relations, whoever wrote it. The
+comparison tests the reading, not the origin.
 
 **A side fact.** It needs no reading. The open radiocarbon
 database p3k14c holds 5 dates from about 1000 BC to AD 1000 within 300 km of Tehuantepec, none near
@@ -3037,13 +3256,15 @@ reading of the book's statements that two readers agree on, and a scale at which
 picks out Palestine from the rest of the world. That applies equally to the claim that it fits
 nowhere, and it applies to the Mesoamerican and Heartland models alike. "The geography never
 contradicts itself" needs invented worlds that say enough to contradict themselves, and even
-invented worlds chosen for their geography rarely do. The book's 29 statements with no
+invented worlds chosen for their geography rarely do, nor do worlds their authors drew on maps.
+The two scholars' readings, keyed by models, share about half their relations with the model's
+reading where they talk about the same places, as they do with each other, and none is turned
+around; but the check on that keying missed its bar. The book's 29 statements with no
 contradiction stand as a fact about the book, with nothing yet to compare them to.[[ref:data/lab/setting/geography2/check.json]][[ref:data/lab/setting/geography2/result_invented_added.json]]
 
-**What's left.** A human reading of the book's geography to set beside the model's: *Mormon's
-Map* and Clark's key are two, and agreement with them would test the reading directly. Sorenson's
-Mesoamerican placements, city by city, so his model can be graded on its own terms. Invented worlds
-built with maps on purpose and described at length, as the consistency comparison needs.
+**Later phase.** Sorenson's Mesoamerican placements, city by city, so his model can be graded on its
+own terms. They are in *An Ancient American Setting for the Book of Mormon* (1985), which would
+have to be bought.
 
 ### "Secret combinations" (BOM-123)
 
