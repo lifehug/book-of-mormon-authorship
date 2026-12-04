@@ -40,8 +40,8 @@
     "accept": [
      "NONE"
     ],
-    "answer": "NONE",
-    "inside": true
+    "answer": "POSSIBLE",
+    "inside": false
    },
    {
     "case": "1 Nephi 1:14 / Revelation 15:3 (shared terminology)",
@@ -58,7 +58,7 @@
      "PROBABLE",
      "PRECISE"
     ],
-    "answer": "PRECISE",
+    "answer": "PROBABLE",
     "inside": true
    },
    {
@@ -71,7 +71,7 @@
     "inside": true
    }
   ],
-  "inside": 5,
+  "inside": 4,
   "bar": 7,
   "open": 0,
   "passed": false
@@ -80,54 +80,54 @@
  "book_sample": {
   "n": 200,
   "precise": {
-   "k": 0,
-   "share": 0.0,
+   "k": 1,
+   "share": 0.005,
    "ci95": [
-    0.0,
-    0.0188
+    0.0009,
+    0.0278
    ]
   },
   "probable": {
-   "k": 11,
-   "share": 0.055,
+   "k": 12,
+   "share": 0.06,
    "ci95": [
-    0.031,
-    0.0958
+    0.0347,
+    0.1019
    ]
   },
   "possible": {
-   "k": 30,
-   "share": 0.15,
+   "k": 38,
+   "share": 0.19,
    "ci95": [
-    0.1071,
-    0.2061
+    0.1417,
+    0.25
    ]
   },
   "none": {
-   "k": 159,
-   "share": 0.795,
+   "k": 149,
+   "share": 0.745,
    "ci95": [
-    0.7337,
-    0.8451
+    0.6804,
+    0.8004
    ]
   }
  },
  "sermon_sample": {
   "n": 100,
   "precise": {
-   "k": 45,
-   "share": 0.45,
+   "k": 47,
+   "share": 0.47,
    "ci95": [
-    0.3561,
-    0.5476
+    0.3751,
+    0.5671
    ]
   },
   "probable": {
-   "k": 13,
-   "share": 0.13,
+   "k": 15,
+   "share": 0.15,
    "ci95": [
-    0.0776,
-    0.2098
+    0.0931,
+    0.2328
    ]
   },
   "possible": {
@@ -139,32 +139,32 @@
    ]
   },
   "none": {
-   "k": 35,
-   "share": 0.35,
+   "k": 31,
+   "share": 0.31,
    "ci95": [
-    0.2636,
-    0.4475
+    0.2278,
+    0.4063
    ]
   }
  },
  "book_hits_pool": 4104,
  "book_pool_split": {
-  "precise": 0,
-  "probable": 226,
-  "possible": 616,
-  "none": 3263
+  "precise": 21,
+  "probable": 246,
+  "possible": 780,
+  "none": 3057
  },
  "second_reading": {
   "model": "opus",
   "read_by_both": 300,
   "open": 0,
-  "kappa": 0.5966,
-  "kappa_linear_weighted": 0.7701,
-  "exact_agreement": 0.77,
-  "known_inside_second_model": 6,
+  "kappa": 0.6678,
+  "kappa_linear_weighted": 0.8202,
+  "exact_agreement": 0.8033,
+  "known_inside_second_model": 5,
   "known_second_model": [
    "PRECISE",
-   "PROBABLE",
+   "POSSIBLE",
    "PROBABLE",
    "PRECISE",
    "NONE",
@@ -175,70 +175,70 @@
   "book_sample_second_model": {
    "n": 200,
    "precise": {
-    "k": 6,
-    "share": 0.03,
+    "k": 9,
+    "share": 0.045,
     "ci95": [
-     0.0138,
-     0.0639
+     0.0239,
+     0.0833
     ]
    },
    "probable": {
-    "k": 18,
-    "share": 0.09,
+    "k": 19,
+    "share": 0.095,
     "ci95": [
-     0.0577,
-     0.1378
+     0.0617,
+     0.1436
     ]
    },
    "possible": {
-    "k": 27,
-    "share": 0.135,
+    "k": 25,
+    "share": 0.125,
     "ci95": [
-     0.0945,
-     0.1893
+     0.0861,
+     0.178
     ]
    },
    "none": {
-    "k": 149,
-    "share": 0.745,
+    "k": 147,
+    "share": 0.735,
     "ci95": [
-     0.6804,
-     0.8004
+     0.6698,
+     0.7913
     ]
    }
   },
   "sermon_sample_second_model": {
    "n": 100,
    "precise": {
-    "k": 55,
-    "share": 0.55,
+    "k": 59,
+    "share": 0.59,
     "ci95": [
-     0.4524,
-     0.6439
+     0.492,
+     0.6813
     ]
    },
    "probable": {
-    "k": 11,
-    "share": 0.11,
+    "k": 7,
+    "share": 0.07,
     "ci95": [
-     0.0625,
-     0.1863
+     0.0343,
+     0.1375
     ]
    },
    "possible": {
-    "k": 8,
-    "share": 0.08,
+    "k": 7,
+    "share": 0.07,
     "ci95": [
-     0.0411,
-     0.15
+     0.0343,
+     0.1375
     ]
    },
    "none": {
-    "k": 26,
-    "share": 0.26,
+    "k": 27,
+    "share": 0.27,
     "ci95": [
-     0.184,
-     0.3537
+     0.1927,
+     0.3643
     ]
    }
   }
@@ -246,5 +246,5 @@
  "config_sha256": "ab32c720caea1d7256f8309453f915d87d39512c160a6975edfbe7ca7c92e7ee",
  "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
  "registered": true,
- "git_commit": "2c82e985ffa7ac5a435a2278659d5929b22edc4a"
+ "git_commit": "0ff18b7e2e7d75838e614f8e2692cc528b3f80cd"
 }
