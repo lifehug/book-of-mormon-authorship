@@ -1601,6 +1601,23 @@ lab:                              # the research lab (exploratory tooling; reads
     post_hoc_drop_top: 20          # POST HOC (chosen after seeing the book's counts): drop the book's most frequent items from every vector
     post_hoc_polysemous: [church, shed, wax, hide, pitch, compass, foundation, seed, fruit, flesh, flock, lamb, vineyard, chain, yoke, grave]  # POST HOC: words whose main sense in the book (and the Bible) is not the thing; dropped from every vector
     clear_share: 0.9               # the Book of Mormon is clearly closest to a world if that world is closest in at least this share of item resamples
+    whats_left:                    # BOM-111 What's left (card owner/2026-12-04-inventory-whats-left, set 2026-12-04 before any result); lab.inventory_more
+      kirchhoff_models: [sonnet, opus]   # two blind readings of every Kirchhoff trait (simulated judging by an AI model)
+      kirchhoff_batch: 12          # traits per question
+      kirchhoff_max_terms: 6       # English words or two-word phrases per trait
+      kirchhoff_kinds: [animal, plant_food, material, tool_weapon, building, clothing, other]
+      kirchhoff_terms: union       # main: union of both readings' terms; intersection is the sensitivity run
+      landa_gates_files: [5, 56]   # sacred-texts files ybac05-ybac56 = Landa's sections I-LII
+      use_model: sonnet            # figurative sorting: first reading of every item occurrence in the book
+      use_second_model: opus       # blind second reading on a seeded sample
+      use_passage_words: 400       # consecutive passages of this many words; one question per passage with items
+      use_setting: "the Americas, from about 600 BC to AD 421, as the book itself claims"
+      use_agreement_items: 400     # second reading: passages drawn by seed until at least this many items
+      use_agreement_seed: 20261204
+      use_kappa_bar: 0.6           # THING against not, second reading against the first
+      use_check_bar: 43            # BOM-137's 48 composed items through the same prompt and model
+      use_check_bar_per_use: 6
+      literal_uses: [THING]        # literal = a thing the story's own people have, use, make or meet
   warfare:                         # BOM-115 (lab; exploratory): weapons, armour, fortifications, army sizes
     window_words: 500              # war passages: consecutive windows of this many words
     seed_words: [battle, battles, army, armies, slain, siege, fought, fight, fighting, enemy, enemies, war, wars, soldier, soldiers, victory, slaughter]
