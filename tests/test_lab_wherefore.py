@@ -90,3 +90,53 @@ def test_blocks_count_any_pair():
     words = ["whosoever", "x", "whoso", "whoso", "therefore", "y"]
     assert blocks(words, 3, FOSTER_PAIR) == [(1, 1), (1, 0)]
     assert blocks(words, 3) == [(0, 0), (0, 1)]
+
+
+# Translators (`python -m lab.wherefore translators`)
+
+
+def test_cluster_ignores_a_stray_find():
+    from lab.wherefore import cluster
+
+    assert cluster([100, 120, 140, 9000], 400) == [100, 120, 140]
+    assert cluster([5], 400) == [5]
+    assert cluster([], 400) == []
+
+
+def test_locate_books_finds_planted_books_in_a_stream():
+    from lab import hebrewtranslators as H
+    from lab.wherefore import locate_books
+
+    def verses(book, n, word):
+        tag = "abcdefghij"
+        return [
+            (f"{book}.1.{i}", f"{word}{tag[i]} alpha{tag[i]}{word} beta{word}{tag[i]}".split(), [])
+            for i in range(n)
+        ]
+
+    canon = {"Aaa": verses("Aaa", 8, "red"), "Bbb": verses("Bbb", 8, "blue")}
+    # Bbb printed first: the locator follows the printed order.
+    toks = [w for b in ("Bbb", "Aaa") for v in canon[b] for w in v[1]]
+    tx = H.Text(" ".join(toks), 6)
+    t = {"first_verses": 3, "last_verses": 3, "min_found": 2, "max_spread": 400}
+    loc = {"anchors": 3, "max_candidates": 6000, "span_factor": 1.3, "min_cover": 0.5,
+           "min_context": 0.2, "context_words": 80, "context_weight": 0.5, "number_bonus": 0.15,
+           "number_reach": 20, "pad_extra": 3, "pad_cap": 12, "stem_len": 6}  # fmt: skip
+    spans, missing, _cut = locate_books(tx, canon, ["Aaa", "Bbb"], t, loc, other="")
+    assert missing == []
+    assert [b for _, _, b in spans] == ["Bbb", "Aaa"]
+    assert spans[0][0] == 0 and spans[1][1] == len(toks)
+
+
+def test_bible_fits_tells_order_from_book():
+    from lab.wherefore import bible_fits
+
+    # A switch in text order inside one book (order), against a switch exactly at a book line.
+    early = ["therefore"] * 30 + ["x"] * 170
+    late = ["wherefore"] * 30 + ["x"] * 170
+    inside = [("Gen", early * 6 + late * 6), ("Exod", late * 6)]
+    res = bible_fits(inside, 200, 10, {})["therefore_wherefore"]
+    assert res["verdict"]["order_against_book"] == "order"
+    at_line = [("Gen", early * 6), ("Exod", late * 6), ("Lev", early * 6)]
+    res = bible_fits(at_line, 200, 10, {})["therefore_wherefore"]
+    assert res["verdict"]["order_against_book"] == "book"

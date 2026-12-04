@@ -790,6 +790,34 @@ lab:                              # the research lab (exploratory tooling; reads
       tol_abs: 2                   # a (book, word) cell agrees within this many occurrences
       tol_rel: 0.03                # or this share of his count, whichever is larger
       total_tol: 0.01              # whole-book totals agree within this share of his 668 and 420
+    translators:                   # 2026-12-04 (lab; owner's yes): do translators' habits drift over one translation? card data/private/lab/owner/2026-12-04-translator-drift/card.md
+      bic_gap: 10                  # BIC difference that decides between two models (as BOM-120)
+      first_verses: 6              # an OCR Bible's book start: earliest place in the largest group of its first verses found (BOM-133's locator) ...
+      last_verses: 6               # ... and its end: latest place in the largest group of its last verses found
+      min_found: 2                 # that group holds at least this many verses ...
+      max_spread: 400              # ... lying within this many words of one another, or the book is not located
+                                   # (2026-12-04 revision after the first check failed, before any Bible was counted: was 3 and 3, median, all found verses within the spread)
+      segment_bar: 0.95            # known answer: share of words put in their true book, Young's and the King James streams located with the other's wording
+      kjv: data/kjv/kjv.jsonl      # the 1769 text: Old Testament, Apocrypha, New Testament
+      ylt: data/corpus/lab/sources/translation/ylt_txt.tar
+      companies:                   # King James companies; Wikipedia "King James Version", Translation committees table (retrieved 2026-12-04), citing Bobrick, Wide as the Waters (2001), pp. 223-44
+        first_westminster: [Gen, Exod, Lev, Num, Deut, Josh, Judg, Ruth, 1Sam, 2Sam, 1Kgs, 2Kgs]
+        first_cambridge: [1Chr, 2Chr, Ezra, Neh, Esth, Job, Ps, Prov, Eccl, Song]
+        first_oxford: [Isa, Jer, Lam, Ezek, Dan, Hos, Joel, Amos, Obad, Jonah, Mic, Nah, Hab, Zeph, Hag, Zech, Mal]
+        second_oxford: [Matt, Mark, Luke, John, Acts, Rev]
+        second_westminster: [Rom, 1Cor, 2Cor, Gal, Eph, Phil, Col, 1Thess, 2Thess, 1Tim, 2Tim, Titus, Phlm, Heb, Jas, 1Pet, 2Pet, 1John, 2John, 3John, Jude]
+        second_cambridge: [TOB, JDT, ESG, WIS, SIR, BAR, PRA, SUS, BEL, 1MA, 2MA, 1ES, PRM, 4ES]
+      texts:                       # parts in the translator's documented order where known (separate volumes by date); books within a part in printed order as located
+        king_james_1611: {translator: King James companies, year: 1611, clean: kjv, order: printed order (companies worked at once, 1604-1611)}
+        young_1862: {translator: Robert Young, year: 1862, clean: ylt, order: printed order (working order not documented)}
+        thomson_1808: {translator: Charles Thomson, year: 1808, order: printed order (Septuagint order; working order not documented), parts: [{paths: [data/corpus/lab/sources/translation/holybiblecontain01thom/text.txt, data/corpus/lab/sources/translation/holybiblecontain02thom/text.txt, data/corpus/lab/sources/translation/holybiblecontain03thom/text.txt, data/corpus/lab/sources/translation/holybiblecontain04thom/text.txt], books: all}]}
+        julia_smith_1876: {translator: Julia E. Smith, year: 1876, order: printed order (working order not documented), parts: [{paths: [data/corpus/lab/sources/translation/holybiblecon00smit/text.txt], books: all}]}
+        leeser_1853: {translator: Isaac Leeser, year: 1853, order: printed order (Hebrew canon order; working order not documented), parts: [{paths: [data/corpus/lab/sources/translation/twentyfourbookso1853lees/text.txt], books: OT}]}
+        boothroyd_1824: {translator: Benjamin Boothroyd, year: 1824, notes: heavy, order: printed order (working order not documented), parts: [{paths: [data/corpus/lab/sources/translation/ENGNFB_DBS_HS/text_1.txt, data/corpus/lab/sources/translation/ENGNFB_DBS_HS/text_2.txt, data/corpus/lab/sources/translation/ENGNFB_DBS_HS/text_3.txt], books: all}]}
+        sharpe_1865: {translator: Samuel Sharpe, year: 1865, order: printed order (working order not documented), parts: [{paths: [data/corpus/lab/sources/translation/hebrewscriptures00shar/text.txt], books: [1Sam, 2Sam, 1Kgs, 2Kgs, 1Chr, 2Chr, Ezra, Neh, Esth, Job, Ps]}]}
+        geddes_1792_1807: {translator: Alexander Geddes, year: 1792, notes: heavy, order: volumes by publication date (1792, 1797, 1807 posthumous), parts: [{year: 1792, paths: [data/corpus/internet_archive/text/bim_eighteenth-century_the-holy-bible-or-the-b_1792_1.txt], books: [Gen, Exod, Lev, Num, Deut, Josh]}, {year: 1797, paths: [data/corpus/internet_archive/text/bim_eighteenth-century_the-holy-bible-or-the-b_1792_2.txt], books: [Judg, Ruth, 1Sam, 2Sam, 1Kgs, 2Kgs, 1Chr, 2Chr]}, {year: 1807, paths: [data/corpus/institutional_books/text_gen/AH5KIN.txt], books: [Ps]}]}
+        newcome_1785_1788: {translator: William Newcome, year: 1785, notes: heavy, order: volumes by publication date (Minor Prophets 1785, Ezekiel 1788), parts: [{year: 1785, paths: [data/corpus/internet_archive/text/bim_eighteenth-century_an-attempt-towards-an-im_1785.txt], books: [Hos, Joel, Amos, Obad, Jonah, Mic, Nah, Hab, Zeph, Hag, Zech, Mal]}, {year: 1788, paths: [data/corpus/internet_archive/text/bim_eighteenth-century_an-attempt-towards-an-im_1788.txt], books: [Ezek]}]}
+        blayney_1784_1797: {translator: Benjamin Blayney, year: 1784, notes: heavy, order: volumes by publication date (Jeremiah and Lamentations 1784, Zechariah 1797), parts: [{year: 1784, paths: [data/corpus/internet_archive/text/bim_eighteenth-century_jeremiah-and-lamentation_blayney-benjamin_1784.txt], books: [Jer, Lam]}, {year: 1797, paths: [data/corpus/internet_archive/text/zechariahnewtran00blay.txt], books: [Zech]}]}
   claimed_sources:                 # BOM-126 (lab; exploratory): claimed sources looked up in the stored borrowing searches
     sources:                       # key: [catalogued author pattern, title pattern]; every matching copy is reported
       warren_history: ['^warren, mercy', 'american revolution']

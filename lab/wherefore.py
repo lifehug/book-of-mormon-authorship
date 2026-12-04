@@ -15,6 +15,8 @@ Usage::
     python -m lab.wherefore metcalfe  # his tables recounted -> .../mosiah_priority/metcalfe.json
     python -m lab.wherefore revelations  # his revelation column -> .../revelations.json
     python -m lab.wherefore whoso     # Foster's whosoever/whoso, same comparison -> .../whoso.json
+    python -m lab.wherefore translators  # translators' drift: Bibles, King James companies,
+                                         # library translations -> .../translators.json
 """
 
 from __future__ import annotations
@@ -672,6 +674,344 @@ def revelations(cfg: dict) -> dict:
     }
 
 
+# --- Translators (2026-12-04): does a translator's habit drift over one translation? Bibles by one
+# translator (many original authors), the King James by company, library translations. Card:
+# data/private/lab/owner/2026-12-04-translator-drift/card.md; settings lab.wherefore.translators.
+
+NT_OSIS = (
+    "Matt Mark Luke John Acts Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2Thess 1Tim 2Tim Titus Phlm "
+    "Heb Jas 1Pet 2Pet 1John 2John 3John Jude Rev"
+).split()
+NT_KJV = (
+    "MAT MAR LUK JOH ACT ROM 1CO 2CO GAL EPH PHI COL 1TH 2TH 1TI 2TI TIT PHM HEB JAM 1PE 2PE "
+    "1JO 2JO 3JO JUD REV"
+).split()
+PAIRS = {"therefore_wherefore": PAIR, "whosoever_whoso": FOSTER_PAIR}
+
+
+def bible_books(t: dict) -> dict[str, list[tuple[str, list[str], list[str]]]]:
+    """Book (OSIS name; the Apocrypha by its King James code) -> [(ref, King James words, Young's
+    words)] in King James order (Old Testament, Apocrypha, New Testament)."""
+    from lab import hebrewtranslators as H
+    from lab import translation2 as T2
+
+    name = {v: k for k, v in T2.KJV_CODE.items()} | dict(zip(NT_KJV, NT_OSIS, strict=True))
+    ylt = T2.ylt_verses(Path(t["ylt"])) or {}
+    res: dict[str, list] = {}
+    for line in Path(t["kjv"]).read_text().splitlines():
+        r = json.loads(line)
+        b = name.get(r["book"], r["book"])
+        ref = f"{b}.{r['chapter']}.{r['verse']}"
+        res.setdefault(b, []).append((ref, H.tokens(r["text"]), H.tokens(ylt.get(ref, ""))))
+    return res
+
+
+def testament(book: str) -> str:
+    from lab import translation2 as T2
+
+    return "OT" if book in T2.OT_OSIS else "NT" if book in NT_OSIS else "Apocrypha"
+
+
+def wanted(spec) -> list[str]:
+    from lab import translation2 as T2
+
+    if spec == "all":
+        return [*T2.OT_OSIS, *NT_OSIS]
+    return list(T2.OT_OSIS) if spec == "OT" else list(NT_OSIS) if spec == "NT" else list(spec)
+
+
+def _spec(verses: list, i: int, stem_len: int, own: str, other: str) -> dict:
+    """A verse for BOM-133's locator, its wording taken from ``own`` (and ``other``, if given);
+    neighbours only inside the book, so a book's first and last verses lean on one side."""
+    from lab import hebrewtranslators as H
+
+    pick = {"kjv": 1, "ylt": 2}
+    words = verses[i][pick[own]] or verses[i][1]
+    nb = [
+        (verses[j][pick[own]] or verses[j][1]) if 0 <= j < len(verses) else []
+        for j in (i - 1, i + 1)
+    ]
+    return {
+        "kjv": words,
+        "ylt": verses[i][pick[other]] if other else [],
+        "prev": set(H.content(nb[0], stem_len)) if i > 0 else set(),
+        "next": set(H.content(nb[1], stem_len)) if i + 1 < len(verses) else set(),
+        "number": int(verses[i][0].split(".")[2]),
+        "next_number": int(verses[i + 1][0].split(".")[2]) if i + 1 < len(verses) else 0,
+    }
+
+
+def cluster(xs: list[int], spread: int) -> list[int]:
+    """The largest run of sorted positions lying within ``spread`` of one another (earliest wins
+    a tie): one stray find elsewhere in the text does not lose the book."""
+    xs, best = sorted(xs), []
+    for i in range(len(xs)):
+        j = i
+        while j + 1 < len(xs) and xs[j + 1] - xs[i] <= spread:
+            j += 1
+        if j - i + 1 > len(best):
+            best = xs[i : j + 1]
+    return best
+
+
+def locate_books(tx, canon: dict, books: list[str], t: dict, loc: dict, own="kjv", other="ylt"):
+    """Each book's (start, end) token positions in ``tx``, from its first and last verses found;
+    sorted by start; an end running past the next start is cut there. Books not located are
+    listed, never guessed."""
+    from lab import hebrewtranslators as H
+
+    found, missing = [], []
+    for b in books:
+        vs = canon.get(b)
+        if not vs:
+            missing.append(b)
+            continue
+        ends = []
+        for idx, side in ((range(min(t["first_verses"], len(vs))), 0),
+                          (range(max(0, len(vs) - t["last_verses"]), len(vs)), 1)):  # fmt: skip
+            got = []
+            for i in idx:
+                hit = H.locate(tx, _spec(vs, i, tx.n, own, other), loc)
+                if hit["found"]:
+                    got.append(hit["span"][side])
+            group = cluster(got, t["max_spread"])
+            ok = len(group) >= t["min_found"]
+            ends.append((group[-1] if side else group[0]) if ok else None)
+        if ends[0] is None or ends[1] is None or ends[1] <= ends[0]:
+            missing.append(b)
+        else:
+            found.append([ends[0], ends[1], b])
+    found.sort()
+    cut = 0
+    for k in range(len(found) - 1):
+        if found[k][1] > found[k + 1][0]:
+            found[k][1] = found[k + 1][0]
+            cut += 1
+    found = [f for f in found if f[1] > f[0]]
+    return [(a, e, b) for a, e, b in found], missing, cut
+
+
+def segment_check(canon: dict, t: dict, loc: dict) -> dict:
+    """Known answer: the canonical books flattened to one stream with no verse numbers, located
+    with the other version's wording only; the share of words put in their true book."""
+    from lab import hebrewtranslators as H
+
+    res = {}
+    for stream, words_from in (("ylt", "kjv"), ("kjv", "ylt")):
+        pick = {"kjv": 1, "ylt": 2}[stream]
+        toks, truth = [], []
+        books = [b for b in wanted("all") if b in canon]
+        for b in books:
+            for v in canon[b]:
+                toks += v[pick]
+                truth += [b] * len(v[pick])
+        tx = H.Text("", loc["stem_len"])
+        tx.toks = toks
+        tx.stems = [H.stem(x, loc["stem_len"]) for x in toks]
+        tx.where = {}
+        for i, s in enumerate(tx.stems):
+            tx.where.setdefault(s, []).append(i)
+        tx.size = max(len(toks), 1)
+        spans, missing, cut = locate_books(tx, canon, books, t, loc, own=words_from, other="")
+        right = sum(sum(1 for i in range(a, e) if truth[i] == b) for a, e, b in spans)
+        res[stream] = {"located_with": words_from, "words": len(toks), "books": len(books),
+                       "located": len(spans), "missing": missing, "ends_cut": cut,
+                       "share_right": round(right / max(len(toks), 1), 4)}  # fmt: skip
+    res["passed"] = all(res[s]["share_right"] >= t["segment_bar"] for s in ("ylt", "kjv"))
+    return res
+
+
+def bible_fits(books: list[tuple[str, list[str]]], size: int, gap: float, target: dict,
+               companies: dict | None = None, min_pair: int = 0) -> dict:  # fmt: skip
+    """Per pair: one break in text order against one rate per book (and testament, company), the
+    break's place, and the same inside each testament."""
+    res: dict = {"words": sum(len(w) for _, w in books)}
+    for key, pair in PAIRS.items():
+        seq = [x for _, ws in books for x in ws]
+        fit = one_break(blocks(seq, size, pair))
+        counts = {b: (w.count(pair[0]), w.count(pair[1])) for b, w in books}
+        by = {"book": grouped(counts)}
+        tst: dict[str, list[int]] = {}
+        for b, c in counts.items():
+            x = tst.setdefault(testament(b), [0, 0])
+            x[0], x[1] = x[0] + c[0], x[1] + c[1]
+        by["testament"] = grouped({k: tuple(v) for k, v in tst.items()})
+        if companies:
+            comp = {b: c for c, bs in companies.items() for b in bs}
+            cc: dict[str, list[int]] = {}
+            for b, c in counts.items():
+                x = cc.setdefault(comp.get(b, "none"), [0, 0])
+                x[0], x[1] = x[0] + c[0], x[1] + c[1]
+            by["company"] = grouped({k: tuple(v) for k, v in cc.items()})
+        row: dict = {"order": fit, "by": by, "counts": {b: list(c) for b, c in counts.items()}}
+        if fit.get("break_block") is not None:
+            at, run_ = fit["break_block"] * size, 0
+            for b, w in books:
+                run_ += len(w)
+                if run_ > at:
+                    row["break_in_book"] = b
+                    break
+        row["verdict"] = {
+            f"order_against_{k}": _decide(fit.get("bic"), v["bic"], gap, k)
+            for k, v in by.items()
+            if fit.get("bic") is not None
+        }
+        tgt = target.get(key)
+        row["enough"] = fit["n"] >= min_pair
+        row["as_sharp_and_strong_as_bom"] = bool(
+            tgt
+            and row["enough"]
+            and fit.get("sharpness", 0) >= tgt["sharpness"]
+            and fit.get("deviance_per_occurrence", 0) >= tgt["deviance_per_occurrence"]
+        )
+        inside = {}
+        for part in ("OT", "Apocrypha", "NT"):
+            sub = [(b, w) for b, w in books if testament(b) == part]
+            ws = [x for _, part_ws in sub for x in part_ws]
+            n = sum(ws.count(p) for p in pair)
+            if len(sub) < 2:
+                continue
+            f = one_break(blocks(ws, size, pair))
+            g = grouped({b: counts[b] for b, _ in sub})
+            inside[part] = {"n": n, "order": f, "book_bic": g["bic"],
+                            "verdict": _decide(f.get("bic"), g["bic"], gap, "book")}  # fmt: skip
+        row["inside_testament"] = inside
+        res[key] = row
+    return res
+
+
+def _decide(order_bic: float | None, other_bic: float, gap: float, name: str) -> str:
+    if order_bic is None:
+        return "no break"
+    return "order" if other_bic - order_bic >= gap else name if order_bic - other_bic >= gap else (
+        "cannot tell")  # fmt: skip
+
+
+def _bom_targets() -> dict:
+    """The Book of Mormon's dictation-order fits (BOM-120's stored results) for both pairs."""
+    res = {}
+    r = json.loads((OUT / "result.json").read_text())
+    res["therefore_wherefore"] = r["book_of_mormon"]["dictation_order"]
+    if (OUT / "whoso.json").exists():
+        res["whosoever_whoso"] = json.loads((OUT / "whoso.json").read_text())["whole"][
+            "dictation_order"
+        ]
+    return res
+
+
+def bible_text(name: str, spec: dict, canon: dict, t: dict, loc: dict, fix) -> dict:
+    """One translator's Bible: located book by book (OCR) or read by reference (clean)."""
+    from lab import hebrewtranslators as H
+
+    meta = {k: spec[k] for k in ("translator", "year", "order") if k in spec}
+    meta["notes"] = spec.get("notes")
+    if spec.get("clean"):
+        pick = {"kjv": 1, "ylt": 2}[spec["clean"]]
+        books = [
+            (b, [w for v in vs for w in v[pick] if not w.isdigit()]) for b, vs in canon.items()
+        ]
+        books = [(b, w) for b, w in books if w]
+        return {**meta, "books": books, "located": [b for b, _ in books], "missing": []}
+    books, missing, parts = [], [], []
+    for part in spec["parts"]:
+        text = H.read_text({"paths": part["paths"]})
+        if text is None:
+            return {**meta, "unreadable": True}
+        tx = H.Text(text, loc["stem_len"], fix)
+        spans, miss, cut = locate_books(tx, canon, wanted(part["books"]), t, loc)
+        missing += miss
+        parts.append({"year": part.get("year"), "tokens": tx.size, "located": len(spans),
+                      "missing": miss, "ends_cut": cut,
+                      "spans": [[a, e, b] for a, e, b in spans]})  # fmt: skip
+        for a, e, b in spans:
+            books.append((b, [w for w in tx.toks[a:e] if not w.isdigit()]))
+    return {**meta, "books": books, "located": [b for b, _ in books], "missing": missing,
+            "parts": parts}  # fmt: skip
+
+
+def library_translations(cfg: dict, targets: dict) -> dict:
+    """BOM-102's labelled set (translations, and their matched originals), long works only: the
+    same one-break fit for each pair, and how many are as sharp and strong as the book."""
+    from lab import translation as T1
+
+    w = cfg["lab"]["wherefore"]
+    rows = [r for r in T1.labelled(cfg) if (r["words"] or 0) >= w["min_words"]]
+    res: dict = {}
+    for label, side in ((1, "translations"), (0, "matched_originals")):
+        got = {k: [] for k in PAIRS}
+        unreadable = 0
+        for r in (x for x in rows if x["label"] == label):
+            text = T1._text_of_id(r["work_id"])
+            if text is None:
+                unreadable += 1
+                continue
+            ws = WORD.findall(text.lower())
+            for key, pair in PAIRS.items():
+                fit = one_break(blocks(ws, w["block_words"], pair))
+                if fit["n"] >= w["min_pair"]:
+                    got[key].append({"work_id": r["work_id"], "year": r["year"],
+                                     "lang": r["lang"], **fit})  # fmt: skip
+        side_res = {"works": sum(1 for x in rows if x["label"] == label), "unreadable": unreadable}
+        for key, fits in got.items():
+            tgt = targets.get(key)
+            sharp = [
+                f
+                for f in fits
+                if tgt
+                and f["sharpness"] >= tgt["sharpness"]
+                and f["deviance_per_occurrence"] >= tgt["deviance_per_occurrence"]
+            ]
+            side_res[key] = {
+                "with_enough_occurrences": len(fits),
+                "as_sharp_and_strong": len(sharp),
+                "share": round(len(sharp) / max(len(fits), 1), 4),
+                "as_sharp_work_ids": [f["work_id"] for f in sharp],
+                "sharpness_quantiles": _quantiles([f["sharpness"] for f in fits]),
+                "fits": fits,
+            }
+        res[side] = side_res
+    base = json.loads((OUT / "result.json").read_text())["library"]
+    keys = ("with_enough_occurrences", "as_sharp_and_strong", "share")
+    res["bom120_originals"] = {"therefore_wherefore": {k: base[k] for k in keys}}
+    return res
+
+
+def translators(cfg: dict, library: bool = True) -> dict:
+    from lab import hebrewtranslators as H
+
+    w = cfg["lab"]["wherefore"]
+    t, loc = w["translators"], cfg["lab"]["hebrew_translators"]["locator"]
+    hw = cfg["lab"]["hebrew_translators"]
+    canon = bible_books(t)
+    targets = _bom_targets()
+    res: dict = {"settings": t, "bom_targets": {k: {x: v[x] for x in ("sharpness",
+                 "deviance_per_occurrence", "share_before", "share_after")}
+                 for k, v in targets.items()}}  # fmt: skip
+    res["known_answer"] = segment_check(canon, t, loc)
+    fix = H.long_s(H.load_reader(hw).counts, hw["ocr"]["long_s_ratio"])
+    res["bibles"] = {}
+    for name, spec in t["texts"].items():
+        if not spec.get("clean") and not res["known_answer"]["passed"]:
+            res["bibles"][name] = {"skipped": "the segmenter's known-answer check failed"}
+            continue
+        b = bible_text(name, spec, canon, t, loc, fix)
+        if b.get("unreadable"):
+            res["bibles"][name] = b
+            continue
+        books = b.pop("books")
+        comp = t["companies"] if spec.get("clean") == "kjv" else None
+        res["bibles"][name] = {
+            **b,
+            "words_per_book": {bk: len(ws) for bk, ws in books},
+            "kjv_words_per_book": {bk: sum(len(v[1]) for v in canon[bk]) for bk, _ in books},
+            **bible_fits(books, w["block_words"], t["bic_gap"], targets, comp, w["min_pair"]),
+        }
+        print(name, len(books), "books", {k: res["bibles"][name][k]["verdict"] for k in PAIRS})
+    if library:
+        res["library"] = library_translations(cfg, targets)
+    return res
+
+
 def _quantiles(xs: list[float]) -> dict:
     xs = sorted(xs)
     return {q: xs[min(len(xs) - 1, int(len(xs) * q / 100))] for q in (50, 90, 95, 99)} if xs else {}
@@ -679,9 +1019,21 @@ def _quantiles(xs: list[float]) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["check", "run", "metcalfe", "revelations", "whoso"])
+    ap.add_argument(
+        "cmd", choices=["check", "run", "metcalfe", "revelations", "whoso", "translators"]
+    )
+    ap.add_argument("--no-library", action="store_true", help="translators: Bibles only")
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd == "translators":
+        res = translators(cfg, library=not a.no_library)
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        out(OUT / "translators.json").write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps(res["known_answer"], indent=1))
+        return 0
     if a.cmd == "whoso":
         res = whoso(cfg)
         res["config_sha256"] = config.sha256_of_config()
