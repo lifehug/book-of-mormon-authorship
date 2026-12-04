@@ -1,0 +1,2150 @@
+{
+ "judging": "simulated judging by an AI model (lab.judge, model sonnet); the Book of Mormon is not named in the question",
+ "card": "data/private/lab/owner/2026-12-04-isaiah-witnesses/card.md",
+ "real_changes": 523,
+ "made_up_changes": 458,
+ "thomson_locator": {
+  "verses": 1292,
+  "in_order": 1076,
+  "share": 0.8328,
+  "bar": 0.9,
+  "passed": false,
+  "used": false,
+  "why": "missed the 90% in-order bar twice (card addenda A1, A2); Brenton's numbered Septuagint is the Greek witness instead"
+ },
+ "located": {
+  "brenton": {
+   "real": {
+    "asked": 428,
+    "not_located": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     23,
+     24,
+     25,
+     26,
+     27,
+     74,
+     78,
+     122,
+     124,
+     125,
+     126,
+     156,
+     163,
+     164,
+     190,
+     191,
+     192,
+     216,
+     217,
+     218,
+     219,
+     220,
+     221,
+     222,
+     223,
+     224,
+     225,
+     226,
+     227,
+     228,
+     233,
+     235,
+     236,
+     237,
+     238,
+     245,
+     246,
+     247,
+     263,
+     298,
+     299,
+     300,
+     301,
+     305,
+     333,
+     334,
+     335,
+     338,
+     339,
+     355,
+     361,
+     366,
+     367,
+     368,
+     369,
+     370,
+     371,
+     376,
+     377,
+     379,
+     381,
+     388,
+     392,
+     396,
+     397,
+     398,
+     401,
+     402,
+     403,
+     409,
+     431,
+     432,
+     433,
+     434,
+     435,
+     453,
+     454,
+     455,
+     456,
+     457,
+     458,
+     459,
+     483,
+     484,
+     485,
+     509,
+     514,
+     521
+    ]
+   },
+   "made_up": {
+    "asked": 351,
+    "not_located": [
+     2,
+     7,
+     9,
+     10,
+     20,
+     21,
+     24,
+     29,
+     45,
+     52,
+     54,
+     62,
+     65,
+     66,
+     69,
+     81,
+     82,
+     84,
+     86,
+     87,
+     95,
+     101,
+     107,
+     108,
+     113,
+     116,
+     144,
+     147,
+     170,
+     174,
+     179,
+     186,
+     188,
+     192,
+     195,
+     198,
+     201,
+     203,
+     204,
+     205,
+     213,
+     217,
+     223,
+     225,
+     239,
+     249,
+     251,
+     256,
+     257,
+     258,
+     261,
+     264,
+     269,
+     283,
+     290,
+     296,
+     301,
+     302,
+     306,
+     317,
+     319,
+     320,
+     322,
+     323,
+     330,
+     343,
+     344,
+     346,
+     355,
+     356,
+     358,
+     359,
+     364,
+     374,
+     376,
+     392,
+     394,
+     397,
+     398,
+     407,
+     408,
+     425,
+     428,
+     430,
+     433,
+     435,
+     437,
+     443,
+     447,
+     448,
+     449,
+     450,
+     456,
+     462,
+     468,
+     475,
+     476,
+     481,
+     486,
+     490,
+     498,
+     501,
+     502,
+     506,
+     507,
+     514,
+     515
+    ]
+   },
+   "known": {
+    "asked": 9,
+    "not_located": []
+   }
+  },
+  "miller": {
+   "real": {
+    "asked": 493,
+    "not_located": [
+     78,
+     138,
+     139,
+     184,
+     185,
+     204,
+     205,
+     207,
+     235,
+     236,
+     237,
+     238,
+     240,
+     250,
+     253,
+     372,
+     375,
+     391,
+     427,
+     428,
+     477,
+     478,
+     483,
+     484,
+     485,
+     487,
+     488,
+     501,
+     502,
+     503
+    ]
+   },
+   "made_up": {
+    "asked": 433,
+    "not_located": [
+     36,
+     41,
+     54,
+     62,
+     65,
+     81,
+     107,
+     110,
+     115,
+     133,
+     201,
+     203,
+     249,
+     277,
+     290,
+     306,
+     319,
+     343,
+     408,
+     410,
+     435,
+     449,
+     462,
+     481,
+     517
+    ]
+   },
+   "known": {
+    "asked": 10,
+    "not_located": []
+   }
+  }
+ },
+ "witnesses": {
+  "brenton": {
+   "check": {
+    "known_positives": 9,
+    "known_answered_second": 1.0,
+    "made_up_answered_not_second": 0.9316,
+    "bars": {
+     "known_second": 0.8,
+     "made_up_not_second": 0.9
+    },
+    "open": 0,
+    "passed": true
+   },
+   "all": {
+    "real": {
+     "asked": 428,
+     "answered": 428,
+     "second": 75,
+     "kjv": 161,
+     "neither": 192,
+     "share": 0.1752
+    },
+    "made_up": {
+     "asked": 351,
+     "answered": 351,
+     "second": 24,
+     "kjv": 167,
+     "neither": 160,
+     "share": 0.0684
+    },
+    "p_real_above_made_up": 4e-06
+   },
+   "by_kind": {
+    "changed": {
+     "real": {
+      "asked": 200,
+      "answered": 200,
+      "second": 28,
+      "kjv": 72,
+      "neither": 100,
+      "share": 0.14
+     },
+     "made_up": {
+      "asked": 159,
+      "answered": 159,
+      "second": 5,
+      "kjv": 79,
+      "neither": 75,
+      "share": 0.0314
+     },
+     "p_real_above_made_up": 0.000224
+    },
+    "dropped": {
+     "real": {
+      "asked": 118,
+      "answered": 118,
+      "second": 31,
+      "kjv": 46,
+      "neither": 41,
+      "share": 0.2627
+     },
+     "made_up": {
+      "asked": 93,
+      "answered": 93,
+      "second": 16,
+      "kjv": 40,
+      "neither": 37,
+      "share": 0.172
+     },
+     "p_real_above_made_up": 0.079267
+    },
+    "added": {
+     "real": {
+      "asked": 110,
+      "answered": 110,
+      "second": 16,
+      "kjv": 43,
+      "neither": 51,
+      "share": 0.1455
+     },
+     "made_up": {
+      "asked": 99,
+      "answered": 99,
+      "second": 3,
+      "kjv": 48,
+      "neither": 48,
+      "share": 0.0303
+     },
+     "p_real_above_made_up": 0.003045
+    }
+   },
+   "by_italic": {
+    "italic": {
+     "real": {
+      "asked": 109,
+      "answered": 109,
+      "second": 30,
+      "kjv": 36,
+      "neither": 43,
+      "share": 0.2752
+     },
+     "made_up": {
+      "asked": 84,
+      "answered": 84,
+      "second": 12,
+      "kjv": 32,
+      "neither": 40,
+      "share": 0.1429
+     },
+     "p_real_above_made_up": 0.019872
+    },
+    "not_italic": {
+     "real": {
+      "asked": 319,
+      "answered": 319,
+      "second": 45,
+      "kjv": 125,
+      "neither": 149,
+      "share": 0.1411
+     },
+     "made_up": {
+      "asked": 267,
+      "answered": 267,
+      "second": 12,
+      "kjv": 135,
+      "neither": 120,
+      "share": 0.0449
+     },
+     "p_real_above_made_up": 5e-05
+    }
+   },
+   "webster_control": {
+    "webster": {
+     "asked": 231,
+     "answered": 231,
+     "second": 33,
+     "kjv": 29,
+     "neither": 169,
+     "share": 0.1429
+    },
+    "p_real_above_webster": 0.168415,
+    "p_webster_above_made_up": 0.002678
+   },
+   "real_second": [
+    8,
+    40,
+    43,
+    62,
+    67,
+    68,
+    73,
+    81,
+    82,
+    105,
+    107,
+    110,
+    116,
+    130,
+    149,
+    151,
+    153,
+    158,
+    174,
+    195,
+    198,
+    214,
+    231,
+    232,
+    242,
+    243,
+    248,
+    254,
+    256,
+    258,
+    261,
+    264,
+    269,
+    275,
+    288,
+    291,
+    297,
+    303,
+    309,
+    311,
+    313,
+    314,
+    316,
+    319,
+    337,
+    341,
+    343,
+    350,
+    352,
+    382,
+    393,
+    405,
+    408,
+    413,
+    414,
+    415,
+    418,
+    421,
+    425,
+    428,
+    438,
+    439,
+    440,
+    441,
+    462,
+    463,
+    471,
+    472,
+    480,
+    493,
+    496,
+    497,
+    498,
+    508,
+    515
+   ]
+  },
+  "miller": {
+   "check": {
+    "known_positives": 10,
+    "known_answered_second": 1.0,
+    "made_up_answered_not_second": 0.903,
+    "bars": {
+     "known_second": 0.8,
+     "made_up_not_second": 0.9
+    },
+    "open": 0,
+    "passed": true
+   },
+   "all": {
+    "real": {
+     "asked": 493,
+     "answered": 493,
+     "second": 82,
+     "kjv": 298,
+     "neither": 113,
+     "share": 0.1663
+    },
+    "made_up": {
+     "asked": 433,
+     "answered": 433,
+     "second": 42,
+     "kjv": 301,
+     "neither": 90,
+     "share": 0.097
+    },
+    "p_real_above_made_up": 0.001266
+   },
+   "by_kind": {
+    "changed": {
+     "real": {
+      "asked": 234,
+      "answered": 234,
+      "second": 32,
+      "kjv": 126,
+      "neither": 76,
+      "share": 0.1368
+     },
+     "made_up": {
+      "asked": 196,
+      "answered": 196,
+      "second": 12,
+      "kjv": 124,
+      "neither": 60,
+      "share": 0.0612
+     },
+     "p_real_above_made_up": 0.007094
+    },
+    "dropped": {
+     "real": {
+      "asked": 132,
+      "answered": 132,
+      "second": 35,
+      "kjv": 87,
+      "neither": 10,
+      "share": 0.2652
+     },
+     "made_up": {
+      "asked": 117,
+      "answered": 117,
+      "second": 24,
+      "kjv": 76,
+      "neither": 17,
+      "share": 0.2051
+     },
+     "p_real_above_made_up": 0.167975
+    },
+    "added": {
+     "real": {
+      "asked": 127,
+      "answered": 127,
+      "second": 15,
+      "kjv": 85,
+      "neither": 27,
+      "share": 0.1181
+     },
+     "made_up": {
+      "asked": 120,
+      "answered": 120,
+      "second": 6,
+      "kjv": 101,
+      "neither": 13,
+      "share": 0.05
+     },
+     "p_real_above_made_up": 0.044183
+    }
+   },
+   "by_italic": {
+    "italic": {
+     "real": {
+      "asked": 126,
+      "answered": 126,
+      "second": 29,
+      "kjv": 70,
+      "neither": 27,
+      "share": 0.2302
+     },
+     "made_up": {
+      "asked": 111,
+      "answered": 111,
+      "second": 18,
+      "kjv": 70,
+      "neither": 23,
+      "share": 0.1622
+     },
+     "p_real_above_made_up": 0.12552
+    },
+    "not_italic": {
+     "real": {
+      "asked": 367,
+      "answered": 367,
+      "second": 53,
+      "kjv": 228,
+      "neither": 86,
+      "share": 0.1444
+     },
+     "made_up": {
+      "asked": 322,
+      "answered": 322,
+      "second": 24,
+      "kjv": 231,
+      "neither": 67,
+      "share": 0.0745
+     },
+     "p_real_above_made_up": 0.002439
+    }
+   },
+   "webster_control": {
+    "webster": {
+     "asked": 272,
+     "answered": 272,
+     "second": 85,
+     "kjv": 54,
+     "neither": 133,
+     "share": 0.3125
+    },
+    "p_real_above_webster": 0.999999,
+    "p_webster_above_made_up": 0.0
+   },
+   "real_second": [
+    14,
+    15,
+    17,
+    20,
+    21,
+    25,
+    39,
+    40,
+    41,
+    58,
+    62,
+    72,
+    73,
+    81,
+    82,
+    86,
+    99,
+    100,
+    119,
+    135,
+    137,
+    148,
+    163,
+    173,
+    175,
+    180,
+    198,
+    199,
+    208,
+    216,
+    221,
+    222,
+    229,
+    231,
+    233,
+    246,
+    248,
+    249,
+    255,
+    275,
+    284,
+    286,
+    291,
+    297,
+    299,
+    303,
+    313,
+    318,
+    319,
+    320,
+    322,
+    327,
+    334,
+    343,
+    346,
+    352,
+    381,
+    390,
+    396,
+    404,
+    414,
+    416,
+    417,
+    421,
+    425,
+    426,
+    438,
+    444,
+    448,
+    451,
+    467,
+    471,
+    476,
+    480,
+    486,
+    490,
+    492,
+    494,
+    496,
+    498,
+    509,
+    515
+   ]
+  }
+ },
+ "real_second_in_both": [
+  {
+   "rid": 40,
+   "ref": "48:13",
+   "kind": "changed",
+   "kjv": "when",
+   "new": "and"
+  },
+  {
+   "rid": 62,
+   "ref": "49:4",
+   "kind": "dropped",
+   "kjv": "yet",
+   "new": ""
+  },
+  {
+   "rid": 73,
+   "ref": "49:10",
+   "kind": "changed",
+   "kjv": "nor",
+   "new": "or the"
+  },
+  {
+   "rid": 81,
+   "ref": "49:18",
+   "kind": "changed",
+   "kjv": "thee",
+   "new": "even"
+  },
+  {
+   "rid": 82,
+   "ref": "49:18",
+   "kind": "dropped",
+   "kjv": "doeth",
+   "new": ""
+  },
+  {
+   "rid": 198,
+   "ref": "2:20",
+   "kind": "dropped",
+   "kjv": "each one",
+   "new": ""
+  },
+  {
+   "rid": 231,
+   "ref": "3:14",
+   "kind": "added",
+   "kjv": "",
+   "new": "and"
+  },
+  {
+   "rid": 248,
+   "ref": "4:3",
+   "kind": "dropped",
+   "kjv": "he that",
+   "new": ""
+  },
+  {
+   "rid": 275,
+   "ref": "5:24",
+   "kind": "dropped",
+   "kjv": "so",
+   "new": ""
+  },
+  {
+   "rid": 291,
+   "ref": "6:7",
+   "kind": "changed",
+   "kjv": "hath",
+   "new": "has"
+  },
+  {
+   "rid": 297,
+   "ref": "6:11",
+   "kind": "changed",
+   "kjv": "answered",
+   "new": "said"
+  },
+  {
+   "rid": 303,
+   "ref": "7:1",
+   "kind": "dropped",
+   "kjv": "the",
+   "new": ""
+  },
+  {
+   "rid": 313,
+   "ref": "7:20",
+   "kind": "dropped",
+   "kjv": "namely",
+   "new": ""
+  },
+  {
+   "rid": 319,
+   "ref": "7:25",
+   "kind": "dropped",
+   "kjv": "on",
+   "new": ""
+  },
+  {
+   "rid": 343,
+   "ref": "9:7",
+   "kind": "dropped",
+   "kjv": "with",
+   "new": ""
+  },
+  {
+   "rid": 352,
+   "ref": "9:17",
+   "kind": "added",
+   "kjv": "",
+   "new": "of them"
+  },
+  {
+   "rid": 414,
+   "ref": "14:3",
+   "kind": "changed",
+   "kjv": "the",
+   "new": "that"
+  },
+  {
+   "rid": 421,
+   "ref": "14:12",
+   "kind": "dropped",
+   "kjv": "how",
+   "new": ""
+  },
+  {
+   "rid": 425,
+   "ref": "14:16",
+   "kind": "changed",
+   "kjv": "saying",
+   "new": "and shall say"
+  },
+  {
+   "rid": 438,
+   "ref": "14:27",
+   "kind": "dropped",
+   "kjv": "it",
+   "new": ""
+  },
+  {
+   "rid": 471,
+   "ref": "29:13",
+   "kind": "changed",
+   "kjv": "precept",
+   "new": "precepts"
+  },
+  {
+   "rid": 480,
+   "ref": "29:18",
+   "kind": "added",
+   "kjv": "",
+   "new": "and"
+  },
+  {
+   "rid": 496,
+   "ref": "53:8",
+   "kind": "changed",
+   "kjv": "transgression",
+   "new": "transgressions"
+  },
+  {
+   "rid": 498,
+   "ref": "53:12",
+   "kind": "changed",
+   "kjv": "sin",
+   "new": "sins"
+  },
+  {
+   "rid": 515,
+   "ref": "54:9",
+   "kind": "dropped",
+   "kjv": "is as",
+   "new": ""
+  }
+ ],
+ "real_second_by_witness": {
+  "brenton": [
+   {
+    "rid": 8,
+    "ref": "48:4",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 40,
+    "ref": "48:13",
+    "kind": "changed",
+    "kjv": "when",
+    "new": "and"
+   },
+   {
+    "rid": 43,
+    "ref": "48:14",
+    "kind": "added",
+    "kjv": "",
+    "new": "unto them"
+   },
+   {
+    "rid": 62,
+    "ref": "49:4",
+    "kind": "dropped",
+    "kjv": "yet",
+    "new": ""
+   },
+   {
+    "rid": 67,
+    "ref": "49:7",
+    "kind": "changed",
+    "kjv": "nation",
+    "new": "nations"
+   },
+   {
+    "rid": 68,
+    "ref": "49:7",
+    "kind": "changed",
+    "kjv": "a servant",
+    "new": "servants"
+   },
+   {
+    "rid": 73,
+    "ref": "49:10",
+    "kind": "changed",
+    "kjv": "nor",
+    "new": "or the"
+   },
+   {
+    "rid": 81,
+    "ref": "49:18",
+    "kind": "changed",
+    "kjv": "thee",
+    "new": "even"
+   },
+   {
+    "rid": 82,
+    "ref": "49:18",
+    "kind": "dropped",
+    "kjv": "doeth",
+    "new": ""
+   },
+   {
+    "rid": 105,
+    "ref": "50:1",
+    "kind": "dropped",
+    "kjv": "have",
+    "new": ""
+   },
+   {
+    "rid": 107,
+    "ref": "50:1",
+    "kind": "added",
+    "kjv": "",
+    "new": "to"
+   },
+   {
+    "rid": 110,
+    "ref": "50:1",
+    "kind": "dropped",
+    "kjv": "have",
+    "new": ""
+   },
+   {
+    "rid": 116,
+    "ref": "50:2",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 130,
+    "ref": "50:9",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 149,
+    "ref": "51:11",
+    "kind": "dropped",
+    "kjv": "and",
+    "new": ""
+   },
+   {
+    "rid": 151,
+    "ref": "51:12",
+    "kind": "added",
+    "kjv": "",
+    "new": "behold"
+   },
+   {
+    "rid": 153,
+    "ref": "51:12",
+    "kind": "dropped",
+    "kjv": "a",
+    "new": ""
+   },
+   {
+    "rid": 158,
+    "ref": "51:15",
+    "kind": "changed",
+    "kjv": "his",
+    "new": "my"
+   },
+   {
+    "rid": 174,
+    "ref": "52:2",
+    "kind": "dropped",
+    "kjv": "and",
+    "new": ""
+   },
+   {
+    "rid": 195,
+    "ref": "2:19",
+    "kind": "dropped",
+    "kjv": "for",
+    "new": ""
+   },
+   {
+    "rid": 198,
+    "ref": "2:20",
+    "kind": "dropped",
+    "kjv": "each one",
+    "new": ""
+   },
+   {
+    "rid": 214,
+    "ref": "3:8",
+    "kind": "changed",
+    "kjv": "tongue",
+    "new": "tongues"
+   },
+   {
+    "rid": 231,
+    "ref": "3:14",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 232,
+    "ref": "3:14",
+    "kind": "dropped",
+    "kjv": "is",
+    "new": ""
+   },
+   {
+    "rid": 242,
+    "ref": "3:26",
+    "kind": "changed",
+    "kjv": "being",
+    "new": "shall be"
+   },
+   {
+    "rid": 243,
+    "ref": "3:26",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 248,
+    "ref": "4:3",
+    "kind": "dropped",
+    "kjv": "he that",
+    "new": ""
+   },
+   {
+    "rid": 254,
+    "ref": "5:4",
+    "kind": "added",
+    "kjv": "",
+    "new": "it"
+   },
+   {
+    "rid": 256,
+    "ref": "5:5",
+    "kind": "added",
+    "kjv": "",
+    "new": "i will"
+   },
+   {
+    "rid": 258,
+    "ref": "5:7",
+    "kind": "changed",
+    "kjv": "judgment but",
+    "new": "judgement and"
+   },
+   {
+    "rid": 261,
+    "ref": "5:9",
+    "kind": "changed",
+    "kjv": "even",
+    "new": "and"
+   },
+   {
+    "rid": 264,
+    "ref": "5:11",
+    "kind": "changed",
+    "kjv": "till",
+    "new": "and"
+   },
+   {
+    "rid": 269,
+    "ref": "5:19",
+    "kind": "dropped",
+    "kjv": "and",
+    "new": ""
+   },
+   {
+    "rid": 275,
+    "ref": "5:24",
+    "kind": "dropped",
+    "kjv": "so",
+    "new": ""
+   },
+   {
+    "rid": 288,
+    "ref": "5:30",
+    "kind": "changed",
+    "kjv": "one",
+    "new": "they"
+   },
+   {
+    "rid": 291,
+    "ref": "6:7",
+    "kind": "changed",
+    "kjv": "hath",
+    "new": "has"
+   },
+   {
+    "rid": 297,
+    "ref": "6:11",
+    "kind": "changed",
+    "kjv": "answered",
+    "new": "said"
+   },
+   {
+    "rid": 303,
+    "ref": "7:1",
+    "kind": "dropped",
+    "kjv": "the",
+    "new": ""
+   },
+   {
+    "rid": 309,
+    "ref": "7:14",
+    "kind": "added",
+    "kjv": "",
+    "new": "shall"
+   },
+   {
+    "rid": 311,
+    "ref": "7:17",
+    "kind": "dropped",
+    "kjv": "even",
+    "new": ""
+   },
+   {
+    "rid": 313,
+    "ref": "7:20",
+    "kind": "dropped",
+    "kjv": "namely",
+    "new": ""
+   },
+   {
+    "rid": 314,
+    "ref": "7:21",
+    "kind": "dropped",
+    "kjv": "that",
+    "new": ""
+   },
+   {
+    "rid": 316,
+    "ref": "7:23",
+    "kind": "dropped",
+    "kjv": "that",
+    "new": ""
+   },
+   {
+    "rid": 319,
+    "ref": "7:25",
+    "kind": "dropped",
+    "kjv": "on",
+    "new": ""
+   },
+   {
+    "rid": 337,
+    "ref": "9:3",
+    "kind": "dropped",
+    "kjv": "not",
+    "new": ""
+   },
+   {
+    "rid": 341,
+    "ref": "9:7",
+    "kind": "changed",
+    "kjv": "shall be",
+    "new": "is"
+   },
+   {
+    "rid": 343,
+    "ref": "9:7",
+    "kind": "dropped",
+    "kjv": "with",
+    "new": ""
+   },
+   {
+    "rid": 350,
+    "ref": "9:14",
+    "kind": "dropped",
+    "kjv": "will",
+    "new": ""
+   },
+   {
+    "rid": 352,
+    "ref": "9:17",
+    "kind": "added",
+    "kjv": "",
+    "new": "of them"
+   },
+   {
+    "rid": 382,
+    "ref": "11:13",
+    "kind": "dropped",
+    "kjv": "also",
+    "new": ""
+   },
+   {
+    "rid": 393,
+    "ref": "13:10",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 405,
+    "ref": "13:17",
+    "kind": "added",
+    "kjv": "",
+    "new": "nor"
+   },
+   {
+    "rid": 408,
+    "ref": "13:18",
+    "kind": "changed",
+    "kjv": "eye",
+    "new": "eyes"
+   },
+   {
+    "rid": 413,
+    "ref": "14:2",
+    "kind": "added",
+    "kjv": "",
+    "new": "captives"
+   },
+   {
+    "rid": 414,
+    "ref": "14:3",
+    "kind": "changed",
+    "kjv": "the",
+    "new": "that"
+   },
+   {
+    "rid": 415,
+    "ref": "14:5",
+    "kind": "dropped",
+    "kjv": "and",
+    "new": ""
+   },
+   {
+    "rid": 418,
+    "ref": "14:9",
+    "kind": "dropped",
+    "kjv": "is",
+    "new": ""
+   },
+   {
+    "rid": 421,
+    "ref": "14:12",
+    "kind": "dropped",
+    "kjv": "how",
+    "new": ""
+   },
+   {
+    "rid": 425,
+    "ref": "14:16",
+    "kind": "changed",
+    "kjv": "saying",
+    "new": "and shall say"
+   },
+   {
+    "rid": 428,
+    "ref": "14:17",
+    "kind": "changed",
+    "kjv": "that",
+    "new": "and"
+   },
+   {
+    "rid": 438,
+    "ref": "14:27",
+    "kind": "dropped",
+    "kjv": "it",
+    "new": ""
+   },
+   {
+    "rid": 439,
+    "ref": "14:27",
+    "kind": "dropped",
+    "kjv": "is",
+    "new": ""
+   },
+   {
+    "rid": 440,
+    "ref": "14:32",
+    "kind": "dropped",
+    "kjv": "one",
+    "new": ""
+   },
+   {
+    "rid": 441,
+    "ref": "14:32",
+    "kind": "changed",
+    "kjv": "nation",
+    "new": "nations"
+   },
+   {
+    "rid": 462,
+    "ref": "29:9",
+    "kind": "changed",
+    "kjv": "they are",
+    "new": "yea ye shall be"
+   },
+   {
+    "rid": 463,
+    "ref": "29:9",
+    "kind": "changed",
+    "kjv": "they",
+    "new": "ye shall"
+   },
+   {
+    "rid": 471,
+    "ref": "29:13",
+    "kind": "changed",
+    "kjv": "precept",
+    "new": "precepts"
+   },
+   {
+    "rid": 472,
+    "ref": "29:14",
+    "kind": "dropped",
+    "kjv": "behold",
+    "new": ""
+   },
+   {
+    "rid": 480,
+    "ref": "29:18",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 493,
+    "ref": "53:6",
+    "kind": "changed",
+    "kjv": "iniquity",
+    "new": "iniquities"
+   },
+   {
+    "rid": 496,
+    "ref": "53:8",
+    "kind": "changed",
+    "kjv": "transgression",
+    "new": "transgressions"
+   },
+   {
+    "rid": 497,
+    "ref": "53:9",
+    "kind": "changed",
+    "kjv": "violence",
+    "new": "evil"
+   },
+   {
+    "rid": 498,
+    "ref": "53:12",
+    "kind": "changed",
+    "kjv": "sin",
+    "new": "sins"
+   },
+   {
+    "rid": 508,
+    "ref": "52:12",
+    "kind": "changed",
+    "kjv": "will",
+    "new": "shall"
+   },
+   {
+    "rid": 515,
+    "ref": "54:9",
+    "kind": "dropped",
+    "kjv": "is as",
+    "new": ""
+   }
+  ],
+  "miller": [
+   {
+    "rid": 14,
+    "ref": "48:6",
+    "kind": "dropped",
+    "kjv": "see",
+    "new": ""
+   },
+   {
+    "rid": 15,
+    "ref": "48:6",
+    "kind": "added",
+    "kjv": "",
+    "new": "ye"
+   },
+   {
+    "rid": 17,
+    "ref": "48:6",
+    "kind": "changed",
+    "kjv": "it",
+    "new": "them and that"
+   },
+   {
+    "rid": 20,
+    "ref": "48:8",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 21,
+    "ref": "48:8",
+    "kind": "dropped",
+    "kjv": "that",
+    "new": ""
+   },
+   {
+    "rid": 25,
+    "ref": "48:9",
+    "kind": "dropped",
+    "kjv": "i",
+    "new": ""
+   },
+   {
+    "rid": 39,
+    "ref": "48:13",
+    "kind": "dropped",
+    "kjv": "hath",
+    "new": ""
+   },
+   {
+    "rid": 40,
+    "ref": "48:13",
+    "kind": "changed",
+    "kjv": "when",
+    "new": "and"
+   },
+   {
+    "rid": 41,
+    "ref": "48:13",
+    "kind": "changed",
+    "kjv": "call",
+    "new": "called"
+   },
+   {
+    "rid": 58,
+    "ref": "48:20",
+    "kind": "dropped",
+    "kjv": "it even",
+    "new": ""
+   },
+   {
+    "rid": 62,
+    "ref": "49:4",
+    "kind": "dropped",
+    "kjv": "yet",
+    "new": ""
+   },
+   {
+    "rid": 72,
+    "ref": "49:10",
+    "kind": "changed",
+    "kjv": "nor",
+    "new": "or"
+   },
+   {
+    "rid": 73,
+    "ref": "49:10",
+    "kind": "changed",
+    "kjv": "nor",
+    "new": "or the"
+   },
+   {
+    "rid": 81,
+    "ref": "49:18",
+    "kind": "changed",
+    "kjv": "thee",
+    "new": "even"
+   },
+   {
+    "rid": 82,
+    "ref": "49:18",
+    "kind": "dropped",
+    "kjv": "doeth",
+    "new": ""
+   },
+   {
+    "rid": 86,
+    "ref": "49:21",
+    "kind": "changed",
+    "kjv": "had",
+    "new": "have"
+   },
+   {
+    "rid": 99,
+    "ref": "49:22",
+    "kind": "changed",
+    "kjv": "mine",
+    "new": "my"
+   },
+   {
+    "rid": 100,
+    "ref": "49:23",
+    "kind": "changed",
+    "kjv": "face toward",
+    "new": "faces towards"
+   },
+   {
+    "rid": 119,
+    "ref": "50:2",
+    "kind": "changed",
+    "kjv": "dieth for",
+    "new": "they die because of"
+   },
+   {
+    "rid": 135,
+    "ref": "51:1",
+    "kind": "added",
+    "kjv": "",
+    "new": "from"
+   },
+   {
+    "rid": 137,
+    "ref": "51:1",
+    "kind": "added",
+    "kjv": "",
+    "new": "from"
+   },
+   {
+    "rid": 148,
+    "ref": "51:11",
+    "kind": "changed",
+    "kjv": "head",
+    "new": "heads and"
+   },
+   {
+    "rid": 163,
+    "ref": "51:18",
+    "kind": "dropped",
+    "kjv": "whom",
+    "new": ""
+   },
+   {
+    "rid": 173,
+    "ref": "51:23",
+    "kind": "changed",
+    "kjv": "have",
+    "new": "i"
+   },
+   {
+    "rid": 175,
+    "ref": "55:1",
+    "kind": "dropped",
+    "kjv": "ye",
+    "new": ""
+   },
+   {
+    "rid": 180,
+    "ref": "2:2",
+    "kind": "changed",
+    "kjv": "unto",
+    "new": "into"
+   },
+   {
+    "rid": 198,
+    "ref": "2:20",
+    "kind": "dropped",
+    "kjv": "each one",
+    "new": ""
+   },
+   {
+    "rid": 199,
+    "ref": "2:21",
+    "kind": "added",
+    "kjv": "",
+    "new": "the"
+   },
+   {
+    "rid": 208,
+    "ref": "3:6",
+    "kind": "changed",
+    "kjv": "saying",
+    "new": "and shall say"
+   },
+   {
+    "rid": 216,
+    "ref": "3:9",
+    "kind": "changed",
+    "kjv": "they",
+    "new": "doth"
+   },
+   {
+    "rid": 221,
+    "ref": "3:9",
+    "kind": "changed",
+    "kjv": "soul",
+    "new": "souls"
+   },
+   {
+    "rid": 222,
+    "ref": "3:10",
+    "kind": "changed",
+    "kjv": "ye to",
+    "new": "unto"
+   },
+   {
+    "rid": 229,
+    "ref": "3:12",
+    "kind": "changed",
+    "kjv": "way",
+    "new": "ways"
+   },
+   {
+    "rid": 231,
+    "ref": "3:14",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 233,
+    "ref": "3:15",
+    "kind": "dropped",
+    "kjv": "that",
+    "new": ""
+   },
+   {
+    "rid": 246,
+    "ref": "4:2",
+    "kind": "dropped",
+    "kjv": "shall be",
+    "new": ""
+   },
+   {
+    "rid": 248,
+    "ref": "4:3",
+    "kind": "dropped",
+    "kjv": "he that",
+    "new": ""
+   },
+   {
+    "rid": 249,
+    "ref": "4:3",
+    "kind": "dropped",
+    "kjv": "even",
+    "new": ""
+   },
+   {
+    "rid": 255,
+    "ref": "5:4",
+    "kind": "dropped",
+    "kjv": "it",
+    "new": ""
+   },
+   {
+    "rid": 275,
+    "ref": "5:24",
+    "kind": "dropped",
+    "kjv": "so",
+    "new": ""
+   },
+   {
+    "rid": 284,
+    "ref": "5:28",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 286,
+    "ref": "5:29",
+    "kind": "dropped",
+    "kjv": "it",
+    "new": ""
+   },
+   {
+    "rid": 291,
+    "ref": "6:7",
+    "kind": "changed",
+    "kjv": "hath",
+    "new": "has"
+   },
+   {
+    "rid": 297,
+    "ref": "6:11",
+    "kind": "changed",
+    "kjv": "answered",
+    "new": "said"
+   },
+   {
+    "rid": 299,
+    "ref": "6:12",
+    "kind": "added",
+    "kjv": "",
+    "new": "shall"
+   },
+   {
+    "rid": 303,
+    "ref": "7:1",
+    "kind": "dropped",
+    "kjv": "the",
+    "new": ""
+   },
+   {
+    "rid": 313,
+    "ref": "7:20",
+    "kind": "dropped",
+    "kjv": "namely",
+    "new": ""
+   },
+   {
+    "rid": 318,
+    "ref": "7:23",
+    "kind": "dropped",
+    "kjv": "even",
+    "new": ""
+   },
+   {
+    "rid": 319,
+    "ref": "7:25",
+    "kind": "dropped",
+    "kjv": "on",
+    "new": ""
+   },
+   {
+    "rid": 320,
+    "ref": "7:25",
+    "kind": "added",
+    "kjv": "",
+    "new": "the"
+   },
+   {
+    "rid": 322,
+    "ref": "7:25",
+    "kind": "dropped",
+    "kjv": "for the",
+    "new": ""
+   },
+   {
+    "rid": 327,
+    "ref": "8:12",
+    "kind": "dropped",
+    "kjv": "them",
+    "new": ""
+   },
+   {
+    "rid": 334,
+    "ref": "9:1",
+    "kind": "dropped",
+    "kjv": "her",
+    "new": ""
+   },
+   {
+    "rid": 343,
+    "ref": "9:7",
+    "kind": "dropped",
+    "kjv": "with",
+    "new": ""
+   },
+   {
+    "rid": 346,
+    "ref": "9:9",
+    "kind": "changed",
+    "kjv": "inhabitant",
+    "new": "inhabitants"
+   },
+   {
+    "rid": 352,
+    "ref": "9:17",
+    "kind": "added",
+    "kjv": "",
+    "new": "of them"
+   },
+   {
+    "rid": 381,
+    "ref": "11:8",
+    "kind": "added",
+    "kjv": "",
+    "new": "s"
+   },
+   {
+    "rid": 390,
+    "ref": "13:4",
+    "kind": "changed",
+    "kjv": "host",
+    "new": "hosts"
+   },
+   {
+    "rid": 396,
+    "ref": "13:11",
+    "kind": "dropped",
+    "kjv": "their",
+    "new": ""
+   },
+   {
+    "rid": 404,
+    "ref": "13:17",
+    "kind": "dropped",
+    "kjv": "as for",
+    "new": ""
+   },
+   {
+    "rid": 414,
+    "ref": "14:3",
+    "kind": "changed",
+    "kjv": "the",
+    "new": "that"
+   },
+   {
+    "rid": 416,
+    "ref": "14:5",
+    "kind": "changed",
+    "kjv": "sceptre",
+    "new": "sceptres"
+   },
+   {
+    "rid": 417,
+    "ref": "14:8",
+    "kind": "added",
+    "kjv": "",
+    "new": "also"
+   },
+   {
+    "rid": 421,
+    "ref": "14:12",
+    "kind": "dropped",
+    "kjv": "how",
+    "new": ""
+   },
+   {
+    "rid": 425,
+    "ref": "14:16",
+    "kind": "changed",
+    "kjv": "saying",
+    "new": "and shall say"
+   },
+   {
+    "rid": 426,
+    "ref": "14:16",
+    "kind": "changed",
+    "kjv": "that",
+    "new": "and"
+   },
+   {
+    "rid": 438,
+    "ref": "14:27",
+    "kind": "dropped",
+    "kjv": "it",
+    "new": ""
+   },
+   {
+    "rid": 444,
+    "ref": "29:4",
+    "kind": "dropped",
+    "kjv": "of",
+    "new": ""
+   },
+   {
+    "rid": 448,
+    "ref": "29:6",
+    "kind": "added",
+    "kjv": "",
+    "new": "with a"
+   },
+   {
+    "rid": 451,
+    "ref": "29:7",
+    "kind": "dropped",
+    "kjv": "the multitude of",
+    "new": ""
+   },
+   {
+    "rid": 467,
+    "ref": "29:10",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 471,
+    "ref": "29:13",
+    "kind": "changed",
+    "kjv": "precept",
+    "new": "precepts"
+   },
+   {
+    "rid": 476,
+    "ref": "29:14",
+    "kind": "dropped",
+    "kjv": "men",
+    "new": ""
+   },
+   {
+    "rid": 480,
+    "ref": "29:18",
+    "kind": "added",
+    "kjv": "",
+    "new": "and"
+   },
+   {
+    "rid": 486,
+    "ref": "29:23",
+    "kind": "changed",
+    "kjv": "mine",
+    "new": "my"
+   },
+   {
+    "rid": 490,
+    "ref": "11:6",
+    "kind": "dropped",
+    "kjv": "also shall",
+    "new": ""
+   },
+   {
+    "rid": 492,
+    "ref": "53:2",
+    "kind": "dropped",
+    "kjv": "a",
+    "new": ""
+   },
+   {
+    "rid": 494,
+    "ref": "53:7",
+    "kind": "changed",
+    "kjv": "openeth",
+    "new": "opened"
+   },
+   {
+    "rid": 496,
+    "ref": "53:8",
+    "kind": "changed",
+    "kjv": "transgression",
+    "new": "transgressions"
+   },
+   {
+    "rid": 498,
+    "ref": "53:12",
+    "kind": "changed",
+    "kjv": "sin",
+    "new": "sins"
+   },
+   {
+    "rid": 509,
+    "ref": "52:14",
+    "kind": "changed",
+    "kjv": "astonied",
+    "new": "astonished"
+   },
+   {
+    "rid": 515,
+    "ref": "54:9",
+    "kind": "dropped",
+    "kjv": "is as",
+    "new": ""
+   }
+  ]
+ },
+ "second_reading": {
+  "model": "opus",
+  "asked": 682,
+  "read_by_both": 682,
+  "open": 0,
+  "kappa_second_or_not": 0.3372,
+  "agree": 456,
+  "first_second_confirmed": 118,
+  "first_second": 341,
+  "second_reading_second": 121,
+  "second_confirmed_by_witness": {
+   "brenton": {
+    "real": {
+     "answered": 428,
+     "second_both": 49,
+     "share": 0.1145
+    },
+    "made_up": {
+     "answered": 351,
+     "second_both": 19,
+     "share": 0.0541
+    },
+    "webster": {
+     "answered": 231,
+     "second_both": 9,
+     "share": 0.039
+    },
+    "p_real_above_made_up": 0.001925,
+    "p_real_above_webster": 0.000509
+   },
+   "miller": {
+    "real": {
+     "answered": 493,
+     "second_both": 29,
+     "share": 0.0588
+    },
+    "made_up": {
+     "answered": 433,
+     "second_both": 9,
+     "share": 0.0208
+    },
+    "webster": {
+     "answered": 272,
+     "second_both": 3,
+     "share": 0.011
+    },
+    "p_real_above_made_up": 0.002485,
+    "p_real_above_webster": 0.000641
+   }
+  },
+  "by_witness_second_model": {
+   "brenton": {
+    "note": "items both models read only (all first-reading SECONDs and an equal draw of the rest), so the shares are not the population's",
+    "real": {
+     "asked": 155,
+     "answered": 155,
+     "second": 52,
+     "kjv": 58,
+     "neither": 45,
+     "share": 0.3355
+    },
+    "made_up": {
+     "asked": 80,
+     "answered": 80,
+     "second": 19,
+     "kjv": 37,
+     "neither": 24,
+     "share": 0.2375
+    },
+    "p_real_above_made_up": 0.079637,
+    "webster": {
+     "asked": 58,
+     "answered": 58,
+     "second": 9,
+     "kjv": 4,
+     "neither": 45,
+     "share": 0.1552
+    }
+   },
+   "miller": {
+    "note": "items both models read only (all first-reading SECONDs and an equal draw of the rest), so the shares are not the population's",
+    "real": {
+     "asked": 158,
+     "answered": 158,
+     "second": 29,
+     "kjv": 67,
+     "neither": 62,
+     "share": 0.1835
+    },
+    "made_up": {
+     "asked": 115,
+     "answered": 115,
+     "second": 9,
+     "kjv": 63,
+     "neither": 43,
+     "share": 0.0783
+    },
+    "p_real_above_made_up": 0.009284,
+    "webster": {
+     "asked": 116,
+     "answered": 116,
+     "second": 3,
+     "kjv": 11,
+     "neither": 102,
+     "share": 0.0259
+    }
+   }
+  }
+ },
+ "config_sha256": "708e0a5654fd6322babc42edacf8aac036f05129caf59232ccebe7d899e93b1a",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "149f43f830a8755844a7b7a3d439b1cbff84d76b"
+}

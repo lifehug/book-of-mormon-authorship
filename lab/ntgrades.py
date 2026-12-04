@@ -26,6 +26,8 @@ Usage::
     python -m lab.ntgrades second       # the same questions for the second model (opus)
     python -m lab.ntgrades score        # -> data/lab/reruns/new_testament_wording/grades.json
     python -m lab.ntgrades paraphrase   # -> data/lab/reruns/new_testament_wording/paraphrase.json
+    python -m lab.ntgrades criteria     # second design: the five criteria asked -> jobs_criteria
+    python -m lab.ntgrades score-criteria   # -> .../new_testament_wording/grades_criteria.json
 """
 
 from __future__ import annotations
@@ -86,13 +88,14 @@ def _load(path: Path) -> list[dict]:
     return [json.loads(x) for x in path.read_text().splitlines() if x.strip()]
 
 
-def answers_in(first: Path) -> dict[str, str | None]:
+def answers_in(first: Path, parser=None) -> dict[str, str | None]:
     """Readable answers in ``first`` and its parallel parts (``<stem>_part<n>.jsonl``)."""
     res: dict[str, str | None] = {}
     for f in sorted(first.parent.glob(first.stem + "*.jsonl")):
         if f.stem != first.stem and not re.fullmatch(re.escape(first.stem) + r"_part\d+", f.stem):
             continue
-        res |= {r["id"]: parse(r["reply"]) for r in _load(f) if parse(r["reply"])}
+        read = parser or parse
+        res |= {r["id"]: read(r["reply"]) for r in _load(f) if read(r["reply"])}
     return res
 
 
@@ -336,10 +339,11 @@ def shares(xs: list[str]) -> dict:
     return res
 
 
-def score(cfg: dict) -> dict:
+def score(cfg: dict, first: Path = ANSWERS, second: Path = ANSWERS2, parser=None,
+          jobs_file: Path = JOBS) -> dict:  # fmt: skip
     g = cfg["lab"]["new_testament_wording"]["grades"]
-    ans = answers_in(ANSWERS)
-    ids = [j["id"] for j in _load(JOBS)]
+    ans = answers_in(first, parser)
+    ids = [j["id"] for j in _load(jobs_file)]
     known = json.loads((CARD / "known_cases.json").read_text())
     kres = [{"case": x["case"], "accept": x["accept"], "answer": ans.get(x["id"]),
              "inside": ans.get(x["id"]) in x["accept"]} for x in known]  # fmt: skip
@@ -366,7 +370,7 @@ def score(cfg: dict) -> dict:
         res["book_hits_pool"] = pool
         res["book_pool_split"] = {x: round(res["book_sample"][x]["share"] * pool)
                                   for x in ("precise", "probable", "possible", "none")}  # fmt: skip
-    two = answers_in(ANSWERS2)
+    two = answers_in(second, parser)
     if two:
         both = [i for i in ids if ans.get(i) and two.get(i) and not i.startswith("known|")]
         a, b = [ans[i] for i in both], [two[i] for i in both]
@@ -385,6 +389,47 @@ def score(cfg: dict) -> dict:
     return res
 
 
+# ------------------------------------------------------------- second design: criteria counted
+# Card addendum 2c (post hoc): the model marks each of Frederick's five criteria; the grade is set
+# by rule from the count, as in his worked cases.
+JOBS_C = CARD / "jobs_criteria.jsonl"
+ANSWERS_C = CARD / "answers_criteria.jsonl"
+ANSWERS_C2 = CARD / "answers_criteria_second.jsonl"
+CRITERIA_OUT = nw.OUT / "grades_criteria.json"
+CRITERIA_ASK = (
+    "Judge the marked words by Nicholas Frederick's method (2015) for interactions between a text "
+    "and the New Testament. For each of his five criteria, say whether this case meets it:\n"
+    "1. shared terminology: the text shares distinctive wording with the New Testament passage;\n"
+    "2. dissimilarity: the shared phrase is rare in the New Testament, not common biblical "
+    "language;\n3. proximity: other phrases from the same New Testament passage or chapter "
+    "appear close by in the text;\n4. sequence: those phrases come in the same order as in the "
+    "New Testament;\n5. context: the text and the New Testament passage share a subject or "
+    "setting.\n\nAnswer on the first line with exactly five letters, Y or N, separated by "
+    "spaces, in that order (for example: Y N N N Y), then one sentence."
+)
+
+
+def grade_of_count(n: int) -> str:
+    return "PRECISE" if n >= 4 else "PROBABLE" if n == 3 else "POSSIBLE" if n == 2 else "NONE"
+
+
+def parse_criteria(reply: str) -> str | None:
+    m = re.match(r"\W*([YN])\W+([YN])\W+([YN])\W+([YN])\W+([YN])\b", reply.strip(), re.I)
+    if not m:
+        return None
+    return grade_of_count(sum(x.upper() == "Y" for x in m.groups()))
+
+
+def criteria_jobs() -> dict:
+    """The same 308 questions, asking for the five criteria instead of a grade."""
+    res = []
+    for j in _load(JOBS):
+        head = j["prompt"].split("Judge the marked words by Nicholas Frederick")[0]
+        res.append({"id": j["id"], "prompt": head + CRITERIA_ASK})
+    out(JOBS_C).write_text("".join(json.dumps(j) + "\n" for j in res))
+    return {"jobs": len(res)}
+
+
 # ------------------------------------------------------------------------------ paraphrase
 def thomson_text(name: str) -> str:
     return (THOMSON / name / "text.txt").read_text("utf-8", "replace")
@@ -399,15 +444,13 @@ _MODEL: list = []
 
 def embed(texts: list[str], cfg: dict, question: bool = False):
     """``lab.passages.embed`` with the model loaded once per run."""
-    import numpy as np
-
     from semantic.index import _model
 
     if not _MODEL:
         _MODEL.append(_model(cfg))
     vec = _MODEL[0].encode([" ".join(t.split()) for t in texts], normalize_embeddings=True,
                            convert_to_numpy=True, show_progress_bar=False)  # fmt: skip
-    return vec.astype(np.float32)
+    return vec.astype("float32")
 
 
 def lean_of(texts: list[str], nt_vec, ot_vec, cfg: dict):
@@ -526,7 +569,9 @@ def paraphrase(cfg: dict) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["jobs", "second", "score", "paraphrase"])
+    ap.add_argument(
+        "cmd", choices=["jobs", "second", "score", "paraphrase", "criteria", "score-criteria"]
+    )
     a = ap.parse_args(argv)
     cfg = config.load()
     if a.cmd == "jobs":
@@ -535,6 +580,13 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(res, indent=1))
     elif a.cmd == "second":
         print(json.dumps(second_jobs(), indent=1))
+    elif a.cmd == "criteria":
+        print(json.dumps(criteria_jobs(), indent=1))
+    elif a.cmd == "score-criteria":
+        res = score(cfg, ANSWERS_C, ANSWERS_C2, parse_criteria, JOBS_C) | config.stamp()
+        res["design"] = "card addendum 2c: five criteria marked, grade by count (post hoc)"
+        out(CRITERIA_OUT).write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps(res, indent=1)[:5000])
     elif a.cmd == "score":
         res = score(cfg) | config.stamp()
         out(GRADES_OUT).write_text(json.dumps(res, indent=1) + "\n")
