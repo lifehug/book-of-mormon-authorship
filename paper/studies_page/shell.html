@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- DRAFT: local only, not linked from the homepage. Built from paper/blog-tests.md. -->
+<meta name="robots" content="noindex">
+<title>Book of Mormon Studies</title>
+<meta name="description" content="Every test run on the Book of Mormon arguments, old and new: the claim, what it was compared with, and what came out.">
+<meta name="author" content="Dave Taylor">
+<meta property="og:title" content="Book of Mormon Studies">
+<meta property="og:description" content="Every test run on the Book of Mormon arguments, old and new: the claim, what it was compared with, and what came out.">
+<meta property="og:image" content="https://lifehug.com/book-of-mormon-studies/preview.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://lifehug.com/book-of-mormon-studies/">
+<link rel="stylesheet" href="/assets/post.css">
+<script type="application/ld+json">{{LD}}</script>
+<!-- Google tag. Required on every page; do not remove or change. -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PW4VK99V"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<style>
+/* Simple view (?eli5), as on the first post. */
+.viewsw{display:none}
+.js .viewsw{display:inline-block;float:right;font-family:var(--sans);font-size:.8125rem;line-height:1.3;border:1px solid var(--line);background:var(--surface);color:var(--text-2);padding:4px 12px;border-radius:999px;text-decoration:none;margin-left:12px}
+.js .viewsw:hover{background:var(--lime);border-color:var(--lime);color:#000}
+.eli5box{display:none}
+.eli5 .eli5box{display:block}
+.eli5 .full{display:none}
+.eli5box{font-family:var(--sans);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:.35rem 1.25rem;margin:.25rem 0 .75rem}
+.eli5box dl{margin:0}
+.eli5box .r{display:grid;grid-template-columns:9.5rem 1fr;gap:16px;padding:.8rem 0;border-top:1px solid var(--line);line-height:1.5}
+.eli5box .r:first-child{border-top:0}
+.eli5box dt{font-size:.8125rem;font-weight:700;color:var(--text-3);padding-top:.2rem}
+.eli5box dd{margin:0}
+
+/* The accordion. */
+h2{margin-top:3rem}
+.acc{border-top:1px solid var(--line)}
+details.t{border-bottom:1px solid var(--line)}
+details.t>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:start;padding:1rem 2rem 1rem 0;position:relative}
+details.t>summary::-webkit-details-marker{display:none}
+details.t>summary::after{content:"+";position:absolute;right:.25rem;top:.85rem;font-family:var(--sans);font-size:1.4rem;font-weight:500;color:var(--text-3);line-height:1}
+details.t[open]>summary::after{content:"\2212"}
+details.t>summary:hover .h{background:var(--lime)}
+details.t>summary:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.h{font-weight:700;font-size:1.0625rem;line-height:1.35;letter-spacing:-.005em;margin:0;font-family:var(--serif)}
+.meta{display:flex;flex-direction:column;align-items:flex-end;gap:4px;font-family:var(--sans);white-space:nowrap;padding-top:.1rem}
+.lab,.kind{font-size:.75rem;line-height:1.2;padding:3px 8px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text-2)}
+.lab.ok{background:var(--text);border-color:var(--text);color:#fff}
+.lab.nt{background:var(--surface-2);border-color:var(--surface-2);color:var(--text-2)}
+.lab.pa{background:var(--surface);color:var(--text)}
+.lab.run{background:var(--lime);border-color:var(--lime);color:#000}
+.kind{border:0;background:none;padding:0 2px;color:var(--text-3)}
+.id{font-size:.72rem;color:var(--text-3)}
+.body{padding:0 0 1.5rem}
+.sec{font-family:var(--sans);font-size:.8125rem;color:var(--text-3);margin:0 0 .5rem}
+.full h4{font-family:var(--sans);font-size:1rem;margin:1.5rem 0 .4rem}
+.full p strong:first-child{font-weight:800}
+
+/* Key and filters. */
+.key{font-family:var(--sans);font-size:.875rem;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:.4rem 1.25rem;margin:1.5rem 0}
+.key .r{display:grid;grid-template-columns:11rem 1fr;gap:14px;padding:.6rem 0;border-top:1px solid var(--line);line-height:1.45}
+.key .r:first-child{border-top:0}
+.key b{font-weight:700}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:1rem 0 0}
+.tools{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:1.5rem 0 0}
+details.t.hide{display:none}
+h2.hide,.acc.hide{display:none}
+@media (max-width:560px){
+  details.t>summary{grid-template-columns:1fr}
+  .meta{flex-direction:row;flex-wrap:wrap;align-items:center}
+  .eli5box .r,.key .r{grid-template-columns:1fr;gap:2px}
+}
+</style>
+<script>
+  document.documentElement.classList.add('js');
+  if (/[?&]eli5(=|&|$)/.test(location.search)) document.documentElement.classList.add('eli5');
+</script>
+</head>
+<body>
+<main>
+
+<div class="kicker"><a class="home" href="../" aria-label="Home"><img src="/assets/icon.svg" alt="" width="28" height="28"></a><a href="../#musings">Musings</a></div>
+<h1>Book of Mormon Studies</h1>
+<div class="byline"><a class="viewsw" id="viewsw" href="?eli5">Simple version</a>Dave Taylor &middot; draft</div>
+
+<p class="lede">For two hundred years people have argued about the Book of Mormon by pointing at things in it. This phrase is old English. That name is Hebrew. These place names are towns near Palmyra. Each argument is a count, and almost every one stops at the count. Here each one is run again with the comparison it never had.</p>
+
+<p>After <a href="../book-of-mormon/">the authorship study</a>, the library and models were still sitting here: about 60,000 English books printed before 1830, the manuscripts, and language models that have read nothing written after 1830. So I took the arguments people already make, from every side, and tested them. Each row below is one claim. Open it to see what I did and what came out.</p>
+
+<div class="tiles">
+  <div class="tile"><b>{{N}}</b><span>tests run, or running now</span></div>
+  <div class="tile"><b>{{OK}}</b><span>gave an answer</span></div>
+  <div class="tile"><b>{{NT}}</b><span>couldn't be tested: the method failed on cases with a known answer</span></div>
+  <div class="tile"><b>{{PA}}</b><span>partly answered</span></div>
+</div>
+
+<div class="key">
+  <div class="r"><b>Published claim, rerun ({{PC}})</b><span>Someone made this argument in print. I reproduce their number first where I can, then run it against the whole library.</span></div>
+  <div class="r"><b>A reader's claim ({{RD}})</b><span>Raised by a reader of the first post. Tested the same way.</span></div>
+  <div class="r"><b>New question ({{NQ}})</b><span>Not a claim anyone published. A question the first study left open, or one I wanted answered.</span></div>
+  <div class="r"><b>Couldn't be tested</b><span>Before the Book of Mormon is measured, the method has to get known cases right. When it can't, the book isn't scored. That failure is itself a finding about the claim.</span></div>
+</div>
+
+<div class="note">Every reading by an AI model here is simulated judging, and says so. None of these tests can say where the book came from. Each one asks something narrower: is this feature of the book unusual, and unusual compared with what?</div>
+
+<div class="tools">
+  <div class="filters" role="group" aria-label="Show">
+    <button class="btn" data-f="all" aria-pressed="true">All</button>
+    <button class="btn" data-f="pc" aria-pressed="false">Published claims</button>
+    <button class="btn" data-f="rd" aria-pressed="false">Readers' claims</button>
+    <button class="btn" data-f="nq" aria-pressed="false">New questions</button>
+    <button class="btn" data-f="nt" aria-pressed="false">Couldn't be tested</button>
+  </div>
+  <button class="btn" id="openall" aria-pressed="false">Open all</button>
+</div>
+
+{{BODY}}
+
+<hr>
+<p class="back"><a href="../#musings">&larr; Back to lifehug.com</a></p>
+</main>
+<script>
+(function(){
+  var root=document.documentElement, sw=document.getElementById('viewsw');
+  function on(){return root.classList.contains('eli5')}
+  function paint(){sw.textContent=on()?'Full version':'Simple version';sw.setAttribute('href',(on()?location.pathname:'?eli5')+location.hash);}
+  sw.addEventListener('click',function(e){
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey) return;
+    e.preventDefault(); var v=!on(); root.classList.toggle('eli5',v);
+    history.replaceState(null,'',location.pathname+(v?'?eli5':'')+location.hash); paint();
+    if(window.gtag) gtag('event','simple_view',{state:v?'on':'off'});
+  });
+  paint();
+  /* Filters: by kind of claim, or the tests that couldn't be tested. */
+  var bs=document.querySelectorAll('.filters .btn');
+  bs.forEach(function(b){b.addEventListener('click',function(){
+    var f=b.dataset.f; bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    document.querySelectorAll('details.t').forEach(function(d){
+      var show=f==='all'||d.dataset.kind===f||d.dataset.out===f; d.classList.toggle('hide',!show);
+    });
+    document.querySelectorAll('.acc').forEach(function(a){
+      var any=a.querySelector('details.t:not(.hide)'); a.classList.toggle('hide',!any); a.previousElementSibling.classList.toggle('hide',!any);
+    });
+  })});
+  /* Open all / close all. */
+  var oa=document.getElementById('openall');
+  oa.addEventListener('click',function(){var v=oa.getAttribute('aria-pressed')!=='true';
+    document.querySelectorAll('details.t').forEach(function(d){d.open=v});
+    oa.setAttribute('aria-pressed',v?'true':'false'); oa.textContent=v?'Close all':'Open all';});
+  /* A link to #bom-123 opens that row. */
+  function reveal(){var id=location.hash.slice(1); var d=id&&document.getElementById(id); if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView();}}
+  window.addEventListener('hashchange',reveal); reveal();
+  document.querySelectorAll('details.t').forEach(function(d){d.addEventListener('toggle',function(){
+    if(d.open&&window.gtag) gtag('event','open_test',{test:d.id});});});
+})();
+</script>
+</body>
+</html>
