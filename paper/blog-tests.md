@@ -257,9 +257,6 @@ years and none recorded the order its translator worked in. The comparison that 
 long translation dictated in weeks with a documented order of work, beside a long original dictated
 the same way.
 
-**What's left.** That comparison, if a text like it can be found. Eccel's normalised counts in
-*Mormon Genesis* (2018), pages 351 to 356, which count the same words in the same text and are
-expected to agree.
 
 ### Claimed sources, ranked (BOM-126)
 
