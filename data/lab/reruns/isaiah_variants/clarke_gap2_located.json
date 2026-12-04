@@ -1,0 +1,565 @@
+{
+ "post_hoc": "2026-12-04, after result_clarke_gap.json (other scans of Clarke's volume)",
+ "strict_readings": 523,
+ "gap": 95,
+ "located": [
+  {
+   "rid": 0,
+   "ref": "48:1",
+   "share": 0.8409,
+   "at": 175860,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 1,
+   "ref": "48:1",
+   "share": 0.8409,
+   "at": 175864,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 5,
+   "ref": "48:3",
+   "share": 0.75,
+   "at": 175913,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 6,
+   "ref": "48:3",
+   "share": 0.75,
+   "at": 175920,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 64,
+   "ref": "49:5",
+   "share": 1.0,
+   "at": 179463,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 66,
+   "ref": "49:7",
+   "share": 0.8431,
+   "at": 179556,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 67,
+   "ref": "49:7",
+   "share": 0.8431,
+   "at": 179570,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 68,
+   "ref": "49:7",
+   "share": 0.8431,
+   "at": 179573,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 78,
+   "ref": "49:17",
+   "share": 0.75,
+   "at": 180973,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 133,
+   "ref": "51:1",
+   "share": 0.7241,
+   "at": 185269,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 134,
+   "ref": "51:1",
+   "share": 0.7241,
+   "at": 185274,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 135,
+   "ref": "51:1",
+   "share": 0.7241,
+   "at": 185239,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 136,
+   "ref": "51:1",
+   "share": 0.7241,
+   "at": 185244,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 137,
+   "ref": "51:1",
+   "share": 0.7241,
+   "at": 185250,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 140,
+   "ref": "51:3",
+   "share": 0.6098,
+   "at": 185388,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 141,
+   "ref": "51:3",
+   "share": 0.6098,
+   "at": 185400,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 157,
+   "ref": "51:15",
+   "share": 0.8421,
+   "at": 186440,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 158,
+   "ref": "51:15",
+   "share": 0.8421,
+   "at": 186453,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 183,
+   "ref": "2:6",
+   "share": 0.6667,
+   "at": 21496,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 184,
+   "ref": "2:10",
+   "share": 1.0,
+   "at": 22529,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 185,
+   "ref": "2:10",
+   "share": 1.0,
+   "at": 22534,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 197,
+   "ref": "2:20",
+   "share": 0.6897,
+   "at": 24006,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 198,
+   "ref": "2:20",
+   "share": 0.6897,
+   "at": 24007,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 211,
+   "ref": "3:7",
+   "share": 0.75,
+   "at": 25656,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 212,
+   "ref": "3:7",
+   "share": 0.75,
+   "at": 25662,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 213,
+   "ref": "3:7",
+   "share": 0.75,
+   "at": 25665,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 240,
+   "ref": "3:23",
+   "share": 0.8,
+   "at": 30711,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 241,
+   "ref": "3:24",
+   "share": 0.7895,
+   "at": 30761,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 245,
+   "ref": "4:2",
+   "share": 0.6897,
+   "at": 32703,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 246,
+   "ref": "4:2",
+   "share": 0.6897,
+   "at": 32709,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 247,
+   "ref": "4:2",
+   "share": 0.6897,
+   "at": 32714,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 258,
+   "ref": "5:7",
+   "share": 0.8182,
+   "at": 36937,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 289,
+   "ref": "6:5",
+   "share": 0.5526,
+   "at": 42819,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 290,
+   "ref": "6:5",
+   "share": 0.5526,
+   "at": 42828,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 306,
+   "ref": "7:8",
+   "share": 0.963,
+   "at": 45258,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 314,
+   "ref": "7:21",
+   "share": 1.0,
+   "at": 50184,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 315,
+   "ref": "7:22",
+   "share": 0.8387,
+   "at": 50208,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 329,
+   "ref": "8:19",
+   "share": 0.8824,
+   "at": 56040,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 330,
+   "ref": "8:19",
+   "share": 0.8824,
+   "at": 56055,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 331,
+   "ref": "8:20",
+   "share": 0.8636,
+   "at": 56063,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 333,
+   "ref": "9:1",
+   "share": 0.7111,
+   "at": 57467,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 334,
+   "ref": "9:1",
+   "share": 0.7111,
+   "at": 57472,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 335,
+   "ref": "9:1",
+   "share": 0.7111,
+   "at": 57478,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 339,
+   "ref": "9:5",
+   "share": 1.0,
+   "at": 57595,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 344,
+   "ref": "9:8",
+   "share": 0.5455,
+   "at": 59502,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 345,
+   "ref": "9:8",
+   "share": 0.5455,
+   "at": 59504,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 348,
+   "ref": "9:12",
+   "share": 0.7931,
+   "at": 60042,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 362,
+   "ref": "10:6",
+   "share": 0.9211,
+   "at": 61752,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 366,
+   "ref": "10:12",
+   "share": 0.85,
+   "at": 62135,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 367,
+   "ref": "10:12",
+   "share": 0.85,
+   "at": 62138,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 376,
+   "ref": "10:23",
+   "share": 1.0,
+   "at": 63445,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 377,
+   "ref": "10:29",
+   "share": 1.0,
+   "at": 64502,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 387,
+   "ref": "12:5",
+   "share": 0.5333,
+   "at": 68631,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 390,
+   "ref": "13:4",
+   "share": 0.75,
+   "at": 70275,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 423,
+   "ref": "14:13",
+   "share": 1.0,
+   "at": 75135,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 446,
+   "ref": "29:5",
+   "share": 0.7,
+   "at": 119261,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 447,
+   "ref": "29:5",
+   "share": 0.7,
+   "at": 119283,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 448,
+   "ref": "29:6",
+   "share": 1.0,
+   "at": 119314,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 449,
+   "ref": "29:6",
+   "share": 1.0,
+   "at": 119315,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 451,
+   "ref": "29:7",
+   "share": 1.0,
+   "at": 119328,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 452,
+   "ref": "29:7",
+   "share": 1.0,
+   "at": 119355,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 491,
+   "ref": "52:7",
+   "share": 0.7241,
+   "at": 189436,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 496,
+   "ref": "53:8",
+   "share": 0.6061,
+   "at": 193779,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 498,
+   "ref": "53:12",
+   "share": 0.6957,
+   "at": 196879,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 513,
+   "ref": "54:5",
+   "share": 0.7931,
+   "at": 197780,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 517,
+   "ref": "54:10",
+   "share": 1.0,
+   "at": 197962,
+   "scan": "holybiblecontai04clar"
+  },
+  {
+   "rid": 179,
+   "ref": "2:2",
+   "share": 0.5128,
+   "at": 21160,
+   "scan": "holybiblecontain184604clar"
+  },
+  {
+   "rid": 180,
+   "ref": "2:2",
+   "share": 0.5128,
+   "at": 21190,
+   "scan": "holybiblecontain184604clar"
+  },
+  {
+   "rid": 254,
+   "ref": "5:4",
+   "share": 0.6897,
+   "at": 36637,
+   "scan": "holybiblecontain184604clar"
+  },
+  {
+   "rid": 255,
+   "ref": "5:4",
+   "share": 0.6897,
+   "at": 36638,
+   "scan": "holybiblecontain184604clar"
+  },
+  {
+   "rid": 302,
+   "ref": "7:1",
+   "share": 0.5435,
+   "at": 45300,
+   "scan": "holybiblecontain184604clar"
+  },
+  {
+   "rid": 303,
+   "ref": "7:1",
+   "share": 0.5435,
+   "at": 45302,
+   "scan": "holybiblecontain184604clar"
+  },
+  {
+   "rid": 497,
+   "ref": "53:9",
+   "share": 0.5,
+   "at": 196375,
+   "scan": "holybiblecontain184604clar"
+  }
+ ],
+ "not_located": [
+  9,
+  10,
+  11,
+  12,
+  48,
+  49,
+  50,
+  51,
+  156,
+  161,
+  162,
+  176,
+  177,
+  178,
+  225,
+  226,
+  227,
+  228,
+  242,
+  243,
+  349,
+  350
+ ],
+ "per_scan": [
+  {
+   "scan": "holybiblecontai04clar",
+   "asked_for": 95,
+   "located": 66,
+   "decoys": 20,
+   "isaiah_span": [
+    13004,
+    234304
+   ]
+  },
+  {
+   "scan": "holybiblecontain184604clar",
+   "asked_for": 29,
+   "located": 7,
+   "decoys": 20,
+   "isaiah_span": [
+    13563,
+    235656
+   ]
+  }
+ ],
+ "jobs_file": "data/private/lab/owner/2026-11-22-isaiah-judging/jobs_clarke_gap2.jsonl"
+}

@@ -443,6 +443,18 @@
   "tests": "none yet",
   "url": "https://sacred-texts.com/nam/cher/sfoc/index.htm"
  },
+ "palmyra_papers_ocr": {
+  "bytes": 1761789,
+  "date": "2026-12-04",
+  "group": "palmyra_papers",
+  "note": "Tesseract (--psm 3) text of every page image of the 19 PALMYRA_FREEMAN_*.pdf scans, one folder per issue, page-NNN.txt in PDF page order; made by python -m lab.combinations_palmyra ocr on 2026-12-04",
+  "path": "data/corpus/lab/sources/palmyra_papers/ocr",
+  "sha256": "7aca4673d12a1de1de9203af53dcfa12ddf7d57cb7b4147e4884981ab23222f9",
+  "state": "fetched",
+  "terms": "public domain (derived from the 1829 Palmyra Freeman scans)",
+  "tests": "BOM-123",
+  "url": "derived"
+ },
  "phipps1977_lectures_on_faith_thesis.pdf": {
   "bytes": 3221336,
   "date": "2026-11-20",
@@ -645,6 +657,30 @@
   "state": "fetched",
   "terms": "as urantia_book_1955_v1.22_txt.zip",
   "tests": "BOM-125",
+  "url": "derived"
+ },
+ "vogel1989_anti_masonick_bible.pdf": {
+  "bytes": 2135927,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Dan Vogel, 'Mormonism's \"Anti-Masonick Bible\"', John Whitmer Historical Association Journal 9 (1989): 17-30 (JSTOR https://www.jstor.org/stable/43200831). 14-page scan, no text layer, linked as 'PDF' from the B. H. Roberts Foundation record (signed, expiring file link); fetched by the AI with curl on 2026-12-04. Vogel's newspaper examples are in note 3, p. 18.",
+  "path": "data/private/lab/sources/papers/vogel1989_anti_masonick_bible.pdf",
+  "sha256": "0a3e78e926bc82574b7e9c3c1ee4e1a55606381cf76e99e169ff8fe1f5d0e1d1",
+  "state": "fetched",
+  "terms": "copyright the author / John Whitmer Historical Association; scan offered free by the B. H. Roberts Foundation; private copy",
+  "tests": "BOM-123",
+  "url": "https://bhroberts.org/records/2ftKjf-0SFdak/dan_vogel_argues_that_the_book_of_mormon_reflects_19th_century_anti_masonic_sentiment_its_earliest_readers_interpreted_the_secret_combinations_as_being_anti_masonic"
+ },
+ "vogel1989_anti_masonick_bible.tesseract.txt": {
+  "bytes": 58024,
+  "date": "2026-12-04",
+  "group": "papers",
+  "note": "Tesseract 5 OCR of vogel1989_anti_masonick_bible.pdf (pdftoppm -r 300 -gray, then tesseract per page), 2026-12-04",
+  "path": "data/private/lab/sources/papers/vogel1989_anti_masonick_bible.tesseract.txt",
+  "sha256": "067141ea457c1b5f010b67f47df29030e3154e39c5752978e378c668d3d34c60",
+  "state": "fetched",
+  "terms": "derived from a copyrighted article; private",
+  "tests": "BOM-123",
   "url": "derived"
  },
  "welch1995_chiasmus_criteria.pdf": {

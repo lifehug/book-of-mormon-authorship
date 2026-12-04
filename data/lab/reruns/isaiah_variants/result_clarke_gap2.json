@@ -1,0 +1,186 @@
+{
+ "post_hoc": "2026-12-04, both rounds of Clarke's lost verses; main result unchanged",
+ "judging": "simulated judging by an AI model (lab.judge, model sonnet)",
+ "main_result_unchanged": {
+  "asked": 237,
+  "yes": 2,
+  "rate": 0.008438818565400843,
+  "rank_among_works": 10,
+  "p_above_others": 0.9451769675572448,
+  "verdict": "Clarke does not stand out among the commentaries"
+ },
+ "located": {
+  "gap": 286,
+  "located": 264,
+  "not_located": 22
+ },
+ "check": {
+  "decoy_questions": 60,
+  "not_yet_answered": 0,
+  "decoys_answered_no": 1.0,
+  "bar": 0.9,
+  "passed": true
+ },
+ "clarke_all_located": {
+  "asked": 501,
+  "yes": 13,
+  "rate": 0.02594810379241517,
+  "gap_asked": 264,
+  "gap_yes": 11,
+  "others_asked": 4754,
+  "others_yes": 93,
+  "others_rate": 0.019562473706352546,
+  "rank_among_works": 3,
+  "p_above_others": 0.20712568565474107
+ },
+ "verdict": "Clarke does not stand out among the commentaries",
+ "gap_yes": [
+  {
+   "rid": 5,
+   "ref": "48:3",
+   "kind": "added",
+   "kjv": "",
+   "new": "shew"
+  },
+  {
+   "rid": 211,
+   "ref": "3:7",
+   "kind": "changed",
+   "kjv": "an",
+   "new": "a"
+  },
+  {
+   "rid": 241,
+   "ref": "3:24",
+   "kind": "changed",
+   "kjv": "sackcloth and",
+   "new": "sack cloth"
+  },
+  {
+   "rid": 265,
+   "ref": "5:13",
+   "kind": "changed",
+   "kjv": "honourable",
+   "new": "honorable"
+  },
+  {
+   "rid": 289,
+   "ref": "6:5",
+   "kind": "changed",
+   "kjv": "woe is",
+   "new": "wo"
+  },
+  {
+   "rid": 346,
+   "ref": "9:9",
+   "kind": "changed",
+   "kjv": "inhabitant",
+   "new": "inhabitants"
+  },
+  {
+   "rid": 363,
+   "ref": "10:7",
+   "kind": "dropped",
+   "kjv": "it is",
+   "new": ""
+  },
+  {
+   "rid": 383,
+   "ref": "11:13",
+   "kind": "added",
+   "kjv": "",
+   "new": "also"
+  },
+  {
+   "rid": 438,
+   "ref": "14:27",
+   "kind": "dropped",
+   "kjv": "it",
+   "new": ""
+  },
+  {
+   "rid": 493,
+   "ref": "53:6",
+   "kind": "changed",
+   "kjv": "iniquity",
+   "new": "iniquities"
+  },
+  {
+   "rid": 509,
+   "ref": "52:14",
+   "kind": "changed",
+   "kjv": "astonied",
+   "new": "astonished"
+  }
+ ],
+ "townsend": [
+  {
+   "rid": 489,
+   "ref": "11:5",
+   "kjv": "",
+   "new": "and then shall",
+   "located": true,
+   "clarke_answer": "NO"
+  },
+  {
+   "rid": 414,
+   "ref": "14:3",
+   "kjv": "the",
+   "new": "that",
+   "located": true,
+   "clarke_answer": "NO"
+  },
+  {
+   "rid": 441,
+   "ref": "14:32",
+   "kjv": "nation",
+   "new": "nations",
+   "located": true,
+   "clarke_answer": "NO"
+  },
+  {
+   "rid": 31,
+   "ref": "48:11",
+   "kjv": "how should",
+   "new": "i will not suffer",
+   "located": true,
+   "clarke_answer": "NO"
+  }
+ ],
+ "scans": {
+  "1825 (library)": 191,
+  "holybiblecontai04clar": 66,
+  "holybiblecontain184604clar": 7
+ },
+ "second_round_yes": [
+  {
+   "rid": 5,
+   "ref": "48:3",
+   "kind": "added",
+   "kjv": "",
+   "new": "shew"
+  },
+  {
+   "rid": 211,
+   "ref": "3:7",
+   "kind": "changed",
+   "kjv": "an",
+   "new": "a"
+  },
+  {
+   "rid": 241,
+   "ref": "3:24",
+   "kind": "changed",
+   "kjv": "sackcloth and",
+   "new": "sack cloth"
+  },
+  {
+   "rid": 289,
+   "ref": "6:5",
+   "kind": "changed",
+   "kjv": "woe is",
+   "new": "wo"
+  }
+ ],
+ "config_sha256": "9c04e192d77a5166df0c75f26aa39296b90efab34bf86cb835867337f71e376f"
+}

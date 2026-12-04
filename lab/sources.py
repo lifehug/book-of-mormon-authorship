@@ -107,6 +107,10 @@ _IA = {
     "names": {"BOM-108": ["americangazettee00mors"]},
     "speech": {"BOM-106": ["eighteensermonsp00whit"]},
     "rigdon": {"BOM-104": ["orationdelivered01rigd"]},
+    # BOM-122 (2026-12-04): two more scans of Adam Clarke's commentary volume holding Isaiah,
+    # New York, Lane & Sandford 1843 and Lane & Tippett 1846, for the verses the 1825 scan in
+    # the library garbles (lab.isaiah_judge clarke-gap-2).
+    "commentary": {"BOM-122": ["holybiblecontai04clar", "holybiblecontain184604clar"]},
 }
 _JSP = {
     "ot_revision_1": "old-testament-revision-1",
@@ -544,6 +548,30 @@ _SETTING_IA = {
 # Long texts dictated, spoken or claimed as received, and their controls, for BOM-125 (located
 # 2026-11-21; Project Gutenberg catalogue and Internet Archive search). Printed before 1930, so
 # public domain in the United States. name: (kind, address)
+# BOM-123: Palmyra Freeman issues of 1829 in the Wayback Machine (capture time, file's date part).
+_FREEMAN = [
+    ("20230802012714", "3_Feb_1829"),
+    ("20240809101813", "21_Apr_1829"),
+    ("20240809182024", "12_May_1829"),
+    ("20230801095626", "9_Jun_1829"),
+    ("20240809233126", "16_Jun_1829"),
+    ("20240810002914", "30_Jun_1829"),
+    ("20240809113455", "7_Jul_1829"),
+    ("20230802020958", "14_Jul_1829"),
+    ("20240809111337", "18_Aug_1829"),
+    ("20240809211430", "25_Aug_1829"),
+    ("20230801032343", "1_Sep_1829"),
+    ("20230801232208", "22_Sep_1829"),
+    ("20240517153429", "27_Oct_1829"),
+    ("20240808113209", "29_Oct_1829"),
+    ("20240808125837", "10_Nov_1829"),
+    ("20240807091743", "24_Nov_1829"),
+    ("20240810005630", "1_Dec_1829%20-%20Copy"),
+    ("20240809222246", "15_Dec_1829"),
+    ("20240517153419", "22_Dec_1829"),
+]
+
+
 def _pg(i: int, suffix: str) -> str:
     digits = str(i)
     return f"{PG}{'/'.join(digits[:-1]) if len(digits) > 1 else '0'}/{digits}/{digits}{suffix}"
@@ -757,6 +785,18 @@ def _sources() -> list[dict]:
         "copyright the author; open access; private copy",
         True,
     )
+    # BOM-123 (2026-12-04): the two issues of the Palmyra Freeman (Palmyra, N.Y.; anti-Masonic,
+    # ed. J. A. Hadley) the Richmond Memorial Library, Batavia, offers as PDFs. The Wayne Sentinel
+    # and the Palmyra Reflector are not offered to programs (NYS Historic Newspapers answers with a
+    # Cloudflare check; fultonhistory.com's robots.txt disallows all robots but Google's).
+    # The library has since taken its PDFs down (404 on 2026-12-04); the Wayback Machine holds
+    # 19 issues of 1829, each taken here from its largest (full-resolution) capture.
+    batavia = "https://www.batavialibrary.org/sites/default/files/documents/"
+    for ts, day in _FREEMAN:
+        add(f"PALMYRA_FREEMAN_{day}.pdf".replace("%20", "_"), "palmyra_papers", "BOM-123",
+            "wayback", f"https://web.archive.org/web/{ts}id_/{batavia}PALMYRA_FREEMAN_{day}.pdf",
+            PD + " (1829 newspaper; scan by the Richmond Memorial Library, Batavia, as archived"
+            " by the Wayback Machine)")  # fmt: skip
     interpreter = "https://cdn.interpreterfoundation.org/jnlpdf/"
     for name, url in {
         "carmack2015_past_tense_syntax.pdf": "carmack-v14-2015-pp119-186-PDF.pdf",
@@ -999,6 +1039,18 @@ def _download(url: str, dest: Path, agent: str = UA) -> None:
     part.rename(dest)
 
 
+def _wayback(url: str, dest: Path) -> None:
+    """A file from the Wayback Machine's ``id_`` (unaltered) copy. Wayback keeps the HTTP gzip
+    encoding the original server sent and passes it on; that transfer encoding is decoded here,
+    as any browser would, so ``dest`` is the file the server meant (it then opens as a PDF)."""
+    part = dest.with_name(dest.name + ".gz.part")
+    _download(url, part)
+    raw = part.read_bytes()
+    body = gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw
+    out(dest).write_bytes(body)
+    part.unlink()  # the transfer form only; the decoded file is the source
+
+
 def _sha(path: Path) -> str:
     h = hashlib.sha256()
     with path.open("rb") as fh:
@@ -1159,6 +1211,7 @@ KINDS = {
     "sitemap": _sitemap,
     "wiki": _wiki,
     "file": lambda s, dest: _download(s["url"], out(dest)),
+    "wayback": lambda s, dest: _wayback(s["url"], out(dest)),
 }
 # A folder kind is complete only when its last file exists; a half-fetched folder is resumed.
 DONE = {"ia": "text.txt", "ia_all": "text.txt", "jsp": "pages.jsonl", "git": ".git"}

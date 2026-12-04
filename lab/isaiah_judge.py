@@ -20,6 +20,8 @@ Usage::
     python -m lab.isaiah_judge townsend # Townsend's examples looked up -> townsend_examples.json
     python -m lab.isaiah_judge clarke-gap        # post hoc: questions at Clarke's garbled verses
     python -m lab.isaiah_judge score-clarke-gap  # -> result_clarke_gap.json (main result unchanged)
+    python -m lab.isaiah_judge clarke-gap-2      # post hoc: the still-hidden verses, other scans
+    python -m lab.isaiah_judge score-clarke-gap-2  # -> result_clarke_gap2.json (both rounds)
 """
 
 from __future__ import annotations
@@ -581,11 +583,106 @@ def score_clarke_gap(cfg: dict) -> dict:
                      [r for r in rids if r is not None], d)  # fmt: skip
 
 
+# ------------------------------------------------- Clarke's lost verses in other scans (post hoc)
+# 2026-12-04, after result_clarke_gap.json: the 95 readings the 1825 scan still hides are looked
+# for in other scans of the same commentary volume (``clarke_gap2.scans``, in order; the first
+# scan that locates a reading asks there), with the same locator and question, and a fresh set
+# of made-up readings at each scan.
+GAP2_JOBS = CARD / "jobs_clarke_gap2.jsonl"
+GAP2_ANSWERS = CARD / "answers_clarke_gap2.jsonl"
+GAP2_LOCATED = isaiah.OUT / "clarke_gap2_located.json"
+GAP2_OUT = isaiah.OUT / "result_clarke_gap2.json"
+
+
+def scan_tokens(path: Path) -> list[str]:
+    """A raw OCR text read as the library's post-1780 texts are: long s and ligatures, then
+    ``lab.isaiah``'s word list."""
+    from ocr_fix.normalize import artifacts
+
+    return isaiah.tokens(artifacts(path.read_text("utf-8", "replace"))[0])
+
+
+def gap2_jobs(gap: list[dict], decoys: list[dict], verses: dict,
+              scans: list[tuple[str, list[str]]], d: dict, rng_seed: int) -> dict:  # fmt: skip
+    """``gap_jobs`` over several scans in order: each reading is asked at the first scan that
+    locates it; each scan gets its own made-up readings, never one used at an earlier scan."""
+    jobs_, located, per_scan = [], [], []
+    left, dleft = list(gap), list(decoys)
+    for name, text in scans:
+        res = gap_jobs(left, dleft, verses, text, d, rng_seed)
+        got = {x["rid"] for x in res["located"]}
+        picked = {int(j["id"].rsplit("|", 1)[1]) for j in res["jobs"]
+                  if j["id"].startswith("decoy|")}  # fmt: skip
+        jobs_ += res["jobs"]
+        located += [x | {"scan": name} for x in res["located"]]
+        per_scan.append({"scan": name, "asked_for": len(left), "located": len(got),
+                         "decoys": res["decoys"], "isaiah_span": res["isaiah_span"]})  # fmt: skip
+        left = [r for r in left if r["rid"] not in got]
+        dleft = [r for r in dleft if r["rid"] not in picked]
+    return {"jobs": jobs_, "located": located, "not_located": [r["rid"] for r in left],
+            "per_scan": per_scan}  # fmt: skip
+
+
+def clarke_gap2(cfg: dict) -> dict:
+    """Build the questions at the other scans (private) and the located ids (public)."""
+    from lab.sources import OPEN
+
+    d = settings(cfg)
+    g2 = d["clarke_gap2"]
+    isa = isaiah.Isaiah()
+    bom = isaiah.two_sets(isaiah.bom_queries(isa, d), isa, d)["strict"]
+    rd = bom["readings"]
+    first = json.loads(GAP_LOCATED.read_text())
+    missing = set(first["not_located"])
+    gap = [r for r in rd if r["rid"] in missing]
+    clarke = d["clarke_isaiah"]
+    asked = {j["id"] for n in ("jobs_first.jsonl", "jobs_rest.jsonl", GAP_JOBS.name)
+             for j in _load(CARD / n)}  # fmt: skip
+    used = {int(i.rsplit("|", 1)[1]) for i in asked if i.startswith(f"decoy|{clarke}|")}
+    decoys = [r for r in decoy_readings(bom["decoys"], rd) if r["rid"] not in used]
+    scans = [(s, scan_tokens(OPEN / g2["group"] / s / "text.txt")) for s in g2["scans"]]
+    res = gap2_jobs(gap, decoys, isa.verse_words, scans, d, d["random_seed"])
+    out(GAP2_JOBS).write_text("".join(json.dumps(j) + "\n" for j in res.pop("jobs")))
+    res = {"post_hoc": "2026-12-04, after result_clarke_gap.json (other scans of Clarke's volume)",
+           "strict_readings": len(rd), "gap": len(gap), **res,
+           "jobs_file": str(GAP2_JOBS)}  # fmt: skip
+    out(GAP2_LOCATED).write_text(json.dumps(res, indent=1) + "\n")
+    return res
+
+
+def score_clarke_gap2(cfg: dict) -> dict:
+    """``score_gap`` over both post hoc rounds together: the 1825 scan's located verses and the
+    other scans'; the made-up-reading check pools both rounds' made-up readings."""
+    d = settings(cfg)
+    main_ = json.loads(PUBLIC.read_text())
+    l1, l2 = json.loads(GAP_LOCATED.read_text()), json.loads(GAP2_LOCATED.read_text())
+    located = {"gap": l1["gap"], "located": l1["located"] + l2["located"],
+               "not_located": l2["not_located"]}  # fmt: skip
+    detail = json.loads(isaiah.OUT2["result"].read_text())["book_of_mormon"]["strict"][
+        "readings_detail"
+    ]
+    tw = json.loads(TOWNSEND_OUT.read_text())["rows"]
+    rids = [r["changes"][r["primary"]].get("rid") for r in tw
+            if r["primary_class"] == "not_asked_of_clarke"]  # fmt: skip
+    ans = _answers_of(GAP_ANSWERS) | _answers_of(GAP2_ANSWERS)
+    res = score_gap(main_, located, _load(GAP_JOBS) + _load(GAP2_JOBS), ans, detail,
+                    [r for r in rids if r is not None], d)  # fmt: skip
+    res["post_hoc"] = "2026-12-04, both rounds of Clarke's lost verses; main result unchanged"
+    res["scans"] = {"1825 (library)": len(l1["located"])} | {
+        s["scan"]: s["located"] for s in l2["per_scan"]}  # fmt: skip
+    yes2 = {int(j["id"].rsplit("|", 1)[1]) for j in _load(GAP2_JOBS)
+            if not j["id"].startswith("decoy|") and ans.get(j["id"]) == "YES"}  # fmt: skip
+    res["second_round_yes"] = [x for x in res.get("gap_yes", []) if x["rid"] in yes2]
+    return res
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument(
-        "cmd", choices=["jobs", "check", "score", "townsend", "clarke-gap", "score-clarke-gap"]
-    )
+        "cmd",
+        choices=["jobs", "check", "score", "townsend", "clarke-gap", "score-clarke-gap",
+                 "clarke-gap-2", "score-clarke-gap-2"],
+    )  # fmt: skip
     a = ap.parse_args(argv)
     cfg = config.load()
     if a.cmd == "jobs":
@@ -599,6 +696,16 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps({k: v for k, v in res.items() if k not in ("located", "not_located")}
                          | {"located": len(res["located"]),
                             "not_located": len(res["not_located"])}, indent=1))  # fmt: skip
+    elif a.cmd == "clarke-gap-2":
+        res = clarke_gap2(cfg)
+        print(json.dumps({k: v for k, v in res.items() if k not in ("located", "not_located")}
+                         | {"located": len(res["located"]),
+                            "not_located": len(res["not_located"])}, indent=1))  # fmt: skip
+    elif a.cmd == "score-clarke-gap-2":
+        res = score_clarke_gap2(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        out(GAP2_OUT).write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps(res, indent=1))
     elif a.cmd == "score-clarke-gap":
         res = score_clarke_gap(cfg)
         res["config_sha256"] = config.sha256_of_config()

@@ -4,9 +4,11 @@ from lab.isaiah_judge import (
     check_of,
     decoy_readings,
     fisher_greater,
+    gap2_jobs,
     gap_jobs,
     locate,
     parse,
+    scan_tokens,
     score_gap,
     shingle_index,
     townsend_examples,
@@ -151,3 +153,33 @@ def test_gap_score_keeps_the_main_result_and_needs_its_own_check():
     assert not score_gap(main, located, jobs, ans | {"decoy|C|0": "YES"}, detail, [1], d)["check"][
         "passed"
     ]
+
+
+def test_gap2_asks_each_reading_at_the_first_scan_that_locates_it():
+    v4 = "that thou shalt take up this proverb against the king".split()
+    verses = {(1, 1): "in the beginning was isaiah son of amoz".split(), (14, 3): VERSE,
+              (66, 24): "and they shall go forth and look upon the carcases".split(),
+              (14, 4): v4}  # fmt: skip
+    pad = ["n"] * 30
+    one = verses[(1, 1)] + pad + VERSE + pad + verses[(66, 24)]
+    two = verses[(1, 1)] + pad + VERSE + pad + v4 + pad + verses[(66, 24)]
+    r = {"rid": 7, "ref": "14:3", "kjv_form": "in the day that the".split(),
+         "reading": "in that day that the".split(), "kjv": "the", "new": "that",
+         "kind": "changed"}  # fmt: skip
+    r4 = dict(r, rid=8, ref="14:4", kjv_form="take up this".split())
+    decs = [dict(r, rid=0, reading="in the day which the".split()),
+            dict(r, rid=1, reading="in the days that the".split())]  # fmt: skip
+    d = {"clarke_gap": G, "clarke_isaiah": "C", "judge_window": 5}
+    res = gap2_jobs([r, r4], decs, verses, [("a", one), ("b", two)], d, 1)
+    real = [j["id"] for j in res["jobs"] if not j["id"].startswith("decoy|")]
+    assert real == ["C|7", "C|8"] and res["not_located"] == []
+    assert [x["scan"] for x in res["located"]] == ["a", "b"]
+    dec = [j["id"] for j in res["jobs"] if j["id"].startswith("decoy|")]
+    assert len(dec) == 2 and len(set(dec)) == 2  # a fresh made-up reading at each scan
+    assert [s["located"] for s in res["per_scan"]] == [1, 1]
+
+
+def test_scan_tokens_reads_long_s(tmp_path):
+    p = tmp_path / "t.txt"
+    p.write_text("the Lord ſhall give", encoding="utf-8")
+    assert scan_tokens(p)[-2:] == ["shall", "give"]
