@@ -1111,6 +1111,8 @@ lab:                              # the research lab (exploratory tooling; reads
     bible_style_min_words: 3000    # shorter pieces are listed but not counted in the medians
     josephus_split: XII            # Antiquities before this book = Old Testament times
     top_books: 12                  # New Testament books listed as top suppliers
+    order_block_words: 2000        # `python -m lab.ntwording order` (2026-12-04): words per block for BOM-120's one-break fit (as lab.wherefore.block_words)
+    order_bic_gap: 10              # BIC difference that decides between two explanations (as BOM-120)
   hebrew_vocabulary:               # BOM-132 (lab; exploratory): English words the King James Old Testament never uses; card data/private/lab/owner/2026-11-27-hebrew-vocabulary/card.md (amendment 1)
     lexicon: data/lexicon/period_words.tsv      # amendment 1.2: only these words count as outside the Old Testament
     name_lexicon: data/lexicon/english_words.txt  # amendment 1.3: a word capitalised wherever it occurs and not here is a name
