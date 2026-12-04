@@ -3659,9 +3659,30 @@ is fiction: a tiny number favours an ancient origin, a number above one favours 
 
 The answer swings across 140 powers of ten, in both directions, on choices arithmetic cannot
 settle. If the items are treated as fewer independent observations, the result shrinks fast, and
-it crosses even odds at about ten truly independent items. Which items are "also true of the Bible's
-world" was coded by a model from its own knowledge, with no second reader (92 of the 131 marked
-yes), so the exact rows are soft. The swing is the finding.
+it crosses even odds at about ten truly independent items. The swing is the finding.
+
+**A second coding of the Bible's world.** Which items are "also true of the Bible's world" was
+first coded by the model that built this test, from its own knowledge, by a written rule: yes if
+the King James Bible states the feature or it was a commonplace of the ancient Near East; no if
+neither; unclear if only partly. It marked 92 of the 131 yes. Two other models then coded the same
+131 items by the same rule, each on its own, without seeing the first coding or each other's. Eight
+items with plain answers were mixed in unmarked (war chariots and circumcision are biblical; cacao
+money and llamas are not), and both got all eight right. This is simulated: models coded the items,
+not people.[[ref:data/lab/setting/dale_checklist/bible_world.json]]
+
+| Coder | Yes | Unclear | No | Agrees with the first coder on yes or not | Kappa | Odds of fiction, the Bible's items dropped |
+| --- | --- | --- | --- | --- | --- | --- |
+| First coder (the model that built the test) | 92 | 30 | 9 | (itself) | (itself) | 1 in 10^11 (39 items left) |
+| Second model (sonnet) | 102 | 21 | 8 | 115 of 131 | 0.69 | 156 to 1 the other way (29 left) |
+| Third model (opus) | 101 | 27 | 3 | 110 of 131 | 0.59 | about 1 in 8 (30 left) |
+
+The two new coders agree with each other on 114 of 131 (kappa 0.63).[[ref:data/lab/setting/dale_checklist/bible_world.json]]
+So the coding is fairly stable: the readers agree well beyond chance, and both new ones find a few
+more biblical items than the first. But the row it feeds is not stable. Ten more items dropped
+take the odds from 1 in 10^11 to about even. Dropping only the items all three call biblical leaves
+47 and gives 1 in 10^20; dropping any item one of them calls biblical leaves 20 and gives 10^11 the
+other way.[[ref:data/lab/setting/dale_checklist/bible_world.json]] Once the shared items are set
+aside, what is left is a few dozen items, and the result depends on which few dozen.
 
 **What I added: the same list, applied to other books.** The real test is the one the Dales did
 only for their own two controls. Apply the same 131 items, by the same standard, to books known to
@@ -3725,6 +3746,48 @@ of the 131 "Maya" items, and 31 of the 52 the Dales rate rarest, against the Boo
 rule was set that if the Bible matched the rare items at a rate near the Book of Mormon's, the
 "rare" label carries little weight. It matches about 70 percent as many.
 
+**A second list, drawn from ancient Israel.** Is the Book of Mormon's lead about the Maya, or
+would a long Bible-style book about kings, wars and cities lead on any list of ancient-society
+features? To ask that, I drew a second list the same size and shape from a scholar's survey of
+ancient Israel: Edward Day, *The Social Life of the Hebrews* (1901, public domain). A model read
+Day section by section and wrote down every feature of Hebrew society he states, as a general line
+in the Dales' style ("Concubinage is common." "Warriors gird on swords." "White asses are ridden by
+the rich."). That gave 851 lines, merged into 524 distinct features. From those, 131 were drawn by
+seed in the Dales' six categories and counts. One difference from the Dales is deliberate. They
+kept the statements the Book of Mormon matched; a list kept that way puts the book first by
+construction. This one was drawn without looking at any of the books it scores.[[ref:data/lab/setting/dale_checklist/israel.json]]
+
+The seven books were then read exactly as before: same reader, same sections, same 20 made-up items
+mixed in, same second reader. All of it is simulated: models read, not people.
+
+**The check: missed.** Before reading, I set a positive control. The King James histories are a
+direct source on ancient Israel, so they had to carry at least three quarters of the list. They
+carry 90 of 131, 69 percent.[[ref:data/lab/setting/dale_checklist/israel.json]] Every book rejected all 20 made-up items, and the second reader
+agreed well on the Book of Mormon's sections (kappa 0.87). But the list missed its own control. Day
+draws on the law and the prophets as much as on the histories, and much of what he describes
+(laws of inheritance, purity rules, the clan's customs) is not in Joshua to Esther. A list the
+Bible's own histories carry only two thirds of is not a clean measure of "ancient Israel" for this
+purpose. The rule set in advance was to report the counts and not interpret them, and that rule
+is kept.
+
+| Book | Israel list (of 131) | Maya list (of 131) |
+| --- | --- | --- |
+| King James historical books (Joshua to Esther) | 90 | 88 |
+| Book of Mormon | 44 | 107 |
+| Book of Mormon, without the Bible-quotation chapters | 39 | 105 |
+| *Chronicles of Eri* (1822) | 39 | 63 |
+| Spalding's manuscript | 23 | 51 |
+| *View of the Hebrews* (1825) | 17 | 56 |
+| *The Late War* (1816) | 11 | 29 |
+| Snowden, *American Revolution* (Bible style) | 10 | 29 |
+
+<!-- fig:bom112_israel -->
+
+These are the counts, read the same way for every book.[[ref:data/lab/setting/dale_checklist/israel.json]] The order of the books is nearly the
+same on both lists. What the check failure means is that the Israel column cannot be read as a
+measure of how "Israelite" each book is, so it cannot settle whether the Book of Mormon's lead on
+the Maya list is specific to the Maya.
+
 **What it means, and what it doesn't.** On the Dales' own list, read fairly, the Book of Mormon is
 first and the Bible's histories second. No other book read here comes close. That part of their
 claim survives a fair control, and it is the part a Mesoamerican reading predicts. Three things
@@ -3733,13 +3796,15 @@ Bible style about kings, wars and cities starts far up the scale, and that fits 
 steeped in the Bible and a people who came from Jerusalem. The controls the Dales used were scored
 about three times too low. And multiplying odds treats the items as independent, which they are
 not (a book with kings has courts and taxes), so the powers of ten overstate every book, the Book
-of Mormon included. What remains is a ranking, not a probability. All of it is a model's reading,
-checked against made-up items and a second model, not a person's. Whether each item is a fair
+of Mormon included. What remains is a ranking, not a probability. Which items count as biblical
+is itself soft: three models agree on most of them, yet ten items either way swing the Dales'
+odds across even. All of it is models' reading, checked against made-up items and a second model,
+not a person's. Whether each item is a fair
 reading of Coe is untested here.
 
-**What's left.** A second, independent coding of which items are also true of the Bible's world. A
-checklist drawn the same way from a book on ancient Israel, run on the same books, to see whether
-the Book of Mormon leads there too.
+**What's left.** The question the Israel list was meant to answer, whether the lead on the Maya
+list is specific to the Maya, is still open: it needs a comparison list that its own source texts
+carry, and the one drawn here missed that check.
 
 ### The anachronism tally (BOM-113)
 
@@ -3762,7 +3827,7 @@ known to come from the 1800s, set in antiquity, do on the same list?
 **What each reading expects.** On the believing reading, many of the book's things should be
 attested in its own setting and period. For a reader who places the book in Mesoamerica, that means
 Mesoamerica between about 600 BC and AD 421, the span of the book's main story. For a Heartland reader it means eastern North America
-in the same centuries, which this test does not ask about. How a confirmation is counted also
+in the same centuries, and for some, the Great Lakes alone. Both are asked below. How a confirmation is counted also
 depends on the view of the translation. On a "loose" view, in which the English is the translator's
 own, a familiar word standing for an unfamiliar thing is expected, and confirming "horse" by a deer
 is fair. On a "tight" view, in which the words themselves were given, it is harder to accept.
@@ -3884,21 +3949,81 @@ ancient Ireland and Israel.
 
 <!-- fig:bom113_controls -->
 
+**A second reader.** Every code above is one model's. So a second, different model answered the
+same 239 questions blind, without seeing the first model's answers. This is simulated: a model
+checked the codes, not a person. It also got all 12 known items right. The two agree on the five-way
+code for 175 of Roper's 227 items (kappa 0.69), on the strict yes or no for 207 (kappa 0.77), and on
+the loose yes or no for 215 (kappa 0.83).[[ref:data/lab/setting/anachronisms/second_reading.json]]
+
+The item asked most about the two places where the first reader could have been too quick. Of
+the 85 items it coded "Old World only", the second reader also put 68 there, moved 10 to the
+Americas at another time or place, and 6 to Mesoamerica in the book's period. Of its 181 loose
+yeses, the second reader kept 176, including all 33 of the generous ones, on items Roper himself
+calls only partly or not confirmed.[[ref:data/lab/setting/anachronisms/second_reading.json]] Kappa is not a fair measure inside these groups, because
+one reader gives a single answer throughout, so the counts are given instead.
+
+| Roper's 175 confirmed items | First reader | Second reader |
+| --- | --- | --- |
+| Mesoamerica, in period (strict) | 54 (31%) | 53 (30%) |
+| Attested somewhere, some sense (loose) | 148 (85%) | 146 (83%) |
+| Coded "Old World only" | 60 | 57 |
+
+The headline does not move.[[ref:data/lab/setting/anachronisms/second_reading.json]] The second reader is a little more willing to call something
+attested in the Americas at another time, and a little less willing to call it "Old World only".
+The loose rule's generosity is not one reader's habit: both pass two thirds of the items Roper
+does not confirm.
+
+**The same question for North America.** The strict rule above asks about Mesoamerica. Readers
+who place the book in North America propose two other settings. The same 227 questions were asked
+again, with only the setting and the scale changed. Eastern North America uses the wording of the
+next anachronism test (BOM-137): the Mississippi and Ohio valleys and the Great Lakes region, about
+600 BC to AD 421. The Great Lakes setting is the lands around the five lakes with western New York,
+same period. Each setting first had to code 12 things of its own whose answer is not in dispute:
+native copper and burial mounds in the region in period; cacao and llamas in the Americas but not
+there; wheat and war chariots in the Old World only; gunpowder nowhere. Both got 12 of 12.[[ref:data/lab/setting/anachronisms/other_settings.json]]
+
+| Roper's items | Mesoamerica (strict) | Eastern North America (strict) | Great Lakes (strict) | Loose, the three readings |
+| --- | --- | --- | --- | --- |
+| The 175 he calls confirmed | 54 (31%) | 35 (20%) | 23 (13%) | 148 / 151 / 148 |
+| The 31 he calls partly confirmed | 2 | 3 | 2 | 19 / 18 / 21 |
+| The 21 he calls not confirmed | 0 | 0 | 0 | 14 / 17 / 16 |
+
+The strict share falls as the setting narrows.[[ref:data/lab/setting/anachronisms/other_settings.json]] What passes in eastern North America is copper,
+fortifications, breastplates, bows, spears and shields, corn and barley, pearls, salt, tents and
+highways. What Mesoamerica could answer for and eastern North America cannot: writing, inscribed
+stone monuments, kings, palaces, temples, large cities, cement, armies and wars of conquest. Most
+of the rest is coded "Old World only" (66 and 72 of the 175).[[ref:data/lab/setting/anachronisms/other_settings.json]]
+
+The controls give the scale. Spalding's manuscript and *Behemoth* both claim this region, and
+their own things were already coded against it. On the book's 144 countable items:
+
+| Text, strict rule for its claimed region | Strict | Loose |
+| --- | --- | --- |
+| Book of Mormon, eastern North America | 25 of 144 (17%) | 116 of 144 (81%) |
+| Book of Mormon, the Great Lakes | 13 of 144 (9%) | 116 of 144 (81%) |
+| Spalding's manuscript, its own region | 11 of 37 (30%) | 29 of 37 (78%) |
+| Mathews, *Behemoth*, its own region | 23 of 57 (40%) | 52 of 57 (91%) |
+
+Under the loose rule all are the same by Fisher's test. Under the strict rule *Behemoth* is higher
+than the book in both settings, and Spalding is higher for the Great Lakes (for eastern North
+America the gap, 30 against 17 percent, is within chance).[[ref:data/lab/setting/anachronisms/other_settings.json]]
+
 **What it means, and what it doesn't.** Roper's list is real, and his trend is real in this reading
 too: the later criticisms are the ones most often met. But "confirmed" in his sense is mostly the
 loose kind, a thing attested somewhere or in some sense of the word. Only about a third of his
-confirmed items are attested in Mesoamerica in the book's period. And the loose kind comes just as
-easily to books of the 1800s set in antiquity: Spalding's story gets it as often as the Book of
-Mormon does. So a high rate of loose confirmation does not tell an ancient record from a modern
-one. It cuts both ways. By the same reading, the Book of Mormon has no more out-of-place things than
-the controls, and 54 of Roper's items do meet the strict test. What this removes is the tally as
-evidence either way. For a reader who places the book in North America, the strict test here is
-the wrong one, and it has not been run for that setting. A model read every item; a person has not
-checked the codes.
+confirmed items are attested in Mesoamerica in the book's period, and a second model reading blind
+finds the same. The loose kind comes just as easily to books of the 1800s set in antiquity:
+Spalding's story gets it as often as the Book of Mormon does. So a high rate of loose confirmation
+does not tell an ancient record from a modern one. It cuts both ways. By the same reading, the Book
+of Mormon has no more out-of-place things than the controls, and 54 of Roper's items do meet the
+strict test.
 
-**What's left.** A person's check of a sample of the codes, especially the "Old World only" ones
-and the generous loose yeses. The strict rule asked again for the other proposed settings (eastern
-North America, the Great Lakes), with questions of their own.
+For a reader who places the book in North America, the strict test does not help. Fewer of Roper's
+items are attested there in period than in Mesoamerica, and two novels of the 1800s set in that
+region do as well or better on their own things. On a loose view of the translation, many of these
+words can stand for something else, and the loose column is the fair one; there the book, the
+controls and every setting look alike. What this removes is the tally as evidence either way.
+All the codes are models' readings, two models for Mesoamerica, one for each North American setting.
 
 ### Where the three worlds disagree (BOM-109)
 
@@ -3932,6 +4057,85 @@ test was built to show, if it could first place texts whose world is known.
 None asks whose it is. The Dales' and Roper's lists are rerun their own way in BOM-112 and BOM-113.
 Vogel prints no list of motifs, so his way cannot be rerun as he did it. Forty-two of his ideas
 were keyed from his chapters; that is a coding of his prose, not his list, and it is labelled so.
+
+**Vogel's way, as near as it can be followed.** Vogel works as a historian. For each idea he shows
+two things: it was in print in America before 1830, and the Book of Mormon has it. Both halves can
+be checked. His endnotes cite 81 earlier works. The library holds 66 of them in an edition printed
+by 1829. The other 15 are mostly single issues of newspapers and magazines, such as the Palmyra
+Herald of 1822 and the Wayne Sentinel of 1825.
+
+For each of the 42 ideas, marker words found passages in the 1830 text and in the works he names
+for it. A model read up to 15 passages of the book and up to 20 of his sources, and answered one
+question for each: does this passage state the idea? (Simulated judging: a model reads, not a
+person.) One yes is enough to count an idea as found. With none, the idea is "not found among the
+passages judged". That is not the same as absent, because the rest of the text was not read.
+
+The result: 27 of the 42 ideas are both in the 1830 text and in print before 1830 in a work Vogel
+names.[[ref:data/lab/setting/three_worlds2/replication_vogel.json]] The book side found 33; his
+sources, 31. Of the 52 works asked about, 30 gave at least one yes. Spalding's manuscript, which
+was not printed until 1885, is kept apart: it has the earthen forts, the picket walls and the Old
+World animals.[[ref:data/lab/setting/three_worlds2/replication_vogel.json]]
+
+| Vogel's idea (our wording) | In the 1830 text: yes of passages read | In print before 1830: earliest source with a yes (copy read) |
+| --- | --- | --- |
+| Engraved metal plates | 12 of 15 | Haywood, 1823 |
+| The forefathers once had a sacred book, now lost | 3 of 15 | not found among the passages judged |
+| Great buildings of stone | 8 of 15 | Humboldt, 1811 |
+| A temple like Solomon's | 10 of 15 | Manasseh ben Israel, 1650 |
+| The slain of a great battle heaped up and buried | 1 of 15 | *North American Review*, 1817 |
+| Towns fortified with earthen banks | 11 of 15 | Harris, 1805 |
+| Earthen walls topped with pickets | 11 of 15 | Harris, 1805 |
+| One people built the works from the lakes to Peru | 0 of 15 | Sullivan, 1795 |
+| The civilised people destroyed at last in the north | 2 of 14 | not found among the passages judged |
+| Iron or steel | 10 of 15 | Atwater, 1820 |
+| Breastplates of copper or brass | 2 of 15 | Harris, 1805 |
+| The ancients cleared the forests | 0 of 15 | not found among the passages judged |
+| Two lands joined by a narrow neck | 4 of 4 | Burke, 1757 |
+| The first Americans descend from Adam | 0 of 15 | Clavigero, 1787 |
+| The Flood covered America too | 1 of 3 | Clavigero, 1787 |
+| Settlers came from the tower of Babel | 2 of 15 | S. Mather, 1773 |
+| The natives descend from Israelites | 6 of 15 | Thorowgood, 1650 |
+| Two separate migrations | no passage to judge | not found among the passages judged |
+| A land where no man had dwelt | 1 of 1 | Ethan Smith, 1823 |
+| The first settlers crossed the ocean by ship | 9 of 15 | Carver, 1781 |
+| The civilised settlers landed in the south | 0 of 15 | not found among the passages judged |
+| Horses, cattle and other Old World animals | 9 of 15 | not found among the passages judged |
+| Elephants or mammoths | 2 of 2 | *Port Folio*, 1807 |
+| The honey bee brought from the Old World | 4 of 5 | Jefferson, 1787 |
+| A civilised people destroyed by a savage one | 0 of 15 | not found among the passages judged |
+| The destroyers were kin who fell away | 1 of 15 | Ethan Smith, 1823 |
+| The ancient civilised people were white | 1 of 15 | not found among the passages judged |
+| Dark skin came about by a change | 5 of 15 | Penn, 1683 |
+| An idle, wild, bloodthirsty people | 7 of 15 | C. Mather, 1820 |
+| Human sacrifice | 4 of 15 | Clavigero, 1787 |
+| The forefathers kept the law of Moses | 11 of 15 | Adair, 1775 |
+| The forefathers had the Hebrew scriptures | 11 of 15 | Ethan Smith, 1823 |
+| Traditions of the Creation and the Flood | 2 of 15 | Boudinot, 1816 |
+| Their language was Hebrew, or like it | 1 of 15 | Penn, 1683 |
+| Their writing was Egyptian, or like it | 4 of 11 | not found among the passages judged |
+| The gospel preached in ancient America | 5 of 15 | Clavigero, 1787 |
+| Belief in one God, a devil, an afterlife | 2 of 15 | not found among the passages judged |
+| God known as three in one | no passage to judge | Ethan Smith, 1823 |
+| A white, bearded teacher | 0 of 15 | Beaufoy, 1828 |
+| The 'other sheep' of John 10 | 7 of 12 | Sewall, 1697 |
+| A New Jerusalem to be built in America | 8 of 8 | Sewall, 1697 |
+| God takes the land and gives it to others | 0 of 15 | not found among the passages judged |
+
+Most of the ideas were old by 1830. Thorowgood and Manasseh ben Israel printed the Israelite origin
+and the temple like Solomon's in 1650. Adair has the law of Moses in 1775. Ethan Smith's *View of
+the Hebrews* (1823) is the earliest yes for four: a land where no man had dwelt, the destroyers as
+fallen kin, the Hebrew scriptures, and God as three in one. The misses on the book's side are mostly misses of the
+passages, not of the book. "A civilised people destroyed by a savage one" is the Nephites' end, but
+none of the 15 passages the markers drew states it, and two ideas had no marker in the book at
+all.[[ref:data/lab/setting/three_worlds2/replication_vogel.json]]
+
+What this shows is what Vogel claimed and no more. The ideas were in print, and the book has them.
+It does not show that the book took them from there, and Vogel himself avoids saying that it did.
+On the nineteenth-century reading this is the expected pattern. On the believing reading, a record
+of a people from Jerusalem would also carry Israelite law, scripture and origin, and Americans who
+read the Bible wrote about the same things. Both readings expect most of these overlaps. The test
+that could separate them is the one this section set out to run: which world each feature sides
+with.
 
 **First design: counting words.** I built 56 features that can be counted, with each world's value
 measured from its own books, and kept the 31 on which the worlds disagree and their books agree.
@@ -4059,13 +4263,13 @@ without asking whose it is, and Díaz shows how wrong that can go. And each worl
 disagree among themselves on horses, coins and metal plates, the very features the argument is
 about, so a confident answer on those features from any list is ahead of its sources.[[ref:data/lab/setting/three_worlds3/result.json]]
 
-**What's left.** The narrower question, whether the book contains things that cannot belong to the
-ancient Americas, goes to the anachronism tests: BOM-113 reads the published lists, and BOM-134
-reads genuine ancient texts the same way as the book, to see how many such slips a real ancient
-text carries. Vogel's way, as near as it can be followed: 66 of the 81 earlier works he cites are
-in the library, and the 1,301 questions for reading them for his ideas are prepared. The fourth
-design is built, and its rules can be tried on new known texts before any
-reading of the Book of Mormon.
+**Next.** The narrower question, whether the book contains things that cannot belong to the
+ancient Americas, is taken up by the anachronism tests: BOM-113 reads the published lists, and
+BOM-134 reads genuine ancient texts the same way as the book, to see how many such slips a real
+ancient text carries.
+
+**What's left.** The fourth design is built, and its rules can be tried on new known texts before
+any reading of the Book of Mormon.
 
 ### Words that were supposed to be dead (BOM-118)
 

@@ -24,9 +24,13 @@ LABELS = {
 }  # fmt: skip
 
 
+def _ordinal(n: int) -> str:
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
 def figure() -> str:
     judged = json.loads((DIR / "result_judged_v2.json").read_text())
-    gap = json.loads((DIR / "result_clarke_gap.json").read_text())
+    gap = json.loads((DIR / "result_clarke_gap3.json").read_text())
     full = gap["clarke_all_located"]
     first = gap["main_result_unchanged"]
     rows = [
@@ -90,10 +94,11 @@ def figure() -> str:
         '<span><i style="background:var(--s1)"></i>other commentaries and annotated Bibles</span>'
         "</div>"
         + "".join(out)
-        + f"<figcaption>Clarke ranks {full['rank_among_works']}th of 12; a gap this size between "
+        + f"<figcaption>Clarke ranks {_ordinal(full['rank_among_works'])} of 12; a gap this size "
+        "between "
         f"him and the others would arise by chance about {full['p_above_others']:.0%} of the time. "
         f"The grey bar is Clarke on only the {first['asked']} verses where his scan prints the "
         "King James line cleanly. None of the made-up readings mixed in was answered yes. Source: "
         "the BOM-122 judging results, data/lab/reruns/isaiah_variants/result_judged_v2.json and "
-        "result_clarke_gap.json.</figcaption></figure>"
+        "result_clarke_gap3.json (all four scans of Clarke).</figcaption></figure>"
     )

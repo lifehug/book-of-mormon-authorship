@@ -60,8 +60,9 @@ def figure() -> str:
         "the same words go in plain order, and how often a library passage of the same length "
         "goes as deep.</p>"
         + "".join(out)
-        + "<figcaption>At the tightest window, Alma 36 is rarer than all but a few library "
-        "passages, but the same chapter repeats as deeply in plain order. At the widest, "
+        + "<figcaption>At the tightest window, "
+        + f"{sc['15']['library']['inverted_at_least_as_deep']:.0%} of library passages go as deep "
+        + "as Alma 36, but the same chapter repeats as deeply in plain order. At the widest, "
         + f"{sc['400']['library']['inverted_at_least_as_deep']:.0%} of library passages go as deep "
         + f"as its {sc['400']['deepest_inverted']} mirror levels. "
         "Window: content words each side of the centre, small words such "
