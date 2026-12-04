@@ -1,0 +1,5441 @@
+{
+ "question": "a known-answer check that can work on short lists: real loans at the claimed density found, no-loan draws quiet; targets scored only where it passes",
+ "detect_level": 0.0008333333333333334,
+ "bars": {
+  "detect_bar": 0.8,
+  "false_bar": 0.05,
+  "min_pairs": 3,
+  "draws": 50
+ },
+ "holm_includes": {
+  "yaqui_coptic": 0.49305069493050696,
+  "note": "Yaqui-Coptic p from result.json; unscored = 1"
+ },
+ "targets": {
+  "yaqui_biblical_hebrew": {
+   "pair": [
+    "wold:Yaqui",
+    "oshl:heb"
+   ],
+   "n": 629,
+   "strand": "semitic",
+   "from": "Yaqui sets",
+   "k": 54,
+   "k_old": 328,
+   "check": {
+    "passed": false,
+    "found_rate": null,
+    "false_rate": 0.193,
+    "pairs_built": 0,
+    "false_draws": 150,
+    "why": "only 0 pairs can be built at this size"
+   },
+   "check_at_old_k": {
+    "passed": false,
+    "found_rate": null,
+    "false_rate": 0.193
+   },
+   "verdict": "cannot tell (the short-list check missed at this size)"
+  },
+  "yaqui_late_egyptian": {
+   "pair": [
+    "wold:Yaqui",
+    "asjp:LATE_EGYPTIAN"
+   ],
+   "n": 34,
+   "strand": "e",
+   "from": "Yaqui sets",
+   "k": 4,
+   "k_old": 23,
+   "check": {
+    "passed": false,
+    "found_rate": 0.0,
+    "false_rate": 0.016,
+    "pairs_built": 13,
+    "false_draws": 1150,
+    "why": "real loans found in 0%"
+   },
+   "check_at_old_k": {
+    "passed": false,
+    "found_rate": 0.235,
+    "false_rate": 0.016
+   },
+   "verdict": "cannot tell (the short-list check missed at this size)"
+  },
+  "greenhill_biblical_hebrew": {
+   "pair": [
+    "gh:*",
+    "oshl:heb"
+   ],
+   "n": 87,
+   "strand": "semitic",
+   "from": "all sets",
+   "k": 40,
+   "k_old": 77,
+   "check": {
+    "passed": false,
+    "found_rate": 1.0,
+    "false_rate": 0.12,
+    "pairs_built": 1,
+    "false_draws": 50,
+    "why": "no-loan draws at p < alpha in 12%"
+   },
+   "check_at_old_k": {
+    "passed": false,
+    "found_rate": null,
+    "false_rate": 0.12
+   },
+   "verdict": "cannot tell (the short-list check missed at this size)"
+  },
+  "greenhill_arabic": {
+   "pair": [
+    "gh:*",
+    "nel:arb"
+   ],
+   "n": 115,
+   "strand": "semitic",
+   "from": "all sets",
+   "k": 42,
+   "k_old": 78,
+   "check": {
+    "passed": false,
+    "found_rate": 0.98,
+    "false_rate": 0.12,
+    "pairs_built": 1,
+    "false_draws": 50,
+    "why": "no-loan draws at p < alpha in 12%"
+   },
+   "check_at_old_k": {
+    "passed": false,
+    "found_rate": null,
+    "false_rate": 0.12
+   },
+   "verdict": "cannot tell (the short-list check missed at this size)"
+  },
+  "greenhill_aramaic": {
+   "pair": [
+    "gh:*",
+    "asjp:ARAMAIC_ANCIENT"
+   ],
+   "n": 38,
+   "strand": "semitic",
+   "from": "all sets",
+   "k": 12,
+   "k_old": 25,
+   "check": {
+    "passed": false,
+    "found_rate": 0.08,
+    "false_rate": 0.02,
+    "pairs_built": 1,
+    "false_draws": 50,
+    "why": "real loans found in 8%"
+   },
+   "check_at_old_k": {
+    "passed": true,
+    "found_rate": 0.98,
+    "false_rate": 0.02
+   },
+   "verdict": "cannot tell (the short-list check missed at this size)"
+  },
+  "greenhill_late_egyptian": {
+   "pair": [
+    "gh:*",
+    "asjp:LATE_EGYPTIAN"
+   ],
+   "n": 34,
+   "strand": "e",
+   "from": "all sets",
+   "k": 11,
+   "k_old": 23,
+   "check": {
+    "passed": false,
+    "found_rate": 0.18,
+    "false_rate": 0.04,
+    "pairs_built": 1,
+    "false_draws": 50,
+    "why": "real loans found in 18%"
+   },
+   "check_at_old_k": {
+    "passed": false,
+    "found_rate": 0.78,
+    "false_rate": 0.04
+   },
+   "verdict": "cannot tell (the short-list check missed at this size)"
+  },
+  "greenhill_coptic": {
+   "pair": [
+    "gh:*",
+    "asjp:COPTIC"
+   ],
+   "n": 35,
+   "strand": "e",
+   "from": "all sets",
+   "k": 12,
+   "k_old": 24,
+   "check": {
+    "passed": false,
+    "found_rate": 0.06,
+    "false_rate": 0.08,
+    "pairs_built": 1,
+    "false_draws": 50,
+    "why": "real loans found in 6%; no-loan draws at p < alpha in 8%"
+   },
+   "check_at_old_k": {
+    "passed": false,
+    "found_rate": 0.88,
+    "false_rate": 0.08
+   },
+   "verdict": "cannot tell (the short-list check missed at this size)"
+  },
+  "pua_biblical_hebrew": {
+   "pair": [
+    "asjp:PROTO_UTO_AZTECAN",
+    "asjp:BIBLICAL_HEBREW"
+   ],
+   "n": 26,
+   "strand": "semitic",
+   "from": "all sets",
+   "k": 8,
+   "k_old": 18,
+   "check": {
+    "passed": false,
+    "found_rate": 0.006,
+    "false_rate": 0.009,
+    "pairs_built": 13,
+    "false_draws": 1150,
+    "why": "real loans found in 1%"
+   },
+   "check_at_old_k": {
+    "passed": false,
+    "found_rate": 0.131,
+    "false_rate": 0.009
+   },
+   "verdict": "cannot tell (the short-list check missed at this size)"
+  },
+  "pua_aramaic": {
+   "pair": [
+    "asjp:PROTO_UTO_AZTECAN",
+    "asjp:ARAMAIC_ANCIENT"
+   ],
+   "n": 33,
+   "strand": "semitic",
+   "from": "all sets",
+   "k": 9,
+   "k_old": 22,
+   "check": {
+    "passed": false,
+    "found_rate": 0.012,
+    "false_rate": 0.017,
+    "pairs_built": 13,
+    "false_draws": 1150,
+    "why": "real loans found in 1%"
+   },
+   "check_at_old_k": {
+    "passed": false,
+    "found_rate": 0.191,
+    "false_rate": 0.017
+   },
+   "verdict": "cannot tell (the short-list check missed at this size)"
+  },
+  "pua_late_egyptian": {
+   "pair": [
+    "asjp:PROTO_UTO_AZTECAN",
+    "asjp:LATE_EGYPTIAN"
+   ],
+   "n": 29,
+   "strand": "e",
+   "from": "all sets",
+   "k": 9,
+   "k_old": 20,
+   "check": {
+    "passed": false,
+    "found_rate": 0.006,
+    "false_rate": 0.01,
+    "pairs_built": 13,
+    "false_draws": 1150,
+    "why": "real loans found in 1%"
+   },
+   "check_at_old_k": {
+    "passed": false,
+    "found_rate": 0.18,
+    "false_rate": 0.01
+   },
+   "verdict": "cannot tell (the short-list check missed at this size)"
+  },
+  "pua_coptic": {
+   "pair": [
+    "asjp:PROTO_UTO_AZTECAN",
+    "asjp:COPTIC"
+   ],
+   "n": 32,
+   "strand": "e",
+   "from": "all sets",
+   "k": 10,
+   "k_old": 21,
+   "check": {
+    "passed": false,
+    "found_rate": 0.002,
+    "false_rate": 0.023,
+    "pairs_built": 13,
+    "false_draws": 1150,
+    "why": "real loans found in 0%"
+   },
+   "check_at_old_k": {
+    "passed": false,
+    "found_rate": 0.18,
+    "false_rate": 0.023
+   },
+   "verdict": "cannot tell (the short-list check missed at this size)"
+  }
+ },
+ "checks": {
+  "629/54/pair": {
+   "n": 629,
+   "k": 54,
+   "multi": false,
+   "pairs_built": 0,
+   "found_rate": null,
+   "false_rate": 0.193,
+   "false_draws": 150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 25
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 4
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 0
+    }
+   ],
+   "passed": false,
+   "why": "only 0 pairs can be built at this size"
+  },
+  "629/328/pair": {
+   "n": 629,
+   "k": 328,
+   "multi": false,
+   "pairs_built": 0,
+   "found_rate": null,
+   "false_rate": 0.193,
+   "false_draws": 150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 0,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 25
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 4
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 0
+    }
+   ],
+   "passed": false,
+   "why": "only 0 pairs can be built at this size"
+  },
+  "34/4/pair": {
+   "n": 34,
+   "k": 4,
+   "multi": false,
+   "pairs_built": 13,
+   "found_rate": 0.0,
+   "false_rate": 0.016,
+   "false_draws": 1150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 0
+    }
+   ],
+   "passed": false,
+   "why": "real loans found in 0%"
+  },
+  "34/23/pair": {
+   "n": 34,
+   "k": 23,
+   "multi": false,
+   "pairs_built": 13,
+   "found_rate": 0.235,
+   "false_rate": 0.016,
+   "false_draws": 1150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 16,
+     "at_alpha": 32
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 19,
+     "at_alpha": 36
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 6,
+     "at_alpha": 18
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 9,
+     "at_alpha": 27
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 6,
+     "at_alpha": 23
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 24,
+     "at_alpha": 42
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 17,
+     "at_alpha": 40
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 14,
+     "at_alpha": 33
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 4
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 25,
+     "at_alpha": 40
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 14,
+     "at_alpha": 32
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 8
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 2,
+     "at_alpha": 7
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 0
+    }
+   ],
+   "passed": false,
+   "why": "real loans found in 24%"
+  },
+  "87/40/multi": {
+   "n": 87,
+   "k": 40,
+   "multi": true,
+   "pairs_built": 1,
+   "found_rate": 1.0,
+   "false_rate": 0.12,
+   "false_draws": 50,
+   "loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 40,
+    "draws": 50,
+    "found_at_holm_level": 50,
+    "at_alpha": 50
+   },
+   "no_loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 0,
+    "draws": 50,
+    "found_at_holm_level": 1,
+    "at_alpha": 6
+   },
+   "passed": false,
+   "why": "no-loan draws at p < alpha in 12%"
+  },
+  "87/77/multi": {
+   "n": 87,
+   "k": 77,
+   "multi": true,
+   "pairs_built": 0,
+   "found_rate": null,
+   "false_rate": 0.12,
+   "false_draws": 50,
+   "loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 77,
+    "draws": 0,
+    "found_at_holm_level": 0,
+    "at_alpha": 0
+   },
+   "no_loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 0,
+    "draws": 50,
+    "found_at_holm_level": 1,
+    "at_alpha": 6
+   },
+   "passed": false,
+   "why": "too few shared loan or native meanings to build the multi-variety known answer"
+  },
+  "115/42/multi": {
+   "n": 115,
+   "k": 42,
+   "multi": true,
+   "pairs_built": 1,
+   "found_rate": 0.98,
+   "false_rate": 0.12,
+   "false_draws": 50,
+   "loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 42,
+    "draws": 50,
+    "found_at_holm_level": 49,
+    "at_alpha": 50
+   },
+   "no_loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 0,
+    "draws": 50,
+    "found_at_holm_level": 0,
+    "at_alpha": 6
+   },
+   "passed": false,
+   "why": "no-loan draws at p < alpha in 12%"
+  },
+  "115/78/multi": {
+   "n": 115,
+   "k": 78,
+   "multi": true,
+   "pairs_built": 0,
+   "found_rate": null,
+   "false_rate": 0.12,
+   "false_draws": 50,
+   "loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 78,
+    "draws": 0,
+    "found_at_holm_level": 0,
+    "at_alpha": 0
+   },
+   "no_loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 0,
+    "draws": 50,
+    "found_at_holm_level": 0,
+    "at_alpha": 6
+   },
+   "passed": false,
+   "why": "too few shared loan or native meanings to build the multi-variety known answer"
+  },
+  "38/12/multi": {
+   "n": 38,
+   "k": 12,
+   "multi": true,
+   "pairs_built": 1,
+   "found_rate": 0.08,
+   "false_rate": 0.02,
+   "false_draws": 50,
+   "loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 12,
+    "draws": 50,
+    "found_at_holm_level": 4,
+    "at_alpha": 14
+   },
+   "no_loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 0,
+    "draws": 50,
+    "found_at_holm_level": 0,
+    "at_alpha": 1
+   },
+   "passed": false,
+   "why": "real loans found in 8%"
+  },
+  "38/25/multi": {
+   "n": 38,
+   "k": 25,
+   "multi": true,
+   "pairs_built": 1,
+   "found_rate": 0.98,
+   "false_rate": 0.02,
+   "false_draws": 50,
+   "loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 25,
+    "draws": 50,
+    "found_at_holm_level": 49,
+    "at_alpha": 50
+   },
+   "no_loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 0,
+    "draws": 50,
+    "found_at_holm_level": 0,
+    "at_alpha": 1
+   },
+   "passed": true
+  },
+  "34/11/multi": {
+   "n": 34,
+   "k": 11,
+   "multi": true,
+   "pairs_built": 1,
+   "found_rate": 0.18,
+   "false_rate": 0.04,
+   "false_draws": 50,
+   "loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 11,
+    "draws": 50,
+    "found_at_holm_level": 9,
+    "at_alpha": 24
+   },
+   "no_loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 0,
+    "draws": 50,
+    "found_at_holm_level": 0,
+    "at_alpha": 2
+   },
+   "passed": false,
+   "why": "real loans found in 18%"
+  },
+  "34/23/multi": {
+   "n": 34,
+   "k": 23,
+   "multi": true,
+   "pairs_built": 1,
+   "found_rate": 0.78,
+   "false_rate": 0.04,
+   "false_draws": 50,
+   "loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 23,
+    "draws": 50,
+    "found_at_holm_level": 39,
+    "at_alpha": 48
+   },
+   "no_loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 0,
+    "draws": 50,
+    "found_at_holm_level": 0,
+    "at_alpha": 2
+   },
+   "passed": false,
+   "why": "real loans found in 78%"
+  },
+  "35/12/multi": {
+   "n": 35,
+   "k": 12,
+   "multi": true,
+   "pairs_built": 1,
+   "found_rate": 0.06,
+   "false_rate": 0.08,
+   "false_draws": 50,
+   "loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 12,
+    "draws": 50,
+    "found_at_holm_level": 3,
+    "at_alpha": 13
+   },
+   "no_loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 0,
+    "draws": 50,
+    "found_at_holm_level": 1,
+    "at_alpha": 4
+   },
+   "passed": false,
+   "why": "real loans found in 6%; no-loan draws at p < alpha in 8%"
+  },
+  "35/24/multi": {
+   "n": 35,
+   "k": 24,
+   "multi": true,
+   "pairs_built": 1,
+   "found_rate": 0.88,
+   "false_rate": 0.08,
+   "false_draws": 50,
+   "loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 24,
+    "draws": 50,
+    "found_at_holm_level": 44,
+    "at_alpha": 50
+   },
+   "no_loans": {
+    "donor": "nel:spa",
+    "varieties": [
+     "Yaqui",
+     "ImbaburaQuechua",
+     "Mapudungun",
+     "Otomi",
+     "ZinacantanTzotzil",
+     "Qeqchi",
+     "Wichi"
+    ],
+    "k": 0,
+    "draws": 50,
+    "found_at_holm_level": 1,
+    "at_alpha": 4
+   },
+   "passed": false,
+   "why": "no-loan draws at p < alpha in 8%"
+  },
+  "26/8/pair": {
+   "n": 26,
+   "k": 8,
+   "multi": false,
+   "pairs_built": 13,
+   "found_rate": 0.006,
+   "false_rate": 0.009,
+   "false_draws": 1150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 4
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 4
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 5
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 4
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 4
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 1
+    }
+   ],
+   "passed": false,
+   "why": "real loans found in 1%"
+  },
+  "26/18/pair": {
+   "n": 26,
+   "k": 18,
+   "multi": false,
+   "pairs_built": 13,
+   "found_rate": 0.131,
+   "false_rate": 0.009,
+   "false_draws": 1150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 11,
+     "at_alpha": 30
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 10,
+     "at_alpha": 25
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 3,
+     "at_alpha": 15
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 16
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 2,
+     "at_alpha": 16
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 16,
+     "at_alpha": 35
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 11,
+     "at_alpha": 24
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 12,
+     "at_alpha": 26
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 8,
+     "at_alpha": 26
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 12,
+     "at_alpha": 31
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 8
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 1
+    }
+   ],
+   "passed": false,
+   "why": "real loans found in 13%"
+  },
+  "33/9/pair": {
+   "n": 33,
+   "k": 9,
+   "multi": false,
+   "pairs_built": 13,
+   "found_rate": 0.012,
+   "false_rate": 0.017,
+   "false_draws": 1150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 2,
+     "at_alpha": 9
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 6
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 3,
+     "at_alpha": 10
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 2,
+     "at_alpha": 5
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 50,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 1
+    }
+   ],
+   "passed": false,
+   "why": "real loans found in 1%"
+  },
+  "33/22/pair": {
+   "n": 33,
+   "k": 22,
+   "multi": false,
+   "pairs_built": 13,
+   "found_rate": 0.191,
+   "false_rate": 0.017,
+   "false_draws": 1150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 14,
+     "at_alpha": 32
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 11,
+     "at_alpha": 28
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 2,
+     "at_alpha": 20
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 4,
+     "at_alpha": 25
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 5,
+     "at_alpha": 19
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 14,
+     "at_alpha": 38
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 19,
+     "at_alpha": 33
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 12,
+     "at_alpha": 32
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 22,
+     "at_alpha": 41
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 18,
+     "at_alpha": 36
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 11
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 3,
+     "at_alpha": 12
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 50,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 1
+    }
+   ],
+   "passed": false,
+   "why": "real loans found in 19%"
+  },
+  "29/9/pair": {
+   "n": 29,
+   "k": 9,
+   "multi": false,
+   "pairs_built": 13,
+   "found_rate": 0.006,
+   "false_rate": 0.01,
+   "false_draws": 1150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 5
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 4
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 5
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 0
+    }
+   ],
+   "passed": false,
+   "why": "real loans found in 1%"
+  },
+  "29/20/pair": {
+   "n": 29,
+   "k": 20,
+   "multi": false,
+   "pairs_built": 13,
+   "found_rate": 0.18,
+   "false_rate": 0.01,
+   "false_draws": 1150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 12,
+     "at_alpha": 32
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 9,
+     "at_alpha": 22
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 3,
+     "at_alpha": 21
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 10,
+     "at_alpha": 27
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 23
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 20,
+     "at_alpha": 40
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 10,
+     "at_alpha": 24
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 14,
+     "at_alpha": 36
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 5
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 16,
+     "at_alpha": 37
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 18,
+     "at_alpha": 35
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 3,
+     "at_alpha": 8
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 7
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 0
+    }
+   ],
+   "passed": false,
+   "why": "real loans found in 18%"
+  },
+  "32/10/pair": {
+   "n": 32,
+   "k": 10,
+   "multi": false,
+   "pairs_built": 13,
+   "found_rate": 0.002,
+   "false_rate": 0.023,
+   "false_draws": 1150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 4
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 8
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 8
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 8
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 6
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 4
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 1
+    }
+   ],
+   "passed": false,
+   "why": "real loans found in 0%"
+  },
+  "32/21/pair": {
+   "n": 32,
+   "k": 21,
+   "multi": false,
+   "pairs_built": 13,
+   "found_rate": 0.18,
+   "false_rate": 0.023,
+   "false_draws": 1150,
+   "loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 15,
+     "at_alpha": 32
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 11,
+     "at_alpha": 28
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 4,
+     "at_alpha": 14
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 6,
+     "at_alpha": 18
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 4,
+     "at_alpha": 15
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 15,
+     "at_alpha": 37
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 11,
+     "at_alpha": 32
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 17,
+     "at_alpha": 30
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 2,
+     "at_alpha": 5
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 15,
+     "at_alpha": 36
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 13,
+     "at_alpha": 35
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 9
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 3,
+     "at_alpha": 12
+    }
+   ],
+   "no_loans": [
+    {
+     "pair": [
+      "Yaqui",
+      "nel:spa"
+     ],
+     "loans_available": 113,
+     "native_available": 476,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "ImbaburaQuechua",
+      "nel:spa"
+     ],
+     "loans_available": 105,
+     "native_available": 470,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Mapudungun",
+      "nel:spa"
+     ],
+     "loans_available": 75,
+     "native_available": 463,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Otomi",
+      "nel:spa"
+     ],
+     "loans_available": 67,
+     "native_available": 537,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "ZinacantanTzotzil",
+      "nel:spa"
+     ],
+     "loans_available": 72,
+     "native_available": 428,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Qeqchi",
+      "nel:spa"
+     ],
+     "loans_available": 56,
+     "native_available": 514,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Wichi",
+      "nel:spa"
+     ],
+     "loans_available": 79,
+     "native_available": 487,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "SeliceRomani",
+      "nel:hun"
+     ],
+     "loans_available": 189,
+     "native_available": 270,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Japanese",
+      "nel:cmn"
+     ],
+     "loans_available": 187,
+     "native_available": 379,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "Sakha",
+      "nel:rus"
+     ],
+     "loans_available": 58,
+     "native_available": 467,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 2
+    },
+    {
+     "pair": [
+      "KildinSaami",
+      "nel:rus"
+     ],
+     "loans_available": 42,
+     "native_available": 412,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "Swahili",
+      "nel:arb"
+     ],
+     "loans_available": 105,
+     "native_available": 450,
+     "draws": 50,
+     "found_at_holm_level": 1,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "Kanuri",
+      "nel:arb"
+     ],
+     "loans_available": 61,
+     "native_available": 486,
+     "draws": 50,
+     "found_at_holm_level": 0,
+     "at_alpha": 1
+    }
+   ],
+   "negatives": [
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:fin"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 3
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:jpn"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:tam"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 0
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:eus"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kat"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:hun"
+     ],
+     "shared": 511,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "nel:kor"
+     ],
+     "shared": 510,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "wold:Yaqui",
+      "wold:ImbaburaQuechua"
+     ],
+     "shared": 816,
+     "draws": 50,
+     "at_alpha": 1
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:heb"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 4
+    },
+    {
+     "pair": [
+      "nel:jpn",
+      "nel:tam"
+     ],
+     "shared": 954,
+     "draws": 50,
+     "at_alpha": 1
+    }
+   ],
+   "passed": false,
+   "why": "real loans found in 18%"
+  }
+ },
+ "missing": [],
+ "config_sha256": "0280821df7af2d7efb7dc2f2aed81ff228d3c63463a3cdcfae27da685e3fe194",
+ "commit": "57e6082572ade6e2901ecccc30b564c86c257f36"
+}

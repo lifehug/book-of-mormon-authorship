@@ -1,0 +1,250 @@
+{
+ "question": "would the scored Yaqui-Coptic test find a layer of the size his sets claim for Yaqui, planted by his own Egyptian sound table?",
+ "detect_level": 0.0008333333333333334,
+ "bar": 0.8,
+ "sets_found": 1522,
+ "sets_citing_yaqui": 334,
+ "sets_citing_sonora_yaqui": 281,
+ "yaqui_sets_by_strand": {
+  "kw": 51,
+  "p": 57,
+  "e": 97,
+  "None": 129
+ },
+ "yaqui_sets_in_english_index": 302,
+ "meanings_claimed": {
+  "primary (Yaqui, Egyptian strand)": 52,
+  "Sonora Yaqui only, Egyptian strand": 46,
+  "Yaqui, all strands": 194,
+  "Yaqui, Semitic strands (not testable against Coptic)": 66
+ },
+ "meanings_in_frame": {
+  "primary (Yaqui, Egyptian strand)": 49,
+  "Sonora Yaqui only, Egyptian strand": 43,
+  "Yaqui, all strands": 161,
+  "Yaqui, Semitic strands (not testable against Coptic)": 56
+ },
+ "old_k_family_wide": 340,
+ "variants": {
+  "primary: his Egyptian-strand Yaqui meanings, his table": {
+   "n": 663,
+   "k": 49,
+   "planting": "his",
+   "plantings": 1000,
+   "found_at_holm_level": 0,
+   "rate": 0.0,
+   "rate_at_alpha": 0.0,
+   "per_seed": [
+    {
+     "seed": 20261204,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261205,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261206,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261207,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261208,
+     "found": 0,
+     "rate": 0.0
+    }
+   ]
+  },
+  "Sonora Yaqui only, his table": {
+   "n": 663,
+   "k": 43,
+   "planting": "his",
+   "plantings": 1000,
+   "found_at_holm_level": 0,
+   "rate": 0.0,
+   "rate_at_alpha": 0.0,
+   "per_seed": [
+    {
+     "seed": 20261204,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261205,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261206,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261207,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261208,
+     "found": 0,
+     "rate": 0.0
+    }
+   ]
+  },
+  "all strands as if Egyptian, his table": {
+   "n": 663,
+   "k": 161,
+   "planting": "his",
+   "plantings": 1000,
+   "found_at_holm_level": 1000,
+   "rate": 1.0,
+   "rate_at_alpha": 1.0,
+   "per_seed": [
+    {
+     "seed": 20261204,
+     "found": 200,
+     "rate": 1.0
+    },
+    {
+     "seed": 20261205,
+     "found": 200,
+     "rate": 1.0
+    },
+    {
+     "seed": 20261206,
+     "found": 200,
+     "rate": 1.0
+    },
+    {
+     "seed": 20261207,
+     "found": 200,
+     "rate": 1.0
+    },
+    {
+     "seed": 20261208,
+     "found": 200,
+     "rate": 1.0
+    }
+   ]
+  },
+  "same k at random meanings, his table": {
+   "n": 663,
+   "k": 49,
+   "planting": "his",
+   "plantings": 1000,
+   "found_at_holm_level": 37,
+   "rate": 0.037,
+   "rate_at_alpha": 0.557,
+   "per_seed": [
+    {
+     "seed": 20261204,
+     "found": 8,
+     "rate": 0.04
+    },
+    {
+     "seed": 20261205,
+     "found": 7,
+     "rate": 0.035
+    },
+    {
+     "seed": 20261206,
+     "found": 8,
+     "rate": 0.04
+    },
+    {
+     "seed": 20261207,
+     "found": 7,
+     "rate": 0.035
+    },
+    {
+     "seed": 20261208,
+     "found": 7,
+     "rate": 0.035
+    }
+   ]
+  },
+  "same k at random meanings, one regular class swap (2026-11-22 planting)": {
+   "n": 663,
+   "k": 49,
+   "planting": "regular",
+   "plantings": 1000,
+   "found_at_holm_level": 135,
+   "rate": 0.135,
+   "rate_at_alpha": 0.512,
+   "per_seed": [
+    {
+     "seed": 20261204,
+     "found": 30,
+     "rate": 0.15
+    },
+    {
+     "seed": 20261205,
+     "found": 27,
+     "rate": 0.135
+    },
+    {
+     "seed": 20261206,
+     "found": 30,
+     "rate": 0.15
+    },
+    {
+     "seed": 20261207,
+     "found": 25,
+     "rate": 0.125
+    },
+    {
+     "seed": 20261208,
+     "found": 23,
+     "rate": 0.115
+    }
+   ]
+  },
+  "primary, checked-mapping frame": {
+   "n": 470,
+   "k": 43,
+   "planting": "his",
+   "plantings": 1000,
+   "found_at_holm_level": 0,
+   "rate": 0.0,
+   "rate_at_alpha": 0.113,
+   "per_seed": [
+    {
+     "seed": 20261204,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261205,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261206,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261207,
+     "found": 0,
+     "rate": 0.0
+    },
+    {
+     "seed": 20261208,
+     "found": 0,
+     "rate": 0.0
+    }
+   ]
+  }
+ },
+ "passed": false,
+ "verdict": "the Yaqui-Coptic negative was uninformative at his Yaqui size",
+ "config_sha256": "0280821df7af2d7efb7dc2f2aed81ff228d3c63463a3cdcfae27da685e3fe194",
+ "commit": "57e6082572ade6e2901ecccc30b564c86c257f36"
+}
