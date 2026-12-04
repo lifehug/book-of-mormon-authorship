@@ -1,0 +1,387 @@
+{
+ "exploratory": true,
+ "issue": "BOM-105",
+ "card": "data/private/lab/owner/2026-12-04-two-voices-wider/card.md",
+ "simulated": "simulated judging by an AI model: two blind readings by two models, not people (owner's ruling 2026-12-04)",
+ "settings": {
+  "min_words": 15000,
+  "vision_pattern": "\\b(visions?|dream\\w*|shown|shew\\w*|angels?|i saw|taken off)\\b",
+  "alm_runs": {
+   "wide_mid": {
+    "kjv_dropped": true,
+    "dose": 4,
+    "drop": []
+   },
+   "wide_mid_sl33": {
+    "kjv_dropped": true,
+    "dose": 4,
+    "drop": [],
+    "slice": 0.33
+   },
+   "wide_mid_sl67": {
+    "kjv_dropped": true,
+    "dose": 4,
+    "drop": [],
+    "slice": 0.67
+   },
+   "wide_larger": {
+    "kjv_dropped": true,
+    "dose": "larger",
+    "drop": []
+   },
+   "wide_larger_sl33": {
+    "kjv_dropped": true,
+    "dose": "larger",
+    "drop": [],
+    "slice": 0.33
+   },
+   "wide_larger_sl67": {
+    "kjv_dropped": true,
+    "dose": "larger",
+    "drop": [],
+    "slice": 0.67
+   }
+  },
+  "reading_words": 300,
+  "reading_models": [
+   "sonnet",
+   "opus"
+  ],
+  "reading_flag_below": 3
+ },
+ "items": 100,
+ "models": {
+  "sonnet": {
+   "answered": 100,
+   "unreadable_open": 0,
+   "missing": 0,
+   "agree_with_label": 91,
+   "share": 0.91,
+   "unsure": 1,
+   "kappa_with_label": 0.817,
+   "per_writer_voice": {
+    "andrew_jackson_davis|ordinary": {
+     "chunks": 10,
+     "agree": 10,
+     "unsure": 0
+    },
+    "andrew_jackson_davis|prophetic": {
+     "chunks": 5,
+     "agree": 4,
+     "unsure": 0
+    },
+    "anna_trapnel|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "anna_trapnel|prophetic": {
+     "chunks": 5,
+     "agree": 3,
+     "unsure": 0
+    },
+    "elias_smith|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "elias_smith|prophetic": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "ellen_white|ordinary": {
+     "chunks": 10,
+     "agree": 10,
+     "unsure": 0
+    },
+    "ellen_white|prophetic": {
+     "chunks": 5,
+     "agree": 3,
+     "unsure": 0
+    },
+    "joanna_southcott|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "joanna_southcott|prophetic": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "john_wroe|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "john_wroe|prophetic": {
+     "chunks": 5,
+     "agree": 4,
+     "unsure": 0
+    },
+    "joseph_smith|ordinary": {
+     "chunks": 5,
+     "agree": 4,
+     "unsure": 1
+    },
+    "joseph_smith|prophetic": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "richard_snowden|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "richard_snowden|prophetic": {
+     "chunks": 5,
+     "agree": 3,
+     "unsure": 0
+    },
+    "william_blake|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "william_blake|prophetic": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    }
+   }
+  },
+  "opus": {
+   "answered": 100,
+   "unreadable_open": 0,
+   "missing": 0,
+   "agree_with_label": 95,
+   "share": 0.95,
+   "unsure": 1,
+   "kappa_with_label": 0.899,
+   "per_writer_voice": {
+    "andrew_jackson_davis|ordinary": {
+     "chunks": 10,
+     "agree": 10,
+     "unsure": 0
+    },
+    "andrew_jackson_davis|prophetic": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "anna_trapnel|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "anna_trapnel|prophetic": {
+     "chunks": 5,
+     "agree": 4,
+     "unsure": 0
+    },
+    "elias_smith|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "elias_smith|prophetic": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "ellen_white|ordinary": {
+     "chunks": 10,
+     "agree": 10,
+     "unsure": 0
+    },
+    "ellen_white|prophetic": {
+     "chunks": 5,
+     "agree": 3,
+     "unsure": 0
+    },
+    "joanna_southcott|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "joanna_southcott|prophetic": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "john_wroe|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "john_wroe|prophetic": {
+     "chunks": 5,
+     "agree": 4,
+     "unsure": 0
+    },
+    "joseph_smith|ordinary": {
+     "chunks": 5,
+     "agree": 4,
+     "unsure": 1
+    },
+    "joseph_smith|prophetic": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "richard_snowden|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "richard_snowden|prophetic": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "william_blake|ordinary": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    },
+    "william_blake|prophetic": {
+     "chunks": 5,
+     "agree": 5,
+     "unsure": 0
+    }
+   }
+  }
+ },
+ "between_models": {
+  "items": 100,
+  "same_answer": 96,
+  "kappa": 0.918
+ },
+ "flagged_labels": [],
+ "against_hand_reading": {
+  "joseph_smith|prophetic|prophetic": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "joseph_smith|ordinary|ordinary": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 4,
+   "opus": 4
+  },
+  "john_wroe|prophetic|prophetic": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 4,
+   "opus": 4
+  },
+  "john_wroe|ordinary|ordinary": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "joanna_southcott|prophetic|prophetic": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "joanna_southcott|ordinary|ordinary": {
+   "hand_in_voice": 4,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "anna_trapnel|prophetic|prophetic": {
+   "hand_in_voice": 4,
+   "chunks": 5,
+   "sonnet": 3,
+   "opus": 4
+  },
+  "anna_trapnel|ordinary|ordinary": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "richard_snowden|prophetic|prophetic": {
+   "hand_in_voice": 4,
+   "chunks": 5,
+   "sonnet": 3,
+   "opus": 5
+  },
+  "richard_snowden|ordinary|ordinary": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "elias_smith|prophetic|prophetic": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "elias_smith|ordinary|ordinary": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "ellen_white|prophetic|prophetic": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 3,
+   "opus": 3
+  },
+  "ellen_white|ordinary|ordinary": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "ellen_white|ordinary|ordinary_added": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "andrew_jackson_davis|prophetic|prophetic": {
+   "hand_in_voice": 3,
+   "chunks": 5,
+   "sonnet": 4,
+   "opus": 5
+  },
+  "andrew_jackson_davis|ordinary|ordinary": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "andrew_jackson_davis|ordinary|ordinary_added": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "william_blake|prophetic|prophetic": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  },
+  "william_blake|ordinary|ordinary": {
+   "hand_in_voice": 5,
+   "chunks": 5,
+   "sonnet": 5,
+   "opus": 5
+  }
+ },
+ "config_sha256": "a2cdda37dac8137377d81ea1f58326211599bc23ca5ffbecf50a17d090968ed3",
+ "commit": "e9ae92ae408a68781dca1db7cc6b3fc34891a2b3"
+}

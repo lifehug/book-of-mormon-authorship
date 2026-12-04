@@ -1,0 +1,3285 @@
+{
+ "exploratory": true,
+ "issue": "BOM-105",
+ "card": "data/private/lab/owner/2026-12-04-two-voices-wider/card.md",
+ "set": "data/lab/two_voices/set_wide.json",
+ "writers": {
+  "joseph_smith": "prophetic",
+  "joanna_southcott": "prophetic",
+  "anna_trapnel": "prophetic",
+  "richard_snowden": "bible_style",
+  "elias_smith": "bible_style",
+  "ellen_white": "prophetic",
+  "andrew_jackson_davis": "prophetic",
+  "william_blake": "prophetic"
+ },
+ "words": {
+  "joseph_smith": {
+   "prophetic": 64886,
+   "ordinary": 29571
+  },
+  "joanna_southcott": {
+   "prophetic": 52729,
+   "ordinary": 24058
+  },
+  "anna_trapnel": {
+   "prophetic": 31385,
+   "ordinary": 30782
+  },
+  "richard_snowden": {
+   "prophetic": 55977,
+   "ordinary": 142071
+  },
+  "elias_smith": {
+   "prophetic": 15656,
+   "ordinary": 107614
+  },
+  "ellen_white": {
+   "prophetic": 48079,
+   "ordinary": 33967
+  },
+  "andrew_jackson_davis": {
+   "prophetic": 232832,
+   "ordinary": 43468
+  },
+  "william_blake": {
+   "prophetic": 44749,
+   "ordinary": 29090
+  }
+ },
+ "settings": {
+  "min_words": 15000,
+  "vision_pattern": "\\b(visions?|dream\\w*|shown|shew\\w*|angels?|i saw|taken off)\\b",
+  "alm_runs": {
+   "wide_mid": {
+    "kjv_dropped": true,
+    "dose": 4,
+    "drop": []
+   },
+   "wide_mid_sl33": {
+    "kjv_dropped": true,
+    "dose": 4,
+    "drop": [],
+    "slice": 0.33
+   },
+   "wide_mid_sl67": {
+    "kjv_dropped": true,
+    "dose": 4,
+    "drop": [],
+    "slice": 0.67
+   },
+   "wide_larger": {
+    "kjv_dropped": true,
+    "dose": "larger",
+    "drop": []
+   },
+   "wide_larger_sl33": {
+    "kjv_dropped": true,
+    "dose": "larger",
+    "drop": [],
+    "slice": 0.33
+   },
+   "wide_larger_sl67": {
+    "kjv_dropped": true,
+    "dose": "larger",
+    "drop": [],
+    "slice": 0.67
+   }
+  },
+  "reading_words": 300,
+  "reading_models": [
+   "sonnet",
+   "opus"
+  ],
+  "reading_flag_below": 3,
+  "two_voices": {
+   "min_words": 5000,
+   "chunk_words": 1000,
+   "mfw": 150,
+   "bg_works": 120,
+   "bg_min_words": 20000,
+   "bg_words_per_work": 20000,
+   "year_min": 1780,
+   "year_max": 1830,
+   "profile_chunks": 5,
+   "train_chunks": 20,
+   "resamples": 500,
+   "kjv_ngram": 5,
+   "verse_min_lines": 6,
+   "verse_max_words": 10,
+   "header_upper_share": 0.7,
+   "header_max_words": 8,
+   "known_bar": 0.8,
+   "cross_share": 0.5,
+   "larger_than_any_share": 0.95,
+   "min_writers": 5,
+   "handcheck": 5,
+   "archaic_words": [
+    "thou",
+    "thee",
+    "thy",
+    "thine",
+    "ye",
+    "hath",
+    "hast",
+    "doth",
+    "dost",
+    "art",
+    "shalt",
+    "wilt",
+    "canst",
+    "didst",
+    "hadst",
+    "saith",
+    "unto"
+   ],
+   "seed": 20261120
+  }
+ },
+ "book_of_mormon": "not read or scored",
+ "not_attempted": {},
+ "function_words": {
+  "background_works": 120,
+  "known_answer": {
+   "burrows": {
+    "prophetic": {
+     "own_author_rate": {
+      "joseph_smith": 1.0,
+      "joanna_southcott": 1.0,
+      "anna_trapnel": 0.774,
+      "richard_snowden": 0.964,
+      "elias_smith": 0.933,
+      "ellen_white": 0.917,
+      "andrew_jackson_davis": 0.987,
+      "william_blake": 1.0
+     },
+     "macro": 0.947,
+     "chance": 0.125
+    },
+    "ordinary": {
+     "own_author_rate": {
+      "joseph_smith": 0.862,
+      "joanna_southcott": 0.875,
+      "anna_trapnel": 0.833,
+      "richard_snowden": 0.979,
+      "elias_smith": 0.944,
+      "ellen_white": 0.909,
+      "andrew_jackson_davis": 0.977,
+      "william_blake": 1.0
+     },
+     "macro": 0.922,
+     "chance": 0.125
+    }
+   },
+   "cosine": {
+    "prophetic": {
+     "own_author_rate": {
+      "joseph_smith": 0.969,
+      "joanna_southcott": 1.0,
+      "anna_trapnel": 0.871,
+      "richard_snowden": 0.982,
+      "elias_smith": 0.8,
+      "ellen_white": 0.917,
+      "andrew_jackson_davis": 0.957,
+      "william_blake": 1.0
+     },
+     "macro": 0.937,
+     "chance": 0.125
+    },
+    "ordinary": {
+     "own_author_rate": {
+      "joseph_smith": 0.828,
+      "joanna_southcott": 1.0,
+      "anna_trapnel": 0.933,
+      "richard_snowden": 0.951,
+      "elias_smith": 0.963,
+      "ellen_white": 0.848,
+      "andrew_jackson_davis": 0.977,
+      "william_blake": 1.0
+     },
+     "macro": 0.938,
+     "chance": 0.125
+    }
+   },
+   "bar": 0.8,
+   "passed": true
+  },
+  "chunks": {
+   "joseph_smith": {
+    "prophetic": 64,
+    "ordinary": 29
+   },
+   "joanna_southcott": {
+    "prophetic": 52,
+    "ordinary": 24
+   },
+   "anna_trapnel": {
+    "prophetic": 31,
+    "ordinary": 30
+   },
+   "richard_snowden": {
+    "prophetic": 55,
+    "ordinary": 142
+   },
+   "elias_smith": {
+    "prophetic": 15,
+    "ordinary": 107
+   },
+   "ellen_white": {
+    "prophetic": 48,
+    "ordinary": 33
+   },
+   "andrew_jackson_davis": {
+    "prophetic": 232,
+    "ordinary": 43
+   },
+   "william_blake": {
+    "prophetic": 44,
+    "ordinary": 29
+   }
+  },
+  "cross_voice": {
+   "burrows": {
+    "ordinary_to_prophetic": {
+     "joseph_smith": {
+      "chunks": 64,
+      "own": 64,
+      "rate": 1.0,
+      "went_to": {
+       "joseph_smith": 64
+      }
+     },
+     "joanna_southcott": {
+      "chunks": 52,
+      "own": 46,
+      "rate": 0.885,
+      "went_to": {
+       "joanna_southcott": 46,
+       "william_blake": 5,
+       "andrew_jackson_davis": 1
+      }
+     },
+     "anna_trapnel": {
+      "chunks": 31,
+      "own": 4,
+      "rate": 0.129,
+      "went_to": {
+       "elias_smith": 4,
+       "anna_trapnel": 4,
+       "joanna_southcott": 11,
+       "joseph_smith": 12
+      }
+     },
+     "richard_snowden": {
+      "chunks": 55,
+      "own": 55,
+      "rate": 1.0,
+      "went_to": {
+       "richard_snowden": 55
+      }
+     },
+     "elias_smith": {
+      "chunks": 15,
+      "own": 1,
+      "rate": 0.067,
+      "went_to": {
+       "richard_snowden": 10,
+       "joanna_southcott": 1,
+       "joseph_smith": 3,
+       "elias_smith": 1
+      }
+     },
+     "ellen_white": {
+      "chunks": 48,
+      "own": 11,
+      "rate": 0.229,
+      "went_to": {
+       "ellen_white": 11,
+       "richard_snowden": 31,
+       "joanna_southcott": 3,
+       "joseph_smith": 3
+      }
+     },
+     "andrew_jackson_davis": {
+      "chunks": 232,
+      "own": 0,
+      "rate": 0.0,
+      "went_to": {
+       "richard_snowden": 223,
+       "joseph_smith": 9
+      }
+     },
+     "william_blake": {
+      "chunks": 44,
+      "own": 0,
+      "rate": 0.0,
+      "went_to": {
+       "andrew_jackson_davis": 8,
+       "richard_snowden": 25,
+       "joseph_smith": 10,
+       "ellen_white": 1
+      }
+     }
+    },
+    "ordinary_to_prophetic_attraction": {
+     "joseph_smith": 0.078,
+     "joanna_southcott": 0.031,
+     "anna_trapnel": 0.0,
+     "richard_snowden": 0.595,
+     "elias_smith": 0.008,
+     "ellen_white": 0.002,
+     "andrew_jackson_davis": 0.029,
+     "william_blake": 0.01
+    },
+    "prophetic_to_ordinary": {
+     "joseph_smith": {
+      "chunks": 29,
+      "own": 10,
+      "rate": 0.345,
+      "went_to": {
+       "andrew_jackson_davis": 11,
+       "ellen_white": 4,
+       "joseph_smith": 10,
+       "william_blake": 2,
+       "elias_smith": 1,
+       "richard_snowden": 1
+      }
+     },
+     "joanna_southcott": {
+      "chunks": 24,
+      "own": 2,
+      "rate": 0.083,
+      "went_to": {
+       "ellen_white": 14,
+       "joseph_smith": 3,
+       "andrew_jackson_davis": 2,
+       "joanna_southcott": 2,
+       "william_blake": 1,
+       "elias_smith": 2
+      }
+     },
+     "anna_trapnel": {
+      "chunks": 30,
+      "own": 3,
+      "rate": 0.1,
+      "went_to": {
+       "ellen_white": 21,
+       "anna_trapnel": 3,
+       "andrew_jackson_davis": 2,
+       "joseph_smith": 4
+      }
+     },
+     "richard_snowden": {
+      "chunks": 142,
+      "own": 26,
+      "rate": 0.183,
+      "went_to": {
+       "andrew_jackson_davis": 64,
+       "ellen_white": 52,
+       "richard_snowden": 26
+      }
+     },
+     "elias_smith": {
+      "chunks": 107,
+      "own": 15,
+      "rate": 0.14,
+      "went_to": {
+       "andrew_jackson_davis": 29,
+       "william_blake": 9,
+       "elias_smith": 15,
+       "ellen_white": 33,
+       "richard_snowden": 21
+      }
+     },
+     "ellen_white": {
+      "chunks": 33,
+      "own": 31,
+      "rate": 0.939,
+      "went_to": {
+       "ellen_white": 31,
+       "william_blake": 2
+      }
+     },
+     "andrew_jackson_davis": {
+      "chunks": 43,
+      "own": 16,
+      "rate": 0.372,
+      "went_to": {
+       "andrew_jackson_davis": 16,
+       "ellen_white": 4,
+       "richard_snowden": 3,
+       "william_blake": 20
+      }
+     },
+     "william_blake": {
+      "chunks": 29,
+      "own": 8,
+      "rate": 0.276,
+      "went_to": {
+       "andrew_jackson_davis": 21,
+       "william_blake": 8
+      }
+     }
+    },
+    "prophetic_to_ordinary_attraction": {
+     "joseph_smith": 0.017,
+     "joanna_southcott": 0.0,
+     "anna_trapnel": 0.0,
+     "richard_snowden": 0.085,
+     "elias_smith": 0.009,
+     "ellen_white": 0.317,
+     "andrew_jackson_davis": 0.327,
+     "william_blake": 0.083
+    }
+   },
+   "cosine": {
+    "ordinary_to_prophetic": {
+     "joseph_smith": {
+      "chunks": 64,
+      "own": 62,
+      "rate": 0.969,
+      "went_to": {
+       "joseph_smith": 62,
+       "william_blake": 1,
+       "joanna_southcott": 1
+      }
+     },
+     "joanna_southcott": {
+      "chunks": 52,
+      "own": 52,
+      "rate": 1.0,
+      "went_to": {
+       "joanna_southcott": 52
+      }
+     },
+     "anna_trapnel": {
+      "chunks": 31,
+      "own": 8,
+      "rate": 0.258,
+      "went_to": {
+       "elias_smith": 1,
+       "anna_trapnel": 8,
+       "joanna_southcott": 15,
+       "joseph_smith": 7
+      }
+     },
+     "richard_snowden": {
+      "chunks": 55,
+      "own": 39,
+      "rate": 0.709,
+      "went_to": {
+       "richard_snowden": 39,
+       "joanna_southcott": 7,
+       "elias_smith": 9
+      }
+     },
+     "elias_smith": {
+      "chunks": 15,
+      "own": 5,
+      "rate": 0.333,
+      "went_to": {
+       "elias_smith": 5,
+       "joanna_southcott": 5,
+       "joseph_smith": 3,
+       "richard_snowden": 2
+      }
+     },
+     "ellen_white": {
+      "chunks": 48,
+      "own": 26,
+      "rate": 0.542,
+      "went_to": {
+       "ellen_white": 26,
+       "joanna_southcott": 12,
+       "richard_snowden": 7,
+       "elias_smith": 1,
+       "joseph_smith": 2
+      }
+     },
+     "andrew_jackson_davis": {
+      "chunks": 232,
+      "own": 1,
+      "rate": 0.004,
+      "went_to": {
+       "richard_snowden": 134,
+       "joseph_smith": 38,
+       "joanna_southcott": 18,
+       "anna_trapnel": 14,
+       "elias_smith": 8,
+       "william_blake": 18,
+       "ellen_white": 1,
+       "andrew_jackson_davis": 1
+      }
+     },
+     "william_blake": {
+      "chunks": 44,
+      "own": 8,
+      "rate": 0.182,
+      "went_to": {
+       "william_blake": 8,
+       "ellen_white": 5,
+       "richard_snowden": 13,
+       "andrew_jackson_davis": 4,
+       "joanna_southcott": 6,
+       "joseph_smith": 8
+      }
+     }
+    },
+    "ordinary_to_prophetic_attraction": {
+     "joseph_smith": 0.122,
+     "joanna_southcott": 0.131,
+     "anna_trapnel": 0.027,
+     "richard_snowden": 0.321,
+     "elias_smith": 0.036,
+     "ellen_white": 0.012,
+     "andrew_jackson_davis": 0.013,
+     "william_blake": 0.038
+    },
+    "prophetic_to_ordinary": {
+     "joseph_smith": {
+      "chunks": 29,
+      "own": 21,
+      "rate": 0.724,
+      "went_to": {
+       "joseph_smith": 21,
+       "joanna_southcott": 1,
+       "william_blake": 1,
+       "ellen_white": 1,
+       "anna_trapnel": 3,
+       "elias_smith": 1,
+       "richard_snowden": 1
+      }
+     },
+     "joanna_southcott": {
+      "chunks": 24,
+      "own": 12,
+      "rate": 0.5,
+      "went_to": {
+       "joanna_southcott": 12,
+       "anna_trapnel": 4,
+       "joseph_smith": 3,
+       "ellen_white": 4,
+       "elias_smith": 1
+      }
+     },
+     "anna_trapnel": {
+      "chunks": 30,
+      "own": 23,
+      "rate": 0.767,
+      "went_to": {
+       "anna_trapnel": 23,
+       "elias_smith": 3,
+       "ellen_white": 3,
+       "joseph_smith": 1
+      }
+     },
+     "richard_snowden": {
+      "chunks": 142,
+      "own": 60,
+      "rate": 0.423,
+      "went_to": {
+       "andrew_jackson_davis": 13,
+       "ellen_white": 62,
+       "richard_snowden": 60,
+       "william_blake": 1,
+       "joanna_southcott": 1,
+       "anna_trapnel": 1,
+       "elias_smith": 4
+      }
+     },
+     "elias_smith": {
+      "chunks": 107,
+      "own": 40,
+      "rate": 0.374,
+      "went_to": {
+       "andrew_jackson_davis": 3,
+       "william_blake": 4,
+       "joseph_smith": 2,
+       "elias_smith": 40,
+       "joanna_southcott": 8,
+       "ellen_white": 20,
+       "richard_snowden": 28,
+       "anna_trapnel": 2
+      }
+     },
+     "ellen_white": {
+      "chunks": 33,
+      "own": 31,
+      "rate": 0.939,
+      "went_to": {
+       "ellen_white": 31,
+       "elias_smith": 2
+      }
+     },
+     "andrew_jackson_davis": {
+      "chunks": 43,
+      "own": 2,
+      "rate": 0.047,
+      "went_to": {
+       "andrew_jackson_davis": 2,
+       "elias_smith": 3,
+       "joanna_southcott": 29,
+       "william_blake": 5,
+       "richard_snowden": 4
+      }
+     },
+     "william_blake": {
+      "chunks": 29,
+      "own": 1,
+      "rate": 0.034,
+      "went_to": {
+       "joanna_southcott": 25,
+       "joseph_smith": 2,
+       "andrew_jackson_davis": 1,
+       "william_blake": 1
+      }
+     }
+    },
+    "prophetic_to_ordinary_attraction": {
+     "joseph_smith": 0.02,
+     "joanna_southcott": 0.155,
+     "anna_trapnel": 0.025,
+     "richard_snowden": 0.112,
+     "elias_smith": 0.042,
+     "ellen_white": 0.223,
+     "andrew_jackson_davis": 0.043,
+     "william_blake": 0.027
+    }
+   }
+  },
+  "gaps": {
+   "per_writer": {
+    "andrew_jackson_davis": {
+     "self_gap": [
+      0.6049,
+      0.7206,
+      0.8286
+     ],
+     "gap_index": [
+      0.9475,
+      1.1181,
+      1.2679
+     ],
+     "closer_to_self_share": [
+      0.4286,
+      0.8571,
+      1.0
+     ],
+     "median_delta_to_other_prophetic": [
+      0.7072,
+      0.7939,
+      0.8791
+     ],
+     "median_delta_to_other_ordinary": [
+      0.5898,
+      0.643,
+      0.7053
+     ]
+    },
+    "anna_trapnel": {
+     "self_gap": [
+      0.5976,
+      0.7722,
+      0.9841
+     ],
+     "gap_index": [
+      0.8059,
+      1.0342,
+      1.2926
+     ],
+     "closer_to_self_share": [
+      0.4286,
+      1.0,
+      1.0
+     ],
+     "median_delta_to_other_prophetic": [
+      0.8087,
+      0.925,
+      1.0426
+     ],
+     "median_delta_to_other_ordinary": [
+      0.6821,
+      0.7433,
+      0.8277
+     ]
+    },
+    "elias_smith": {
+     "self_gap": [
+      0.6139,
+      0.7145,
+      0.8091
+     ],
+     "gap_index": [
+      0.9233,
+      1.086,
+      1.2381
+     ],
+     "closer_to_self_share": [
+      0.4286,
+      0.7143,
+      1.0
+     ],
+     "median_delta_to_other_prophetic": [
+      0.7526,
+      0.8144,
+      0.8875
+     ],
+     "median_delta_to_other_ordinary": [
+      0.5978,
+      0.6567,
+      0.718
+     ]
+    },
+    "ellen_white": {
+     "self_gap": [
+      0.5392,
+      0.6213,
+      0.7086
+     ],
+     "gap_index": [
+      0.8124,
+      0.936,
+      1.0697
+     ],
+     "closer_to_self_share": [
+      0.5714,
+      1.0,
+      1.0
+     ],
+     "median_delta_to_other_prophetic": [
+      0.6658,
+      0.7497,
+      0.8359
+     ],
+     "median_delta_to_other_ordinary": [
+      0.6019,
+      0.6606,
+      0.7208
+     ]
+    },
+    "joanna_southcott": {
+     "self_gap": [
+      0.7712,
+      0.8669,
+      0.9809
+     ],
+     "gap_index": [
+      1.0683,
+      1.2422,
+      1.4344
+     ],
+     "closer_to_self_share": [
+      0.8571,
+      1.0,
+      1.0
+     ],
+     "median_delta_to_other_prophetic": [
+      0.9914,
+      1.0661,
+      1.1453
+     ],
+     "median_delta_to_other_ordinary": [
+      0.6454,
+      0.6989,
+      0.7613
+     ]
+    },
+    "joseph_smith": {
+     "self_gap": [
+      0.5558,
+      0.641,
+      0.7348
+     ],
+     "gap_index": [
+      0.8152,
+      0.9621,
+      1.1355
+     ],
+     "closer_to_self_share": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "median_delta_to_other_prophetic": [
+      0.787,
+      0.8597,
+      0.9359
+     ],
+     "median_delta_to_other_ordinary": [
+      0.6034,
+      0.6655,
+      0.7372
+     ]
+    },
+    "richard_snowden": {
+     "self_gap": [
+      0.5211,
+      0.6098,
+      0.7003
+     ],
+     "gap_index": [
+      0.7384,
+      0.8822,
+      1.0523
+     ],
+     "closer_to_self_share": [
+      0.7143,
+      1.0,
+      1.0
+     ],
+     "median_delta_to_other_prophetic": [
+      0.6817,
+      0.7864,
+      0.8781
+     ],
+     "median_delta_to_other_ordinary": [
+      0.6145,
+      0.6918,
+      0.76
+     ]
+    },
+    "william_blake": {
+     "self_gap": [
+      0.6839,
+      0.7734,
+      0.8615
+     ],
+     "gap_index": [
+      0.9686,
+      1.1019,
+      1.2482
+     ],
+     "closer_to_self_share": [
+      0.2857,
+      0.5714,
+      1.0
+     ],
+     "median_delta_to_other_prophetic": [
+      0.73,
+      0.8034,
+      0.8712
+     ],
+     "median_delta_to_other_ordinary": [
+      0.6429,
+      0.7028,
+      0.7572
+     ]
+    }
+   },
+   "order_by_gap_index": [
+    "joanna_southcott",
+    "andrew_jackson_davis",
+    "william_blake",
+    "elias_smith",
+    "anna_trapnel",
+    "joseph_smith",
+    "ellen_white",
+    "richard_snowden"
+   ],
+   "joseph_smith_rank": 6,
+   "joseph_smith_above_all_share": 0.0,
+   "writers": 8
+  },
+  "verdicts": {
+   "crosses": {
+    "joseph_smith": true,
+    "joanna_southcott": true,
+    "anna_trapnel": false,
+    "richard_snowden": true,
+    "elias_smith": false,
+    "ellen_white": true,
+    "andrew_jackson_davis": false,
+    "william_blake": false
+   },
+   "others_crossing": 3,
+   "others": 7,
+   "genre_effect": true,
+   "joseph_smith_gap": "typical",
+   "joseph_smith_gap_index_median": 0.9621,
+   "others_gap_index_range": [
+    0.8822,
+    1.2422
+   ],
+   "prophetic_others": [
+    "joanna_southcott",
+    "anna_trapnel",
+    "ellen_white",
+    "andrew_jackson_davis",
+    "william_blake"
+   ],
+   "bible_style_others": [
+    "richard_snowden",
+    "elias_smith"
+   ]
+  },
+  "variants": {
+   "no_archaic_words": {
+    "features": 150,
+    "chunks": {
+     "joseph_smith": {
+      "prophetic": 64,
+      "ordinary": 29
+     },
+     "joanna_southcott": {
+      "prophetic": 52,
+      "ordinary": 24
+     },
+     "anna_trapnel": {
+      "prophetic": 31,
+      "ordinary": 30
+     },
+     "richard_snowden": {
+      "prophetic": 55,
+      "ordinary": 142
+     },
+     "elias_smith": {
+      "prophetic": 15,
+      "ordinary": 107
+     },
+     "ellen_white": {
+      "prophetic": 48,
+      "ordinary": 33
+     },
+     "andrew_jackson_davis": {
+      "prophetic": 232,
+      "ordinary": 43
+     },
+     "william_blake": {
+      "prophetic": 44,
+      "ordinary": 29
+     }
+    },
+    "known_answer": {
+     "burrows": {
+      "prophetic": {
+       "own_author_rate": {
+        "joseph_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "anna_trapnel": 0.774,
+        "richard_snowden": 0.964,
+        "elias_smith": 0.933,
+        "ellen_white": 0.875,
+        "andrew_jackson_davis": 0.987,
+        "william_blake": 1.0
+       },
+       "macro": 0.942,
+       "chance": 0.125
+      },
+      "ordinary": {
+       "own_author_rate": {
+        "joseph_smith": 0.862,
+        "joanna_southcott": 0.875,
+        "anna_trapnel": 0.833,
+        "richard_snowden": 0.979,
+        "elias_smith": 0.944,
+        "ellen_white": 0.909,
+        "andrew_jackson_davis": 0.977,
+        "william_blake": 1.0
+       },
+       "macro": 0.922,
+       "chance": 0.125
+      }
+     },
+     "cosine": {
+      "prophetic": {
+       "own_author_rate": {
+        "joseph_smith": 1.0,
+        "joanna_southcott": 1.0,
+        "anna_trapnel": 0.839,
+        "richard_snowden": 0.964,
+        "elias_smith": 0.8,
+        "ellen_white": 0.917,
+        "andrew_jackson_davis": 0.957,
+        "william_blake": 1.0
+       },
+       "macro": 0.935,
+       "chance": 0.125
+      },
+      "ordinary": {
+       "own_author_rate": {
+        "joseph_smith": 0.828,
+        "joanna_southcott": 1.0,
+        "anna_trapnel": 0.967,
+        "richard_snowden": 0.944,
+        "elias_smith": 0.963,
+        "ellen_white": 0.848,
+        "andrew_jackson_davis": 0.953,
+        "william_blake": 1.0
+       },
+       "macro": 0.938,
+       "chance": 0.125
+      }
+     }
+    },
+    "words_after": null,
+    "cross_voice": {
+     "burrows": {
+      "ordinary_to_prophetic": {
+       "joseph_smith": {
+        "chunks": 64,
+        "own": 64,
+        "rate": 1.0,
+        "went_to": {
+         "joseph_smith": 64
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 52,
+        "own": 46,
+        "rate": 0.885,
+        "went_to": {
+         "joanna_southcott": 46,
+         "william_blake": 5,
+         "andrew_jackson_davis": 1
+        }
+       },
+       "anna_trapnel": {
+        "chunks": 31,
+        "own": 4,
+        "rate": 0.129,
+        "went_to": {
+         "elias_smith": 4,
+         "anna_trapnel": 4,
+         "joanna_southcott": 11,
+         "joseph_smith": 12
+        }
+       },
+       "richard_snowden": {
+        "chunks": 55,
+        "own": 55,
+        "rate": 1.0,
+        "went_to": {
+         "richard_snowden": 55
+        }
+       },
+       "elias_smith": {
+        "chunks": 15,
+        "own": 2,
+        "rate": 0.133,
+        "went_to": {
+         "elias_smith": 2,
+         "joanna_southcott": 1,
+         "richard_snowden": 8,
+         "joseph_smith": 4
+        }
+       },
+       "ellen_white": {
+        "chunks": 48,
+        "own": 11,
+        "rate": 0.229,
+        "went_to": {
+         "ellen_white": 11,
+         "richard_snowden": 31,
+         "joanna_southcott": 3,
+         "joseph_smith": 3
+        }
+       },
+       "andrew_jackson_davis": {
+        "chunks": 232,
+        "own": 0,
+        "rate": 0.0,
+        "went_to": {
+         "richard_snowden": 221,
+         "joseph_smith": 11
+        }
+       },
+       "william_blake": {
+        "chunks": 44,
+        "own": 1,
+        "rate": 0.023,
+        "went_to": {
+         "andrew_jackson_davis": 9,
+         "richard_snowden": 26,
+         "joseph_smith": 7,
+         "william_blake": 1,
+         "ellen_white": 1
+        }
+       }
+      },
+      "ordinary_to_prophetic_attraction": {
+       "joseph_smith": 0.078,
+       "joanna_southcott": 0.031,
+       "anna_trapnel": 0.0,
+       "richard_snowden": 0.588,
+       "elias_smith": 0.008,
+       "ellen_white": 0.002,
+       "andrew_jackson_davis": 0.032,
+       "william_blake": 0.01
+      },
+      "prophetic_to_ordinary": {
+       "joseph_smith": {
+        "chunks": 29,
+        "own": 11,
+        "rate": 0.379,
+        "went_to": {
+         "andrew_jackson_davis": 9,
+         "ellen_white": 4,
+         "joseph_smith": 11,
+         "william_blake": 3,
+         "elias_smith": 1,
+         "richard_snowden": 1
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 24,
+        "own": 2,
+        "rate": 0.083,
+        "went_to": {
+         "ellen_white": 13,
+         "anna_trapnel": 3,
+         "andrew_jackson_davis": 2,
+         "richard_snowden": 1,
+         "william_blake": 2,
+         "joanna_southcott": 2,
+         "elias_smith": 1
+        }
+       },
+       "anna_trapnel": {
+        "chunks": 30,
+        "own": 9,
+        "rate": 0.3,
+        "went_to": {
+         "ellen_white": 17,
+         "anna_trapnel": 9,
+         "andrew_jackson_davis": 2,
+         "joseph_smith": 2
+        }
+       },
+       "richard_snowden": {
+        "chunks": 142,
+        "own": 27,
+        "rate": 0.19,
+        "went_to": {
+         "andrew_jackson_davis": 62,
+         "ellen_white": 52,
+         "richard_snowden": 27,
+         "william_blake": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 107,
+        "own": 16,
+        "rate": 0.15,
+        "went_to": {
+         "andrew_jackson_davis": 28,
+         "william_blake": 8,
+         "elias_smith": 16,
+         "ellen_white": 31,
+         "richard_snowden": 24
+        }
+       },
+       "ellen_white": {
+        "chunks": 33,
+        "own": 31,
+        "rate": 0.939,
+        "went_to": {
+         "ellen_white": 31,
+         "william_blake": 2
+        }
+       },
+       "andrew_jackson_davis": {
+        "chunks": 43,
+        "own": 13,
+        "rate": 0.302,
+        "went_to": {
+         "andrew_jackson_davis": 13,
+         "william_blake": 24,
+         "richard_snowden": 4,
+         "ellen_white": 2
+        }
+       },
+       "william_blake": {
+        "chunks": 29,
+        "own": 8,
+        "rate": 0.276,
+        "went_to": {
+         "andrew_jackson_davis": 19,
+         "william_blake": 8,
+         "joanna_southcott": 1,
+         "anna_trapnel": 1
+        }
+       }
+      },
+      "prophetic_to_ordinary_attraction": {
+       "joseph_smith": 0.005,
+       "joanna_southcott": 0.002,
+       "anna_trapnel": 0.01,
+       "richard_snowden": 0.102,
+       "elias_smith": 0.006,
+       "ellen_white": 0.295,
+       "andrew_jackson_davis": 0.31,
+       "william_blake": 0.098
+      }
+     }
+    },
+    "gaps": {
+     "per_writer": {
+      "andrew_jackson_davis": {
+       "self_gap": [
+        0.6121,
+        0.7286,
+        0.838
+       ],
+       "gap_index": [
+        0.9523,
+        1.118,
+        1.2678
+       ],
+       "closer_to_self_share": [
+        0.3536,
+        0.8571,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.7094,
+        0.7945,
+        0.8838
+       ],
+       "median_delta_to_other_ordinary": [
+        0.5954,
+        0.6503,
+        0.7113
+       ]
+      },
+      "anna_trapnel": {
+       "self_gap": [
+        0.5637,
+        0.7287,
+        0.9287
+       ],
+       "gap_index": [
+        0.771,
+        0.9824,
+        1.2223
+       ],
+       "closer_to_self_share": [
+        0.5714,
+        1.0,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.7831,
+        0.8895,
+        1.0033
+       ],
+       "median_delta_to_other_ordinary": [
+        0.6795,
+        0.7424,
+        0.8232
+       ]
+      },
+      "elias_smith": {
+       "self_gap": [
+        0.6148,
+        0.7173,
+        0.8127
+       ],
+       "gap_index": [
+        0.9257,
+        1.0906,
+        1.2411
+       ],
+       "closer_to_self_share": [
+        0.4286,
+        0.7143,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.7371,
+        0.8051,
+        0.8804
+       ],
+       "median_delta_to_other_ordinary": [
+        0.5987,
+        0.6579,
+        0.7186
+       ]
+      },
+      "ellen_white": {
+       "self_gap": [
+        0.5435,
+        0.6245,
+        0.7127
+       ],
+       "gap_index": [
+        0.8108,
+        0.9379,
+        1.0768
+       ],
+       "closer_to_self_share": [
+        0.5714,
+        1.0,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.6701,
+        0.7484,
+        0.8289
+       ],
+       "median_delta_to_other_ordinary": [
+        0.601,
+        0.6626,
+        0.7231
+       ]
+      },
+      "joanna_southcott": {
+       "self_gap": [
+        0.7411,
+        0.8395,
+        0.955
+       ],
+       "gap_index": [
+        1.0322,
+        1.198,
+        1.3829
+       ],
+       "closer_to_self_share": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.9713,
+        1.0426,
+        1.1261
+       ],
+       "median_delta_to_other_ordinary": [
+        0.6477,
+        0.6997,
+        0.7594
+       ]
+      },
+      "joseph_smith": {
+       "self_gap": [
+        0.549,
+        0.6312,
+        0.7246
+       ],
+       "gap_index": [
+        0.8119,
+        0.9431,
+        1.1148
+       ],
+       "closer_to_self_share": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.7809,
+        0.8502,
+        0.9299
+       ],
+       "median_delta_to_other_ordinary": [
+        0.6062,
+        0.6664,
+        0.7373
+       ]
+      },
+      "richard_snowden": {
+       "self_gap": [
+        0.5198,
+        0.6083,
+        0.7017
+       ],
+       "gap_index": [
+        0.7321,
+        0.8781,
+        1.0601
+       ],
+       "closer_to_self_share": [
+        0.7143,
+        1.0,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.6827,
+        0.7855,
+        0.8855
+       ],
+       "median_delta_to_other_ordinary": [
+        0.6149,
+        0.6951,
+        0.7607
+       ]
+      },
+      "william_blake": {
+       "self_gap": [
+        0.6799,
+        0.7747,
+        0.8706
+       ],
+       "gap_index": [
+        0.9608,
+        1.0887,
+        1.2349
+       ],
+       "closer_to_self_share": [
+        0.2857,
+        0.5714,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.734,
+        0.8001,
+        0.8739
+       ],
+       "median_delta_to_other_ordinary": [
+        0.6488,
+        0.7105,
+        0.7655
+       ]
+      }
+     },
+     "order_by_gap_index": [
+      "joanna_southcott",
+      "andrew_jackson_davis",
+      "elias_smith",
+      "william_blake",
+      "anna_trapnel",
+      "joseph_smith",
+      "ellen_white",
+      "richard_snowden"
+     ],
+     "joseph_smith_rank": 6,
+     "joseph_smith_above_all_share": 0.0,
+     "writers": 8
+    },
+    "verdicts": {
+     "crosses": {
+      "joseph_smith": true,
+      "joanna_southcott": true,
+      "anna_trapnel": false,
+      "richard_snowden": true,
+      "elias_smith": false,
+      "ellen_white": true,
+      "andrew_jackson_davis": false,
+      "william_blake": false
+     },
+     "others_crossing": 3,
+     "others": 7,
+     "genre_effect": true,
+     "joseph_smith_gap": "typical",
+     "joseph_smith_gap_index_median": 0.9431,
+     "others_gap_index_range": [
+      0.8781,
+      1.198
+     ],
+     "prophetic_others": [
+      "joanna_southcott",
+      "anna_trapnel",
+      "ellen_white",
+      "andrew_jackson_davis",
+      "william_blake"
+     ],
+     "bible_style_others": [
+      "richard_snowden",
+      "elias_smith"
+     ]
+    }
+   },
+   "no_kjv_5grams": {
+    "features": 150,
+    "chunks": {
+     "joseph_smith": {
+      "prophetic": 53,
+      "ordinary": 27
+     },
+     "joanna_southcott": {
+      "prophetic": 52,
+      "ordinary": 22
+     },
+     "anna_trapnel": {
+      "prophetic": 29,
+      "ordinary": 29
+     },
+     "richard_snowden": {
+      "prophetic": 48,
+      "ordinary": 141
+     },
+     "elias_smith": {
+      "prophetic": 13,
+      "ordinary": 101
+     },
+     "ellen_white": {
+      "prophetic": 42,
+      "ordinary": 32
+     },
+     "andrew_jackson_davis": {
+      "prophetic": 229,
+      "ordinary": 43
+     },
+     "william_blake": {
+      "prophetic": 43,
+      "ordinary": 28
+     }
+    },
+    "known_answer": {
+     "burrows": {
+      "prophetic": {
+       "own_author_rate": {
+        "joseph_smith": 0.981,
+        "joanna_southcott": 1.0,
+        "anna_trapnel": 0.759,
+        "richard_snowden": 0.938,
+        "elias_smith": 0.846,
+        "ellen_white": 0.905,
+        "andrew_jackson_davis": 0.996,
+        "william_blake": 1.0
+       },
+       "macro": 0.928,
+       "chance": 0.125
+      },
+      "ordinary": {
+       "own_author_rate": {
+        "joseph_smith": 0.926,
+        "joanna_southcott": 0.818,
+        "anna_trapnel": 0.793,
+        "richard_snowden": 0.979,
+        "elias_smith": 0.901,
+        "ellen_white": 0.938,
+        "andrew_jackson_davis": 1.0,
+        "william_blake": 0.964
+       },
+       "macro": 0.915,
+       "chance": 0.125
+      }
+     },
+     "cosine": {
+      "prophetic": {
+       "own_author_rate": {
+        "joseph_smith": 0.962,
+        "joanna_southcott": 1.0,
+        "anna_trapnel": 0.862,
+        "richard_snowden": 0.958,
+        "elias_smith": 0.692,
+        "ellen_white": 0.929,
+        "andrew_jackson_davis": 0.956,
+        "william_blake": 1.0
+       },
+       "macro": 0.92,
+       "chance": 0.125
+      },
+      "ordinary": {
+       "own_author_rate": {
+        "joseph_smith": 0.852,
+        "joanna_southcott": 1.0,
+        "anna_trapnel": 0.862,
+        "richard_snowden": 0.943,
+        "elias_smith": 0.931,
+        "ellen_white": 0.875,
+        "andrew_jackson_davis": 0.953,
+        "william_blake": 1.0
+       },
+       "macro": 0.927,
+       "chance": 0.125
+      }
+     }
+    },
+    "words_after": {
+     "joseph_smith": {
+      "prophetic": 53786,
+      "ordinary": 27260
+     },
+     "joanna_southcott": {
+      "prophetic": 52260,
+      "ordinary": 22124
+     },
+     "anna_trapnel": {
+      "prophetic": 29986,
+      "ordinary": 29146
+     },
+     "richard_snowden": {
+      "prophetic": 48059,
+      "ordinary": 141116
+     },
+     "elias_smith": {
+      "prophetic": 13343,
+      "ordinary": 101722
+     },
+     "ellen_white": {
+      "prophetic": 42189,
+      "ordinary": 32818
+     },
+     "andrew_jackson_davis": {
+      "prophetic": 229176,
+      "ordinary": 43160
+     },
+     "william_blake": {
+      "prophetic": 43814,
+      "ordinary": 28747
+     }
+    },
+    "cross_voice": {
+     "burrows": {
+      "ordinary_to_prophetic": {
+       "joseph_smith": {
+        "chunks": 53,
+        "own": 53,
+        "rate": 1.0,
+        "went_to": {
+         "joseph_smith": 53
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 52,
+        "own": 50,
+        "rate": 0.962,
+        "went_to": {
+         "joanna_southcott": 50,
+         "william_blake": 2
+        }
+       },
+       "anna_trapnel": {
+        "chunks": 29,
+        "own": 4,
+        "rate": 0.138,
+        "went_to": {
+         "elias_smith": 2,
+         "anna_trapnel": 4,
+         "richard_snowden": 2,
+         "joseph_smith": 14,
+         "joanna_southcott": 7
+        }
+       },
+       "richard_snowden": {
+        "chunks": 48,
+        "own": 48,
+        "rate": 1.0,
+        "went_to": {
+         "richard_snowden": 48
+        }
+       },
+       "elias_smith": {
+        "chunks": 13,
+        "own": 0,
+        "rate": 0.0,
+        "went_to": {
+         "richard_snowden": 9,
+         "joseph_smith": 4
+        }
+       },
+       "ellen_white": {
+        "chunks": 42,
+        "own": 7,
+        "rate": 0.167,
+        "went_to": {
+         "richard_snowden": 32,
+         "ellen_white": 7,
+         "joanna_southcott": 1,
+         "joseph_smith": 2
+        }
+       },
+       "andrew_jackson_davis": {
+        "chunks": 229,
+        "own": 0,
+        "rate": 0.0,
+        "went_to": {
+         "richard_snowden": 219,
+         "joseph_smith": 10
+        }
+       },
+       "william_blake": {
+        "chunks": 43,
+        "own": 0,
+        "rate": 0.0,
+        "went_to": {
+         "andrew_jackson_davis": 9,
+         "richard_snowden": 29,
+         "joseph_smith": 4,
+         "joanna_southcott": 1
+        }
+       }
+      },
+      "ordinary_to_prophetic_attraction": {
+       "joseph_smith": 0.075,
+       "joanna_southcott": 0.02,
+       "anna_trapnel": 0.0,
+       "richard_snowden": 0.631,
+       "elias_smith": 0.004,
+       "ellen_white": 0.0,
+       "andrew_jackson_davis": 0.032,
+       "william_blake": 0.004
+      },
+      "prophetic_to_ordinary": {
+       "joseph_smith": {
+        "chunks": 27,
+        "own": 7,
+        "rate": 0.259,
+        "went_to": {
+         "andrew_jackson_davis": 10,
+         "ellen_white": 2,
+         "joseph_smith": 7,
+         "william_blake": 4,
+         "elias_smith": 4
+        }
+       },
+       "joanna_southcott": {
+        "chunks": 22,
+        "own": 2,
+        "rate": 0.091,
+        "went_to": {
+         "ellen_white": 15,
+         "andrew_jackson_davis": 2,
+         "elias_smith": 2,
+         "william_blake": 1,
+         "joanna_southcott": 2
+        }
+       },
+       "anna_trapnel": {
+        "chunks": 29,
+        "own": 6,
+        "rate": 0.207,
+        "went_to": {
+         "elias_smith": 3,
+         "anna_trapnel": 6,
+         "andrew_jackson_davis": 2,
+         "ellen_white": 18
+        }
+       },
+       "richard_snowden": {
+        "chunks": 141,
+        "own": 29,
+        "rate": 0.206,
+        "went_to": {
+         "andrew_jackson_davis": 43,
+         "ellen_white": 68,
+         "richard_snowden": 29,
+         "william_blake": 1
+        }
+       },
+       "elias_smith": {
+        "chunks": 101,
+        "own": 14,
+        "rate": 0.139,
+        "went_to": {
+         "andrew_jackson_davis": 22,
+         "william_blake": 12,
+         "elias_smith": 14,
+         "ellen_white": 40,
+         "richard_snowden": 13
+        }
+       },
+       "ellen_white": {
+        "chunks": 32,
+        "own": 29,
+        "rate": 0.906,
+        "went_to": {
+         "ellen_white": 29,
+         "william_blake": 3
+        }
+       },
+       "andrew_jackson_davis": {
+        "chunks": 43,
+        "own": 12,
+        "rate": 0.279,
+        "went_to": {
+         "andrew_jackson_davis": 12,
+         "william_blake": 27,
+         "ellen_white": 3,
+         "richard_snowden": 1
+        }
+       },
+       "william_blake": {
+        "chunks": 28,
+        "own": 9,
+        "rate": 0.321,
+        "went_to": {
+         "andrew_jackson_davis": 18,
+         "william_blake": 9,
+         "joseph_smith": 1
+        }
+       }
+      },
+      "prophetic_to_ordinary_attraction": {
+       "joseph_smith": 0.003,
+       "joanna_southcott": 0.0,
+       "anna_trapnel": 0.0,
+       "richard_snowden": 0.05,
+       "elias_smith": 0.028,
+       "ellen_white": 0.373,
+       "andrew_jackson_davis": 0.255,
+       "william_blake": 0.122
+      }
+     }
+    },
+    "gaps": {
+     "per_writer": {
+      "andrew_jackson_davis": {
+       "self_gap": [
+        0.6161,
+        0.7226,
+        0.8316
+       ],
+       "gap_index": [
+        0.9798,
+        1.1301,
+        1.2764
+       ],
+       "closer_to_self_share": [
+        0.4286,
+        0.8571,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.704,
+        0.7869,
+        0.868
+       ],
+       "median_delta_to_other_ordinary": [
+        0.587,
+        0.6361,
+        0.6962
+       ]
+      },
+      "anna_trapnel": {
+       "self_gap": [
+        0.598,
+        0.7692,
+        0.9794
+       ],
+       "gap_index": [
+        0.8273,
+        1.0524,
+        1.3247
+       ],
+       "closer_to_self_share": [
+        0.5714,
+        1.0,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.7992,
+        0.9143,
+        1.0202
+       ],
+       "median_delta_to_other_ordinary": [
+        0.665,
+        0.7332,
+        0.8124
+       ]
+      },
+      "elias_smith": {
+       "self_gap": [
+        0.6268,
+        0.7267,
+        0.8362
+       ],
+       "gap_index": [
+        0.9588,
+        1.1211,
+        1.2681
+       ],
+       "closer_to_self_share": [
+        0.2857,
+        0.7143,
+        0.8571
+       ],
+       "median_delta_to_other_prophetic": [
+        0.7319,
+        0.8005,
+        0.87
+       ],
+       "median_delta_to_other_ordinary": [
+        0.597,
+        0.6486,
+        0.716
+       ]
+      },
+      "ellen_white": {
+       "self_gap": [
+        0.5219,
+        0.619,
+        0.7058
+       ],
+       "gap_index": [
+        0.8064,
+        0.9385,
+        1.0953
+       ],
+       "closer_to_self_share": [
+        0.5714,
+        0.8571,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.6736,
+        0.7597,
+        0.8374
+       ],
+       "median_delta_to_other_ordinary": [
+        0.5981,
+        0.6555,
+        0.714
+       ]
+      },
+      "joanna_southcott": {
+       "self_gap": [
+        0.728,
+        0.8599,
+        0.98
+       ],
+       "gap_index": [
+        1.0286,
+        1.2376,
+        1.437
+       ],
+       "closer_to_self_share": [
+        0.8571,
+        1.0,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.9759,
+        1.0595,
+        1.1468
+       ],
+       "median_delta_to_other_ordinary": [
+        0.6417,
+        0.6965,
+        0.7517
+       ]
+      },
+      "joseph_smith": {
+       "self_gap": [
+        0.5651,
+        0.6582,
+        0.7462
+       ],
+       "gap_index": [
+        0.8334,
+        1.0054,
+        1.1817
+       ],
+       "closer_to_self_share": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.7806,
+        0.8578,
+        0.9357
+       ],
+       "median_delta_to_other_ordinary": [
+        0.5997,
+        0.653,
+        0.7173
+       ]
+      },
+      "richard_snowden": {
+       "self_gap": [
+        0.5013,
+        0.5939,
+        0.6762
+       ],
+       "gap_index": [
+        0.7189,
+        0.8682,
+        1.0444
+       ],
+       "closer_to_self_share": [
+        0.7143,
+        1.0,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.6806,
+        0.7788,
+        0.8811
+       ],
+       "median_delta_to_other_ordinary": [
+        0.6179,
+        0.6802,
+        0.74
+       ]
+      },
+      "william_blake": {
+       "self_gap": [
+        0.6889,
+        0.7886,
+        0.8706
+       ],
+       "gap_index": [
+        0.9933,
+        1.1202,
+        1.2676
+       ],
+       "closer_to_self_share": [
+        0.2857,
+        0.5714,
+        1.0
+       ],
+       "median_delta_to_other_prophetic": [
+        0.7326,
+        0.7954,
+        0.8594
+       ],
+       "median_delta_to_other_ordinary": [
+        0.6417,
+        0.6988,
+        0.76
+       ]
+      }
+     },
+     "order_by_gap_index": [
+      "joanna_southcott",
+      "andrew_jackson_davis",
+      "elias_smith",
+      "william_blake",
+      "anna_trapnel",
+      "joseph_smith",
+      "ellen_white",
+      "richard_snowden"
+     ],
+     "joseph_smith_rank": 6,
+     "joseph_smith_above_all_share": 0.01,
+     "writers": 8
+    },
+    "verdicts": {
+     "crosses": {
+      "joseph_smith": true,
+      "joanna_southcott": true,
+      "anna_trapnel": false,
+      "richard_snowden": true,
+      "elias_smith": false,
+      "ellen_white": true,
+      "andrew_jackson_davis": false,
+      "william_blake": false
+     },
+     "others_crossing": 3,
+     "others": 7,
+     "genre_effect": true,
+     "joseph_smith_gap": "typical",
+     "joseph_smith_gap_index_median": 1.0054,
+     "others_gap_index_range": [
+      0.8682,
+      1.2376
+     ],
+     "prophetic_others": [
+      "joanna_southcott",
+      "anna_trapnel",
+      "ellen_white",
+      "andrew_jackson_davis",
+      "william_blake"
+     ],
+     "bible_style_others": [
+      "richard_snowden",
+      "elias_smith"
+     ]
+    }
+   }
+  },
+  "without_encoder_authors": {
+   "left_out": [
+    "joanna_southcott",
+    "elias_smith"
+   ],
+   "joseph_smith_gap_index": 0.9621,
+   "others_range": [
+    0.8822,
+    1.1181
+   ],
+   "typical": true,
+   "joseph_smith_rank": 4,
+   "writers": 6
+  }
+ },
+ "encoders": {
+  "bom30": {
+   "chunks": {
+    "joseph_smith": {
+     "prophetic": 64,
+     "ordinary": 29
+    },
+    "joanna_southcott": {
+     "prophetic": 52,
+     "ordinary": 24
+    },
+    "anna_trapnel": {
+     "prophetic": 31,
+     "ordinary": 30
+    },
+    "richard_snowden": {
+     "prophetic": 55,
+     "ordinary": 142
+    },
+    "elias_smith": {
+     "prophetic": 15,
+     "ordinary": 107
+    },
+    "ellen_white": {
+     "prophetic": 48,
+     "ordinary": 33
+    },
+    "andrew_jackson_davis": {
+     "prophetic": 232,
+     "ordinary": 43
+    },
+    "william_blake": {
+     "prophetic": 44,
+     "ordinary": 29
+    }
+   },
+   "known_answer": {
+    "cosine": {
+     "prophetic": {
+      "own_author_rate": {
+       "joseph_smith": 0.984,
+       "joanna_southcott": 1.0,
+       "anna_trapnel": 1.0,
+       "richard_snowden": 1.0,
+       "elias_smith": 1.0,
+       "ellen_white": 0.979,
+       "andrew_jackson_davis": 0.935,
+       "william_blake": 1.0
+      },
+      "macro": 0.987,
+      "chance": 0.125
+     },
+     "ordinary": {
+      "own_author_rate": {
+       "joseph_smith": 0.931,
+       "joanna_southcott": 1.0,
+       "anna_trapnel": 1.0,
+       "richard_snowden": 0.979,
+       "elias_smith": 0.972,
+       "ellen_white": 1.0,
+       "andrew_jackson_davis": 1.0,
+       "william_blake": 1.0
+      },
+      "macro": 0.985,
+      "chance": 0.125
+     }
+    },
+    "bar": 0.8,
+    "passed": true
+   },
+   "cross_voice": {
+    "ordinary_to_prophetic": {
+     "joseph_smith": {
+      "chunks": 64,
+      "own": 51,
+      "rate": 0.797,
+      "went_to": {
+       "joanna_southcott": 10,
+       "joseph_smith": 51,
+       "anna_trapnel": 3
+      }
+     },
+     "joanna_southcott": {
+      "chunks": 52,
+      "own": 51,
+      "rate": 0.981,
+      "went_to": {
+       "joanna_southcott": 51,
+       "anna_trapnel": 1
+      }
+     },
+     "anna_trapnel": {
+      "chunks": 31,
+      "own": 31,
+      "rate": 1.0,
+      "went_to": {
+       "anna_trapnel": 31
+      }
+     },
+     "richard_snowden": {
+      "chunks": 55,
+      "own": 19,
+      "rate": 0.345,
+      "went_to": {
+       "richard_snowden": 19,
+       "joanna_southcott": 12,
+       "elias_smith": 3,
+       "anna_trapnel": 14,
+       "joseph_smith": 6,
+       "andrew_jackson_davis": 1
+      }
+     },
+     "elias_smith": {
+      "chunks": 15,
+      "own": 13,
+      "rate": 0.867,
+      "went_to": {
+       "elias_smith": 13,
+       "joanna_southcott": 2
+      }
+     },
+     "ellen_white": {
+      "chunks": 48,
+      "own": 46,
+      "rate": 0.958,
+      "went_to": {
+       "ellen_white": 46,
+       "joseph_smith": 1,
+       "joanna_southcott": 1
+      }
+     },
+     "andrew_jackson_davis": {
+      "chunks": 232,
+      "own": 112,
+      "rate": 0.483,
+      "went_to": {
+       "andrew_jackson_davis": 112,
+       "joseph_smith": 110,
+       "anna_trapnel": 8,
+       "ellen_white": 2
+      }
+     },
+     "william_blake": {
+      "chunks": 44,
+      "own": 21,
+      "rate": 0.477,
+      "went_to": {
+       "william_blake": 21,
+       "andrew_jackson_davis": 6,
+       "joseph_smith": 16,
+       "ellen_white": 1
+      }
+     }
+    },
+    "ordinary_to_prophetic_attraction": {
+     "joseph_smith": 0.279,
+     "joanna_southcott": 0.051,
+     "anna_trapnel": 0.051,
+     "richard_snowden": 0.0,
+     "elias_smith": 0.006,
+     "ellen_white": 0.006,
+     "andrew_jackson_davis": 0.023,
+     "william_blake": 0.0
+    },
+    "prophetic_to_ordinary": {
+     "joseph_smith": {
+      "chunks": 29,
+      "own": 17,
+      "rate": 0.586,
+      "went_to": {
+       "joseph_smith": 17,
+       "joanna_southcott": 4,
+       "ellen_white": 7,
+       "andrew_jackson_davis": 1
+      }
+     },
+     "joanna_southcott": {
+      "chunks": 24,
+      "own": 23,
+      "rate": 0.958,
+      "went_to": {
+       "joanna_southcott": 23,
+       "joseph_smith": 1
+      }
+     },
+     "anna_trapnel": {
+      "chunks": 30,
+      "own": 30,
+      "rate": 1.0,
+      "went_to": {
+       "anna_trapnel": 30
+      }
+     },
+     "richard_snowden": {
+      "chunks": 142,
+      "own": 110,
+      "rate": 0.775,
+      "went_to": {
+       "richard_snowden": 110,
+       "ellen_white": 18,
+       "elias_smith": 7,
+       "william_blake": 3,
+       "andrew_jackson_davis": 4
+      }
+     },
+     "elias_smith": {
+      "chunks": 107,
+      "own": 34,
+      "rate": 0.318,
+      "went_to": {
+       "ellen_white": 52,
+       "joanna_southcott": 18,
+       "elias_smith": 34,
+       "richard_snowden": 1,
+       "joseph_smith": 2
+      }
+     },
+     "ellen_white": {
+      "chunks": 33,
+      "own": 33,
+      "rate": 1.0,
+      "went_to": {
+       "ellen_white": 33
+      }
+     },
+     "andrew_jackson_davis": {
+      "chunks": 43,
+      "own": 38,
+      "rate": 0.884,
+      "went_to": {
+       "andrew_jackson_davis": 38,
+       "ellen_white": 1,
+       "william_blake": 4
+      }
+     },
+     "william_blake": {
+      "chunks": 29,
+      "own": 16,
+      "rate": 0.552,
+      "went_to": {
+       "william_blake": 16,
+       "joseph_smith": 12,
+       "ellen_white": 1
+      }
+     }
+    },
+    "prophetic_to_ordinary_attraction": {
+     "joseph_smith": 0.037,
+     "joanna_southcott": 0.053,
+     "anna_trapnel": 0.0,
+     "richard_snowden": 0.003,
+     "elias_smith": 0.021,
+     "ellen_white": 0.196,
+     "andrew_jackson_davis": 0.013,
+     "william_blake": 0.017
+    }
+   },
+   "gaps": {
+    "per_writer": {
+     "andrew_jackson_davis": {
+      "self_gap": [
+       0.4264,
+       0.5565,
+       0.7108
+      ],
+      "gap_index": [
+       0.4805,
+       0.6328,
+       0.7939
+      ],
+      "closer_to_self_share": [
+       0.2107,
+       0.8571,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.565,
+       0.6536,
+       0.7564
+      ],
+      "median_dist_to_other_ordinary": [
+       0.8027,
+       0.8861,
+       0.9633
+      ]
+     },
+     "anna_trapnel": {
+      "self_gap": [
+       0.1394,
+       0.255,
+       0.3967
+      ],
+      "gap_index": [
+       0.1672,
+       0.3141,
+       0.5125
+      ],
+      "closer_to_self_share": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.5429,
+       0.6248,
+       0.7198
+      ],
+      "median_dist_to_other_ordinary": [
+       0.6894,
+       0.8096,
+       0.9077
+      ]
+     },
+     "elias_smith": {
+      "self_gap": [
+       0.3503,
+       0.451,
+       0.5515
+      ],
+      "gap_index": [
+       0.4339,
+       0.5691,
+       0.7423
+      ],
+      "closer_to_self_share": [
+       0.5714,
+       0.8571,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.5156,
+       0.5898,
+       0.6668
+      ],
+      "median_dist_to_other_ordinary": [
+       0.6587,
+       0.7963,
+       0.9043
+      ]
+     },
+     "ellen_white": {
+      "self_gap": [
+       0.1943,
+       0.2747,
+       0.3778
+      ],
+      "gap_index": [
+       0.2731,
+       0.3913,
+       0.5371
+      ],
+      "closer_to_self_share": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.5417,
+       0.6247,
+       0.7147
+      ],
+      "median_dist_to_other_ordinary": [
+       0.6021,
+       0.704,
+       0.7939
+      ]
+     },
+     "joanna_southcott": {
+      "self_gap": [
+       0.1614,
+       0.2383,
+       0.3651
+      ],
+      "gap_index": [
+       0.2338,
+       0.3484,
+       0.5133
+      ],
+      "closer_to_self_share": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.582,
+       0.6679,
+       0.756
+      ],
+      "median_dist_to_other_ordinary": [
+       0.5923,
+       0.6864,
+       0.8065
+      ]
+     },
+     "joseph_smith": {
+      "self_gap": [
+       0.2559,
+       0.3556,
+       0.4822
+      ],
+      "gap_index": [
+       0.3799,
+       0.5278,
+       0.7178
+      ],
+      "closer_to_self_share": [
+       0.7143,
+       1.0,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.4624,
+       0.5303,
+       0.6069
+      ],
+      "median_dist_to_other_ordinary": [
+       0.5318,
+       0.683,
+       0.8054
+      ]
+     },
+     "richard_snowden": {
+      "self_gap": [
+       0.5283,
+       0.7146,
+       0.8845
+      ],
+      "gap_index": [
+       0.4937,
+       0.6795,
+       0.8464
+      ],
+      "closer_to_self_share": [
+       0.0,
+       0.2857,
+       0.8571
+      ],
+      "median_dist_to_other_prophetic": [
+       0.5639,
+       0.6465,
+       0.7448
+      ],
+      "median_dist_to_other_ordinary": [
+       0.9469,
+       1.0559,
+       1.1524
+      ]
+     },
+     "william_blake": {
+      "self_gap": [
+       0.475,
+       0.6301,
+       0.7985
+      ],
+      "gap_index": [
+       0.5467,
+       0.6981,
+       0.8629
+      ],
+      "closer_to_self_share": [
+       0.0,
+       0.5714,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.5901,
+       0.6577,
+       0.7259
+      ],
+      "median_dist_to_other_ordinary": [
+       0.8,
+       0.9054,
+       0.9889
+      ]
+     }
+    },
+    "order_by_gap_index": [
+     "william_blake",
+     "richard_snowden",
+     "andrew_jackson_davis",
+     "elias_smith",
+     "joseph_smith",
+     "ellen_white",
+     "joanna_southcott",
+     "anna_trapnel"
+    ],
+    "writers": 8,
+    "joseph_smith_rank": 5,
+    "joseph_smith_above_all_share": 0.024
+   },
+   "verdicts": {
+    "crosses": {
+     "joseph_smith": true,
+     "joanna_southcott": true,
+     "anna_trapnel": true,
+     "richard_snowden": true,
+     "elias_smith": true,
+     "ellen_white": true,
+     "andrew_jackson_davis": true,
+     "william_blake": true
+    },
+    "others_crossing": 7,
+    "others": 7,
+    "genre_effect": false,
+    "joseph_smith_gap": "typical",
+    "joseph_smith_gap_index_median": 0.5278,
+    "others_gap_index_range": [
+     0.3141,
+     0.6981
+    ],
+    "prophetic_others": [
+     "joanna_southcott",
+     "anna_trapnel",
+     "ellen_white",
+     "andrew_jackson_davis",
+     "william_blake"
+    ],
+    "bible_style_others": [
+     "richard_snowden",
+     "elias_smith"
+    ]
+   },
+   "addition_voice_or_person": {
+    "per_writer": {
+     "andrew_jackson_davis": {
+      "cos_to_own_ordinary": 0.4954,
+      "mean_cos_to_other_prophetic": 0.4036,
+      "max_cos_to_other_prophetic": 0.6415,
+      "by_voice_mean": false,
+      "by_voice_closest": true
+     },
+     "anna_trapnel": {
+      "cos_to_own_ordinary": 0.8024,
+      "mean_cos_to_other_prophetic": 0.4122,
+      "max_cos_to_other_prophetic": 0.5477,
+      "by_voice_mean": false,
+      "by_voice_closest": false
+     },
+     "elias_smith": {
+      "cos_to_own_ordinary": 0.5922,
+      "mean_cos_to_other_prophetic": 0.4216,
+      "max_cos_to_other_prophetic": 0.6198,
+      "by_voice_mean": false,
+      "by_voice_closest": true
+     },
+     "ellen_white": {
+      "cos_to_own_ordinary": 0.7834,
+      "mean_cos_to_other_prophetic": 0.4147,
+      "max_cos_to_other_prophetic": 0.5646,
+      "by_voice_mean": false,
+      "by_voice_closest": false
+     },
+     "joanna_southcott": {
+      "cos_to_own_ordinary": 0.8061,
+      "mean_cos_to_other_prophetic": 0.37,
+      "max_cos_to_other_prophetic": 0.5477,
+      "by_voice_mean": false,
+      "by_voice_closest": false
+     },
+     "joseph_smith": {
+      "cos_to_own_ordinary": 0.7317,
+      "mean_cos_to_other_prophetic": 0.5229,
+      "max_cos_to_other_prophetic": 0.6415,
+      "by_voice_mean": false,
+      "by_voice_closest": false
+     },
+     "richard_snowden": {
+      "cos_to_own_ordinary": 0.3268,
+      "mean_cos_to_other_prophetic": 0.4092,
+      "max_cos_to_other_prophetic": 0.6198,
+      "by_voice_mean": true,
+      "by_voice_closest": true
+     },
+     "william_blake": {
+      "cos_to_own_ordinary": 0.4011,
+      "mean_cos_to_other_prophetic": 0.3749,
+      "max_cos_to_other_prophetic": 0.4958,
+      "by_voice_mean": false,
+      "by_voice_closest": true
+     }
+    },
+    "share_by_voice_mean": 0.125,
+    "share_by_voice_closest": 0.5
+   },
+   "without_encoder_authors": {
+    "left_out": [
+     "joanna_southcott",
+     "elias_smith"
+    ],
+    "joseph_smith_gap_index": 0.5278,
+    "others_range": [
+     0.3141,
+     0.6981
+    ],
+    "typical": true,
+    "joseph_smith_rank": 4,
+    "writers": 6
+   }
+  },
+  "v2": {
+   "chunks": {
+    "joseph_smith": {
+     "prophetic": 64,
+     "ordinary": 29
+    },
+    "joanna_southcott": {
+     "prophetic": 52,
+     "ordinary": 24
+    },
+    "anna_trapnel": {
+     "prophetic": 31,
+     "ordinary": 30
+    },
+    "richard_snowden": {
+     "prophetic": 55,
+     "ordinary": 142
+    },
+    "elias_smith": {
+     "prophetic": 15,
+     "ordinary": 107
+    },
+    "ellen_white": {
+     "prophetic": 48,
+     "ordinary": 33
+    },
+    "andrew_jackson_davis": {
+     "prophetic": 232,
+     "ordinary": 43
+    },
+    "william_blake": {
+     "prophetic": 44,
+     "ordinary": 29
+    }
+   },
+   "known_answer": {
+    "cosine": {
+     "prophetic": {
+      "own_author_rate": {
+       "joseph_smith": 1.0,
+       "joanna_southcott": 1.0,
+       "anna_trapnel": 1.0,
+       "richard_snowden": 1.0,
+       "elias_smith": 1.0,
+       "ellen_white": 0.979,
+       "andrew_jackson_davis": 0.97,
+       "william_blake": 1.0
+      },
+      "macro": 0.994,
+      "chance": 0.125
+     },
+     "ordinary": {
+      "own_author_rate": {
+       "joseph_smith": 0.931,
+       "joanna_southcott": 1.0,
+       "anna_trapnel": 1.0,
+       "richard_snowden": 0.979,
+       "elias_smith": 0.991,
+       "ellen_white": 1.0,
+       "andrew_jackson_davis": 1.0,
+       "william_blake": 1.0
+      },
+      "macro": 0.988,
+      "chance": 0.125
+     }
+    },
+    "bar": 0.8,
+    "passed": true
+   },
+   "cross_voice": {
+    "ordinary_to_prophetic": {
+     "joseph_smith": {
+      "chunks": 64,
+      "own": 47,
+      "rate": 0.734,
+      "went_to": {
+       "joanna_southcott": 15,
+       "joseph_smith": 47,
+       "ellen_white": 1,
+       "anna_trapnel": 1
+      }
+     },
+     "joanna_southcott": {
+      "chunks": 52,
+      "own": 52,
+      "rate": 1.0,
+      "went_to": {
+       "joanna_southcott": 52
+      }
+     },
+     "anna_trapnel": {
+      "chunks": 31,
+      "own": 31,
+      "rate": 1.0,
+      "went_to": {
+       "anna_trapnel": 31
+      }
+     },
+     "richard_snowden": {
+      "chunks": 55,
+      "own": 14,
+      "rate": 0.255,
+      "went_to": {
+       "richard_snowden": 14,
+       "joanna_southcott": 4,
+       "joseph_smith": 20,
+       "anna_trapnel": 13,
+       "elias_smith": 4
+      }
+     },
+     "elias_smith": {
+      "chunks": 15,
+      "own": 11,
+      "rate": 0.733,
+      "went_to": {
+       "elias_smith": 11,
+       "joanna_southcott": 4
+      }
+     },
+     "ellen_white": {
+      "chunks": 48,
+      "own": 46,
+      "rate": 0.958,
+      "went_to": {
+       "ellen_white": 46,
+       "joanna_southcott": 1,
+       "elias_smith": 1
+      }
+     },
+     "andrew_jackson_davis": {
+      "chunks": 232,
+      "own": 150,
+      "rate": 0.647,
+      "went_to": {
+       "ellen_white": 29,
+       "andrew_jackson_davis": 150,
+       "joseph_smith": 48,
+       "anna_trapnel": 3,
+       "joanna_southcott": 2
+      }
+     },
+     "william_blake": {
+      "chunks": 44,
+      "own": 35,
+      "rate": 0.795,
+      "went_to": {
+       "william_blake": 35,
+       "ellen_white": 5,
+       "joseph_smith": 4
+      }
+     }
+    },
+    "ordinary_to_prophetic_attraction": {
+     "joseph_smith": 0.151,
+     "joanna_southcott": 0.053,
+     "anna_trapnel": 0.033,
+     "richard_snowden": 0.0,
+     "elias_smith": 0.01,
+     "ellen_white": 0.071,
+     "andrew_jackson_davis": 0.0,
+     "william_blake": 0.0
+    },
+    "prophetic_to_ordinary": {
+     "joseph_smith": {
+      "chunks": 29,
+      "own": 17,
+      "rate": 0.586,
+      "went_to": {
+       "joseph_smith": 17,
+       "ellen_white": 8,
+       "elias_smith": 4
+      }
+     },
+     "joanna_southcott": {
+      "chunks": 24,
+      "own": 21,
+      "rate": 0.875,
+      "went_to": {
+       "joanna_southcott": 21,
+       "elias_smith": 2,
+       "joseph_smith": 1
+      }
+     },
+     "anna_trapnel": {
+      "chunks": 30,
+      "own": 29,
+      "rate": 0.967,
+      "went_to": {
+       "anna_trapnel": 29,
+       "joseph_smith": 1
+      }
+     },
+     "richard_snowden": {
+      "chunks": 142,
+      "own": 100,
+      "rate": 0.704,
+      "went_to": {
+       "richard_snowden": 100,
+       "william_blake": 4,
+       "joseph_smith": 35,
+       "elias_smith": 1,
+       "andrew_jackson_davis": 2
+      }
+     },
+     "elias_smith": {
+      "chunks": 107,
+      "own": 97,
+      "rate": 0.907,
+      "went_to": {
+       "elias_smith": 97,
+       "ellen_white": 7,
+       "joseph_smith": 2,
+       "richard_snowden": 1
+      }
+     },
+     "ellen_white": {
+      "chunks": 33,
+      "own": 33,
+      "rate": 1.0,
+      "went_to": {
+       "ellen_white": 33
+      }
+     },
+     "andrew_jackson_davis": {
+      "chunks": 43,
+      "own": 39,
+      "rate": 0.907,
+      "went_to": {
+       "andrew_jackson_davis": 39,
+       "william_blake": 4
+      }
+     },
+     "william_blake": {
+      "chunks": 29,
+      "own": 27,
+      "rate": 0.931,
+      "went_to": {
+       "william_blake": 27,
+       "ellen_white": 2
+      }
+     }
+    },
+    "prophetic_to_ordinary_attraction": {
+     "joseph_smith": 0.096,
+     "joanna_southcott": 0.0,
+     "anna_trapnel": 0.0,
+     "richard_snowden": 0.003,
+     "elias_smith": 0.021,
+     "ellen_white": 0.042,
+     "andrew_jackson_davis": 0.005,
+     "william_blake": 0.02
+    }
+   },
+   "gaps": {
+    "per_writer": {
+     "andrew_jackson_davis": {
+      "self_gap": [
+       0.4051,
+       0.5192,
+       0.6476
+      ],
+      "gap_index": [
+       0.4661,
+       0.5925,
+       0.7388
+      ],
+      "closer_to_self_share": [
+       0.5714,
+       0.8571,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.6056,
+       0.6891,
+       0.7826
+      ],
+      "median_dist_to_other_ordinary": [
+       0.7921,
+       0.8749,
+       0.9509
+      ]
+     },
+     "anna_trapnel": {
+      "self_gap": [
+       0.1121,
+       0.2374,
+       0.3737
+      ],
+      "gap_index": [
+       0.1315,
+       0.2727,
+       0.439
+      ],
+      "closer_to_self_share": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.6276,
+       0.698,
+       0.7755
+      ],
+      "median_dist_to_other_ordinary": [
+       0.7737,
+       0.8673,
+       0.9449
+      ]
+     },
+     "elias_smith": {
+      "self_gap": [
+       0.2348,
+       0.3103,
+       0.3949
+      ],
+      "gap_index": [
+       0.2961,
+       0.3861,
+       0.5021
+      ],
+      "closer_to_self_share": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.5072,
+       0.5798,
+       0.6743
+      ],
+      "median_dist_to_other_ordinary": [
+       0.703,
+       0.806,
+       0.8896
+      ]
+     },
+     "ellen_white": {
+      "self_gap": [
+       0.1562,
+       0.2184,
+       0.2969
+      ],
+      "gap_index": [
+       0.2281,
+       0.3348,
+       0.4723
+      ],
+      "closer_to_self_share": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.5163,
+       0.5946,
+       0.6781
+      ],
+      "median_dist_to_other_ordinary": [
+       0.5741,
+       0.6576,
+       0.7468
+      ]
+     },
+     "joanna_southcott": {
+      "self_gap": [
+       0.1103,
+       0.1747,
+       0.301
+      ],
+      "gap_index": [
+       0.1632,
+       0.272,
+       0.4655
+      ],
+      "closer_to_self_share": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.5655,
+       0.6781,
+       0.7658
+      ],
+      "median_dist_to_other_ordinary": [
+       0.5548,
+       0.6492,
+       0.7493
+      ]
+     },
+     "joseph_smith": {
+      "self_gap": [
+       0.2312,
+       0.3628,
+       0.5049
+      ],
+      "gap_index": [
+       0.319,
+       0.4849,
+       0.6666
+      ],
+      "closer_to_self_share": [
+       0.5714,
+       1.0,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.4612,
+       0.5209,
+       0.5861
+      ],
+      "median_dist_to_other_ordinary": [
+       0.6366,
+       0.7482,
+       0.8573
+      ]
+     },
+     "richard_snowden": {
+      "self_gap": [
+       0.504,
+       0.6604,
+       0.8162
+      ],
+      "gap_index": [
+       0.533,
+       0.6958,
+       0.8729
+      ],
+      "closer_to_self_share": [
+       0.0,
+       0.5714,
+       0.8571
+      ],
+      "median_dist_to_other_prophetic": [
+       0.6079,
+       0.6819,
+       0.7631
+      ],
+      "median_dist_to_other_ordinary": [
+       0.8842,
+       0.9431,
+       1.0363
+      ]
+     },
+     "william_blake": {
+      "self_gap": [
+       0.4138,
+       0.5463,
+       0.6916
+      ],
+      "gap_index": [
+       0.4704,
+       0.6009,
+       0.7333
+      ],
+      "closer_to_self_share": [
+       0.5714,
+       0.8571,
+       1.0
+      ],
+      "median_dist_to_other_prophetic": [
+       0.6296,
+       0.7117,
+       0.7911
+      ],
+      "median_dist_to_other_ordinary": [
+       0.8177,
+       0.917,
+       1.006
+      ]
+     }
+    },
+    "order_by_gap_index": [
+     "richard_snowden",
+     "william_blake",
+     "andrew_jackson_davis",
+     "joseph_smith",
+     "elias_smith",
+     "ellen_white",
+     "anna_trapnel",
+     "joanna_southcott"
+    ],
+    "writers": 8,
+    "joseph_smith_rank": 4,
+    "joseph_smith_above_all_share": 0.018
+   },
+   "verdicts": {
+    "crosses": {
+     "joseph_smith": true,
+     "joanna_southcott": true,
+     "anna_trapnel": true,
+     "richard_snowden": true,
+     "elias_smith": true,
+     "ellen_white": true,
+     "andrew_jackson_davis": true,
+     "william_blake": true
+    },
+    "others_crossing": 7,
+    "others": 7,
+    "genre_effect": false,
+    "joseph_smith_gap": "typical",
+    "joseph_smith_gap_index_median": 0.4849,
+    "others_gap_index_range": [
+     0.272,
+     0.6958
+    ],
+    "prophetic_others": [
+     "joanna_southcott",
+     "anna_trapnel",
+     "ellen_white",
+     "andrew_jackson_davis",
+     "william_blake"
+    ],
+    "bible_style_others": [
+     "richard_snowden",
+     "elias_smith"
+    ]
+   },
+   "addition_voice_or_person": {
+    "per_writer": {
+     "andrew_jackson_davis": {
+      "cos_to_own_ordinary": 0.5285,
+      "mean_cos_to_other_prophetic": 0.3516,
+      "max_cos_to_other_prophetic": 0.5456,
+      "by_voice_mean": false,
+      "by_voice_closest": true
+     },
+     "anna_trapnel": {
+      "cos_to_own_ordinary": 0.8074,
+      "mean_cos_to_other_prophetic": 0.3483,
+      "max_cos_to_other_prophetic": 0.6339,
+      "by_voice_mean": false,
+      "by_voice_closest": false
+     },
+     "elias_smith": {
+      "cos_to_own_ordinary": 0.7303,
+      "mean_cos_to_other_prophetic": 0.3907,
+      "max_cos_to_other_prophetic": 0.5232,
+      "by_voice_mean": false,
+      "by_voice_closest": false
+     },
+     "ellen_white": {
+      "cos_to_own_ordinary": 0.8324,
+      "mean_cos_to_other_prophetic": 0.4223,
+      "max_cos_to_other_prophetic": 0.6056,
+      "by_voice_mean": false,
+      "by_voice_closest": false
+     },
+     "joanna_southcott": {
+      "cos_to_own_ordinary": 0.8611,
+      "mean_cos_to_other_prophetic": 0.3711,
+      "max_cos_to_other_prophetic": 0.6339,
+      "by_voice_mean": false,
+      "by_voice_closest": false
+     },
+     "joseph_smith": {
+      "cos_to_own_ordinary": 0.7063,
+      "mean_cos_to_other_prophetic": 0.5088,
+      "max_cos_to_other_prophetic": 0.6056,
+      "by_voice_mean": false,
+      "by_voice_closest": false
+     },
+     "richard_snowden": {
+      "cos_to_own_ordinary": 0.3774,
+      "mean_cos_to_other_prophetic": 0.3788,
+      "max_cos_to_other_prophetic": 0.5681,
+      "by_voice_mean": true,
+      "by_voice_closest": true
+     },
+     "william_blake": {
+      "cos_to_own_ordinary": 0.4912,
+      "mean_cos_to_other_prophetic": 0.3179,
+      "max_cos_to_other_prophetic": 0.4688,
+      "by_voice_mean": false,
+      "by_voice_closest": false
+     }
+    },
+    "share_by_voice_mean": 0.125,
+    "share_by_voice_closest": 0.25
+   },
+   "without_encoder_authors": {
+    "left_out": [
+     "joanna_southcott",
+     "elias_smith"
+    ],
+    "joseph_smith_gap_index": 0.4849,
+    "others_range": [
+     0.2727,
+     0.6958
+    ],
+    "typical": true,
+    "joseph_smith_rank": 4,
+    "writers": 6
+   }
+  }
+ },
+ "config_sha256": "68b9dc2143106014b04be3b932c2ea4538357c2a19f8e32a090a7c2d17ffd70f",
+ "commit": "0fcdb96dda7d2f4c210a59cfff40e9ff0e69939e"
+}
