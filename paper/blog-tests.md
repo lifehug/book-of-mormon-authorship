@@ -115,7 +115,7 @@ compares against.
 | --- | --- | --- | --- | --- | --- |
 | BOM-104 | The Books of Moses and Abraham share the voice; Rigdon wrote the *Lectures on Faith* | Phipps 1977; Larsen, Rencher and Layton 1980; Reynolds 2005 | Phipps's samples (all three); rerun: Phipps and Reynolds come back, Larsen does not | the study's models and encoders | **Done, weak** |
 | BOM-105, BOM-99 | Smith's revelations and his letters look like two different writers | Holmes 1992; the first study | Smith alone | other writers with two voices (Southcott, Wroe, Trapnel, Snowden, Elias Smith) | **Done** on three measures, all typical; the small author models swing from first to last with which slice of text they train on, so they can't tell |
-| BOM-100, BOM-101 | A model can be taught to see the person and not the scripture voice | this project | | the known-answer set from BOM-99 | BOM-100 **done: no gain**; BOM-101 **done: no gain at the size I could train** |
+| BOM-100, BOM-101 | A model can be taught to see the person and not the scripture voice | this project | | the known-answer set from BOM-99 | BOM-100 **done: no gain**; BOM-101 **done: no gain at the size I could train, on 6 and 7 writers and on all 727 known books (cross-genre first place 11.8% both)** |
 
 ### 5. Whose world is it?
 
@@ -2605,6 +2605,28 @@ earlier runs' numbers came back exactly. So BOM-101 is answered at the size I co
 Mac: training against the voice doesn't help. A full-size run would need a rented GPU, which I
 haven't asked for. Commands: `python -m lab.voiceenc_more embed`, then `score`
 (`data/lab/two_voices/result_voice_encoder_more.json`).
+
+**The 727 known books (2026-12-03).** The card held one more row back: the whole library search
+with the new encoder, on the 727 known books, about a day on the Mac. It would only run if the rule
+said better and the owner wanted it. The rule had already said no, but the owner said to finish
+everything, so it ran. Every one of the library's 26,505 swept units was read again with the new
+encoder. The question is how often each book's true author comes first, or in the top 10, out of
+23,872 authors:
+
+| Books | Author first: second encoder → new | In the top 10 |
+| --- | --- | --- |
+| All 727 | 27.4% → 26.5% | 54.9% → 53.2% |
+| Author's other writing in another genre (212) | 11.8% → 11.8% | 36.8% → 34.4% |
+| Same genre (403) | 38.0% → 37.5% | 67.7% → 67.0% |
+| Sermons and devotional books (98) | 28.6% → 27.6% | 54.1% → 52.0% |
+
+Training against the voice was meant to help exactly the cross-genre row. It didn't move first
+place at all, and it lost a little in the top 10. Across almost every row the new encoder is level
+or slightly behind. That settles BOM-101 at the size I could train: no gain, on six writers, on
+seven, and on the whole library. Results:
+`data/lab/two_voices/voice_encoder_727/coverage_episodes_voice*.json`, beside the second encoder's
+in `data/sweep/`. One slip: my script passed the two smaller profile sizes wrongly. They were rerun
+from the kept vectors, so nothing was lost but a few minutes.
 
 ### The 131 correspondences (BOM-112)
 
