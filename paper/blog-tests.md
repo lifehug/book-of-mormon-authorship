@@ -998,6 +998,59 @@ uses "did" in 19.3 percent of its past tenses, level with the Book of Mormon. It
 it in under 4 percent. A shorter book, *The Chronicles of Andrew* (1815), reaches 13.4 percent on
 about 8,000 words. So a writer of mock-ancient scripture in the 1820s did produce this rate.[[ref:data/lab/reruns/emode_syntax/result.json]]
 
+**What kind of "did"?** A count treats every "did" alike, but they are not alike. "And they did go
+forth" simply tells what happened, and that is the habit Carmack means. "I did tell him" insists on
+something. "The said Warren Hastings did receive" is the fixed wording of a legal charge. "And
+angels did sing" fills out a line of verse. A book can reach the Book of Mormon's rate with any of
+these, so a matching rate does not mean a matching habit.
+
+The readings expect different things here. If the book was written in the 1820s in Bible style, its
+"did" should be the storytelling kind, and anyone else who reached its rate the same way should show
+the same kind. A legal or verse "did" is a different habit and does not count as a match. On the
+tight view the book's "did" is the storytelling kind of the 1500s, whatever other writers of the
+1820s did. Either way, the fair comparison is like for like: storytelling "did" against storytelling
+"did".
+
+So I took the books in question and drew a sample of the "did" forms the program had counted in
+each: up to 40 a book, and 120 each for the Book of Mormon and *Eri* vol. 2, the pair compared
+most closely. An AI model read each passage and said which kind it was. This is simulated judging,
+done by a model, not by a person. It was not told which book a passage came from. Before it read any
+real passage it was given 42 sentences I had written with a known answer, seven of each kind. It had
+to get 85 percent right and most of every kind, and it got 41. One answer that could not be read
+was asked again; nothing unreadable was counted.
+
+The Book of Mormon's "did" is almost all storytelling: 108 of the 120. Eight were emphatic ("And I,
+even I, in my old age, did go up to battle"), three were questions or negatives the program had let
+through, and one was not "did" with a verb at all. So storytelling "did" makes up about 17.4 percent
+of the book's past tenses (95 percent range 16.2 to 18.3).
+
+The 15 later books turn out to be something else. In the seven Hastings articles and the two Burke
+volumes, between 33 and 40 of every 40 are the "did" of a legal charge. In the hymn books, the
+ballads and Combe's verse tale, between 37 and 40 of every 40 are verse. Their storytelling "did"
+comes to at most 3 percent of their past tenses, and in most of them the sample held none. The short
+comedy comes to about 8 percent, but on 13 cases, too few to say much. None comes near the book.
+
+*Eri* vol. 2 does. Its "did" is storytelling 113 times in 120, against the book's 108. The
+difference, 4 points, is well inside chance (95 percent range from 3 points below to 11 above). Its
+storytelling "did" is 18.0 percent of its past tenses, against the book's 17.4. So the second
+volume of *Eri* matches the Book of Mormon in kind as well as in rate. Its first volume uses the same
+kind (36 of 40) but much less of it: 3.4 percent. *The Chronicles of Andrew* is half rhymed couplets
+and half Bible-style prose, and its storytelling "did" is 6.4 percent. The King James Bible's is 1.3
+percent.[[ref:data/lab/reruns/emode_syntax/did_kinds.json]]
+
+<!-- fig:bom119_kinds -->
+
+Here are the kinds side by side: one real sentence for each kind, from the book, from *Eri* vol. 2,
+from one of the Hastings articles and from one of the hymn books, each taken from the sample and
+given the kind the model gave it. "None found" means the sample held none of that kind.[[ref:data/lab/reruns/emode_syntax/did_kinds_examples.json]]
+
+| Kind of "did" | Book of Mormon (1830) | *Chronicles of Eri*, vol. 2 (1822) | Hastings articles of charge (1786) | *Divine Songs*, Muggletonian hymns (1829) |
+| --- | --- | --- | --- | --- |
+| Plain storytelling | "And it came to pass that the Lord **did** soften the heart of Ishmael" (1 Nephi, 1830 p. 17) | "and they **did** overbear Firgneat, and hold them in bondage" (archive.org `chroniclesoferib02ocon`) | "And he **did** require his obedience in the following authoritative style" (archive.org, 1786 articles) | none found |
+| Emphatic | "And I, even I, in my old age, **did** go up to battle against the Lamanites" (Mosiah, 1830 p. 176) | "She was told their spirits needed rest; still they **did** keep the secret under guard" (archive.org `chroniclesoferib02ocon`) | "but he **did** assign, as a reason" (archive.org, 1786 articles) | none found |
+| Legal formula | none found | none found | "and **did** there make war in a barbarous and inhuman manner" (archive.org, 1786 articles) | none found |
+| Verse | none found | none found | none found | "'Tis Christ above, the Lord of love, / That for true saints **did** die" (archive.org `divinesongsonmug00fros`) |
+
 The "did" rate is one of Carmack's features, and *Eri* has none of the others. No book printed
 between 1780 and 1830 matches the Book of Mormon on all of them together; three books match on
 three, and none on more. That sounds stronger than it is. In the check, the other features barely
@@ -1006,26 +1059,156 @@ the time, no better than a coin, and personal "which" ("the men which") 70 perce
 rare in every period. "If it so be" reaches the Book of Mormon's rate in one book of 1780 to 1830,
 but it does not date a book, because it was never common. Only the "did" rate does that.
 
+**Carmack's other features, one at a time.** In his 2018 paper Carmack set the Book of Mormon
+beside the King James Bible and four Bible-style books: John Leacock's *American Chronicles*
+(1775), Richard Snowden's *The American Revolution* (1793), Michael Linning's *First Book of
+Napoleon* (1809) and Gilbert Hunt's *The Late War* (1816). For each feature he gave a count or a
+share. I counted the same texts by rule and put his figures beside mine. Before counting I set what
+"the same" would mean: a share within 5 points of his, a count within a fifth of his or within 2.
+
+First, the features that are a share: how often the old form is chosen when there is a choice.
+Each cell gives the share, then how many cases it is taken from.
+
+| Feature | Text | Carmack | My count |
+| --- | --- | --- | --- |
+| "Did" right next to its verb, as a share of past tenses ("it came to pass" left out) | King James Bible | 1.2% (of a number not published) | 1.4% (of 31,559) |
+| "Did" right next to its verb, as a share of past tenses ("it came to pass" left out) | Book of Mormon | 24.0% (of a number not published) | 22.0% (of 6,961) |
+| "Did" right next to its verb, as a share of past tenses ("it came to pass" left out) | *American Chronicles* | 0.8% (of a number not published) | 2.1% (of 571) |
+| "Which" for people, after those, they, them, he, him, man, men, people | King James Bible | 12.6% (of a sample, size not published) | 10.7% (of 4,168) |
+| "Which" for people, after those, they, them, he, him, man, men, people | Book of Mormon | 52.0% (of a sample, size not published) | 38.0% (of 1,204) |
+| "Which" for people, after those, they, them, he, him, man, men, people | the four Bible-style books | 2.2% (of about 412) | 0.7% (of 271) |
+| "Which" for people, after those, they, them, he, him, man, men, people | Joseph Smith's 1832 history | 0.0% (of 12) | 0.0% (of 3) |
+| A "that" clause after "cause" ("caused that they should") | King James Bible | 1.0% (of 303) | 0.8% (of 256) |
+| A "that" clause after "cause" ("caused that they should") | Book of Mormon | 57.6% (of 236) | 62.8% (of 180) |
+| A "that" clause after "cause" ("caused that they should") | the four Bible-style books | 0.0% (of 37) | 0.0% (of 32) |
+| A "that" clause after "command" | King James Bible | 25.5% (of 167) | 25.7% (of 175) |
+| A "that" clause after "command" | Book of Mormon | 77.2% (of 165) | 78.4% (of 134) |
+| A "that" clause after "command" | the four Bible-style books | 25.7% (of 35) | 26.7% (of 15) |
+| A "that" clause after "suffer" | King James Bible | 4.6% (of 65) | 9.7% (of 72) |
+| A "that" clause after "suffer" | Book of Mormon | 62.6% (of 99) | 60.5% (of 81) |
+| A "that" clause after "suffer" | the four Bible-style books | 6.9% (of 29) | 4.8% (of 21) |
+| A "that" clause after "desirous" | King James Bible | 0.0% (of 3) | 0.0% (of 10) |
+| A "that" clause after "desirous" | Book of Mormon | 43.1% (of 58) | 42.9% (of 56) |
+| A "that" clause after "desirous" | the four Bible-style books | 0.0% (of 3) | 0.0% (of 2) |
+| A "that" clause after "desire" | King James Bible | 66.7% (of 18) | 46.7% (of 30) |
+| A "that" clause after "desire" | Book of Mormon | 93.1% (of 58) | 83.9% (of 62) |
+| A "that" clause after "make" | King James Bible | 0.3% (of 291) | 10.6% (of 339) |
+| A "that" clause after "make" | Book of Mormon | 55.6% (of 9) | 43.5% (of 46) |
+
+Then the features that are a plain count of a rare form.
+
+| Feature | Text | Carmack | My count |
+| --- | --- | --- | --- |
+| "The more part" | King James Bible | 2 | 2 |
+| "The more part" | Book of Mormon | 26 | 26 |
+| "The more part" | the four Bible-style books | 0 | 0 |
+| "Had spake" | Book of Mormon | 12 | 8 |
+| "Had spake" | King James Bible and the four books | 0 | 0 |
+| "-th" right after a pronoun ("they yieldeth") | Book of Mormon | 13 | 14 |
+| "-th" right after a pronoun ("they yieldeth") | the four Bible-style books | 0 | 0 |
+| "Lest" followed by "shall" | Book of Mormon | 14 | 10 |
+| "Lest" followed by "shall" | King James Bible | 3 (with the Apocrypha) | 1 (without it) |
+| "Lest" followed by "shall" | the four Bible-style books | 0 | 0 |
+| "Lest" followed by "should" | Book of Mormon | 44 | 33 |
+| "Lest" followed by "should" | King James Bible | 63 (with the Apocrypha) | 50 (without it) |
+| "Lest" followed by "should" | *The American Revolution* | 14 | 4 |
+| "Lest" followed by "should" | *The Late War* | 3 | 3 |
+| "If it so be" | Book of Mormon | 39 (2015 article) | 41 |
+| "Did" + verb, every kind | *The American Revolution* | 11 | 2 |
+| "Did" + verb, every kind | *First Book of Napoleon* | 1 | 1 |
+
+Of the 65 published figures I could count, 49 come back within the margins I set, and 16 do not.[[ref:data/lab/reruns/emode_syntax/carmack_features.json]]
+Most of the misses have a reason I can see, and it is nearly always a difference in what is being
+counted, not a different answer.
+
+- *"Lest".* My rule looks for "shall" or "should" within three words of "lest". Carmack takes the
+  whole clause. Widening my window to ten words gives the Book of Mormon 13 and 42, against his 14
+  and 44. (I tried that after seeing the gap, so it is a check, not the rule.) His King James counts
+  include the Apocrypha; mine do not.
+- *"Had spake".* My rule finds every "had spake" in the 1830 printing: there are 8, and 49 "had
+  spoken". Carmack counts 12 and 48 in Skousen's *Earliest Text*, which restores readings from the
+  manuscripts. The gap is in the text, not the rule.
+- *Personal "which".* Carmack's Book of Mormon figure is an estimate from a sample; I count every
+  case the rule finds. "Them that", "him that" and "he that" are common in the book (387 of the
+  1,204), and I cannot tell how his sample treated them. In Leacock he also counts names ("Joshua
+  which", "Caleb which"), which my rule does not look for. On any count, the book uses personal
+  "which" several times as often as the King James Bible's tenth, and the Bible-style books barely
+  use it.
+- *"Did" in Snowden.* Nearly all of Snowden's "did" is inverted ("thus did many of the people
+  forsake", "neither did they pity"). Carmack counts every inversion, including those after
+  "neither". My rule leaves out "neither did" and allows only a short subject after "thus did". It
+  makes no difference to any comparison here: 11 or 2, out of some 2,300 past tenses.
+- *"Desire" and "make".* Carmack counts "desire" only where the two subjects differ. My rule cannot
+  see that. For "make", it misses the bare infinitive ("make him go") and catches some "made ... that
+  ... should" that is not this construction. These two rows are my rule failing, not his figure.
+- *Snowden's text.* The scan of Snowden I first used reads the old long s as "f" or "l" ("fhould",
+  and "left" for "lest"), so it showed no "lest" at all. I switched to a clean transcription of the
+  same 1802 edition (the scan's counts are kept beside it in the results file). Even then I find 4
+  "lest ... should" against his 14, and I cannot say why.
+
+Two of his features I did not count: agentive "of" ("commanded of the Lord"), which needs the agent
+judged a person by reading each case, and the "-th" plural after nouns ("men drinketh"), which
+needs the subject of each verb found. "Plural was" and impersonals ("it supposeth me") have no
+published counts to compare; my counts are 5 and 22 in the Book of Mormon and none in the four books.
+
+What holds is the shape. On every feature I could count, the Book of Mormon is far from both the
+King James Bible and the Bible-style books, in his counts and in mine. Where I can count his
+features by his definition, my numbers come close to his. They differ only in how many cases each
+counts.
+
+Here is what each feature looks like in the book, beside the same feature in a Bible-style book of
+the period where one has it.[[ref:data/lab/reruns/emode_syntax/carmack_features_examples.json]]
+
+| Feature | Book of Mormon (1830) | A Bible-style book of 1775 to 1822 |
+| --- | --- | --- |
+| Plain storytelling "did" | "their brightness **did** exceed that of the stars in the firmament" (1 Nephi, 1830 p. 6) | "Then **did** he send forth his messengers of air" (*Chronicles of Eri*, vol. 2, 1822) |
+| "The more part" | "the **more part** of all our proceedings in the wilderness" (1 Nephi, 1830 p. 50) | none found |
+| "If it so be" | "And **if it so be** that they rebel against me" (1 Nephi, 1830 p. 9) | none found |
+| "Had spake" | "after Lehi **had spake** unto all his household" (2 Nephi, 1830 p. 69) | none found |
+| "-th" after a pronoun | "for because **they yieldeth** unto the Devil" (2 Nephi, 1830 p. 107) | none found |
+| "Lest" followed by "shall" | "I fear **lest** ye **shall** be cast off forever" (1 Nephi, 1830 p. 44) | none found |
+| A "that" clause after "cause" | "I **caused that** they should hide themselves without the walls" (1 Nephi, 1830 p. 12) | none found |
+| A "that" clause after "command" | "the Lord hath **commanded** me **that** thou and thy brethren shall return to Jerusalem" (1 Nephi, 1830 p. 9) | "And the King **commanded that** he should speak" (*American Chronicles*, 1775) |
+| Plural "was" | "**they was** added to his church" (Mosiah, 1830 p. 192) | none found |
+| Impersonal "it ... me" | "For **it sufficeth me** to say, that we are a descendant of Joseph" (1 Nephi, 1830 p. 16) | "**It grieveth me** to think that ignorance lieth so heavily on the bosom of the land" (*Chronicles of Eri*, vol. 2, 1822) |
+| Personal "which" | "tongues, and **people which** were of his seed" (1 Nephi, 1830 p. 15) | "beware of false **prophets which** come in sheep's clothing" (*The Late War*, 1816, quoting Matthew 7:15) |
+
+"None found" means none in Carmack's four books or in *Eri* vol. 2. The one "that" clause after
+"cause" in any Bible-style text I hold is in a reprint of John Bunyan's *Holy War* (1682).
+
 **What it means, and what it doesn't.** The book's "did" rate is real, and it is a 1500s rate. After
 1700 it turns up in reprints of old books, in legal charges and in hymns, and almost nowhere else.
-Bible-style books as a group do not have it, and neither does anything else Joseph Smith dictated
+Read by kind, the later books that reach the rate fall away: their "did" is the "did" of a legal
+charge or of verse, and their storytelling "did" is at most 3 percent of their past tenses, against
+the book's 17. Bible-style books as a group do not have it, and neither does anything else Joseph Smith dictated
 or wrote, including the Book of Moses, dictated about a year later in the same scriptural voice.
 
 That fits the tight view of translation well: an English text given to him would not have to sound
 like him. It is harder to fit to the loose view, since the habit is not his. For the reading of the
 book as an 1820s work, it is the hard part: the author would have had a habit that is not in the
 Bible, not in his other writing, and not in other Bible imitations. What *The Chronicles of Eri*
-shows is that the habit was within reach of a writer in 1822 who wanted an ancient sound. It shows
-the rate could be produced in the period, not that it was produced that way here.
+shows is that the habit, the same storytelling kind at the same rate, was within reach of a writer
+in 1822 who wanted an ancient sound. *Eri* has almost none of the book's other old forms (one "it
+grieveth me" in 130,000 words), and no other Bible-style book I could count comes near the book on
+them. It shows the rate and the kind could be produced in the
+period, not that they were produced that way here.
+
+Carmack's other features mostly hold up when counted again. Where my rule can follow his definition,
+my numbers come close to his. On every feature I could count, the book stands well apart from the
+King James Bible and from the Bible-style books, in his counts and in mine. They are rarer than the
+"did" rate, and as the check showed, most do not date a book. But a writer imitating the Bible would
+have had to find them somewhere other than the Bible.
 
 It does not tell who composed the text or how. Several limits apply. The past-tense count is made by
-a program and is about 12 percent short of Carmack's hand count of "did". Which of the 29 later books
+a program and is about 12 percent short of Carmack's hand count of "did". The kinds of "did" were
+read by an AI model from samples of 40 to 120 passages a book (simulated judging), after it passed
+the check on sentences with a known answer. Which of the 29 later books
 are reprints was judged from their titles and their authors' dates, not by reading them. And the
 library is thin between 1700 and 1780, about 3,500 books against more than 175,000 after 1780.
 
-**What's left.** Read the 15 later books that reach the rate and are not reprints, and the second
-volume of *Eri*, to say what their "did" is doing. Compare Carmack's other features, one by one, with
-the counts he published for them.
+**What's left.** Count the two of Carmack's features that no rule here could count: agentive "of"
+("commanded of the Lord") and the "-th" plural after nouns ("men drinketh"). Each needs every case
+read, in the book, the King James Bible and his four Bible-style books.
 
 ### Heard or copied? The manuscript's corrections (BOM-127)
 

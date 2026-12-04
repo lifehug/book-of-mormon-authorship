@@ -41,7 +41,7 @@ def figure() -> str:
     order = list(NAMED) + sorted(
         (k for k in texts if k not in NAMED), key=lambda k: -(texts[k]["narrative_rate"] or 0)
     )
-    x0, x1, rh, top = 230, 600, 20, 0.30
+    x0, x1, rh, top = 230, 548, 20, 0.30
 
     def x(v: float) -> float:
         return x0 + (x1 - x0) * v / top
