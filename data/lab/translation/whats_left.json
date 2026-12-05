@@ -1,0 +1,582 @@
+{
+ "card": "data/private/lab/owner/2026-12-04-translation-whats-left/card.md",
+ "judging": "simulated judging by an AI model: first reading sonnet, second reading opus blind (it stands in for the person's reading, owner 2026-12-04); no person read anything",
+ "rule_check": {
+  "if_and_v2": {
+   "located_cases": 11,
+   "found": 11,
+   "found_ids": [
+    "ia-02",
+    "ia-04",
+    "ia-05",
+    "ia-06",
+    "ia-07",
+    "ia-08",
+    "ia-09",
+    "ia-10",
+    "ia-11",
+    "ia-12",
+    "ia-13"
+   ],
+   "missed_ids": [],
+   "bar": 9,
+   "planted": {
+    "positives": true,
+    "near_misses": false
+   },
+   "genesis_readings": {
+    "kjv": {
+     "then": 8,
+     "neither": 2
+    },
+    "young": {
+     "then": 9,
+     "no_if": 1
+    }
+   },
+   "passed": false
+  },
+  "casus_pendens": {
+   "positives": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "near_misses": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "passed": true
+  }
+ },
+ "hebrew": {
+  "casus_pendens": {
+   "clauses": 1291,
+   "book_not_mapped": 0,
+   "places": 1291,
+   "partial_verse_skipped": 0,
+   "kjv": {
+    "read": 1291,
+    "kept": 104,
+    "retention": 0.0806
+   },
+   "young": {
+    "read": 1291,
+    "kept": 94,
+    "retention": 0.0728
+   }
+  },
+  "if_and": {
+   "places": 230,
+   "partial_verse_skipped": 0,
+   "kjv": {
+    "read": 230,
+    "kept": 12,
+    "retention": 0.0522
+   },
+   "young": {
+    "read": 230,
+    "kept": 20,
+    "retention": 0.087
+   }
+  },
+  "if_and_first_rule": {
+   "places": 230,
+   "partial_verse_skipped": 0,
+   "kjv": {
+    "read": 230,
+    "kept": 2,
+    "retention": 0.0087
+   },
+   "young": {
+    "read": 230,
+    "kept": 9,
+    "retention": 0.0391
+   }
+  }
+ },
+ "k3_second_reading": {
+  "questions": 140,
+  "answered": 140,
+  "kappa_first_vs_second": 0.9023,
+  "agreement": 0.95,
+  "kappa_new_features": 0.6209,
+  "by_feature": {
+   "doubled_verb": {
+    "read": 50,
+    "yes": 39,
+    "precision": 0.78,
+    "passes": false
+   },
+   "if_and": {
+    "read": 40,
+    "yes": 3,
+    "precision": 0.075,
+    "passes": false
+   },
+   "possessive_infinitive": {
+    "read": 50,
+    "yes": 31,
+    "precision": 0.62,
+    "passes": false
+   },
+   "if_and_v2": {
+    "read": 50,
+    "yes": 1,
+    "precision": 0.02,
+    "passes": false
+   },
+   "casus_pendens": {
+    "read": 50,
+    "yes": 3,
+    "precision": 0.06,
+    "passes": false
+   }
+  }
+ },
+ "judge_check_new": {
+  "if_and_v2": {
+   "items": 20,
+   "answered": 20,
+   "right": 20,
+   "passes": true
+  },
+  "casus_pendens": {
+   "items": 20,
+   "answered": 20,
+   "right": 20,
+   "passes": true
+  }
+ },
+ "raw_counts": {
+  "kjv_ot": {
+   "if_and_v2": 42,
+   "casus_pendens": 328,
+   "doubled_verb": 11,
+   "if_and": 15,
+   "possessive_infinitive": 21,
+   "words": 612571
+  },
+  "ainsworth_1627": {
+   "if_and_v2": 12,
+   "casus_pendens": 154,
+   "doubled_verb": 104,
+   "if_and": 4,
+   "possessive_infinitive": 9,
+   "words": 164138
+  },
+  "young_ot": {
+   "if_and_v2": 47,
+   "casus_pendens": 322,
+   "doubled_verb": 35,
+   "if_and": 18,
+   "possessive_infinitive": 551,
+   "words": 605518
+  },
+  "imit:late_war_1816": {
+   "if_and_v2": 0,
+   "casus_pendens": 130,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 3,
+   "words": 49253
+  },
+  "imit:snowden_american_revolution_1802": {
+   "if_and_v2": 1,
+   "casus_pendens": 106,
+   "doubled_verb": 0,
+   "if_and": 1,
+   "possessive_infinitive": 2,
+   "words": 50926
+  },
+  "imit:first_book_of_napoleon_1809": {
+   "if_and_v2": 0,
+   "casus_pendens": 11,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 2,
+   "words": 21323
+  },
+  "imit:history_of_anti_christ_1811": {
+   "if_and_v2": 0,
+   "casus_pendens": 18,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 0,
+   "words": 15711
+  },
+  "imit:chronicles_of_eri_1822": {
+   "if_and_v2": 11,
+   "casus_pendens": 64,
+   "doubled_verb": 0,
+   "if_and": 1,
+   "possessive_infinitive": 2,
+   "words": 130188
+  },
+  "imit:leacock_american_chronicles_1775": {
+   "if_and_v2": 1,
+   "casus_pendens": 5,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 1,
+   "words": 14660
+  },
+  "imit:dodsley_chronicle_kings_1744": {
+   "if_and_v2": 0,
+   "casus_pendens": 28,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 0,
+   "words": 16733
+  },
+  "imit:chronicles_of_andrew_1815": {
+   "if_and_v2": 0,
+   "casus_pendens": 5,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 0,
+   "words": 8131
+  },
+  "imit:true_relation_holy_war_1806": {
+   "if_and_v2": 4,
+   "casus_pendens": 145,
+   "doubled_verb": 2,
+   "if_and": 1,
+   "possessive_infinitive": 16,
+   "words": 109648
+  },
+  "imit:book_of_nullification_1830": {
+   "if_and_v2": 0,
+   "casus_pendens": 4,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 0,
+   "words": 15130
+  },
+  "imit:chronicles_nathan_ben_saddi_1758": {
+   "if_and_v2": 0,
+   "casus_pendens": 1,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 0,
+   "words": 3153
+  },
+  "imit:book_of_america_1766": {
+   "if_and_v2": 0,
+   "casus_pendens": 3,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 0,
+   "words": 2716
+  },
+  "imit:walpole_book_of_preferment_1742": {
+   "if_and_v2": 0,
+   "casus_pendens": 0,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 0,
+   "words": 3028
+  },
+  "imit:short_pieces": {
+   "if_and_v2": 0,
+   "casus_pendens": 8,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 0,
+   "words": 4610
+  },
+  "ossian_1819": {
+   "if_and_v2": 0,
+   "casus_pendens": 159,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 43,
+   "words": 166568
+  },
+  "otranto_1764": {
+   "if_and_v2": 0,
+   "casus_pendens": 49,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 2,
+   "words": 38966
+  },
+  "ilive_jasher_1751": {
+   "if_and_v2": 1,
+   "casus_pendens": 42,
+   "doubled_verb": 2,
+   "if_and": 0,
+   "possessive_infinitive": 4,
+   "words": 37900
+  },
+  "psalmanazar_formosa_1704": {
+   "if_and_v2": 2,
+   "casus_pendens": 69,
+   "doubled_verb": 0,
+   "if_and": 0,
+   "possessive_infinitive": 5,
+   "words": 73408
+  }
+ },
+ "verified_counts": {
+  "kjv_ot": {
+   "words": 612571,
+   "if_and_v2": 2.0,
+   "casus_pendens": 71.067,
+   "doubled_verb": 3.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 12.0
+  },
+  "ainsworth_1627": {
+   "words": 164138,
+   "if_and_v2": 0.0,
+   "casus_pendens": 71.867,
+   "doubled_verb": 98.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 5.0
+  },
+  "young_ot": {
+   "words": 605518,
+   "if_and_v2": 5.0,
+   "casus_pendens": 80.5,
+   "doubled_verb": 24.0,
+   "if_and": 3.0,
+   "possessive_infinitive": 532.633
+  },
+  "imit:late_war_1816": {
+   "words": 49253,
+   "if_and_v2": 0.0,
+   "casus_pendens": 0.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "imit:snowden_american_revolution_1802": {
+   "words": 50926,
+   "if_and_v2": 0.0,
+   "casus_pendens": 10.6,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 1.0
+  },
+  "imit:first_book_of_napoleon_1809": {
+   "words": 21323,
+   "if_and_v2": 0.0,
+   "casus_pendens": 1.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "imit:history_of_anti_christ_1811": {
+   "words": 15711,
+   "if_and_v2": 0.0,
+   "casus_pendens": 0.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "imit:chronicles_of_eri_1822": {
+   "words": 130188,
+   "if_and_v2": 1.0,
+   "casus_pendens": 5.333,
+   "doubled_verb": 0.0,
+   "if_and": 1.0,
+   "possessive_infinitive": 0.0
+  },
+  "imit:leacock_american_chronicles_1775": {
+   "words": 14660,
+   "if_and_v2": 0.0,
+   "casus_pendens": 0.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "imit:dodsley_chronicle_kings_1744": {
+   "words": 16733,
+   "if_and_v2": 0.0,
+   "casus_pendens": 1.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "imit:chronicles_of_andrew_1815": {
+   "words": 8131,
+   "if_and_v2": 0.0,
+   "casus_pendens": 0.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "imit:true_relation_holy_war_1806": {
+   "words": 109648,
+   "if_and_v2": 1.0,
+   "casus_pendens": 12.083,
+   "doubled_verb": 1.0,
+   "if_and": 1.0,
+   "possessive_infinitive": 2.0
+  },
+  "imit:book_of_nullification_1830": {
+   "words": 15130,
+   "if_and_v2": 0.0,
+   "casus_pendens": 0.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "imit:chronicles_nathan_ben_saddi_1758": {
+   "words": 3153,
+   "if_and_v2": 0.0,
+   "casus_pendens": 0.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "imit:book_of_america_1766": {
+   "words": 2716,
+   "if_and_v2": 0.0,
+   "casus_pendens": 0.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "imit:walpole_book_of_preferment_1742": {
+   "words": 3028,
+   "if_and_v2": 0.0,
+   "casus_pendens": 0.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "imit:short_pieces": {
+   "words": 4610,
+   "if_and_v2": 0.0,
+   "casus_pendens": 1.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "ossian_1819": {
+   "words": 166568,
+   "if_and_v2": 0.0,
+   "casus_pendens": 7.95,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 2.0
+  },
+  "otranto_1764": {
+   "words": 38966,
+   "if_and_v2": 0.0,
+   "casus_pendens": 2.0,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  },
+  "ilive_jasher_1751": {
+   "words": 37900,
+   "if_and_v2": 0.0,
+   "casus_pendens": 6.0,
+   "doubled_verb": 2.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 2.0
+  },
+  "psalmanazar_formosa_1704": {
+   "words": 73408,
+   "if_and_v2": 0.0,
+   "casus_pendens": 2.3,
+   "doubled_verb": 0.0,
+   "if_and": 0.0,
+   "possessive_infinitive": 0.0
+  }
+ },
+ "K1": {
+  "features": {
+   "doubled_verb": {
+    "retention_kjv": 0.01,
+    "suppressed": true,
+    "kjv_ot_per10k": 0.049,
+    "literal": {
+     "ainsworth_1627": {
+      "per10k": 5.9706,
+      "ratio": 119.412,
+      "passes": true
+     },
+     "young_ot": {
+      "per10k": 0.3964,
+      "ratio": 7.927,
+      "passes": true
+     }
+    },
+    "kept": true,
+    "kept_with_k3": false
+   },
+   "possessive_infinitive": {
+    "retention_kjv": 0.0,
+    "suppressed": true,
+    "kjv_ot_per10k": 0.1959,
+    "literal": {
+     "ainsworth_1627": {
+      "per10k": 0.3046,
+      "ratio": 1.555,
+      "passes": false
+     },
+     "young_ot": {
+      "per10k": 8.7963,
+      "ratio": 44.903,
+      "passes": true
+     }
+    },
+    "kept": true,
+    "kept_with_k3": false
+   },
+   "if_and_v2": {
+    "retention_kjv": 0.0522,
+    "suppressed": true,
+    "kjv_ot_per10k": 0.0326,
+    "literal": {
+     "ainsworth_1627": {
+      "per10k": 0.0,
+      "ratio": 0.0,
+      "passes": false
+     },
+     "young_ot": {
+      "per10k": 0.0826,
+      "ratio": 1.651,
+      "passes": false
+     }
+    },
+    "kept": false,
+    "kept_with_k3": false
+   },
+   "casus_pendens": {
+    "retention_kjv": 0.0806,
+    "suppressed": true,
+    "kjv_ot_per10k": 1.1601,
+    "literal": {
+     "ainsworth_1627": {
+      "per10k": 4.3784,
+      "ratio": 3.774,
+      "passes": true
+     },
+     "young_ot": {
+      "per10k": 1.3294,
+      "ratio": 1.146,
+      "passes": false
+     }
+    },
+    "kept": true,
+    "kept_with_k3": false
+   }
+  },
+  "kept": [],
+  "passes": false
+ },
+ "K2": {
+  "not_computed": "K1 missed: fewer than three kept features"
+ },
+ "book_of_mormon": "not scored: the check (K1-K4) did not pass",
+ "config_sha256": "4619773705a2b8f4419ce161a84492ef5e271353e863d93d3d8a7263784fdffe",
+ "commit": "97817c96bd2dda98e19449690a02f0dfdcb177df"
+}
