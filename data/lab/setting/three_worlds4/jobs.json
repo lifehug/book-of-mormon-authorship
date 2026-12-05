@@ -1,0 +1,47 @@
+{
+ "questions": {
+  "jobs_d2_check.jsonl": 100,
+  "jobs_d2_check_opus.jsonl": 60,
+  "jobs_new_texts.jsonl": 1453,
+  "jobs_new_vocab.jsonl": 72,
+  "jobs_d2.jsonl": 1692,
+  "jobs_d2_new.jsonl": 0,
+  "jobs_new_vocab_book.jsonl": 1,
+  "jobs_d2_book.jsonl": 63
+ },
+ "total_questions": 3441,
+ "hours_at_per_hour": {
+  "jobs_d2_check.jsonl": 0.33,
+  "jobs_d2_check_opus.jsonl": 0.2,
+  "jobs_new_texts.jsonl": 4.84,
+  "jobs_new_vocab.jsonl": 0.24,
+  "jobs_d2.jsonl": 5.64,
+  "jobs_d2_new.jsonl": 0.0,
+  "jobs_new_vocab_book.jsonl": 0.0,
+  "jobs_d2_book.jsonl": 0.21
+ },
+ "check_questions": 160,
+ "before_book_questions": 3217,
+ "book_questions": 64,
+ "d2_second_questions_waiting_on_first_readings": 247,
+ "d2_real_check": 60,
+ "d2_real_by_world": {
+  "america_1820s": 1,
+  "mesoamerica": 30,
+  "near_east": 19,
+  "contemporary": 10
+ },
+ "d2_qualifying_existing": 1506,
+ "book_first_readings_open": 0,
+ "reused_third_design_answers": 18172,
+ "per_hour": 300,
+ "models": {
+  "main": "sonnet",
+  "second": "opus"
+ },
+ "order": "d2_check (main) and d2_check_opus (second reader); d2-check; new_texts, new_vocab, d2; then jobs again (writes d2_new from the new first readings) and d2_new; check; last new_vocab_book and d2_book",
+ "labelled": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-109 fourth design); prepared, not run",
+ "config_sha256": "c39e758dcaca699318996646cd1bcc490e3bf5eb061cb9768dda80ca0498b0c9",
+ "markers_sha256": "7f5af1a7568ef8cf2a119cec355435e2db3995497a66a7917587cc4ec2047752",
+ "git_commit": "317ec9c8527a3f7dc404ec98fcf550467dc934ba"
+}

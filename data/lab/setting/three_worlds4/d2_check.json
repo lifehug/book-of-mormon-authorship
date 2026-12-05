@@ -1,0 +1,89 @@
+{
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-109 fourth design)",
+ "readers": {
+  "main": "sonnet",
+  "second": "opus"
+ },
+ "synthetic": {
+  "asked": 40,
+  "answered": 40,
+  "open": 0,
+  "right_binary": 40,
+  "right_binary_share": 1.0,
+  "right_three_way": 40,
+  "right_three_way_share": 1.0,
+  "by_frame": {
+   "brought_now": {
+    "n": 5,
+    "right_binary": 5,
+    "answer B": 5
+   },
+   "brought_since": {
+    "n": 5,
+    "right_binary": 5,
+    "answer B": 5
+   },
+   "native_castile": {
+    "n": 5,
+    "right_binary": 5,
+    "answer N": 5
+   },
+   "native_country": {
+    "n": 5,
+    "right_binary": 5,
+    "answer N": 5
+   },
+   "native_name": {
+    "n": 5,
+    "right_binary": 5,
+    "answer N": 5
+   },
+   "own_ancient": {
+    "n": 5,
+    "right_binary": 5,
+    "answer K": 5
+   },
+   "own_compared": {
+    "n": 5,
+    "right_binary": 5,
+    "answer K": 5
+   },
+   "own_plain": {
+    "n": 5,
+    "right_binary": 5,
+    "answer K": 5
+   }
+  }
+ },
+ "real": {
+  "asked": 60,
+  "main_answered": 60,
+  "second_answered": 60,
+  "both": 60,
+  "agree_binary": 0.9333,
+  "kappa_binary": 0.779,
+  "agree_three_way": 0.9333,
+  "recoded_by_main": 9,
+  "recoded_by_second": 13,
+  "answers_main": {
+   "N": 7,
+   "B": 2,
+   "K": 51
+  },
+  "answers_second": {
+   "N": 9,
+   "B": 4,
+   "K": 47
+  }
+ },
+ "bars": {
+  "synthetic": true,
+  "real_agree": true
+ },
+ "complete": true,
+ "passed": true,
+ "state": "passed",
+ "config_sha256": "45fcdabbd9317f048ec3406fbf00db0099266feb87d8f3030c9611521cc45fad",
+ "markers_sha256": "7f5af1a7568ef8cf2a119cec355435e2db3995497a66a7917587cc4ec2047752",
+ "git_commit": "400ab5b33da73de69e161700d117632d334f6f74"
+}
