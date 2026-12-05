@@ -16,6 +16,10 @@ issue's latest comment carries its state and the next action. To see them:
 - **Running:** BOM-108 (#119), the names: done except the Late Period Egyptian names, which
   wait on the Trismegistos people fetch (tmux `tm_people`, log `logs/lab/sources_tm.log`, about
   2026-12-19 at its pace on 2026-12-05). Label `running`. BOM-103 closed 2026-12-05 (b173cac).
+  Also running from 2026-12-05 ~10:00 (agents; label `running`): BOM-115 (Becan, Ruppert and
+  Denison 1943), BOM-125 (A Course in Miracles), BOM-117 (Stubbs, Changes in Languages 2025),
+  BOM-116 (Sorenson's Source Book models). Sources the owner supplied that day; 115 should close,
+  the others keep a later-phase item.
 - **Later phase (open, labelled):** BOM-99, 102, 105, 106, 115, 116, 117, 118, 121, 125, 127
   (each lists its purchase or GPU item in a "**Later phase.**" paragraph of its section and on
   its issue), and Part 2, BOM-78 to BOM-86 (GPU, owner's go).
