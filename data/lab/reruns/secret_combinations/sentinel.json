@@ -1,0 +1,180 @@
+{
+ "judging": "simulated judging by an AI model (lab.judge): sonnet, blind second reading opus; models, not persons",
+ "config_sha256": "d7df43c01b59f76d2bf6fbb5fda3ab7a4761a719c825b63186bd6e7604b0d8ef",
+ "commit": "a581cad6b1d2786a7b91be7c992b92ca8103ce24",
+ "source": "Wayne Sentinel 1823-1830, NYS Historic Newspapers OCR, BOM-14 cleaned (data/newspapers/wayne_sentinel/); the Palmyra Reflector is not on this machine",
+ "counter_check": {
+  "before": {
+   "years": [
+    1823,
+    1825
+   ],
+   "anti_mason": 0,
+   "words": 2499154,
+   "per_million": 0.0
+  },
+  "after": {
+   "years": [
+    1827,
+    1830
+   ],
+   "anti_mason": 388,
+   "words": 5282237,
+   "per_million": 73.454
+  },
+  "bar_ratio": 20,
+  "passed": true
+ },
+ "uses": 1,
+ "answered": {
+  "sonnet": 1,
+  "opus": 1
+ },
+ "raw_text_uses": 1,
+ "raw_text_uses_by_year": {
+  "sentinel|1823": 0,
+  "sentinel|1824": 0,
+  "sentinel|1825": 0,
+  "sentinel|1826": 0,
+  "sentinel|1827": 0,
+  "sentinel|1828": 1,
+  "sentinel|1829": 0,
+  "sentinel|1830": 0
+ },
+ "by_year": {
+  "sentinel|1823": {
+   "pages": 56,
+   "words": 298477,
+   "uses": 0,
+   "mason_words": 6,
+   "anti_mason_words": 0,
+   "uses_per_million_words": 0.0,
+   "labels_first": {},
+   "labels_second": {},
+   "both_say_freemasonry": 0
+  },
+  "sentinel|1824": {
+   "pages": 191,
+   "words": 1079107,
+   "uses": 0,
+   "mason_words": 62,
+   "anti_mason_words": 0,
+   "uses_per_million_words": 0.0,
+   "labels_first": {},
+   "labels_second": {},
+   "both_say_freemasonry": 0
+  },
+  "sentinel|1825": {
+   "pages": 194,
+   "words": 1121570,
+   "uses": 0,
+   "mason_words": 105,
+   "anti_mason_words": 0,
+   "uses_per_million_words": 0.0,
+   "labels_first": {},
+   "labels_second": {},
+   "both_say_freemasonry": 0
+  },
+  "sentinel|1826": {
+   "pages": 192,
+   "words": 1011719,
+   "uses": 0,
+   "mason_words": 201,
+   "anti_mason_words": 1,
+   "uses_per_million_words": 0.0,
+   "labels_first": {},
+   "labels_second": {},
+   "both_say_freemasonry": 0
+  },
+  "sentinel|1827": {
+   "pages": 192,
+   "words": 975047,
+   "uses": 0,
+   "mason_words": 139,
+   "anti_mason_words": 2,
+   "uses_per_million_words": 0.0,
+   "labels_first": {},
+   "labels_second": {},
+   "both_say_freemasonry": 0
+  },
+  "sentinel|1828": {
+   "pages": 184,
+   "words": 1069578,
+   "uses": 1,
+   "mason_words": 311,
+   "anti_mason_words": 78,
+   "uses_per_million_words": 0.935,
+   "labels_first": {
+    "freemasonry": 1
+   },
+   "labels_second": {
+    "freemasonry": 1
+   },
+   "both_say_freemasonry": 1
+  },
+  "sentinel|1829": {
+   "pages": 200,
+   "words": 1526009,
+   "uses": 0,
+   "mason_words": 385,
+   "anti_mason_words": 106,
+   "uses_per_million_words": 0.0,
+   "labels_first": {},
+   "labels_second": {},
+   "both_say_freemasonry": 0
+  },
+  "sentinel|1830": {
+   "pages": 220,
+   "words": 1711603,
+   "uses": 0,
+   "mason_words": 329,
+   "anti_mason_words": 202,
+   "uses_per_million_words": 0.0,
+   "labels_first": {},
+   "labels_second": {},
+   "both_say_freemasonry": 0
+  }
+ },
+ "sentinel_1827_1830": {
+  "uses": 1,
+  "freemasonry_first": 1,
+  "freemasonry_second": 1
+ },
+ "agreement": {
+  "items": 1,
+  "same_label": 1,
+  "raw_agreement": 1.0,
+  "kappa_labels": null,
+  "freemasonry_or_not_agreement": 1.0,
+  "kappa_freemasonry_or_not": null,
+  "disagreements": {}
+ },
+ "vogel_1828_07_18": {
+  "held": true,
+  "uses": 1,
+  "labels_first": [
+   "freemasonry"
+  ],
+  "labels_second": [
+   "freemasonry"
+  ]
+ },
+ "freeman_1829_second_reading": {
+  "uses": 2,
+  "labels_first": {
+   "freemasonry": 1,
+   "other_society": 1
+  },
+  "labels_second": {
+   "freemasonry": 1,
+   "other_society": 1
+  },
+  "same_label": 2
+ },
+ "labels_by_id": {
+  "sentinel|1828-07-18|1|0": [
+   "freemasonry",
+   "freemasonry"
+  ]
+ }
+}
