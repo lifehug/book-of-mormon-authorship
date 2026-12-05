@@ -4072,9 +4072,11 @@ setting is known.
 
 **Their way first.** On every side the method is to read the verses, draw a map, and compare it
 with a region point by point. None of it is a count, so there is no number to rerun. Clark's ten
-points were keyed by hand from his 1989 article. Sorenson's Mesoamerican placements, city by city,
-are in *An Ancient American Setting* and *Mormon's Codex*, which are not among the sources here.
-His *Mormon's Map*, which is, deliberately stays with the text and places nothing on real ground.
+points were keyed by hand from his 1989 article. Sorenson's *Mormon's Map* deliberately stays with
+the text and places nothing on real ground. But Sorenson also gathered every proposal he could find
+into *The Geography of Book of Mormon Events: A Source Book* (1990, revised 1992): 67 models, each
+with its key placements on a real map. That book is here, and every model in it is graded below on
+its own placements.
 
 **First design: a map of towns.** One fixed rule pulled out every sentence that places one named
 place against another: north of, up from, by the sea, near, so many days' journey. For a region, a
@@ -4233,6 +4235,122 @@ scholar's relations involve a place the model's table never names at all (23 of 
 this: a careful reader of a consistent text finds the same relations, whoever wrote it. The
 comparison tests the reading, not the origin.
 
+**The published models, on their own ground.** Everything above asked whether the book's map
+picks out a region. A narrower question can be put to each published model: put the book's places
+where its author put them, and count how many of the book's own statements hold. Sorenson's
+*Source Book* summarises 67 models, from the 1830s to 1992, each with its key placements: the narrow
+neck, the river Sidon, the cities of Zarahemla and Nephi, Bountiful, Cumorah, and more.
+
+His own model appears there as "Sorenson 1955", and the entry names *An Ancient American Setting*
+(1985), chapter 1, as its source. The neck is the Isthmus of Tehuantepec, the Sidon the Grijalva,
+Zarahemla the ruin of Santa Rosa in Chiapas, Nephi the ruin of Kaminaljuyu in Guatemala City,
+Bountiful the east side of the Coatzacoalcos basin, and Cumorah Cerro El Vigía in the Tuxtla
+mountains. This is his model as given in the Source Book. The 1985 book adds a city-by-city list,
+which I did not use, and need not. Those cities hang off the same anchors. A misfit at the anchors
+cannot be rescued by adding cities, and a fit at the anchors stands on its own.
+
+A model read each entry for the modern place it names for each of 29 of the book's places, and a
+second model read every entry again without seeing the first answer. That is simulated judging by
+an AI model (sonnet, then opus). The two agreed well: on whether an entry places a given place at
+all, kappa 0.90; where both placed it, 363 of 377 times within 100 km.[[ref:data/lab/setting/geography2/result_sourcebook.json]] Each name was then looked
+up in GeoNames, the open world gazetteer, by a fixed rule and no model: the same name, in the same
+country and state, of the stated kind (river, hill, town or ruin). A name not found was left out.
+
+The scoring is the one this section already uses. The book's statements, as the model read them,
+are tested at the model's points, against 1,000 random placements of the same places inside the
+model's own region. The rule was rerun on the Bible first: its places at their true coordinates hold
+62 percent of its statements, ahead of every random placement.[[ref:data/lab/setting/geography2/result_sourcebook.json]] A model needed at least five of the
+book's statements on places it locates, and passed if it beat 99 percent of the random placements.
+A second comparison moves each model's whole layout, shape intact, to 1,000 random places on land
+elsewhere on Earth.
+
+Thirty-six of the 67 models have five statements or more. Eight place nothing on a real map (internal
+maps such as Clark's own and Ludlow's), and 23 locate too few of the book's places.[[ref:data/lab/setting/geography2/result_sourcebook.json]]
+
+Sorenson's 1955 model meets six of the book's statements, and five hold. The Sidon is a river. There
+is sea within reach on both sides of Bountiful. The land of Nephi stands higher than Zarahemla (the
+reading has this twice, for Nephi and for Lehi-Nephi). The one that fails is Zarahemla "near" Nephi:
+Santa Rosa and Kaminaljuyu are about 200 km apart. Five of six is 83 percent, above the Bible's 62.
+But the same places scattered at random in the same region, a circle 1,200 km across, hold half the
+statements on the median, and 4 percent of scatters do as well as his. That puts him at the 96th
+percentile, under the bar. With six statements the bar can only be cleared by meeting all six. The
+same holds without the chapters that quote the Bible (96th percentile), and with his north turned 45
+or 90 degrees, as he later proposed (95th and 97th).[[ref:data/lab/setting/geography2/result_sourcebook.json]]
+
+None of the six is a direction or a distance. The places his entry names happen to meet only the
+book's statements about water and height. His Desolation, the Tuxtla mountains, was not found in the
+gazetteer under the rule, and his land northward is an area, not a point. So at his anchors the
+book's own directions and distances, as the model read them, could not be tested at all. Moved
+elsewhere on Earth, his layout holds none of the six on the median, and his real ground beats 99
+percent of those places: the ground under it has a river, two seas and a highland where the book
+wants them.[[ref:data/lab/setting/geography2/result_sourcebook.json]] Any layout drawn on a real map with the book in hand should manage that.
+
+Clark's ten points carry the directions and distances. At Sorenson's points, 15 of the 21 features
+that can be graded pass with north as printed; with north turned 45 degrees, 18 of 21; at 90 degrees,
+16. Random placements pass about half. His 18 beat every one of them.[[ref:data/lab/setting/geography2/result_sourcebook.json]] With the turn, the land of
+Nephi lies south of Zarahemla and Cumorah north of Bountiful as Clark's key wants. At every turn the
+isthmus fails (it is wider than Clark's key allows), and so do the waters of Mormon and Bountiful's
+point. This comparison had no bar set in advance, and Clark's points are Clark's reading of the
+book, not the model's.
+
+Among the other models, one of 36 clears the bar: Holley's 1983 western New York, five of nine at
+the 99th percentile. It drops under the bar (94th) when only the placements both readers agree on are
+used. Pierce 1954 (Honduras), Curtis 1988 (Niagara), Driggs 1925 and Sorenson come next, at the 96th
+to 98th. With 36 models tested, one at the 1-in-100 level is about what chance alone gives. On
+Clark's points, 6 of the 58 models that can be graded beat 99 percent of random placements with
+north as printed: three hemispheric models (Gunsolley 1922, Reynolds 1880, Ricks 1904), two
+Mesoamerican (Palmer 1981, Porritt 1985) and Pierce 1954.[[ref:data/lab/setting/geography2/result_sourcebook.json]]
+
+<!-- fig:bom116_models -->
+
+| Model (Source Book) | Area | Places located | Book statements scored | Of them, direction or distance | Statements that hold | Random placements, median | Percentile among random placements (bar 99) | Percentile, layout moved elsewhere | Percentile, agreed placements only | Clark's features passing | Clark: percentile among random placements |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Holley 1983 | New York area | 11 | 9 | 3 | 5 | 22% | 99.0 | 99.4 | 94.3 | 10 of 14 | 95.7 |
+| Pierce 1954 | Honduras | 10 | 9 | 4 | 5 | 22% | 97.6 | 99.7 | 97.3 | 12 of 14 | 99.0 |
+| Curtis 1988 | Northeastern North America | 14 | 13 | 6 | 6 | 15% | 97.5 | 99.7 | 96.3 | 13 of 20 | 98.8 |
+| Driggs 1925 | Northern Central America | 7 | 10 | 2 | 5 | 20% | 96.9 | 99.3 | 98.5 | 7 of 9 | 95.9 |
+| Sorenson 1955 | Mesoamerica | 8 | 6 | 0 | 5 | 50% | 95.8 | 99.3 | 96.2 | 15 of 21 | 98.2 |
+| Allen 1989 | Mesoamerica | 11 | 11 | 3 | 5 | 27% | 90.1 | 96.7 | 56.5 | 11 of 15 | 78.8 |
+| Hauck 1988 | Mesoamerica | 11 | 10 | 3 | 4 | 20% | 89.2 | 83.2 | 89.4 | 11 of 14 | 93.0 |
+| Lowe 1960a | Mesoamerica | 9 | 11 | 3 | 4 | 18% | 89.0 | 96.0 | 84.9 | 12 of 15 | 98.9 |
+| Kocherhans 1986 | Andean South America | 5 | 5 | 1 | 3 | 40% | 88.2 | 75.5 | 88.0 | 7 of 11 | 75.0 |
+| Peay 1992 | Southern Mesoamerica | 4 | 7 | 4 | 3 | 29% | 83.8 | 42.4 | not scored | 2 of 4 | 35.5 |
+| Lowe 1970s | Mesoamerica | 7 | 5 | 3 | 2 | 20% | 82.9 | 94.7 | 81.3 | 9 of 11 | 97.3 |
+| Palmer 1981 | Mesoamerica | 12 | 11 | 3 | 5 | 27% | 82.5 | 99.6 | 88.2 | 16 of 24 | 99.2 |
+| Hammond 1959 | Mesoamerica | 6 | 6 | 2 | 2 | 17% | 77.4 | 39.8 | 77.8 | 9 of 12 | 93.8 |
+| Priddis 1975 | Northwestern South America | 10 | 14 | 5 | 5 | 29% | 76.3 | 87.5 | 67.7 | 5 of 13 | 57.5 |
+| Sahlin 1987 | Mesoamerica | 13 | 16 | 7 | 5 | 25% | 74.8 | 97.8 | 76.9 | 4 of 11 | 52.0 |
+| Quilter 1988 | Mesoamerica | 8 | 9 | 5 | 3 | 22% | 66.0 | 46.9 | 65.1 | 2 of 7 | 29.2 |
+| Hills 1917 | Mesoamerica | 11 | 14 | 5 | 4 | 21% | 64.7 | 77.7 | 71.5 | 9 of 18 | 22.6 |
+| Porritt 1985 | Mesoamerica | 8 | 7 | 2 | 4 | 57% | 63.2 | 96.0 | 67.2 | 13 of 17 | 99.8 |
+| Ricks 1904 | Hemispheric | 9 | 7 | 0 | 4 | 43% | 63.1 | 100.0 | 62.0 | 17 of 25 | 100.0 |
+| Layton 1940 | Mesoamerica | 10 | 8 | 2 | 4 | 50% | 60.5 | 100.0 | 62.2 | 13 of 20 | 95.7 |
+| Steede 1975 | Mesoamerica | 5 | 6 | 2 | 2 | 33% | 59.6 | 96.8 | 58.2 | 7 of 12 | 28.7 |
+| Lowe 1960b | Mesoamerica | 5 | 5 | 2 | 1 | 20% | 58.7 | 44.5 | not scored | 2 of 3 | 61.6 |
+| Simmons 1948 | Mesoamerica | 9 | 10 | 2 | 3 | 30% | 41.0 | 76.6 | 28.6 | 11 of 20 | 51.5 |
+| Ferguson 1947 | Mesoamerica | 5 | 6 | 2 | 1 | 33% | 39.0 | 47.6 | 37.3 | 8 of 11 | 88.2 |
+| Hobby and Smith 1988 | North America and northern South America | 8 | 9 | 3 | 2 | 33% | 33.1 | 91.7 | 40.9 | 9 of 15 | 75.6 |
+| Vincent 1960 | Mesoamerica | 9 | 9 | 4 | 2 | 33% | 31.2 | 89.1 | 30.8 | 7 of 15 | 17.7 |
+| Lesh 1980 | Mesoamerica | 11 | 10 | 2 | 2 | 30% | 30.9 | 74.6 | 30.1 | 13 of 20 | 88.5 |
+| Jakeman 1940s | Mesoamerica | 7 | 7 | 2 | 2 | 43% | 30.5 | 95.7 | 53.7 | 6 of 13 | 9.2 |
+| Warren 1961 | Mesoamerica | 10 | 12 | 6 | 2 | 25% | 29.3 | 97.4 | 30.9 | 11 of 16 | 94.6 |
+| Robison 1977 | Mesoamerica | 11 | 14 | 7 | 3 | 29% | 28.8 | 23.3 | 18.6 | 7 of 16 | 58.2 |
+| "Plain Facts" 1887 | South America | 6 | 8 | 1 | 2 | 38% | 28.1 | 60.3 | 48.3 | 11 of 17 | 88.5 |
+| Norman 1966 | Mesoamerica | 8 | 8 | 2 | 1 | 25% | 27.1 | 42.4 | 25.8 | 9 of 15 | 68.0 |
+| Warren 1960 | Mesoamerica | 9 | 10 | 5 | 2 | 30% | 22.2 | 92.4 | 47.2 | 9 of 18 | 51.8 |
+| Davila 1961 | Mesoamerica | 6 | 7 | 1 | 1 | 29% | 16.2 | 40.8 | 16.4 | 5 of 10 | 7.0 |
+| Bagley 1927 | Mesoamerica | 12 | 8 | 1 | 0 | 38% | 5.5 | 25.3 | 5.2 | 10 of 22 | 30.6 |
+| Loving 1976 | Mesoamerica | 8 | 10 | 3 | 0 | 20% | 5.5 | 40.6 | 7.8 | 5 of 12 | 7.7 |
+
+The 31 not scored, because they place nothing on a real map or locate too few of the book's places for five statements: Birrell 1948, Christensen 1969, Clark 1989, Comer and Maeser 1880, DeLong-Steede-Simmons 1977, Dixon 1958, Ellsworth 1980, Erickson 1991, Ferguson and Hunter 1950, General 1830s, Gunsolley 1922, Hanson 1951, Holmes 1903, Lauritzen n.d., Layton 1938, Le Poidevin 1977, Ludlow et al. n.d., Ludlow 1976, Nielson 1987, Pratt 1866, Proctor 1988, Reynolds 1880, RLDS/Weston 1900, Roberts 1903, Sjodahl 1927, Stout 1950, Times and Seasons 1842, Tyler n.d., Washburn and Washburn 1939, Wilde 1947, Young pre-1920.[[ref:data/lab/setting/geography2/result_sourcebook.json]]
+
+On the believing reading, the right model should fit its own anchors clearly better than chance,
+and the wrong ones should not. On the nineteenth-century reading no model should, beyond what
+choosing anchors with the book in hand gives. The result does not separate them. Each model's
+anchors meet at most 16 of the book's statements as the model read them, and Sorenson's meet six,
+none of them about direction or distance. On Clark's fuller key his anchors, turned as he turned
+them, do better than any random placement; several hemispheric models do too, as printed.
+
 **A side fact.** It needs no reading. The open radiocarbon
 database p3k14c holds 5 dates from about 1000 BC to AD 1000 within 300 km of Tehuantepec, none near
 Panama, 398 near the Great Lakes and 970 in the Heartland. That reflects where dating has been
@@ -4249,11 +4367,10 @@ invented worlds chosen for their geography rarely do, nor do worlds their author
 The two scholars' readings, keyed by models, share about half their relations with the model's
 reading where they talk about the same places, as they do with each other, and none is turned
 around; but the check on that keying missed its bar. The book's 29 statements with no
-contradiction stand as a fact about the book, with nothing yet to compare them to.[[ref:data/lab/setting/geography2/check.json]][[ref:data/lab/setting/geography2/result_invented_added.json]]
-
-**Later phase.** Sorenson's Mesoamerican placements, city by city, so his model can be graded on its
-own terms. They are in *An Ancient American Setting for the Book of Mormon* (1985), which would
-have to be bought.
+contradiction stand as a fact about the book, with nothing yet to compare them to. Graded on its own
+placements, no published model beats random placements of the same places by the bar, once chance
+across 36 models is allowed for; Sorenson's anchors meet too few of the book's statements to tell,
+and none of its directions or distances, though on Clark's key they beat every random placement.[[ref:data/lab/setting/geography2/result_sourcebook.json]][[ref:data/lab/setting/geography2/check.json]][[ref:data/lab/setting/geography2/result_invented_added.json]]
 
 ### "Secret combinations" (BOM-123)
 
