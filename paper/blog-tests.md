@@ -2825,8 +2825,8 @@ rerun: its titles, word list and values are not published. What follows tests th
 a stated method; it does not reproduce that paper.
 
 **What I added.** The question that matters is what one author writing many characters produces.
-Novels of the right age with every speech labelled by speaker are not in the library. Plays are,
-and in a play every speech carries its speaker's name. So the comparison is 354 plays printed
+Plays are the first place to look: in a play every speech carries its speaker's name. (Novels told
+in letters, where every letter carries its writer's name, come further down.) So the comparison is 354 plays printed
 between 1660 and 1700, from the Text Creation Partnership.
 
 A "voice" is a stretch of one speaker's words. The "spread" of five voices is how far apart they
@@ -2886,12 +2886,162 @@ scripture. And a spread of about 1.0 is what one person produces by changing the
 Joseph Smith's own letters set against his revelations come out at 0.97. The English prophets
 Joanna Southcott and John Wroe, each in two kinds of writing, come out at 1.13 and 1.15.
 
-**What it means, and what it doesn't.** The book's speakers do differ more than a playwright's
-characters, and that part of the claim survives a fairer comparison. But most of the difference
+**Who is speaking, or which part of the book?** The control above says random stretches of the book
+are nearly as far apart as its speakers. That leaves the question open: is the spread about the
+speaker or about the passage? A narrator who appears in several parts of the book can split the two.
+Mormon narrates Mosiah, Alma, Helaman, 3 Nephi and his own book, and his letters and sermon are in
+Moroni. If the voice belongs to the speaker, Mormon in Helaman should be closer to Mormon in his own
+book than to Samuel the Lamanite in Helaman. If it belongs to the part, the reverse.
+
+So the book was cut into cells: one speaker in one of its books, wherever the cell has 2,000 words.
+There are 26. Every pair of cells is measured the same way as before, and the pairs fall into three
+kinds: the same speaker in different parts, different speakers in the same part, and different in
+both.[[ref:data/lab/reruns/voice_diversity/who_where.json]]
+
+First the check, set in advance. Isaiah's chapters in 2 Nephi are King James text, another hand on
+every reading of the book. So Isaiah in 2 Nephi had to come out further from Nephi in 2 Nephi than
+Nephi in 1 Nephi is from Nephi in 2 Nephi, in at least 90 percent of draws. It did in 38 percent.
+Nephi in 2 Nephi sits closer to the Isaiah he quotes and explains (0.92) than to his own narration in
+1 Nephi (0.98).[[ref:data/lab/reruns/voice_diversity/who_where.json]] The instrument cannot see a
+known different hand when it shares a part with the speaker. By the rule set in advance, the
+comparison below is reported and not read as an answer.
+
+| Pairs of cells | Pairs | Median distance |
+| --- | --- | --- |
+| Same speaker, different parts | 18 | 0.95 |
+| Different speakers, same part | 33 | 0.99 |
+| Different in both | 274 | 1.09 |
+| Mormon in Helaman and Mormon in Mormon | 1 | 0.86 |
+| Mormon in Helaman and Samuel the Lamanite in Helaman | 1 | 1.15 |
+
+Taken at face value, a different speaker in the same part is further away than the same speaker in
+another part 56 percent of the time (58 without Isaiah), close to a coin toss. For comparison, the six
+writers of the two-voices test (BOM-105), each in a prophetic and an ordinary kind of writing, give
+64 percent: another writer in the same kind of writing is further away than the same writer in the
+other kind, a little more often than not.[[ref:data/lab/reruns/voice_diversity/who_where.json]]
+Mormon is the clearest case: his narration in five books sits together (0.80 to 0.97), and further
+from the other speakers in those books (median 1.17). His letters and sermon in Moroni sit apart from
+his narration (1.13 to 1.32), as far as from other speakers. With King James phrases taken out, the
+share is 62 percent.
+
+**Novels told in letters.** Plays are dialogue, often in verse. A closer comparison is prose in which
+one author writes as several people: the novel told in letters, where every letter carries its
+writer's name in the heading or the signature. Eight such novels, one author each, came from Project
+Gutenberg: Richardson's *Clarissa* (1748), Gunning's *Barford Abbey* (1768), Brooke's *Emily
+Montague* (1769), Smollett's *Humphry Clinker* (1771), Burney's *Evelina* (1778), Brown's *The Power
+of Sympathy* (1789), Austen's *Lady Susan* (about 1794) and Foster's *The Coquette* (1797). Each
+letter went to its writer by a written rule, with no guessing: a letter that names no writer was left
+out. Between 82 and 100 percent of each novel's letter text found its writer.[[ref:data/lab/reruns/voice_diversity/letters.json]]
+
+The check came first: the leading letter-writers of different novels, by different authors, had to
+be further apart than one novel's writers in at least 70 percent of draws. They were, 87 percent of
+the time with three writers and 88 with five. This instrument does better on letters than on plays
+(71).[[ref:data/lab/reruns/voice_diversity/letters.json]]
+
+| Five voices taken from | Spread | Random stretches of the same text | Writers above stretches |
+| --- | --- | --- | --- |
+| *Humphry Clinker* (Jery, Matt Bramble, Lydia, Win, Tabitha) | 0.79 | 0.72 | 10% |
+| *The Coquette* (Eliza, Julia, Sanford, Boyer, Lucy) | 0.73 | 0.68 | 8% |
+| *Emily Montague* (Ed Rivers, Arabella, Emily, William Fermor, Temple) | 0.81 | 0.75 | 8% |
+| *Clarissa* (Lovelace, Clarissa, Belford, Anna Howe, Morden) | 0.86 | 0.83 | 4% |
+| *Barford Abbey* (Miss Warley, Molesworth, Risby, Darcey, Miss Delves) | 0.71 | 0.69 | 3% |
+| **The Book of Mormon's five largest speakers** | **1.07** | **1.00** | **7%** |
+| Leads of five novels by five authors | 0.88 | | |
+
+The book's speakers are further apart than any novelist's letter-writers, and further apart than the
+leads of five novels by five different authors. But any stretches of the book are further apart too
+(1.00, against 0.68 to 0.83 for the novels). Set against its own stretches, knowing who is speaking
+adds 7 percent in the book. In the novels it adds 3 to 10 percent: Smollett's five letter-writers,
+built as comic voices with their own spellings, add more than the book's five.[[ref:data/lab/reruns/voice_diversity/letters.json]]
+
+With three voices the order changes. The book's three largest speakers (Mormon, Nephi, Alma) add 10
+percent over its stretches; the three leading writers of seven novels add 2 to 6 percent. So the
+book's largest speakers stand further apart than any novelist's main letter-writers, while its five
+largest, taken together, do not.[[ref:data/lab/reruns/voice_diversity/letters.json]]
+
+**Two other instruments.** Small common words are one way to measure a voice. The main study had two
+more, and both were run on the same sets: its two style encoders (models trained to place passages by
+the same author near each other; nothing was retrained here), and author models (a copy of the
+study's small language model tuned on each voice, then asked how well it predicts the others). Each
+had to pass the same check on the plays before the book was scored.[[ref:data/lab/reruns/voice_diversity/encoders.json]][[ref:data/lab/reruns/voice_diversity/author_models.json]]
+
+The encoders passed: five different playwrights spread wider than one playwright's five leads 73
+and 72 percent of the time (the bar was 70). The author models needed more text per voice than most
+play characters have, so only two plays could give five voices; with three voices, eleven plays could,
+and that version passed (74 percent; 63 in comedies against a bar of 60). The five-voice version
+missed, because too few comedies qualified, and the book was not scored on it.[[ref:data/lab/reruns/voice_diversity/author_models.json]]
+
+| The book's largest speakers, against one playwright's sets | Verdict | Share of one playwright's characters below the book | Share of one playwright's leads below the book |
+| --- | --- | --- | --- |
+| Small common words (the result above) | beyond | 99% | 100% |
+| BOM-30's style encoder, five voices | within the range | 90% | 54% |
+| The second style encoder, five voices | within the range | 87% | 34% |
+| Author models, three voices | within the range | 73% | 12% |
+
+On the two other instruments the book's speakers are no further apart than one playwright's leading
+characters across his plays. The "beyond" result belongs to the small common words.[[ref:data/lab/reruns/voice_diversity/encoders.json]][[ref:data/lab/reruns/voice_diversity/author_models.json]]
+Set against the book's own random stretches, the speakers come out at 1.08 times the stretches on
+BOM-30's encoder and 0.83 on the second, where knowing the speaker brings the passages closer, not
+further apart. On the novels, the encoders separate different authors almost perfectly (99.7 to 100
+percent), and the book's ratio (0.82 to 0.99) falls among the novels' (0.68 to 1.84).[[ref:data/lab/reruns/voice_diversity/encoders.json]]
+
+The Isaiah check of the who-or-where comparison failed on small common words. The second encoder
+passes it in every draw, and the author models pass it too (Isaiah in 2 Nephi is 0.28 from Nephi in 2
+Nephi; Nephi in 1 Nephi is 0.006). On the second encoder a different speaker in the same part is
+further away than the same speaker in another part 59 percent of the time; on the author models, 56
+percent, from only 16 pairs. That leans toward the speaker mattering more than the part, but not by
+much. Mormon in Helaman, on the second encoder, sits nearer Samuel the Lamanite (0.25) than his own
+narration in Mormon (0.30).[[ref:data/lab/reruns/voice_diversity/encoders.json]][[ref:data/lab/reruns/voice_diversity/author_models.json]]
+BOM-30's encoder misses the Isaiah check (86 percent against 90).
+
+**A second labelling.** Every number above rests on one model's reading of who speaks each stretch
+of the book, checked against Larsen's word counts. Hilton (1990, *BYU Studies* 30/3) used another
+labelling, the line headers of the FARMS critical text (author and literary form), but his paper does
+not print which passages he took, and that text is not held. So a second model (Opus; the first was
+Sonnet) labelled the whole book again, blind to the first, with the same instructions and the same
+15-word units. This is simulated labelling by an AI model, not a person's reading. It agreed with the
+first on 94 percent of 18,051 units (Cohen's kappa 0.93).[[ref:data/lab/reruns/voice_diversity/second_labelling.json]]
+
+On the second labelling the five largest speakers are Mormon, Nephi, Alma, Moroni and Jesus (the Lord
+drops to sixth). Their spread is 1.09, against 1.07 on the first labelling, which this run reproduced
+exactly. It is "beyond" one playwright's characters, as before.[[ref:data/lab/reruns/voice_diversity/second_labelling.json]]
+The who-or-where comparison on the second labelling misses its Isaiah check again (42 percent against
+90), and its pair kinds come out as before: a different speaker in the same part is further away than
+the same speaker in another part 54 percent of the time.[[ref:data/lab/reruns/voice_diversity/who_where_second.json]]
+
+**Hilton's design.** Hilton compared three 5,000-word texts of Nephi with three of Alma: the six
+distances within each speaker against the nine between them. He found Nephi and Alma as far apart as
+two different control authors. The same design was run here, with the three texts spread evenly
+through each speaker's words, and once more on a control he did not have: one narrator in two parts,
+Mormon in the book of Alma against Mormon elsewhere.[[ref:data/lab/reruns/voice_diversity/second_labelling.json]]
+
+| Three texts of 5,000 words each | Between pairs further apart than within pairs |
+| --- | --- |
+| Nephi against Alma, first labelling | 89% |
+| Nephi against Alma, second labelling | 89% |
+| Mormon in Alma against Mormon elsewhere, first labelling | 57% |
+| Mormon in Alma against Mormon elsewhere, second labelling | 67% |
+
+Nephi and Alma do separate, on both labellings, more cleanly than one narrator split across two parts.
+That fits Hilton's reading. It also fits the part-of-the-book reading from above, because Nephi's words
+are all in 1 and 2 Nephi and Alma's are all in the book of Alma: a split by speaker is here also a split
+by part, and the one-narrator control shows that a split by part alone moves the measure too, though
+less.[[ref:data/lab/reruns/voice_diversity/second_labelling.json]]
+
+**What it means, and what it doesn't.** On small common words, the book's speakers do differ more
+than a playwright's characters, and that part of the claim survives a fairer comparison. But most of the difference
 belongs to the book changing subject and kind, not to the speaker changing: random stretches of
 the book are nearly as far apart as its named speakers. A spread this size is what one writer
 produces when he moves between kinds of writing, so the test cannot tell several hands from one
 hand writing in several kinds.
+
+The added tests point the same way. In novels told in letters, knowing the writer adds 3 to 10
+percent over random stretches; in the book it adds 7. On the two style encoders and on author
+models, the book's speakers are within the range of one playwright's leading characters. Only the
+small common words put them beyond. The test meant to split speaker from part of the book could not
+see a known different hand on small common words; on the instruments that could, the speaker matters
+a little more than the part, 56 to 59 times in 100. A second labelling of the speakers changes none
+of this.
 
 For the believing reading, the result neither confirms nor rules out distinct ancient writers. A
 "tight" translation predicts distinct voices, and the voices are distinct, but no more than the
@@ -2900,15 +3050,13 @@ passages are. A "loose" translation, or Mormon's editing, would also produce thi
 than one writer moving between story, sermon and prophecy.
 
 Limits of the evidence: plays are dialogue, much of it in verse, and a century and a half older
-than the book. The comparison set is the best labelled one held, not an ideal one. The book's
-speaker labels are a model's labelling, checked against Larsen's counts. And the instrument
-itself only just passed its check.
+than the book; the novels told in letters are closer, but there are only eight. The book's speaker
+labels are two models' labellings, checked against Larsen's counts and against each other, not a
+person's. The function-word instrument only just passed its check on plays, and failed the Isaiah
+check inside the book. The author models had enough text for sets of three voices, not five.
 
-**What's left.** Compare one narrator with himself across parts of the book (Mormon in Helaman
-against Mormon in his own book) and with other narrators in the same parts, to split "who is
-speaking" from "which part of the book". A prose comparison with labelled speakers, such as novels
-told in letters. The style encoders and author models on the same sets. Hilton's 1990 speaker
-labelling (*BYU Studies* 30/3) as a second labelling.
+**Later phase.** Hilton's own passages, from the line headers of the FARMS critical text (1984 to
+1987), which would have to be bought, so that his labelling can be used exactly as he used it.
 
 ### Do its debates date to the 1820s? (BOM-103)
 
@@ -3396,9 +3544,9 @@ speed, and the dictator's schooling. This test can measure the language. It cann
 others.
 
 **Their way first.** Hales compared sixteen channelled texts by length, by how they were produced
-and by their makers' schooling. The comparison here is not his sixteen; his list with figures for
-each would be needed to rerun his comparison itself. What can be checked is his count for the Book
-of Mormon, on the 1830 text, with the rules written down:
+and by their makers' schooling. He gives no vocabulary or reading figures for any of them, so his
+own comparison is a table of lengths, not a measurement. What can be checked is his count for the
+Book of Mormon, on the 1830 text, with the rules written down:
 
 | | Hales | Counted here |
 | --- | --- | --- |
@@ -3471,8 +3619,91 @@ beside the first result, not merged into it. Its vocabulary, 3,042 different wor
 in the upper third of the set. With it, the book stays inside on the same eight measures and
 outside on the same two.
 
+**Hales's own sixteen.** The 23 were my list. Hales printed his own: sixteen texts, from Jakob
+Lorber's *Great Gospel of John* (1851 to 1864) to *Conversations with God* (1995). Twelve could be
+had free. Four were already here (Davis, Dowling's *Aquarian Gospel*, *The Sorry Tale*, *The Urantia
+Book*). Seven more are on the Internet Archive in printings before 1930: Stainton Moses's
+*Spirit-Identity*, Anna Kingsford's *Clothed with the Sun*, Flournoy's *From India to the Planet
+Mars* (his study of the medium Hélène Smith, with her trance messages), Oliver's *A Dweller on Two
+Planets*, Benner's *The Impersonal Life*, Geraldine Cummins's *The Scripts of Cleophas* and the whole
+of *Oahspe*. Lorber wrote in German; only a modern English translation of his first volume is offered
+free, so that row measures a translator's English. The other four are not free to read: Edgar
+Cayce's readings (held by a foundation, and not one text), *The Seth Material*, *A Course in Miracles*
+and *Conversations with God*.[[ref:data/lab/reruns/dictated_texts/result_more.json]]
+
+Measured exactly as before, the Book of Mormon is outside Hales's twelve on eight of the ten measures.[[ref:data/lab/reruns/dictated_texts/result_more.json]]
+
+| Measure, per 20,000 words | Book of Mormon | Hales's twelve, lowest to highest | Where the book sits |
+| --- | --- | --- | --- |
+| Different words | 1,679 | 2,021 to 3,747 | below all |
+| Words per sentence | 39.6 | 14.4 to 35.1 | above all |
+| School grade needed to read it | 15.6 | 4.6 to 15.3 | above all |
+| Names | 74 | 64 to 253 | inside |
+| Share of words in King James phrases | 24% | 0.6% to 6.3% | above all |
+| Share that repeats its own earlier phrases | 7.2% | 0.07% to 2.4% | above all |
+
+<!-- fig:bom125_hales -->
+
+Every measure points the way the first list did, only further. The narrowest vocabulary on his list
+is *The Sorry Tale*, which Pearl Curran dictated in an imitation of old English (2,021 different
+words in 20,000); the book uses 1,679. The texts closest to it in repeating themselves are Lorber in
+translation (2.4 percent) and Dowling (1.5); the book is at 7.2. Only one of Hales's texts reaches a
+grade over 15, *The Impersonal Life*, a short book of long sentences.[[ref:data/lab/reruns/dictated_texts/result_more.json]] Hales's own word counts
+match ours for most of them (Davis 340,000 and 338,049 here; Cummins 128,986 and 127,321). Three do
+not: *Oahspe* (298,840 against 680,817 here), *The Urantia Book* (650,070 against 1,103,930) and *The
+Impersonal Life* (79,670 against 32,936 in the 1920 printing held).[[ref:data/lab/reruns/dictated_texts/result_more.json]]
+
+The book's numbers here differ slightly from the table above (1,679 different words either way; 7.2
+percent self-repetition against 7.0). Since the first run the 1830 table was corrected: the opening of
+Mormon 4, 3,152 words, had been filed as a chapter summary and is now body text.
+
+**All of *Oahspe*.** The first list had only its first volume (1882). The whole book, in a 1942
+printing, is 680,817 words. It uses 2,961 different words in 20,000 (the first volume 2,577), names
+253, and repeats itself 0.66 percent of the time.[[ref:data/lab/reruns/dictated_texts/result_more.json]] It sits in the middle of both lists.
+
+**The 1830 punctuation, and the 1920.** The grade formula counts sentence length, and the 1830 printer
+ran clauses together. So the same measures were run on the 1920 edition's text, with its own
+punctuation (Project Gutenberg's copy).[[ref:data/lab/reruns/dictated_texts/result_more.json]]
+
+| | 1830 printing | 1920 edition | The 23 received, lowest to highest | Hales's twelve |
+| --- | --- | --- | --- | --- |
+| Words per sentence, per 20,000 | 39.6 | 35.3 | 11.3 to 44.8 | 14.4 to 35.1 |
+| School grade, per 20,000 | 15.6 | 14.0 | 4.1 to 18.3 | 4.6 to 15.3 |
+| School grade, whole book | 15.5 | 13.9 | | |
+
+Modern punctuation shortens the sentences by about a tenth and lowers the grade by about one and a
+half school years. It does not bring it to Hales's grade 11. That figure is a Lexile score (1150),
+a different formula he converts to a grade; this test cannot compute Lexile, which is proprietary,
+so the two are not the same scale. On the grade it can compute, the book in modern punctuation is
+inside both lists, and its sentences are still a shade longer than any on Hales's list.[[ref:data/lab/reruns/dictated_texts/result_more.json]]
+
+**The book's own parts.** One window size cannot see inside the book, so each of its fifteen books
+was scored on its own, at 5,000 words (five of them are shorter than that and were left out).[[ref:data/lab/reruns/dictated_texts/result_more.json]]
+
+| Part | Words | Different words per 5,000 | Repeats its own phrases | King James share | Grade, 1830 | Grade, 1920 | Outside the 23 on |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 Nephi | 25,211 | 715 | 8.3% | 30% | 15.0 | 13.2 | vocabulary, repetition, King James |
+| 2 Nephi | 29,514 | 851 | 3.1% | 44% | 12.6 | 11.8 | King James |
+| Jacob | 9,171 | 650 | 19.6% | 16% | 13.9 | 13.6 | vocabulary, repetition |
+| Mosiah | 31,339 | 787 | 5.2% | 23% | 15.3 | 14.3 | repetition |
+| Alma | 85,430 | 764 | 6.1% | 17% | 16.9 | 14.9 | repetition |
+| Helaman | 20,490 | 761 | 5.6% | 19% | 17.6 | 15.0 | repetition |
+| 3 Nephi | 28,726 | 736 | 4.3% | 35% | 16.4 | 14.1 | vocabulary, King James |
+| Mormon | 9,444 | 775 | 4.3% | 19% | 14.4 | 13.6 | none |
+| Ether | 16,683 | 706 | 11.2% | 24% | 14.9 | 12.5 | vocabulary, repetition |
+| Moroni | 6,133 | 780 | 2.2% | 16% | 15.1 | 14.0 | none |
+
+The parts are not alike. The King James share runs from 16 percent (Jacob, Moroni) to 44 percent
+(2 Nephi, with its Isaiah chapters). Self-repetition is highest in Jacob (19.6 percent; Jacob holds
+the allegory of the olive tree, which repeats its own lines) and in Ether, and lowest in Moroni. The
+narrow vocabulary is spread through the book: every part uses between 650 and 851 different words in
+5,000, and four parts (1 Nephi, Jacob, 3 Nephi, Ether) fall below the narrowest of the 23 received
+books, Swedenborg's *Divine Love and Wisdom* at 749. Mormon and Moroni, the two last books, are inside
+the received range on every measure; the rest are outside on one to three, most often on
+self-repetition.[[ref:data/lab/reruns/dictated_texts/result_more.json]]
+
 **What it means, and what it doesn't.** By these counts the Book of Mormon is not more complex
-than other dictated and received books. It is a long book made from few words, much repeated,
+than other dictated and received books, on my list or on Hales's own. It is a long book made from few words, much repeated,
 with a quarter of it in the Bible's phrasing. In how much it repeats itself, it sits with Joseph
 Smith's other dictations and with imitations of the Bible rather than with the received books. That cuts
 against the part of Hales's case that rests on the complexity of the vocabulary and sentences.
@@ -3486,13 +3717,14 @@ little about its source. A reader who takes it as an 1820s composition can note 
 is what a fast, Bible-steeped dictation would produce. The measures do not choose between those.
 
 Limits of the evidence: ten measures are really about five families, so "eight of ten" is less
-independent than it sounds. The 23 are a chosen list, not Hales's sixteen. Twentieth-century
-channelled books still in copyright, such as *A Course in Miracles* and the Seth books, are not
-in it. *Oahspe* is represented by its first volume.
+independent than it sounds. Twelve of Hales's sixteen could be measured; the four in
+copyright could not. Lorber's row is a modern translation. The parts are measured only at 5,000
+words, where the measures are noisier.
 
-**What's left.** Hales's own list of sixteen, measured the same way. The rest of *Oahspe*. A
-modern-punctuated text of the Book of Mormon for the sentence and grade measures, to set beside
-Hales's grade 11. The same measures on the book's own parts.
+**Later phase.** The four texts on Hales's list that would have to be bought: Cayce's readings, *The
+Seth Material*, *A Course in Miracles* and *Conversations with God*. A Lexile score for the book in
+modern punctuation, to set beside Hales's 1150 on its own scale; the formula is MetaMetrics's and
+needs their licence.
 
 ### The geography (BOM-116)
 
