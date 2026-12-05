@@ -12,11 +12,25 @@ left out of training; the Book of Mormon is in none of it. Card, written first:
 Everything is written under ``data/corpus/lab/voice_encoder/`` (passage rows are licensed text in
 another form; the tables hold ids and numbers). Evaluation: ``lab.voiceenc_eval``.
 
+``--full`` is the full-size run (2026-12-05, card
+``data/private/lab/owner/2026-12-05-voice-encoder-full/card.md``; settings ``lab.voice_encoder``
+overlaid by ``lab.voice_encoder_full``): the second encoder's batch and length (64 authors, 20,000
+steps) on a rented H100, the Mac run's cross-register pairs unchanged, plus steps built around
+writers who wrote in both voices: per training author, passages in scripture voice (at least
+``scripture_min_markers`` of ``voice_markers`` in the 128 tokens, the King James median, and no
+``kjv_ngram``-token run shared with the King James Bible, so the writer's own words and not a
+quotation) against the same author's ordinary passages (``ordinary_max_markers``); every decoy in
+such a batch is another writer's scripture-voice passage. Outputs under
+``data/corpus/lab/voice_encoder_full/``; the pod is driven by ``lab.voiceenc_pod``.
+
 Usage::
 
     python -m lab.voiceenc pairs              # the pair table and check (1)
     python -m lab.voiceenc trial [--steps N]  # step 0: seconds per step on the Mac GPU
     python -m lab.voiceenc train              # the fine-tune; resumes from its checkpoint
+    python -m lab.voiceenc voicepairs         # full size: each author's two voices, by passage
+    python -m lab.voiceenc train --full       # full size (rented H100); resumes from checkpoint
+    python -m lab.voiceenc trial --full --steps 3   # full size smoke test (its own folder)
 """
 
 from __future__ import annotations
@@ -44,12 +58,132 @@ REGISTRY = Path("data/lab/registry.parquet")
 DUPES = Path("data/catalog/duplicates_combined.parquet")
 
 
-def settings(cfg: dict) -> dict:
-    return cfg["lab"]["voice_encoder"]
+def settings(cfg: dict, full: bool = False) -> dict:
+    v = cfg["lab"]["voice_encoder"]
+    return {**v, **cfg["lab"]["voice_encoder_full"]} if full else v
 
 
-def home(cfg: dict) -> Path:
-    return Path(settings(cfg)["out_dir"])
+def home(cfg: dict, full: bool = False) -> Path:
+    return Path(settings(cfg, full)["out_dir"])
+
+
+def pairs_dir(cfg: dict, full: bool = False) -> Path:
+    """The cross-register pair tables (the full run reads the Mac run's, unchanged)."""
+    v = settings(cfg, full)
+    return Path(v["pairs_dir"]) if v.get("pairs_dir") else home(cfg, full) / "pairs"
+
+
+# pseudo-works: one author's passages by voice
+SCRIPTURE, ORDINARY = "__scripture__", "__ordinary__"
+KJV = Path("data/kjv/kjv.jsonl")
+
+
+def marker_ids(words: list[str]) -> np.ndarray:
+    """Token ids of the scripture-voice markers as passage tokens carry them (lowercase, with the
+    leading space); a marker that is not one token is an error, not a silent miss."""
+    from tokenizers import Tokenizer
+
+    from timelocked_lm.release import TOKENIZER
+
+    tok = Tokenizer.from_file(str(TOKENIZER))
+    res = []
+    for w in words:
+        ids = tok.encode(" " + w).ids
+        if len(ids) != 1:
+            raise ValueError(f"marker {w!r} is {len(ids)} tokens")
+        res.append(ids[0])
+    return np.array(res, dtype=np.uint16)
+
+
+def marker_counts(data: np.ndarray, ids: np.ndarray, block: int = 500_000) -> np.ndarray:
+    """Markers per passage row of ``data`` (rows, tokens)."""
+    c = np.zeros(len(data), dtype=np.int16)
+    for i in range(0, len(data), block):
+        c[i : i + block] = np.isin(np.asarray(data[i : i + block]), ids).sum(axis=1)
+    return c
+
+
+def kjv_tokens() -> np.ndarray:
+    """The King James Bible as one token stream, tokenized as the passages were."""
+    from tokenizers import Tokenizer
+
+    from classic.features import tokenize
+    from timelocked_lm.release import TOKENIZER
+
+    tok = Tokenizer.from_file(str(TOKENIZER))
+    text = " ".join(json.loads(x)["text"] for x in KJV.read_text().splitlines() if x.strip())
+    return np.array(tok.encode(" ".join(tokenize(text))).ids, dtype=np.uint16)
+
+
+def quoting(rows: np.ndarray, kjv_hashes: np.ndarray, n: int, block: int = 50_000) -> np.ndarray:
+    """True for each passage row sharing an ``n``-token run with the King James Bible."""
+    q = np.zeros(len(rows), dtype=bool)
+    for i in range(0, len(rows), block):
+        q[i : i + block] = np.isin(gram_hashes(np.asarray(rows[i : i + block]), n),
+                                   kjv_hashes).any(axis=1)  # fmt: skip
+    return q
+
+
+def voice_sides(works: list[dict], counts: np.ndarray, quotes: set[int], v: dict,
+                per: int) -> list[dict]:  # fmt: skip
+    """Per (split, author): the author's own scripture-voice passage rows and ordinary rows, over
+    all the author's works; kept when each side has a full episode (``per`` rows)."""
+    by: dict[tuple, dict[str, list[int]]] = defaultdict(lambda: {"s": [], "o": []})
+    lo, hi = v["ordinary_max_markers"], v["scripture_min_markers"]
+    for w in works:
+        side = by[w["split"], w["author"]]
+        for r in w["rows"]:
+            if counts[r] >= hi and r not in quotes:
+                side["s"].append(int(r))
+            elif counts[r] <= lo:
+                side["o"].append(int(r))
+    return [{"split": sp, "author": a, "scripture": sorted(x["s"]), "ordinary": sorted(x["o"])}
+            for (sp, a), x in sorted(by.items())
+            if len(x["s"]) >= per and len(x["o"]) >= per]  # fmt: skip
+
+
+def build_voice_pairs(cfg: dict) -> dict:
+    """Full size: each training-pool author's two voices, by passage; and the counts."""
+    t0 = time.time()
+    v = settings(cfg, True)
+    s = cfg["style_embed"]
+    data = np.memmap(PASSAGES / "passages.bin", dtype=np.uint16, mode="r").reshape(
+        -1, s["passage_tokens"]
+    )
+    ids = marker_ids(v["voice_markers"])
+    counts = marker_counts(data, ids)
+    k = kjv_tokens()
+    kh = np.unique(gram_hashes(k[None, :], v["kjv_ngram"]))
+    kw = k[: len(k) // s["passage_tokens"] * s["passage_tokens"]].reshape(-1, s["passage_tokens"])
+    kjv_c = marker_counts(kw, ids)
+    cand = np.where(counts >= v["scripture_min_markers"])[0]
+    q = quoting(data[cand], kh, v["kjv_ngram"]) if len(cand) else np.zeros(0, bool)
+    works = pq.read_table(pairs_dir(cfg, True) / "works.parquet").to_pylist()
+    sides = voice_sides(works, counts, set(cand[q].tolist()), v, s["episode_passages"])
+    d = home(cfg, True) / "pairs"
+    pq.write_table(pa.Table.from_pylist(sides), out(d / "voice_rows.parquet"))
+    per_split = {}
+    for sp in ("train", "validation", "heldout"):
+        xs = [x for x in sides if x["split"] == sp]
+        per_split[sp] = {"authors": len(xs),
+                         "scripture_passages": sum(len(x["scripture"]) for x in xs),
+                         "ordinary_passages": sum(len(x["ordinary"]) for x in xs)}  # fmt: skip
+    summary = {
+        "exploratory": True,
+        **config.stamp(),
+        "passages": int(len(data)),
+        "kjv_windows": int(len(kjv_c)),
+        "kjv_marker_percentiles": {
+            str(p): float(np.percentile(kjv_c, p)) for p in (10, 25, 50, 75, 90)
+        },  # fmt: skip
+        "passages_at_or_above_scripture_min": int(len(cand)),
+        "of_which_quote_kjv": int(q.sum()),
+        "passages_at_or_below_ordinary_max": int((counts <= v["ordinary_max_markers"]).sum()),
+        "per_split": per_split,
+        "seconds": round(time.time() - t0),
+    }
+    out(d / "voice_summary.json").write_text(json.dumps(summary, indent=1) + "\n")
+    return summary
 
 
 def held_out(author: str, prefixes: list[str]) -> bool:
@@ -239,9 +373,10 @@ def summarise(pairs: list[dict], counts: Counter, cfg: dict) -> dict:
 class Draws:
     """Episodes for training and validation; a step's draw depends only on (seed, step)."""
 
-    def __init__(self, cfg: dict, data: np.ndarray | None = None, d: Path | None = None):
-        s, v = cfg["style_embed"], settings(cfg)
-        d = d or home(cfg) / "pairs"
+    def __init__(self, cfg: dict, data: np.ndarray | None = None, d: Path | None = None,
+                 full: bool = False, voice: Path | None = None):  # fmt: skip
+        s, v = cfg["style_embed"], settings(cfg, full)
+        d = d or pairs_dir(cfg, full)
         self.p, self.v, self.cfg = s["episode_passages"], v, cfg
         if data is None:
             data = np.memmap(PASSAGES / "passages.bin", dtype=np.uint16, mode="r")
@@ -266,6 +401,14 @@ class Draws:
                     self.loose[g1, g2, None][a].append((w1, w2))
         self.authors = sorted(self.pairs["train"])
         self.seed = config.derive_seed(v["seed"], cfg)
+        # full size: each author's two voices as two pseudo-works, by split
+        self.voice: dict[str, list[str]] = defaultdict(list)
+        if v.get("voice_step_share"):
+            voice = voice or home(cfg, full) / "pairs" / "voice_rows.parquet"
+            for r in pq.read_table(voice).to_pylist():
+                self.rows[r["author"], SCRIPTURE] = np.array(r["scripture"])
+                self.rows[r["author"], ORDINARY] = np.array(r["ordinary"])
+                self.voice[r["split"]].append(r["author"])
 
     def _episode(self, rng, a: str, w: str) -> np.ndarray:
         r = self.rows[a, w]
@@ -275,6 +418,11 @@ class Draws:
         """(kind of step, [(author, first work, second work)]) for ``step``."""
         rng = np.random.default_rng([self.seed, step])
         v = self.v
+        share = v.get("voice_step_share") or 0
+        if share and np.random.default_rng([self.seed, step, 7]).random() < share:
+            au = sorted(self.voice["train"])
+            chosen = rng.choice(len(au), size=min(n, len(au)), replace=False)
+            return "voice", [(au[i], SCRIPTURE, ORDINARY) for i in chosen]
         if rng.random() < v["cross_step_share"]:
             rel = set(v["religious_genres"])
             want_rel = rng.random() < v["religious_step_share"]
@@ -334,6 +482,22 @@ class Draws:
             neg.append([int(j) for j in pick])
         return {"items": items, "a": np.stack(eps_a), "b": np.stack(eps_b), "neg": neg}
 
+    def voice_verification_set(self, split: str, n_auth: int, n_neg: int, salt: str) -> dict:
+        """Full size: per author of ``split`` with both voices, a scripture-voice episode (A) and an
+        ordinary one (B); false pairs are A against ``n_neg`` other authors' ordinary episodes."""
+        rng = np.random.default_rng(config.derive_seed(f"{self.v['seed']}:{salt}", self.cfg))
+        auth = sorted(self.voice[split])
+        auth = [auth[i] for i in sorted(rng.choice(len(auth), min(n_auth, len(auth)), False))]
+        items = [{"author": a, "wa": SCRIPTURE, "wb": ORDINARY} for a in auth]
+        eps_a = [self._episode(rng, a, SCRIPTURE) for a in auth]
+        eps_b = [self._episode(rng, a, ORDINARY) for a in auth]
+        neg = []
+        for i in range(len(auth)):
+            pool = [j for j in range(len(auth)) if j != i]
+            pick = rng.choice(pool, size=min(n_neg, len(pool)), replace=False) if pool else []
+            neg.append([int(j) for j in pick])
+        return {"items": items, "a": np.stack(eps_a), "b": np.stack(eps_b), "neg": neg}
+
 
 def auc(pos: np.ndarray, neg: np.ndarray) -> float | None:
     if not len(pos) or not len(neg):
@@ -354,6 +518,8 @@ def verification_scores(za: np.ndarray, zb: np.ndarray, neg: list[list[int]]) ->
 def device():
     import torch
 
+    if torch.cuda.is_available():
+        return "cuda"
     return "mps" if torch.backends.mps.is_available() else "cpu"
 
 
@@ -393,15 +559,25 @@ def _atomic_save(obj, path: Path) -> None:
     tmp.replace(path)
 
 
-def train(cfg: dict, run: Path, max_steps: int | None, n_auth: int | None) -> dict:
+def select_score(val: dict) -> float:
+    """The number that picks the kept snapshot: the cross-register validation AUC, or with the full
+    run's second set the mean of it and the two-voice validation AUC."""
+    if "voice_auc" in val:
+        return (val["auc"] + val["voice_auc"]) / 2
+    return val["auc"]
+
+
+def train(cfg: dict, run: Path, max_steps: int | None, n_auth: int | None,
+          full: bool = False) -> dict:  # fmt: skip
     """The fine-tune. Resumes from ``run/checkpoint.pt``; a weights snapshot is kept at every
     validation (``step_XXXXX.pt``) and the best by validation AUC is copied to ``best.pt``;
-    ``style.pt`` appears only when training ends."""
+    ``style.pt`` appears only when training ends. ``full``: the full-size settings, a second
+    validation set (the two voices) and a checkpoint at every snapshot as well as on the timer."""
     import torch
 
     from style_embed.train import info_nce, load_encoder
 
-    v, s, t = settings(cfg), cfg["style_embed"], cfg["timelocked_lm"]
+    v, s, t = settings(cfg, full), cfg["style_embed"], cfg["timelocked_lm"]
     dev = device()
     torch.manual_seed(config.derive_seed(v["seed"], cfg))
     enc = load_encoder(Path(v["base"]), cfg).to(dev)
@@ -410,9 +586,19 @@ def train(cfg: dict, run: Path, max_steps: int | None, n_auth: int | None) -> di
         {"params": enc.backbone.parameters(), "lr": v["lr_encoder"], "base": v["lr_encoder"]},
         {"params": enc.head.parameters(), "lr": v["lr_head"], "base": v["lr_head"]}],
         weight_decay=s["weight_decay"])  # fmt: skip
-    dr = Draws(cfg)
+    dr = Draws(cfg, full=full)
     vs = dr.verification_set("validation", v["validation_authors"], v["negatives_per_positive"],
                              "validation")  # fmt: skip
+    vv = (dr.voice_verification_set("validation", v["validation_authors"],
+                                    v["negatives_per_positive"], "voice_validation")
+          if v.get("voice_step_share") else None)  # fmt: skip
+
+    def check() -> dict:
+        val = validate(enc, vs, dev)
+        if vv is not None:
+            val.update({f"voice_{k}": x for k, x in validate(enc, vv, dev).items()})
+        return val
+
     run = Path(run)
     out(run / "x").parent.mkdir(parents=True, exist_ok=True)
     ck, step, best = run / "checkpoint.pt", 0, -1.0
@@ -426,11 +612,13 @@ def train(cfg: dict, run: Path, max_steps: int | None, n_auth: int | None) -> di
     n = n_auth or v["authors_per_step"]
     info = {**config.stamp(), "exploratory": True, "device": dev, "steps": steps,
             "authors_per_step": n, "precision": v["precision"], "base": v["base"],
-            "train_authors": len(dr.authors), "validation_items": len(vs["items"])}  # fmt: skip
+            "train_authors": len(dr.authors), "validation_items": len(vs["items"]),
+            "voice_train_authors": len(dr.voice["train"]),
+            "voice_validation_items": len(vv["items"]) if vv else 0}  # fmt: skip
     out(run / "run.json").write_text(json.dumps(info, indent=1) + "\n")
     log = out(run / "log.jsonl").open("a")
     if step == 0:  # the starting weights' validation, for comparison
-        rec = {"step": 0, **{f"validation_{k}": x for k, x in validate(enc, vs, dev).items()}}
+        rec = {"step": 0, **{f"validation_{k}": x for k, x in check().items()}}
         print(json.dumps(rec), flush=True)
         log.write(json.dumps(rec) + "\n")
         log.flush()
@@ -454,19 +642,21 @@ def train(cfg: dict, run: Path, max_steps: int | None, n_auth: int | None) -> di
         step += 1
         rec = {"step": step, "kind": kind, "loss": round(float(loss.detach()), 5),
                "sec": round(time.time() - t0, 1)}  # fmt: skip
-        if step % v["validate_every"] == 0 or step == steps:
-            val = validate(enc, vs, dev)
+        snap = step % v["validate_every"] == 0 or step == steps
+        if snap:
+            val = check()
             enc.train()
             rec.update({f"validation_{k}": x for k, x in val.items()})
             _atomic_save(enc.state_dict(), run / f"step_{step:05d}.pt")
-            if val["auc"] > best:
-                best = val["auc"]
+            if select_score(val) > best:
+                best = select_score(val)
                 rec["kept"] = True
                 _atomic_save(enc.state_dict(), run / "best.pt")
             print(json.dumps(rec), flush=True)
         log.write(json.dumps(rec) + "\n")
         log.flush()
-        if time.time() - last > v["checkpoint_minutes"] * 60 or step == steps:
+        due = time.time() - last > v["checkpoint_minutes"] * 60 or step == steps
+        if due or (full and snap):
             _atomic_save({"model": enc.state_dict(), "optimizer": opt.state_dict(),
                           "step": step, "best": best}, ck)  # fmt: skip
             last = time.time()
@@ -478,13 +668,13 @@ def train(cfg: dict, run: Path, max_steps: int | None, n_auth: int | None) -> di
     return {"steps": step, "best_validation_auc": best}
 
 
-def trial(cfg: dict, steps: int, n_auth: int | None) -> dict:
+def trial(cfg: dict, steps: int, n_auth: int | None, full: bool = False) -> dict:
     """Step 0: ``steps`` training steps into ``trial/`` (its own folder, never resumed into the
     real run); seconds per step measured after the first ten."""
-    v = settings(cfg)
-    run = home(cfg) / f"trial_{n_auth or v['authors_per_step']}"
+    v = settings(cfg, full)
+    run = home(cfg, full) / f"trial_{n_auth or v['authors_per_step']}"
     t0 = time.time()
-    train(cfg, run, steps, n_auth)
+    train(cfg, run, steps, n_auth, full)
     recs = [json.loads(x) for x in (run / "log.jsonl").read_text().splitlines()]
     recs = [r for r in recs if "sec" in r][-steps:]
     secs = [b["sec"] - a["sec"] for a, b in zip(recs, recs[1:], strict=False)][10:]
@@ -504,7 +694,8 @@ def trial(cfg: dict, steps: int, n_auth: int | None) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["pairs", "trial", "train"])
+    ap.add_argument("cmd", choices=["pairs", "trial", "train", "voicepairs"])
+    ap.add_argument("--full", action="store_true", help="the full-size settings (rented H100)")
     ap.add_argument(
         "--steps", type=int, help="trial: steps (default lab.voice_encoder.trial_steps)"
     )
@@ -517,10 +708,14 @@ def main(argv: list[str] | None = None) -> int:
         for sp, r in res["per_split"].items():
             print(sp, {k: r[k] for k in r if k != "register_pairs"})
         return 0
-    if a.cmd == "trial":
-        print(json.dumps(trial(cfg, a.steps or settings(cfg)["trial_steps"], a.authors)))
+    if a.cmd == "voicepairs":
+        print(json.dumps(build_voice_pairs(cfg), indent=1))
         return 0
-    print(json.dumps(train(cfg, home(cfg) / "run", None, None)))
+    if a.cmd == "trial":
+        steps = a.steps or settings(cfg, a.full)["trial_steps"]
+        print(json.dumps(trial(cfg, steps, a.authors, a.full)))
+        return 0
+    print(json.dumps(train(cfg, home(cfg, a.full) / "run", None, None, a.full)))
     return 0
 
 

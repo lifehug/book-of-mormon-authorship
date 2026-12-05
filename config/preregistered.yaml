@@ -3664,6 +3664,34 @@ lab:                              # the research lab (exploratory tooling; reads
     resamples: 1000
     within_voice_tolerance: 0.03
     seed: bom101
+  voice_encoder_full:              # BOM-101 full size (lab; exploratory, 2026-12-05; owner approved one community H100, total spend at most $40): lab.voice_encoder overlaid by these keys; card data/private/lab/owner/2026-12-05-voice-encoder-full/card.md
+    out_dir: data/corpus/lab/voice_encoder_full
+    pairs_dir: data/corpus/lab/voice_encoder/pairs   # the Mac run's cross-register pairs, unchanged (same three duplicate rules)
+    authors_per_step: 64          # the second encoder's batch (style_embed.authors_per_step)
+    steps: 20000                  # the second encoder's length (style_embed_v2.steps)
+    warmup_steps: 500             # the second encoder's warm-up at this length (style_embed.warmup_steps)
+    validate_every: 250           # the Mac run's snapshot spacing; every snapshot kept (80 + the final, which is step 20,000)
+    checkpoint_minutes: 10        # and a checkpoint at every snapshot, so a lost process costs at most 250 steps
+    seed: bom101_full
+    voice_step_share: 0.5         # steps built around writers who wrote in both voices; the rest follow the Mac run's plan
+    voice_markers: [thee, thou, thy, thine, ye, hath, doth, hast, dost, shalt, wilt, saith, unto, behold, verily]   # archaic second person and verb forms; each one token as passages carry it
+    scripture_min_markers: 4      # markers per 128-token passage for scripture voice: the median of the King James Bible's 128-token windows
+    ordinary_max_markers: 0       # ordinary voice: no marker at all
+    kjv_ngram: 10                 # a scripture-voice passage sharing a run this long with the King James Bible is a quotation, not the writer's voice, and is dropped
+    pod:                          # lab.voiceenc_pod
+      cloud: COMMUNITY            # owner, 2026-12-05; never SECURE without asking
+      gpu: NVIDIA H100 80GB HBM3
+      max_price: 2.69             # $/h; above this the pod is not created
+      cap_usd: 40                 # total spend; the run stops before a projection passes it
+      image: runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04
+      volume_gb: 150              # 81 snapshots of 1.2 GB, the checkpoint and the inputs
+      bwlimit_kb: 8000            # one rsync stream at a time, each way (memory: throttle big transfers)
+      poll_seconds: 120
+      max_restarts: 3
+    scored:                       # which snapshots are scored, fixed before training
+      cheap: all                  # the six and seven writers (lab.voiceenc_more's set): every snapshot
+      library_every: 2500         # held-out cross-register AUC and 'none of these': every 2,500 steps, plus the kept and the final snapshot
+      library_727: kept           # the 727-book row: the snapshot kept by validation (about a day on the Mac)
   voice_encoder_more:              # BOM-101 more writers (lab; exploratory, 2026-12-02): BOM-99's six plus writers never seen in training, by BOM-99's rules (lab.two_voices); the kept snapshots and both study encoders, nothing trained; card data/private/lab/owner/2026-12-02-voice-encoder-more-writers/card.md
     footnote_min_chars: 56        # filter "narrow": an OCR line this long (spaces collapsed) is a footnote in smaller type (Blake's letters, 1906 edition); text lines run 40-54
     snapshots: [step_00250, step_00500, step_00750, step_01000, step_01250, step_01500, step_01600]   # data/corpus/lab/voice_encoder/run/<name>.pt; style.pt is step_00250 (best by validation)
