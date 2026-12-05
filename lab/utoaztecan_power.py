@@ -603,6 +603,93 @@ def mappings_agree(cfg: dict) -> dict:
     return res
 
 
+# ---------------------------------------------------------------------------------------------
+# A second model on the 79 set readings (card 2026-12-05; post hoc; simulated judging)
+
+SETS_JOBS = ua.PRIV / "his_sets_agree_jobs.jsonl"
+SETS_ANSWERS = ua.PRIV / "his_sets_agree_answers.jsonl"
+SETS_JSON = ua.OUT / "his_sets_agree.json"
+
+
+def sets_jobs(jobs: list[dict]) -> list[dict]:
+    """The set-reading questions (``set-N``), word for word, id + ``#2``."""
+    return [{**j, "id": j["id"] + "#2"} for j in jobs if j["id"].startswith("set-")]
+
+
+def kappa(pairs: list[tuple]) -> dict:
+    """Observed agreement and Cohen's kappa over any categories."""
+    n = len(pairs)
+    if not n:
+        return {"items": 0}
+    po = sum(x == y for x, y in pairs) / n
+    cats = {c for p in pairs for c in p}
+    pe = sum(
+        (sum(x == c for x, _ in pairs) / n) * (sum(y == c for _, y in pairs) / n) for c in cats
+    )
+    k = (po - pe) / (1 - pe) if pe < 1 else 1.0
+    return {"items": n, "observed": round(po, 3), "kappa": round(k, 3)}
+
+
+def _readings(rows: list[dict]) -> dict[int, dict | None]:
+    res = {}
+    for r in rows:
+        num = int(r["id"].split("#")[0].removeprefix("set-"))
+        res[num] = ua.parse_answer({**r, "id": f"set-{num}"})
+    return res
+
+
+def sets_agreement(records: list[dict], first: list[dict], second: list[dict], table: dict,
+                   max_positions: int) -> dict:  # fmt: skip
+    """Strand, forms and step 1's rule check under each model's reading of the same sets."""
+    a = _readings([r for r in first if r["id"].startswith("set-")])
+    b = _readings(second)
+    recs = {r["set"]: r for r in records if not r["machine_readable"]}
+    both = sorted(n for n in recs if isinstance(a.get(n), dict) and isinstance(b.get(n), dict))
+    unread = sorted(n for n in recs if n not in both)
+
+    def strand(x: dict) -> str:
+        return str(x.get("stratum") or "unclear").strip().lower()
+
+    def skel(x: dict) -> tuple:
+        return tuple(ua.ne_symbols(str(x.get("ne_form") or ""))[:max_positions])
+
+    def uas(x: dict) -> tuple:
+        return tuple(ua.ua_symbols(str(x.get("ua_form") or "")))
+
+    ja = {n: ua.judged_record(recs[n], a[n], table, max_positions) for n in both}
+    jb = {n: ua.judged_record(recs[n], b[n], table, max_positions) for n in both}
+
+    def tally(js: dict) -> dict:
+        read = [j for j in js.values() if j["readable"]]
+        return {"read": len(read), "obey_every_position": sum(bool(j["obeys_table"]) for j in read),
+                "obey_first_consonant": sum(bool(j["obeys_first"]) for j in read)}  # fmt: skip
+
+    read_both = [n for n in both if ja[n]["readable"] and jb[n]["readable"]]
+    return {
+        "sets": len(recs),
+        "both_readable_replies": len(both),
+        "left_out_unreadable": unread,
+        "strand": kappa([(strand(a[n]), strand(b[n])) for n in both]),
+        "same_near_eastern_consonants": sum(skel(a[n]) == skel(b[n]) for n in both),
+        "same_uto_aztecan_consonants": sum(uas(a[n]) == uas(b[n]) for n in both),
+        "rule_check_first": tally(ja),
+        "rule_check_second": tally(jb),
+        "read_under_both": len(read_both),
+        "obeys_every_position": kappa(
+            [(bool(ja[n]["obeys_table"]), bool(jb[n]["obeys_table"])) for n in read_both]
+        ),  # fmt: skip
+        "per_set": [
+            {
+                "set": n,
+                "strand": [strand(a[n]), strand(b[n])],
+                "read": [ja[n]["readable"], jb[n]["readable"]],
+                "obeys": [ja[n].get("obeys_table"), jb[n].get("obeys_table")],
+            }
+            for n in both
+        ],  # fmt: skip
+    }
+
+
 def main(cmd: str) -> int:
     from metadata import config
 
@@ -622,6 +709,24 @@ def main(cmd: str) -> int:
             print(name, r.get("n"), r.get("k"), r.get("k_old"), r.get("check"),
                   r.get("p_holm"), r.get("verdict"))  # fmt: skip
         return 0
+    if cmd == "his-sets-agree-jobs":
+        js = sets_jobs(read_jsonl(ua.PRIV / "judge_his_way.jsonl"))
+        out(SETS_JOBS).write_text("".join(json.dumps(j, ensure_ascii=False) + "\n" for j in js))
+        print(f"{len(js)} questions -> {SETS_JOBS}")
+        return 0
+    if cmd == "his-sets-agree":
+        h = cfg["lab"]["utoaztecan"]
+        records = read_jsonl(ua.PRIV / "his_way_sample.jsonl")
+        first = read_jsonl(ua.PRIV / "answers_his_way.jsonl")
+        table, mp = _stubbs()[2], h["his_way"]["max_positions"]
+        res = sets_agreement(records, first, read_jsonl(SETS_ANSWERS), table, mp)
+        res = ua._stamp({"label": "simulated judging by an AI model (lab.judge): sonnet first, "
+                         f"{h['his_way_agree']['model']} second; not a person",
+                         "post_hoc": "asked after the 2026-11-23 sonnet readings were seen",
+                         "asked": len(read_jsonl(SETS_JOBS)), **res})  # fmt: skip
+        out(SETS_JSON).write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps({k: v for k, v in res.items() if k != "per_set"}, indent=1))
+        return 0 if not res["left_out_unreadable"] and res["sets"] == res["asked"] else 1
     m = cfg["lab"]["utoaztecan"]["mappings_agree"]
     if cmd == "mappings-agree-jobs":
         js = agree_jobs(read_jsonl(ua.PRIV / "judge_mappings.jsonl"), m["per_language"], m["seed"])

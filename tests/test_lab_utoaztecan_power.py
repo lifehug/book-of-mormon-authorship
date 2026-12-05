@@ -112,3 +112,21 @@ def test_agree_jobs_split_by_language():
     assert sum(j["id"].startswith("map-oshl-") for j in a) == 3
     assert sum(j["id"].startswith("map-cdo-") for j in a) == 3
     assert all(j["id"].endswith("#2") for j in a)
+
+
+def test_sets_jobs_and_kappa():
+    jobs = [{"id": "set-5", "prompt": "q"}, {"id": "gloss-5", "prompt": "g"}]
+    assert pw.sets_jobs(jobs) == [{"id": "set-5#2", "prompt": "q"}]
+    assert pw.kappa([("a", "a"), ("b", "b")]) == {"items": 2, "observed": 1.0, "kappa": 1.0}
+    k = pw.kappa([("a", "a"), ("a", "b"), ("b", "a"), ("b", "b")])
+    assert k["observed"] == 0.5 and k["kappa"] == 0.0
+    assert pw.kappa([]) == {"items": 0}
+
+
+def test_readings_strip_the_second_id():
+    reply = (
+        '{"ne_language": "Hebrew", "ne_form": "pr", "ne_gloss": "x", "ua_form": "pa", '
+        '"ua_gloss": "y", "stratum": "Semitic-p"}'
+    )
+    got = pw._readings([{"id": "set-12#2", "reply": reply}, {"id": "set-13#2", "reply": "no"}])
+    assert got[12]["stratum"] == "Semitic-p" and got[13] is None

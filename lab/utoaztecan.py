@@ -31,6 +31,8 @@ Usage::
     python -m lab.utoaztecan short-check    # real loans at the claimed density; eleven targets
     python -m lab.utoaztecan mappings-agree-jobs  # a seeded sample of mapping questions for opus
     python -m lab.utoaztecan mappings-agree # agreement of the two models (simulated judging)
+    python -m lab.utoaztecan his-sets-agree-jobs  # the 79 set readings for a second model
+    python -m lab.utoaztecan his-sets-agree # agreement on the 79 set readings (simulated)
 """
 
 from __future__ import annotations
@@ -1791,10 +1793,13 @@ def main(argv: list[str] | None = None) -> int:
             "short-check",
             "mappings-agree-jobs",
             "mappings-agree",
+            "his-sets-agree-jobs",
+            "his-sets-agree",
         ],
     )
     a = ap.parse_args(argv)
-    if a.cmd in ("yaqui-planted", "short-check", "mappings-agree-jobs", "mappings-agree"):
+    if a.cmd in ("yaqui-planted", "short-check", "mappings-agree-jobs", "mappings-agree",
+                 "his-sets-agree-jobs", "his-sets-agree"):  # fmt: skip
         from lab import utoaztecan_power
 
         return utoaztecan_power.main(a.cmd)

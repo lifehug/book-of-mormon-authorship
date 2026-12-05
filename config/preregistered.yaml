@@ -4143,6 +4143,8 @@ lab:                              # the research lab (exploratory tooling; reads
       per_language: 150            # Hebrew and Coptic mapping questions each
       seed: 20261204
       model: opus
+    his_way_agree:                 # BOM-117 (card section 2026-12-05; post hoc, after the sonnet readings): the 79 set readings asked again of a second model
+      model: opus
   joined_phrases:                  # BOM-128 (lab; exploratory): King James phrases the book joins, dated by first appearance in print (card 2026-11-27-joined-phrases)
     ngram_sizes: [4, 5]            # King James word n-grams; rarity as BOM-124 (lab.new_testament_wording bg_* values)
     min_phrase_words: 4
