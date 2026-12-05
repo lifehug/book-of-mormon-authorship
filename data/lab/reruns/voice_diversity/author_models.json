@@ -1,0 +1,210 @@
+{
+ "voices": 287,
+ "voices_not_trained_yet": 0,
+ "dose_tokens": 3039,
+ "heldout_tokens": 1536,
+ "within_plays": {
+  "5": 2,
+  "3": 11
+ },
+ "leads": 154,
+ "by_k": {
+  "5": {
+   "spreads": {
+    "within_play": {
+     "n": 2,
+     "mean": 0.0209,
+     "q2.5": 0.0039,
+     "median": 0.0209,
+     "q97.5": 0.038
+    },
+    "floor_play": {
+     "n": 2,
+     "mean": 0.0597,
+     "q2.5": 0.0548,
+     "median": 0.0597,
+     "q97.5": 0.0645
+    },
+    "same_author": {
+     "n": 1000,
+     "mean": 0.0544,
+     "q2.5": 0.0254,
+     "median": 0.0505,
+     "q97.5": 0.0941
+    },
+    "different_authors": {
+     "n": 1000,
+     "mean": 0.0712,
+     "q2.5": 0.0438,
+     "median": 0.0686,
+     "q97.5": 0.112
+    }
+   },
+   "known_answer": {
+    "all_plays": {
+     "auc": 0.7795,
+     "bar": 0.7,
+     "passed": true
+    },
+    "comedies": {
+     "auc": null,
+     "passed": false,
+     "not_attempted": "pool too small"
+    },
+    "passed": false
+   },
+   "book": {
+    "not_scored": "the known-answer check missed its bar, or no within-play set",
+    "described_only": {
+     "book": 0.0293,
+     "random_stretches": 0.0168
+    }
+   }
+  },
+  "3": {
+   "spreads": {
+    "within_play": {
+     "n": 11,
+     "mean": 0.0212,
+     "q2.5": 0.0006,
+     "median": 0.0173,
+     "q97.5": 0.0504
+    },
+    "floor_play": {
+     "n": 11,
+     "mean": 0.021,
+     "q2.5": -0.004,
+     "median": 0.015,
+     "q97.5": 0.0699
+    },
+    "same_author": {
+     "n": 1000,
+     "mean": 0.0533,
+     "q2.5": 0.0218,
+     "median": 0.0489,
+     "q97.5": 0.1203
+    },
+    "different_authors": {
+     "n": 1000,
+     "mean": 0.0712,
+     "q2.5": 0.0303,
+     "median": 0.0687,
+     "q97.5": 0.1387
+    }
+   },
+   "known_answer": {
+    "all_plays": {
+     "auc": 0.7364,
+     "bar": 0.7,
+     "passed": true
+    },
+    "comedies": {
+     "auc": 0.6285,
+     "bar": 0.6,
+     "passed": true
+    },
+    "passed": true
+   },
+   "book": {
+    "book": {
+     "n": 1,
+     "mean": 0.0311,
+     "q2.5": 0.0311,
+     "median": 0.0311,
+     "q97.5": 0.0311
+    },
+    "book_random_stretches": {
+     "n": 1,
+     "mean": 0.0109,
+     "q2.5": 0.0109,
+     "median": 0.0109,
+     "q97.5": 0.0109
+    },
+    "ratio_to_random_stretches": 2.846,
+    "share_of_single_author_sets_below_book": {
+     "within_play": 0.7273,
+     "same_author": 0.119
+    },
+    "verdict": "within the range",
+    "different_authors_median": 0.06873053974575472
+   }
+  }
+ },
+ "who_where": {
+  "same_who_other_where": {
+   "n": 11,
+   "mean": 0.0494,
+   "q2.5": 0.0078,
+   "median": 0.0454,
+   "q97.5": 0.0913
+  },
+  "other_who_same_where": {
+   "n": 5,
+   "mean": 0.0861,
+   "q2.5": -0.1103,
+   "median": 0.0635,
+   "q97.5": 0.2659
+  },
+  "other_both": {
+   "n": 62,
+   "mean": 0.0415,
+   "q2.5": -0.2475,
+   "median": 0.0454,
+   "q97.5": 0.304
+  },
+  "share_other_who_same_where_further_than_same_who_other_where": 0.5636,
+  "known_answer_isaiah": {
+   "isaiah_to_nephi_2": 0.2753,
+   "nephi_1_to_nephi_2": 0.0058,
+   "passed": true
+  },
+  "named": {
+   "mormon | Helaman ~ mormon | Mormon": 0.04543832937876391,
+   "mormon | Helaman ~ samuel the lamanite | Helaman": null
+  }
+ },
+ "letters_k3": {
+  "per_novel": {
+   "clarissa": 0.039168251885308335,
+   "humphry_clinker": 0.012535492579142401,
+   "coquette": 0.03227425946129695,
+   "emily_montague": 0.05057055420345713,
+   "barford_abbey": 0.02087227503458659,
+   "power_of_sympathy": 0.022477401627434723
+  },
+  "different_authors_leads": {
+   "n": 1000,
+   "mean": 0.0595,
+   "q2.5": 0.0411,
+   "median": 0.0593,
+   "q97.5": 0.0734
+  },
+  "known_answer": {
+   "auc": 0.977,
+   "passed": true
+  },
+  "book": 0.031064960691664128
+ },
+ "letters_k5": {
+  "per_novel": {
+   "clarissa": 0.03641153971354176,
+   "coquette": 0.026050249735514352
+  },
+  "different_authors_leads": {
+   "n": 1000,
+   "mean": 0.0599,
+   "q2.5": 0.0509,
+   "median": 0.0603,
+   "q97.5": 0.0676
+  },
+  "known_answer": {
+   "auc": 1.0,
+   "passed": true
+  },
+  "book": 0.029304162661234655
+ },
+ "config_sha256": "4619773705a2b8f4419ce161a84492ef5e271353e863d93d3d8a7263784fdffe",
+ "commit": "64448f8119cfdb5b9fa5a12e564615fd452795fd",
+ "card": "data/private/lab/owner/2026-12-04-voices-more/card.md",
+ "labelling_note": "speaker labels are a model's labelling (simulated)"
+}

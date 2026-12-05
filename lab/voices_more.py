@@ -30,7 +30,7 @@ Usage::
 
     python -m lab.voices_more who-where [--labels second]  # -> who_where[_second].json
     python -m lab.voices_more letters                       # -> letters.json
-    python -m lab.voices_more embed [--encoder bom30|v2]    # Mac GPU; window vectors (not git)
+    python -m lab.voices_more embed [--encoder bom30|v2] [--device cpu]  # window vectors (not git)
     python -m lab.voices_more encoders                      # -> encoders.json
     python -m lab.voices_more alm-train [--limit N]         # Mac GPU; per-voice losses (not git)
     python -m lab.voices_more alm                           # -> author_models.json
@@ -529,7 +529,7 @@ def windows_of(key: str, words: list[str], n: int, size: int) -> list[list[str]]
 # ------------------------------------------------------------------------------ encoders
 
 
-def embed(cfg: dict, name: str) -> None:
+def embed(cfg: dict, name: str, device: str | None = None) -> None:
     """Vectors of a fixed pool of 2,000-word windows under one encoder (the whole window as one
     episode, ``sweep.index.episode_vectors``'s unit vector); written to ``VECS``."""
     import torch
@@ -543,9 +543,9 @@ def embed(cfg: dict, name: str) -> None:
     path = Path(cfg["lab"]["two_voices_enc"]["encoders"][name])
     if not path.exists():
         raise OSError(f"encoder weights missing: {path}")
-    dev = "mps" if torch.backends.mps.is_available() else "cpu"
+    dev = device or ("mps" if torch.backends.mps.is_available() else "cpu")
     vs = voice_sets(cfg)
-    enc = load_encoder(path, cfg).to(dev)
+    enc = load_encoder(path, cfg).to(dev).eval()
     tok = Tokenizer.from_file(str(TOKENIZER))
     n, per, size = se["passage_tokens"], se["episode_passages"], t["sample_words"]
     keys, vecs, t0 = [], [], time.time()
@@ -1212,6 +1212,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--model", default="opus")
     ap.add_argument("--encoder", choices=ENCODERS)
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--device", choices=["mps", "cpu"], help="embed: where (default: the GPU)")
     a = ap.parse_args(argv)
     if a.cmd == "relabel":
         return relabel(a.model)
@@ -1228,7 +1229,7 @@ def main(argv: list[str] | None = None) -> int:
         print(p)
     elif a.cmd == "embed":
         for e in [a.encoder] if a.encoder else ENCODERS:
-            embed(cfg, e)
+            embed(cfg, e, a.device)
     elif a.cmd == "encoders":
         res = encoders(cfg)
         print(_write("encoders.json", res, cfg))
