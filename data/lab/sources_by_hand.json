@@ -828,12 +828,12 @@
   "url": "derived"
  },
  "reflector_1829_1831": {
-  "bytes": 10097433,
+  "bytes": 74086593,
   "date": "2026-12-05",
   "group": "palmyra_papers",
-  "note": "Saved by the owner, 2026-12-04, from his own browser via single-item PDF links in checklist.html (the site's Cloudflare check passed by hand); page 1 PDF only (p1.pdf, ABBYY FineReader 11 OCR text layer embedded); 65 issues, 65 pages (page 1 of each issue; pages 2+ not yet downloaded), 1829-09-02 to 1831-03-19; per-page URLs and sha256 in manifest.csv; checksum manifest data/manifests/lab_reflector.jsonl",
+  "note": "Saved by the owner, 2026-12-04 (p1) and 2026-12-05 (p2+), from his own browser via single-item PDF links in checklist.html (the site's Cloudflare check passed by hand); PDFs with embedded ABBYY FineReader 11 OCR text layer; 65 issues, 453 pages in all (pages 1 to N of every issue: 16 First Series issues of 4 pages, 1829-09-02 to 1829-12-16; 48 New Series / Vol. II issues of 8 pages; 1830-01-22 has 5 pages on the site), 1829-09-02 to 1831-03-19; per-page URLs and sha256 in manifest.csv; checksum manifest data/manifests/lab_reflector.jsonl",
   "path": "data/corpus/lab/sources/palmyra_papers/reflector",
-  "sha256": "8cb420c8403bb32ea22e52878f2dfa3422649bad02cc6468fed40087f3c4a821",
+  "sha256": "bb046dc8bbb706c076e5d86dc6056a45b2797ba0361fd81e9ebe636422bf43b1",
   "state": "fetched",
   "terms": "public domain (1829-1831 newspaper; US pre-1924); NYS Historic Newspapers (NNYLN) scan, free for noncommercial, educational, and research use; site terms bar copying, re-sale, database incorporation, commercial use, or unauthorized mass scraping without NNYLN permission",
   "tests": "BOM-123",
