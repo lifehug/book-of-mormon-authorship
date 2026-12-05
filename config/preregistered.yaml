@@ -2713,6 +2713,14 @@ lab:                              # the research lab (exploratory tooling; reads
       years: [1827, 1830]          # every sampled use in these years
       other_years: 60              # plus this many uses from the other years (seeded)
       seed: 20261204
+    sentinel:                      # 2026-12-05 (card lab/owner/2026-12-05-secret-combinations-sentinel): the Wayne Sentinel 1823-1830, and the Reflector if present; simulated judging by an AI model
+      folder: data/newspapers/wayne_sentinel/cleaned   # BOM-14 cleaned OCR, one file per page
+      raw_folder: data/newspapers/wayne_sentinel/text  # NYSHN OCR as delivered (a check on the cleaning)
+      reflector: data/corpus/lab/sources/palmyra_papers/reflector   # page 1 of 65 issues (owner, by hand); pdftotext of the embedded OCR
+      before: [1823, 1825]         # counter check: "anti-mason" per million words here ...
+      after: [1827, 1830]          # ... at most 1/anti_ratio_min of the rate here
+      anti_ratio_min: 20
+      models: [sonnet, opus]       # first reading; blind second reading
   isaiah:                          # BOM-122 (lab; exploratory): the Book of Mormon's Isaiah variants against every work printed before 1830
     year_max: 1829                 # library works searched: registry year up to this (works, dup_keeper, not sealed, not ocr_excluded)
     seed: 3                        # alignment: a matching run of at least this many words is an anchor

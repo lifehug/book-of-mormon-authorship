@@ -138,3 +138,21 @@ def test_donofrio_holds_one_pass():
     don._init(["the cause of liberty", "a free people", "of liberty"])
     words = "in the cause of liberty and of liberty".split()
     assert don.holds(words) == [0, 2]
+
+
+def test_sentinel_pages_and_counter_check(tmp_path):
+    from lab import combinations_sentinel as sen
+
+    (tmp_path / "wayne_sentinel_18280718_p1.txt").write_text("An  Anti-Masonic\nmeeting")
+    (tmp_path / "notes.txt").write_text("x")
+    pages = sen.sentinel_pages(tmp_path)
+    assert pages == [
+        {"paper": "sentinel", "date": "1828-07-18", "page": 1, "text": "an anti-masonic meeting"}
+    ]
+    years = {
+        "sentinel|1824": {"words": 1000, "anti_mason_words": 0},
+        "sentinel|1828": {"words": 1000, "anti_mason_words": 3},
+    }
+    s = {"before": [1823, 1825], "after": [1827, 1830], "anti_ratio_min": 20}
+    assert sen.counter_check(years, s)["passed"]
+    assert sen.reflector_pages(tmp_path / "absent") == []
