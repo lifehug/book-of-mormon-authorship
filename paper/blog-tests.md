@@ -6378,7 +6378,7 @@ table at every consonant, and 62 at the first one. Then a harder question, still
 the same Uto-Aztecan word, how many *other* Hebrew or Coptic dictionary words would pass the same
 rules? On sound alone, a median of 44. Once the meaning has to be at least as close as his, a
 median of 1, and for 34 of the 71 there was no other candidate as good. So his meanings do real
-work. The sound rules alone are loose.
+work. The sound rules alone are loose.[[ref:data/lab/setting/uto_aztecan/his_way.json]]
 
 That left 79 of the 150 that the program couldn't read: no tags, no index line it could parse, or
 no way to tell which of his strands a set belonged to. So a model read those 79 for me (a simulated
@@ -6397,7 +6397,7 @@ and the median number of rivals drops from 1 to 0. For 47 of the 71 there is no 
 only 6 have ten or more. So on meaning, his pairs hold up better than my program gave them credit
 for. Two cautions. This is a model's reading. In one set it called a Hebrew word Egyptian, so a
 slip like that changes which column gets checked. And my program doesn't match "flies" to "fly",
-so some of its "no link" sets are really closer than it says.
+so some of its "no link" sets are really closer than it says.[[ref:data/lab/setting/uto_aztecan/his_way_judged.json]]
 
 Second, the same sets against his own vocabulary. About one in five of the vocabulary sets that
 the 2015 claims cite is found in only one branch of the family (19.4%, against 26.1% across the
@@ -6406,7 +6406,7 @@ table also sends some Hebrew sounds to b, q and ŋ. None of those is among his o
 consonants; in his vocabulary they turn up only in particular daughter languages. And when I swapped
 in the vocabulary's own reconstruction for the form the 2015 book compares, fewer sets followed his
 2015 table, not more: 25 of 56, against 30 of the same 56 with the 2015 forms. 38 of the 71 use the
-vocabulary's headword form as it stands. The rest use a different form.
+vocabulary's headword form as it stands. The rest use a different form.[[ref:data/lab/setting/uto_aztecan/vocabulary.json]]
 
 Third, the test his rules had never had. I took every ancestor word in the vocabulary that has a
 meaning I could match to a standard word list. That came to 1,888 pairs. Then I asked how often his
@@ -6428,7 +6428,7 @@ t's passes loose rules more often for no reason at all.
 By the rule, the answer is that his rules find look-alikes in
 languages that never met Uto-Aztecan about as often as in Hebrew. Biblical Hebrew came out 0.58
 points above its shuffled self. The best of the eight controls came out 0.56 points above its own.
-That is a tie. Coptic showed nothing. None of the eight controls reached the bar either.
+That is a tie. Coptic showed nothing. None of the eight controls reached the bar either.[[ref:data/lab/setting/uto_aztecan/vocabulary.json]]
 
 But one thing did not come out flat. The Modern Hebrew list stands out: 1.9 points above its
 shuffled self, more than three times the best control, at p = 0.0002. Arabic leans the same way.
@@ -6449,7 +6449,7 @@ points above its shuffled self, ahead of the best control (Hungarian, 1.3). But 
 nothing either, and no control crossed the line. One more thing I checked, and planned to: are the Modern Hebrew matches even old words? By rule, 7 of the 16 have a Biblical Hebrew
 word with the same consonants and meaning. The other 9 I could not find in the Biblical
 dictionary. So even a pass would have rested partly on words from the wrong era. The lead does not
-hold. I am not going to keep cutting the data until it does.
+hold. I am not going to keep cutting the data until it does.[[ref:data/lab/setting/uto_aztecan/vocabulary_rerun.json]]
 
 **What I tried.** The test linguists use, Kessler's. Turn each word into its broad consonant class.
 Count how often the classes line up across shared meanings. Then shuffle the meanings 10,000 times
@@ -6477,12 +6477,12 @@ loans left in the Quechua list, though I have not checked.
 
 So I did not change the test after it failed. I did what the card said: score only at the size
 where the check passed, and say "cannot tell" everywhere else. That is eleven of the twelve
-comparisons, Yaqui against Hebrew at 629 among them.
+comparisons, Yaqui against Hebrew at 629 among them.[[ref:data/lab/setting/uto_aztecan/result.json]]
 
 **The result.** The one comparison that could be scored was Yaqui against Coptic, the last stage of
 Egyptian. Nothing. The real lists lined up no better than shuffled ones (p = 0.49). The meanings
 where loans usually fall showed no lean at all. When I planted fake loans in unrelated pairs at a
-quarter of his predicted size, 85, the test found them every single time.
+quarter of his predicted size, 85, the test found them every single time.[[ref:data/lab/setting/uto_aztecan/result.json]]
 
 | Comparison | List size | Check at that size | Answer |
 | --- | --- | --- | --- |
@@ -6515,14 +6515,24 @@ Close to half the Hebrew matches and a third of the Coptic ones were loose. I th
 test again with only the matches read as right. Yaqui against Coptic falls from 663 meanings to 470,
 the check still passes at that size, and the answer stays the same: no layer of the size his index
 implies (p = 0.30, against 0.49 before). The other comparisons stay "cannot tell". So the first
-result did not lean on the loose matches.
+result did not lean on the loose matches.[[ref:data/lab/setting/uto_aztecan/mappings.json]]
+
+**A second reading of the matches.** That reading was one model's. So a second model, opus, read a
+random 300 of the same questions blind: 150 Hebrew and 150 Coptic, worded exactly the same. I set
+this up after I'd seen the first model's answers, and it is a model's reading, not a person's. The
+two agreed on 87.6% (Cohen's kappa 0.74, where 0 is chance and 1 is perfect). Hebrew 89% (kappa
+0.78), Coptic 86% (0.69). They called about the same share right: 61% for the first model, 62% for
+the second. One Hebrew item, the word for "know", got four answers that put the NO at the end
+instead of the start. My reading rule can't parse that, so it's left out. Two models from the same
+family can share blind spots, so this shows the reading is consistent, not that it's
+correct.[[ref:data/lab/setting/uto_aztecan/mappings_agree.json]]
 
 **How big is the layer in Yaqui itself?** The 340 above was never really a Yaqui number. It counts
 the meanings his index gives a Near Eastern source anywhere in the family. So I counted the sets
 that actually cite a Yaqui word. 334 of his 1,522 do. Sorted by strand with the same rule as
 before: 97 Egyptian, 108 Semitic, and 129 the rule can't place. A Coptic list can only show the
 Egyptian ones. Inside the 663 meanings of the Yaqui-Coptic test, his Egyptian-strand Yaqui sets
-claim 49 meanings. All his Yaqui sets together claim 161.
+claim 49 meanings. All his Yaqui sets together claim 161.[[ref:data/lab/setting/uto_aztecan/yaqui_planted.json]]
 
 Then I planted a fake layer of 49 into the real Yaqui list, built as close as I could to what he
 describes. At each of his 49 meanings I swapped the Yaqui word for a loan made from the Coptic
@@ -6549,7 +6559,7 @@ commonest class, which makes them harder to see than 49 random ones.
 So the Yaqui-Coptic "no" has to be read narrowly. It rules out a layer the size of everything he
 cites for Yaqui. It does not rule out the Egyptian layer he actually claims for Yaqui. At that size
 the test is blind. I wrote above that a layer under about 85 was not addressed. The number he
-claims turns out to be 49.
+claims turns out to be 49.[[ref:data/lab/setting/uto_aztecan/yaqui_planted.json]]
 
 **A check for the short lists.** The old check asked the test to find Hebrew and Arabic, and real
 borrowing pairs, at their own natural strength. On a 30-word list that is a handful of words, and
@@ -6582,7 +6592,7 @@ fire on no more than 5% of draws with no loans in them. I wrote all that down be
 | 46 varieties vs Hebrew, Arabic | 87, 115 | 40, 42 | 100%, 98% | 12% | missed |
 | 46 varieties vs Aramaic, Late Egyptian, Coptic | 34 to 38 | 11 to 12 | 6% to 18% | 2% to 8% | missed |
 
-None passed. All eleven stay "cannot tell", and none was scored. The misses go two ways. On the
+None passed. All eleven stay "cannot tell", and none was scored.[[ref:data/lab/setting/uto_aztecan/short_list_check.json]] The misses go two ways. On the
 short lists the test stays quiet when it should, but it's blind to eight or ten loans in thirty
 words. On the longer Hebrew and Arabic frames it found the real loans almost every time, but it
 also fired on 12% of the Spanish frames with no flagged loans in them. Those languages have lived
@@ -6593,7 +6603,7 @@ never-met pair Yaqui and Quechua fired in half the draws, the same Spanish-loan 
 One more number, so nobody can say I hid it. Had I counted his claim the old way, every set in the
 family whatever its strand, the 46-variety check against Aramaic would have passed (98% found, 2%
 false). But I wrote down beforehand that the matching-strand count decides, because an Egyptian set
-says nothing about Aramaic. So that one stays "cannot tell" too. Switching counts after seeing one
+says nothing about Aramaic. So that one stays "cannot tell" too.[[ref:data/lab/setting/uto_aztecan/short_list_check.json]] Switching counts after seeing one
 pass would be the bar-moving I said I wouldn't do.
 
 So, after all this, the word-list test can't say whether the layer he claims is there, in any of
@@ -6601,23 +6611,15 @@ the twelve comparisons. Yaqui against Coptic rules out a layer as big as everyth
 Yaqui, and that is all it rules out. The firmer result is still the one from his own rules: they
 find look-alikes in languages that never met Uto-Aztecan about as often as in Hebrew.
 
-**What's left.** A person's check of a sample of the model's readings of his sets and of the
-dictionary matches, if wanted. The 2011 printing's reconstructions, from before the 2015 book, if I
-can get a copy. A neutral, longer list for Proto-Uto-Aztecan, Aramaic or Late Egyptian, since the
-short open lists can't settle the claim either way, even checked with real loans. *Changes in
-Languages* is not replicated until bought.
+One limit stays: no neutral, longer open word list exists for Proto-Uto-Aztecan, Aramaic or Late
+Egyptian (the only long Proto-Uto-Aztecan list is Stubbs's own, revised after his claim), and the
+short open lists can't settle the claim either way, even checked with real loans.
 
-## What I would want a reader to take from the whole set
+**What's left.** A second model's reading of the 79 sets my program couldn't read, the way the
+dictionary matches got one.
 
-TBD. This section gets written when enough tests are in to see a pattern, or to see that there
-isn't one.
-
-## How to check any of this
-
-Every test has an issue on GitHub with its plan (BOM-99 to BOM-127), a command in the run guide
-(`eval/README.md`), and a result file under `data/lab/`. Every outside source is listed with its
-address in `data/lab/sources.json`. The texts under copyright are not published; the steps to
-obtain them are in `docs/replication.md`.
+**Later phase.** The 2011 printing of his vocabulary, from before the 2015 book, has to be bought.
+So does *Changes in Languages*, which is not replicated until then.
 
 ### Hebrew words, and "parents" (BOM-132)
 
