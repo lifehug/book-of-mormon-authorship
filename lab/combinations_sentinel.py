@@ -2,9 +2,9 @@
 
 Vogel (1989) cites the Wayne Sentinel, E. B. Grandin's Palmyra weekly. Its full-issue OCR for
 1823-1830 is already held (``data/newspapers/wayne_sentinel/``, the BOM-14 cleaned text; the raw
-text is counted beside it as a check on the cleaning). The Palmyra Reflector (page 1 of each of 65
-issues, saved by the owner) is counted the same way when its PDFs are on this machine, from the
-PDFs' own OCR layer (pdftotext); it is a partial count. Each use is found with the first design's
+text is counted beside it as a check on the cleaning). The Palmyra Reflector (all 453 pages of 65
+issues, saved by the owner) is counted the same way from the PDFs' own OCR layer
+(pdftotext). Each use is found with the first design's
 phrase rule and labelled with the second design's prompt and window (``lab.combinations_judge``;
 **simulated judging by an AI model**, sonnet, with a blind second reading by opus). A counter check
 comes first: on this OCR, "anti-mason" words must rise after Morgan as they did in print. The card
@@ -70,20 +70,19 @@ _DATE = re.compile(r"(18[23]\d)[-_]?(\d{2})[-_]?(\d{2})")
 
 
 def reflector_pages(folder: Path) -> list[dict]:
-    """Page 1 of each saved Reflector issue, from the PDFs' own OCR layer; [] when not here."""
+    """Every saved Reflector page, from the PDFs' own OCR layer (reading order, not layout);
+    [] when the folder is not on this machine."""
     if not folder.exists():
         return []
     rows = []
     for f in sorted(folder.glob("*.pdf")):
         m = _DATE.search(f.name)
-        txt = subprocess.run(
-            ["pdftotext", "-layout", str(f), "-"], capture_output=True, text=True
-        ).stdout
+        txt = subprocess.run(["pdftotext", str(f), "-"], capture_output=True, text=True).stdout
         rows.append(
             {
                 "paper": "reflector",
                 "date": f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else f.stem,
-                "page": 1,
+                "page": int(pm.group(1)) if (pm := re.search(r"p(\d+)\.pdf$", f.name)) else 1,
                 "text": c1.normalise(txt),
             }
         )
@@ -148,6 +147,7 @@ def count(cfg: dict) -> dict:
         "raw_text_uses": len(raw_jobs),
         "uses": len(jobs),
         "reflector_pages": sum(p["paper"] == "reflector" for p in pages),
+        "reflector_dates": [p["date"] for p in pages if p["paper"] == "reflector"],
         "counter_check": counter_check(years, s),
     }
 
@@ -205,7 +205,7 @@ def score(cfg: dict) -> dict:
         "source": "Wayne Sentinel 1823-1830, NYS Historic Newspapers OCR, BOM-14 cleaned "
         "(data/newspapers/wayne_sentinel/)"
         + (
-            "; Palmyra Reflector, page 1 of each saved issue only"
+            "; Palmyra Reflector, all 453 pages of 65 issues (1829-1831)"
             if cnt["reflector_pages"]
             else "; the Palmyra Reflector is not on this machine"
         ),
@@ -228,6 +228,13 @@ def score(cfg: dict) -> dict:
             "labels_second": [sec.get(i) for i in vogel],
         },
         "freeman_1829_second_reading": freeman_second(),
+        "vogel_reflector": {
+            d_: {
+                "pages_held": cnt["reflector_dates"].count(d_),
+                "uses": sum(i.startswith(f"reflector|{d_}") for i in ids),
+            }
+            for d_ in ("1829-09-30", "1829-10-21")
+        },
         "labels_by_id": {i: [first.get(i), sec.get(i)] for i in ids},
     }
 
