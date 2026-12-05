@@ -6169,7 +6169,7 @@ agree among themselves often enough to give a value. The features the debate is 
 the sources themselves are split on. What is left is mostly farming and animals, and a short text
 that mentions few of them (the Cakchiquel annals state three) cannot lead by much.
 
-**A fourth design, built and not run.** Every wrong call behind the four misses was examined. Half
+**A fourth design.** Every wrong call behind the four misses was examined. Half
 were "absent" read from silence: Díaz never matches "turkeys" or "pyramids" in 239,000 words,
 because he writes "fowls" and "temples". Others were native animals under Old World names: Díaz's
 "hogs of the country, with the navel on the back" are peccaries, and the "cattle" of Cíbola are
@@ -6182,9 +6182,64 @@ Before any new reading, the old answers were scored under the new rules. The bes
 8. And counting silence only in non-fiction had a cost: Spalding and *Behemoth* then state only
 three or four features each, too few for any lead, and the Cakchiquel annals fail under every rule
 for the same reason. Two of the three 1820s known texts could never pass, however good the method,
-and dropping them would leave the world the debate is about barely tested. The test stops there.
-Each fix was reasonable, but four designs bending toward a check is the method being fitted to the
-check rather than to the question.
+and dropping them would leave the world the debate is about barely tested. Each fix was
+reasonable, but four designs bending toward a check risk fitting the method to the check rather
+than to the question. So the fair trial of the fourth design is not those eight texts. It is texts
+of known world that played no part in building it.
+
+**The fourth design, run, and tried on new texts.** I ran it as built: about 3,200 new questions,
+simulated judging by an AI model (Sonnet), every answer readable before scoring. Its new question,
+whether a passage marks a thing as a native kind or as something brought by outsiders, passed its
+own check first. It got all 40 made-up passages right, and on 60 real mentions Sonnet and Opus
+agreed 93 times in 100 (kappa 0.78).[[ref:data/lab/setting/three_worlds4/d2_check.json]]
+
+On the eight known texts it did what the structural step foresaw: 4 of 8. The two Near East texts
+and *View of the Hebrews* pass, and Gage beats the 1820s picture. Díaz sides with Mexico by 5 but
+stays alone in the lead in only 88 percent of resamples, under the 90 percent bar. The Cakchiquel
+annals state 4 kept features, Spalding 7 and *Behemoth* 4, too few for any lead. So the Book of
+Mormon was not scored.[[ref:data/lab/setting/three_worlds4/check.json]]
+
+The new trial uses the fifty texts that build the profiles: the Bible's books and Josephus, the
+outsider books on the Bible lands, the Mexican sources new and old, and the 1820s antiquities,
+origin books and stories. None was ever a known text. Each was taken out of its own world's
+profile in turn, the profile rebuilt without it, and the text scored by exactly the known-text
+rule. Set in advance: the rules work on new texts if at least three quarters pass in each world,
+and none passes for a world not its own.[[ref:data/lab/setting/three_worlds4/held_out.json]]
+
+| World | Texts | Own world ahead | Pass (lead of 2, 90%) | State fewer than 3 features | Pass for a wrong world |
+| --- | --- | --- | --- | --- | --- |
+| Near East (Bible world) | 13 | 12 | 9 (69%) | 1 | 0 |
+| Mesoamerica | 15 | 12 | 8 (53%) | 2 | 0 |
+| 1820s picture | 22 | 9 | 2 (9%) | 7 | 1 |
+
+<!-- fig:bom109_heldout -->
+
+**Missed.** No world reaches three quarters, and one text passes for the wrong world.[[ref:data/lab/setting/three_worlds4/held_out.json]]
+The misses have a shape, and it is the same one the eight known texts showed.
+
+- **Long books about a world place well.** Every long outsider book on Mexico passes (Bancroft,
+  Clavigero, Humboldt, Joyce, Prescott, Robertson, Spinden), and so does the *Popol Vuh*. Of the
+  nine parts of the King James Bible, seven pass, and so does Josephus's *Antiquities*; the
+  Prophets lead by 4 but in only 87 percent of resamples. The two outsider books on the Bible lands
+  that miss (Harmer and Calmet) lead by 3 and 4, alone in the lead in 80 and 85 percent.
+- **Short texts cannot.** The short native Mexican texts (the Maya chronicles, the Nahuatl songs,
+  Roys's *Chumayel*, the Codex Mendoza, Phillips) state between one and eight of the kept
+  features, and the Epistles two. Seven of the 1820s texts state fewer than three, three of them
+  none at all.
+- **The 1820s picture is not its own world.** Of the 1820s books long enough to state 15 features
+  or more, only Adair and Boudinot pass. The rest lean the right way by too little, or lean to
+  Mexico: McCulloh's *Researches* of 1817 passes for Mesoamerica, and his 1829 book and del Río's
+  report on Palenque side with it. Side by side, the agreements show why. Adair agrees with the
+  1820s profile on 20 features and with Mesoamerica on 15; McCulloh 1829 with Mesoamerica on 21 and
+  the 1820s on 17. The writers of the 1820s built their picture of ancient America largely out of
+  the Mexican sources, so the two profiles overlap, and an 1820s book about ruins reads as
+  Mesoamerican.
+
+So the fourth design places the Bible's world and Mexico about as well as the length of the text
+allows, and it cannot tell the 1820s picture from Mesoamerica. That second failure matters most,
+because the question about the Book of Mormon is exactly whether its picture is Mesoamerica's or
+the 1820s'. A method that cannot separate those two for books whose answer is known cannot
+separate them for the book.
 
 **One row reported apart.** One more group was read the same way: 32 works of 1780 to 1829 about the
 Native Americans of the writers' own day, kept out of the 1820s profile from the start because they
@@ -6197,7 +6252,9 @@ profile drawn from other 1820s books. One of the 32 works is left out, its last 
 
 **What it means, and what it doesn't.** This test cannot say which world the book's picture belongs
 to, for the Mesoamerican, Heartland or nineteenth-century reading. That is not because the book is
-unclear; the method cannot reliably place texts whose world is already known. Two findings stand,
+unclear; the method cannot reliably place texts whose world is already known, and on fifty texts
+it had never been checked on, it cannot tell the 1820s picture of ancient America from
+Mesoamerica, because that picture was largely drawn from Mexican sources. Two findings stand,
 and both bear on every side's lists. Every published list counts a word as a thing its people had,
 without asking whose it is, and Díaz shows how wrong that can go. And each world's own books
 disagree among themselves on horses, coins and metal plates, the very features the argument is
@@ -6207,9 +6264,6 @@ about, so a confident answer on those features from any list is ahead of its sou
 ancient Americas, is taken up by the anachronism tests: BOM-113 reads the published lists, and
 BOM-134 reads genuine ancient texts the same way as the book, to see how many such slips a real
 ancient text carries.
-
-**What's left.** The fourth design is built, and its rules can be tried on new known texts before
-any reading of the Book of Mormon.
 
 ### Words that were supposed to be dead (BOM-118)
 
