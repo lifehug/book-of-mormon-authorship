@@ -2954,81 +2954,245 @@ the library's Universalist and anti-Universalist writing.
 
 ### Chiasmus, with something to compare it to (BOM-107)
 
-**The claim.** A chiasm says things and then says them again in reverse order: A, B, C, then C, B,
-A. John Welch found them in the Book of Mormon in 1969, and they have been offered ever since as a
-mark of ancient Hebrew writing. The reply has been that chiasms turn up anywhere if you look. Boyd
-and Farrell Edwards, two physicists, put a number on it in 2004: for a chiasm of n elements, the
-chance of that order is one in a very large number, and they gave figures for famous cases (Alma 36,
-with eight elements, at 0.00018). They argue the number shows design, not that it shows ancient
-origin. What nobody had was the rate in ordinary books.
+**The claim.** A chiasm says things and then says them again in reverse order: A, B, C, then C,
+B, A. Matthew 10:39 is a short one: "He that findeth his life shall lose it: and he that loseth
+his life for my sake shall find it." Bible scholars have long described the form as a feature of
+Hebrew writing. In 1967 John Welch, then a young missionary, noticed chiasms in the Book of
+Mormon, and published them in 1969 ("Chiasmus in the Book of Mormon", *BYU Studies* 10/1). The
+best known is Alma 36, a whole chapter he reads as one large chiasm.
 
-**Their way first.** Welch's chiasms are found by reading, so there is nothing to rerun. Edwards
-and Edwards's formula I could check. Their program is no longer online, so I worked backwards: their
-published chances for Alma 36 and Leviticus 24 each imply how many "opportunities" they counted
-(365 and 338). One number reproduces both within 8%. So their arithmetic holds together, but I
-couldn't reproduce how they counted.
+**The logic.** Chiasmus is a Hebrew way of building a passage. The Book of Mormon says its first
+writers came from Jerusalem. Joseph Smith, Welch argued, was unlikely to have known of the form:
+in 1829 it had been described in English only in a few specialist books, such as John Jebb's of
+1820 and Thomas Boys's of 1824. So elaborate chiasms in the book would point to writers trained in
+the Hebrew tradition.
 
-**What I tried.** One fixed rule, run on everything. Reduce the text to its content words. Around
-every point, count how many words repeat in mirror order going outward, each word exactly twice, one
-on each side. Three or more levels is a chiasm. Then run it on the Book of Mormon, the King James
-Bible, 360 library books, 120 translations, 25 Bible-style books and Joseph Smith's other
-dictations. To control for how repetitive a text is, the card compared each text with a shuffled
-copy of itself.
+The reply has always been that chiasms turn up anywhere if you look, especially in repetitive
+writing, and that someone steeped in the King James Bible could pick up its patterns without
+knowing their name. Boyd and Farrell Edwards, two physicists, put a number on the first point in
+2004 ("Does Chiasmus Appear in the Book of Mormon by Chance?", *BYU Studies* 43/2). For a chiasm
+of a given number of elements, they computed the chance of that order arising by accident. For
+Alma 36, with eight elements, they gave 0.00018. They argued the number shows design, not that it
+shows ancient origin. What nobody had measured was how often chiasms of this kind occur in
+ordinary books.
+
+**What each reading expects.** For Latter-day Saints, the book's writers were Hebrew in
+background, so they would build passages this way, and the book should hold more chiasmus than an
+ordinary English book of its time, perhaps as much as the Bible. How much survives into English
+depends on the translation. A "tight" translation that keeps word order would keep the mirror
+pattern in the repeated words. A "loose" one might keep the ideas in mirror order while changing
+the words.
+
+For readers who take the book as written in the 1820s, chiasms in it would come from imitating the
+Bible's style, on purpose or not, or from chance in a repetitive text. The book should then hold
+about as much as other books of its time, or as much as other imitations of the Bible.
+
+**Their way first.** Welch's chiasms are found by reading, judging which ideas match. There is no
+rule to rerun. The Edwards formula can be checked. Their program is no longer online, so I worked
+backwards: their published chances for Alma 36 and Leviticus 24 each imply how many
+"opportunities" for a chance chiasm they counted (365 and 338). One number reproduces both within
+8 percent. Their arithmetic holds together, but how they counted the opportunities cannot be
+reproduced from what they published.
+
+**What I added.** One fixed rule, run on everything. Reduce the text to its content words (leaving
+out small words like "the" and "and"). Around every point in the text, count how many words repeat
+in mirror order going outward, each word exactly twice, once on each side, within a window of 40
+content words each side. Three or more levels is a chiasm. Then run the same rule on the Book of
+Mormon, the King James Bible, 360 library books of 1650 to 1830, 120 translations, 25 Bible-style
+books and Joseph Smith's other texts.
+
+A more repetitive text will throw up more chance chiasms, so each text needs its own baseline. The
+plan was to compare each text with a shuffled copy of itself.
 
 **The check.** Three parts, before the Book of Mormon was counted. Find at least 4 of 5 well-known
-Bible chiasms (in Leviticus, Genesis, Matthew, Isaiah, Mark). Find at least 90% of chiasms I
-planted in ordinary prose. And on ordinary library prose, don't fire much above the shuffled copy
-(at most 1.25 times).
+Bible chiasms (in Leviticus, Genesis, Matthew, Isaiah and Mark). Find at least 90 percent of
+chiasms planted in ordinary prose. And on ordinary library prose, don't fire much above the
+baseline (at most 1.25 times).
 
-**When it failed: why, and what I changed.** It failed twice, and both fixes came before the book
-was counted. First it found only 2 of the 5 Bible chiasms. Looking at them, short words kept their
-endings ("lose" didn't match "loseth"), and a chiasm's span was measured to the wrong word, so every
-famous case "spilled" outside its passage. I fixed both. I also tried letting a word repeat three
-times, then put it back to exactly twice, because the two fixes alone reached 4 of 5. The miss is
-Mark 2:27, where the next verse says "sabbath" and "man" a third time.
+**What failed, and what changed.** It failed twice, and both fixes came before the book was
+counted.
+
+First it found only 2 of the 5 Bible chiasms. Two faults explained the misses. Short words kept
+their endings, so "lose" did not match "loseth". And a chiasm's span was measured to the wrong
+word, so every famous case seemed to spill outside its own passage. Both were fixed. The
+one-word-twice rule was kept, because with those fixes it found 4 of 5. The miss is Mark 2:27
+("The sabbath was made for man, and not man for the sabbath"), where the next verse says
+"sabbath" and "man" a third time.
 
 Then the plain-prose part failed: ordinary books came out at 1.30 times their shuffled copies,
 over the bar. The reason is that shuffling sentences also breaks the way ordinary prose echoes a
-word in the next sentence or two, so any real text beats its shuffle. The shuffle wasn't a fair
-baseline. I replaced it with a better one: count the same repeated words at the same distances, but
-in plain repeated order (A, B, C, A, B, C). For any set of repeated words, mirror order and plain
-order are equally likely unless someone prefers one. I wrote the bar for that control before
-looking at its number. Ordinary prose came out at 0.95, and the check passed: 4 of 5 Bible
-chiasms, 300 of 300 planted ones. I changed this after the first check failed, so the plain-order
-comparison counts for a little less than if I'd thought of it first.
+word in the next sentence or two, so any real text beats its own shuffle. The shuffle was not a
+fair baseline. It was replaced with a better one: count the same repeated words at the same
+distances, but in plain repeated order (A, B, C, A, B, C). For any set of repeated words, mirror
+order and plain order are equally likely unless the writer prefers one. That control keeps a
+text's repetitiveness exactly and changes only the order. Its bar was set before its number was
+seen. Ordinary prose came out at 0.95, and the check passed: 4 of 5 Bible chiasms, 300 of 300
+planted ones.
 
 **The result.**
 
-| Text | Chiasms per 10,000 words (three levels or more, 40 words each side) |
+| Text | Chiasms per 10,000 words |
 | --- | --- |
-| Book of Mormon | 34.7 |
-| King James Bible | 36.4 |
-| Library books | 34.7 |
-| Translations | 36.6 |
-| Bible-style books | 37.4 |
-| Joseph Smith's other dictations | 37.4 |
+| Book of Mormon | 34.8 |
+| King James Bible | 36.5 |
+| Library books (360) | 34.7 |
+| Translations (120) | 36.6 |
+| Bible-style books (25) | 37.3 |
+| Joseph Smith's other texts (revelations, Bible revision, letters; 12) | 37.1 |
 
-The Book of Mormon sits in the middle of the library, at the 48th percentile. Against plain order,
-mirror order comes out at 0.88 of plain order in the Book of Mormon, 0.94 in the King James Bible
-and 0.95 in the library. If mirror order were being used on purpose, it should beat plain order.
-Nothing is above 1. The same holds with the quoted Bible chapters taken out (0.88).
+The Book of Mormon sits in the middle of the library, at the 48th percentile.[[ref:data/lab/reruns/chiasmus/result.json]]
 
-Alma 36 is the famous one. By this rule, in a tight window, its deepest mirror run is 5 levels, and
-only 3 library passages in 1,000 of the same length do that. But the same chapter read in plain
-order reaches 6. It is a very repetitive chapter, in both directions. And Edwards's eight-element
-odds don't survive a wide window: by this rule, eight levels at the widest setting turn up in about
-27% of library passages of the same length, because a wide window holds many repeated words.
+The plain-order comparison is the sharper test. If a writer used mirror order on purpose, mirror
+order should beat plain order. In the Book of Mormon, mirror order comes out at 0.89 of plain
+order. In the King James Bible it is 0.94, and in the library 0.95. Nothing is above 1. The book's
+figure is lower than 80 percent of library books. It is about the same with the quoted Bible
+chapters taken out (0.88).[[ref:data/lab/reruns/chiasmus/result.json]]
 
-**What it means, and what it doesn't.** Counted by repeated words, the Book of Mormon has no more
-chiasmus than an ordinary book of its time, and neither does the Bible. That second half is the
-limit. A rule that can't tell the Bible from ordinary prose is counting word repetition, not the
-idea-level patterns Welch meant. So this says the word-level counts don't set the book apart, and
-that odds computed for a single passage need the rate in other books beside them. It does not say
-the chiasms people have found by hand aren't there.
+<!-- fig:bom107_rates -->
 
-**What's left.** Type up Welch's and Parry's published chiasms as test items, each scored against
-library passages of the same length. Run the two published automatic detectors (Dubremetz and
-Nivre; Schneider and others) as a second rule.
+**Alma 36.** By this rule, in a tight window of 15 content words each side, its deepest mirror run
+is 5 levels, and none of 300 library passages of the same length goes as deep. But the same
+chapter read in plain order reaches 6. It is a very repetitive chapter, in both directions. At the
+widest window, 400 content words each side, the rule finds Edwards's eight levels, and 24 percent
+of library passages of the same length go as deep.[[ref:data/lab/reruns/chiasmus/result.json]] Odds computed for one passage, with no rate
+from other books beside them, are not a guide to how rare it is.
+
+<!-- fig:bom107_alma36 -->
+
+**The published chiasms, each with a base rate.** The count above is for the whole book. The
+chiasms people actually point to are particular passages, found by reading. So I typed up every
+passage-level chiasm in four published sources: Welch's 1969 article, his 1995 criteria paper,
+his chapter in *Echoes and Evidences* (2002), and Parry's chapter in *Preserved in Translation*
+(2020). That gave 13 Book of Mormon passages and 23 from the Bible. Then I added Parry's whole
+index: his *Poetic Parallelisms in the Book of Mormon* (2007) lists 360 chiasms. Each passage
+was found in the 1830 text by its opening and closing words (106 of Parry's, too short or too
+changed to find that way, were read from the 1920 edition instead). Each was scored by the same
+rule, and set beside 300 library passages of exactly its length: how many of them go as deep?
+Welch's whole-book outline of Mosiah was left out; no window of the rule can hold a book.[[ref:data/lab/reruns/chiasmus/published.json]]
+
+If a published chiasm were no more patterned in its words than any passage of its length, about
+1 in 20 would come out rarer than 95 percent of the library passages. Far more do:
+
+| Group | Passages | Rarer than 95% of library passages | Mirror deeper than plain order | Plain order deeper than mirror |
+| --- | --- | --- | --- | --- |
+| Book of Mormon: Welch's and Parry's chosen examples | 13 | 6 | 5 | 2 |
+| Book of Mormon: Parry's whole index | 360 | 109 | 97 | 109 |
+| Bible: the same authors' examples | 23 | 11 | 10 | 0 |
+
+<!-- fig:bom107_published -->
+
+So the hand-found chiasms are not chance passages: by repeated words alone, about a third of
+Parry's and half of the chosen ones are rarer than 95 percent of ordinary passages of their
+length.[[ref:data/lab/reruns/chiasmus/published.json]] But part of that is repetition rather than
+mirror order. Of the 109 of Parry's passages that are rare, 64 are just as rare when the same words
+are read in plain order. And across his whole index, as many passages repeat more deeply in plain
+order as in mirror order (109 against 97). The Bible examples differ: in 10 their mirror run goes
+deeper than plain order, and in none the other way. They are mostly short sayings, though (a
+median of 10 content words, against Parry's 25), where a plain-order run has little room.[[ref:data/lab/reruns/chiasmus/published.json]]
+
+Side by side, a few of the passages, with the share of library passages of the same length that
+go as deep:
+
+| Passage | Levels as published | Deepest mirror run by the rule | Library passages as deep |
+| --- | --- | --- | --- |
+| Mosiah 2:5-6 (Parry) | 4 | 4 | 0% |
+| Helaman 6:10 (Welch) | 5 | 4 | 0.3% |
+| 1 Nephi 15:9-11 (Welch) | 4 | 3 | 1.3% |
+| Mosiah 3:18-19 (Welch; Parry) | 7; 6 | 3 | 4.3% |
+| Alma 36 (Welch) | 10 | 8 | 28% |
+| Alma 41:13-15 (Welch) | 5 | 2 | 44% |
+| Isaiah 60:1-3 (Welch; Parry) | 7 | 4 | 0% |
+| Genesis 7:21-23 (Welch) | 9 | 3 | 3.7% |
+| Psalm 58 (Welch) | 9 | 3 | 52% |
+
+Some of the most cited chiasms are not rare by this measure: Alma 36, as a whole chapter, and
+Alma 41's list of pairs, where the reversal is of ideas, not repeated words. Some of the plainest
+are very rare: Mosiah 2:5-6 ("they pitched their tents round about ... round about the
+temple") and the centre of Helaman 6.[[ref:data/lab/reruns/chiasmus/published.json]] The rule
+cannot see a chiasm built from matched ideas. In "whosoever shall exalt himself shall be abased;
+and he that shall humble himself shall be exalted" (Matthew 23:12), only one word comes back, so
+the rule finds nothing; ten of the 23 Bible examples score zero for that reason.
+
+**Two published detectors, as a second rule.** My rule counts repeated words in mirror order.
+Two published programs look at more than that, so I ran them as well, on the same texts.
+Dubremetz and Nivre (2015) look for the short, tight kind ("all for one, and one for all"):
+two words, then the same two in reverse order, within 30 words. They rank each candidate by
+punctuation, stop words, the words in between and similar cues, with weights they trained on
+hand-marked English. Schneider and others (2021) add a model trained on word meanings, so it can
+match words that are not identical. Their code is public. I ported both, using a standard English
+tagger in place of their parser. Schneider's program comes trained on German, and the only
+English examples marked by hand are Dubremetz and Nivre's, so I trained it on those.
+
+Both ports had to pass a check first: on Dubremetz and Nivre's own held-out examples, rank the
+true chiasms above the rest. Dubremetz and Nivre's ranked them with an AUC of 0.91 (average
+precision 0.56, against the 0.61 they published); Schneider's 0.98.[[ref:data/lab/reruns/chiasmus/detectors.json]]
+A cut-off set on their training examples then counted the candidates in every text.
+
+| Text | Dubremetz-Nivre, per 10,000 words | Schneider's model on the same candidates, per 10,000 words |
+| --- | --- | --- |
+| Book of Mormon | 0.71 | 3.17 |
+| King James Bible | 1.52 | 3.42 |
+| Library (360 books, 10,000 words each, pooled) | 0.29 | 1.25 |
+| Bible-style books (25) | 0.34 | 1.19 |
+| Joseph Smith's other texts (12) | 5.36 | 4.78 |
+
+The book comes out above the library on both, and below the Bible on both. Among the 360 library
+books it sits at the 81st percentile by Dubremetz and Nivre's count and the 92nd by Schneider's;
+the Bible at the 96th and 94th. The bar set in advance for "sets the book apart" was the 97.5th;
+neither the book nor the Bible reaches it.[[ref:data/lab/reruns/chiasmus/detectors.json]] Cut
+into pieces as long as the library samples, 35 percent of the book's pieces have at least one
+such chiasm, against 19 percent of library samples and 42 percent of the Bible's pieces. Joseph
+Smith's figure comes from two texts: his first Bible revision (Genesis) and his revelations of
+1832, at 22 per 10,000 words each; the rest are near the library.[[ref:data/lab/reruns/chiasmus/detectors.json]]
+
+The book's highest-ranked candidates show what the detectors see, side by side with the
+Bible's:
+
+| Book of Mormon | King James Bible |
+| --- | --- |
+| "husbands love their wives, and their wives love their husbands" (Jacob) | "The fathers shall not be put to death for the children, nor the children ... for the fathers" (2 Kings 14:6) |
+| "bitter for sweet, and sweet for bitter" (quoting Isaiah 5:20) | "a good for a bad, or a bad for a good" (Leviticus 27:10) |
+| "the last shall be first, and the first shall be last" (1 Nephi) | "the mother against the daughter, and the daughter against the mother" (Luke 12:53) |
+| the people of Coriantumr and the people of Shiz, and again (Ether) | "all mine are thine, and thine are mine" (John 17:10) |
+
+Several of the book's best are its Isaiah quotations; the rest are the same short reversals the
+Bible has.[[ref:data/lab/reruns/chiasmus/detectors.json]]
+
+One result had to be set aside. Run on its own candidates (any two pairs of words of the same
+part of speech), Schneider's model marked about one candidate in ten as a chiasm in every text,
+the book and the library alike. Trained only on the tight, word-repeating kind, it cannot tell a
+general chiasm from a common sentence pattern. That count measures sentence patterns, not
+chiasmus, so the table uses its scores on Dubremetz and Nivre's candidates, the kind it was
+trained on (a choice made after seeing the first count, and labelled so).[[ref:data/lab/reruns/chiasmus/detectors.json]]
+
+So the second rule agrees with the first on the main point and adds one thing. The book is not
+set apart from ordinary books. But counted the tight way, two words and their reversal, it has
+about two and a half times the library's rate, and less than the Bible's (half of it by one
+count, nearly level by the other). That middle place fits a translation that kept some Hebrew
+reversals, and it fits a writer steeped in the King James Bible. The Bible-style imitations,
+which also copy the Bible's manner, show none of that lift (0.34 and 1.19, at the library's
+level).
+
+**What it means, and what it doesn't.** Counted by repeated words over the whole text, the Book
+of Mormon has no more chiasmus than an ordinary book of its time, and leans slightly away from
+mirror order. But the King James Bible does not stand out either, though its chiasms are the
+reason the question is asked. A whole-text count of word repetition cannot tell the Bible from
+ordinary prose.
+
+Passage by passage it is different. The chiasms people have found by hand, in the book and in
+the Bible alike, are much more patterned in their words than ordinary passages of their length;
+but in the book a good share of that is repetition in any order, not mirror order. And counted the
+tight way, a pair of words and its reversal, the book sits between the library and the Bible.
+
+So the result separates less than it might seem. For the believing reading, it does not show that
+the chiasms found by hand are absent: many are rare by any standard here, and a "loose"
+translation that kept ideas in mirror order but not words would be invisible to the rule by
+design. For the 1820s-composition reading, the book is not unusual as a whole, and many of its
+hand-found chiasms repeat as deeply in plain order as in mirror order; the Bible-style
+imitations, though, do not show the book's lift in tight reversals. What the test does settle is
+narrower: the whole-text counts do not set the book apart, odds for one passage mean little
+without the rate in other books, and with that rate supplied, about a third of Parry's chiasms are
+rare, many of them for repetition rather than order.
 
 ### Other books that were dictated or "received" (BOM-125)
 
@@ -4129,7 +4293,7 @@ where the King James Bible itself sits. The rest of the book scores twice that.
 Davis's heads, counted the simple way: the book announces numbered points 0.03 times per 1,000
 words. Printed sermons do it 0.19 times. On that narrow version the book does it less than
 written sermons do. That does not test his fuller claim, an outline announced in plain words and
-then filled in, which needs his passages.
+then filled in That needs his passages; see below.
 
 **What lifts the score.** Mostly repetition and formula: few different words, the same four-word
 phrases coming round again, "that", "did", and short words. "I say" is in fact common in the
@@ -4159,11 +4323,96 @@ are features some scholars read as older English rather than as speech (see "The
 read part of the Bible's manner; by the threshold that best splits speech from writing in the
 check, two-thirds of the Bible's pieces would count as spoken. And the check passed narrowly on the
 case that matters most, sermons against sermons. The score tells courtroom talk from print far
-better than it tells preached speech from print.
+better than it tells preached speech from print. The three parts below test those limits.
 
-**What's left.** A refit with the repetition marks and "did" taken out, to see whether the book
-still clears the Bible. More shorthand sermons, for the weak side of the check. A person to read
-the list of texts the score sorted. And Davis's heads, counted on his own passages.
+**Taking out repetition and "did".** The obvious objection is that the score is mostly
+counting a formulaic, archaic style, which the book shares with the Bible. So I fitted the score
+again without the four marks that carry it: the rate of new words, repeated four-word formulas,
+repeated recent phrasing, and "do/did". The check still passes without them (speech against
+writing 0.95; sermons taken down against printed sermons 0.79).[[ref:data/lab/spoken/whats_left.json]]
+
+| Fit | Marks | Book of Mormon | King James Bible | Bible-style imitations (middle) | Book piece above a Bible piece |
+| --- | --- | --- | --- | --- | --- |
+| All marks | 25 | 0.86 | 0.46 | 0.17 | 87 in 100 |
+| Without repetition and "did" | 21 | 0.59 | 0.29 | 0.09 | 80 in 100 (77 to 83) |
+| Without "that" as well | 20 | 0.43 | 0.22 | 0.11 | 73 in 100 (70 to 76) |
+| With 11 more short-hand sermons | 25 | 0.81 | 0.43 | 0.15 | 87 in 100 (84 to 89) |
+
+The last column is the chance that a random 1,000-word piece of the book scores above a random
+piece of the Bible, with its 95 percent range. The first row is the full score fitted again on
+today's 1830 table (one opening paragraph of Mormon has since been reclassed as body text), which
+puts the book at 0.86 rather than 0.88.[[ref:data/lab/spoken/whats_left.json]]
+
+<!-- fig:bom106_refits -->
+
+So the lead over the Bible survives. Without repetition and "did", the book falls from 0.86 to
+0.59, which is no longer "like speech" by the rule set in advance; it is in between. The Bible
+falls too, to 0.29, and the book still scores above a Bible piece four times in five. Taking "that" out as well brings the book to 0.43 and the Bible to 0.22; the gap
+narrows but stays clear of chance.[[ref:data/lab/spoken/whats_left.json]] So a good part of the
+book's distance from print comes from the marks it shares with an archaic, formulaic style, and
+the rest comes from the marks that remain. One detail goes the other way: the original manuscript, without those
+marks, scores 0.77, above the printed 1830 text of the whole book.[[ref:data/lab/spoken/whats_left.json]]
+
+**More sermons taken down as spoken.** The weak part of the check was the sermon pair: 17 sermon
+books taken down in shorthand, from 13 preachers. I searched the Internet Archive for every book
+of 1700 to 1830 whose title says it was taken in short-hand or verbatim, kept the ones the
+original title rules count as sermons, and left out any already in the library. That gave 11
+more: Henry Sacheverell (1715), David Williamson (1720), the Quaker collection *The harmony of
+divine and heavenly doctrines* (1723), Thomas Story (1738 and 1744), Jonah Thompson (1745),
+Stephen Crisp (1761), Benjamin Kidd (1767), George Whitefield's *Eighteen sermons* (1771), the
+1775 *Sermons preached by several of the people called Quakers*, and William Walker (1777). With
+them the spoken sermons come from 20 preachers instead of 13, and the sermon pair goes from a
+thin 0.76 to 0.85. Nothing else moves much: the book 0.81, the Bible 0.43, the imitations
+0.15.[[ref:data/lab/spoken/whats_left.json]]
+
+**A second reading of the sorted list.** The labelled sets were sorted by rules on the title
+alone: a book whose title says it was "taken in short-hand" and calls itself a sermon went to
+the spoken sermons, and so on. Nobody had checked the sorting. A model, not a person, did this
+check: Claude Sonnet read every one of the 569 books, with its title, year and a 250-word
+excerpt, and put it in one of five classes without seeing the rule's answer; Claude Opus did
+the same, separately (simulated judging by an AI model). Sonnet agreed with the title rules on
+95 percent of the books and Opus on 94 percent; the two models agreed with each other on 96
+percent (kappa 0.94).[[ref:data/lab/spoken/whats_left.json]]
+
+| Set (by title rule) | Books | Sonnet's reading agrees | Opus's reading agrees | Both readers disagree |
+| --- | --- | --- | --- | --- |
+| Sermons taken in shorthand | 17 | 17 | 17 | 0 |
+| Trials taken in shorthand | 139 | 133 | 131 | 5 |
+| Printed sermons | 200 | 188 | 190 | 9 |
+| Other written prose | 200 | 192 | 185 | 5 |
+
+Where both readers disagreed with the rule (19 books), I took those books out and fitted the
+score again. The check still passes (speech against writing 0.96, the sermon pair 0.78), and the
+book stays where it was: 0.87, the Bible 0.45.[[ref:data/lab/spoken/whats_left.json]] The
+sorting by title was good enough; its mistakes do not move the result.
+
+**Davis's heads, on his own passages.** Davis's 2016 dissertation, the free forerunner of his
+book, names his own examples of an outline laid down and then filled in: the prefaces of 1 Nephi
+and Helaman, the heading of the Record of Zeniff, Limhi's summary of his people's history
+(Mosiah 7:20-28) and Alma's prediction of the Nephites' end (Alma 45:11). I used them as the
+known answer for a count: two models read 1,000-word excerpts, blind, and said whether each lays
+down an outline (simulated judging by an AI model). The count was to stand only if the first
+reader saw an outline in at least four of Davis's five passages.
+
+It did not, twice. The first wording asked for an outline that the text then takes up; Claude
+Sonnet found it in the two prefaces and nowhere else among Davis's five (Claude Opus found three,
+adding the Zeniff heading). The second wording, written after that miss, asked for any list or
+summary of points or events given as a guide, taken up or not. Sonnet found 9 of 10 fresh
+examples, sermons opening their numbered heads, but still only the two prefaces among Davis's
+five.[[ref:data/lab/spoken/heads.json]] So the readers find heads where a text numbers them, and
+find Davis's prefaces, but they do not read Limhi's summary or Alma's prediction as outlines. A
+reader of one excerpt cannot know that a summary is filled in chapters later; only a reader who
+knows the whole book sees those passages as heads. By the rule set in advance, the rates from
+both readings are not a result. For the record they put the book (13 and 20 percent of excerpts
+in the second reading) below printed sermons (48 and 32) and about level with written prose (18
+and 22).[[ref:data/lab/spoken/heads.json]] The readers agreed only moderately with each other
+(kappa 0.55).
+
+That is the limit of this count: Davis's embedded summaries can only be judged by a reader who
+holds the whole book in mind.
+
+**Later phase.** Davis's 2020 book, *Visions in a Seer Stone*, gives his fuller set of "laying
+down heads" passages; it is a purchase, so it waits for the later phase.
 
 ### The Isaiah chapters and Adam Clarke (BOM-122)
 
