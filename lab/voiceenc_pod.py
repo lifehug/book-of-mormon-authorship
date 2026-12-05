@@ -249,8 +249,8 @@ def create(s: dict, p: dict) -> bool:
         s["phase"] = "failed"
         return False
     s["create_tries"] = s.get("create_tries", 0) + 1
-    if s["create_tries"] > 5:
-        log("pod creation failed 5 times (no machine free?); no pod; report")
+    if s["create_tries"] > 60:  # an hour of one-a-minute tries while no machine is free
+        log("pod creation failed 60 times (no machine free?); no pod; report")
         s["phase"] = "failed"
         return False
     save(s)
