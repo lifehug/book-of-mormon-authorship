@@ -4372,6 +4372,17 @@ placements, no published model beats random placements of the same places by the
 across 36 models is allowed for; Sorenson's anchors meet too few of the book's statements to tell,
 and none of its directions or distances, though on Clark's key they beat every random placement.[[ref:data/lab/setting/geography2/result_sourcebook.json]][[ref:data/lab/setting/geography2/check.json]][[ref:data/lab/setting/geography2/result_invented_added.json]]
 
+**What could be tested further.** One result here leans one way without settling it. On Clark's
+key, Sorenson's anchors match 15 of 21 features with north as printed, and 18 of 21 with north
+turned 45 degrees, better than every random placement.[[ref:data/lab/setting/geography2/result_sourcebook.json]] Sorenson's model is known for a "Nephite
+north" turned from true north, so this is the comparison that could favour it. It is not a
+finding yet, for two reasons. The turn was tried after the fact, at three angles. And 6 of the 58
+models beat 99 percent of random placements on Clark's key with no turn at all. A fair test would
+take the turn Sorenson himself states, in degrees, from *An Ancient American Setting for the Book
+of Mormon* (1985), fix it and a bar before running, and score his anchors once against random
+placements at that turn. If they clear the bar, that would be the first result in this test that
+separates his reading from chance. If they do not, the lean was the extra tries.
+
 ### "Secret combinations" (BOM-123)
 
 **The claim.** The Book of Mormon tells of the Gadianton robbers, a band bound by secret oaths,
