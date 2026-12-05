@@ -4129,10 +4129,20 @@ use "mason" and its forms 1,164 times in 1827 to 1830.
 | *Palmyra Freeman* | 1829 (19 issues) | 303,104 | 2 | 1 | 1,563 |
 | *Wayne Sentinel* | 1823 to 1826 | 3,510,873 | 0 | 0 | 374 |
 | *Wayne Sentinel* | 1827 to 1830 | 5,282,237 | 1 | 1 | 1,164 |
+| *Palmyra Reflector* | 1829 to 1830 (all pages) | 723,398 | 0 | 0 | 89 |
+| *Palmyra Reflector* | 1831 (to March) | 115,403 | 0 | 0 | 0 |
+
+The *Reflector*, Abner Cole's Palmyra paper, came last. The owner saved every page of its 65
+issues, September 1829 to March 1831, 453 pages in all, from the New York State site; I read the
+text layer inside each page file. It never uses the phrase. That includes the two issues Vogel
+cites, 30 September and 21 October 1829: both are here, four pages each, and neither has "secret
+combination" in it. The *Reflector* was not an anti-Masonic paper the way the *Freeman* was; it
+names Masons 89 times in 1829 and 1830. Its text layer reads well, but a word lost to it would be
+missed here too, so a zero is a count of what the text shows.[[ref:data/lab/reruns/secret_combinations/sentinel.json]]
 
 So in Palmyra, when the phrase appears, it is about the Masons or the societies set beside them:
 two of its three uses are labelled Freemasonry by both models, the third "other society". But it
-was rare: three uses in two papers, against thousands of plain mentions of Masons. (The second
+was rare: three uses across three papers, against thousands of plain mentions of Masons. (The second
 model read the Freeman's two uses too, blind, and gave the same labels.)[[ref:data/lab/reruns/secret_combinations/sentinel.json]] Vogel's
 examples are real; they are a handful.
 
@@ -4179,14 +4189,11 @@ ordinary word for a conspiracy. The likeness of the bands to Freemasonry as its 
 separate question that this test does not touch.
 
 The newspapers are the weak point. Anti-Masonry was strongest in western New York, and of its
-papers of 1827 to 1830 I could read two: the *Palmyra Freeman* for 1829, and the *Wayne Sentinel*
-through poor OCR. The labels are simulated judging by two models; no person has checked them.
+papers of 1827 to 1830 I could read three, all from Palmyra: the *Freeman* for 1829, the
+*Sentinel* through poor OCR, and the *Reflector* from September 1829. The labels are simulated judging by two models; no person has checked them.
 
-**What's left.** The Palmyra *Reflector*, 1829 to 1831. The owner has saved page 1 of each of 65
-issues from the New York State Historic Newspapers site; the files are not yet on the machine that
-runs the count. Once they are, the same count runs in seconds, but on page 1 only, so it will be a
-partial count, not the whole paper. The *Freeman* of 1828, which holds two of Vogel's examples, and
-the *Morgan Investigator* of 1827 were not among what I could find online.
+One limit stays: the *Freeman* of 1828, which holds two of Vogel's examples, and the *Morgan
+Investigator* of 1827 do not survive in any copy I could find online, so those issues are not read.
 
 ### Joseph Smith's other dictated texts, and the Lectures on Faith (BOM-104)
 
