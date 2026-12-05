@@ -1739,6 +1739,9 @@ lab:                              # the research lab (exploratory tooling; reads
       antiquity_title: 'antiquit|aborigin|mound|ancient works|indian'
       exclude_title: 'book of morm[ao]n|^book of morman'   # copies of the queried book itself are left out of the search (found on the first run, 2026-12-04)
       sorenson_table: [5, 11, 5, 4, 4, 0, 0, 0, 0, 1, 12, 6]   # Sorenson 1997 Table 7.1, months I-XII, as read from his dot chart (his text says 46)
+    becan:                         # BOM-115 Becan addendum (card owner/2026-12-05-warfare-becan): Ruppert and Denison 1943 added to the Maya-sites group
+      site_heading_window: 3       # a site chapter starts at a capitals line naming the site within this many lines of a LATITUDE line
+      sites_end: "METATES"         # the site descriptions end at this heading (section 29 of the volume)
   voices:                          # BOM-121 (lab; exploratory): voice diversity among the book's speakers against single-author multi-speaker works
     seed: 20261121
     sample_words: 2000             # every voice is one window of this many words (equal sizes); 1000 first, changed after the known-answer check missed (card, post hoc)

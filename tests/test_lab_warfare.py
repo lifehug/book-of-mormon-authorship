@@ -126,3 +126,20 @@ def test_round2_seasons_tests_and_month_reading():
     assert _chi2_table(np.array([[3, 3], [3, 3]])) == 0
     got = [ORD.index(m.group(1)) for m in MONTH.finditer("in the eleventh month of the year")]
     assert got == [10]
+
+
+def test_becan_hathi_clean_and_site_chapters():
+    from lab.warfare import hathi_clean, site_chapters
+
+    raw = (
+        "Title: x\nheader\n\n## p. 1 (#5) ######\n\nSUMMARY\nThe moat de-\nfended it.\n"
+        "## p. 2 (#6) ######\n10\nBECAN\nLATITUDE 18° N.\nA moat and a tower.\n"
+        "11\nCHANNA\nLatitude 18° N.\nMounds.\nMETATES\nGrinding stones.\n"
+    )
+    text = hathi_clean(raw)
+    assert "header" not in text and "## p." not in text
+    assert "defended" in text
+    sites = dict(site_chapters(text, 3, "METATES"))
+    assert list(sites) == ["BECAN", "CHANNA"]
+    assert "tower" in sites["BECAN"] and "Mounds" in sites["CHANNA"]
+    assert "Grinding" not in sites["CHANNA"]

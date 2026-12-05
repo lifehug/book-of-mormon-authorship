@@ -23,6 +23,8 @@ Usage::
     python -m lab.warfare seasons   # round 2: Sorenson's seasons of war against an even spread
     python -m lab.warfare nearest   # round 2: library passages nearest the fortification stretch
                                     # (each -> data/lab/setting/warfare/result_round2.json)
+    python -m lab.warfare forts-becan   # Becan addendum: Ruppert and Denison 1943 added
+                                    # -> data/lab/setting/warfare/result_becan.json
 
 Round 2: card ``data/private/lab/owner/2026-12-04-warfare-2/card.md``, settings
 ``lab.warfare.round2``.
@@ -1178,8 +1180,11 @@ def _files(folder: str, pattern: str) -> str | None:
     return _file(found[0]) if found else None
 
 
-def group_texts2(cfg: dict) -> list[tuple[str, str | None, str | None]]:
-    """(name, group or None for a control, raw text or None if not attempted)."""
+def group_texts2(cfg: dict, extra: list | None = None) -> list[tuple[str, str | None, str | None]]:
+    """(name, group or None for a control, raw text or None if not attempted).
+
+    ``extra``: more (name, group, raw) rows (the Becan addendum adds Ruppert and Denison 1943).
+    """
     first = {n: (t, raw) for n, t, raw in tradition_texts(cfg)}
     keep = {
         "near_east": "near_east",
@@ -1223,7 +1228,7 @@ def group_texts2(cfg: dict) -> list[tuple[str, str | None, str | None]]:
             rows.append((name, keep[t], raw))
         elif t is None:
             rows.append((name, None, raw))
-    return rows
+    return rows + list(extra or [])
 
 
 def fort_measure(prep: Prep, cfg: dict) -> dict:
@@ -1247,7 +1252,9 @@ def _share(counts: np.ndarray) -> np.ndarray:
     return counts / tot if tot else counts.astype(float)
 
 
-def forts(cfg: dict, vocab: Counter, groups: list[str] | None = None) -> dict:
+def forts(
+    cfg: dict, vocab: Counter, groups: list[str] | None = None, extra: list | None = None
+) -> dict:
     """Part 1 of the card: the groups on fortification passages, the check, then the book.
 
     ``groups`` (post hoc, card addendum): the groups compared; texts of the others are not used.
@@ -1255,7 +1262,7 @@ def forts(cfg: dict, vocab: Counter, groups: list[str] | None = None) -> dict:
     r = cfg["lab"]["warfare"]["round2"]
     use = groups or GROUPS2
     ms, grp, missing, preps = [], {}, [], {}
-    for name, g, raw in group_texts2(cfg):
+    for name, g, raw in group_texts2(cfg, extra):
         if raw is None:
             missing.append(name)
             continue
@@ -1611,6 +1618,123 @@ def nearest(cfg: dict, vocab: Counter) -> dict:
     return res
 
 
+# ------------------------------------------------------- Becan addendum (2026-12-05)
+# Card: data/private/lab/owner/2026-12-05-warfare-becan/card.md. Settings: lab.warfare.becan.
+
+OUT3 = OUT / "result_becan.json"
+RUPPERT = SETTING / "mdp.39015046341502" / "mdp-39015046341502-1796492016.txt"
+RUPPERT_NAME = "ruppert_denison_campeche_1943"
+_PAGE = re.compile(r"^## p\. .*#+\s*$", re.M)
+
+
+def hathi_clean(raw: str) -> str:
+    """HathiTrust full-volume text: header and page markers dropped, line-end hyphens joined."""
+    first = _PAGE.search(raw)
+    body = raw[first.start() :] if first else raw
+    body = _PAGE.sub("", body)
+    return re.sub(r"([A-Za-z])-[ \t]*\n\s*([a-z])", r"\1\2", body)
+
+
+def _ruppert() -> str | None:
+    raw = _file(RUPPERT)
+    return None if raw is None else hathi_clean(raw)
+
+
+def _caps(line: str) -> bool:
+    t = line.strip()
+    return (
+        len(t) >= 3
+        and t == t.upper()
+        and bool(re.fullmatch(r"[^\W\d_][^\W\d_ \-'.]*(?:[ \-'][^\W\d_.]+)*\.?", t))
+        and not t.startswith(("LATITUDE", "LONGITUDE", "DESCRIPTION"))
+    )
+
+
+def site_chapters(text: str, window: int, end: str) -> list[tuple[str, str]]:
+    """(site, chapter text): a chapter starts at a capitals line near a latitude line.
+
+    The descriptions end at the line ``end``; plates and appendices after it are not chapters.
+    """
+    lines = text.split("\n")
+    stop = next((i for i, ln in enumerate(lines) if ln.strip() == end and i > 0), len(lines))
+    first_lat = next((i for i, ln in enumerate(lines) if ln.upper().startswith("LATITUDE")), 0)
+    if stop < first_lat:  # the heading also appears in the contents; take the one after
+        stop = next(
+            (i for i, ln in enumerate(lines) if ln.strip() == end and i > first_lat), len(lines)
+        )
+    heads: list[tuple[int, str]] = []
+    for i in range(first_lat, stop):
+        if not lines[i].upper().startswith("LATITUDE"):
+            continue
+        near = [
+            (abs(j - i), j, lines[j].strip().rstrip("."))
+            for j in range(max(0, i - window), min(stop, i + window + 1))
+            if _caps(lines[j])
+        ]
+        if near:
+            _, j, name = min(near)
+            if heads and heads[-1][1] == name:
+                continue
+            heads.append((min(i, j), name))
+    out_ = []
+    for k, (at, name) in enumerate(heads):
+        to = heads[k + 1][0] if k + 1 < len(heads) else stop
+        out_.append((name, "\n".join(lines[at:to])))
+    return out_
+
+
+def _terms(prep: Prep) -> dict[str, int]:
+    return {n: len(prep.positions(FORT_RX[n])) for n in FORT if prep.positions(FORT_RX[n])}
+
+
+def becan(cfg: dict, vocab: Counter) -> dict:
+    """The card's three parts: the volume in the Maya group, the cluster, Becan side by side."""
+    w, b = cfg["lab"]["warfare"], cfg["lab"]["warfare"]["becan"]
+    r2 = cfg["lab"]["warfare"]["round2"]
+    raw = _ruppert()
+    res: dict = {"volume": RUPPERT_NAME, "source": str(RUPPERT)}
+    if raw is None:
+        return res | {"not_attempted": "the volume's text is unreadable"}
+    extra = [(RUPPERT_NAME, "maya_sites", raw)]
+    for key, groups in (
+        ("forts_preset", None),
+        ("forts_post_hoc", [g for g in GROUPS2 if g != "antiquities_lore"]),
+    ):
+        f = forts(cfg, vocab, groups, extra)
+        f.pop("_preps")
+        res[key] = f
+    res["forts_post_hoc"]["label"] = "post hoc: designed after the round-2 part 1 check missed"
+    prep = Prep(RUPPERT_NAME, raw, cfg, vocab)
+    res["cluster"] = {k: v for k, v in cluster_windows(prep, cfg).items() if k != "starts_all_five"}
+    res["volume_terms"] = _terms(prep)
+    sites = {}
+    for name, text in site_chapters(raw, b["site_heading_window"], b["sites_end"]):
+        sp = Prep(name, text, cfg, vocab)
+        fm = fort_measure(sp, cfg)
+        sites[name] = {
+            "words": fm["words"],
+            "fort_windows": fm["fort_windows"],
+            "terms": _terms(sp),
+            "cluster_features": {
+                g: len(sp.positions(rx)) for g, rx in CRX.items() if sp.positions(rx)
+            },
+        }
+    res["sites"] = sites
+    res["sites_with_a_fortification_passage"] = [n for n, v in sites.items() if v["fort_windows"]]
+    # the book's 507-word stretch, term by term
+    bp = Prep("bom", "\n".join(p[2] for p in bom_paragraphs(False)), cfg, vocab)
+    cl = cluster_windows(bp, cfg)
+    a, n = cl["min_span_all_five_start"], cl["min_span_all_five"]
+    sp = Prep("bom_stretch", " ".join(bp.words[a : a + n]), cfg, vocab)
+    res["book_stretch"] = {
+        "words": n,
+        "terms": _terms(sp),
+        "cluster_features": {g: len(sp.positions(rx)) for g, rx in CRX.items()},
+    }
+    res["settings"] = {"becan": b, "round2": r2, "window_words": w["window_words"]}
+    return res
+
+
 def run2(cfg: dict, parts: list[str]) -> dict:
     vocab = vocabulary(cfg)
     res: dict = {
@@ -1661,10 +1785,24 @@ def check_only(cfg: dict) -> dict:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument(
-        "cmd", choices=["check", "run", "forts", "forts-posthoc", "native", "seasons", "nearest"]
-    )
+        "cmd",
+        choices=[
+            "check", "run", "forts", "forts-posthoc", "native", "seasons", "nearest", "forts-becan"
+        ],
+    )  # fmt: skip
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd == "forts-becan":
+        res = becan(cfg, vocabulary(cfg))
+        res["card"] = "data/private/lab/owner/2026-12-05-warfare-becan/card.md"
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        out(OUT3).write_text(json.dumps(res, indent=1, default=_plain) + "\n")
+        short = {k: res[k] for k in ("cluster", "sites_with_a_fortification_passage") if k in res}
+        print(json.dumps(short, indent=1, default=_plain))
+        return 0
     if a.cmd in ("forts", "forts-posthoc", "native", "seasons", "nearest"):
         res = run2(cfg, [a.cmd])
         res["config_sha256"] = config.sha256_of_config()
