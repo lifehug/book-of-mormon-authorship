@@ -29,6 +29,12 @@ def test_dn_finds_all_for_one_and_scores_it() -> None:
     d = toy()
     cands = list(dn_candidates(d["lem"], 30))
     assert (0, 2, 5, 7) in cands
+    from pathlib import Path
+
+    import pytest
+
+    if not Path("data/corpus/lab/sources/chiasmus/chiasmus_detector_dubremetz/model.pkl").exists():
+        pytest.skip("the Dubremetz-Nivre model file is local data (data/corpus), absent in CI")
     coef, b0, stop = dn_model()
     assert len(coef) == 17 and "the" in stop
     f = dn_features(d, 0, 2, 5, 7, set(stop))
