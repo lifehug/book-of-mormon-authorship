@@ -1,0 +1,1220 @@
+{
+ "label": "simulated judging by an AI model (lab.judge): sonnet first, opus second; not a person",
+ "post_hoc": "asked after the 2026-11-23 sonnet readings were seen",
+ "asked": 79,
+ "sets": 79,
+ "both_readable_replies": 79,
+ "left_out_unreadable": [],
+ "strand": {
+  "items": 79,
+  "observed": 0.734,
+  "kappa": 0.604
+ },
+ "same_near_eastern_consonants": 78,
+ "same_uto_aztecan_consonants": 70,
+ "rule_check_first": {
+  "read": 42,
+  "obey_every_position": 12,
+  "obey_first_consonant": 30
+ },
+ "rule_check_second": {
+  "read": 43,
+  "obey_every_position": 19,
+  "obey_first_consonant": 32
+ },
+ "read_under_both": 33,
+ "obeys_every_position": {
+  "items": 33,
+  "observed": 0.97,
+  "kappa": 0.936
+ },
+ "per_set": [
+  {
+   "set": 17,
+   "strand": [
+    "semitic-kw",
+    "semitic-kw"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 50,
+   "strand": [
+    "semitic-kw",
+    "semitic-kw"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 53,
+   "strand": [
+    "semitic-kw",
+    "unclear"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 63,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 120,
+   "strand": [
+    "egyptian",
+    "egyptian"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 149,
+   "strand": [
+    "egyptian",
+    "egyptian"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 313,
+   "strand": [
+    "egyptian",
+    "egyptian"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 323,
+   "strand": [
+    "egyptian",
+    "egyptian"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 374,
+   "strand": [
+    "egyptian",
+    "egyptian"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    true
+   ]
+  },
+  {
+   "set": 381,
+   "strand": [
+    "egyptian",
+    "egyptian"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 454,
+   "strand": [
+    "egyptian",
+    "egyptian"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 499,
+   "strand": [
+    "egyptian",
+    "egyptian"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 541,
+   "strand": [
+    "semitic-p",
+    "unclear"
+   ],
+   "read": [
+    true,
+    false
+   ],
+   "obeys": [
+    false,
+    null
+   ]
+  },
+  {
+   "set": 626,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 641,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 647,
+   "strand": [
+    "semitic-kw",
+    "semitic-kw"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 687,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 699,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 716,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 748,
+   "strand": [
+    "semitic-kw",
+    "semitic-kw"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 753,
+   "strand": [
+    "semitic-p",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 792,
+   "strand": [
+    "semitic-p",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 802,
+   "strand": [
+    "semitic-p",
+    "unclear"
+   ],
+   "read": [
+    true,
+    false
+   ],
+   "obeys": [
+    false,
+    null
+   ]
+  },
+  {
+   "set": 835,
+   "strand": [
+    "semitic-p",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 838,
+   "strand": [
+    "semitic-kw",
+    "semitic-kw"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 844,
+   "strand": [
+    "semitic-p",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 845,
+   "strand": [
+    "semitic-p",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 849,
+   "strand": [
+    "semitic-p",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 874,
+   "strand": [
+    "unclear",
+    "semitic-p"
+   ],
+   "read": [
+    false,
+    true
+   ],
+   "obeys": [
+    null,
+    true
+   ]
+  },
+  {
+   "set": 876,
+   "strand": [
+    "unclear",
+    "semitic-p"
+   ],
+   "read": [
+    false,
+    true
+   ],
+   "obeys": [
+    null,
+    true
+   ]
+  },
+  {
+   "set": 890,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 894,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 903,
+   "strand": [
+    "semitic-kw",
+    "semitic-kw"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 938,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 964,
+   "strand": [
+    "semitic-kw",
+    "unclear"
+   ],
+   "read": [
+    true,
+    false
+   ],
+   "obeys": [
+    false,
+    null
+   ]
+  },
+  {
+   "set": 980,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1028,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1041,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1053,
+   "strand": [
+    "semitic-p",
+    "unclear"
+   ],
+   "read": [
+    true,
+    false
+   ],
+   "obeys": [
+    false,
+    null
+   ]
+  },
+  {
+   "set": 1055,
+   "strand": [
+    "unclear",
+    "semitic-kw"
+   ],
+   "read": [
+    false,
+    true
+   ],
+   "obeys": [
+    null,
+    true
+   ]
+  },
+  {
+   "set": 1068,
+   "strand": [
+    "unclear",
+    "semitic-p"
+   ],
+   "read": [
+    false,
+    true
+   ],
+   "obeys": [
+    null,
+    false
+   ]
+  },
+  {
+   "set": 1075,
+   "strand": [
+    "semitic-kw",
+    "semitic-kw"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 1083,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1086,
+   "strand": [
+    "unclear",
+    "semitic-kw"
+   ],
+   "read": [
+    false,
+    true
+   ],
+   "obeys": [
+    null,
+    true
+   ]
+  },
+  {
+   "set": 1103,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1114,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1133,
+   "strand": [
+    "semitic-p",
+    "unclear"
+   ],
+   "read": [
+    true,
+    false
+   ],
+   "obeys": [
+    false,
+    null
+   ]
+  },
+  {
+   "set": 1137,
+   "strand": [
+    "semitic-kw",
+    "semitic-kw"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 1141,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1143,
+   "strand": [
+    "semitic-p",
+    "unclear"
+   ],
+   "read": [
+    true,
+    false
+   ],
+   "obeys": [
+    false,
+    null
+   ]
+  },
+  {
+   "set": 1161,
+   "strand": [
+    "semitic-p",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 1172,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1181,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1206,
+   "strand": [
+    "semitic-kw",
+    "semitic-kw"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 1212,
+   "strand": [
+    "semitic-kw",
+    "unclear"
+   ],
+   "read": [
+    true,
+    false
+   ],
+   "obeys": [
+    false,
+    null
+   ]
+  },
+  {
+   "set": 1218,
+   "strand": [
+    "semitic-p",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 1223,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1230,
+   "strand": [
+    "egyptian",
+    "unclear"
+   ],
+   "read": [
+    true,
+    false
+   ],
+   "obeys": [
+    false,
+    null
+   ]
+  },
+  {
+   "set": 1233,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1250,
+   "strand": [
+    "unclear",
+    "semitic-kw"
+   ],
+   "read": [
+    false,
+    true
+   ],
+   "obeys": [
+    null,
+    false
+   ]
+  },
+  {
+   "set": 1254,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1258,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1267,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1279,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1297,
+   "strand": [
+    "semitic-kw",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 1302,
+   "strand": [
+    "semitic-p",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 1309,
+   "strand": [
+    "semitic-p",
+    "unclear"
+   ],
+   "read": [
+    true,
+    false
+   ],
+   "obeys": [
+    false,
+    null
+   ]
+  },
+  {
+   "set": 1316,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1323,
+   "strand": [
+    "semitic-p",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 1341,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1362,
+   "strand": [
+    "unclear",
+    "semitic-p"
+   ],
+   "read": [
+    false,
+    true
+   ],
+   "obeys": [
+    null,
+    false
+   ]
+  },
+  {
+   "set": 1417,
+   "strand": [
+    "unclear",
+    "semitic-p"
+   ],
+   "read": [
+    false,
+    true
+   ],
+   "obeys": [
+    null,
+    true
+   ]
+  },
+  {
+   "set": 1428,
+   "strand": [
+    "unclear",
+    "semitic-p"
+   ],
+   "read": [
+    false,
+    true
+   ],
+   "obeys": [
+    null,
+    false
+   ]
+  },
+  {
+   "set": 1431,
+   "strand": [
+    "semitic-kw",
+    "semitic-kw"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 1434,
+   "strand": [
+    "unclear",
+    "semitic-p"
+   ],
+   "read": [
+    false,
+    true
+   ],
+   "obeys": [
+    null,
+    true
+   ]
+  },
+  {
+   "set": 1444,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  },
+  {
+   "set": 1465,
+   "strand": [
+    "semitic-kw",
+    "semitic-kw"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    false,
+    false
+   ]
+  },
+  {
+   "set": 1469,
+   "strand": [
+    "semitic-p",
+    "semitic-p"
+   ],
+   "read": [
+    true,
+    true
+   ],
+   "obeys": [
+    true,
+    true
+   ]
+  },
+  {
+   "set": 1511,
+   "strand": [
+    "unclear",
+    "unclear"
+   ],
+   "read": [
+    false,
+    false
+   ],
+   "obeys": [
+    null,
+    null
+   ]
+  }
+ ],
+ "config_sha256": "477d1c3346d922c8d557838aec6138f5ecf5951951cf5ad8b527c1563e53ae00",
+ "commit": "244db62a63bca78702de11968e9ad202434445d9"
+}
