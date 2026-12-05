@@ -207,9 +207,11 @@ def six(cfg: dict) -> dict:
 # ---------------------------------------------------------------- held-out library authors
 
 
-def heldout(cfg: dict) -> dict:
-    """Cross-register verification on BOM-30's held-out authors, all three encoders, the same
-    episodes; written to ``eval/heldout.json`` (ids and numbers)."""
+def heldout(cfg: dict, encs: dict[str, Path] | None = None, dest: Path | None = None,
+            new: str = "") -> dict:  # fmt: skip
+    """Cross-register verification on BOM-30's held-out authors, all three encoders (or ``encs``),
+    the same episodes; written to ``eval/heldout.json`` (or ``dest``; ids and numbers)."""
+    new = new or NEW
     v = ve.settings(cfg)
     dr = ve.Draws(cfg)
     vs = dr.verification_set("heldout", v["test_authors"], v["negatives_per_positive"], "test")
@@ -218,7 +220,7 @@ def heldout(cfg: dict) -> dict:
     res = {"items": len(items), "religious_items": int(rel.sum()), "encoders": {},
            "not_attempted": {}}  # fmt: skip
     scores = {}
-    for name, path in encoders(cfg).items():
+    for name, path in (encs or encoders(cfg)).items():
         try:
             enc = _load(path, cfg)
         except OSError as e:
@@ -250,21 +252,24 @@ def heldout(cfg: dict) -> dict:
             neg = np.array([float(za[i] @ zb[j]) for i in bi for j in vs["neg"][i]])
             pb.append(ve.auc(pos, neg))
         per_boot[name] = np.array(pb)
-    if NEW in per_boot:
+    if new in per_boot:
         res["auc_difference_by_author_resampling"] = {
-            f"{NEW}-{e}": [round(float(np.percentile(per_boot[NEW] - per_boot[e], p)), 4)
+            f"{new}-{e}": [round(float(np.percentile(per_boot[new] - per_boot[e], p)), 4)
                            for p in (2.5, 50, 97.5)]
-            for e in per_boot if e != NEW
+            for e in per_boot if e != new
         }  # fmt: skip
-    out(evaldir(cfg) / "heldout.json").write_text(json.dumps(res, indent=1) + "\n")
+    out(dest or evaldir(cfg) / "heldout.json").write_text(json.dumps(res, indent=1) + "\n")
     return res
 
 
 # ---------------------------------------------------------------- "none of these"
 
 
-def embed_nobody(cfg: dict) -> Path:
-    """The new encoder's episode vectors of the 400 units the ``eval.nobody`` pairs use."""
+def embed_nobody(cfg: dict, name: str = "", path: Path | None = None,
+                 ddir: Path | None = None) -> Path:  # fmt: skip
+    """The new encoder's (or ``name`` at ``path``'s) episode vectors of the 400 units the
+    ``eval.nobody`` pairs use, into ``ddir`` (default ``evaldir``)."""
+    name = name or NEW
     from tokenizers import Tokenizer
 
     from sweep.index import _read, episode_vectors
@@ -274,19 +279,19 @@ def embed_nobody(cfg: dict) -> Path:
     pairs = json.loads(NOBODY_PAIRS.read_text())
     units = sorted({f"calib_profile:{p['candidate']}" for p in pairs}
                    | {f"calib_query:{p['book']}:0" for p in pairs})  # fmt: skip
-    enc = _load(encoders(cfg)[NEW], cfg)
+    enc = _load(path or encoders(cfg)[NEW], cfg)
     tok = Tokenizer.from_file(str(TOKENIZER))
     vs = [episode_vectors(enc, tok.encode(" ".join(_read(u))).ids, s["passage_tokens"],
                           s["episode_passages"], ve.device())[0] for u in units]  # fmt: skip
-    p = out(evaldir(cfg) / f"nobody_{NEW}.npz")
+    p = out((ddir or evaldir(cfg)) / f"nobody_{name}.npz")
     np.savez(p, units=np.array(units), counts=np.array([len(v) for v in vs]),
              V=np.concatenate(vs))  # fmt: skip
     return p
 
 
-def _nobody_eps(cfg: dict, name: str) -> dict:
-    if name == NEW:
-        p = evaldir(cfg) / f"nobody_{NEW}.npz"
+def _nobody_eps(cfg: dict, name: str, ddir: Path | None = None) -> dict:
+    if name not in SWEEP_TAGS:
+        p = (ddir or evaldir(cfg)) / f"nobody_{name}.npz"
         if not p.exists():
             raise OSError(f"{p} missing")
         z = np.load(p)
@@ -301,19 +306,22 @@ def _nobody_eps(cfg: dict, name: str) -> dict:
     return eps
 
 
-def nobody(cfg: dict) -> dict:
-    """``eval.nobody``'s verifier for each encoder, all books and by genre group."""
+def nobody(cfg: dict, encs: dict[str, Path] | None = None, ddir: Path | None = None,
+           dest: Path | None = None) -> dict:  # fmt: skip
+    """``eval.nobody``'s verifier for each encoder (or ``encs``: the study's two by their sweep
+    vectors, any other embedded into ``ddir`` first), all books and by genre group."""
     from eval.nobody import verifier
     from sweep.episodes import padded, topk_scores
 
-    if not (evaldir(cfg) / f"nobody_{NEW}.npz").exists():
-        embed_nobody(cfg)
+    for name, path in (encs or {NEW: encoders(cfg)[NEW]}).items():
+        if name not in SWEEP_TAGS and not ((ddir or evaldir(cfg)) / f"nobody_{name}.npz").exists():
+            embed_nobody(cfg, name, path, ddir)
     pairs = json.loads(NOBODY_PAIRS.read_text())
     group = {r["author"]: r["genre"] for r in json.loads(COVERAGE.read_text())["records"]}
     res = {"pairs": len(pairs), "encoders": {}, "not_attempted": {}}
-    for name in encoders(cfg):
+    for name in encs or encoders(cfg):
         try:
-            eps = _nobody_eps(cfg, name)
+            eps = _nobody_eps(cfg, name, ddir)
         except OSError as e:
             res["not_attempted"][name] = str(e)
             continue
@@ -332,7 +340,7 @@ def nobody(cfg: dict) -> dict:
             if (t & k).any():
                 row[f"genre_{gg}"] = verifier(v[t & k], v[~t & k])
         res["encoders"][name] = row
-    out(evaldir(cfg) / "nobody.json").write_text(json.dumps(res, indent=1) + "\n")
+    out(dest or evaldir(cfg) / "nobody.json").write_text(json.dumps(res, indent=1) + "\n")
     return res
 
 

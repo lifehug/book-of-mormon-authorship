@@ -311,7 +311,8 @@ def vecdir(cfg: dict) -> Path:
     return ve.home(cfg) / "eval" / "more"
 
 
-def embed(cfg: dict, name: str, texts: dict | None = None, dest: Path | None = None) -> Path:
+def embed(cfg: dict, name: str, texts: dict | None = None, dest: Path | None = None,
+          path: Path | None = None) -> Path:  # fmt: skip
     """Every chunk of the extended set (or of ``texts``) under one encoder
     (``lab.twovoices_enc.embed``'s steps), written to ``dest`` (default ``vecdir/<name>.npz``)."""
     from tokenizers import Tokenizer
@@ -320,7 +321,7 @@ def embed(cfg: dict, name: str, texts: dict | None = None, dest: Path | None = N
     from timelocked_lm.release import TOKENIZER
 
     t, s = cfg["lab"]["two_voices"], cfg["style_embed"]
-    enc = vev._load(encoders(cfg)[name], cfg)
+    enc = vev._load(path or encoders(cfg)[name], cfg)
     if texts is None:
         _, texts = build(cfg)
     tok = Tokenizer.from_file(str(TOKENIZER))
@@ -341,8 +342,8 @@ def embed(cfg: dict, name: str, texts: dict | None = None, dest: Path | None = N
     return p
 
 
-def load(cfg: dict, name: str) -> dict:
-    p = vecdir(cfg) / f"{name}.npz"
+def load(cfg: dict, name: str, vdir: Path | None = None) -> dict:
+    p = (vdir or vecdir(cfg)) / f"{name}.npz"
     if not p.exists():
         raise OSError(f"{p} missing: run embed --encoder {name}")
     z = np.load(p)
@@ -445,8 +446,11 @@ def paired(zs: dict[str, dict], cfg: dict, subsets: dict[str, list[str]]) -> dic
     return res
 
 
-def score(cfg: dict) -> dict:
+def score(cfg: dict, encs: dict[str, Path] | None = None, vdir: Path | None = None) -> dict:
+    """Every encoder of ``encs`` (default: this module's) on the extended set, vectors from
+    ``vdir`` (default ``vecdir``)."""
     m = settings(cfg)
+    encs = encs or encoders(cfg)
     the_set, _ = build(cfg)
     groups = {w: r["group"] for w, r in the_set["writers"].items()}
     new = the_set["new_writers"]
@@ -464,16 +468,16 @@ def score(cfg: dict) -> dict:
         "writers": groups,
         "subsets": subsets,
         "settings": m,
-        "encoders": {k: str(p) for k, p in encoders(cfg).items()},
+        "encoders": {k: str(p) for k, p in encs.items()},
         "training_overlap": the_set["training_overlap"],
         "book_of_mormon": "not read or scored",
         "scores": {},
         "not_attempted": {},
     }
     zs = {}
-    for name in encoders(cfg):
+    for name in encs:
         try:
-            z = load(cfg, name)
+            z = load(cfg, name, vdir)
         except OSError as e:
             res["not_attempted"][name] = str(e)
             continue

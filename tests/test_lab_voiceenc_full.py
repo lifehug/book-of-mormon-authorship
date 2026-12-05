@@ -90,3 +90,38 @@ def test_snapshot_list_and_projection():
     # fetching behind training sets the time instead
     assert vp.projection(0.0, 2.0, 0, 1.0, 120, 150, tail_hours=0.0) == 2.0 * 5.0
     assert vp.spend({}) == 0.0
+
+
+def test_kept_step_is_the_last_kept_snapshot():
+    from lab import voiceenc_full_eval as vfe
+
+    lines = ['{"step": 0, "validation_auc": 0.8}', '{"step": 250, "kept": true}',
+             '{"step": 251, "loss": 1.0}', '{"step": 500, "kept": true}',
+             '{"step": 750}']  # fmt: skip
+    assert vfe.kept_step(lines) == 500
+    assert vfe.kept_step(['{"step": 1}']) is None
+
+
+def test_verdict_reads_the_never_seen_interval():
+    from lab import voiceenc_full_eval as vfe
+
+    def sc(ns, six, w):
+        return {
+            "cross_voice_macro": {"never_seen": ns, "six": six},
+            "known_answer": {"cosine": {"prophetic": {"macro": w}, "ordinary": {"macro": w}}},
+        }
+
+    more = {"scores": {"bom30": sc(0.66, 0.70, 0.9), "v2": sc(0.73, 0.75, 0.9),
+                       "k": sc(0.80, 0.80, 0.9)},
+            "paired": {"difference_from_v2": {"k": {"never_seen": [0.01, 0.07, 0.12],
+                                                    "six": [0.01, 0.05, 0.09]}}}}  # fmt: skip
+    held = {"encoders": {"v2": {"all": {"auc": 0.81}}, "k": {"all": {"auc": 0.82}}}}
+    nob = {"encoders": {"v2": {"all": {"auc": 0.955}}, "k": {"all": {"auc": 0.95}}}}
+    cfg = {"lab": {"voice_encoder": {"within_voice_tolerance": 0.03}}}
+    v = vfe.verdict(more, held, nob, "k", cfg)
+    assert v["never_seen_vs_v2"] == "yes" and v["gain"] and v["mac_rule"]["A"]
+    more["paired"]["difference_from_v2"]["k"]["never_seen"] = [-0.01, 0.07, 0.12]
+    assert vfe.verdict(more, held, nob, "k", cfg)["never_seen_vs_v2"] == "cannot tell"
+    more["scores"]["k"]["cross_voice_macro"]["never_seen"] = 0.70
+    v = vfe.verdict(more, held, nob, "k", cfg)
+    assert v["never_seen_vs_v2"] == "no" and not v["gain"]
