@@ -288,7 +288,10 @@ def load_scan(cfg: dict) -> dict[str, dict]:
     if path.exists():
         for line in path.read_text().splitlines():
             if line.strip():
-                r = json.loads(line)
+                try:
+                    r = json.loads(line)
+                except json.JSONDecodeError:
+                    continue  # a line cut by a stopped scan: that work is read again
                 got[r["work_id"]] = r
     return got
 
@@ -1212,6 +1215,31 @@ def fresh_samples(cfg4: dict, rows: list[dict], scan: dict, only: list[str], see
     return samples, counts
 
 
+def sample_works(rows: list[dict], d: dict, n: int, seed: int) -> list[dict]:
+    """A seeded sample of ``n`` non-reprint works per era: the precision questions are drawn from
+    these, so the reading can start before the whole library is rescanned (two-stage sample)."""
+    got = []
+    for e in d["eras"]:
+        pool = [r for r in rows if r["era"] == e and not r["reprint"]]
+        rng = np.random.default_rng([seed, key_seed(f"works:{e}")])
+        got += [pool[i] for i in sorted(rng.choice(len(pool), min(n, len(pool)), replace=False))]
+    return got
+
+
+def era_hit_counts(rows: list[dict], scan: dict, d: dict) -> dict:
+    """Rule hits per topic and era in non-reprint works (the library's recall side)."""
+    names = list(d["topics"])
+    counts: Counter = Counter()
+    for r in rows:
+        rec = scan.get(r["work_id"], {})
+        if r["reprint"] or rec.get("state") != "done":
+            continue
+        for h in rec["hits"]:
+            for ti in h[1:]:
+                counts[f"{names[ti]}:{r['era']}"] += 1
+    return {f"{t}:{e}": counts[f"{t}:{e}"] for t in names for e in d["eras"]}
+
+
 def hits_total(counts: dict, topic: str) -> int:
     return sum(v for k, v in counts.items() if k.split(":")[0] == topic)
 
@@ -1237,8 +1265,15 @@ def precision_v4_table(cfg: dict, v3: dict, new: dict, counts3: dict, counts4: d
     return {"topics": rows, "passing": passing, "dropped": [t for t in rows if t not in passing]}
 
 
-def precision_v4_score(cfg: dict) -> int:
+def precision_v4_score(cfg: dict, rows: list[dict]) -> int:
+    """Precision of the rewritten rules from the fresh reading; hits from the whole v4 scan."""
     d = settings(cfg)
+    c4 = cfg_v4(cfg)
+    scan4 = load_scan(c4)
+    st = scan_state(rows, scan4)
+    if st.get("done", 0) < len(rows) - st.get("unreadable", 0):
+        raise SystemExit(f"the whole-library v4 scan is not finished ({st}); run `scan-v4`")
+    counts4 = era_hit_counts(rows, scan4, settings(c4))
     jobs = read_jsonl(V4_JOBS)
     res, bad = precision_report(jobs, read_jsonl(V4_ANSWERS), d)
     out(LOGS / "debates3_precision_v4_unparsed.jsonl").write_text(
@@ -1246,13 +1281,13 @@ def precision_v4_score(cfg: dict) -> int:
     path = OUT / "precision_v4.json"
     old = json.loads(path.read_text()) if path.exists() else {}
     v3 = json.loads((OUT / "precision_v3.json").read_text())
-    tab = precision_v4_table(cfg, v3, res["topics"], v3["hits_by_topic_era"],
-                             old.get("hits_by_topic_era", {}))  # fmt: skip
-    keep = {k: old[k] for k in ("samples", "hits_by_topic_era", "rules_hash") if k in old}
+    tab = precision_v4_table(cfg, v3, res["topics"], v3["hits_by_topic_era"], counts4)
+    keep = {k: old[k] for k in ("samples", "rules_hash", "works_per_era", "sample_scan",
+                                "hits_in_sampled_works") if k in old}  # fmt: skip
     full = {"post_hoc": POST_HOC, **keep, "judging": res["judging"], "models": res["models"],
             "counts": res["counts"], "complete": res["complete"],
             "precision_min": d["precision_min"], "min_rule_hits": v4(cfg)["min_rule_hits"],
-            **tab}  # fmt: skip
+            "hits_by_topic_era": counts4, "scan": st, **tab}  # fmt: skip
     write(path, stamp(full, cfg))
     print(json.dumps({"counts": res["counts"], "passing": tab["passing"],
                       "precision": {t: r["precision_v4"] for t, r in tab["topics"].items()}},
@@ -1264,10 +1299,12 @@ def check_v4(cfg: dict, rows: list[dict], which: str) -> dict:
     """Part A's known-answer check rerun with the v4 rules that pass (``which`` = passing) or with
     all 39 (``all``, descriptive). Every bar and setting is the third design's; the heresy-catalogue
     group is the third design's own (chosen by step 1's rules)."""
-    pv = json.loads((OUT / "precision_v4.json").read_text())
-    if not pv.get("complete"):
-        raise SystemExit("the v4 precision reading is not complete")
-    names = pv["passing"] if which == "passing" else list(v4(cfg)["topics"])
+    names = list(v4(cfg)["topics"])
+    if which == "passing":
+        pv = json.loads((OUT / "precision_v4.json").read_text())
+        if not pv.get("complete") or "passing" not in pv:
+            raise SystemExit("the v4 precision reading is not complete")
+        names = pv["passing"]
     c4 = cfg_v4(cfg, names)
     scan = load_scan(c4)
     st = scan_state(rows, scan)
@@ -1331,6 +1368,11 @@ def pick_reference(v4_pos: list[int], v3_pos: list[int], is_opp: list[bool], n: 
     return sorted(take)
 
 
+def first_group(groups: list) -> str:
+    g = groups[0]
+    return g if isinstance(g, str) else g[0]
+
+
 def partb_jobs(cfg: dict, rows: list[dict]) -> dict:
     """Part B's questions: reference works, the book, and each era (private; quotes passages)."""
     from semantic.search import bom_queries
@@ -1376,9 +1418,13 @@ def partb_jobs(cfg: dict, rows: list[dict]) -> dict:
                     )
     bq = [x for x in bom_queries(s["passage_words"]) if x["words"] >= s["min_passage_words"]
           and x["kjv_share"] <= s["max_query_kjv_share"]]  # fmt: skip
+    t3, t4 = d["topics"], v4(cfg)["topics"]
+    vog = [re.compile(x["re"]) for x in v4(cfg)["vogel"]["markers"].values()]
     for q in qs:
-        ti = names.index(q)
-        pos = [i for i, x in enumerate(bq) if ti in topics_of(norm(x["text"]), c4, d["min_hits"])]
+        r3, r4 = re.compile(first_group(t3[q])), re.compile(first_group(t4[q]))
+        low = [norm(x["text"]) for x in bq]
+        pos = [i for i, p in enumerate(low) if r3.search(p) or r4.search(p)
+               or (q in pb["book_vogel"] and any(v.search(p) for v in vog))]  # fmt: skip
         rng = np.random.default_rng([seed, key_seed(f"book:{q}")])
         take = sorted(rng.choice(pos, min(pb["book_passages"], len(pos)), replace=False).tolist()) \
             if pos else []  # fmt: skip
@@ -1635,11 +1681,15 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("cmd", choices=cmds)
     ap.add_argument("--passing", action="store_true", help="scan-v4: only the rules that pass")
     ap.add_argument("--all", action="store_true", help="check-v4: all 39 v4 rules (descriptive)")
+    ap.add_argument(
+        "--sample-works",
+        type=int,
+        default=0,
+        help="scan-v4, precision-v4: only a seeded sample of N works per era",
+    )
     a = ap.parse_args(argv)
     cfg = config.load()
     d = settings(cfg)
-    if a.cmd == "precision-v4-score":
-        return precision_v4_score(cfg)
     if a.cmd == "partb-score":
         return partb_score(cfg)
     if a.cmd == "precision-score":
@@ -1667,24 +1717,32 @@ def main(argv: list[str] | None = None) -> int:
         write(OUT / "campbell_topics_v3.json", stamp(camp, cfg))
         return 0
     rows = library_rows(cfg)
+    if a.cmd == "precision-v4-score":
+        return precision_v4_score(cfg, rows)
     if a.cmd == "scan-v4":
         names = None
         if a.passing:
             names = json.loads((OUT / "precision_v4.json").read_text())["passing"]
-        scan = scan_library(cfg_v4(cfg, names), rows)
-        print(json.dumps(scan_state(rows, scan)))
+        some = sample_works(rows, d, a.sample_works, v4(cfg)["seed"]) if a.sample_works else rows
+        scan = scan_library(cfg_v4(cfg, names), some)
+        print(json.dumps(scan_state(some, scan)))
         return 0
     if a.cmd == "precision-v4":
         c4 = cfg_v4(cfg)
         scan4 = load_scan(c4)
+        some = sample_works(rows, d, a.sample_works, v4(cfg)["seed"]) if a.sample_works else rows
+        st = scan_state(some, scan4)
+        if st.get("done", 0) < len(some) - st.get("unreadable", 0):
+            raise SystemExit(f"the v4 scan of these works is not finished ({st})")
         seen = {j["id"] for j in read_jsonl(PRECISION_JOBS)}
-        samples, counts = fresh_samples(c4, rows, scan4, rewritten(cfg), v4(cfg)["seed"], seen)
+        samples, counts = fresh_samples(c4, some, scan4, rewritten(cfg), v4(cfg)["seed"], seen)
         out(V4 / "precision_samples_v4.jsonl").write_text(
             "".join(json.dumps(x) + "\n" for x in samples))  # fmt: skip
         jobs = [{"id": x["id"], "prompt": judge_prompt(x["topic"], x["text"])} for x in samples]
         out(V4_JOBS).write_text("".join(json.dumps(j) + "\n" for j in jobs))
         write(OUT / "precision_v4.json", stamp({"post_hoc": POST_HOC, "samples": len(samples),
-              "rules_hash": rules_hash(c4), "hits_by_topic_era": counts,
+              "rules_hash": rules_hash(c4), "works_per_era": a.sample_works or "all",
+              "sample_scan": st, "hits_in_sampled_works": counts,
               "judged": "not run"}, cfg))  # fmt: skip
         return 0
     if a.cmd == "check-v4":

@@ -3520,6 +3520,8 @@ lab:                              # the research lab (exploratory tooling; reads
       reference_passages: 15       # per reference work, at most
       opponent_passages: 5         # of which at most this many look like they report an opponent
       book_passages: 40            # book passages per question at most (King James passages dropped, as Part A)
+      book_pool: loose             # addendum 2 (before any Part B answer): the book's pool is every passage where the first term group of the v3 or v4 rule matches once (the strict rules caught 0-5)
+      book_vogel: [universal_salvation]  # and, for these questions, every passage carrying one of Vogel's nineteen markers
       era_passages: 20             # per question and era, from non-reprint works of the rule set
       opponent: '\bobject(ion|ions|ed|eth|s)?\b|\bthey (say|said|tell|affirm|hold|argue|plead|urge|object|will say)\b|\bsay they\b|\bsaith he\b|\bsays he\b|\b(our|his|their|the) (adversar|opponent)|\bit (is|was|will be|may be) (said|objected|urged|alleged)|\banswer(ed)?\b|\bpretend'
       references:

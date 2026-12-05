@@ -1,0 +1,6140 @@
+{
+ "post_hoc": "post hoc: rules rewritten once after reading the 2026-12-03 precision answers (card 2026-12-04-debates-whats-left)",
+ "which": "all",
+ "topics": [
+  "infant_baptism",
+  "ordination",
+  "trinity",
+  "regeneration",
+  "repentance",
+  "justification",
+  "fall_of_man",
+  "atonement",
+  "transubstantiation",
+  "fasting",
+  "penance",
+  "church_government",
+  "religious_experience",
+  "call_to_ministry",
+  "general_resurrection",
+  "eternal_punishment",
+  "who_may_baptize",
+  "freemasonry",
+  "republican_government",
+  "rights_of_man",
+  "universal_salvation",
+  "free_will_predestination",
+  "paid_clergy",
+  "revelation_ceased",
+  "gathering_israel",
+  "millennium",
+  "antitrinitarian",
+  "inner_light",
+  "popery",
+  "sabbath",
+  "oaths_war",
+  "soul_state",
+  "deism_infidelity",
+  "temperance",
+  "missions_bible_societies",
+  "revivals",
+  "slavery",
+  "marriage_divorce",
+  "lay_preaching"
+ ],
+ "scan": {
+  "works": 31901,
+  "done": 31901
+ },
+ "known_answer": {
+  "groups": {
+   "decoy2_heresy_catalogues": {
+    "texts": [
+     {
+      "work_id": "tcp:A54528",
+      "year": 1645,
+      "era": "E1",
+      "source": "tcp",
+      "died": null,
+      "topic_passages": 113,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.9,
+       "E2": 0.1,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.3551,
+       "E2": 0.3742,
+       "E3": 0.4138,
+       "E4": 0.4436,
+       "E5": 0.4212,
+       "E6": 0.4391
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0828,
+      "gap_e6_range": [
+       -0.1213,
+       -0.0513
+      ]
+     },
+     {
+      "work_id": "tcp:A64057",
+      "year": 1647,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1667,
+      "topic_passages": 322,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.55,
+      "nearest_share": {
+       "E1": 0.55,
+       "E2": 0.05,
+       "E3": 0.4,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6742,
+       "E2": 0.7009,
+       "E3": 0.6747,
+       "E4": 0.7416,
+       "E5": 0.7393,
+       "E6": 0.7341
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.07,
+      "gap_e6_range": [
+       -0.089,
+       -0.0487
+      ]
+     },
+     {
+      "work_id": "tcp:A90866",
+      "year": 1655,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1670,
+      "topic_passages": 214,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 0.65,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.1,
+       "E5": 0.25,
+       "E6": 0.65
+      },
+      "median_distance": {
+       "E1": 0.6256,
+       "E2": 0.5958,
+       "E3": 0.6056,
+       "E4": 0.576,
+       "E5": 0.5639,
+       "E6": 0.5549
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 0.85,
+      "gap_e6_median": 0.0164,
+      "gap_e6_range": [
+       -0.0198,
+       0.0429
+      ]
+     },
+     {
+      "work_id": "tcp:A41483",
+      "year": 1659,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1665,
+      "topic_passages": 84,
+      "with_replacement": true,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6761,
+       "E2": 0.687,
+       "E3": 0.636,
+       "E4": 0.6939,
+       "E5": 0.6698,
+       "E6": 0.693
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0588,
+      "gap_e6_range": [
+       -0.0874,
+       -0.0433
+      ]
+     },
+     {
+      "work_id": "tcp:A85957",
+      "year": 1657,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1670,
+      "topic_passages": 44,
+      "with_replacement": true,
+      "placed": "E1",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.9,
+       "E2": 0.0,
+       "E3": 0.1,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5372,
+       "E2": 0.5954,
+       "E3": 0.5504,
+       "E4": 0.5962,
+       "E5": 0.5853,
+       "E6": 0.6026
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0682,
+      "gap_e6_range": [
+       -0.1149,
+       -0.0361
+      ]
+     },
+     {
+      "work_id": "tcp:A30572",
+      "year": 1652,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1646,
+      "topic_passages": 143,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.8,
+      "nearest_share": {
+       "E1": 0.1,
+       "E2": 0.8,
+       "E3": 0.0,
+       "E4": 0.1,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4687,
+       "E2": 0.4469,
+       "E3": 0.519,
+       "E4": 0.4681,
+       "E5": 0.4855,
+       "E6": 0.4967
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0482,
+      "gap_e6_range": [
+       -0.0918,
+       -0.0017
+      ]
+     },
+     {
+      "work_id": "tcp:A86457",
+      "year": 1650,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1661,
+      "topic_passages": 158,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.95,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5316,
+       "E2": 0.489,
+       "E3": 0.6054,
+       "E4": 0.591,
+       "E5": 0.5975,
+       "E6": 0.6123
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.118,
+      "gap_e6_range": [
+       -0.1704,
+       -0.0673
+      ]
+     },
+     {
+      "work_id": "tcp:A81339",
+      "year": 1644,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1644,
+      "topic_passages": 56,
+      "with_replacement": true,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6388,
+       "E2": 0.6003,
+       "E3": 0.7087,
+       "E4": 0.6907,
+       "E5": 0.6883,
+       "E6": 0.6998
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0971,
+      "gap_e6_range": [
+       -0.1429,
+       -0.0626
+      ]
+     },
+     {
+      "work_id": "tcp:A42583",
+      "year": 1659,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1665,
+      "topic_passages": 96,
+      "with_replacement": true,
+      "placed": "E3",
+      "placed_share": 0.4,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.05,
+       "E3": 0.4,
+       "E4": 0.05,
+       "E5": 0.3,
+       "E6": 0.15
+      },
+      "median_distance": {
+       "E1": 0.5093,
+       "E2": 0.5065,
+       "E3": 0.4807,
+       "E4": 0.5018,
+       "E5": 0.4866,
+       "E6": 0.4859
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 0.2,
+      "gap_e6_median": -0.0188,
+      "gap_e6_range": [
+       -0.0448,
+       0.0282
+      ]
+     },
+     {
+      "work_id": "tcp:A77501",
+      "year": 1659,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1665,
+      "topic_passages": 73,
+      "with_replacement": true,
+      "placed": "E5",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.2,
+       "E4": 0.15,
+       "E5": 0.5,
+       "E6": 0.15
+      },
+      "median_distance": {
+       "E1": 0.5569,
+       "E2": 0.5794,
+       "E3": 0.5152,
+       "E4": 0.5224,
+       "E5": 0.4995,
+       "E6": 0.5134
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 0.3,
+      "gap_e6_median": -0.0103,
+      "gap_e6_range": [
+       -0.0509,
+       0.0171
+      ]
+     },
+     {
+      "work_id": "tcp:A96181",
+      "year": 1654,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1676,
+      "topic_passages": 47,
+      "with_replacement": true,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6768,
+       "E2": 0.6894,
+       "E3": 0.6289,
+       "E4": 0.6583,
+       "E5": 0.6602,
+       "E6": 0.6705
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0447,
+      "gap_e6_range": [
+       -0.0563,
+       -0.0125
+      ]
+     },
+     {
+      "work_id": "tcp:A90658",
+      "year": 1645,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1644,
+      "topic_passages": 123,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.45,
+      "nearest_share": {
+       "E1": 0.15,
+       "E2": 0.1,
+       "E3": 0.3,
+       "E4": 0.0,
+       "E5": 0.45,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5873,
+       "E2": 0.6025,
+       "E3": 0.5884,
+       "E4": 0.6104,
+       "E5": 0.5817,
+       "E6": 0.6123
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.05,
+      "gap_e6_median": -0.0311,
+      "gap_e6_range": [
+       -0.0493,
+       0.0038
+      ]
+     },
+     {
+      "work_id": "tcp:A65753",
+      "year": 1647,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1648,
+      "topic_passages": 107,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.0,
+       "E3": 0.5,
+       "E4": 0.1,
+       "E5": 0.2,
+       "E6": 0.15
+      },
+      "median_distance": {
+       "E1": 0.6348,
+       "E2": 0.6569,
+       "E3": 0.6134,
+       "E4": 0.6285,
+       "E5": 0.6244,
+       "E6": 0.63
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.15,
+      "gap_e6_median": -0.0194,
+      "gap_e6_range": [
+       -0.0294,
+       0.0169
+      ]
+     },
+     {
+      "work_id": "tcp:A61453",
+      "year": 1656,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1678,
+      "topic_passages": 148,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.15,
+       "E2": 0.85,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5947,
+       "E2": 0.5727,
+       "E3": 0.6725,
+       "E4": 0.6445,
+       "E5": 0.663,
+       "E6": 0.6796
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1033,
+      "gap_e6_range": [
+       -0.1499,
+       -0.0661
+      ]
+     },
+     {
+      "work_id": "tcp:A41106",
+      "year": 1646,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1640,
+      "topic_passages": 40,
+      "with_replacement": true,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5335,
+       "E2": 0.5275,
+       "E3": 0.4624,
+       "E4": 0.5361,
+       "E5": 0.5257,
+       "E6": 0.547
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0952,
+      "gap_e6_range": [
+       -0.1301,
+       -0.0435
+      ]
+     },
+     {
+      "work_id": "tcp:A76157",
+      "year": 1658,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1691,
+      "topic_passages": 105,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.25,
+       "E2": 0.2,
+       "E3": 0.5,
+       "E4": 0.05,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4598,
+       "E2": 0.4695,
+       "E3": 0.4549,
+       "E4": 0.4794,
+       "E5": 0.4781,
+       "E6": 0.5175
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0626,
+      "gap_e6_range": [
+       -0.097,
+       -0.0282
+      ]
+     },
+     {
+      "work_id": "tcp:A76080",
+      "year": 1645,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1654,
+      "topic_passages": 150,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.8,
+      "nearest_share": {
+       "E1": 0.8,
+       "E2": 0.1,
+       "E3": 0.1,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5867,
+       "E2": 0.6212,
+       "E3": 0.6012,
+       "E4": 0.6392,
+       "E5": 0.6595,
+       "E6": 0.6656
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0824,
+      "gap_e6_range": [
+       -0.1104,
+       -0.0519
+      ]
+     },
+     {
+      "work_id": "tcp:B01867",
+      "year": 1648,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1646,
+      "topic_passages": 26,
+      "with_replacement": true,
+      "placed": "E3",
+      "placed_share": 0.3,
+      "nearest_share": {
+       "E1": 0.3,
+       "E2": 0.15,
+       "E3": 0.3,
+       "E4": 0.15,
+       "E5": 0.1,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5675,
+       "E2": 0.5787,
+       "E3": 0.5643,
+       "E4": 0.5679,
+       "E5": 0.586,
+       "E6": 0.5937
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0367,
+      "gap_e6_range": [
+       -0.0546,
+       -0.0072
+      ]
+     },
+     {
+      "work_id": "tcp:A57529",
+      "year": 1642,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1652,
+      "topic_passages": 32,
+      "with_replacement": true,
+      "placed": "E2",
+      "placed_share": 0.75,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.75,
+       "E3": 0.0,
+       "E4": 0.15,
+       "E5": 0.0,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.5344,
+       "E2": 0.5046,
+       "E3": 0.5401,
+       "E4": 0.5106,
+       "E5": 0.5278,
+       "E6": 0.5442
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.05,
+      "gap_e6_median": -0.0393,
+      "gap_e6_range": [
+       -0.092,
+       0.0026
+      ]
+     },
+     {
+      "work_id": "tcp:A34674",
+      "year": 1655,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1652,
+      "topic_passages": 40,
+      "with_replacement": true,
+      "placed": "E3",
+      "placed_share": 0.65,
+      "nearest_share": {
+       "E1": 0.35,
+       "E2": 0.0,
+       "E3": 0.65,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5726,
+       "E2": 0.6164,
+       "E3": 0.566,
+       "E4": 0.6404,
+       "E5": 0.6471,
+       "E6": 0.6539
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.089,
+      "gap_e6_range": [
+       -0.1108,
+       -0.0706
+      ]
+     }
+    ],
+    "scored": 20,
+    "drawn": 20,
+    "placed": {
+     "E1": 4,
+     "E6": 1,
+     "E3": 8,
+     "E2": 5,
+     "E5": 2
+    },
+    "early": 9,
+    "early_rate": 0.45,
+    "in_e6": 1,
+    "passed": false
+   },
+   "E1": {
+    "texts": [
+     {
+      "work_id": "tcp:A51424",
+      "year": 1656,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1659,
+      "topic_passages": 758,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6373,
+       "E2": 0.5981,
+       "E3": 0.6949,
+       "E4": 0.6735,
+       "E5": 0.665,
+       "E6": 0.6763
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0793,
+      "gap_e6_range": [
+       -0.114,
+       -0.056
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A86506",
+      "year": 1646,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1678,
+      "topic_passages": 335,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.4,
+      "nearest_share": {
+       "E1": 0.4,
+       "E2": 0.05,
+       "E3": 0.15,
+       "E4": 0.0,
+       "E5": 0.35,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.7257,
+       "E2": 0.7443,
+       "E3": 0.7175,
+       "E4": 0.742,
+       "E5": 0.717,
+       "E6": 0.7408
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.1,
+      "gap_e6_median": -0.0219,
+      "gap_e6_range": [
+       -0.0426,
+       0.0177
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A32802",
+      "year": 1643,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1665,
+      "topic_passages": 122,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.3,
+       "E3": 0.0,
+       "E4": 0.15,
+       "E5": 0.05,
+       "E6": 0.5
+      },
+      "median_distance": {
+       "E1": 0.5802,
+       "E2": 0.5513,
+       "E3": 0.6017,
+       "E4": 0.553,
+       "E5": 0.5622,
+       "E6": 0.5417
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 0.55,
+      "gap_e6_median": 0.0016,
+      "gap_e6_range": [
+       -0.0494,
+       0.032
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A91909",
+      "year": 1654,
+      "era": "E1",
+      "source": "tcp",
+      "died": null,
+      "topic_passages": 105,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.95,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6108,
+       "E2": 0.5766,
+       "E3": 0.6907,
+       "E4": 0.6656,
+       "E5": 0.6699,
+       "E6": 0.6835
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.107,
+      "gap_e6_range": [
+       -0.1518,
+       -0.0483
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A64135",
+      "year": 1648,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1667,
+      "topic_passages": 473,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.8,
+      "nearest_share": {
+       "E1": 0.8,
+       "E2": 0.2,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5316,
+       "E2": 0.5663,
+       "E3": 0.5615,
+       "E4": 0.6189,
+       "E5": 0.6284,
+       "E6": 0.6333
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1032,
+      "gap_e6_range": [
+       -0.1308,
+       -0.056
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A40196",
+      "year": 1659,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1691,
+      "topic_passages": 470,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.75,
+      "nearest_share": {
+       "E1": 0.75,
+       "E2": 0.25,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4604,
+       "E2": 0.4637,
+       "E3": 0.5031,
+       "E4": 0.5344,
+       "E5": 0.5251,
+       "E6": 0.5362
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0798,
+      "gap_e6_range": [
+       -0.124,
+       -0.0547
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A26886",
+      "year": 1658,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1691,
+      "topic_passages": 239,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.8,
+      "nearest_share": {
+       "E1": 0.1,
+       "E2": 0.0,
+       "E3": 0.8,
+       "E4": 0.0,
+       "E5": 0.1,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5203,
+       "E2": 0.5495,
+       "E3": 0.4978,
+       "E4": 0.5732,
+       "E5": 0.5309,
+       "E6": 0.5808
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0796,
+      "gap_e6_range": [
+       -0.1113,
+       -0.0535
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A94797",
+      "year": 1649,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1669,
+      "topic_passages": 104,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.15,
+       "E2": 0.85,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.461,
+       "E2": 0.4402,
+       "E3": 0.5311,
+       "E4": 0.5163,
+       "E5": 0.5087,
+       "E6": 0.5164
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0752,
+      "gap_e6_range": [
+       -0.1337,
+       -0.0227
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A84011",
+      "year": 1654,
+      "era": "E1",
+      "source": "tcp",
+      "died": null,
+      "topic_passages": 154,
+      "with_replacement": false,
+      "placed": "E4",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 1.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.7625,
+       "E2": 0.7697,
+       "E3": 0.7549,
+       "E4": 0.7145,
+       "E5": 0.751,
+       "E6": 0.7597
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0506,
+      "gap_e6_range": [
+       -0.08,
+       -0.0143
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A60254",
+      "year": 1659,
+      "era": "E1",
+      "source": "tcp",
+      "died": null,
+      "topic_passages": 183,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5802,
+       "E2": 0.5942,
+       "E3": 0.5235,
+       "E4": 0.6114,
+       "E5": 0.5803,
+       "E6": 0.6055
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0841,
+      "gap_e6_range": [
+       -0.1104,
+       -0.0613
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A46991",
+      "year": 1653,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1640,
+      "topic_passages": 351,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5505,
+       "E2": 0.4969,
+       "E3": 0.6303,
+       "E4": 0.5958,
+       "E5": 0.5959,
+       "E6": 0.6094
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1149,
+      "gap_e6_range": [
+       -0.1621,
+       -0.0439
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A86099",
+      "year": 1652,
+      "era": "E1",
+      "source": "tcp",
+      "died": null,
+      "topic_passages": 128,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.95,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5842,
+       "E2": 0.5553,
+       "E3": 0.6709,
+       "E4": 0.6581,
+       "E5": 0.662,
+       "E6": 0.6763
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1177,
+      "gap_e6_range": [
+       -0.1681,
+       -0.0619
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A42483",
+      "year": 1659,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1662,
+      "topic_passages": 632,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.9,
+       "E2": 0.1,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5541,
+       "E2": 0.5794,
+       "E3": 0.5879,
+       "E4": 0.6378,
+       "E5": 0.6483,
+       "E6": 0.6479
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1113,
+      "gap_e6_range": [
+       -0.1401,
+       -0.063
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A47202",
+      "year": 1641,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1641,
+      "topic_passages": 248,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.1,
+       "E2": 0.85,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.6457,
+       "E2": 0.6267,
+       "E3": 0.6816,
+       "E4": 0.672,
+       "E5": 0.6694,
+       "E6": 0.6713
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.05,
+      "gap_e6_median": -0.0278,
+      "gap_e6_range": [
+       -0.0787,
+       0.0001
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A44247",
+      "year": 1658,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1660,
+      "topic_passages": 145,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.1,
+       "E2": 0.9,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4106,
+       "E2": 0.3862,
+       "E3": 0.4495,
+       "E4": 0.449,
+       "E5": 0.4517,
+       "E6": 0.4793
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.093,
+      "gap_e6_range": [
+       -0.1411,
+       -0.0522
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A50050",
+      "year": 1650,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1671,
+      "topic_passages": 192,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.95,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.2787,
+       "E2": 0.2466,
+       "E3": 0.3314,
+       "E4": 0.376,
+       "E5": 0.3642,
+       "E6": 0.3991
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.153,
+      "gap_e6_range": [
+       -0.1816,
+       -0.1003
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A57976",
+      "year": 1642,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1661,
+      "topic_passages": 233,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.85,
+       "E2": 0.15,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5226,
+       "E2": 0.5656,
+       "E3": 0.5705,
+       "E4": 0.6408,
+       "E5": 0.6345,
+       "E6": 0.6428
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1224,
+      "gap_e6_range": [
+       -0.143,
+       -0.0811
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A74916",
+      "year": 1658,
+      "era": "E1",
+      "source": "tcp",
+      "died": null,
+      "topic_passages": 158,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4384,
+       "E2": 0.4657,
+       "E3": 0.3965,
+       "E4": 0.4896,
+       "E5": 0.4798,
+       "E6": 0.4848
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0854,
+      "gap_e6_range": [
+       -0.1339,
+       -0.063
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A25404",
+      "year": 1650,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1626,
+      "topic_passages": 152,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 0.45,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.1,
+       "E3": 0.0,
+       "E4": 0.25,
+       "E5": 0.2,
+       "E6": 0.45
+      },
+      "median_distance": {
+       "E1": 0.565,
+       "E2": 0.5658,
+       "E3": 0.5808,
+       "E4": 0.5593,
+       "E5": 0.5576,
+       "E6": 0.5589
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 0.55,
+      "gap_e6_median": 0.0011,
+      "gap_e6_range": [
+       -0.0397,
+       0.0295
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A57982",
+      "year": 1652,
+      "era": "E1",
+      "source": "tcp",
+      "died": 1661,
+      "topic_passages": 139,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5341,
+       "E2": 0.5657,
+       "E3": 0.4814,
+       "E4": 0.5741,
+       "E5": 0.5592,
+       "E6": 0.5925
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1157,
+      "gap_e6_range": [
+       -0.1345,
+       -0.0893
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     }
+    ],
+    "scored": 20,
+    "drawn": 20,
+    "placed": {
+     "E2": 8,
+     "E1": 5,
+     "E6": 2,
+     "E3": 4,
+     "E4": 1
+    },
+    "own": 5,
+    "own_rate": 0.25,
+    "own_or_adjacent": 13,
+    "own_or_adjacent_rate": 0.65,
+    "chance_own": 0.167,
+    "passed": false
+   },
+   "E2": {
+    "texts": [
+     {
+      "work_id": "tcp:A26965",
+      "year": 1679,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1691,
+      "topic_passages": 115,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.6,
+      "nearest_share": {
+       "E1": 0.6,
+       "E2": 0.4,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4738,
+       "E2": 0.4893,
+       "E3": 0.5088,
+       "E4": 0.5366,
+       "E5": 0.5312,
+       "E6": 0.5475
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0794,
+      "gap_e6_range": [
+       -0.1077,
+       -0.0392
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A41681",
+      "year": 1677,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1678,
+      "topic_passages": 250,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5688,
+       "E2": 0.519,
+       "E3": 0.6274,
+       "E4": 0.5925,
+       "E5": 0.5871,
+       "E6": 0.5987
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.087,
+      "gap_e6_range": [
+       -0.1419,
+       -0.0101
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A41017",
+      "year": 1660,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1645,
+      "topic_passages": 126,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.4,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.15,
+       "E3": 0.25,
+       "E4": 0.05,
+       "E5": 0.4,
+       "E6": 0.15
+      },
+      "median_distance": {
+       "E1": 0.5449,
+       "E2": 0.5122,
+       "E3": 0.4995,
+       "E4": 0.5134,
+       "E5": 0.4982,
+       "E6": 0.5097
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.2,
+      "gap_e6_median": -0.0137,
+      "gap_e6_range": [
+       -0.0398,
+       0.018
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A53678",
+      "year": 1680,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1683,
+      "topic_passages": 222,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.95,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.5761,
+       "E2": 0.577,
+       "E3": 0.5651,
+       "E4": 0.5523,
+       "E5": 0.5145,
+       "E6": 0.536
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 0.95,
+      "gap_e6_median": 0.015,
+      "gap_e6_range": [
+       -0.0085,
+       0.0364
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A66360",
+      "year": 1660,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1672,
+      "topic_passages": 443,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.95,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5053,
+       "E2": 0.4676,
+       "E3": 0.5966,
+       "E4": 0.5932,
+       "E5": 0.6008,
+       "E6": 0.6109
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1337,
+      "gap_e6_range": [
+       -0.1905,
+       -0.081
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A27054",
+      "year": 1680,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1691,
+      "topic_passages": 203,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.55,
+      "nearest_share": {
+       "E1": 0.55,
+       "E2": 0.45,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4123,
+       "E2": 0.4143,
+       "E3": 0.4585,
+       "E4": 0.4931,
+       "E5": 0.5027,
+       "E6": 0.5334
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1278,
+      "gap_e6_range": [
+       -0.1572,
+       -0.0847
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A41792",
+      "year": 1689,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1692,
+      "topic_passages": 116,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.45,
+      "nearest_share": {
+       "E1": 0.45,
+       "E2": 0.1,
+       "E3": 0.1,
+       "E4": 0.0,
+       "E5": 0.35,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6889,
+       "E2": 0.7082,
+       "E3": 0.694,
+       "E4": 0.7111,
+       "E5": 0.6927,
+       "E6": 0.7143
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.05,
+      "gap_e6_median": -0.0253,
+      "gap_e6_range": [
+       -0.0605,
+       0.0056
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A25467",
+      "year": 1683,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1696,
+      "topic_passages": 112,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.35,
+       "E3": 0.5,
+       "E4": 0.0,
+       "E5": 0.15,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.3763,
+       "E2": 0.3509,
+       "E3": 0.3438,
+       "E4": 0.3737,
+       "E5": 0.3653,
+       "E6": 0.4012
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0574,
+      "gap_e6_range": [
+       -0.0913,
+       -0.023
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A39669",
+      "year": 1681,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1691,
+      "topic_passages": 179,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5859,
+       "E2": 0.6084,
+       "E3": 0.5205,
+       "E4": 0.5679,
+       "E5": 0.568,
+       "E6": 0.5994
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0818,
+      "gap_e6_range": [
+       -0.1156,
+       -0.0482
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A49291",
+      "year": 1676,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1677,
+      "topic_passages": 113,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.0,
+       "E3": 0.95,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6647,
+       "E2": 0.7079,
+       "E3": 0.6309,
+       "E4": 0.6961,
+       "E5": 0.6796,
+       "E6": 0.6974
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0665,
+      "gap_e6_range": [
+       -0.0913,
+       -0.0447
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A30730",
+      "year": 1677,
+      "era": "E2",
+      "source": "tcp",
+      "died": null,
+      "topic_passages": 213,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.4,
+      "nearest_share": {
+       "E1": 0.1,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.15,
+       "E5": 0.4,
+       "E6": 0.35
+      },
+      "median_distance": {
+       "E1": 0.7214,
+       "E2": 0.7341,
+       "E3": 0.7177,
+       "E4": 0.7138,
+       "E5": 0.7084,
+       "E6": 0.7075
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 0.5,
+      "gap_e6_median": 0.0004,
+      "gap_e6_range": [
+       -0.0159,
+       0.0363
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A59835",
+      "year": 1692,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1707,
+      "topic_passages": 108,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.15,
+       "E4": 0.0,
+       "E5": 0.85,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5387,
+       "E2": 0.5035,
+       "E3": 0.4818,
+       "E4": 0.5118,
+       "E5": 0.4597,
+       "E6": 0.5008
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.05,
+      "gap_e6_median": -0.0223,
+      "gap_e6_range": [
+       -0.0518,
+       0.0046
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A56170",
+      "year": 1660,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1669,
+      "topic_passages": 338,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.85,
+       "E2": 0.15,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6439,
+       "E2": 0.6636,
+       "E3": 0.7142,
+       "E4": 0.7024,
+       "E5": 0.7149,
+       "E6": 0.7112
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.071,
+      "gap_e6_range": [
+       -0.1102,
+       -0.0529
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A50253",
+      "year": 1683,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1671,
+      "topic_passages": 178,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.85,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.05,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.4699,
+       "E2": 0.441,
+       "E3": 0.5181,
+       "E4": 0.5128,
+       "E5": 0.4814,
+       "E6": 0.4968
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.1,
+      "gap_e6_median": -0.0515,
+      "gap_e6_range": [
+       -0.0788,
+       0.01
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A42897",
+      "year": 1677,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1688,
+      "topic_passages": 246,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5784,
+       "E2": 0.5402,
+       "E3": 0.6606,
+       "E4": 0.6458,
+       "E5": 0.6463,
+       "E6": 0.6545
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1196,
+      "gap_e6_range": [
+       -0.1646,
+       -0.0555
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A52999",
+      "year": 1688,
+      "era": "E2",
+      "source": "tcp",
+      "died": null,
+      "topic_passages": 168,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5838,
+       "E2": 0.5519,
+       "E3": 0.658,
+       "E4": 0.6429,
+       "E5": 0.6429,
+       "E6": 0.6532
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1017,
+      "gap_e6_range": [
+       -0.1559,
+       -0.038
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A29753",
+      "year": 1678,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1679,
+      "topic_passages": 407,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.05,
+       "E3": 0.95,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5026,
+       "E2": 0.5166,
+       "E3": 0.4496,
+       "E4": 0.5251,
+       "E5": 0.4974,
+       "E6": 0.5124
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0619,
+      "gap_e6_range": [
+       -0.101,
+       -0.0281
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A66974",
+      "year": 1687,
+      "era": "E2",
+      "source": "tcp",
+      "died": 1678,
+      "topic_passages": 106,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6993,
+       "E2": 0.6675,
+       "E3": 0.7378,
+       "E4": 0.7245,
+       "E5": 0.7217,
+       "E6": 0.7253
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0562,
+      "gap_e6_range": [
+       -0.0809,
+       -0.0376
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A33817",
+      "year": 1687,
+      "era": "E2",
+      "source": "tcp",
+      "died": null,
+      "topic_passages": 284,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5428,
+       "E2": 0.4901,
+       "E3": 0.6127,
+       "E4": 0.5873,
+       "E5": 0.5883,
+       "E6": 0.5927
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1123,
+      "gap_e6_range": [
+       -0.1586,
+       -0.0725
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A34012",
+      "year": 1675,
+      "era": "E2",
+      "source": "tcp",
+      "died": null,
+      "topic_passages": 247,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.95,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6716,
+       "E2": 0.6364,
+       "E3": 0.7007,
+       "E4": 0.6846,
+       "E5": 0.6735,
+       "E6": 0.6796
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0443,
+      "gap_e6_range": [
+       -0.079,
+       -0.0162
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     }
+    ],
+    "scored": 20,
+    "drawn": 20,
+    "placed": {
+     "E1": 4,
+     "E2": 8,
+     "E5": 4,
+     "E3": 4
+    },
+    "own": 8,
+    "own_rate": 0.4,
+    "own_or_adjacent": 16,
+    "own_or_adjacent_rate": 0.8,
+    "chance_own": 0.167,
+    "passed": false
+   },
+   "E3": {
+    "texts": [
+     {
+      "work_id": "tcp:N04493",
+      "year": 1745,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1747,
+      "topic_passages": 205,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.95,
+       "E4": 0.0,
+       "E5": 0.05,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6138,
+       "E2": 0.6316,
+       "E3": 0.5616,
+       "E4": 0.6387,
+       "E5": 0.6062,
+       "E6": 0.6291
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0681,
+      "gap_e6_range": [
+       -0.1034,
+       -0.0497
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:N05903",
+      "year": 1755,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1766,
+      "topic_passages": 130,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6396,
+       "E2": 0.6537,
+       "E3": 0.59,
+       "E4": 0.6606,
+       "E5": 0.6411,
+       "E6": 0.6658
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0781,
+      "gap_e6_range": [
+       -0.1059,
+       -0.0553
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:N02384",
+      "year": 1726,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1707,
+      "topic_passages": 479,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4359,
+       "E2": 0.4626,
+       "E3": 0.374,
+       "E4": 0.4389,
+       "E5": 0.4039,
+       "E6": 0.4488
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0768,
+      "gap_e6_range": [
+       -0.0972,
+       -0.0412
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A34447",
+      "year": 1700,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1699,
+      "topic_passages": 133,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6299,
+       "E2": 0.6309,
+       "E3": 0.5875,
+       "E4": 0.614,
+       "E5": 0.6263,
+       "E6": 0.6398
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0539,
+      "gap_e6_range": [
+       -0.0839,
+       -0.032
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A46761",
+      "year": 1700,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1727,
+      "topic_passages": 126,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.55,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.05,
+       "E5": 0.55,
+       "E6": 0.4
+      },
+      "median_distance": {
+       "E1": 0.5763,
+       "E2": 0.5345,
+       "E3": 0.5334,
+       "E4": 0.5221,
+       "E5": 0.4997,
+       "E6": 0.494
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 0.9,
+      "gap_e6_median": 0.0227,
+      "gap_e6_range": [
+       -0.0082,
+       0.0532
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A47576",
+      "year": 1700,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1704,
+      "topic_passages": 276,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 0.55,
+      "nearest_share": {
+       "E1": 0.2,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.15,
+       "E5": 0.1,
+       "E6": 0.55
+      },
+      "median_distance": {
+       "E1": 0.7704,
+       "E2": 0.7799,
+       "E3": 0.7806,
+       "E4": 0.766,
+       "E5": 0.768,
+       "E6": 0.7562
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 0.55,
+      "gap_e6_median": 0.0044,
+      "gap_e6_range": [
+       -0.019,
+       0.0376
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:N08444",
+      "year": 1767,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1776,
+      "topic_passages": 182,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.8,
+      "nearest_share": {
+       "E1": 0.8,
+       "E2": 0.1,
+       "E3": 0.1,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6344,
+       "E2": 0.6592,
+       "E3": 0.6524,
+       "E4": 0.7196,
+       "E5": 0.7143,
+       "E6": 0.713
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.084,
+      "gap_e6_range": [
+       -0.1193,
+       -0.0566
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A65710",
+      "year": 1700,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1726,
+      "topic_passages": 542,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.8,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.8,
+       "E4": 0.0,
+       "E5": 0.2,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4633,
+       "E2": 0.4518,
+       "E3": 0.423,
+       "E4": 0.4861,
+       "E5": 0.4424,
+       "E6": 0.4662
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0412,
+      "gap_e6_range": [
+       -0.0786,
+       -0.0087
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A60505",
+      "year": 1700,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1736,
+      "topic_passages": 146,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.05,
+       "E3": 0.85,
+       "E4": 0.0,
+       "E5": 0.05,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.608,
+       "E2": 0.6091,
+       "E3": 0.5791,
+       "E4": 0.6311,
+       "E5": 0.6006,
+       "E6": 0.629
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0492,
+      "gap_e6_range": [
+       -0.0787,
+       -0.0367
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A47145",
+      "year": 1700,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1716,
+      "topic_passages": 108,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.45,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.25,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.45,
+       "E6": 0.3
+      },
+      "median_distance": {
+       "E1": 0.5637,
+       "E2": 0.5351,
+       "E3": 0.5497,
+       "E4": 0.5465,
+       "E5": 0.5257,
+       "E6": 0.5273
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 0.6,
+      "gap_e6_median": 0.0023,
+      "gap_e6_range": [
+       -0.0346,
+       0.0364
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:N06399",
+      "year": 1758,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1758,
+      "topic_passages": 105,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5911,
+       "E2": 0.6116,
+       "E3": 0.5305,
+       "E4": 0.607,
+       "E5": 0.5795,
+       "E6": 0.6005
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0695,
+      "gap_e6_range": [
+       -0.0979,
+       -0.0544
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:N03036",
+      "year": 1733,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1747,
+      "topic_passages": 247,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.75,
+      "nearest_share": {
+       "E1": 0.75,
+       "E2": 0.15,
+       "E3": 0.1,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.618,
+       "E2": 0.6466,
+       "E3": 0.6325,
+       "E4": 0.6921,
+       "E5": 0.6838,
+       "E6": 0.6925
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0743,
+      "gap_e6_range": [
+       -0.1034,
+       -0.0365
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:N03467",
+      "year": 1738,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1758,
+      "topic_passages": 173,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6299,
+       "E2": 0.6399,
+       "E3": 0.5853,
+       "E4": 0.662,
+       "E5": 0.6375,
+       "E6": 0.6606
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0785,
+      "gap_e6_range": [
+       -0.1064,
+       -0.0519
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A27392",
+      "year": 1700,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1728,
+      "topic_passages": 134,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.1,
+       "E2": 0.9,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4747,
+       "E2": 0.4421,
+       "E3": 0.5537,
+       "E4": 0.5433,
+       "E5": 0.5394,
+       "E6": 0.5593
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.123,
+      "gap_e6_range": [
+       -0.1618,
+       -0.0826
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:A30303",
+      "year": 1700,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1703,
+      "topic_passages": 187,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.45,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.1,
+       "E3": 0.15,
+       "E4": 0.15,
+       "E5": 0.45,
+       "E6": 0.15
+      },
+      "median_distance": {
+       "E1": 0.515,
+       "E2": 0.5009,
+       "E3": 0.4749,
+       "E4": 0.4803,
+       "E5": 0.4613,
+       "E6": 0.4816
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.25,
+      "gap_e6_median": -0.006,
+      "gap_e6_range": [
+       -0.0494,
+       0.0408
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:N05124",
+      "year": 1749,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1748,
+      "topic_passages": 103,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.9,
+       "E4": 0.0,
+       "E5": 0.1,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4952,
+       "E2": 0.4902,
+       "E3": 0.4316,
+       "E4": 0.5023,
+       "E5": 0.4625,
+       "E6": 0.4934
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0603,
+      "gap_e6_range": [
+       -0.0832,
+       -0.0279
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:N03500",
+      "year": 1738,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1785,
+      "topic_passages": 131,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.85,
+       "E2": 0.05,
+       "E3": 0.1,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5872,
+       "E2": 0.6209,
+       "E3": 0.6141,
+       "E4": 0.6686,
+       "E5": 0.6811,
+       "E6": 0.6889
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0979,
+      "gap_e6_range": [
+       -0.1186,
+       -0.0749
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:K052994.004",
+      "year": 1764,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1782,
+      "topic_passages": 301,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.7,
+      "nearest_share": {
+       "E1": 0.7,
+       "E2": 0.3,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.3421,
+       "E2": 0.3472,
+       "E3": 0.3894,
+       "E4": 0.43,
+       "E5": 0.4379,
+       "E6": 0.4636
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1204,
+      "gap_e6_range": [
+       -0.1539,
+       -0.077
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:A30349",
+      "year": 1700,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1715,
+      "topic_passages": 296,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4386,
+       "E2": 0.3972,
+       "E3": 0.4606,
+       "E4": 0.4571,
+       "E5": 0.4478,
+       "E6": 0.4677
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0649,
+      "gap_e6_range": [
+       -0.1157,
+       -0.0031
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:N08845",
+      "year": 1769,
+      "era": "E3",
+      "source": "tcp",
+      "died": 1803,
+      "topic_passages": 131,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.6,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.6,
+       "E4": 0.0,
+       "E5": 0.4,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6655,
+       "E2": 0.6905,
+       "E3": 0.6388,
+       "E4": 0.6625,
+       "E5": 0.6451,
+       "E6": 0.667
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0256,
+      "gap_e6_range": [
+       -0.0614,
+       -0.0074
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     }
+    ],
+    "scored": 20,
+    "drawn": 20,
+    "placed": {
+     "E3": 10,
+     "E5": 3,
+     "E6": 1,
+     "E1": 4,
+     "E2": 2
+    },
+    "own": 10,
+    "own_rate": 0.5,
+    "own_or_adjacent": 12,
+    "own_or_adjacent_rate": 0.6,
+    "chance_own": 0.167,
+    "passed": false
+   },
+   "E4": {
+    "texts": [
+     {
+      "work_id": "internet_archive:bim_eighteenth-century_human-nature-in-its-four_boston-thomas_1793",
+      "year": 1793,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 134,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6413,
+       "E2": 0.6447,
+       "E3": 0.5848,
+       "E4": 0.6299,
+       "E5": 0.6265,
+       "E6": 0.6385
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0535,
+      "gap_e6_range": [
+       -0.0829,
+       -0.0311
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:bim_eighteenth-century_englands-conversion-and_manning-robert_1792",
+      "year": 1792,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 112,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.95,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5047,
+       "E2": 0.4776,
+       "E3": 0.5899,
+       "E4": 0.5923,
+       "E5": 0.5853,
+       "E6": 0.6045
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1249,
+      "gap_e6_range": [
+       -0.1795,
+       -0.0628
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:divinerightofchu00pais",
+      "year": 1799,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 195,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.6,
+      "nearest_share": {
+       "E1": 0.6,
+       "E2": 0.1,
+       "E3": 0.3,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.63,
+       "E2": 0.6593,
+       "E3": 0.6424,
+       "E4": 0.6965,
+       "E5": 0.704,
+       "E6": 0.7018
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0719,
+      "gap_e6_range": [
+       -0.0997,
+       -0.0462
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:standardspiritl00bellgoog",
+      "year": 1780,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 112,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.95,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4837,
+       "E2": 0.4427,
+       "E3": 0.5595,
+       "E4": 0.5469,
+       "E5": 0.5528,
+       "E6": 0.5725
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1285,
+      "gap_e6_range": [
+       -0.1685,
+       -0.0684
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:bim_eighteenth-century_the-divine-right-of-chur_1799",
+      "year": 1799,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 167,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.65,
+      "nearest_share": {
+       "E1": 0.65,
+       "E2": 0.05,
+       "E3": 0.3,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6345,
+       "E2": 0.6669,
+       "E3": 0.6411,
+       "E4": 0.6978,
+       "E5": 0.7005,
+       "E6": 0.6938
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0633,
+      "gap_e6_range": [
+       -0.0866,
+       -0.0411
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:bim_eighteenth-century_essays-on-the-most-impor_scott-thomas_1798",
+      "year": 1798,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 101,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.05,
+       "E4": 0.0,
+       "E5": 0.9,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.5183,
+       "E2": 0.4975,
+       "E3": 0.4523,
+       "E4": 0.4643,
+       "E5": 0.4261,
+       "E6": 0.4458
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 0.65,
+      "gap_e6_median": 0.0086,
+      "gap_e6_range": [
+       -0.0194,
+       0.0225
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:10591709bsb",
+      "year": 1798,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 109,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.587,
+       "E2": 0.5421,
+       "E3": 0.6086,
+       "E4": 0.5849,
+       "E5": 0.5827,
+       "E6": 0.5746
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0334,
+      "gap_e6_range": [
+       -0.063,
+       -0.0006
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "tcp:N13259",
+      "year": 1780,
+      "era": "E4",
+      "source": "tcp",
+      "died": 1758,
+      "topic_passages": 106,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.65,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.05,
+       "E3": 0.65,
+       "E4": 0.1,
+       "E5": 0.0,
+       "E6": 0.2
+      },
+      "median_distance": {
+       "E1": 0.6735,
+       "E2": 0.6819,
+       "E3": 0.6492,
+       "E4": 0.6686,
+       "E5": 0.6683,
+       "E6": 0.6684
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.2,
+      "gap_e6_median": -0.0216,
+      "gap_e6_range": [
+       -0.0497,
+       0.0251
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:salvationallmen00edwagoog",
+      "year": 1790,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 135,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.95,
+       "E4": 0.0,
+       "E5": 0.05,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6984,
+       "E2": 0.7003,
+       "E3": 0.6616,
+       "E4": 0.692,
+       "E5": 0.6803,
+       "E6": 0.6894
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0261,
+      "gap_e6_range": [
+       -0.0483,
+       -0.0018
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "institutional_books:AH6JH7",
+      "year": 1797,
+      "era": "E4",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 129,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.05,
+       "E4": 0.0,
+       "E5": 0.5,
+       "E6": 0.45
+      },
+      "median_distance": {
+       "E1": 0.6102,
+       "E2": 0.6182,
+       "E3": 0.5655,
+       "E4": 0.5673,
+       "E5": 0.5562,
+       "E6": 0.5543
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 0.65,
+      "gap_e6_median": 0.0057,
+      "gap_e6_range": [
+       -0.0134,
+       0.0265
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "tcp:N09085",
+      "year": 1770,
+      "era": "E4",
+      "source": "tcp",
+      "died": 1787,
+      "topic_passages": 111,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.5,
+       "E2": 0.1,
+       "E3": 0.4,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6702,
+       "E2": 0.6985,
+       "E3": 0.675,
+       "E4": 0.734,
+       "E5": 0.7262,
+       "E6": 0.7179
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0511,
+      "gap_e6_range": [
+       -0.0675,
+       -0.025
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:systemdoctorine02hopkrich",
+      "year": 1793,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": 1803,
+      "topic_passages": 243,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.5,
+       "E2": 0.1,
+       "E3": 0.2,
+       "E4": 0.05,
+       "E5": 0.15,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4657,
+       "E2": 0.484,
+       "E3": 0.4696,
+       "E4": 0.5068,
+       "E5": 0.4802,
+       "E6": 0.5104
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0489,
+      "gap_e6_range": [
+       -0.0729,
+       -0.0055
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:tm-vol5_clean_ENGLISH",
+      "year": 1785,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 254,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.75,
+      "nearest_share": {
+       "E1": 0.25,
+       "E2": 0.75,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5573,
+       "E2": 0.5421,
+       "E3": 0.5919,
+       "E4": 0.6109,
+       "E5": 0.619,
+       "E6": 0.6144
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0691,
+      "gap_e6_range": [
+       -0.1139,
+       -0.0383
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:bim_eighteenth-century_an-inquiry-into-the-nat_dyer-george_1790",
+      "year": 1790,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 131,
+      "with_replacement": false,
+      "placed": "E4",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 1.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5356,
+       "E2": 0.5448,
+       "E3": 0.5329,
+       "E4": 0.4799,
+       "E5": 0.5454,
+       "E6": 0.5358
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0569,
+      "gap_e6_range": [
+       -0.0872,
+       -0.007
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:bim_eighteenth-century_a-dissent-from-the-churc_towgood-micaiah_1787",
+      "year": 1787,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 110,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.6,
+      "nearest_share": {
+       "E1": 0.4,
+       "E2": 0.6,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4042,
+       "E2": 0.3984,
+       "E3": 0.4302,
+       "E4": 0.4529,
+       "E5": 0.4758,
+       "E6": 0.4915
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1001,
+      "gap_e6_range": [
+       -0.1285,
+       -0.0529
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:divinerightofchu00owen",
+      "year": 1799,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": 1862,
+      "topic_passages": 175,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.65,
+      "nearest_share": {
+       "E1": 0.65,
+       "E2": 0.1,
+       "E3": 0.25,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6452,
+       "E2": 0.6724,
+       "E3": 0.6573,
+       "E4": 0.7088,
+       "E5": 0.7132,
+       "E6": 0.7104
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0693,
+      "gap_e6_range": [
+       -0.089,
+       -0.0356
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "institutional_books:AH3SFX",
+      "year": 1796,
+      "era": "E4",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 145,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 1.0
+      },
+      "median_distance": {
+       "E1": 0.8357,
+       "E2": 0.8373,
+       "E3": 0.795,
+       "E4": 0.7402,
+       "E5": 0.7389,
+       "E6": 0.6878
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.046,
+      "gap_e6_range": [
+       0.0177,
+       0.0894
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:conprehensivevie00auth",
+      "year": 1785,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 133,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.15,
+       "E2": 0.85,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.3798,
+       "E2": 0.3474,
+       "E3": 0.4416,
+       "E4": 0.4363,
+       "E5": 0.4545,
+       "E6": 0.4613
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1038,
+      "gap_e6_range": [
+       -0.1474,
+       -0.0553
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:bim_eighteenth-century_the-standard-of-the-spir_bell-thomas_1780",
+      "year": 1780,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 149,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.95,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4951,
+       "E2": 0.4688,
+       "E3": 0.566,
+       "E4": 0.5539,
+       "E5": 0.565,
+       "E6": 0.5736
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1089,
+      "gap_e6_range": [
+       -0.1504,
+       -0.057
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:bim_eighteenth-century_a-key-to-the-prophecies_simpson-david_1795",
+      "year": 1795,
+      "era": "E4",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 116,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.9,
+       "E3": 0.0,
+       "E4": 0.1,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5388,
+       "E2": 0.4726,
+       "E3": 0.588,
+       "E4": 0.5091,
+       "E5": 0.5275,
+       "E6": 0.5435
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0627,
+      "gap_e6_range": [
+       -0.1102,
+       -0.0158
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     }
+    ],
+    "scored": 20,
+    "drawn": 20,
+    "placed": {
+     "E3": 3,
+     "E2": 8,
+     "E1": 5,
+     "E5": 2,
+     "E4": 1,
+     "E6": 1
+    },
+    "own": 1,
+    "own_rate": 0.05,
+    "own_or_adjacent": 6,
+    "own_or_adjacent_rate": 0.3,
+    "chance_own": 0.167,
+    "passed": false
+   },
+   "E5": {
+    "texts": [
+     {
+      "work_id": "institutional_books:AH4SRU",
+      "year": 1807,
+      "era": "E5",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 108,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.5,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.5
+      },
+      "median_distance": {
+       "E1": 0.4828,
+       "E2": 0.4614,
+       "E3": 0.4958,
+       "E4": 0.4894,
+       "E5": 0.4769,
+       "E6": 0.4547
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 0.5,
+      "gap_e6_median": 0.0002,
+      "gap_e6_range": [
+       -0.0315,
+       0.0395
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "institutional_books:AH4DP8",
+      "year": 1807,
+      "era": "E5",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 116,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.65,
+      "nearest_share": {
+       "E1": 0.35,
+       "E2": 0.65,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5127,
+       "E2": 0.5037,
+       "E3": 0.5514,
+       "E4": 0.5457,
+       "E5": 0.549,
+       "E6": 0.5566
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0551,
+      "gap_e6_range": [
+       -0.0988,
+       -0.025
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:truechurchmanasc00over",
+      "year": 1802,
+      "era": "E5",
+      "source": "internet_archive",
+      "died": 1838,
+      "topic_passages": 103,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4747,
+       "E2": 0.5117,
+       "E3": 0.3976,
+       "E4": 0.498,
+       "E5": 0.4776,
+       "E6": 0.5025
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1064,
+      "gap_e6_range": [
+       -0.1354,
+       -0.0832
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "hathitrust:yale.39002085613637",
+      "year": 1811,
+      "era": "E5",
+      "source": "hathitrust",
+      "died": 1821,
+      "topic_passages": 458,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.0,
+       "E3": 0.95,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6213,
+       "E2": 0.6708,
+       "E3": 0.5874,
+       "E4": 0.6383,
+       "E5": 0.6119,
+       "E6": 0.6383
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0547,
+      "gap_e6_range": [
+       -0.0721,
+       -0.024
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:hymnspublishedin00hebe",
+      "year": 1811,
+      "era": "E5",
+      "source": "internet_archive",
+      "died": 1826,
+      "topic_passages": 199,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 1.0
+      },
+      "median_distance": {
+       "E1": 0.63,
+       "E2": 0.6463,
+       "E3": 0.5765,
+       "E4": 0.5324,
+       "E5": 0.5199,
+       "E6": 0.4807
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.0479,
+      "gap_e6_range": [
+       0.0177,
+       0.0793
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:cu31924029180672",
+      "year": 1808,
+      "era": "E5",
+      "source": "internet_archive",
+      "died": 1822,
+      "topic_passages": 134,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.8,
+      "nearest_share": {
+       "E1": 0.1,
+       "E2": 0.8,
+       "E3": 0.0,
+       "E4": 0.05,
+       "E5": 0.0,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.4655,
+       "E2": 0.4466,
+       "E3": 0.5121,
+       "E4": 0.4957,
+       "E5": 0.4987,
+       "E6": 0.4944
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.05,
+      "gap_e6_median": -0.0525,
+      "gap_e6_range": [
+       -0.0969,
+       0.0118
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "institutional_books:AH65X5",
+      "year": 1808,
+      "era": "E5",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 122,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.8,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.8,
+       "E3": 0.0,
+       "E4": 0.05,
+       "E5": 0.05,
+       "E6": 0.1
+      },
+      "median_distance": {
+       "E1": 0.5083,
+       "E2": 0.4489,
+       "E3": 0.5322,
+       "E4": 0.498,
+       "E5": 0.491,
+       "E6": 0.4834
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 0.1,
+      "gap_e6_median": -0.0326,
+      "gap_e6_range": [
+       -0.0823,
+       0.0148
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "institutional_books:AH4PPZ",
+      "year": 1814,
+      "era": "E5",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 203,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.85,
+       "E4": 0.0,
+       "E5": 0.1,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.5136,
+       "E2": 0.5097,
+       "E3": 0.4705,
+       "E4": 0.5126,
+       "E5": 0.4791,
+       "E6": 0.486
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.05,
+      "gap_e6_median": -0.0151,
+      "gap_e6_range": [
+       -0.0382,
+       0.0416
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:connecticutevang0006unse_x7c2",
+      "year": 1813,
+      "era": "E5",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 288,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 1.0
+      },
+      "median_distance": {
+       "E1": 0.6922,
+       "E2": 0.684,
+       "E3": 0.6622,
+       "E4": 0.622,
+       "E5": 0.5627,
+       "E6": 0.5098
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.1118,
+      "gap_e6_range": [
+       0.0869,
+       0.1734
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:religiousworldd03adamgoog",
+      "year": 1809,
+      "era": "E5",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 363,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.6,
+      "nearest_share": {
+       "E1": 0.4,
+       "E2": 0.6,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4814,
+       "E2": 0.4716,
+       "E3": 0.5156,
+       "E4": 0.5269,
+       "E5": 0.5309,
+       "E6": 0.5156
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0508,
+      "gap_e6_range": [
+       -0.0949,
+       -0.0053
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:apologyforriteof00re",
+      "year": 1806,
+      "era": "E5",
+      "source": "internet_archive",
+      "died": 1831,
+      "topic_passages": 160,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.45,
+      "nearest_share": {
+       "E1": 0.45,
+       "E2": 0.05,
+       "E3": 0.1,
+       "E4": 0.0,
+       "E5": 0.35,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.7511,
+       "E2": 0.7676,
+       "E3": 0.7499,
+       "E4": 0.7687,
+       "E5": 0.7511,
+       "E6": 0.7614
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.15,
+      "gap_e6_median": -0.0178,
+      "gap_e6_range": [
+       -0.0536,
+       0.0213
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:essayonequityofd00will_0",
+      "year": 1809,
+      "era": "E5",
+      "source": "internet_archive",
+      "died": 1813,
+      "topic_passages": 152,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.75,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.0,
+       "E3": 0.75,
+       "E4": 0.0,
+       "E5": 0.2,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6321,
+       "E2": 0.6732,
+       "E3": 0.6071,
+       "E4": 0.6336,
+       "E5": 0.6191,
+       "E6": 0.6374
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0265,
+      "gap_e6_range": [
+       -0.0474,
+       -0.0112
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:clergymanslookin00smit",
+      "year": 1803,
+      "era": "E5",
+      "source": "internet_archive",
+      "died": 1846,
+      "topic_passages": 270,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.45,
+      "nearest_share": {
+       "E1": 0.45,
+       "E2": 0.0,
+       "E3": 0.2,
+       "E4": 0.15,
+       "E5": 0.2,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4994,
+       "E2": 0.5322,
+       "E3": 0.5027,
+       "E4": 0.5056,
+       "E5": 0.5109,
+       "E6": 0.5499
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0583,
+      "gap_e6_range": [
+       -0.0879,
+       -0.009
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "institutional_books:AH4TQ8",
+      "year": 1810,
+      "era": "E5",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 204,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.9,
+       "E3": 0.0,
+       "E4": 0.05,
+       "E5": 0.0,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.5123,
+       "E2": 0.4744,
+       "E3": 0.5837,
+       "E4": 0.5363,
+       "E5": 0.5314,
+       "E6": 0.5311
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.05,
+      "gap_e6_median": -0.0568,
+      "gap_e6_range": [
+       -0.1085,
+       0.0122
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:dissertationondr00clarrich",
+      "year": 1814,
+      "era": "E5",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 115,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.75,
+      "nearest_share": {
+       "E1": 0.25,
+       "E2": 0.75,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5667,
+       "E2": 0.5441,
+       "E3": 0.6502,
+       "E4": 0.6312,
+       "E5": 0.643,
+       "E6": 0.6587
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1133,
+      "gap_e6_range": [
+       -0.158,
+       -0.0648
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "hathitrust:ia.ark:/13960/t3ws8z82s",
+      "year": 1803,
+      "era": "E5",
+      "source": "hathitrust",
+      "died": 1820,
+      "topic_passages": 129,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5534,
+       "E2": 0.5845,
+       "E3": 0.4708,
+       "E4": 0.5523,
+       "E5": 0.5275,
+       "E6": 0.5537
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0778,
+      "gap_e6_range": [
+       -0.1074,
+       -0.0567
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "institutional_books:AH6811",
+      "year": 1812,
+      "era": "E5",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 262,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 1.0
+      },
+      "median_distance": {
+       "E1": 0.6662,
+       "E2": 0.6737,
+       "E3": 0.6574,
+       "E4": 0.6246,
+       "E5": 0.5785,
+       "E6": 0.5263
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.1042,
+      "gap_e6_range": [
+       0.0792,
+       0.1436
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "institutional_books:AH6LN9",
+      "year": 1806,
+      "era": "E5",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 369,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 1.0
+      },
+      "median_distance": {
+       "E1": 0.632,
+       "E2": 0.5979,
+       "E3": 0.6118,
+       "E4": 0.518,
+       "E5": 0.5363,
+       "E6": 0.489
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.0328,
+      "gap_e6_range": [
+       0.0108,
+       0.0599
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:lecturesoneccles02camp",
+      "year": 1800,
+      "era": "E5",
+      "source": "internet_archive",
+      "died": 1796,
+      "topic_passages": 130,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.1,
+       "E2": 0.9,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4995,
+       "E2": 0.4777,
+       "E3": 0.5799,
+       "E4": 0.5638,
+       "E5": 0.5809,
+       "E6": 0.579
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0994,
+      "gap_e6_range": [
+       -0.1341,
+       -0.0583
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:presbyterianlett00mitc",
+      "year": 1809,
+      "era": "E5",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 173,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.65,
+      "nearest_share": {
+       "E1": 0.65,
+       "E2": 0.25,
+       "E3": 0.1,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5732,
+       "E2": 0.587,
+       "E3": 0.5838,
+       "E4": 0.6323,
+       "E5": 0.6261,
+       "E6": 0.6302
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0685,
+      "gap_e6_range": [
+       -0.0923,
+       -0.0387
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     }
+    ],
+    "scored": 20,
+    "drawn": 20,
+    "placed": {
+     "E6": 5,
+     "E2": 7,
+     "E3": 5,
+     "E1": 3
+    },
+    "own": 0,
+    "own_rate": 0.0,
+    "own_or_adjacent": 5,
+    "own_or_adjacent_rate": 0.25,
+    "chance_own": 0.167,
+    "passed": false
+   },
+   "E6": {
+    "texts": [
+     {
+      "work_id": "internet_archive:churchstaterespo0000reve",
+      "year": 1829,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 191,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4848,
+       "E2": 0.4205,
+       "E3": 0.5455,
+       "E4": 0.5171,
+       "E5": 0.519,
+       "E6": 0.5421
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1123,
+      "gap_e6_range": [
+       -0.166,
+       -0.0094
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "institutional_books:AH4MW1",
+      "year": 1828,
+      "era": "E6",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 185,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 0.35,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.2,
+       "E3": 0.2,
+       "E4": 0.05,
+       "E5": 0.2,
+       "E6": 0.35
+      },
+      "median_distance": {
+       "E1": 0.7581,
+       "E2": 0.7452,
+       "E3": 0.7455,
+       "E4": 0.755,
+       "E5": 0.7464,
+       "E6": 0.7438
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 0.35,
+      "gap_e6_median": -0.003,
+      "gap_e6_range": [
+       -0.0273,
+       0.0142
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:worksofrevdaniel0005mild",
+      "year": 1823,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 132,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 0.7,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.1,
+       "E3": 0.0,
+       "E4": 0.15,
+       "E5": 0.05,
+       "E6": 0.7
+      },
+      "median_distance": {
+       "E1": 0.5824,
+       "E2": 0.5241,
+       "E3": 0.579,
+       "E4": 0.5012,
+       "E5": 0.5032,
+       "E6": 0.4868
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 0.75,
+      "gap_e6_median": 0.0137,
+      "gap_e6_range": [
+       -0.0226,
+       0.0568
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:addressdelivered00clea_0",
+      "year": 1829,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1858,
+      "topic_passages": 109,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.6,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.6,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.4
+      },
+      "median_distance": {
+       "E1": 0.8175,
+       "E2": 0.8125,
+       "E3": 0.7878,
+       "E4": 0.8031,
+       "E5": 0.8055,
+       "E6": 0.7955
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 0.4,
+      "gap_e6_median": -0.006,
+      "gap_e6_range": [
+       -0.0284,
+       0.0387
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:dwightstheology05dwiguoft",
+      "year": 1822,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1817,
+      "topic_passages": 129,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.9,
+       "E4": 0.0,
+       "E5": 0.1,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5174,
+       "E2": 0.5299,
+       "E3": 0.4853,
+       "E4": 0.5553,
+       "E5": 0.5203,
+       "E6": 0.5466
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0574,
+      "gap_e6_range": [
+       -0.0975,
+       -0.0218
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:methodistmagazin1822meth",
+      "year": 1822,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 183,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 1.0
+      },
+      "median_distance": {
+       "E1": 0.6817,
+       "E2": 0.6787,
+       "E3": 0.6371,
+       "E4": 0.6182,
+       "E5": 0.5469,
+       "E6": 0.5052
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.1157,
+      "gap_e6_range": [
+       0.0834,
+       0.1701
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:uticaevangelical00utic",
+      "year": 1828,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 272,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.05,
+       "E6": 0.95
+      },
+      "median_distance": {
+       "E1": 0.6081,
+       "E2": 0.6085,
+       "E3": 0.5467,
+       "E4": 0.5223,
+       "E5": 0.5079,
+       "E6": 0.4751
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.0438,
+      "gap_e6_range": [
+       0.006,
+       0.0767
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "institutional_books:HWP4BY",
+      "year": 1821,
+      "era": "E6",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 160,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.9,
+       "E3": 0.0,
+       "E4": 0.1,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4995,
+       "E2": 0.4735,
+       "E3": 0.5707,
+       "E4": 0.5029,
+       "E5": 0.5444,
+       "E6": 0.5506
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0784,
+      "gap_e6_range": [
+       -0.1302,
+       -0.0244
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:n22britishreview11londuoft",
+      "year": 1818,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 103,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 1.0
+      },
+      "median_distance": {
+       "E1": 0.6811,
+       "E2": 0.6914,
+       "E3": 0.6325,
+       "E4": 0.5585,
+       "E5": 0.551,
+       "E6": 0.4988
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.0566,
+      "gap_e6_range": [
+       0.0244,
+       0.1124
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "institutional_books:HN5YFV",
+      "year": 1815,
+      "era": "E6",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 101,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 1.0
+      },
+      "median_distance": {
+       "E1": 0.7996,
+       "E2": 0.7974,
+       "E3": 0.7751,
+       "E4": 0.759,
+       "E5": 0.6966,
+       "E6": 0.6496
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.1063,
+      "gap_e6_range": [
+       0.0745,
+       0.1549
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:10268273bsb",
+      "year": 1819,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 253,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4706,
+       "E2": 0.4851,
+       "E3": 0.4186,
+       "E4": 0.4598,
+       "E5": 0.4472,
+       "E6": 0.4918
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0639,
+      "gap_e6_range": [
+       -0.109,
+       -0.0443
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:christiansabbath00hold",
+      "year": 1825,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1865,
+      "topic_passages": 297,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.2,
+       "E2": 0.1,
+       "E3": 0.0,
+       "E4": 0.1,
+       "E5": 0.1,
+       "E6": 0.5
+      },
+      "median_distance": {
+       "E1": 0.7628,
+       "E2": 0.776,
+       "E3": 0.7726,
+       "E4": 0.7615,
+       "E5": 0.7621,
+       "E6": 0.7513
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 0.5,
+      "gap_e6_median": 0.0017,
+      "gap_e6_range": [
+       -0.0252,
+       0.0318
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:churchandstater00irvigoog",
+      "year": 1829,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1834,
+      "topic_passages": 182,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4799,
+       "E2": 0.4263,
+       "E3": 0.544,
+       "E4": 0.5145,
+       "E5": 0.5184,
+       "E6": 0.5254
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1002,
+      "gap_e6_range": [
+       -0.1455,
+       -0.0141
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:essencereligiou00coomgoog",
+      "year": 1827,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 105,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 1.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5411,
+       "E2": 0.4802,
+       "E3": 0.6025,
+       "E4": 0.583,
+       "E5": 0.5847,
+       "E6": 0.589
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1053,
+      "gap_e6_range": [
+       -0.1503,
+       -0.0773
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "hathitrust:yale.39002037200228",
+      "year": 1821,
+      "era": "E6",
+      "source": "hathitrust",
+      "died": 1821,
+      "topic_passages": 103,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.85,
+       "E6": 0.15
+      },
+      "median_distance": {
+       "E1": 0.5253,
+       "E2": 0.5,
+       "E3": 0.4706,
+       "E4": 0.475,
+       "E5": 0.4202,
+       "E6": 0.4426
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 0.95,
+      "gap_e6_median": 0.0247,
+      "gap_e6_range": [
+       -0.0075,
+       0.0432
+      ],
+      "own": false,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "institutional_books:HNHKYB",
+      "year": 1821,
+      "era": "E6",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 672,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 1.0
+      },
+      "median_distance": {
+       "E1": 0.7794,
+       "E2": 0.7752,
+       "E3": 0.7476,
+       "E4": 0.7308,
+       "E5": 0.6687,
+       "E6": 0.6192
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.1094,
+      "gap_e6_range": [
+       0.0838,
+       0.1634
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:lecturesexplanat00fryj",
+      "year": 1825,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1849,
+      "topic_passages": 122,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.9,
+       "E4": 0.0,
+       "E5": 0.1,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5319,
+       "E2": 0.554,
+       "E3": 0.4598,
+       "E4": 0.5249,
+       "E5": 0.4833,
+       "E6": 0.5158
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0589,
+      "gap_e6_range": [
+       -0.0818,
+       -0.0336
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "internet_archive:achargedelivere00bullgoog",
+      "year": 1828,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 140,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.9,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.0,
+       "E3": 0.9,
+       "E4": 0.0,
+       "E5": 0.05,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5334,
+       "E2": 0.5536,
+       "E3": 0.5133,
+       "E4": 0.5921,
+       "E5": 0.5633,
+       "E6": 0.5963
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0829,
+      "gap_e6_range": [
+       -0.1057,
+       -0.0585
+      ],
+      "own": false,
+      "own_or_adjacent": false
+     },
+     {
+      "work_id": "institutional_books:HW2EXN",
+      "year": 1824,
+      "era": "E6",
+      "source": "institutional_books",
+      "died": null,
+      "topic_passages": 197,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.05,
+       "E3": 0.0,
+       "E4": 0.1,
+       "E5": 0.0,
+       "E6": 0.85
+      },
+      "median_distance": {
+       "E1": 0.6069,
+       "E2": 0.5632,
+       "E3": 0.6379,
+       "E4": 0.5579,
+       "E5": 0.5593,
+       "E6": 0.5235
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 0.85,
+      "gap_e6_median": 0.0306,
+      "gap_e6_range": [
+       -0.02,
+       0.0813
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     },
+     {
+      "work_id": "internet_archive:bwb_T3-CBS-428",
+      "year": 1821,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": null,
+      "topic_passages": 133,
+      "with_replacement": false,
+      "placed": "E6",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.05,
+       "E6": 0.95
+      },
+      "median_distance": {
+       "E1": 0.7338,
+       "E2": 0.7066,
+       "E3": 0.7048,
+       "E4": 0.6455,
+       "E5": 0.6433,
+       "E6": 0.6104
+      },
+      "rank_e6": 1,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.039,
+      "gap_e6_range": [
+       0.0062,
+       0.0613
+      ],
+      "own": true,
+      "own_or_adjacent": true
+     }
+    ],
+    "scored": 20,
+    "drawn": 20,
+    "placed": {
+     "E2": 4,
+     "E6": 10,
+     "E3": 5,
+     "E5": 1
+    },
+    "own": 10,
+    "own_rate": 0.5,
+    "own_or_adjacent": 11,
+    "own_or_adjacent_rate": 0.55,
+    "chance_own": 0.167,
+    "passed": false
+   },
+   "decoy1_old_reprints": {
+    "texts": [
+     {
+      "work_id": "hathitrust:yale.39002005600383",
+      "year": 1829,
+      "era": "E6",
+      "source": "hathitrust",
+      "died": 1714,
+      "topic_passages": 127,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.4,
+      "nearest_share": {
+       "E1": 0.4,
+       "E2": 0.4,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.1,
+       "E6": 0.1
+      },
+      "median_distance": {
+       "E1": 0.4912,
+       "E2": 0.4828,
+       "E3": 0.5277,
+       "E4": 0.5077,
+       "E5": 0.5053,
+       "E6": 0.5137
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.1,
+      "gap_e6_median": -0.0357,
+      "gap_e6_range": [
+       -0.078,
+       0.0086
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": true
+     },
+     {
+      "work_id": "internet_archive:historyofreforma11burn",
+      "year": 1820,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1715,
+      "topic_passages": 302,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.95,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5685,
+       "E2": 0.531,
+       "E3": 0.6496,
+       "E4": 0.6387,
+       "E5": 0.6376,
+       "E6": 0.6517
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1203,
+      "gap_e6_range": [
+       -0.1745,
+       -0.0602
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": true
+     },
+     {
+      "work_id": "hathitrust:ia.ark:/13960/t5w66mh6n",
+      "year": 1827,
+      "era": "E6",
+      "source": "hathitrust",
+      "died": 1730,
+      "topic_passages": 169,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.2,
+       "E4": 0.3,
+       "E5": 0.5,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.4732,
+       "E2": 0.4739,
+       "E3": 0.4285,
+       "E4": 0.4265,
+       "E5": 0.4177,
+       "E6": 0.447
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0275,
+      "gap_e6_range": [
+       -0.0508,
+       -0.0031
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": false
+     },
+     {
+      "work_id": "internet_archive:246993757.1576.emory.edu",
+      "year": 1817,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1708,
+      "topic_passages": 128,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.4,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.4,
+       "E3": 0.15,
+       "E4": 0.0,
+       "E5": 0.4,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.4324,
+       "E2": 0.3872,
+       "E3": 0.3886,
+       "E4": 0.4086,
+       "E5": 0.3836,
+       "E6": 0.4155
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.05,
+      "gap_e6_median": -0.0345,
+      "gap_e6_range": [
+       -0.0568,
+       0.0086
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": false
+     },
+     {
+      "work_id": "hathitrust:ia.ark:/13960/s29v5cbt46d",
+      "year": 1817,
+      "era": "E6",
+      "source": "hathitrust",
+      "died": 1679,
+      "topic_passages": 123,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.7,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.7,
+       "E6": 0.3
+      },
+      "median_distance": {
+       "E1": 0.7638,
+       "E2": 0.7491,
+       "E3": 0.7519,
+       "E4": 0.7341,
+       "E5": 0.6983,
+       "E6": 0.7023
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 1.0,
+      "gap_e6_median": 0.0323,
+      "gap_e6_range": [
+       0.0187,
+       0.0531
+      ],
+      "life_eras": [
+       "E1",
+       "E2"
+      ],
+      "in_life_era": false
+     },
+     {
+      "work_id": "internet_archive:saintseverlastin01baxt_0",
+      "year": 1824,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1691,
+      "topic_passages": 102,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6069,
+       "E2": 0.6075,
+       "E3": 0.5444,
+       "E4": 0.6034,
+       "E5": 0.5907,
+       "E6": 0.6062
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0599,
+      "gap_e6_range": [
+       -0.0876,
+       -0.0352
+      ],
+      "life_eras": [
+       "E1",
+       "E2"
+      ],
+      "in_life_era": false
+     },
+     {
+      "work_id": "internet_archive:anapologyfortru02barcgoog",
+      "year": 1826,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1690,
+      "topic_passages": 113,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.8,
+      "nearest_share": {
+       "E1": 0.8,
+       "E2": 0.2,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.3854,
+       "E2": 0.403,
+       "E3": 0.4203,
+       "E4": 0.4855,
+       "E5": 0.4699,
+       "E6": 0.5098
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1272,
+      "gap_e6_range": [
+       -0.1553,
+       -0.1036
+      ],
+      "life_eras": [
+       "E1",
+       "E2"
+      ],
+      "in_life_era": true
+     },
+     {
+      "work_id": "hathitrust:ia.ark:/13960/t3xs5t71c",
+      "year": 1822,
+      "era": "E6",
+      "source": "hathitrust",
+      "died": 1737,
+      "topic_passages": 185,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.95,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5393,
+       "E2": 0.5042,
+       "E3": 0.6329,
+       "E4": 0.6217,
+       "E5": 0.633,
+       "E6": 0.6505
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1375,
+      "gap_e6_range": [
+       -0.1913,
+       -0.0703
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": true
+     },
+     {
+      "work_id": "hathitrust:ia.ark:/13960/t0rr2dm1g",
+      "year": 1815,
+      "era": "E6",
+      "source": "hathitrust",
+      "died": 1734,
+      "topic_passages": 314,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.05,
+       "E2": 0.0,
+       "E3": 0.95,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5587,
+       "E2": 0.563,
+       "E3": 0.5132,
+       "E4": 0.5763,
+       "E5": 0.5517,
+       "E6": 0.5638
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0599,
+      "gap_e6_range": [
+       -0.0875,
+       -0.0238
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": true
+     },
+     {
+      "work_id": "internet_archive:246993757.1577.emory.edu",
+      "year": 1817,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1708,
+      "topic_passages": 162,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.2,
+       "E3": 0.2,
+       "E4": 0.0,
+       "E5": 0.5,
+       "E6": 0.1
+      },
+      "median_distance": {
+       "E1": 0.5945,
+       "E2": 0.5734,
+       "E3": 0.5567,
+       "E4": 0.5773,
+       "E5": 0.5488,
+       "E6": 0.5742
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.2,
+      "gap_e6_median": -0.0109,
+      "gap_e6_range": [
+       -0.0436,
+       0.0139
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": false
+     },
+     {
+      "work_id": "internet_archive:parsonscounsello00degg",
+      "year": 1820,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1704,
+      "topic_passages": 199,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.95,
+      "nearest_share": {
+       "E1": 0.95,
+       "E2": 0.05,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.7199,
+       "E2": 0.743,
+       "E3": 0.7691,
+       "E4": 0.7672,
+       "E5": 0.7639,
+       "E6": 0.7629
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0386,
+      "gap_e6_range": [
+       -0.0806,
+       -0.022
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": false
+     },
+     {
+      "work_id": "hathitrust:ia.ark:/13960/t20c5c21z",
+      "year": 1815,
+      "era": "E6",
+      "source": "hathitrust",
+      "died": 1734,
+      "topic_passages": 321,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5439,
+       "E2": 0.5463,
+       "E3": 0.4981,
+       "E4": 0.5652,
+       "E5": 0.5278,
+       "E6": 0.5449
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0577,
+      "gap_e6_range": [
+       -0.0764,
+       -0.0283
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": true
+     },
+     {
+      "work_id": "internet_archive:magnaliachristia02math_0",
+      "year": 1820,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1728,
+      "topic_passages": 186,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 0.6,
+      "nearest_share": {
+       "E1": 0.6,
+       "E2": 0.0,
+       "E3": 0.4,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.3318,
+       "E2": 0.3952,
+       "E3": 0.3402,
+       "E4": 0.4355,
+       "E5": 0.4309,
+       "E6": 0.4557
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.1184,
+      "gap_e6_range": [
+       -0.1736,
+       -0.0777
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": false
+     },
+     {
+      "work_id": "internet_archive:worksoflaterevst09char",
+      "year": 1815,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1680,
+      "topic_passages": 103,
+      "with_replacement": false,
+      "placed": "E5",
+      "placed_share": 0.7,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.25,
+       "E4": 0.0,
+       "E5": 0.7,
+       "E6": 0.05
+      },
+      "median_distance": {
+       "E1": 0.5805,
+       "E2": 0.5788,
+       "E3": 0.5194,
+       "E4": 0.5403,
+       "E5": 0.5078,
+       "E6": 0.5306
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.15,
+      "gap_e6_median": -0.0107,
+      "gap_e6_range": [
+       -0.0519,
+       0.0157
+      ],
+      "life_eras": [
+       "E1",
+       "E2"
+      ],
+      "in_life_era": false
+     },
+     {
+      "work_id": "hathitrust:ia.ark:/13960/t14m9cd1b",
+      "year": 1815,
+      "era": "E6",
+      "source": "hathitrust",
+      "died": 1734,
+      "topic_passages": 153,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.5,
+      "nearest_share": {
+       "E1": 0.15,
+       "E2": 0.1,
+       "E3": 0.5,
+       "E4": 0.0,
+       "E5": 0.25,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5337,
+       "E2": 0.5419,
+       "E3": 0.5216,
+       "E4": 0.561,
+       "E5": 0.5342,
+       "E6": 0.5607
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0389,
+      "gap_e6_range": [
+       -0.07,
+       -0.0126
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": true
+     },
+     {
+      "work_id": "internet_archive:worksofrevdaniel0009wate",
+      "year": 1823,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1740,
+      "topic_passages": 176,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.8,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.05,
+       "E3": 0.8,
+       "E4": 0.0,
+       "E5": 0.15,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5464,
+       "E2": 0.5572,
+       "E3": 0.5172,
+       "E4": 0.5741,
+       "E5": 0.5319,
+       "E6": 0.5694
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0588,
+      "gap_e6_range": [
+       -0.0911,
+       -0.0324
+      ],
+      "life_eras": [
+       "E3"
+      ],
+      "in_life_era": true
+     },
+     {
+      "work_id": "internet_archive:CatechismOfTheCouncilOfTrent1829",
+      "year": 1829,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1563,
+      "topic_passages": 196,
+      "with_replacement": false,
+      "placed": "E2",
+      "placed_share": 0.7,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.7,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.1,
+       "E6": 0.2
+      },
+      "median_distance": {
+       "E1": 0.618,
+       "E2": 0.5879,
+       "E3": 0.6302,
+       "E4": 0.6136,
+       "E5": 0.6016,
+       "E6": 0.6053
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.25,
+      "gap_e6_median": -0.0146,
+      "gap_e6_range": [
+       -0.0412,
+       0.0137
+      ],
+      "life_eras": [
+       "E1"
+      ],
+      "in_life_era": false
+     },
+     {
+      "work_id": "internet_archive:magnaliachristia01math_0",
+      "year": 1820,
+      "era": "E6",
+      "source": "internet_archive",
+      "died": 1728,
+      "topic_passages": 102,
+      "with_replacement": false,
+      "placed": "E1",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 1.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.3525,
+       "E2": 0.3955,
+       "E3": 0.3837,
+       "E4": 0.4232,
+       "E5": 0.4373,
+       "E6": 0.4424
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0955,
+      "gap_e6_range": [
+       -0.1289,
+       -0.046
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": false
+     },
+     {
+      "work_id": "hathitrust:ia.ark:/13960/t22b97c14",
+      "year": 1816,
+      "era": "E6",
+      "source": "hathitrust",
+      "died": 1564,
+      "topic_passages": 192,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.5619,
+       "E2": 0.5995,
+       "E3": 0.5094,
+       "E4": 0.5803,
+       "E5": 0.5534,
+       "E6": 0.5838
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0734,
+      "gap_e6_range": [
+       -0.0998,
+       -0.0517
+      ],
+      "life_eras": [
+       "E1"
+      ],
+      "in_life_era": false
+     },
+     {
+      "work_id": "hathitrust:yale.39002005600425",
+      "year": 1829,
+      "era": "E6",
+      "source": "hathitrust",
+      "died": 1714,
+      "topic_passages": 430,
+      "with_replacement": false,
+      "placed": "E3",
+      "placed_share": 0.85,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.85,
+       "E4": 0.0,
+       "E5": 0.15,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.3801,
+       "E2": 0.3805,
+       "E3": 0.3251,
+       "E4": 0.3849,
+       "E5": 0.351,
+       "E6": 0.3768
+      },
+      "rank_e6": 3,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0678,
+      "gap_e6_range": [
+       -0.109,
+       -0.0079
+      ],
+      "life_eras": [
+       "E2",
+       "E3"
+      ],
+      "in_life_era": true
+     }
+    ],
+    "scored": 20,
+    "drawn": 20,
+    "placed": {
+     "E2": 4,
+     "E5": 5,
+     "E3": 7,
+     "E1": 4
+    },
+    "in_e6": 0,
+    "e6_rate": 0.0,
+    "in_life_era": 9,
+    "life_rate": 0.45,
+    "passed": false
+   },
+   "register_revelation_book_1": {
+    "blocks": [
+     {
+      "block": 1,
+      "words": 19284,
+      "topic_passages": 4,
+      "with_replacement": true,
+      "placed": "E5",
+      "placed_share": 0.6,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 0.0,
+       "E4": 0.15,
+       "E5": 0.6,
+       "E6": 0.25
+      },
+      "median_distance": {
+       "E1": 0.7539,
+       "E2": 0.7326,
+       "E3": 0.7418,
+       "E4": 0.7228,
+       "E5": 0.7133,
+       "E6": 0.7202
+      },
+      "rank_e6": 2,
+      "gap_e6_share": 0.65,
+      "gap_e6_median": 0.0021,
+      "gap_e6_range": [
+       -0.0161,
+       0.0268
+      ]
+     },
+     {
+      "block": 2,
+      "words": 19284,
+      "topic_passages": 2,
+      "with_replacement": true,
+      "placed": "E5",
+      "placed_share": 0.45,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.1,
+       "E3": 0.3,
+       "E4": 0.05,
+       "E5": 0.45,
+       "E6": 0.1
+      },
+      "median_distance": {
+       "E1": 0.7832,
+       "E2": 0.7843,
+       "E3": 0.7747,
+       "E4": 0.7917,
+       "E5": 0.7731,
+       "E6": 0.7845
+      },
+      "rank_e6": 5,
+      "gap_e6_share": 0.15,
+      "gap_e6_median": -0.0108,
+      "gap_e6_range": [
+       -0.0405,
+       0.0176
+      ]
+     },
+     {
+      "block": 3,
+      "words": 19284,
+      "topic_passages": 6,
+      "with_replacement": true,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.7171,
+       "E2": 0.7047,
+       "E3": 0.6713,
+       "E4": 0.7093,
+       "E5": 0.6975,
+       "E6": 0.709
+      },
+      "rank_e6": 4,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0369,
+      "gap_e6_range": [
+       -0.0625,
+       -0.0104
+      ]
+     },
+     {
+      "block": 4,
+      "words": 19284,
+      "topic_passages": 5,
+      "with_replacement": true,
+      "placed": "E3",
+      "placed_share": 1.0,
+      "nearest_share": {
+       "E1": 0.0,
+       "E2": 0.0,
+       "E3": 1.0,
+       "E4": 0.0,
+       "E5": 0.0,
+       "E6": 0.0
+      },
+      "median_distance": {
+       "E1": 0.6738,
+       "E2": 0.6812,
+       "E3": 0.6254,
+       "E4": 0.6658,
+       "E5": 0.6688,
+       "E6": 0.6863
+      },
+      "rank_e6": 6,
+      "gap_e6_share": 0.0,
+      "gap_e6_median": -0.0627,
+      "gap_e6_range": [
+       -0.094,
+       -0.0278
+      ]
+     }
+    ],
+    "in_register_eras": 2,
+    "passed": false
+   }
+  },
+  "barred_groups": [
+   "E1",
+   "E2",
+   "E4",
+   "E5",
+   "E6",
+   "decoy1_old_reprints",
+   "decoy2_heresy_catalogues",
+   "register_revelation_book_1"
+  ],
+  "passed": false,
+  "fits_no_era_distance": 0.7404,
+  "reference": {
+   "works_per_reference": 200,
+   "eligible_works": {
+    "E1": 1195,
+    "E2": 1798,
+    "E3": 253,
+    "E4": 1102,
+    "E5": 1381,
+    "E6": 2913
+   },
+   "reference_works_used": {
+    "E1": 200,
+    "E2": 200,
+    "E3": 200,
+    "E4": 200,
+    "E5": 200,
+    "E6": 200
+   }
+  }
+ },
+ "settings_sha256": "f9b93a51568e1ee98c40ff7dc3e241a5f174ce11ed131734db6708db5b445ad1",
+ "config_sha256": "45fcdabbd9317f048ec3406fbf00db0099266feb87d8f3030c9611521cc45fad",
+ "commit": "26b41ff5d7f40a8cbd04d548302cb36cfb53b377"
+}
