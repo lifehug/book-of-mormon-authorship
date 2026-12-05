@@ -1,4 +1,28 @@
 {
+ "acim_urtext_combined_pdf": {
+  "bytes": 13197330,
+  "date": "2026-12-05",
+  "group": "received",
+  "note": "Uploaded by the owner in chat on 2026-12-05 (origin of the copy not stated; the PDF names miraclesinactionpress.com). A Course in Miracles, Urtext Manuscripts, Complete Seven Volume Combined Edition (PDF made 2009-02-13, 2,013 pages): Text, Workbook, Manual, Use of Terms, Psychotherapy, Song of Prayer, Gifts of God. One of the four Hales texts BOM-125 listed as later phase.",
+  "path": "data/private/lab/sources/received/acim_urtext_combined_edition.pdf",
+  "sha256": "764ac3e0a7314eec3b1b764d79259e5bc5b61628d482e20a773d6345e48b917f",
+  "state": "fetched",
+  "terms": "Copyright contested: the 1975 Course was held to have entered the public domain (Penguin Books v. New Christian Church of Full Endeavor, S.D.N.Y. 2003); this Urtext compilation is distributed free by its editor (Miracles in Action Press). Kept private to be safe; never redistributed",
+  "tests": "BOM-125",
+  "url": "http://www.miraclesinactionpress.com/dthomp74/2009"
+ },
+ "acim_urtext_combined_text": {
+  "bytes": 4180542,
+  "date": "2026-12-05",
+  "group": "received",
+  "note": "Derived from acim_urtext_combined_pdf with pdftotext -layout, 2026-12-05 (709,874 words).",
+  "path": "data/private/lab/sources/received/acim_urtext_combined_edition.txt",
+  "sha256": "4f4966b5b8511bb7ada2a7e3b1cb7f40e7d2862999945a52ef8a11f75a4859ed",
+  "state": "fetched",
+  "terms": "as acim_urtext_combined_pdf",
+  "tests": "BOM-125",
+  "url": "derived"
+ },
  "bellamy1818": {
   "bytes": 93363872,
   "date": "2026-11-27",
@@ -887,6 +911,18 @@
   "tests": "BOM-121",
   "url": "https://scholarsarchive.byu.edu/jbms/vol21/iss1/4"
  },
+ "ruppert_denison_1943_campeche": {
+  "bytes": 633377,
+  "date": "2026-12-05",
+  "group": "setting",
+  "note": "Saved by the owner from HathiTrust as full-volume plain text (generated 2026-12-05 17:33 GMT) and uploaded in chat 2026-12-05; file name as HathiTrust gave it. Karl Ruppert and John H. Denison Jr., Archaeological Reconnaissance in Campeche, Quintana Roo, and Peten (Washington: Carnegie Institution, 1943), Google scan of a University of Michigan copy; OCR text of every page, 633,377 words incl. page markers. Holds the Becan earthwork description BOM-115 listed as later phase.",
+  "path": "data/corpus/lab/sources/setting/mdp.39015046341502/mdp-39015046341502-1796492016.txt",
+  "sha256": "90652495c44f46e2fe9be49d84035cbc269507980f4b51309c1d3f28d080f151",
+  "state": "fetched",
+  "terms": "CC0 (dedicated to the public domain by the rights holder; HathiTrust access statement)",
+  "tests": "BOM-115",
+  "url": "https://hdl.handle.net/2027/mdp.39015046341502"
+ },
  "skousen1994_hebrew_constructions.pdf": {
   "bytes": 3122976,
   "date": "2026-11-20",
@@ -958,6 +994,30 @@
   "terms": "copyright Brian D. Stubbs; revised online edition 2020, research use permitted; private",
   "tests": "BOM-117",
   "url": "not recorded (owner to fill in)"
+ },
+ "stubbs2025_changes_in_languages_pdf": {
+  "bytes": 1573948,
+  "date": "2026-12-05",
+  "group": "stubbs",
+  "note": "Uploaded by the owner in chat on 2026-12-05. Brian D. Stubbs, Changes in Languages from Nephi to Now, third edition in PDF, 2025 (118 pages; PDF made 2025-10-03): 12 chapters, appendices A-J incl. F, the Semitic and Egyptian sound correspondences in Uto-Aztecan; sources consulted. The Changes in Languages item BOM-117 listed as later phase.",
+  "path": "data/private/lab/sources/stubbs/stubbs2025_changes_in_languages_3rd.pdf",
+  "sha256": "a48d29fad3fa5c18f6da1cee8b815ef463291bf496f219a9e0346910a4eb7df4",
+  "state": "fetched",
+  "terms": "Copyright Brian D. Stubbs; private copy, never redistributed",
+  "tests": "BOM-117",
+  "url": "not stated (owner's copy)"
+ },
+ "stubbs2025_changes_in_languages_text": {
+  "bytes": 485426,
+  "date": "2026-12-05",
+  "group": "stubbs",
+  "note": "Derived from stubbs2025_changes_in_languages_pdf with pdftotext -layout, 2026-12-05 (74,084 words).",
+  "path": "data/private/lab/sources/stubbs/stubbs2025_changes_in_languages_3rd.txt",
+  "sha256": "e1f2c587c0c24c9db877621c6604d3fa0c02a410c08f62f32fb9678d5df4ae2a",
+  "state": "fetched",
+  "terms": "as stubbs2025_changes_in_languages_pdf",
+  "tests": "BOM-117",
+  "url": "derived"
  },
  "thompson_epic_of_gilgamish_1928": {
   "bytes": 310325,

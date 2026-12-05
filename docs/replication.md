@@ -99,6 +99,21 @@ available near Palmyra). Nothing else in the pipeline reads it.
    git, never redistributed). The entry list is his Bibliographic Table of Contents, pp.
    2091-2148. The parse and match rules are in `data/access/SOURCES.md`.
 
+### Lab tests: copyrighted books held privately
+
+The lab tests (BOM-99 on) read some copyrighted books from the private repository. Each one is
+registered in `data/lab/sources_by_hand.json` with its SHA-256 and terms. To get the same copy:
+
+1. *A Course in Miracles*, Urtext Manuscripts, Complete Seven Volume Combined Edition (PDF,
+   2,013 pages; BOM-125). Offered by its editor through Miracles in Action Press,
+   http://www.miraclesinactionpress.com. Save it as
+   `data/private/lab/sources/received/acim_urtext_combined_edition.pdf` and compare the SHA-256
+   (`764ac3e0...e48b917f`).
+2. Brian D. Stubbs, *Changes in Languages from Nephi to Now*, third edition in PDF, 2025 (118
+   pages; BOM-117). Ask the author for the PDF. Save it as
+   `data/private/lab/sources/stubbs/stubbs2025_changes_in_languages_3rd.pdf` and compare the
+   SHA-256 (`a48d29fa...6910a4eb7df4`).
+
 ## The scripts and the paperwork are both committed
 
 A fetcher is committed for every source, so nothing has to be reconstructed from a description:
