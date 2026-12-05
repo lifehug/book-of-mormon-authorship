@@ -3703,9 +3703,9 @@ lab:                              # the research lab (exploratory tooling; reads
     ordinary_max_markers: 0       # ordinary voice: no marker at all
     kjv_ngram: 10                 # a scripture-voice passage sharing a run this long with the King James Bible is a quotation, not the writer's voice, and is dropped
     pod:                          # lab.voiceenc_pod
-      cloud: SECURE               # owner, 2026-12-05 (second decision): no community H100 in stock, so one Secure H100 PCIe
-      gpu: NVIDIA H100 PCIe       # owner, 2026-12-05: listed at $2.89/h; no other GPU type without asking
-      max_price: 2.99             # $/h; above this the pod is not created (owner, 2026-12-05)
+      cloud: SECURE               # owner, 2026-12-05: no community H100 in stock; then no Secure H100 PCIe in 15 minutes (18 refusals), so one Secure H100 SXM
+      gpu: NVIDIA H100 80GB HBM3  # owner, 2026-12-05 (third decision): Secure H100 SXM, listed at $4.39/h; no other GPU type without asking
+      max_price: 4.49             # $/h; above this the pod is not created (owner, 2026-12-05)
       cap_usd: null               # owner, 2026-12-05: "It can go over 40 cap just finish" (was 40); no stop on spend
       warn_usd: 80                # the account spend limit; a projection past it (or past the balance) is reported at once, never a stop
       image: runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04
