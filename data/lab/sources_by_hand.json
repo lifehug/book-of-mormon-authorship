@@ -827,6 +827,18 @@
   "tests": "BOM-104",
   "url": "derived"
  },
+ "reflector_1829_1831": {
+  "bytes": 10097433,
+  "date": "2026-12-05",
+  "group": "palmyra_papers",
+  "note": "Saved by the owner, 2026-12-04, from his own browser via single-item PDF links in checklist.html (the site's Cloudflare check passed by hand); page 1 PDF only (p1.pdf, ABBYY FineReader 11 OCR text layer embedded); 65 issues, 65 pages (page 1 of each issue; pages 2+ not yet downloaded), 1829-09-02 to 1831-03-19; per-page URLs and sha256 in manifest.csv; checksum manifest data/manifests/lab_reflector.jsonl",
+  "path": "data/corpus/lab/sources/palmyra_papers/reflector",
+  "sha256": "8cb420c8403bb32ea22e52878f2dfa3422649bad02cc6468fed40087f3c4a821",
+  "state": "fetched",
+  "terms": "public domain (1829-1831 newspaper; US pre-1924); NYS Historic Newspapers (NNYLN) scan, free for noncommercial, educational, and research use; site terms bar copying, re-sale, database incorporation, commercial use, or unauthorized mass scraping without NNYLN permission",
+  "tests": "BOM-123",
+  "url": "https://www.nyshistoricnewspapers.org/lccn/sn83032054/"
+ },
  "reynolds2005_lectures_on_faith.pdf": {
   "bytes": 8977012,
   "date": "2026-11-20",
@@ -1018,6 +1030,18 @@
   "terms": "derived from a copyrighted article; private",
   "tests": "BOM-123",
   "url": "derived"
+ },
+ "wayne_sentinel_1823_1859": {
+  "bytes": 688429543,
+  "date": "2026-12-05",
+  "group": "palmyra_papers",
+  "note": "Saved by the owner, 2026-12-04, from his own browser via single-item PDF links in checklist.html (the site's Cloudflare check passed by hand); page 1 PDF only (p1.pdf, ABBYY FineReader 11 OCR text layer embedded); 1,400 issues, 1,400 pages (page 1 of each issue; pages 2+ not yet downloaded), 1823-10-01 to 1859-12-29 (208 in 1827-1830; full-issue OCR text for 1823-1830 is already in data/newspapers/wayne_sentinel/); per-page URLs and sha256 in manifest.csv; checksum manifest data/manifests/lab_wayne_sentinel.jsonl",
+  "path": "data/corpus/lab/sources/palmyra_papers/wayne_sentinel",
+  "sha256": "fc5f8e3d6617e96d43c7f26c7959c57afc29c11033c70f500b0bbd7d0ec0e6ca",
+  "state": "fetched",
+  "terms": "public domain (1823-1859 newspaper; US pre-1924); NYS Historic Newspapers (NNYLN) scan, free for noncommercial, educational, and research use; site terms bar copying, re-sale, database incorporation, commercial use, or unauthorized mass scraping without NNYLN permission",
+  "tests": "BOM-123",
+  "url": "https://www.nyshistoricnewspapers.org/lccn/sn84024337/"
  },
  "welch1969_chiasmus_in_the_book_of_mormon.pdf": {
   "bytes": 692504,
