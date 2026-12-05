@@ -113,6 +113,11 @@ registered in `data/lab/sources_by_hand.json` with its SHA-256 and terms. To get
    pages; BOM-117). Ask the author for the PDF. Save it as
    `data/private/lab/sources/stubbs/stubbs2025_changes_in_languages_3rd.pdf` and compare the
    SHA-256 (`a48d29fa...6910a4eb7df4`).
+3. John L. Sorenson, *The Geography of Book of Mormon Events: A Source Book* (Study Aid,
+   Revised, FARMS 1990/1992; 404 PDF pages; BOM-116). Download from BYU ScholarsArchive in a
+   browser at https://scholarsarchive.byu.edu/mi/38 (returns 403 to curl). Save it as
+   `data/private/lab/sources/sorenson/sorenson1992_geography_sourcebook.pdf` and compare the
+   SHA-256 (`51f13099...8d49b5f79`).
 
 ## The scripts and the paperwork are both committed
 

@@ -971,6 +971,30 @@
   "tests": "none yet",
   "url": "https://sacred-texts.com/ane/caog/index.htm"
  },
+ "sorenson1992_geography_sourcebook_pdf": {
+  "bytes": 65137859,
+  "date": "2026-12-05",
+  "group": "sorenson",
+  "note": "Saved by the owner from BYU ScholarsArchive in his browser on 2026-12-05 (ScholarsArchive returns 403 to curl). John L. Sorenson, The Geography of Book of Mormon Events: A Source Book (Study Aid, Revised, FARMS 1990/1992; 404 PDF pages incl. cover sheet): history of ideas, summaries of models, verse-by-verse text analysis, criteria, report cards, trial maps, appendices. Companion geography sourcebook for BOM-116.",
+  "path": "data/private/lab/sources/sorenson/sorenson1992_geography_sourcebook.pdf",
+  "sha256": "51f13099478b72b047fb885f28354fc0e9fb10d329298250d72c81b8d49b5f79",
+  "state": "fetched",
+  "terms": "Copyright FARMS (1990, 1992); open access on BYU ScholarsArchive; private copy, never redistributed",
+  "tests": "BOM-116",
+  "url": "https://scholarsarchive.byu.edu/mi/38"
+ },
+ "sorenson1992_geography_sourcebook_text": {
+  "bytes": 1117313,
+  "date": "2026-12-05",
+  "group": "sorenson",
+  "note": "Derived from sorenson1992_geography_sourcebook_pdf with pdftotext -layout, 2026-12-05 (107,373 words).",
+  "path": "data/private/lab/sources/sorenson/sorenson1992_geography_sourcebook.txt",
+  "sha256": "bc2e1c547131734696a28601beab9abeb7607a7f398e680cde776e2af0b80620",
+  "state": "fetched",
+  "terms": "as sorenson1992_geography_sourcebook_pdf",
+  "tests": "BOM-116",
+  "url": "derived"
+ },
  "spence_myths_mexico_peru_1913": {
   "bytes": 655097,
   "date": "2026-11-29",
