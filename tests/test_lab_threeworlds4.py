@@ -198,3 +198,12 @@ def test_held_out_scores_a_text_against_profiles_without_it(cfg, monkeypatch):
     for n, r in res["texts"].items():
         assert r["sides_with_own"], (n, r)  # each matches its own world's other two texts
     assert res["wrong_world_passes"] == 0
+
+
+def test_parse_job_reads_d2_letters_for_made_up_and_real_ids():
+    assert t4.parse_job("K", {"id": "d2syn|swine|own_plain"}) == "K"
+    assert t4.parse_job("N", {"id": "diaz|swine|3#d2"}) == "N"
+    assert t4.parse_job("B", {"id": "diaz|swine|3#d2#opus"}) == "B"
+    assert t4.parse_job("S,H,M", {"id": "diaz|swine|3"}) == ("S", "H", "M")
+    assert t4.parse_job("maybe", {"id": "diaz|swine|3"}) is None
+    assert t4.parse_job(None, {"id": "d2syn|x|y"}) is None

@@ -334,11 +334,13 @@ def d2_letter(reply: str) -> str | None:
 
 
 def parse_job(reply: str | None, job: dict):
-    """For the judge runner (``logs/lab/judge_runner_jobs.zsh``): a D2 reply (``#d2`` ids) or a
-    first reading, parsed as the score reads it; None if unreadable."""
+    """For the judge runner (``logs/lab/judge_runner_jobs.zsh``): a D2 reply (``#d2`` ids and the
+    made-up ``d2syn|`` passages) or a first reading, parsed as the score reads it; None if
+    unreadable."""
     if reply is None:
         return None
-    return d2_letter(reply) if "#d2" in job["id"] else tw.parse_first(reply)
+    d2 = "#d2" in job["id"] or job["id"].startswith("d2syn|")
+    return d2_letter(reply) if d2 else tw.parse_first(reply)
 
 
 def recode(sample: list[dict], parsed: dict[str, tuple[str, str, str]], answers: dict[str, str],
