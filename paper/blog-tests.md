@@ -2432,7 +2432,10 @@ Ohio antiquities (1820), Squier and Davis's *Ancient Monuments of the Mississipp
 Whittlesey's *Ancient Works in Ohio* (1850), Squier's *Aboriginal Monuments of the State of
 New-York* (1850) and MacLean's *The Mound Builders* (1879). And a matching group for the
 Mesoamerican reading, the free accounts of Maya and highland Guatemalan sites: Del Rio on Palenque
-(1822), Juarros on Guatemala (1823), and Stephens's four volumes of travels (1841 and 1843).
+(1822), Juarros on Guatemala (1823), and Stephens's four volumes of travels (1841 and 1843). Later I
+added the one modern survey the Mesoamerican reading names: Karl Ruppert and John Denison's
+*Archaeological Reconnaissance in Campeche, Quintana Roo, and Peten* (1943), the first description
+of Becan.
 
 Surveys are not war stories. The war-passage rule finds almost nothing in them: one war passage in
 all of Atwater. So these groups were compared on fortification passages instead: 500-word stretches
@@ -2450,13 +2453,13 @@ is a decision made after the check, so what follows is exploratory. With five gr
 passed, 77 percent: the surveys went home 5 of 5, the American wars 8 of 8, the Bible and Josephus
 4 of 6, the Maya sites and the conquest 3 of 5 each.[[ref:data/lab/setting/warfare/result_round2.json]]
 
-| Group | How close the book's fortification passages are (1.0 = identical) |
-| --- | --- |
-| Conquest of Mexico | 0.83 |
-| Bible and Josephus | 0.78 |
-| Maya sites (Del Rio, Juarros, Stephens) | 0.66 |
-| Earthwork surveys (Atwater to MacLean) | 0.34 |
-| American wars, 1775 to 1815 | 0.26 |
+| Group | How close the book's fortification passages are (1.0 = identical) | The same, with Ruppert and Denison (1943) in the Maya group |
+| --- | --- | --- |
+| Conquest of Mexico | 0.83 | 0.83 |
+| Bible and Josephus | 0.78 | 0.78 |
+| Maya sites (Del Rio, Juarros, Stephens) | 0.66 | 0.65 |
+| Earthwork surveys (Atwater to MacLean) | 0.34 | 0.34 |
+| American wars, 1775 to 1815 | 0.26 | 0.26 |
 
 The book has 24 fortification passages. They sit nearest the conquest histories and the Bible, and
 far from the surveys.[[ref:data/lab/setting/warfare/result_round2.json]] The surveys' fortification words are mostly "mound" (43 percent of them)
@@ -2467,6 +2470,16 @@ second place is 0.045, larger than the smallest gap that held-out texts needed (
 rule the conquest histories are nearer. Without the chapters quoted from the Bible the order is the
 same. The controls land elsewhere: *The Late War* and Spalding's novel both go with the American
 wars, their fortification words being mostly "fort" and "stronghold".[[ref:data/lab/setting/warfare/result_round2.json]]
+
+Adding Ruppert and Denison changes almost nothing. Their volume has 133 fortification passages in
+103,500 words, and held out it goes home to the Maya group by a wide margin (0.97 against 0.73 for
+the next group).[[ref:data/lab/setting/warfare/result_becan.json]] On the design set beforehand the check still misses: 71 percent against
+the bar of 75, with the lore group again sending home 1 of 6. On the exploratory five-group design
+the check passes at 82 percent, up from 77, and the book's order stays the same, as the right-hand
+column shows: conquest histories first, by the same gap of 0.045.[[ref:data/lab/setting/warfare/result_becan.json]] The volume's
+fortification words are not about forts. "Wall" (703 times) and "mound" (278) are the walls of
+buildings and the heaps of fallen temples; "tower" (76) is a masonry tower on a temple. Only 14
+uses of "moat" and one of "fortification" speak of defence.[[ref:data/lab/setting/warfare/result_becan.json]]
 
 The five-feature cluster (ditch, bank of earth, timbers, pickets, towers) reads differently. Here the
 surveys come close to the book, though none as close.[[ref:data/lab/setting/warfare/result_round2.json]]
@@ -2481,12 +2494,78 @@ surveys come close to the book, though none as close.[[ref:data/lab/setting/warf
 | Atwater's Ohio survey (1820) | never all five: no timbers |
 | Stephens, Central America, vol. 1 (1841) | 14,736 |
 | Del Rio, Juarros, Stephens's other three volumes | never all five |
+| Ruppert and Denison (1943), all 28 sites | never all five: no bank of earth, no pickets |
 
 Real earthworks in the Ohio valley and New York had ditches, earth banks and, where the surveyors
 found traces, palisades. Squier's New York forts, many of them stockaded, come nearest. All of the
 close ones were printed after 1830. The only survey from before 1830, Atwater's, has ditches, banks
 of earth, pickets and towers but never timbers. The Maya accounts almost never bring the five
-together.
+together.[[ref:data/lab/setting/warfare/result_becan.json]]
+
+**Becan itself.** Becan is the Maya site the Mesoamerican reading points to first: a city ringed by
+a ditch. Ruppert and Denison describe it as found in 1934. The city is "surrounded by the
+above-mentioned moat". The moat runs "slightly over 1730 m", is "3 to 25 m" wide and "2 to 4 m"
+deep, was dug into the limestone, and is crossed by seven causeways. They were not sure what it
+was for: it "may have served for defense if completed".
+
+Then, in 1970, David Webster and Joseph Ball dug it. Their own later account, "Rehabilitating
+Becán" (*Ancient Mesoamerica*, 2021, open access), sums up what they found and what has been argued
+since. So Becan can be read twice: as first described, and as excavated. Here are both beside the
+book's fortification stretch, feature by feature. For the excavation, "found" means remains were
+reported, "proposed" means someone suggested the feature but no remains are reported, and "absent"
+means not reported at all.[[ref:data/lab/setting/warfare/result_becan.json]][[ref:data/lab/setting/warfare/becan_excavated.json]]
+
+| Feature | Book of Mormon, Alma (507 words) | Becan as first described (Ruppert and Denison 1943, 8,084 words) | Becan as excavated (Webster and Ball 2021) |
+| --- | --- | --- | --- |
+| Ditch | "ditches" 1 | "moat" 13; "trench" 2, both the excavators' own test trenches | found: a dry ditch, never filled with water (pp. 374, 382) |
+| Bank of earth | 3 ("heaps of earth", "banks of earth", "ridges of earth") | none; "a series of low mounds" lines the moat's inner bank, "the remains of structures" | found: an inner embankment of earth and rubble thrown up from the ditch, along its inner edge only (pp. 375-376) |
+| Timbers | 4 | 1: a sample of the wood used in a building | proposed: a timber palisade on the embankment, suggested by Armillas (1951) and allowed for by Webster (1976); no remains reported (pp. 374, 384) |
+| Pickets or palisade | 1 | none | proposed, as for timbers: "a timber palisade or some sort of screen or hedge of thorny vegetation atop the embankment" (p. 384) |
+| Towers | 1 | 10: masonry towers on temples | absent: the only towers are the later twin-tower temples of the Río Bec style (p. 390) |
+| Gates, walls of earth, breastworks | none | none | not reported; causeways of solid rock, left in place when the ditch was dug, cross it (p. 382) |
+
+So the 1943 description gives Becan one of the five features, the ditch. Excavation gives it two:
+the ditch and the earth bank thrown up from it. That is the core of the book's description: "they
+had cast up dirt round about to shield them" (Alma 49:2 in today's numbering), and "heaps of earth
+round about". A palisade on the bank was proposed, and the book has one, "a work of timbers built up
+to the height of a man", with "a frame of pickets" on it. But no remains of one are reported, and
+there were no towers. The book's cluster is a ditch, an earth bank thrown up from it, a timber
+frame on the bank, pickets on the timbers, and towers over the pickets. Becan as excavated has the
+first two for certain, the next two as a proposal, and not the last.[[ref:data/lab/setting/warfare/becan_excavated.json]]
+
+The date matters as much as the shape. Webster and Ball date the earthwork to the end of the Late
+Preclassic, about AD 100 to 200 by Ball's pottery sequence, and no later than about AD 350, when
+floors were laid on top of the embankment. They also report signs that Becan was attacked about AD
+440 to 460 (pp. 374-375).[[ref:data/lab/setting/warfare/becan_excavated.json]] By the book's own dates, Moroni's fortifications fall about 72 BC
+and the Nephite wars end about AD 385. So Becan's earthwork is about two centuries later than the
+book's fortification chapter but inside the book's span of Nephite history, and it shows that Maya
+cities were walled with earth in that era. Before the excavation, Thompson and Pollock had placed
+the earthwork, like serious Maya warfare in general, at the very end of the Classic period, after
+AD 800 (pp. 373, 375).
+
+Its purpose is still argued. Others have read the earthwork as a water-filled moat, a reservoir, a
+flood barrier, a social boundary or a huge borrow pit, and some have dated it to the Terminal
+Classic. Webster and Ball answer each and hold that it was "a dry ditch and embankment
+fortification pure and simple" (pp. 377, 379, 382).[[ref:data/lab/setting/warfare/becan_excavated.json]] This is the authors' own case for their
+reading.
+
+The rest of the volume is the same. Of its 28 site chapters, 20 have a passage with three or more
+fortification words, but in every one those words are "wall", "mound" and "tower" in descriptions of
+buildings.[[ref:data/lab/setting/warfare/result_becan.json]] Their own summary says so: "Very few
+lowland Maya cities show any special defense construction." They list what there is. Oxpemul and
+Rio Bec Group V stand on levelled hilltops. A stone wall 200 metres long closes part of Calakmul.
+Becan has its moat. They conclude that "fortifications or natural defense protection was given
+little consideration." La Muralla, "the wall", is named for a decorated wall on a building.
+
+Each reading can use this. On the Mesoamerican reading Becan is the point: a city ringed by a dry
+ditch with an earth bank inside it, built in the Preclassic, inside the book's period, centuries
+earlier than scholars had once placed such works. That is the book's ditch and bank,
+in the right part of the world and close to the right centuries, though nobody in 1830 could have
+known it. On a nineteenth-century reading the point is what Becan lacks and where else the cluster
+is found: the timbers, pickets and towers are what the Ohio and New York surveys reported, and at
+Becan they are a proposal at most. A ditch with an earth bank is also what the Ohio surveys describe,
+so the two features Becan shows do not by themselves point to one setting. What would separate the readings more is the palisade: found at Becan, it would give the
+excavated site four of the five features.
 
 **A native war text.** Four more native texts were added to the native group: Christenson's
 *Popol Vuh*, Roys's *Chumayel*, the *Codex Ramirez* (1884) and the *History of the Mexicans as Told
@@ -2548,14 +2627,20 @@ book's fortification language as a whole, on an exploratory design, is far from 
 nearest the conquest histories and the Bible: walled towns with towers and gates. That fits a
 Mesoamerican or an Old World reading, and also a writer of the 1820s who knew his Bible and the
 histories of Cortés. Searched by meaning, the library's nearest passages are the Bible's and
-Josephus's sieges, not descriptions of mounds. Sorenson's seasons rest on his inferred months; the months the book names are
+Josephus's sieges, not descriptions of mounds. Becan has the ditch in its first description, and
+the ditch and the earth bank as excavated, built in the Late Preclassic; the palisade is proposed
+and not shown, and there are no towers. Adding the 1943 survey to the Maya group leaves every
+number above where it was. Sorenson's seasons rest on his inferred months; the months the book names are
 too few to show a season. All of this is words, not how anyone fought.
 
 One limit stays: no native war text of real size exists in English that is held or free; the
 native texts are short, and little of them is war.
 
-**Later phase.** Descriptions of Maya earthwork forts such as Becan (Ruppert and Denison, 1943),
-which have to be bought.
+**What's left.** Whether the 1970 excavation found any trace of a palisade on Becan's embankment.
+Webster and Ball's 2021 account does not say; Webster's own report, *Defensive Earthworks at Becan,
+Campeche, Mexico* (1976, p. 97 and the embankment sections), would. It is not freely offered: the
+only online copy is a lending copy at the Internet Archive (https://archive.org/details/bwb_P9-BJX-060),
+which needs a reader's own account to borrow.
 
 ### The inventory of things (BOM-111)
 
