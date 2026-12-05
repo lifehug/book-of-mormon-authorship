@@ -2508,30 +2508,33 @@ above-mentioned moat". The moat runs "slightly over 1730 m", is "3 to 25 m" wide
 deep, was dug into the limestone, and is crossed by seven causeways. They were not sure what it
 was for: it "may have served for defense if completed".
 
-Then, in 1970, David Webster and Joseph Ball dug it. Their own later account, "Rehabilitating
-Becán" (*Ancient Mesoamerica*, 2021, open access), sums up what they found and what has been argued
+Then, in 1970, David Webster and Joseph Ball dug it. Webster's report, *Defensive Earthworks at
+Becan, Campeche, Mexico* (1976), gives the findings, and their later account, "Rehabilitating
+Becán" (*Ancient Mesoamerica*, 2021, open access), sums them up along with what has been argued
 since. So Becan can be read twice: as first described, and as excavated. Here are both beside the
 book's fortification stretch, feature by feature. For the excavation, "found" means remains were
 reported, "proposed" means someone suggested the feature but no remains are reported, and "absent"
 means not reported at all.[[ref:data/lab/setting/warfare/result_becan.json]][[ref:data/lab/setting/warfare/becan_excavated.json]]
 
-| Feature | Book of Mormon, Alma (507 words) | Becan as first described (Ruppert and Denison 1943, 8,084 words) | Becan as excavated (Webster and Ball 2021) |
+| Feature | Book of Mormon, Alma (507 words) | Becan as first described (Ruppert and Denison 1943, 8,084 words) | Becan as excavated (Webster 1976; Webster and Ball 2021) |
 | --- | --- | --- | --- |
-| Ditch | "ditches" 1 | "moat" 13; "trench" 2, both the excavators' own test trenches | found: a dry ditch, never filled with water (pp. 374, 382) |
-| Bank of earth | 3 ("heaps of earth", "banks of earth", "ridges of earth") | none; "a series of low mounds" lines the moat's inner bank, "the remains of structures" | found: an inner embankment of earth and rubble thrown up from the ditch, along its inner edge only (pp. 375-376) |
-| Timbers | 4 | 1: a sample of the wood used in a building | proposed: a timber palisade on the embankment, suggested by Armillas (1951) and allowed for by Webster (1976); no remains reported (pp. 374, 384) |
-| Pickets or palisade | 1 | none | proposed, as for timbers: "a timber palisade or some sort of screen or hedge of thorny vegetation atop the embankment" (p. 384) |
-| Towers | 1 | 10: masonry towers on temples | absent: the only towers are the later twin-tower temples of the Río Bec style (p. 390) |
+| Ditch | "ditches" 1 | "moat" 13; "trench" 2, both the excavators' own test trenches | found: a dry ditch, never filled with water (2021, pp. 374, 382; 1976, p. 97) |
+| Bank of earth | 3 ("heaps of earth", "banks of earth", "ridges of earth") | none; "a series of low mounds" lines the moat's inner bank, "the remains of structures" | found: an inner embankment of earth and rubble thrown up from the ditch, along its inner edge only, finished "with retaining walls and facings" (2021, pp. 375-376; 1976, p. 97) |
+| Timbers | 4 | 1: a sample of the wood used in a building | proposed, not found: Armillas (1951) suggested a wooden palisade; Webster writes of defenders "possibly screened by a palisade" and of finishing the embankment with "possibly a palisade"; no remains reported (1976, pp. 96-97; 2021, pp. 374, 384) |
+| Pickets or palisade | 1 | none | proposed, not found, as for timbers; or "some sort of screen or hedge of thorny vegetation atop the embankment" (2021, p. 384; 1976, p. 97) |
+| Towers | 1 | 10: masonry towers on temples | absent: lookouts would have stood "on tall buildings such as Structure I", a temple; no "projecting bastions" (1976, p. 96); the towers are the later Río Bec temples (2021, p. 390) |
 | Gates, walls of earth, breastworks | none | none | not reported; causeways of solid rock, left in place when the ditch was dug, cross it (p. 382) |
 
 So the 1943 description gives Becan one of the five features, the ditch. Excavation gives it two:
 the ditch and the earth bank thrown up from it. That is the core of the book's description: "they
 had cast up dirt round about to shield them" (Alma 49:2 in today's numbering), and "heaps of earth
-round about". A palisade on the bank was proposed, and the book has one, "a work of timbers built up
-to the height of a man", with "a frame of pickets" on it. But no remains of one are reported, and
-there were no towers. The book's cluster is a ditch, an earth bank thrown up from it, a timber
-frame on the bank, pickets on the timbers, and towers over the pickets. Becan as excavated has the
-first two for certain, the next two as a proposal, and not the last.[[ref:data/lab/setting/warfare/becan_excavated.json]]
+round about". The book then puts "a work of timbers built up to the height of a man" on the bank,
+with "a frame of pickets" on the timbers, and towers above. At Becan a palisade was proposed but not
+found: Webster himself says only "possibly", and the bank was faced with retaining walls of stone,
+not timber. His summary names two parts: "the earthworks at Becan are seen as finished
+fortifications of the dry-ditch and parapet type" (1976, p. 97). There were no towers; lookouts
+would have used the tall temple buildings (p. 96). So Becan as excavated matches 2 of the 5
+features, the ditch and the bank.[[ref:data/lab/setting/warfare/becan_excavated.json]]
 
 The date matters as much as the shape. Webster and Ball date the earthwork to the end of the Late
 Preclassic, about AD 100 to 200 by Ball's pottery sequence, and no later than about AD 350, when
@@ -2563,9 +2566,9 @@ earlier than scholars had once placed such works. That is the book's ditch and b
 in the right part of the world and close to the right centuries, though nobody in 1830 could have
 known it. On a nineteenth-century reading the point is what Becan lacks and where else the cluster
 is found: the timbers, pickets and towers are what the Ohio and New York surveys reported, and at
-Becan they are a proposal at most. A ditch with an earth bank is also what the Ohio surveys describe,
-so the two features Becan shows do not by themselves point to one setting. What would separate the readings more is the palisade: found at Becan, it would give the
-excavated site four of the five features.
+Becan they are a "possibly" at most, in the excavator's own words. A ditch with an earth bank is
+also what the Ohio surveys describe, so the two features Becan shows do not by themselves point to
+one setting.
 
 **A native war text.** Four more native texts were added to the native group: Christenson's
 *Popol Vuh*, Roys's *Chumayel*, the *Codex Ramirez* (1884) and the *History of the Mexicans as Told
@@ -2628,19 +2631,13 @@ nearest the conquest histories and the Bible: walled towns with towers and gates
 Mesoamerican or an Old World reading, and also a writer of the 1820s who knew his Bible and the
 histories of Cortés. Searched by meaning, the library's nearest passages are the Bible's and
 Josephus's sieges, not descriptions of mounds. Becan has the ditch in its first description, and
-the ditch and the earth bank as excavated, built in the Late Preclassic; the palisade is proposed
-and not shown, and there are no towers. Adding the 1943 survey to the Maya group leaves every
+the ditch and the earth bank as excavated, built in the Late Preclassic: 2 of the 5 features. The
+palisade was proposed but not found, and there were no towers. Adding the 1943 survey to the Maya group leaves every
 number above where it was. Sorenson's seasons rest on his inferred months; the months the book names are
 too few to show a season. All of this is words, not how anyone fought.
 
 One limit stays: no native war text of real size exists in English that is held or free; the
 native texts are short, and little of them is war.
-
-**What's left.** Whether the 1970 excavation found any trace of a palisade on Becan's embankment.
-Webster and Ball's 2021 account does not say; Webster's own report, *Defensive Earthworks at Becan,
-Campeche, Mexico* (1976, p. 97 and the embankment sections), would. It is not freely offered: the
-only online copy is a lending copy at the Internet Archive (https://archive.org/details/bwb_P9-BJX-060),
-which needs a reader's own account to borrow.
 
 ### The inventory of things (BOM-111)
 
