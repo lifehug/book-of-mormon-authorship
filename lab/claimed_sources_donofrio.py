@@ -277,7 +277,14 @@ def score(cfg: dict) -> dict:
         per = {w: len(want & set(v)) for w, v in held.items()}
         best = max(ids, key=lambda w: per.get(w, 0)) if ids else None
         mine = per.get(best, 0) if best else 0
+        in_copy = {i for w in ids for i in held.get(w, []) if i in want}
+        shared = Counter(band(works_with[i], d["rare_max_works"]) for i in in_copy)
         ranks[a] = {
+            "list_phrases_in_a_held_copy": len(in_copy),
+            "their_bands": dict(shared),
+            "rare_ones_in_a_held_copy": sorted(
+                ph[i] for i in in_copy if works_with[i] <= d["rare_max_works"]
+            ),
             "list_phrases": len(want),
             "best_copy": best,
             "best_copy_holds": mine,

@@ -1,0 +1,7088 @@
+{
+ "config_sha256": "45fcdabbd9317f048ec3406fbf00db0099266feb87d8f3030c9611521cc45fad",
+ "commit": "3846a605bbec5637d315acdb74c70237be5520dc",
+ "source": "Donofrio, 'Early American Influences on the Book of Mormon', MormonThink, Part II (private copy; parsed by rule)",
+ "items": 456,
+ "tables": {
+  "Warren": 124,
+  "Washington": 12,
+  "Ramsay": 105,
+  "Ramsay, Chapter 4": 2,
+  "Declaration": 5,
+  "Chapter 12, Washington": 6,
+  "Chapter 9, Washington": 3,
+  "Adams": 13,
+  "Jefferson": 10,
+  "Paine": 8,
+  "McClintock": 10,
+  "Keteltas": 1,
+  "Sherwood": 4,
+  "Dwight": 2,
+  "Edwards": 49,
+  "Whitefield": 22,
+  "Jonathan Edwards, Jr.": 80
+ },
+ "works_scanned": 195062,
+ "works_unreadable": 0,
+ "known_answer": {
+  "warren": {
+   "items": 124,
+   "with_scannable_source": 120,
+   "found_in_a_held_copy": 109,
+   "copies_held": 10,
+   "share": 0.9083,
+   "passed": true
+  },
+  "ramsay": {
+   "items": 107,
+   "with_scannable_source": 106,
+   "found_in_a_held_copy": 102,
+   "copies_held": 66,
+   "share": 0.9623,
+   "passed": true
+  }
+ },
+ "bom_phrases": {
+  "listed": 562,
+  "scanned": 546,
+  "distinct": 485,
+  "bands": {
+   "in no work": 190,
+   "uncommon (6 to 100 works)": 61,
+   "rare (1 to 5 works)": 15,
+   "very common (over 1,000 works)": 213,
+   "common (101 to 1,000 works)": 67,
+   "not scanned (one word)": 16
+  },
+  "median_works": 118,
+  "rare_by_the_study_rule": [
+   {
+    "item": 2,
+    "table": "Warren",
+    "ref": "Alma 41:11",
+    "phrase": "men that are in a state of nature",
+    "words": 8,
+    "works": 4,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 10,
+    "table": "Warren",
+    "ref": "Alma 60:25",
+    "phrase": "a true spirit of freedom",
+    "words": 5,
+    "works": 3,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 54,
+    "table": "Warren",
+    "ref": "Alma 51:32",
+    "phrase": "did harass them",
+    "words": 3,
+    "works": 1,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 55,
+    "table": "Warren",
+    "ref": "Alma 52:28",
+    "phrase": "fled in much confusion",
+    "words": 4,
+    "works": 2,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 83,
+    "table": "Warren",
+    "ref": "Helaman 1:30",
+    "phrase": "among the number who were slain",
+    "words": 6,
+    "works": 1,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 125,
+    "table": "Washington",
+    "ref": "Mosiah 4:4",
+    "phrase": "my friends and my brethren",
+    "words": 5,
+    "works": 3,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 148,
+    "table": "Ramsay",
+    "ref": "3 Nephi 3:2",
+    "phrase": "in the defence of your liberty",
+    "words": 6,
+    "works": 1,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 173,
+    "table": "Ramsay",
+    "ref": "Helaman 1:30",
+    "phrase": "among the number who were slain",
+    "words": 6,
+    "works": 1,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 186,
+    "table": "Ramsay",
+    "ref": "Alma 49:18",
+    "phrase": "the bank which had been thrown up",
+    "words": 7,
+    "works": 1,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 190,
+    "table": "Ramsay",
+    "ref": "Alma 51:17",
+    "phrase": "level them with the earth",
+    "words": 5,
+    "works": 3,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 244,
+    "table": "Declaration",
+    "ref": "Mosiah 4:4",
+    "phrase": "my friends and my brethren",
+    "words": 5,
+    "works": 3,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 292,
+    "table": "McClintock",
+    "ref": "Alma 41:11",
+    "phrase": "men that are in a state of nature",
+    "words": 8,
+    "works": 4,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 323,
+    "table": "Edwards",
+    "ref": "Mosiah 4:4",
+    "phrase": "my friends and my brethren",
+    "words": 5,
+    "works": 3,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 371,
+    "table": "Whitefield",
+    "ref": "Helaman 13:33",
+    "phrase": "o that i had repented",
+    "words": 5,
+    "works": 2,
+    "band": "rare (1 to 5 works)"
+   },
+   {
+    "item": 448,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mosiah 4:4",
+    "phrase": "my friends and my brethren",
+    "words": 5,
+    "works": 3,
+    "band": "rare (1 to 5 works)"
+   }
+  ],
+  "in_no_work": [
+   {
+    "item": 1,
+    "table": "Warren",
+    "ref": "Alma 5:18",
+    "phrase": "ye have set at defiance the commandments of god",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 4,
+    "table": "Warren",
+    "ref": "Alma 56:17",
+    "phrase": "to conquer in this place or die",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 8,
+    "table": "Warren",
+    "ref": "Alma 62:5",
+    "phrase": "thousands did flock unto his standard",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 18,
+    "table": "Warren",
+    "ref": "Alma 43:47",
+    "phrase": "for this cause were the nephites contending",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 29,
+    "table": "Warren",
+    "ref": "Mosiah 11:6",
+    "phrase": "supported in their laziness",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 49,
+    "table": "Warren",
+    "ref": "Alma 52:38",
+    "phrase": "threw down their weapons of war at the feet of moroni",
+    "words": 11,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 49,
+    "table": "Warren",
+    "ref": "Alma 55:23",
+    "phrase": "and cast them at the feet of the nephites",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 50,
+    "table": "Warren",
+    "ref": "Ether 15:20",
+    "phrase": "when the night came they slept upon their swords",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 51,
+    "table": "Warren",
+    "ref": "Alma 2:18",
+    "phrase": "strengthen the hand of the nephites",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 53,
+    "table": "Warren",
+    "ref": "Alma 57:18",
+    "phrase": "did arrive in season to check them",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 55,
+    "table": "Warren",
+    "ref": "Alma 59:8",
+    "phrase": "were obliged to flee before them",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 56,
+    "table": "Warren",
+    "ref": "Alma 2:12",
+    "phrase": "they did prepare to meet them",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 61,
+    "table": "Warren",
+    "ref": "Alma 56:23",
+    "phrase": "to fall upon them in their rear",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 62,
+    "table": "Warren",
+    "ref": "3 Nephi 4:24",
+    "phrase": "cut off the way of their retreat",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 63,
+    "table": "Warren",
+    "ref": "Alma 43:34",
+    "phrase": "part of the army of moroni was concealed",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 65,
+    "table": "Warren",
+    "ref": "Mosiah 9:4",
+    "phrase": "after many days wandering in the wilderness",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 66,
+    "table": "Warren",
+    "ref": "Helaman 1:22",
+    "phrase": "in possession of the city of zarahemla",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 67,
+    "table": "Warren",
+    "ref": "Alma 58:35",
+    "phrase": "we do not desire to murmur",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 67,
+    "table": "Warren",
+    "ref": "Alma 60:4",
+    "phrase": "were this all we had suffered we would not murmur",
+    "words": 10,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 89,
+    "table": "Warren",
+    "ref": "Alma 30:32",
+    "phrase": "we do not glut ourselves upon the labors of this people",
+    "words": 11,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 92,
+    "table": "Warren",
+    "ref": "Alma 24:6",
+    "phrase": "now there was not one soul among all the people who had been converted unto the lord that would take up arms against their brethren nay they would not even make any preparations for war",
+    "words": 35,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 92,
+    "table": "Warren",
+    "ref": "Alma 27:3",
+    "phrase": "they suffered themselves to be slain",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 93,
+    "table": "Warren",
+    "ref": "Mormon 4:11",
+    "phrase": "impossible for the tongue to describe or for man to write",
+    "words": 11,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 94,
+    "table": "Warren",
+    "ref": "Moroni 9:5",
+    "phrase": "for so exceedingly do they anger that it seemeth me that they have no fear of death and they have lost their love one towards another and they thirst after blood and revenge continually",
+    "words": 34,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 95,
+    "table": "Warren",
+    "ref": "Alma 58:7",
+    "phrase": "we were about to perish for the want of food",
+    "words": 10,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 96,
+    "table": "Warren",
+    "ref": "Moroni 9:18",
+    "phrase": "they are without order and without mercy",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 99,
+    "table": "Warren",
+    "ref": "Alma 55:27",
+    "phrase": "the intrigues of the lamanites",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 100,
+    "table": "Warren",
+    "ref": "3 Nephi 6:29",
+    "phrase": "they did combine against the people of the lord",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 102,
+    "table": "Warren",
+    "ref": "Alma 2:34",
+    "phrase": "the river sidon throwing the bodies of the lamanites who had been slain into the waters",
+    "words": 16,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 102,
+    "table": "Warren",
+    "ref": "Alma 3:3",
+    "phrase": "who had been slain upon the bank of the river sidon were cast into the waters",
+    "words": 16,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 103,
+    "table": "Warren",
+    "ref": "Ether 14:21",
+    "phrase": "scene of bloodshed and carnage that the whole face of the land was covered with the bodies of the dead",
+    "words": 20,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 103,
+    "table": "Warren",
+    "ref": "Ether 14:22",
+    "phrase": "leaving the bodies of both men women and children strewed upon the face of the land",
+    "words": 16,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 104,
+    "table": "Warren",
+    "ref": "Alma 14:10",
+    "phrase": "the women and children who were consuming in the fire",
+    "words": 10,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 105,
+    "table": "Warren",
+    "ref": "Alma 2:10",
+    "phrase": "he commanded them that they should take up arms against their brethren",
+    "words": 12,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 107,
+    "table": "Warren",
+    "ref": "Alma 10:4",
+    "phrase": "by the hand of my industry",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 113,
+    "table": "Warren",
+    "ref": "Alma 51:10",
+    "phrase": "but behold we shall see",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 121,
+    "table": "Warren",
+    "ref": "Alma 30:17",
+    "phrase": "prospered according to his genius",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 124,
+    "table": "Warren",
+    "ref": "Helaman 15:12",
+    "phrase": "yea i say unto you that in the latter times the promises of the lord have been extended to our brethren the lamanites and notwithstanding the many afflictions which they shall have and notwithstanding they shall be driven to and fro upon the face of the earth and be hunted and shall be smitten and scattered abroad having no place for refuge",
+    "words": 62,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 126,
+    "table": "Washington",
+    "ref": "Alma 35:13",
+    "phrase": "they have taken up arms to defend themselves and their wives and their children and their lands",
+    "words": 17,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 126,
+    "table": "Washington",
+    "ref": "Alma 48:10",
+    "phrase": "their liberty their lands their wives and their children",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 126,
+    "table": "Washington",
+    "ref": "Alma 58:12",
+    "phrase": "a determination to conquer our enemies and to maintain our lands and our possessions and our wives and our children",
+    "words": 20,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 126,
+    "table": "Washington",
+    "ref": "3 Nephi 3:2",
+    "phrase": "in the defense of your liberty",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 127,
+    "table": "Washington",
+    "ref": "Alma 56:17",
+    "phrase": "they were determined to conquer in this place or die",
+    "words": 10,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 132,
+    "table": "Washington",
+    "ref": "1Nephi 1:17",
+    "phrase": "make an account of my proceedings",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 133,
+    "table": "Washington",
+    "ref": "Mormon 8:12",
+    "phrase": "the imperfections which are in it",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 134,
+    "table": "Washington",
+    "ref": "Alma 50:3",
+    "phrase": "upon those works of timbers there should be a frame of pickets",
+    "words": 12,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 139,
+    "table": "Ramsay",
+    "ref": "Alma 62:5",
+    "phrase": "flock unto his standard",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 141,
+    "table": "Ramsay",
+    "ref": "Alma 48:10",
+    "phrase": "their liberty their lands their wives and their children",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 154,
+    "table": "Ramsay",
+    "ref": "Alma 56:17",
+    "phrase": "determined to conquer in this place or die",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 155,
+    "table": "Ramsay",
+    "ref": "Mormon 5:2",
+    "phrase": "calling upon that being",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 160,
+    "table": "Ramsay",
+    "ref": "Alma 43:24",
+    "phrase": "marching round about in the wilderness",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 163,
+    "table": "Ramsay",
+    "ref": "3 Nephi 4:24",
+    "phrase": "cut off the way of their retreat",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 186,
+    "table": "Ramsay",
+    "ref": "Alma 50:2",
+    "phrase": "works of timbers built up to the height of a man",
+    "words": 11,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 186,
+    "table": "Ramsay",
+    "ref": "Alma 50:3",
+    "phrase": "a frame of pickets built upon the timbers",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 186,
+    "table": "Ramsay",
+    "ref": "Alma 50:4",
+    "phrase": "works of pickets",
+    "words": 3,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 188,
+    "table": "Ramsay",
+    "ref": "Ether 15:4",
+    "phrase": "slept upon their swords",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 192,
+    "table": "Ramsay",
+    "ref": "Alma 51:28",
+    "phrase": "driving the nephites before them",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 192,
+    "table": "Ramsay",
+    "ref": "Mosiah 11:18",
+    "phrase": "they were driven back or they drove them back",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 193,
+    "table": "Ramsay",
+    "ref": "Alma 51:32",
+    "phrase": "they did harass them",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 193,
+    "table": "Ramsay",
+    "ref": "Alma 56:23",
+    "phrase": "bring them up in the rear at the same time they were met in the front",
+    "words": 16,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 204,
+    "table": "Ramsay",
+    "ref": "Alma 52:28",
+    "phrase": "his army coming against them",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 207,
+    "table": "Ramsay",
+    "ref": "Alma 49:5",
+    "phrase": "the chief captains of the lamanites were astonished exceedingly because of the wisdom of the nephites in preparing their places of security",
+    "words": 22,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 209,
+    "table": "Ramsay",
+    "ref": "3 Nephi 4:10",
+    "phrase": "in this thing they were disappointed for the nephites did not fear them",
+    "words": 13,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 209,
+    "table": "Ramsay",
+    "ref": "Alma 56:23",
+    "phrase": "we were disappointed in this our desire",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 210,
+    "table": "Ramsay",
+    "ref": "Alma 58:9",
+    "phrase": "the cause of these our embarrassments",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 211,
+    "table": "Ramsay, Chapter 4",
+    "ref": "3 Nephi 4:25",
+    "phrase": "and this they did do in the night time and got on their march beyond the robbers so that on the morrow when the robbers began their march they were met by the armies of the nephites both in their front and in their rear",
+    "words": 45,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 213,
+    "table": "Ramsay",
+    "ref": "Alma 60:4",
+    "phrase": "were this all we had suffered we would not murmur",
+    "words": 10,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 214,
+    "table": "Ramsay",
+    "ref": "Alma 58:12",
+    "phrase": "and were fixed with a determination to conquer our enemies and to maintain our lands and our possessions and our wives and our children",
+    "words": 24,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 215,
+    "table": "Ramsay",
+    "ref": "Alma 47:6",
+    "phrase": "fixed in their minds with a determined resolution",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 218,
+    "table": "Ramsay",
+    "ref": "3 Nephi 29:4",
+    "phrase": "the sword of his justice in his right hand",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 219,
+    "table": "Ramsay",
+    "ref": "Alma 14:6",
+    "phrase": "his soul began to be harrowed up",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 222,
+    "table": "Ramsay",
+    "ref": "3 Nephi 6:12",
+    "phrase": "distinguished by ranks",
+    "words": 3,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 223,
+    "table": "Ramsay",
+    "ref": "2 Nephi 1:21",
+    "phrase": "in one mind and in one heart",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 230,
+    "table": "Ramsay",
+    "ref": "Alma 24:14",
+    "phrase": "unto us as well as unto future generations",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 232,
+    "table": "Ramsay",
+    "ref": "Ether 8:22",
+    "phrase": "to get power and gain",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 234,
+    "table": "Ramsay",
+    "ref": "2 Nephi 28:21",
+    "phrase": "lull them away into carnal security",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 237,
+    "table": "Ramsay",
+    "ref": "Alma 47:3",
+    "phrase": "compel them to arms",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 237,
+    "table": "Ramsay",
+    "ref": "Alma 2:10",
+    "phrase": "commanded them that they should take up arms against their brethren",
+    "words": 11,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 239,
+    "table": "Ramsay",
+    "ref": "Alma 30:59",
+    "phrase": "called themselves zoramites",
+    "words": 3,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 240,
+    "table": "Ramsay",
+    "ref": "Alma 27:3",
+    "phrase": "they suffered themselves to be slain",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 242,
+    "table": "Ramsay",
+    "ref": "Alma 43:3",
+    "phrase": "and now i return to an account",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 242,
+    "table": "Ramsay",
+    "ref": "Ether 2:3",
+    "phrase": "i proceed with my record",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 248,
+    "table": "Declaration",
+    "ref": "Alma 60:27",
+    "phrase": "insurrections among you",
+    "words": 3,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 250,
+    "table": "Chapter 12, Washington",
+    "ref": "Alma 60:27",
+    "phrase": "those who have desires to usurp power",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 251,
+    "table": "Chapter 12, Washington",
+    "ref": "Alma 60:16",
+    "phrase": "had it not been for the desire of power",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 252,
+    "table": "Chapter 12, Washington",
+    "ref": "Alma 44:5",
+    "phrase": "which binds us to our lands",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 253,
+    "table": "Chapter 12, Washington",
+    "ref": "Enos 1:27",
+    "phrase": "and i soon go to the place of my rest",
+    "words": 10,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 255,
+    "table": "Chapter 9, Washington",
+    "ref": "Alma 41:7",
+    "phrase": "thus they stand or fall",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 256,
+    "table": "Chapter 9, Washington",
+    "ref": "Ether 14:2",
+    "phrase": "the defense of his property and his own life",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 265,
+    "table": "Adams",
+    "ref": "Alma 43:46",
+    "phrase": "suffer yourselves to be slain by the hands of your enemies",
+    "words": 11,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 269,
+    "table": "Adams",
+    "ref": "Ether 8:24",
+    "phrase": "because of the blood of them who have been slain for they cry from the dust",
+    "words": 16,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 271,
+    "table": "Jefferson",
+    "ref": "Alma 4:6",
+    "phrase": "they had obtained by their industry",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 271,
+    "table": "Jefferson",
+    "ref": "Alma 10:4",
+    "phrase": "acquired much riches by the hand of my industry",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 272,
+    "table": "Jefferson",
+    "ref": "Mormon 5:18",
+    "phrase": "as a vessel is tossed about upon the waves without sail or anchor or without anything wherewith to steer her",
+    "words": 20,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 274,
+    "table": "Jefferson",
+    "ref": "Mosiah 29:11",
+    "phrase": "according to our law and we will newly arrange the affairs of this people",
+    "words": 14,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 275,
+    "table": "Jefferson",
+    "ref": "Mosiah 29:26",
+    "phrase": "now it is not common that the voice of the people desireth anything contrary to that which is right but it is common for the lesser part of the people to desire that which is not right therefore this shall ye observe and make it your law to do your business by the voice of the people",
+    "words": 57,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 276,
+    "table": "Jefferson",
+    "ref": "Mosiah 29:38",
+    "phrase": "every man should have an equal chance",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 278,
+    "table": "Jefferson",
+    "ref": "2 Nephi 1:21",
+    "phrase": "be determined in one mind and in one heart united in all things",
+    "words": 13,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 279,
+    "table": "Jefferson",
+    "ref": "Mosiah 23:8",
+    "phrase": "if it were possible that ye could always have just men to be your kings",
+    "words": 15,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 280,
+    "table": "Jefferson",
+    "ref": "2 Nephi 2:25",
+    "phrase": "men are that they might have joy",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 281,
+    "table": "Paine",
+    "ref": "2 Nephi 10:11",
+    "phrase": "this land shall be a land of liberty unto the gentiles and there shall be no kings upon the land",
+    "words": 20,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 281,
+    "table": "Paine",
+    "ref": "2 Nephi 10:14",
+    "phrase": "for i the lord the king of heaven will be their king",
+    "words": 12,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 282,
+    "table": "Paine",
+    "ref": "Alma 42:13",
+    "phrase": "now the work of justice could not be destroyed if so god would cease to be god",
+    "words": 17,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 284,
+    "table": "Paine",
+    "ref": "Alma 5:4",
+    "phrase": "his image in your countenances",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 289,
+    "table": "McClintock",
+    "ref": "Mormon 9:19",
+    "phrase": "he changeth not if so he would cease to be god",
+    "words": 11,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 289,
+    "table": "McClintock",
+    "ref": "Alma 42:13",
+    "phrase": "if so god would cease to be god",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 290,
+    "table": "McClintock",
+    "ref": "Alma 43:30",
+    "phrase": "defended them by stratagem",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 299,
+    "table": "Keteltas",
+    "ref": "Alma 50:39",
+    "phrase": "to support and maintain the cause of god",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 299,
+    "table": "Keteltas",
+    "ref": "Alma 54:10",
+    "phrase": "we will maintain our religion and the cause of our god",
+    "words": 11,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 304,
+    "table": "Dwight",
+    "ref": "Alma 46:12",
+    "phrase": "in memory of our god our religion and freedom and our peace our wives and our children",
+    "words": 17,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 305,
+    "table": "Dwight",
+    "ref": "Alma 58:40",
+    "phrase": "they stand fast in that liberty wherewith god has made them free",
+    "words": 12,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 306,
+    "table": "Edwards",
+    "ref": "1 Nephi 7:8",
+    "phrase": "so hard in your hearts and so blind in your minds",
+    "words": 11,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 307,
+    "table": "Edwards",
+    "ref": "Mosiah 4:18",
+    "phrase": "and hath no interest in the kingdom of god",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 314,
+    "table": "Edwards",
+    "ref": "1 Nephi 10:5",
+    "phrase": "this redeemer of the world",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 315,
+    "table": "Edwards",
+    "ref": "Mosiah 3:19",
+    "phrase": "the natural man is an enemy to god",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 315,
+    "table": "Edwards",
+    "ref": "Mosiah 16:3",
+    "phrase": "but remember that he that persists in his own carnal nature and goes on in the ways of sin and rebellion against god remaineth in his fallen state",
+    "words": 28,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 316,
+    "table": "Edwards",
+    "ref": "Mosiah 3:25",
+    "phrase": "a state of misery and endless torment",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 317,
+    "table": "Edwards",
+    "ref": "1 Nephi 11:16",
+    "phrase": "knowest thou the condescension of god",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 318,
+    "table": "Edwards",
+    "ref": "1 Nephi 11:26",
+    "phrase": "his condescension unto the children of men",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 322,
+    "table": "Edwards",
+    "ref": "2 Nephi 2:7",
+    "phrase": "he offereth himself a sacrifice for sin",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 330,
+    "table": "Edwards",
+    "ref": "Mosiah 3:25",
+    "phrase": "misery and endless torment",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 332,
+    "table": "Edwards",
+    "ref": "Mosiah 27:29",
+    "phrase": "racked with eternal torment",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 333,
+    "table": "Edwards",
+    "ref": "Mosiah 2:38",
+    "phrase": "a lively sense of his own guilt",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 338,
+    "table": "Edwards",
+    "ref": "Alma 42:7",
+    "phrase": "our first parents were cut off both temporally and spiritually",
+    "words": 10,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 338,
+    "table": "Edwards",
+    "ref": "Alma 42:9",
+    "phrase": "the fall had brought upon all mankind a spiritual death as well as a temporal",
+    "words": 15,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 342,
+    "table": "Edwards",
+    "ref": "Mosiah 4:18",
+    "phrase": "hath no interest in the kingdom",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 343,
+    "table": "Edwards",
+    "ref": "2 Nephi 2:27",
+    "phrase": "and power of the devil for he seeketh that all men might be miserable like unto himself",
+    "words": 17,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 344,
+    "table": "Edwards",
+    "ref": "Jacob 2:35",
+    "phrase": "and lost the confidence of your children because of your bad examples",
+    "words": 12,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 345,
+    "table": "Edwards",
+    "ref": "Jacob 2:13",
+    "phrase": "you have obtained many riches and because some of you have obtained more abundantly than that of your brethren ye are lifted up in the pride of your hearts and wear stiff necks and high heads because of the costliness of your apparel",
+    "words": 43,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 346,
+    "table": "Edwards",
+    "ref": "Jacob 3:12",
+    "phrase": "and now i jacob spoke many more things unto the people of nephi warning them against fornication and lasciviousness and every kind of sin telling them the awful consequences of them",
+    "words": 31,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 347,
+    "table": "Edwards",
+    "ref": "Moroni 10:34",
+    "phrase": "to meet you before the poleasing bar of the great jehovah",
+    "words": 11,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 348,
+    "table": "Edwards",
+    "ref": "Jacob 7:13",
+    "phrase": "until i shall meet you before the pleasing bar of god",
+    "words": 11,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 349,
+    "table": "Edwards",
+    "ref": "Alma 42:13",
+    "phrase": "this probationary state yea this preparatory state",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 355,
+    "table": "Whitefield",
+    "ref": "Alma 11:44",
+    "phrase": "christ the son and god the father and the holy spirit which is one eternal god",
+    "words": 16,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 356,
+    "table": "Whitefield",
+    "ref": "Alma 5:50",
+    "phrase": "in his glory in his might majesty power and dominion",
+    "words": 10,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 357,
+    "table": "Whitefield",
+    "ref": "Alma 5:12",
+    "phrase": "a mighty change wrought in his heart",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 358,
+    "table": "Whitefield",
+    "ref": "Alma 5:14",
+    "phrase": "have ye experienced this mighty change in your hearts",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 361,
+    "table": "Whitefield",
+    "ref": "Alma 42:9",
+    "phrase": "a spiritual death as well as temporal",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 367,
+    "table": "Whitefield",
+    "ref": "Alma 34:32",
+    "phrase": "this life is the time for men to prepare to meet god",
+    "words": 12,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 367,
+    "table": "Whitefield",
+    "ref": "Alma 34:37",
+    "phrase": "work out your salvatioin",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 370,
+    "table": "Whitefield",
+    "ref": "2 Nephi 1:13",
+    "phrase": "eternal gulf of misery and woe",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 371,
+    "table": "Whitefield",
+    "ref": "3 Nephi 8:24",
+    "phrase": "o that we had repented",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 371,
+    "table": "Whitefield",
+    "ref": "3 Nephi 8:25",
+    "phrase": "o that we had repented",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 374,
+    "table": "Whitefield",
+    "ref": "1 Nephi 16:1",
+    "phrase": "thou hast declared unto us hard things more than we are able to bear",
+    "words": 14,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 376,
+    "table": "Whitefield",
+    "ref": "Mosiah 2:4",
+    "phrase": "love towards god and all men",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 383,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "2 Nephi 28:8",
+    "phrase": "at last we shall be saved",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 387,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mosiah 3:25",
+    "phrase": "misery and endless torment",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 390,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mosiah 27:31",
+    "phrase": "an everlasting punishment is just",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 393,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mosiah 3:25",
+    "phrase": "state of misery and endless torment",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 393,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mosiah 3:27",
+    "phrase": "their torment is as a lake of fire",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 394,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 42:1",
+    "phrase": "ye do try to suppose that it is injustice that the sinner should be consigned to a state of misery",
+    "words": 20,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 395,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mosiah 4:8",
+    "phrase": "conditions whereby man can be saved",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 395,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 5:10",
+    "phrase": "on what conditions they are saved",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 396,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 42:18",
+    "phrase": "a just law given",
+    "words": 4,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 400,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mosiah 5:15",
+    "phrase": "the wisdom and power and justice and mercy",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 401,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mormon 7:5",
+    "phrase": "repent of all your sins and iniquities and believe in jesus christ",
+    "words": 12,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 403,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Ether 2:13",
+    "phrase": "i proceed with my record",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 404,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 42:17",
+    "phrase": "how could he sin if there was no law",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 407,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mosiah 4:6",
+    "phrase": "goodness of god and his matchless power and his wisdom",
+    "words": 10,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 411,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mosiah 4:18",
+    "phrase": "no interest in the kingdom of god",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 414,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 41:4",
+    "phrase": "therefore all things shall be restored to their proper order",
+    "words": 10,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 418,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 2:18",
+    "phrase": "that i may be raised from the dead and be saved at the last day",
+    "words": 15,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 419,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "1 Nephi 15:33",
+    "phrase": "if they should die in their wickedness",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 420,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "2 Nephi 9:13",
+    "phrase": "the plan of our god",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 420,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 34:9",
+    "phrase": "the great plan of the eternal god",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 425,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "2 Nephi 9:13",
+    "phrase": "and all men become incorruptible and immortal",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 426,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 13:7",
+    "phrase": "from eternity to all eternity",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 427,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 41:4",
+    "phrase": "raised to endless happiness to inherit the kingdom of god or to endless misery to inherit the kingdom of the devil",
+    "words": 21,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 429,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "2 Nephi 9:7",
+    "phrase": "it must needs be an infinite atonement",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 429,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 34:12",
+    "phrase": "nothing which is short of an infinite atonement",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 435,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "2 Nephi 2:11",
+    "phrase": "there is an opposition in all things",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 435,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "2 Nephi 2:13",
+    "phrase": "and if ye shall say there is no law ye shall also say there is no sin if ye shall say there is no sin ye shall also say there is no righteousness and if there be no righteousness there be no happiness and if there be no righteousness nor happiness there be no punishment nor misery",
+    "words": 57,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 437,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "2 Nephi 28:8",
+    "phrase": "god will beat us with a few stripes and at last we shall be saved",
+    "words": 15,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 438,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mosiah 3:24",
+    "phrase": "they shall be judged every man according to his works whether they be good or whether they be evil",
+    "words": 19,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 438,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mosiah 16:10",
+    "phrase": "to be judged of him according to their works whether they be good or whether they be evil",
+    "words": 18,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 438,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 11:44",
+    "phrase": "to be judged according to their works whether they be good or whether they be evil",
+    "words": 16,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 438,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Mormon 3:20",
+    "phrase": "to be judged of your works whether they be good or evil",
+    "words": 12,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 440,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 3:26",
+    "phrase": "that they might reap their rewards according to their works whether they were good or whether they were bad to reap eternal happiness or eternal misery",
+    "words": 26,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 441,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 42:23",
+    "phrase": "to be judged according to their works according to the law and justice",
+    "words": 13,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 443,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 33:22",
+    "phrase": "all men shall stand before him to be judged at the last and judgment day according to their works",
+    "words": 19,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 444,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "2 Nephi 28:8",
+    "phrase": "lie a little take the advantage of one because of his words",
+    "words": 12,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 445,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "2 Nephi 9:13",
+    "phrase": "the plan of our god",
+    "words": 5,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 446,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 42:8",
+    "phrase": "would destroy the great plan of happiness",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 447,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 25:6-7",
+    "phrase": "there were many of them converted in the wilderness and it came to pass that those rulers who were a remnant of the children of amulon caused that they should be put to death yea all those that believed in these things",
+    "words": 42,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 451,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 42:15",
+    "phrase": "a perfect just god and a merciful god also",
+    "words": 9,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 452,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Alma 13:20",
+    "phrase": "now i need not rehearse the matter",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 453,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "2 Nephi 2:12",
+    "phrase": "in the end of our creation",
+    "words": 6,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 454,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "1 Nephi 7:16",
+    "phrase": "that they might leave me in the wilderness to be devoured by wild beasts",
+    "words": 14,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 455,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "Ether 9:29",
+    "phrase": "cast into pits and left them to perish",
+    "words": 8,
+    "works": 0,
+    "band": "in no work"
+   },
+   {
+    "item": 455,
+    "table": "Jonathan Edwards, Jr.",
+    "ref": "3 Nephi 28:20",
+    "phrase": "they were cast down into the earth",
+    "words": 7,
+    "works": 0,
+    "band": "in no work"
+   }
+  ]
+ },
+ "named_copies": {
+  "warren": {
+   "list_phrases_in_a_held_copy": 65,
+   "their_bands": {
+    "very common (over 1,000 works)": 51,
+    "common (101 to 1,000 works)": 13,
+    "uncommon (6 to 100 works)": 1
+   },
+   "rare_ones_in_a_held_copy": [],
+   "list_phrases": 149,
+   "best_copy": "institutional_books:HW3C2P",
+   "best_copy_holds": 38,
+   "works_holding_as_many": 14,
+   "works_holding_more": 9,
+   "works_ranked": 195062,
+   "top_other_works": [
+    {
+     "work_id": "hathitrust:mdp.39015080323671",
+     "holds": 48,
+     "year": 1797,
+     "title": "The London chronicle."
+    },
+    {
+     "work_id": "internet_archive:10865778bsb",
+     "holds": 47,
+     "year": 1820,
+     "title": "The history of england from the earliest periods. 2"
+    },
+    {
+     "work_id": "internet_archive:imperialhistoryo00camduoft",
+     "holds": 44,
+     "year": 1810,
+     "title": "The imperial history of England, accurately and concisely compiled from the best authoriti"
+    },
+    {
+     "work_id": "internet_archive:cihm_43059",
+     "holds": 43,
+     "year": 1817,
+     "title": "The history of America [microform] : including the history of Virginia to the year 1688, a"
+    },
+    {
+     "work_id": "hathitrust:uc2.ark:/13960/t07w6bd92",
+     "holds": 41,
+     "year": 1825,
+     "title": "The history of Great Britain from the death of George II. to the coronation of George IV. "
+    },
+    {
+     "work_id": "internet_archive:historyofwarsocc01giffuoft",
+     "holds": 41,
+     "year": 1817,
+     "title": "History of the wars occasioned by the French revolution, from the commencement of hostilit"
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-ladies-history-of-en_cowley-charlotte_1780",
+     "holds": 40,
+     "year": 1780,
+     "title": "The ladies history of England; from the descent of Julius C\u00e6sar, to the summer of 1780. Ca"
+    },
+    {
+     "work_id": "hathitrust:aeu.ark:/13960/t3qv4bv6h",
+     "holds": 39,
+     "year": 1817,
+     "title": "The history of America including the history of Virginia to the year 1688, and New England"
+    },
+    {
+     "work_id": "institutional_books:32044012581112",
+     "holds": 39,
+     "year": 1824,
+     "title": "Annals of the American Revolution : or, A record of the causes and events which produced, "
+    },
+    {
+     "work_id": "institutional_books:32044051719789",
+     "holds": 38,
+     "year": 1822,
+     "title": "Principles and acts of the Revolution in America: or, An attempt to collect and preserve s"
+    }
+   ]
+  },
+  "ramsay": {
+   "list_phrases_in_a_held_copy": 71,
+   "their_bands": {
+    "very common (over 1,000 works)": 64,
+    "common (101 to 1,000 works)": 5,
+    "uncommon (6 to 100 works)": 2
+   },
+   "rare_ones_in_a_held_copy": [],
+   "list_phrases": 134,
+   "best_copy": "internet_archive:historyofuniteds02rams",
+   "best_copy_holds": 54,
+   "works_holding_as_many": 0,
+   "works_holding_more": 0,
+   "works_ranked": 195062,
+   "top_other_works": [
+    {
+     "work_id": "hathitrust:uc2.ark:/13960/t07w6bd92",
+     "holds": 53,
+     "year": 1825,
+     "title": "The history of Great Britain from the death of George II. to the coronation of George IV. "
+    },
+    {
+     "work_id": "hathitrust:mdp.39015080323671",
+     "holds": 49,
+     "year": 1797,
+     "title": "The London chronicle."
+    },
+    {
+     "work_id": "internet_archive:imperialhistoryo00camduoft",
+     "holds": 48,
+     "year": 1810,
+     "title": "The imperial history of England, accurately and concisely compiled from the best authoriti"
+    },
+    {
+     "work_id": "internet_archive:historyofwarsocc01giffuoft",
+     "holds": 46,
+     "year": 1817,
+     "title": "History of the wars occasioned by the French revolution, from the commencement of hostilit"
+    }
+   ]
+  }
+ },
+ "rows": [
+  {
+   "item": 1,
+   "table": "Warren",
+   "ref": "Alma 5:18",
+   "phrase": "ye have set at defiance the commandments of god",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 1,
+   "table": "Warren",
+   "ref": "3 Nephi 6:30",
+   "phrase": "set at defiance the law",
+   "words": 5,
+   "works": 30,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 2,
+   "table": "Warren",
+   "ref": "Alma 41:11",
+   "phrase": "men that are in a state of nature",
+   "words": 8,
+   "works": 4,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 3,
+   "table": "Warren",
+   "ref": "Alma 14:6",
+   "phrase": "a consciousness of his own guilt",
+   "words": 6,
+   "works": 7,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 4,
+   "table": "Warren",
+   "ref": "Alma 56:17",
+   "phrase": "to conquer in this place or die",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 4,
+   "table": "Warren",
+   "ref": "Alma 51:20",
+   "phrase": "defence of their country",
+   "words": 4,
+   "works": 5907,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 5,
+   "table": "Warren",
+   "ref": "2 Nephi 22:30",
+   "phrase": "learn wisdom",
+   "words": 2,
+   "works": 2569,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 6,
+   "table": "Warren",
+   "ref": "1 Nephi 8:37",
+   "phrase": "tender parent",
+   "words": 2,
+   "works": 3617,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 7,
+   "table": "Warren",
+   "ref": "Helaman 5:2",
+   "phrase": "ripening for destruction",
+   "words": 3,
+   "works": 52,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 8,
+   "table": "Warren",
+   "ref": "Alma 62:5",
+   "phrase": "thousands did flock unto his standard",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 9,
+   "table": "Warren",
+   "ref": "Alma 46:36",
+   "phrase": "planted the standard of liberty",
+   "words": 5,
+   "works": 11,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 10,
+   "table": "Warren",
+   "ref": "Alma 60:25",
+   "phrase": "a true spirit of freedom",
+   "words": 5,
+   "works": 3,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 11,
+   "table": "Warren",
+   "ref": "Alma 21:21",
+   "phrase": "a free people",
+   "words": 3,
+   "works": 12300,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 11,
+   "table": "Warren",
+   "ref": "Alma 46:35",
+   "phrase": "a free government",
+   "words": 3,
+   "works": 8225,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 12,
+   "table": "Warren",
+   "ref": "Alma 51:17",
+   "phrase": "the cause of liberty",
+   "words": 4,
+   "works": 10746,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 13,
+   "table": "Warren",
+   "ref": "Alma 2:7",
+   "phrase": "that the voice of the people",
+   "words": 6,
+   "works": 604,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 14,
+   "table": "Warren",
+   "ref": "Alma 17:6",
+   "phrase": "the minds of the people",
+   "words": 5,
+   "works": 18469,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 15,
+   "table": "Warren",
+   "ref": "Alma 30:27",
+   "phrase": "their rights and privileges",
+   "words": 4,
+   "works": 3369,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 16,
+   "table": "Warren",
+   "ref": "Alma 46:35",
+   "phrase": "the cause of freedom",
+   "words": 4,
+   "works": 5732,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 17,
+   "table": "Warren",
+   "ref": "Alma 62:1",
+   "phrase": "cause of his country",
+   "words": 4,
+   "works": 3171,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 17,
+   "table": "Warren",
+   "ref": "Alma 56:11",
+   "phrase": "the cause of their country",
+   "words": 5,
+   "works": 2496,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 17,
+   "table": "Warren",
+   "ref": "3 Nephi 6:30",
+   "phrase": "the rights of their country",
+   "words": 5,
+   "works": 591,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 17,
+   "table": "Warren",
+   "ref": "Alma 59:13",
+   "phrase": "the freedom of their country",
+   "words": 5,
+   "works": 415,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 18,
+   "table": "Warren",
+   "ref": "Alma 43:47",
+   "phrase": "for this cause were the nephites contending",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 19,
+   "table": "Warren",
+   "ref": "Alma 60:36",
+   "phrase": "and welfare of my country",
+   "words": 5,
+   "works": 114,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 20,
+   "table": "Warren",
+   "ref": "Alma 46:29",
+   "phrase": "the justice of the cause",
+   "words": 5,
+   "works": 1696,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 21,
+   "table": "Warren",
+   "ref": "Alma 51:20",
+   "phrase": "to take up arms in defence of their country",
+   "words": 9,
+   "works": 96,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 22,
+   "table": "Warren",
+   "ref": "Alma 2:4",
+   "phrase": "deprive them of their rights",
+   "words": 5,
+   "works": 156,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 22,
+   "table": "Warren",
+   "ref": "Alma 51:6",
+   "phrase": "to maintain their rights",
+   "words": 4,
+   "works": 656,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 23,
+   "table": "Warren",
+   "ref": "Helaman 12:2",
+   "phrase": "welfare and happiness",
+   "words": 3,
+   "works": 4627,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 24,
+   "table": "Warren",
+   "ref": "Mosiah 29:34",
+   "phrase": "every man might",
+   "words": 3,
+   "works": 2088,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 25,
+   "table": "Warren",
+   "ref": "Alma 41:7",
+   "phrase": "stand or fall",
+   "words": 3,
+   "works": 9800,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 26,
+   "table": "Warren",
+   "ref": "Alma 51:6",
+   "phrase": "freemen",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 27,
+   "table": "Warren",
+   "ref": "Alma 32:2",
+   "phrase": "class of people",
+   "words": 3,
+   "works": 14980,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 27,
+   "table": "Warren",
+   "ref": "4 Nephi 1:26",
+   "phrase": "divided into classes",
+   "words": 3,
+   "works": 2081,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 28,
+   "table": "Warren",
+   "ref": "Alma 51:8",
+   "phrase": "high birth",
+   "words": 2,
+   "works": 9329,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 29,
+   "table": "Warren",
+   "ref": "Mosiah 11:6",
+   "phrase": "supported in their laziness",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 30,
+   "table": "Warren",
+   "ref": "3 Nephi 28:39",
+   "phrase": "the powers of the earth",
+   "words": 5,
+   "works": 1240,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 31,
+   "table": "Warren",
+   "ref": "1 Nephi 19:12",
+   "phrase": "the god of nature",
+   "words": 4,
+   "works": 6470,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 32,
+   "table": "Warren",
+   "ref": "Moroni 10:34",
+   "phrase": "the great jehovah",
+   "words": 3,
+   "works": 2653,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 32,
+   "table": "Warren",
+   "ref": "Alma 18:2",
+   "phrase": "great spirit",
+   "words": 2,
+   "works": 18869,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 33,
+   "table": "Warren",
+   "ref": "Alma 22:32",
+   "phrase": "neck of land",
+   "words": 3,
+   "works": 6966,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 34,
+   "table": "Warren",
+   "ref": "Mormon 2:29",
+   "phrase": "narrow passage",
+   "words": 2,
+   "works": 7183,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 35,
+   "table": "Warren",
+   "ref": "Alma 3:3",
+   "phrase": "the river sidon",
+   "words": 3,
+   "works": 9,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 36,
+   "table": "Warren",
+   "ref": "Alma 50:25",
+   "phrase": "morianton",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 37,
+   "table": "Warren",
+   "ref": "Ether 13:16",
+   "phrase": "the arts of war",
+   "words": 4,
+   "works": 1841,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 38,
+   "table": "Warren",
+   "ref": "Alma 52:19",
+   "phrase": "a council of war",
+   "words": 4,
+   "works": 8258,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 39,
+   "table": "Warren",
+   "ref": "Alma 46:29",
+   "phrase": "not gain the point",
+   "words": 4,
+   "works": 22,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 40,
+   "table": "Warren",
+   "ref": "Mosiah 28:9",
+   "phrase": "an account of their proceedings",
+   "words": 5,
+   "works": 1277,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 41,
+   "table": "Warren",
+   "ref": "Alma 55:34",
+   "phrase": "supplies of provisions",
+   "words": 3,
+   "works": 3545,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 42,
+   "table": "Warren",
+   "ref": "Alma 53:11",
+   "phrase": "fallen into his hands",
+   "words": 4,
+   "works": 2026,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 42,
+   "table": "Warren",
+   "ref": "Alma 52:8",
+   "phrase": "the prisoners who fell into his hands",
+   "words": 7,
+   "works": 34,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 43,
+   "table": "Warren",
+   "ref": "Alma 57:14",
+   "phrase": "surrendered themselves prisoners of war",
+   "words": 5,
+   "works": 897,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 44,
+   "table": "Warren",
+   "ref": "Helaman 1:20",
+   "phrase": "his whole army",
+   "words": 3,
+   "works": 7300,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 45,
+   "table": "Warren",
+   "ref": "Alma 56:33",
+   "phrase": "with a part of his army",
+   "words": 6,
+   "works": 520,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 46,
+   "table": "Warren",
+   "ref": "Alma 48:7",
+   "phrase": "at their head",
+   "words": 3,
+   "works": 21845,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 47,
+   "table": "Warren",
+   "ref": "Alma 56:10",
+   "phrase": "been reduced",
+   "words": 2,
+   "works": 27277,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 48,
+   "table": "Warren",
+   "ref": "Alma 40:13",
+   "phrase": "led captive",
+   "words": 2,
+   "works": 3955,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 49,
+   "table": "Warren",
+   "ref": "Alma 52:38",
+   "phrase": "threw down their weapons",
+   "words": 4,
+   "works": 199,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 49,
+   "table": "Warren",
+   "ref": "Alma 52:38",
+   "phrase": "threw down their weapons of war at the feet of moroni",
+   "words": 11,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 49,
+   "table": "Warren",
+   "ref": "Alma 55:23",
+   "phrase": "and cast them at the feet of the nephites",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 50,
+   "table": "Warren",
+   "ref": "Ether 15:20",
+   "phrase": "when the night came they slept upon their swords",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 51,
+   "table": "Warren",
+   "ref": "Alma 2:18",
+   "phrase": "strengthen the hand of the nephites",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 52,
+   "table": "Warren",
+   "ref": "Alma 50:26",
+   "phrase": "a warm contention",
+   "words": 3,
+   "works": 95,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 52,
+   "table": "Warren",
+   "ref": "Alma 51:4",
+   "phrase": "a warm dispute",
+   "words": 3,
+   "works": 1274,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 53,
+   "table": "Warren",
+   "ref": "Alma 57:18",
+   "phrase": "did arrive in season to check them",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 54,
+   "table": "Warren",
+   "ref": "Alma 51:32",
+   "phrase": "did harass them",
+   "words": 3,
+   "works": 1,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 55,
+   "table": "Warren",
+   "ref": "Alma 59:8",
+   "phrase": "were obliged to flee before them",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 55,
+   "table": "Warren",
+   "ref": "Alma 52:28",
+   "phrase": "fled in much confusion",
+   "words": 4,
+   "works": 2,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 56,
+   "table": "Warren",
+   "ref": "Alma 2:12",
+   "phrase": "they did prepare to meet them",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 57,
+   "table": "Warren",
+   "ref": "Alma 56:23",
+   "phrase": "not sufficiently strong",
+   "words": 3,
+   "works": 1920,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 58,
+   "table": "Warren",
+   "ref": "Alma 56:22",
+   "phrase": "to make an attack",
+   "words": 4,
+   "works": 3245,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 59,
+   "table": "Warren",
+   "ref": "Alma 49:18",
+   "phrase": "bank which had been thrown up",
+   "words": 6,
+   "works": 9,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 60,
+   "table": "Warren",
+   "ref": "Alma 46:11",
+   "phrase": "chief commander",
+   "words": 2,
+   "works": 2457,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 61,
+   "table": "Warren",
+   "ref": "Alma 56:23",
+   "phrase": "to fall upon them in their rear",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 61,
+   "table": "Warren",
+   "ref": "Alma 56:23",
+   "phrase": "in the rear",
+   "words": 3,
+   "works": 23879,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 62,
+   "table": "Warren",
+   "ref": "3 Nephi 4:24",
+   "phrase": "cut off the way of their retreat",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 63,
+   "table": "Warren",
+   "ref": "Alma 43:34",
+   "phrase": "part of the army of moroni was concealed",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 64,
+   "table": "Warren",
+   "ref": "Mosiah 21:5",
+   "phrase": "surrounded them on every side",
+   "words": 5,
+   "works": 79,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 65,
+   "table": "Warren",
+   "ref": "Mosiah 9:4",
+   "phrase": "after many days wandering in the wilderness",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 66,
+   "table": "Warren",
+   "ref": "Alma 51:23",
+   "phrase": "took possession of the city",
+   "words": 5,
+   "works": 1112,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 66,
+   "table": "Warren",
+   "ref": "Helaman 1:22",
+   "phrase": "in possession of the city of zarahemla",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 67,
+   "table": "Warren",
+   "ref": "Alma 58:9",
+   "phrase": "our embarrassments",
+   "words": 2,
+   "works": 541,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 67,
+   "table": "Warren",
+   "ref": "Alma 56:33",
+   "phrase": "my little army",
+   "words": 3,
+   "works": 110,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 67,
+   "table": "Warren",
+   "ref": "Alma 58:35",
+   "phrase": "we do not desire to murmur",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 67,
+   "table": "Warren",
+   "ref": "Alma 60:4",
+   "phrase": "were this all we had suffered we would not murmur",
+   "words": 10,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 68,
+   "table": "Warren",
+   "ref": "Alma 51:31",
+   "phrase": "he met with a disappointment",
+   "words": 5,
+   "works": 51,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 69,
+   "table": "Warren",
+   "ref": "Alma 51:16",
+   "phrase": "dissensions among the people",
+   "words": 4,
+   "works": 82,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 70,
+   "table": "Warren",
+   "ref": "Alma 56:26",
+   "phrase": "they were determined to maintain",
+   "words": 5,
+   "works": 63,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 71,
+   "table": "Warren",
+   "ref": "Mormon 9:28",
+   "phrase": "firmness unshaken",
+   "words": 2,
+   "works": 33,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 72,
+   "table": "Warren",
+   "ref": "Alma 57:23",
+   "phrase": "destroyed by the sword",
+   "words": 4,
+   "works": 280,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 73,
+   "table": "Warren",
+   "ref": "Alma 28:14",
+   "phrase": "death and destruction",
+   "words": 3,
+   "works": 3170,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 74,
+   "table": "Warren",
+   "ref": "Alma 1:15",
+   "phrase": "an ignominious death",
+   "words": 3,
+   "works": 5266,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 75,
+   "table": "Warren",
+   "ref": "Alma 60:9",
+   "phrase": "fought and bled",
+   "words": 3,
+   "works": 2330,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 76,
+   "table": "Warren",
+   "ref": "Mosiah 11:19",
+   "phrase": "delight in blood",
+   "words": 3,
+   "works": 917,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 77,
+   "table": "Warren",
+   "ref": "Alma 44:11",
+   "phrase": "spill your blood",
+   "words": 3,
+   "works": 118,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 77,
+   "table": "Warren",
+   "ref": "Alma 57:9",
+   "phrase": "blood was spilt",
+   "words": 3,
+   "works": 1697,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 78,
+   "table": "Warren",
+   "ref": "Mosiah 20:13",
+   "phrase": "having received a wound",
+   "words": 4,
+   "works": 431,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 79,
+   "table": "Warren",
+   "ref": "1 Nephi 18:18",
+   "phrase": "watery grave",
+   "words": 2,
+   "works": 4355,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 80,
+   "table": "Warren",
+   "ref": "1 Nephi 8:4",
+   "phrase": "dark and dreary",
+   "words": 3,
+   "works": 2448,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 81,
+   "table": "Warren",
+   "ref": "1 Nephi 5:2",
+   "phrase": "perished in the wilderness",
+   "words": 4,
+   "works": 285,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 82,
+   "table": "Warren",
+   "ref": "Mosiah 10:17",
+   "phrase": "rob and plunder",
+   "words": 3,
+   "works": 926,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 83,
+   "table": "Warren",
+   "ref": "Helaman 1:30",
+   "phrase": "among the number who were slain",
+   "words": 6,
+   "works": 1,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 84,
+   "table": "Warren",
+   "ref": "Alma 25:6",
+   "phrase": "suffered much loss",
+   "words": 3,
+   "works": 129,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 84,
+   "table": "Warren",
+   "ref": "Alma 57:23",
+   "phrase": "great loss",
+   "words": 2,
+   "works": 24003,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 85,
+   "table": "Warren",
+   "ref": "Alma 36:14",
+   "phrase": "inexpressible",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 86,
+   "table": "Warren",
+   "ref": "Alma 47:36",
+   "phrase": "wicked and ferocious",
+   "words": 3,
+   "works": 25,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 87,
+   "table": "Warren",
+   "ref": "2 Nephi 9:10",
+   "phrase": "awful monster",
+   "words": 2,
+   "works": 8,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 88,
+   "table": "Warren",
+   "ref": "Helaman 11:27",
+   "phrase": "havoc",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 89,
+   "table": "Warren",
+   "ref": "Alma 30:32",
+   "phrase": "we do not glut ourselves upon the labors of this people",
+   "words": 11,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 90,
+   "table": "Warren",
+   "ref": "Alma 43:37",
+   "phrase": "the work of death",
+   "words": 4,
+   "works": 2377,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 91,
+   "table": "Warren",
+   "ref": "Mormon 5:8",
+   "phrase": "scene of blood and carnage",
+   "words": 5,
+   "works": 58,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 92,
+   "table": "Warren",
+   "ref": "Alma 24:6",
+   "phrase": "now there was not one soul among all the people who had been converted unto the lord that would take up arms against their brethren nay they would not even make any preparations for war",
+   "words": 35,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 92,
+   "table": "Warren",
+   "ref": "Alma 27:3",
+   "phrase": "they suffered themselves to be slain",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 93,
+   "table": "Warren",
+   "ref": "Mormon 4:11",
+   "phrase": "impossible for the tongue to describe or for man to write",
+   "words": 11,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 94,
+   "table": "Warren",
+   "ref": "Moroni 9:5",
+   "phrase": "for so exceedingly do they anger that it seemeth me that they have no fear of death and they have lost their love one towards another and they thirst after blood and revenge continually",
+   "words": 34,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 95,
+   "table": "Warren",
+   "ref": "Alma 58:7",
+   "phrase": "we were about to perish for the want of food",
+   "words": 10,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 96,
+   "table": "Warren",
+   "ref": "Moroni 9:18",
+   "phrase": "they are without order and without mercy",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 97,
+   "table": "Warren",
+   "ref": "1 Nephi 22:13",
+   "phrase": "war among themselves",
+   "words": 3,
+   "works": 621,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 98,
+   "table": "Warren",
+   "ref": "Alma 60:30",
+   "phrase": "impede the progress",
+   "words": 3,
+   "works": 3389,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 99,
+   "table": "Warren",
+   "ref": "Alma 55:27",
+   "phrase": "the intrigues of the lamanites",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 100,
+   "table": "Warren",
+   "ref": "2 Nephi 9:9",
+   "phrase": "combinations",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 100,
+   "table": "Warren",
+   "ref": "3 Nephi 6:29",
+   "phrase": "they did combine against the people of the lord",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 101,
+   "table": "Warren",
+   "ref": "Helaman 6:23",
+   "phrase": "contrary to the laws of",
+   "words": 5,
+   "works": 6195,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 102,
+   "table": "Warren",
+   "ref": "Alma 2:34",
+   "phrase": "the river sidon throwing the bodies of the lamanites who had been slain into the waters",
+   "words": 16,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 102,
+   "table": "Warren",
+   "ref": "Alma 3:3",
+   "phrase": "who had been slain upon the bank of the river sidon were cast into the waters",
+   "words": 16,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 103,
+   "table": "Warren",
+   "ref": "Ether 14:21",
+   "phrase": "scene of bloodshed and carnage that the whole face of the land was covered with the bodies of the dead",
+   "words": 20,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 103,
+   "table": "Warren",
+   "ref": "Ether 14:22",
+   "phrase": "leaving the bodies of both men women and children strewed upon the face of the land",
+   "words": 16,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 104,
+   "table": "Warren",
+   "ref": "Alma 14:10",
+   "phrase": "the women and children who were consuming in the fire",
+   "words": 10,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 105,
+   "table": "Warren",
+   "ref": "Alma 2:10",
+   "phrase": "he commanded them that they should take up arms against their brethren",
+   "words": 12,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 106,
+   "table": "Warren",
+   "ref": "Helaman 6:9",
+   "phrase": "precious metals",
+   "words": 2,
+   "works": 9261,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 107,
+   "table": "Warren",
+   "ref": "Alma 10:4",
+   "phrase": "by the hand of my industry",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 108,
+   "table": "Warren",
+   "ref": "Alma 40:26",
+   "phrase": "the fruits of their labors",
+   "words": 5,
+   "works": 207,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 109,
+   "table": "Warren",
+   "ref": "1 Nephi 16:16",
+   "phrase": "the more fertile",
+   "words": 3,
+   "works": 1468,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 110,
+   "table": "Warren",
+   "ref": "Mosiah 11:8",
+   "phrase": "elegant and spacious buildings",
+   "words": 4,
+   "works": 8,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 111,
+   "table": "Warren",
+   "ref": "Alma 7:7",
+   "phrase": "not far distant",
+   "words": 3,
+   "works": 16908,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 112,
+   "table": "Warren",
+   "ref": "Jacob 7:27",
+   "phrase": "to the reader",
+   "words": 3,
+   "works": 38639,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 113,
+   "table": "Warren",
+   "ref": "Alma 51:10",
+   "phrase": "but behold we shall see",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 114,
+   "table": "Warren",
+   "ref": "Alma 37:19",
+   "phrase": "future generations",
+   "words": 2,
+   "works": 18130,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 114,
+   "table": "Warren",
+   "ref": "Moroni 1:4",
+   "phrase": "some future day",
+   "words": 3,
+   "works": 5635,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 114,
+   "table": "Warren",
+   "ref": "1 Nephi 7:13",
+   "phrase": "future period",
+   "words": 2,
+   "works": 21938,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 115,
+   "table": "Warren",
+   "ref": "Alma 56:50",
+   "phrase": "in so short a space of time",
+   "words": 7,
+   "works": 1500,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 116,
+   "table": "Warren",
+   "ref": "Alma 51:1",
+   "phrase": "the commencement of",
+   "words": 3,
+   "works": 78783,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 116,
+   "table": "Warren",
+   "ref": "Alma 60:30",
+   "phrase": "the progress of",
+   "words": 3,
+   "works": 93150,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 117,
+   "table": "Warren",
+   "ref": "Alma 51:9",
+   "phrase": "this was a critical time",
+   "words": 5,
+   "works": 8,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 117,
+   "table": "Warren",
+   "ref": "Alma 57:16",
+   "phrase": "critical circumstances",
+   "words": 2,
+   "works": 2128,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 118,
+   "table": "Warren",
+   "ref": "Mosiah 2:40",
+   "phrase": "awful situation",
+   "words": 2,
+   "works": 1973,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 118,
+   "table": "Warren",
+   "ref": "Alma 34:34",
+   "phrase": "awful crisis",
+   "words": 2,
+   "works": 2677,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 119,
+   "table": "Warren",
+   "ref": "Alma 43:48",
+   "phrase": "to shrink",
+   "words": 2,
+   "works": 12391,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 120,
+   "table": "Warren",
+   "ref": "Alma 55:23",
+   "phrase": "in these circumstances",
+   "words": 3,
+   "works": 12876,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 121,
+   "table": "Warren",
+   "ref": "Alma 30:17",
+   "phrase": "prospered according to his genius",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 122,
+   "table": "Warren",
+   "ref": "Alma 2:3",
+   "phrase": "this was alarming",
+   "words": 3,
+   "works": 70,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 123,
+   "table": "Warren",
+   "ref": "Jacob 7:27",
+   "phrase": "brethren adieu",
+   "words": 2,
+   "works": 12,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 124,
+   "table": "Warren",
+   "ref": "Helaman 15:12",
+   "phrase": "yea i say unto you that in the latter times the promises of the lord have been extended to our brethren the lamanites and notwithstanding the many afflictions which they shall have and notwithstanding they shall be driven to and fro upon the face of the earth and be hunted and shall be smitten and scattered abroad having no place for refuge",
+   "words": 62,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 125,
+   "table": "Washington",
+   "ref": "Mosiah 4:4",
+   "phrase": "my friends and my brethren",
+   "words": 5,
+   "works": 3,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 125,
+   "table": "Washington",
+   "ref": "Mormon 5.2",
+   "phrase": "that being",
+   "words": 2,
+   "works": 59590,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 125,
+   "table": "Washington",
+   "ref": "Alma 46:29",
+   "phrase": "the justice of the cause",
+   "words": 5,
+   "works": 1696,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 125,
+   "table": "Washington",
+   "ref": "Alma 46:13",
+   "phrase": "the blessings of liberty",
+   "words": 4,
+   "works": 2789,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 125,
+   "table": "Washington",
+   "ref": "Alma 48:11",
+   "phrase": "bondage and slavery",
+   "words": 3,
+   "works": 401,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 125,
+   "table": "Washington",
+   "ref": "Alma 51:21",
+   "phrase": "blood of nobility",
+   "words": 3,
+   "works": 26,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 125,
+   "table": "Washington",
+   "ref": "3 Nephi 3:7",
+   "phrase": "unite with us",
+   "words": 3,
+   "works": 1928,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 126,
+   "table": "Washington",
+   "ref": "Alma 35:13",
+   "phrase": "they have taken up arms to defend themselves and their wives and their children and their lands",
+   "words": 17,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 126,
+   "table": "Washington",
+   "ref": "Alma 48:10",
+   "phrase": "their liberty their lands their wives and their children",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 126,
+   "table": "Washington",
+   "ref": "Alma 58:12",
+   "phrase": "a determination to conquer our enemies and to maintain our lands and our possessions and our wives and our children",
+   "words": 20,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 126,
+   "table": "Washington",
+   "ref": "3 Nephi 3:2",
+   "phrase": "in the defense of your liberty",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 127,
+   "table": "Washington",
+   "ref": "Alma 56:17",
+   "phrase": "they were determined to conquer in this place or die",
+   "words": 10,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 128,
+   "table": "Washington",
+   "ref": "Alma 46:35",
+   "phrase": "a free government",
+   "words": 3,
+   "works": 8225,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 129,
+   "table": "Washington",
+   "ref": "Alma 58:12",
+   "phrase": "the cause of our liberty",
+   "words": 5,
+   "works": 11,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 130,
+   "table": "Washington",
+   "ref": "Alma 48:13",
+   "phrase": "his religion",
+   "words": 2,
+   "works": 30298,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 131,
+   "table": "Washington",
+   "ref": "Alma 46:36",
+   "phrase": "standard of liberty",
+   "words": 3,
+   "works": 1286,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 132,
+   "table": "Washington",
+   "ref": "1Nephi 1:17",
+   "phrase": "make an account of my proceedings",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 133,
+   "table": "Washington",
+   "ref": "Mormon 8:12",
+   "phrase": "the imperfections which are in it",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 134,
+   "table": "Washington",
+   "ref": "Alma 50:3",
+   "phrase": "upon those works of timbers there should be a frame of pickets",
+   "words": 12,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 135,
+   "table": "Washington",
+   "ref": "Alma 43:30",
+   "phrase": "by stratagem",
+   "words": 2,
+   "works": 7012,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 136,
+   "table": "Washington",
+   "ref": "Alma 22:32",
+   "phrase": "neck of land",
+   "words": 3,
+   "works": 6966,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 137,
+   "table": "Ramsay",
+   "ref": "Alma 62:4",
+   "phrase": "standard of liberty",
+   "words": 3,
+   "works": 1286,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 138,
+   "table": "Ramsay",
+   "ref": "Alma 46:36",
+   "phrase": "planted the standard of liberty",
+   "words": 5,
+   "works": 11,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 139,
+   "table": "Ramsay",
+   "ref": "Alma 62:5",
+   "phrase": "flock unto his standard",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 140,
+   "table": "Ramsay",
+   "ref": "Alma 46:13",
+   "phrase": "the blessings of liberty",
+   "words": 4,
+   "works": 2789,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 141,
+   "table": "Ramsay",
+   "ref": "Alma 48:10",
+   "phrase": "their liberty their lands their wives and their children",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 142,
+   "table": "Ramsay",
+   "ref": "Alma 46:35",
+   "phrase": "a free government",
+   "words": 3,
+   "works": 8225,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 143,
+   "table": "Ramsay",
+   "ref": "Alma 51:17",
+   "phrase": "the cause of liberty",
+   "words": 4,
+   "works": 10746,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 144,
+   "table": "Ramsay",
+   "ref": "Alma 58:12",
+   "phrase": "the cause of our liberty",
+   "words": 5,
+   "works": 11,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 145,
+   "table": "Ramsay",
+   "ref": "Alma 56:11",
+   "phrase": "in the cause of their country",
+   "words": 6,
+   "works": 1308,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 146,
+   "table": "Ramsay",
+   "ref": "Alma 46:29",
+   "phrase": "the justice of the cause",
+   "words": 5,
+   "works": 1696,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 146,
+   "table": "Ramsay",
+   "ref": "Alma 55:1",
+   "phrase": "a just cause",
+   "words": 3,
+   "works": 5492,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 147,
+   "table": "Ramsay",
+   "ref": "Alma 56:11",
+   "phrase": "died in the cause of their country",
+   "words": 7,
+   "works": 18,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 148,
+   "table": "Ramsay",
+   "ref": "3 Nephi 3:2",
+   "phrase": "in the defence of your liberty",
+   "words": 6,
+   "works": 1,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 149,
+   "table": "Ramsay",
+   "ref": "Alma 60:25",
+   "phrase": "spirit of freedom",
+   "words": 3,
+   "works": 4452,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 150,
+   "table": "Ramsay",
+   "ref": "Mosiah 29:32",
+   "phrase": "rights and privileges",
+   "words": 3,
+   "works": 18677,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 151,
+   "table": "Ramsay",
+   "ref": "Alma 51:6",
+   "phrase": "to maintain their rights and the privileges",
+   "words": 7,
+   "works": 12,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 152,
+   "table": "Ramsay",
+   "ref": "Alma 43:26",
+   "phrase": "their rights and their liberties",
+   "words": 5,
+   "works": 20,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 153,
+   "table": "Ramsay",
+   "ref": "Alma 48:12",
+   "phrase": "welfare and safety",
+   "words": 3,
+   "works": 743,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 154,
+   "table": "Ramsay",
+   "ref": "Alma 56:17",
+   "phrase": "determined to conquer in this place or die",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 155,
+   "table": "Ramsay",
+   "ref": "Mormon 5:2",
+   "phrase": "calling upon that being",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 156,
+   "table": "Ramsay",
+   "ref": "Omni 1:7",
+   "phrase": "their creator",
+   "words": 2,
+   "works": 13129,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 157,
+   "table": "Ramsay",
+   "ref": "Moroni 10:34",
+   "phrase": "the great jehovah",
+   "words": 3,
+   "works": 2653,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 158,
+   "table": "Ramsay",
+   "ref": "Alma 51:6",
+   "phrase": "the name of freemen",
+   "words": 4,
+   "works": 167,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 159,
+   "table": "Ramsay",
+   "ref": "Alma 51:9",
+   "phrase": "critical time",
+   "words": 2,
+   "works": 3628,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 159,
+   "table": "Ramsay",
+   "ref": "Alma 57:16",
+   "phrase": "critical circumstances",
+   "words": 2,
+   "works": 2128,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 160,
+   "table": "Ramsay",
+   "ref": "Alma 43:24",
+   "phrase": "marching round about in the wilderness",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 161,
+   "table": "Ramsay",
+   "ref": "3 Nephi 4:25",
+   "phrase": "began their march",
+   "words": 3,
+   "works": 2772,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 161,
+   "table": "Ramsay",
+   "ref": "Alma 52:15",
+   "phrase": "had begun his march",
+   "words": 4,
+   "works": 295,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 161,
+   "table": "Ramsay",
+   "ref": "Alma 43:25",
+   "phrase": "marched over",
+   "words": 2,
+   "works": 1803,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 162,
+   "table": "Ramsay",
+   "ref": "Alma 50:4",
+   "phrase": "places of security",
+   "words": 3,
+   "works": 1118,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 162,
+   "table": "Ramsay",
+   "ref": "Alma 49:11",
+   "phrase": "places of retreat",
+   "words": 3,
+   "works": 1388,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 163,
+   "table": "Ramsay",
+   "ref": "3 Nephi 4:24",
+   "phrase": "cut off the way of their retreat",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 164,
+   "table": "Ramsay",
+   "ref": "Helaman 1:20",
+   "phrase": "his whole army",
+   "words": 3,
+   "works": 7300,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 165,
+   "table": "Ramsay",
+   "ref": "Alma 49:10",
+   "phrase": "at the head of his army",
+   "words": 6,
+   "works": 3602,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 166,
+   "table": "Ramsay",
+   "ref": "Alma 56:19",
+   "phrase": "little army",
+   "words": 2,
+   "works": 6422,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 166,
+   "table": "Ramsay",
+   "ref": "Alma 57:6",
+   "phrase": "little band",
+   "words": 2,
+   "works": 5469,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 167,
+   "table": "Ramsay",
+   "ref": "Alma 57:14",
+   "phrase": "surrendered themselves prisoners of war",
+   "words": 5,
+   "works": 897,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 168,
+   "table": "Ramsay",
+   "ref": "Alma 52:19",
+   "phrase": "a council of war",
+   "words": 4,
+   "works": 8258,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 169,
+   "table": "Ramsay",
+   "ref": "Alma 60:9",
+   "phrase": "fought and bled",
+   "words": 3,
+   "works": 2330,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 170,
+   "table": "Ramsay",
+   "ref": "Alma 44:11",
+   "phrase": "spill your blood",
+   "words": 3,
+   "works": 118,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 170,
+   "table": "Ramsay",
+   "ref": "Alma 49:27",
+   "phrase": "drink his blood",
+   "words": 3,
+   "works": 2290,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 171,
+   "table": "Ramsay",
+   "ref": "Alma 28:10",
+   "phrase": "scene of bloodshed",
+   "words": 3,
+   "works": 663,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 172,
+   "table": "Ramsay",
+   "ref": "Alma 34:34",
+   "phrase": "awful crisis",
+   "words": 2,
+   "works": 2677,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 173,
+   "table": "Ramsay",
+   "ref": "Helaman 1:30",
+   "phrase": "among the number who were slain",
+   "words": 6,
+   "works": 1,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 174,
+   "table": "Ramsay",
+   "ref": "Alma 57:14",
+   "phrase": "in great numbers",
+   "words": 3,
+   "works": 22199,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 174,
+   "table": "Ramsay",
+   "ref": "Alma 56:10",
+   "phrase": "a vast number",
+   "words": 3,
+   "works": 18304,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 175,
+   "table": "Ramsay",
+   "ref": "Alma 56:50",
+   "phrase": "in so short a space",
+   "words": 5,
+   "works": 2467,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 176,
+   "table": "Ramsay",
+   "ref": "Mosiah 4:29",
+   "phrase": "ways and means",
+   "words": 3,
+   "works": 15195,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 177,
+   "table": "Ramsay",
+   "ref": "Helaman 6:9",
+   "phrase": "precious metals",
+   "words": 2,
+   "works": 9261,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 178,
+   "table": "Ramsay",
+   "ref": "Alma 57:6",
+   "phrase": "supply of provisions",
+   "words": 3,
+   "works": 7476,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 179,
+   "table": "Ramsay",
+   "ref": "Mosiah 19:29",
+   "phrase": "did not molest them",
+   "words": 4,
+   "works": 94,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 180,
+   "table": "Ramsay",
+   "ref": "Mosiah 23:29",
+   "phrase": "took possession of",
+   "words": 3,
+   "works": 28565,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 180,
+   "table": "Ramsay",
+   "ref": "Alma 53:2",
+   "phrase": "took command",
+   "words": 2,
+   "works": 1093,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 180,
+   "table": "Ramsay",
+   "ref": "Alma 2:10",
+   "phrase": "take up arms",
+   "words": 3,
+   "works": 11579,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 181,
+   "table": "Ramsay",
+   "ref": "Alma 59:8",
+   "phrase": "obliged to flee",
+   "words": 3,
+   "works": 1515,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 181,
+   "table": "Ramsay",
+   "ref": "Alma 59:8",
+   "phrase": "were obliged to",
+   "words": 3,
+   "works": 51934,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 182,
+   "table": "Ramsay",
+   "ref": "Alma 52:10",
+   "phrase": "by stratagem",
+   "words": 2,
+   "works": 7012,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 183,
+   "table": "Ramsay",
+   "ref": "Jarom 1:8",
+   "phrase": "preparations for",
+   "words": 2,
+   "works": 32191,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 183,
+   "table": "Ramsay",
+   "ref": "Alma 24:20",
+   "phrase": "made preparations",
+   "words": 2,
+   "works": 5761,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 184,
+   "table": "Ramsay",
+   "ref": "Alma 57:14",
+   "phrase": "upwards of",
+   "words": 2,
+   "works": 73349,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 185,
+   "table": "Ramsay",
+   "ref": "Alma 50:25",
+   "phrase": "morianton",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 186,
+   "table": "Ramsay",
+   "ref": "Alma 53:4",
+   "phrase": "bank of the ditch",
+   "words": 4,
+   "works": 147,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 186,
+   "table": "Ramsay",
+   "ref": "Alma 50:2",
+   "phrase": "works of timbers built up to the height of a man",
+   "words": 11,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 186,
+   "table": "Ramsay",
+   "ref": "Alma 50:3",
+   "phrase": "a frame of pickets built upon the timbers",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 186,
+   "table": "Ramsay",
+   "ref": "Alma 50:4",
+   "phrase": "works of pickets",
+   "words": 3,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 186,
+   "table": "Ramsay",
+   "ref": "Alma 49:18",
+   "phrase": "the bank which had been thrown up",
+   "words": 7,
+   "works": 1,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 187,
+   "table": "Ramsay",
+   "ref": "Alma 52:38",
+   "phrase": "threw down their weapons",
+   "words": 4,
+   "works": 199,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 188,
+   "table": "Ramsay",
+   "ref": "Ether 15:4",
+   "phrase": "slept upon their swords",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 189,
+   "table": "Ramsay",
+   "ref": "Mosiah 1:14",
+   "phrase": "fallen into the hands",
+   "words": 4,
+   "works": 10026,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 190,
+   "table": "Ramsay",
+   "ref": "Alma 51:17",
+   "phrase": "level them with the earth",
+   "words": 5,
+   "works": 3,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 191,
+   "table": "Ramsay",
+   "ref": "Alma 56:10",
+   "phrase": "army had been reduced",
+   "words": 4,
+   "works": 72,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 192,
+   "table": "Ramsay",
+   "ref": "Alma 51:28",
+   "phrase": "driving the nephites before them",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 192,
+   "table": "Ramsay",
+   "ref": "Ether 13:29",
+   "phrase": "and drove him",
+   "words": 3,
+   "works": 3179,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 192,
+   "table": "Ramsay",
+   "ref": "Mosiah 11:18",
+   "phrase": "they were driven back or they drove them back",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 193,
+   "table": "Ramsay",
+   "ref": "Alma 52:36",
+   "phrase": "pressed upon their rear",
+   "words": 4,
+   "works": 65,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 193,
+   "table": "Ramsay",
+   "ref": "Alma 51:32",
+   "phrase": "they did harass them",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 193,
+   "table": "Ramsay",
+   "ref": "3 Nephi 4:25",
+   "phrase": "both in their front and in their rear",
+   "words": 8,
+   "works": 10,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 193,
+   "table": "Ramsay",
+   "ref": "Alma 56:23",
+   "phrase": "bring them up in the rear at the same time they were met in the front",
+   "words": 16,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 194,
+   "table": "Ramsay",
+   "ref": "Alma 56:37",
+   "phrase": "to the left",
+   "words": 3,
+   "works": 32783,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 194,
+   "table": "Ramsay",
+   "ref": "Alma 58:17",
+   "phrase": "on the right",
+   "words": 3,
+   "works": 56359,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 195,
+   "table": "Ramsay",
+   "ref": "Alma 43:52",
+   "phrase": "on both sides of the river",
+   "words": 6,
+   "works": 3176,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 196,
+   "table": "Ramsay",
+   "ref": "Alma 2:15",
+   "phrase": "river sidon",
+   "words": 2,
+   "works": 9,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 197,
+   "table": "Ramsay",
+   "ref": "Helaman 2:11",
+   "phrase": "by a secret way",
+   "words": 4,
+   "works": 114,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 198,
+   "table": "Ramsay",
+   "ref": "Mormon 2:29",
+   "phrase": "the narrow passage",
+   "words": 3,
+   "works": 1737,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 199,
+   "table": "Ramsay",
+   "ref": "Alma 22:32",
+   "phrase": "neck of land",
+   "words": 3,
+   "works": 6966,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 200,
+   "table": "Ramsay",
+   "ref": "Alma 55:17",
+   "phrase": "a profound silence",
+   "words": 3,
+   "works": 5957,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 201,
+   "table": "Ramsay",
+   "ref": "Alma 22:33",
+   "phrase": "hemmed in",
+   "words": 2,
+   "works": 6801,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 202,
+   "table": "Ramsay",
+   "ref": "3 Nephi 4:23",
+   "phrase": "withdraw themselves",
+   "words": 2,
+   "works": 4181,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 203,
+   "table": "Ramsay",
+   "ref": "Alma 37:24",
+   "phrase": "direct course",
+   "words": 2,
+   "works": 5198,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 204,
+   "table": "Ramsay",
+   "ref": "Alma 52:28",
+   "phrase": "his army coming against them",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 205,
+   "table": "Ramsay",
+   "ref": "Alma 56:49",
+   "phrase": "battle had commenced",
+   "words": 3,
+   "works": 83,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 205,
+   "table": "Ramsay",
+   "ref": "1 Nephi 1:4",
+   "phrase": "the commencement of",
+   "words": 3,
+   "works": 78783,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 206,
+   "table": "Ramsay",
+   "ref": "Alma 47:16",
+   "phrase": "accomplish his designs",
+   "words": 3,
+   "works": 805,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 207,
+   "table": "Ramsay",
+   "ref": "Alma 49:5",
+   "phrase": "the chief captains of the lamanites were astonished exceedingly because of the wisdom of the nephites in preparing their places of security",
+   "words": 22,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 208,
+   "table": "Ramsay",
+   "ref": "Alma 49:4",
+   "phrase": "disappointment",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 208,
+   "table": "Ramsay",
+   "ref": "Alma 56:23",
+   "phrase": "disappointed",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 208,
+   "table": "Ramsay",
+   "ref": "Alma 58:9",
+   "phrase": "embarrassments",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 209,
+   "table": "Ramsay",
+   "ref": "3 Nephi 4:10",
+   "phrase": "in this thing they were disappointed for the nephites did not fear them",
+   "words": 13,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 209,
+   "table": "Ramsay",
+   "ref": "Alma 56:23",
+   "phrase": "we were disappointed in this our desire",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 210,
+   "table": "Ramsay",
+   "ref": "Alma 58:9",
+   "phrase": "the cause of these our embarrassments",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 211,
+   "table": "Ramsay, Chapter 4",
+   "ref": "3 Nephi 4:25",
+   "phrase": "and this they did do in the night time and got on their march beyond the robbers so that on the morrow when the robbers began their march they were met by the armies of the nephites both in their front and in their rear",
+   "words": 45,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 212,
+   "table": "Ramsay, Chapter 4",
+   "ref": "Alma 56:23",
+   "phrase": "to fall upon them in the rear",
+   "words": 7,
+   "works": 14,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 213,
+   "table": "Ramsay",
+   "ref": "Alma 60:4",
+   "phrase": "were this all we had suffered we would not murmur",
+   "words": 10,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 214,
+   "table": "Ramsay",
+   "ref": "Alma 58:12",
+   "phrase": "and were fixed with a determination to conquer our enemies and to maintain our lands and our possessions and our wives and our children",
+   "words": 24,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 215,
+   "table": "Ramsay",
+   "ref": "Alma 47:6",
+   "phrase": "fixed in their minds with a determined resolution",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 216,
+   "table": "Ramsay",
+   "ref": "Mormon 2:25",
+   "phrase": "with such firmness",
+   "words": 3,
+   "works": 674,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 217,
+   "table": "Ramsay",
+   "ref": "1 Nephi 18:20",
+   "phrase": "threatened them with destruction",
+   "words": 4,
+   "works": 121,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 218,
+   "table": "Ramsay",
+   "ref": "3 Nephi 29:4",
+   "phrase": "the sword of his justice in his right hand",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 219,
+   "table": "Ramsay",
+   "ref": "Alma 14:6",
+   "phrase": "his soul began to be harrowed up",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 220,
+   "table": "Ramsay",
+   "ref": "Alma 46:29",
+   "phrase": "gain the point",
+   "words": 3,
+   "works": 388,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 221,
+   "table": "Ramsay",
+   "ref": "Alma 1:15",
+   "phrase": "an ignominious death",
+   "words": 3,
+   "works": 5266,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 222,
+   "table": "Ramsay",
+   "ref": "3 Nephi 6:12",
+   "phrase": "distinguished by ranks",
+   "words": 3,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 223,
+   "table": "Ramsay",
+   "ref": "2 Nephi 1:21",
+   "phrase": "in one mind and in one heart",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 224,
+   "table": "Ramsay",
+   "ref": "Alma 17:6",
+   "phrase": "the minds of the people",
+   "words": 5,
+   "works": 18469,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 225,
+   "table": "Ramsay",
+   "ref": "Alma 51:4",
+   "phrase": "warm dispute",
+   "words": 2,
+   "works": 1704,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 226,
+   "table": "Ramsay",
+   "ref": "Alma 52:28",
+   "phrase": "much confusion",
+   "words": 2,
+   "works": 7871,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 227,
+   "table": "Ramsay",
+   "ref": "Alma 49:22",
+   "phrase": "an equal chance",
+   "words": 3,
+   "works": 2752,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 228,
+   "table": "Ramsay",
+   "ref": "Alma 41:7",
+   "phrase": "stand or fall",
+   "words": 3,
+   "works": 9800,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 229,
+   "table": "Ramsay",
+   "ref": "Alma 38:9",
+   "phrase": "learn wisdom",
+   "words": 2,
+   "works": 2569,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 230,
+   "table": "Ramsay",
+   "ref": "Alma 24:14",
+   "phrase": "unto us as well as unto future generations",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 230,
+   "table": "Ramsay",
+   "ref": "Enos 1:13",
+   "phrase": "future day",
+   "words": 2,
+   "works": 14936,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 231,
+   "table": "Ramsay",
+   "ref": "Ether 13:16",
+   "phrase": "the arts of war",
+   "words": 4,
+   "works": 1841,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 232,
+   "table": "Ramsay",
+   "ref": "Ether 8:22",
+   "phrase": "to get power and gain",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 232,
+   "table": "Ramsay",
+   "ref": "Alma 60:27",
+   "phrase": "to usurp power",
+   "words": 3,
+   "works": 95,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 233,
+   "table": "Ramsay",
+   "ref": "3 Nephi 28:39",
+   "phrase": "the powers of the earth",
+   "words": 5,
+   "works": 1240,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 234,
+   "table": "Ramsay",
+   "ref": "2 Nephi 28:21",
+   "phrase": "lull them away into carnal security",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 235,
+   "table": "Ramsay",
+   "ref": "Alma 41:11",
+   "phrase": "a state of nature",
+   "words": 4,
+   "works": 11675,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 236,
+   "table": "Ramsay",
+   "ref": "Alma 8:19",
+   "phrase": "humble servant",
+   "words": 2,
+   "works": 35506,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 237,
+   "table": "Ramsay",
+   "ref": "Alma 47:3",
+   "phrase": "compel them to arms",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 237,
+   "table": "Ramsay",
+   "ref": "Alma 2:10",
+   "phrase": "commanded them that they should take up arms against their brethren",
+   "words": 11,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 238,
+   "table": "Ramsay",
+   "ref": "Jacob 1:14",
+   "phrase": "by these names",
+   "words": 3,
+   "works": 1157,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 239,
+   "table": "Ramsay",
+   "ref": "Alma 30:59",
+   "phrase": "called themselves zoramites",
+   "words": 3,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 240,
+   "table": "Ramsay",
+   "ref": "Alma 27:3",
+   "phrase": "they suffered themselves to be slain",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 241,
+   "table": "Ramsay",
+   "ref": "Jacob 7:24",
+   "phrase": "brethren adieu",
+   "words": 2,
+   "works": 12,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 242,
+   "table": "Ramsay",
+   "ref": "Alma 43:3",
+   "phrase": "and now i return to an account",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 242,
+   "table": "Ramsay",
+   "ref": "Ether 2:3",
+   "phrase": "i proceed with my record",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 242,
+   "table": "Ramsay",
+   "ref": "Helaman 2:12",
+   "phrase": "shall be spoken hereafter",
+   "words": 4,
+   "works": 30,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 243,
+   "table": "Ramsay",
+   "ref": "Mosiah 29:47",
+   "phrase": "thus ended the",
+   "words": 3,
+   "works": 6266,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 244,
+   "table": "Declaration",
+   "ref": "Mosiah 4:4",
+   "phrase": "my friends and my brethren",
+   "words": 5,
+   "works": 3,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 245,
+   "table": "Declaration",
+   "ref": "Alma 21:21",
+   "phrase": "a free people",
+   "words": 3,
+   "works": 12300,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 246,
+   "table": "Declaration",
+   "ref": "3 Nephi 28:39",
+   "phrase": "the powers of the earth",
+   "words": 5,
+   "works": 1240,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 247,
+   "table": "Declaration",
+   "ref": "Alma 43:37",
+   "phrase": "the work of death",
+   "words": 4,
+   "works": 2377,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 248,
+   "table": "Declaration",
+   "ref": "Alma 60:27",
+   "phrase": "insurrections among you",
+   "words": 3,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 249,
+   "table": "Chapter 12, Washington",
+   "ref": "Alma 37:31",
+   "phrase": "combinations",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 250,
+   "table": "Chapter 12, Washington",
+   "ref": "Alma 60:27",
+   "phrase": "those who have desires to usurp power",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 251,
+   "table": "Chapter 12, Washington",
+   "ref": "Alma 60:16",
+   "phrase": "had it not been for the desire of power",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 252,
+   "table": "Chapter 12, Washington",
+   "ref": "Alma 44:5",
+   "phrase": "which binds us to our lands",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 253,
+   "table": "Chapter 12, Washington",
+   "ref": "Enos 1:27",
+   "phrase": "and i soon go to the place of my rest",
+   "words": 10,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 254,
+   "table": "Chapter 12, Washington",
+   "ref": "Alma 51:6",
+   "phrase": "a free government",
+   "words": 3,
+   "works": 8225,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 255,
+   "table": "Chapter 9, Washington",
+   "ref": "Alma 41:7",
+   "phrase": "thus they stand or fall",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 256,
+   "table": "Chapter 9, Washington",
+   "ref": "Ether 14:2",
+   "phrase": "the defense of his property and his own life",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 257,
+   "table": "Chapter 9, Washington",
+   "ref": "Jacob 7:27",
+   "phrase": "brethren adieu",
+   "words": 2,
+   "works": 12,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 258,
+   "table": "Adams",
+   "ref": "Alma 1:12",
+   "phrase": "priestcraft",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 259,
+   "table": "Adams",
+   "ref": "Jacob 2:13",
+   "phrase": "providence",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 260,
+   "table": "Adams",
+   "ref": "Jacob 2:21",
+   "phrase": "precious in his sight",
+   "words": 4,
+   "works": 708,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 261,
+   "table": "Adams",
+   "ref": "Mormon 6:22",
+   "phrase": "justice and mercy",
+   "words": 3,
+   "works": 6392,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 262,
+   "table": "Adams",
+   "ref": "Alma 46:29",
+   "phrase": "the justice of the cause",
+   "words": 5,
+   "works": 1696,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 263,
+   "table": "Adams",
+   "ref": "Alma 61:15",
+   "phrase": "the spirit of freedom",
+   "words": 4,
+   "works": 2099,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 264,
+   "table": "Adams",
+   "ref": "Alma 5:19",
+   "phrase": "look up to god",
+   "words": 4,
+   "works": 1538,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 265,
+   "table": "Adams",
+   "ref": "Alma 43:46",
+   "phrase": "suffer yourselves to be slain by the hands of your enemies",
+   "words": 11,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 266,
+   "table": "Adams",
+   "ref": "Alma 61:4",
+   "phrase": "freemen",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 267,
+   "table": "Adams",
+   "ref": "2 Nephi 4:2",
+   "phrase": "future generations",
+   "words": 2,
+   "works": 18130,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 268,
+   "table": "Adams",
+   "ref": "Alma 53:9",
+   "phrase": "dissensions",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 269,
+   "table": "Adams",
+   "ref": "Ether 8:24",
+   "phrase": "because of the blood of them who have been slain for they cry from the dust",
+   "words": 16,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 270,
+   "table": "Adams",
+   "ref": "Mosiah 11:19",
+   "phrase": "the blood of their brethren",
+   "words": 5,
+   "works": 310,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 271,
+   "table": "Jefferson",
+   "ref": "Alma 4:6",
+   "phrase": "they had obtained by their industry",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 271,
+   "table": "Jefferson",
+   "ref": "Alma 10:4",
+   "phrase": "acquired much riches by the hand of my industry",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 272,
+   "table": "Jefferson",
+   "ref": "Mormon 5:18",
+   "phrase": "as a vessel is tossed about upon the waves without sail or anchor or without anything wherewith to steer her",
+   "words": 20,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 273,
+   "table": "Jefferson",
+   "ref": "Mosiah 29:26",
+   "phrase": "by the voice of the people",
+   "words": 6,
+   "works": 1419,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 274,
+   "table": "Jefferson",
+   "ref": "Mosiah 29:11",
+   "phrase": "according to our law and we will newly arrange the affairs of this people",
+   "words": 14,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 275,
+   "table": "Jefferson",
+   "ref": "Mosiah 29:26",
+   "phrase": "now it is not common that the voice of the people desireth anything contrary to that which is right but it is common for the lesser part of the people to desire that which is not right therefore this shall ye observe and make it your law to do your business by the voice of the people",
+   "words": 57,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 276,
+   "table": "Jefferson",
+   "ref": "Mosiah 29:38",
+   "phrase": "every man should have an equal chance",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 277,
+   "table": "Jefferson",
+   "ref": "Alma 1:26",
+   "phrase": "they were all equal",
+   "words": 4,
+   "works": 212,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 278,
+   "table": "Jefferson",
+   "ref": "2 Nephi 1:21",
+   "phrase": "be determined in one mind and in one heart united in all things",
+   "words": 13,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 279,
+   "table": "Jefferson",
+   "ref": "Mosiah 23:8",
+   "phrase": "if it were possible that ye could always have just men to be your kings",
+   "words": 15,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 280,
+   "table": "Jefferson",
+   "ref": "2 Nephi 2:25",
+   "phrase": "men are that they might have joy",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 281,
+   "table": "Paine",
+   "ref": "2 Nephi 10:11",
+   "phrase": "this land shall be a land of liberty unto the gentiles and there shall be no kings upon the land",
+   "words": 20,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 281,
+   "table": "Paine",
+   "ref": "2 Nephi 10:14",
+   "phrase": "for i the lord the king of heaven will be their king",
+   "words": 12,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 282,
+   "table": "Paine",
+   "ref": "Alma 42:13",
+   "phrase": "now the work of justice could not be destroyed if so god would cease to be god",
+   "words": 17,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 283,
+   "table": "Paine",
+   "ref": "Alma 32:38",
+   "phrase": "planted in your heart",
+   "words": 4,
+   "works": 40,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 284,
+   "table": "Paine",
+   "ref": "Alma 5:4",
+   "phrase": "his image in your countenances",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 285,
+   "table": "Paine",
+   "ref": "Helaman 6:18",
+   "phrase": "robbers and murderers",
+   "words": 3,
+   "works": 1608,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 286,
+   "table": "Paine",
+   "ref": "Jacob 5:4",
+   "phrase": "in one and some in another",
+   "words": 6,
+   "works": 56,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 287,
+   "table": "Paine",
+   "ref": "Helaman 6:18",
+   "phrase": "plunderers",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 288,
+   "table": "Paine",
+   "ref": "Alma 5:18",
+   "phrase": "set at defiance",
+   "words": 3,
+   "works": 4663,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 289,
+   "table": "McClintock",
+   "ref": "Mormon 9:19",
+   "phrase": "he changeth not if so he would cease to be god",
+   "words": 11,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 289,
+   "table": "McClintock",
+   "ref": "Alma 42:13",
+   "phrase": "if so god would cease to be god",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 290,
+   "table": "McClintock",
+   "ref": "Alma 43:30",
+   "phrase": "defended them by stratagem",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 291,
+   "table": "McClintock",
+   "ref": "Ether 13:16",
+   "phrase": "the arts of war",
+   "words": 4,
+   "works": 1841,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 292,
+   "table": "McClintock",
+   "ref": "Alma 41:11",
+   "phrase": "men that are in a state of nature",
+   "words": 8,
+   "works": 4,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 293,
+   "table": "McClintock",
+   "ref": "Alma 46:29",
+   "phrase": "the justice of the cause",
+   "words": 5,
+   "works": 1696,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 294,
+   "table": "McClintock",
+   "ref": "Alma 51:6",
+   "phrase": "name of freemen",
+   "words": 3,
+   "works": 190,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 295,
+   "table": "McClintock",
+   "ref": "Alma 56:39",
+   "phrase": "should fall into their hands",
+   "words": 5,
+   "works": 375,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 296,
+   "table": "McClintock",
+   "ref": "Mosiah 29:32",
+   "phrase": "rights and privileges",
+   "words": 3,
+   "works": 18677,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 297,
+   "table": "McClintock",
+   "ref": "Alma 37:29",
+   "phrase": "secret plans",
+   "words": 2,
+   "works": 321,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 298,
+   "table": "McClintock",
+   "ref": "Alma 46:35",
+   "phrase": "a free government",
+   "words": 3,
+   "works": 8225,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 299,
+   "table": "Keteltas",
+   "ref": "Alma 50:39",
+   "phrase": "to support and maintain the cause of god",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 299,
+   "table": "Keteltas",
+   "ref": "Alma 54:10",
+   "phrase": "we will maintain our religion and the cause of our god",
+   "words": 11,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 299,
+   "table": "Keteltas",
+   "ref": "Alma 46:16",
+   "phrase": "the cause of the christians",
+   "words": 5,
+   "works": 32,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 300,
+   "table": "Sherwood",
+   "ref": "1 Nephi 4:36",
+   "phrase": "flight into the wilderness",
+   "words": 4,
+   "works": 78,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 301,
+   "table": "Sherwood",
+   "ref": "Alma 48:24",
+   "phrase": "barbarous cruelty",
+   "words": 2,
+   "works": 1543,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 302,
+   "table": "Sherwood",
+   "ref": "2 Nephi 28:14",
+   "phrase": "the humble followers of christ",
+   "words": 5,
+   "works": 64,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 303,
+   "table": "Sherwood",
+   "ref": "Alma 48:11",
+   "phrase": "bondage and slavery",
+   "words": 3,
+   "works": 401,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 304,
+   "table": "Dwight",
+   "ref": "Alma 46:12",
+   "phrase": "in memory of our god our religion and freedom and our peace our wives and our children",
+   "words": 17,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 305,
+   "table": "Dwight",
+   "ref": "Alma 58:40",
+   "phrase": "they stand fast in that liberty wherewith god has made them free",
+   "words": 12,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 306,
+   "table": "Edwards",
+   "ref": "Ether 4:15",
+   "phrase": "hardness of heart and blindness of mind",
+   "words": 7,
+   "works": 144,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 306,
+   "table": "Edwards",
+   "ref": "1 Nephi 7:8",
+   "phrase": "so hard in your hearts and so blind in your minds",
+   "words": 11,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 307,
+   "table": "Edwards",
+   "ref": "Mosiah 4:18",
+   "phrase": "and hath no interest in the kingdom of god",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 308,
+   "table": "Edwards",
+   "ref": "Mosiah 2:38",
+   "phrase": "divine justice",
+   "words": 2,
+   "works": 10978,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 309,
+   "table": "Edwards",
+   "ref": "2 Nephi 2:29",
+   "phrase": "eternal death",
+   "words": 2,
+   "works": 7209,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 309,
+   "table": "Edwards",
+   "ref": "2 Nephi 1:22",
+   "phrase": "eternal destruction",
+   "words": 2,
+   "works": 2081,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 310,
+   "table": "Edwards",
+   "ref": "Alma 41:7",
+   "phrase": "stand or fall",
+   "words": 3,
+   "works": 9800,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 311,
+   "table": "Edwards",
+   "ref": "Alma 40:14",
+   "phrase": "the souls of the wicked",
+   "words": 5,
+   "works": 738,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 312,
+   "table": "Edwards",
+   "ref": "Alma 13:7",
+   "phrase": "to all eternity",
+   "words": 3,
+   "works": 9726,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 313,
+   "table": "Edwards",
+   "ref": "2 Nephi 9:7",
+   "phrase": "an endless duration",
+   "words": 3,
+   "works": 566,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 314,
+   "table": "Edwards",
+   "ref": "1 Nephi 10:5",
+   "phrase": "this redeemer of the world",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 315,
+   "table": "Edwards",
+   "ref": "Mosiah 3:19",
+   "phrase": "the natural man is an enemy to god",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 315,
+   "table": "Edwards",
+   "ref": "Mosiah 16:3",
+   "phrase": "but remember that he that persists in his own carnal nature and goes on in the ways of sin and rebellion against god remaineth in his fallen state",
+   "words": 28,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 316,
+   "table": "Edwards",
+   "ref": "Mosiah 3:25",
+   "phrase": "a state of misery and endless torment",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 317,
+   "table": "Edwards",
+   "ref": "1 Nephi 11:16",
+   "phrase": "knowest thou the condescension of god",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 318,
+   "table": "Edwards",
+   "ref": "1 Nephi 11:26",
+   "phrase": "his condescension unto the children of men",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 319,
+   "table": "Edwards",
+   "ref": "Alma 1:15",
+   "phrase": "an ignominious death",
+   "words": 3,
+   "works": 5266,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 320,
+   "table": "Edwards",
+   "ref": "1 Nephi 15:31",
+   "phrase": "the torment of the body",
+   "words": 5,
+   "works": 7,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 321,
+   "table": "Edwards",
+   "ref": "1 Nephi 19:12",
+   "phrase": "the god of nature",
+   "words": 4,
+   "works": 6470,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 322,
+   "table": "Edwards",
+   "ref": "2 Nephi 2:7",
+   "phrase": "he offereth himself a sacrifice for sin",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 323,
+   "table": "Edwards",
+   "ref": "Mosiah 4:4",
+   "phrase": "my friends and my brethren",
+   "words": 5,
+   "works": 3,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 324,
+   "table": "Edwards",
+   "ref": "Mosiah 3:5",
+   "phrase": "from all eternity to all eternity",
+   "words": 6,
+   "works": 13,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 325,
+   "table": "Edwards",
+   "ref": "2 Nephi 1:10",
+   "phrase": "infinite goodness",
+   "words": 2,
+   "works": 8360,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 326,
+   "table": "Edwards",
+   "ref": "2 Nephi 2:29",
+   "phrase": "eternal death",
+   "words": 2,
+   "works": 7209,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 327,
+   "table": "Edwards",
+   "ref": "Jacob 7:18",
+   "phrase": "eternal punishment",
+   "words": 2,
+   "works": 5352,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 328,
+   "table": "Edwards",
+   "ref": "2 Nephi 2:12",
+   "phrase": "the justice of god",
+   "words": 4,
+   "works": 6949,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 329,
+   "table": "Edwards",
+   "ref": "Alma 41:11",
+   "phrase": "contrary to the nature of god",
+   "words": 6,
+   "works": 211,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 330,
+   "table": "Edwards",
+   "ref": "Mosiah 3:25",
+   "phrase": "misery and endless torment",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 331,
+   "table": "Edwards",
+   "ref": "Alma 3:26",
+   "phrase": "eternal misery",
+   "words": 2,
+   "works": 5869,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 332,
+   "table": "Edwards",
+   "ref": "Alma 36:17",
+   "phrase": "racked with torment",
+   "words": 3,
+   "works": 6,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 332,
+   "table": "Edwards",
+   "ref": "Mosiah 27:29",
+   "phrase": "racked with eternal torment",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 333,
+   "table": "Edwards",
+   "ref": "Mosiah 2:38",
+   "phrase": "a lively sense of his own guilt",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 334,
+   "table": "Edwards",
+   "ref": "Mosiah 3:5",
+   "phrase": "from all eternity to all eternity",
+   "words": 6,
+   "works": 13,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 335,
+   "table": "Edwards",
+   "ref": "Mosiah 16:2",
+   "phrase": "weep and wail and gnash their teeth",
+   "words": 7,
+   "works": 50,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 336,
+   "table": "Edwards",
+   "ref": "Mosiah 3:25",
+   "phrase": "a state of misery",
+   "words": 4,
+   "works": 1994,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 337,
+   "table": "Edwards",
+   "ref": "Alma 13:30",
+   "phrase": "suffer the second death",
+   "words": 4,
+   "works": 58,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 338,
+   "table": "Edwards",
+   "ref": "Alma 42:7",
+   "phrase": "our first parents were cut off both temporally and spiritually",
+   "words": 10,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 338,
+   "table": "Edwards",
+   "ref": "Alma 42:9",
+   "phrase": "the fall had brought upon all mankind a spiritual death as well as a temporal",
+   "words": 15,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 339,
+   "table": "Edwards",
+   "ref": "2 Nephi 1:22",
+   "phrase": "eternal destruction",
+   "words": 2,
+   "works": 2081,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 340,
+   "table": "Edwards",
+   "ref": "Alma 42:6",
+   "phrase": "lost forever",
+   "words": 2,
+   "works": 1588,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 341,
+   "table": "Edwards",
+   "ref": "2 Nephi 9:7",
+   "phrase": "endless duration",
+   "words": 2,
+   "works": 2026,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 342,
+   "table": "Edwards",
+   "ref": "Mosiah 4:18",
+   "phrase": "hath no interest in the kingdom",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 343,
+   "table": "Edwards",
+   "ref": "2 Nephi 2:27",
+   "phrase": "and power of the devil for he seeketh that all men might be miserable like unto himself",
+   "words": 17,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 344,
+   "table": "Edwards",
+   "ref": "Jacob 2:35",
+   "phrase": "and lost the confidence of your children because of your bad examples",
+   "words": 12,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 345,
+   "table": "Edwards",
+   "ref": "Jacob 2:13",
+   "phrase": "you have obtained many riches and because some of you have obtained more abundantly than that of your brethren ye are lifted up in the pride of your hearts and wear stiff necks and high heads because of the costliness of your apparel",
+   "words": 43,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 346,
+   "table": "Edwards",
+   "ref": "Jacob 3:12",
+   "phrase": "and now i jacob spoke many more things unto the people of nephi warning them against fornication and lasciviousness and every kind of sin telling them the awful consequences of them",
+   "words": 31,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 347,
+   "table": "Edwards",
+   "ref": "Moroni 10:34",
+   "phrase": "to meet you before the poleasing bar of the great jehovah",
+   "words": 11,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 348,
+   "table": "Edwards",
+   "ref": "Jacob 7:13",
+   "phrase": "until i shall meet you before the pleasing bar of god",
+   "words": 11,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 349,
+   "table": "Edwards",
+   "ref": "Alma 42:13",
+   "phrase": "this probationary state yea this preparatory state",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 350,
+   "table": "Edwards",
+   "ref": "Alma 40:11",
+   "phrase": "concerning the state of the soul",
+   "words": 6,
+   "works": 102,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 351,
+   "table": "Edwards",
+   "ref": "3 Nephi 7:16",
+   "phrase": "the blindness of their minds",
+   "words": 5,
+   "works": 117,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 352,
+   "table": "Edwards",
+   "ref": "Helaman 12:26",
+   "phrase": "everlasting damnation",
+   "words": 2,
+   "works": 1386,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 353,
+   "table": "Edwards",
+   "ref": "Alma 40:11",
+   "phrase": "whether they be good or evil",
+   "words": 6,
+   "works": 273,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 354,
+   "table": "Edwards",
+   "ref": "Alma 40:21",
+   "phrase": "and be judged according to their works",
+   "words": 7,
+   "works": 12,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 355,
+   "table": "Whitefield",
+   "ref": "Alma 11:44",
+   "phrase": "christ the son and god the father and the holy spirit which is one eternal god",
+   "words": 16,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 356,
+   "table": "Whitefield",
+   "ref": "Alma 5:50",
+   "phrase": "in his glory in his might majesty power and dominion",
+   "words": 10,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 357,
+   "table": "Whitefield",
+   "ref": "Alma 5:12",
+   "phrase": "a mighty change wrought in his heart",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 358,
+   "table": "Whitefield",
+   "ref": "Alma 5:14",
+   "phrase": "have ye experienced this mighty change in your hearts",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 359,
+   "table": "Whitefield",
+   "ref": "2 Nephi 2:15",
+   "phrase": "our first parents",
+   "words": 3,
+   "works": 11878,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 359,
+   "table": "Whitefield",
+   "ref": "2 Nephi 2:23",
+   "phrase": "state of innocence",
+   "words": 3,
+   "works": 4446,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 360,
+   "table": "Whitefield",
+   "ref": "2 Nephi 2:21",
+   "phrase": "state of probation",
+   "words": 3,
+   "works": 4361,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 361,
+   "table": "Whitefield",
+   "ref": "Alma 42:9",
+   "phrase": "a spiritual death as well as temporal",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 362,
+   "table": "Whitefield",
+   "ref": "Alma 3:26",
+   "phrase": "eternal happiness",
+   "words": 2,
+   "works": 13069,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 363,
+   "table": "Whitefield",
+   "ref": "Helaman 7:16",
+   "phrase": "everlasting misery",
+   "words": 2,
+   "works": 2713,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 364,
+   "table": "Whitefield",
+   "ref": "2 Nephi 9:7",
+   "phrase": "an endless duration",
+   "words": 3,
+   "works": 566,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 365,
+   "table": "Whitefield",
+   "ref": "Alma 13:7",
+   "phrase": "to all eternity",
+   "words": 3,
+   "works": 9726,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 366,
+   "table": "Whitefield",
+   "ref": "Alma 3:26",
+   "phrase": "eternal misery",
+   "words": 2,
+   "works": 5869,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 367,
+   "table": "Whitefield",
+   "ref": "Alma 34:32",
+   "phrase": "this life is the time for men to prepare to meet god",
+   "words": 12,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 367,
+   "table": "Whitefield",
+   "ref": "Alma 34:37",
+   "phrase": "work out your salvatioin",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 368,
+   "table": "Whitefield",
+   "ref": "Alma 3:18",
+   "phrase": "rebellion against god",
+   "words": 3,
+   "works": 2537,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 369,
+   "table": "Whitefield",
+   "ref": "2 Nephi 2:7",
+   "phrase": "sacrifice for sin",
+   "words": 3,
+   "works": 3261,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 370,
+   "table": "Whitefield",
+   "ref": "2 Nephi 1:13",
+   "phrase": "eternal gulf of misery and woe",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 371,
+   "table": "Whitefield",
+   "ref": "Helaman 13:33",
+   "phrase": "o that i had repented",
+   "words": 5,
+   "works": 2,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 371,
+   "table": "Whitefield",
+   "ref": "3 Nephi 8:24",
+   "phrase": "o that we had repented",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 371,
+   "table": "Whitefield",
+   "ref": "3 Nephi 8:25",
+   "phrase": "o that we had repented",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 372,
+   "table": "Whitefield",
+   "ref": "2 Nephi 2:5",
+   "phrase": "miserable forever",
+   "words": 2,
+   "works": 381,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 373,
+   "table": "Whitefield",
+   "ref": "Alma 36:17",
+   "phrase": "racked",
+   "words": 1,
+   "works": null,
+   "band": "not scanned (one word)"
+  },
+  {
+   "item": 374,
+   "table": "Whitefield",
+   "ref": "1 Nephi 16:1",
+   "phrase": "thou hast declared unto us hard things more than we are able to bear",
+   "words": 14,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 375,
+   "table": "Whitefield",
+   "ref": "Alma 13:13",
+   "phrase": "and bring forth fruit meet for repentance",
+   "words": 7,
+   "works": 39,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 376,
+   "table": "Whitefield",
+   "ref": "Mosiah 2:4",
+   "phrase": "love towards god and all men",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 377,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Jacob 7:19",
+   "phrase": "the unpardonable sin",
+   "words": 3,
+   "works": 1145,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 377,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 39:6",
+   "phrase": "deny the holy ghost",
+   "words": 4,
+   "works": 42,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 378,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:1",
+   "phrase": "the justice of god",
+   "words": 4,
+   "works": 6949,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 379,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:15",
+   "phrase": "plan of mercy",
+   "words": 3,
+   "works": 317,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 380,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:23",
+   "phrase": "law and justice",
+   "words": 3,
+   "works": 7756,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 381,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 12:31",
+   "phrase": "placed in a state",
+   "words": 4,
+   "works": 2988,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 382,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:15",
+   "phrase": "the demands of justice",
+   "words": 4,
+   "works": 1104,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 383,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 28:8",
+   "phrase": "at last we shall be saved",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 384,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:23",
+   "phrase": "according to the law and justice",
+   "words": 6,
+   "works": 19,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 385,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Moroni 6:4",
+   "phrase": "the merits of christ",
+   "words": 4,
+   "works": 4437,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 385,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 24:10",
+   "phrase": "the merits of his son",
+   "words": 5,
+   "works": 617,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 386,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 34:35",
+   "phrase": "final state",
+   "words": 2,
+   "works": 1754,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 387,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 41:4",
+   "phrase": "endless happiness",
+   "words": 2,
+   "works": 1721,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 387,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 41:4",
+   "phrase": "endless misery",
+   "words": 2,
+   "works": 4049,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 387,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Helaman 7:19",
+   "phrase": "everlasting misery",
+   "words": 2,
+   "works": 2713,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 387,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 3:25",
+   "phrase": "misery and endless torment",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 388,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 5:3",
+   "phrase": "infinite goodness of god",
+   "words": 4,
+   "works": 914,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 389,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 2:21",
+   "phrase": "a state of probation",
+   "words": 4,
+   "works": 2922,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 390,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 27:31",
+   "phrase": "an everlasting punishment is just",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 391,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 1:4",
+   "phrase": "all mankind should be saved",
+   "words": 5,
+   "works": 61,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 392,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 28:8",
+   "phrase": "few stripes",
+   "words": 2,
+   "works": 984,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 393,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 3:25",
+   "phrase": "state of misery and endless torment",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 393,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 3:27",
+   "phrase": "their torment is as a lake of fire",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 394,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:1",
+   "phrase": "ye do try to suppose that it is injustice that the sinner should be consigned to a state of misery",
+   "words": 20,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 395,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 4:8",
+   "phrase": "conditions whereby man can be saved",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 395,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 5:10",
+   "phrase": "on what conditions they are saved",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 396,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:18",
+   "phrase": "a just law given",
+   "words": 4,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 397,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 3:19",
+   "phrase": "atonement of christ",
+   "words": 3,
+   "works": 3449,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 398,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 9:24",
+   "phrase": "if they will not repent",
+   "words": 5,
+   "works": 63,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 399,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 11:40",
+   "phrase": "eternal life and salvation",
+   "words": 4,
+   "works": 398,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 399,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 5:15",
+   "phrase": "salvation and eternal life",
+   "words": 4,
+   "works": 476,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 400,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 5:15",
+   "phrase": "the wisdom and power and justice and mercy",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 401,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mormon 7:5",
+   "phrase": "repent of all your sins and iniquities and believe in jesus christ",
+   "words": 12,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 402,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:22",
+   "phrase": "god would cease to be god",
+   "words": 6,
+   "works": 8,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 403,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Ether 2:13",
+   "phrase": "i proceed with my record",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 404,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:17",
+   "phrase": "how could he sin if there was no law",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 405,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 41:7",
+   "phrase": "stand or fall",
+   "words": 3,
+   "works": 9800,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 406,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 34:26",
+   "phrase": "but this is not all",
+   "words": 5,
+   "works": 9278,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 407,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 4:6",
+   "phrase": "goodness of god and his matchless power and his wisdom",
+   "words": 10,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 408,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:8",
+   "phrase": "temporal death",
+   "words": 2,
+   "works": 1929,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 409,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 4:7",
+   "phrase": "ever since the fall of adam",
+   "words": 6,
+   "works": 104,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 410,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:12",
+   "phrase": "this fallen state",
+   "words": 3,
+   "works": 250,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 410,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 4:5",
+   "phrase": "fallen state",
+   "words": 2,
+   "works": 4748,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 411,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 4:18",
+   "phrase": "no interest in the kingdom of god",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 412,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 40:12",
+   "phrase": "state of happiness",
+   "words": 3,
+   "works": 5136,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 412,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 2:4",
+   "phrase": "happy state",
+   "words": 2,
+   "works": 12619,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 413,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 26:27",
+   "phrase": "persuade all men",
+   "words": 3,
+   "works": 117,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 414,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 41:4",
+   "phrase": "therefore all things shall be restored to their proper order",
+   "words": 10,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 415,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 35:14",
+   "phrase": "brought to repentance",
+   "words": 3,
+   "works": 1658,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 416,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:2",
+   "phrase": "our first parents",
+   "words": 3,
+   "works": 11878,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 417,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 2:23",
+   "phrase": "state of innocence",
+   "words": 3,
+   "works": 4446,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 418,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 2:18",
+   "phrase": "that i may be raised from the dead and be saved at the last day",
+   "words": 15,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 419,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "1 Nephi 15:33",
+   "phrase": "if they should die in their wickedness",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 420,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 9:13",
+   "phrase": "the plan of our god",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 420,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 34:9",
+   "phrase": "the great plan of the eternal god",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 421,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:5",
+   "phrase": "plan of salvation",
+   "words": 3,
+   "works": 2523,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 422,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 9:15",
+   "phrase": "this first death",
+   "words": 3,
+   "works": 23,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 422,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 11:45",
+   "phrase": "the first death",
+   "words": 3,
+   "works": 698,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 422,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 12:16",
+   "phrase": "a second death",
+   "words": 3,
+   "works": 524,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 423,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 9:7",
+   "phrase": "an endless duration",
+   "words": 3,
+   "works": 566,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 424,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 2:29",
+   "phrase": "eternal death",
+   "words": 2,
+   "works": 7209,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 425,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 9:13",
+   "phrase": "and all men become incorruptible and immortal",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 426,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 3:5",
+   "phrase": "from all eternity to all eternity",
+   "words": 6,
+   "works": 13,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 426,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 13:7",
+   "phrase": "from eternity to all eternity",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 427,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 41:4",
+   "phrase": "raised to endless happiness to inherit the kingdom of god or to endless misery to inherit the kingdom of the devil",
+   "words": 21,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 428,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 34:35",
+   "phrase": "final state of the wicked",
+   "words": 5,
+   "works": 45,
+   "band": "uncommon (6 to 100 works)"
+  },
+  {
+   "item": 429,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 9:7",
+   "phrase": "it must needs be an infinite atonement",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 429,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 34:12",
+   "phrase": "nothing which is short of an infinite atonement",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 430,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 5:3",
+   "phrase": "the infinite goodness of god",
+   "words": 5,
+   "works": 805,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 431,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 3:19",
+   "phrase": "the atonement of christ",
+   "words": 4,
+   "works": 2588,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 432,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:18",
+   "phrase": "a just law",
+   "words": 3,
+   "works": 273,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 433,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Helaman 5:47",
+   "phrase": "well beloved",
+   "words": 2,
+   "works": 10990,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 434,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 50:39",
+   "phrase": "the cause of god",
+   "words": 4,
+   "works": 9023,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 435,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 2:11",
+   "phrase": "there is an opposition in all things",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 435,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 2:13",
+   "phrase": "and if ye shall say there is no law ye shall also say there is no sin if ye shall say there is no sin ye shall also say there is no righteousness and if there be no righteousness there be no happiness and if there be no righteousness nor happiness there be no punishment nor misery",
+   "words": 57,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 436,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 28:30",
+   "phrase": "line upon line precept upon precept",
+   "words": 6,
+   "works": 464,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 437,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 28:8",
+   "phrase": "god will beat us with a few stripes and at last we shall be saved",
+   "words": 15,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 438,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 3:24",
+   "phrase": "they shall be judged every man according to his works whether they be good or whether they be evil",
+   "words": 19,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 438,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 16:10",
+   "phrase": "to be judged of him according to their works whether they be good or whether they be evil",
+   "words": 18,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 438,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 11:44",
+   "phrase": "to be judged according to their works whether they be good or whether they be evil",
+   "words": 16,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 438,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mormon 3:20",
+   "phrase": "to be judged of your works whether they be good or evil",
+   "words": 12,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 439,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 29:19",
+   "phrase": "sincere repentance",
+   "words": 2,
+   "works": 4966,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 440,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 3:26",
+   "phrase": "that they might reap their rewards according to their works whether they were good or whether they were bad to reap eternal happiness or eternal misery",
+   "words": 26,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 441,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:23",
+   "phrase": "to be judged according to their works according to the law and justice",
+   "words": 13,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 442,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:23",
+   "phrase": "the penitent",
+   "words": 2,
+   "works": 13132,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 443,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 33:22",
+   "phrase": "all men shall stand before him to be judged at the last and judgment day according to their works",
+   "words": 19,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 444,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 28:8",
+   "phrase": "lie a little take the advantage of one because of his words",
+   "words": 12,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 445,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 9:13",
+   "phrase": "the plan of our god",
+   "words": 5,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 445,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 41:4",
+   "phrase": "endless misery",
+   "words": 2,
+   "works": 4049,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 446,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:8",
+   "phrase": "would destroy the great plan of happiness",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 447,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 25:6-7",
+   "phrase": "there were many of them converted in the wilderness and it came to pass that those rulers who were a remnant of the children of amulon caused that they should be put to death yea all those that believed in these things",
+   "words": 42,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 448,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 4:4",
+   "phrase": "my friends and my brethren",
+   "words": 5,
+   "works": 3,
+   "band": "rare (1 to 5 works)"
+  },
+  {
+   "item": 449,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 5:3",
+   "phrase": "infinite goodness",
+   "words": 2,
+   "works": 8360,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 450,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Mosiah 27:31",
+   "phrase": "punishment is just",
+   "words": 3,
+   "works": 205,
+   "band": "common (101 to 1,000 works)"
+  },
+  {
+   "item": 451,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 42:15",
+   "phrase": "a perfect just god and a merciful god also",
+   "words": 9,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 452,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 13:20",
+   "phrase": "now i need not rehearse the matter",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 453,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "2 Nephi 2:12",
+   "phrase": "in the end of our creation",
+   "words": 6,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 454,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "1 Nephi 7:16",
+   "phrase": "that they might leave me in the wilderness to be devoured by wild beasts",
+   "words": 14,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 455,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Ether 9:29",
+   "phrase": "cast into pits and left them to perish",
+   "words": 8,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 455,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "3 Nephi 28:20",
+   "phrase": "they were cast down into the earth",
+   "words": 7,
+   "works": 0,
+   "band": "in no work"
+  },
+  {
+   "item": 455,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Helaman 15:2",
+   "phrase": "left to perish",
+   "words": 3,
+   "works": 3843,
+   "band": "very common (over 1,000 works)"
+  },
+  {
+   "item": 456,
+   "table": "Jonathan Edwards, Jr.",
+   "ref": "Alma 25:9",
+   "phrase": "death by fire",
+   "words": 3,
+   "works": 383,
+   "band": "common (101 to 1,000 works)"
+  }
+ ]
+}
