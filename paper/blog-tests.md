@@ -2028,11 +2028,6 @@ words. The dictated references now number three: two chosen in advance that show
 found after the fact, that shows Cowdery's habit. And the rule's classes are narrower than an
 editor's: beside Skousen's own calls, it names the same cause twice in 29.
 
-**Later phase.** Skousen's complete sorting, beside the rule's, error by error. It is in his
-*Analysis of Textual Variants of the Book of Mormon* (volume 4 of the critical text, six parts).
-The Interpreter Foundation lets anyone read it online, but in a viewer with saving switched off;
-the printed parts are for sale. With a copy, the same comparison runs on every error he names.
-
 ### Prophets in two voices (BOM-105, BOM-99)
 
 **The claim.** In 1992 the statistician David Holmes measured the vocabulary of Joseph Smith's
@@ -2307,8 +2302,6 @@ The Book of Mormon was not read or scored here. Eight writers is still a small g
 "typical" is a weak word. Several are read from uncorrected scans, and Trapnel wrote 150 years
 before the rest. The labels were checked by two AI models, not by people, and they agreed with
 the labels on 91 and 95 passages of 100.
-
-**Later phase.** The larger author-model sizes need a rented GPU.
 
 ### Warfare (BOM-115)
 
@@ -3056,9 +3049,6 @@ than the book; the novels told in letters are closer, but there are only eight. 
 labels are two models' labellings, checked against Larsen's counts and against each other, not a
 person's. The function-word instrument only just passed its check on plays, and failed the Isaiah
 check inside the book. The author models had enough text for sets of three voices, not five.
-
-**Later phase.** Hilton's own passages, from the line headers of the FARMS critical text (1984 to
-1987), which would have to be bought, so that his labelling can be used exactly as he used it.
 
 ### Do its debates date to the 1820s? (BOM-103)
 
@@ -4904,9 +4894,6 @@ With the evidence used here, the Hebraism argument cannot be separated from King
 more limit: the copy of Young's translation used is probably his revised edition of 1898, not the
 1862 first edition.
 
-**Later phase.** Skousen's further if-and case, from his *Analysis of Textual Variants*, needs his
-book, which is a purchase.
-
 ### Spoken or written? (BOM-106)
 
 **The claim.** Everyone who was there said the Book of Mormon was spoken aloud to scribes. William
@@ -5108,9 +5095,6 @@ and 22).[[ref:data/lab/spoken/heads.json]] The readers agreed only moderately wi
 
 That is the limit of this count: Davis's embedded summaries can only be judged by a reader who
 holds the whole book in mind.
-
-**Later phase.** Davis's 2020 book, *Visions in a Seer Stone*, gives his fuller set of "laying
-down heads" passages; it is a purchase, so it waits for the later phase.
 
 ### The Isaiah chapters and Adam Clarke (BOM-122)
 
@@ -5452,8 +5436,6 @@ readings explain. And the witnesses were read in English translations, by a mode
 smooths over some differences, so agreements in the Greek and the Hebrew themselves that do not
 survive into English are out of its reach.
 
-**Later phase.** The scroll's changes checked against the standard scholarly list of its variants,
-in *Discoveries in the Judaean Desert* 32, which is a purchase.
 
 ### Can the scripture voice be subtracted out? (BOM-100)
 
@@ -6708,9 +6690,6 @@ it: three model readings and the assistant's. The full lists of passages are kep
 wants to read them. Eight items could not be tested, and the 16 items of the full list not in the
 2018 article are not tested here.
 
-**Later phase.** The other 16 items and the dictionary dates from Skousen's book *The Nature of the
-Original Language of the Book of Mormon*, which is a purchase.
-
 ### Hebrew and Egyptian in the Uto-Aztecan languages (BOM-117)
 
 **The claim.** Brian Stubbs, a linguist, spent decades on the Uto-Aztecan family: Hopi, Yaqui,
@@ -6722,11 +6701,10 @@ the comparative method was not properly applied and that matches this loose turn
 Nobody, as far as I could find, had asked the question every linguist asks first: how many matches
 like these turn up between languages that never met?
 
-**Their way first.** Stubbs wrote two books that matter here, and I now have both.
+**Their way first.** Stubbs wrote three books that matter here, and I have all three.
 
-The first is his life's work on the family itself: *Uto-Aztecan: A Comparative Vocabulary*. It
-came out in 2011. The copy I bought is the revised online edition from 2020, so that is the one I
-am describing. It has nothing about Hebrew or Egypt in it. It is the ordinary linguist's job: about
+The first is his life's work on the family itself: *Uto-Aztecan: A Comparative Vocabulary*. The
+edition I graded is the revised online edition from 2020, so that is the one I am describing. It has nothing about Hebrew or Egypt in it. It is the ordinary linguist's job: about
 2,700 numbered sets, each one a reconstructed ancestor word (Proto-Uto-Aztecan) with the words in
 the daughter languages that come from it, and a table of which sound in the ancestor becomes which
 sound in Hopi, Yaqui, Nahuatl and the rest. He is careful in it. He says a set found in only one
@@ -6740,6 +6718,10 @@ The second is the 2015 book, which is posted free for private reading. That is w
 becomes that Uto-Aztecan sound. The 2015 sets point back to the vocabulary by number. 1,068 of the
 1,522 sets I found cite at least one vocabulary set, 1,126 different ones in all. So the vocabulary
 is the ground the Near Eastern claims stand on, and I could check the claims against it.
+
+The third is his newest: *Changes in Languages from Nephi to Now*, a shorter book for general
+readers, in a third edition from 2025. It carries his sound table again, as its Appendix F, and
+about 290 numbered examples, each pointing back to a set in the big book by number.
 
 I did it his way, in three steps.
 
@@ -6834,6 +6816,61 @@ nothing either, and no control crossed the line. One more thing I checked, and p
 word with the same consonants and meaning. The other 9 I could not find in the Biblical
 dictionary. So even a pass would have rested partly on words from the wrong era. The lead does not
 hold. I am not going to keep cutting the data until it does.[[ref:data/lab/setting/uto_aztecan/vocabulary_rerun.json]]
+
+**His newest table and his own best examples.** First I set the 2025 table beside the 2015 one,
+cell by cell, with the same program. All 79 cells are the same. So every result above that rests
+on his table stands as it is, and nothing needed rerunning: the check of his sets, the vocabulary
+test against the eight never-met languages, the planted Yaqui layer, the short-list check.[[ref:data/lab/setting/uto_aztecan/stubbs2025.json]]
+He now counts 1,657 sets, in a 2023 second edition of the big book, and at least 430 of them
+Egyptian.[[ref:data/lab/setting/uto_aztecan/stubbs2025.json]] My copy of the big book is the 2015
+one, with 1,522 sets I could find. That doesn't matter for what follows: all 284 of the 2025
+examples I could tie to a number point to a set that is already in the 2015 book.[[ref:data/lab/setting/uto_aztecan/stubbs2025.json]]
+
+The 2025 examples are a different kind of sample. The 150 above were drawn at random. These 285
+are the ones he chose to show readers, under headings like "Hebrew b becomes Uto-Aztecan p". If
+the layer is real, his chosen examples should be at least as tight as his average set, probably
+tighter. If the matches are mostly what loose rules and a big dictionary throw up, his best should
+look much like his average. So I ran them through exactly the same check as the random 150.
+
+| | Random 150 from the 2015 book | His 285 examples in the 2025 book |
+| --- | --- | --- |
+| Read by the program | 71 | 253 |
+| Follow his table at every consonant | 41 (58%) | 135 (53%) |
+| Follow it at the first consonant | 62 (87%) | 231 (91%) |
+| With a lost last consonant allowed | 44 (62%) | 156 (62%) |
+| Other dictionary words that pass on sound alone (median) | 44 | 46 |
+| Other words that also have a meaning as close (median) | 1 | 0 |
+| No other word as close | 34 of 71 | 150 of 253 |
+
+His chosen examples follow his own table no more often than random sets do (53% against 58%;
+Fisher's exact test, p = 0.59).[[ref:data/lab/setting/uto_aztecan/stubbs2025.json]] By strand:
+57 of 109 Semitic-p, 56 of 102 Egyptian, 22 of 42 Semitic-kw. The misses I looked at are mostly of two kinds.
+A t in the middle of a word stays t, often a doubled one, where the table sends a middle t to r or l.
+Or a last consonant drops away, which for r he explains in his prose. Allow a lost last consonant and his examples come to 62%, the same as the
+random ones.[[ref:data/lab/setting/uto_aztecan/stubbs2025.json]] On meaning, his examples do
+well. For 150 of the 253 there is no other dictionary word that passes his rules with a meaning as close,
+and 166 share a plain word of meaning with their Uto-Aztecan partner.[[ref:data/lab/setting/uto_aztecan/stubbs2025.json]]
+
+Then I shuffled them. Within each strand I paired every Near Eastern word with a Uto-Aztecan word
+from a different example, 10,000 times, and counted how many still follow his table at every
+consonant. About 6 of 253 do, against 135 as he paired them (p under 0.0001). That is no surprise, because he
+picked each pair to fit. What the shuffle measures is the table itself: about 2 in 100 random
+pairings pass it at every consonant. That sounds strict. But a Hebrew dictionary has about 5,000
+words, and 2 in 100 of 5,000 is the 46 rivals in the table above. The table only becomes selective once
+meaning is added. That is what the check of the random sets found too.[[ref:data/lab/setting/uto_aztecan/stubbs2025.json]]
+
+Last, did he revise them? For 248 of the 284, both the Near Eastern consonants and the Uto-Aztecan
+form are the ones in the 2015 set of the same number. For the other 36 my check could not find the
+same form in the 2015 set. That is sometimes a different form he now prefers, and sometimes only
+a spelling the check can't match.[[ref:data/lab/setting/uto_aztecan/stubbs2025.json]] So the
+2025 book restates the 2015 case. It does not rebuild it.
+
+So the newest book changes nothing above. His table is the same. His own showcase keeps his table
+about as often as a random draw of his sets, and its strength is the same as before: close
+meanings, not tight sounds. Someone who reads the book as an ancient record would have expected his
+best examples to stand out from his average, and they don't. Someone who reads it as written in the
+1820s, with no contact, would have expected exactly this. But it is also what a real layer with
+messy sound changes would look like, so it doesn't settle the question.
 
 **What I tried.** The test linguists use, Kessler's. Turn each word into its broad consonant class.
 Count how often the classes line up across shared meanings. Then shuffle the meanings 10,000 times
@@ -6998,9 +7035,6 @@ find look-alikes in languages that never met Uto-Aztecan about as often as in He
 One limit stays: no neutral, longer open word list exists for Proto-Uto-Aztecan, Aramaic or Late
 Egyptian (the only long Proto-Uto-Aztecan list is Stubbs's own, revised after his claim), and the
 short open lists can't settle the claim either way, even checked with real loans.
-
-**Later phase.** The 2011 printing of his vocabulary, from before the 2015 book, has to be bought.
-So does *Changes in Languages*, which is not replicated until then.
 
 ### Hebrew words, and "parents" (BOM-132)
 
