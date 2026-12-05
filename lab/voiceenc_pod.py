@@ -82,22 +82,6 @@ def _token() -> str:
     return TOKEN.read_text().strip()
 
 
-def rest(method: str, path: str, body: dict | None = None) -> dict | list:
-    req = urllib.request.Request(
-        f"https://rest.runpod.io/v1{path}",
-        method=method,
-        data=json.dumps(body).encode() if body is not None else None,
-        headers={
-            "Authorization": f"Bearer {_token()}",
-            "Content-Type": "application/json",
-            "User-Agent": UA,
-        },  # fmt: skip
-    )
-    with urllib.request.urlopen(req, timeout=120) as r:
-        raw = r.read()
-    return json.loads(raw) if raw else {}
-
-
 def graphql(query: str) -> dict:
     req = urllib.request.Request(
         "https://api.runpod.io/graphql",
@@ -110,7 +94,46 @@ def graphql(query: str) -> dict:
         },  # fmt: skip
     )
     with urllib.request.urlopen(req, timeout=60) as r:
-        return json.loads(r.read())["data"]
+        body = json.loads(r.read())
+    if body.get("errors"):
+        raise RuntimeError(f"RunPod API: {body['errors']}")
+    return body["data"]
+
+
+# RunPod's REST host (rest.runpod.io) stopped resolving by 2026-12-05; GraphQL does the same work.
+def pod_create(p: dict) -> dict:
+    q = ("mutation { podFindAndDeployOnDemand(input: {"
+         f'cloudType: {p["cloud"]}, gpuCount: 1, gpuTypeId: "{p["gpu"]}", name: "{NAME}", '
+         f'imageName: "{p["image"]}", containerDiskInGb: 40, volumeInGb: {p["volume_gb"]}, '
+         'volumeMountPath: "/workspace", ports: "22/tcp", supportPublicIp: true, startSsh: true'
+         "}) { id costPerHr machineId } }")  # fmt: skip
+    return graphql(q)["podFindAndDeployOnDemand"]
+
+
+def pod_get(pod: str) -> dict:
+    q = (
+        f'query {{ pod(input: {{podId: "{pod}"}}) {{ id desiredStatus costPerHr '
+        "runtime { uptimeInSeconds ports { ip isIpPublic privatePort publicPort type } } } }"
+    )
+    return graphql(q)["pod"] or {}  # fmt: skip
+
+
+def pod_ssh(pod: dict) -> tuple[str, int] | None:
+    """The public address of the pod's port 22, once it has one."""
+    for x in (pod.get("runtime") or {}).get("ports") or []:
+        if x.get("privatePort") == 22 and x.get("isIpPublic"):
+            return x["ip"], int(x["publicPort"])
+    return None
+
+
+def pod_terminate(pod: str) -> None:
+    graphql(f'mutation {{ podTerminate(input: {{podId: "{pod}"}}) }}')
+
+
+def pods() -> list[dict]:
+    return graphql("query { myself { pods { id name desiredStatus costPerHr } } }")["myself"][
+        "pods"
+    ]
 
 
 def account() -> dict:
@@ -120,7 +143,7 @@ def account() -> dict:
 
 def community_price(gpu: str) -> float | None:
     d = graphql(f'query {{ gpuTypes(input: {{id: "{gpu}"}}) {{ id communityPrice '
-                "communityCloud }} }")  # fmt: skip
+                "communityCloud } }")  # fmt: skip
     g = d["gpuTypes"][0] if d.get("gpuTypes") else {}
     return g.get("communityPrice") if g.get("communityCloud") else None
 
@@ -216,11 +239,8 @@ def create(s: dict, p: dict) -> bool:
         s["phase"] = "failed"
         return False
     save(s)
-    body = {"name": NAME, "imageName": p["image"], "cloudType": p["cloud"], "gpuCount": 1,
-            "gpuTypeIds": [p["gpu"]], "containerDiskInGb": 40, "volumeInGb": p["volume_gb"],
-            "volumeMountPath": "/workspace", "ports": ["22/tcp"],
-            "supportPublicIp": True}  # fmt: skip
-    pod = rest("POST", "/pods", body)
+    mine = [x for x in pods() if x.get("name") == NAME]  # a create that timed out but succeeded
+    pod = mine[0] if mine else pod_create(p)
     s["pod"], s["created"] = pod["id"], time.time()
     s["price"] = float(pod.get("costPerHr") or price)
     save(s)
@@ -236,10 +256,9 @@ def create(s: dict, p: dict) -> bool:
 
 def wait_ssh(s: dict) -> bool:
     for _ in range(45):
-        pod = rest("GET", f"/pods/{s['pod']}")
-        ip, ports = pod.get("publicIp"), pod.get("portMappings") or {}
-        if ip and ports.get("22"):
-            s["ip"], s["port"] = ip, int(ports["22"])
+        addr = pod_ssh(pod_get(s["pod"]))
+        if addr:
+            s["ip"], s["port"] = addr
             if remote(s, "echo ok", 60)[0] == 0:
                 save(s)
                 return True
@@ -440,16 +459,15 @@ def cleanup(s: dict) -> bool:
 
 def terminate(s: dict) -> None:
     if s.get("pod"):
-        rest("DELETE", f"/pods/{s['pod']}")
+        pod_terminate(s["pod"])
         s["terminated"] = time.time()
         log(f"pod {s['pod']} terminated; spend ${spend(s):.2f} (price x uptime)")
         save(s)
 
 
 def verify(s: dict) -> bool:
-    pods = rest("GET", "/pods")
     acc = account()
-    left = [x.get("id") for x in pods] if isinstance(pods, list) else pods
+    left = [x.get("id") for x in pods()]
     log(f"API: pods {left}; spend rate ${acc['currentSpendPerHr']}/h; "
         f"balance ${acc['clientBalance']:.2f}")  # fmt: skip
     s["after"] = {"pods": left, "spend_per_hr": acc["currentSpendPerHr"],
