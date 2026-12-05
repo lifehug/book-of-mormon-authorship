@@ -1,0 +1,6912 @@
+{
+ "test": "BOM-109 fourth design, held-out texts (lab; exploratory)",
+ "card": "data/private/lab/owner/2026-12-04-three-worlds-heldout/card.md",
+ "label": "SIMULATED JUDGING BY AN AI MODEL (lab.judge; BOM-109 fourth design)",
+ "bars": {
+  "roles": [
+   "reference",
+   "rule"
+  ],
+  "worlds": [
+   "near_east",
+   "mesoamerica",
+   "america_1820s"
+  ],
+  "pass_share_bar": 0.75,
+  "wrong_world_max": 0
+ },
+ "d2_check": {
+  "state": "passed",
+  "bars": {
+   "synthetic": true,
+   "real_agree": true
+  },
+  "passed": true
+ },
+ "deciding": "silence_nonfiction|d2_on",
+ "bars_met": false,
+ "variants": {
+  "explicit|d2_on": {
+   "opts": {
+    "absence": "explicit",
+    "kept": "two_of_three",
+    "d2": true
+   },
+   "by_world": {
+    "near_east": {
+     "scored": 13,
+     "open_or_not_held": 0,
+     "passed": 0,
+     "pass_share": 0.0,
+     "sides_with_own": 3,
+     "ties": 10,
+     "stated_under_3": 6,
+     "passes_for_wrong_world": 0,
+     "bar_met": false
+    },
+    "mesoamerica": {
+     "scored": 15,
+     "open_or_not_held": 0,
+     "passed": 2,
+     "pass_share": 0.133,
+     "sides_with_own": 5,
+     "ties": 10,
+     "stated_under_3": 13,
+     "passes_for_wrong_world": 0,
+     "bar_met": false
+    },
+    "america_1820s": {
+     "scored": 22,
+     "open_or_not_held": 0,
+     "passed": 0,
+     "pass_share": 0.0,
+     "sides_with_own": 0,
+     "ties": 16,
+     "stated_under_3": 20,
+     "passes_for_wrong_world": 0,
+     "bar_met": false
+    }
+   },
+   "texts": {
+    "josephus_antiquities_whiston": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 544274,
+     "kept": 5,
+     "stated": 4,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 1,
+     "resample_lead_share": {
+      "near_east": 0.6765,
+      "tie": 0.3235
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "calmet_dictionary_1812": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 497267,
+     "kept": 4,
+     "stated": 4,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 1,
+     "resample_lead_share": {
+      "near_east": 0.6765,
+      "tie": 0.3235
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "harmer_observations_1808": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 136707,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "burder_oriental_customs_1807": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 116368,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 1,
+     "resample_lead_share": {
+      "near_east": 0.7225,
+      "tie": 0.2775
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "popol_vuh_christenson": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 109219,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brinton_maya_chronicles_1882": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 8485,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brinton_rig_veda_americanus_1890": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 2037,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brinton_nahuatl_poetry_1887": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 9573,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "solis_conquest_of_mexico_1724": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_eyewitness",
+     "words": 244003,
+     "kept": 4,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "clavigero_1787_vol1": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 325020,
+     "kept": 4,
+     "stated": 4,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 3,
+      "america_1820s": 2,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2
+      },
+      "america_1820s": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.1845,
+      "mesoamerica": 0.624,
+      "tie": 0.1915
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "robertson_history_of_america": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 363215,
+     "kept": 4,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 0.7505,
+      "tie": 0.2495
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "humboldt_researches_1814": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 147472,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 2,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "spinden_ancient_civilizations_1917": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 53986,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "atwater_archaeologia_1820": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 32927,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "clinton_discourse_and_western_new_york": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 26807,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "harris_tour_1805": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 62273,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "madison_fortifications_1809": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 4197,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brackenridge_tumuli_1818": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 3138,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "mcculloh_researches_1817": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 49857,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "resample_lead_share": {
+      "america_1820s": 0.2495,
+      "mesoamerica": 0.259,
+      "tie": 0.4915
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "mcculloh_researches_1829": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 240189,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "haywood_tennessee_1823": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 143936,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "america_1820s": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "america_1820s": 0.362,
+      "tie": 0.638
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "del_rio_palenque_1822": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 38306,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "adair_american_indians_1775": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 202895,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "ingram_ten_tribes_1792": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 9560,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "boudinot_star_1816": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 92623,
+     "kept": 4,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "hale_genius_of_oblivion_1823": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_fiction",
+     "words": 18942,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "sigourney_traits_1822": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_fiction",
+     "words": 66740,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "roys_chumayel_1933": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 28015,
+     "kept": 6,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "prescott_conquest_book1_1843": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 62306,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 2,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "bancroft_native_races_v2_1875": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 264340,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 2,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 0.5855,
+      "tie": 0.4145
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "joyce_mexican_archaeology_1914": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 105893,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "codex_mendoza_purchas_1625": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 19305,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "phillips_history_mexicans_paintings_1883": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 14875,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_pentateuch": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 157367,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_joshua_ruth": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 40654,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_samuel": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 45965,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_chronicles_esther": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 70344,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_job_song": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 85234,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_prophets": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 164717,
+     "kept": 4,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_apocrypha": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 140884,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_gospels_acts": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 108402,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_epistles_revelation": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 72369,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|hathitrust:mdp.69015000004040": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_fiction",
+     "words": 15926,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:newviewsoforigin00bartarch": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 31592,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:anessayonpropaga00crawrich": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 27889,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:addresstomembers02jenk": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_antiquities",
+     "words": 5531,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:ancienthistoryor00rafirich": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_antiquities",
+     "words": 13285,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|institutional_books:32044035984905": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 72855,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:cihm_59538": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 63568,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|hathitrust:ia.ark:/13960/t78s4vb0g": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 82818,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 1,
+     "resample_lead_share": {
+      "near_east": 0.7225,
+      "tie": 0.2775
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    }
+   },
+   "wrong_world_passes": 0,
+   "complete": true,
+   "bars_met": false
+  },
+  "explicit|d2_off": {
+   "opts": {
+    "absence": "explicit",
+    "kept": "two_of_three",
+    "d2": false
+   },
+   "by_world": {
+    "near_east": {
+     "scored": 13,
+     "open_or_not_held": 0,
+     "passed": 0,
+     "pass_share": 0.0,
+     "sides_with_own": 0,
+     "ties": 13,
+     "stated_under_3": 6,
+     "passes_for_wrong_world": 0,
+     "bar_met": false
+    },
+    "mesoamerica": {
+     "scored": 15,
+     "open_or_not_held": 0,
+     "passed": 3,
+     "pass_share": 0.2,
+     "sides_with_own": 5,
+     "ties": 10,
+     "stated_under_3": 13,
+     "passes_for_wrong_world": 0,
+     "bar_met": false
+    },
+    "america_1820s": {
+     "scored": 22,
+     "open_or_not_held": 0,
+     "passed": 0,
+     "pass_share": 0.0,
+     "sides_with_own": 0,
+     "ties": 19,
+     "stated_under_3": 19,
+     "passes_for_wrong_world": 0,
+     "bar_met": false
+    }
+   },
+   "texts": {
+    "josephus_antiquities_whiston": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 544274,
+     "kept": 5,
+     "stated": 4,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 4
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "calmet_dictionary_1812": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 497267,
+     "kept": 4,
+     "stated": 4,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 4
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "harmer_observations_1808": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 136707,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "burder_oriental_customs_1807": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 116368,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "popol_vuh_christenson": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 109219,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brinton_maya_chronicles_1882": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 8485,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brinton_rig_veda_americanus_1890": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 2037,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brinton_nahuatl_poetry_1887": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 9573,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "solis_conquest_of_mexico_1724": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_eyewitness",
+     "words": 244003,
+     "kept": 4,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "clavigero_1787_vol1": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 325020,
+     "kept": 4,
+     "stated": 4,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 3,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 3,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3
+      },
+      "america_1820s": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 2,
+     "resample_lead_share": {
+      "america_1820s": 0.051,
+      "mesoamerica": 0.7335,
+      "tie": 0.2155
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "robertson_history_of_america": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 363215,
+     "kept": 4,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 2,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "humboldt_researches_1814": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 147472,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 2,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "spinden_ancient_civilizations_1917": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 53986,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "atwater_archaeologia_1820": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 32927,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "clinton_discourse_and_western_new_york": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 26807,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "harris_tour_1805": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 62273,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "madison_fortifications_1809": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 4197,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brackenridge_tumuli_1818": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 3138,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "mcculloh_researches_1817": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 49857,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "resample_lead_share": {
+      "america_1820s": 0.2495,
+      "mesoamerica": 0.259,
+      "tie": 0.4915
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "mcculloh_researches_1829": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 240189,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "haywood_tennessee_1823": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 143936,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "america_1820s": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "america_1820s": 0.362,
+      "tie": 0.638
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "del_rio_palenque_1822": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 38306,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "adair_american_indians_1775": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 202895,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "ingram_ten_tribes_1792": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 9560,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "boudinot_star_1816": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 92623,
+     "kept": 4,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "hale_genius_of_oblivion_1823": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_fiction",
+     "words": 18942,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "sigourney_traits_1822": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_fiction",
+     "words": 66740,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "roys_chumayel_1933": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 28015,
+     "kept": 6,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "prescott_conquest_book1_1843": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 62306,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 2,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "bancroft_native_races_v2_1875": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 264340,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 0.7395,
+      "tie": 0.2605
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "joyce_mexican_archaeology_1914": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 105893,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "codex_mendoza_purchas_1625": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 19305,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "phillips_history_mexicans_paintings_1883": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 14875,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_pentateuch": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 157367,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_joshua_ruth": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 40654,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_samuel": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 45965,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_chronicles_esther": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 70344,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_job_song": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 85234,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_prophets": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 164717,
+     "kept": 4,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_apocrypha": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 140884,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_gospels_acts": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 108402,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "kjv_epistles_revelation": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 72369,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|hathitrust:mdp.69015000004040": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_fiction",
+     "words": 15926,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:newviewsoforigin00bartarch": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 31592,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:anessayonpropaga00crawrich": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 27889,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:addresstomembers02jenk": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_antiquities",
+     "words": 5531,
+     "kept": 5,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:ancienthistoryor00rafirich": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_antiquities",
+     "words": 13285,
+     "kept": 5,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|institutional_books:32044035984905": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 72855,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:cihm_59538": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 63568,
+     "kept": 5,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|hathitrust:ia.ark:/13960/t78s4vb0g": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 82818,
+     "kept": 5,
+     "stated": 3,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    }
+   },
+   "wrong_world_passes": 0,
+   "complete": true,
+   "bars_met": false
+  },
+  "silence_nonfiction|d2_on": {
+   "opts": {
+    "absence": "silence_nonfiction",
+    "kept": "two_of_three",
+    "d2": true
+   },
+   "by_world": {
+    "near_east": {
+     "scored": 13,
+     "open_or_not_held": 0,
+     "passed": 9,
+     "pass_share": 0.692,
+     "sides_with_own": 12,
+     "ties": 1,
+     "stated_under_3": 1,
+     "passes_for_wrong_world": 0,
+     "bar_met": false
+    },
+    "mesoamerica": {
+     "scored": 15,
+     "open_or_not_held": 0,
+     "passed": 8,
+     "pass_share": 0.533,
+     "sides_with_own": 12,
+     "ties": 2,
+     "stated_under_3": 2,
+     "passes_for_wrong_world": 0,
+     "bar_met": false
+    },
+    "america_1820s": {
+     "scored": 22,
+     "open_or_not_held": 0,
+     "passed": 2,
+     "pass_share": 0.091,
+     "sides_with_own": 9,
+     "ties": 8,
+     "stated_under_3": 7,
+     "passes_for_wrong_world": 1,
+     "bar_met": false
+    }
+   },
+   "texts": {
+    "josephus_antiquities_whiston": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 544274,
+     "kept": 30,
+     "stated": 26,
+     "agree": {
+      "near_east": 22,
+      "mesoamerica": 3,
+      "america_1820s": 10,
+      "contemporary": 14
+     },
+     "sole": {
+      "near_east": 7,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 2
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 5
+      },
+      "contemporary": {
+       "mesoamerica": 1,
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 8,
+     "resample_lead_share": {
+      "contemporary": 0.01,
+      "near_east": 0.981,
+      "tie": 0.009
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "calmet_dictionary_1812": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 497267,
+     "kept": 32,
+     "stated": 24,
+     "agree": {
+      "near_east": 17,
+      "mesoamerica": 6,
+      "america_1820s": 11,
+      "contemporary": 13
+     },
+     "sole": {
+      "near_east": 4,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 3,
+       "mesoamerica": 1
+      },
+      "contemporary": {
+       "near_east": 1
+      },
+      "mesoamerica": {
+       "mesoamerica": 1
+      },
+      "america_1820s": {
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 4,
+     "resample_lead_share": {
+      "america_1820s": 0.031,
+      "contemporary": 0.061,
+      "near_east": 0.8455,
+      "tie": 0.0625
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "harmer_observations_1808": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 136707,
+     "kept": 32,
+     "stated": 24,
+     "agree": {
+      "near_east": 18,
+      "mesoamerica": 7,
+      "america_1820s": 10,
+      "contemporary": 15
+     },
+     "sole": {
+      "near_east": 4,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 2
+      },
+      "contemporary": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 3,
+     "resample_lead_share": {
+      "america_1820s": 0.0055,
+      "contemporary": 0.111,
+      "near_east": 0.7985,
+      "tie": 0.085
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "burder_oriental_customs_1807": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 116368,
+     "kept": 27,
+     "stated": 19,
+     "agree": {
+      "near_east": 17,
+      "mesoamerica": 4,
+      "america_1820s": 7,
+      "contemporary": 10
+     },
+     "sole": {
+      "near_east": 4,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 3,
+       "mesoamerica": 1
+      },
+      "mesoamerica": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 7,
+     "resample_lead_share": {
+      "mesoamerica": 0.0005,
+      "near_east": 0.9995
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "popol_vuh_christenson": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 109219,
+     "kept": 33,
+     "stated": 26,
+     "agree": {
+      "near_east": 5,
+      "mesoamerica": 23,
+      "america_1820s": 14,
+      "contemporary": 7
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 7,
+      "america_1820s": 0,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2,
+       "mesoamerica": 5
+      },
+      "near_east": {
+       "mesoamerica": 1
+      },
+      "contemporary": {
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 9,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "brinton_maya_chronicles_1882": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 8485,
+     "kept": 31,
+     "stated": 3,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 3,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "america_1820s",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.454,
+      "tie": 0.546
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brinton_rig_veda_americanus_1890": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 2037,
+     "kept": 31,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 0.7505,
+      "tie": 0.2495
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "brinton_nahuatl_poetry_1887": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 9573,
+     "kept": 31,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "solis_conquest_of_mexico_1724": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_eyewitness",
+     "words": 244003,
+     "kept": 31,
+     "stated": 14,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 11,
+      "america_1820s": 8,
+      "contemporary": 7
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 2,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1,
+       "mesoamerica": 1
+      },
+      "near_east": {
+       "mesoamerica": 1
+      },
+      "america_1820s": {
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 3,
+     "resample_lead_share": {
+      "america_1820s": 0.093,
+      "contemporary": 0.012,
+      "mesoamerica": 0.803,
+      "near_east": 0.0005,
+      "tie": 0.0915
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "clavigero_1787_vol1": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 325020,
+     "kept": 30,
+     "stated": 23,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 21,
+      "america_1820s": 13,
+      "contemporary": 7
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 7,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2,
+       "mesoamerica": 5
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 8,
+     "resample_lead_share": {
+      "mesoamerica": 0.999,
+      "tie": 0.001
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "robertson_history_of_america": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 363215,
+     "kept": 31,
+     "stated": 23,
+     "agree": {
+      "near_east": 6,
+      "mesoamerica": 19,
+      "america_1820s": 14,
+      "contemporary": 10
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 4,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3,
+       "mesoamerica": 1
+      },
+      "near_east": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 5,
+     "resample_lead_share": {
+      "america_1820s": 0.025,
+      "contemporary": 0.001,
+      "mesoamerica": 0.9425,
+      "tie": 0.0315
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "humboldt_researches_1814": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 147472,
+     "kept": 31,
+     "stated": 23,
+     "agree": {
+      "near_east": 5,
+      "mesoamerica": 20,
+      "america_1820s": 13,
+      "contemporary": 7
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 7,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 4,
+       "mesoamerica": 3
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 7,
+     "resample_lead_share": {
+      "america_1820s": 0.0075,
+      "mesoamerica": 0.983,
+      "tie": 0.0095
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "spinden_ancient_civilizations_1917": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 53986,
+     "kept": 31,
+     "stated": 26,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 24,
+      "america_1820s": 16,
+      "contemporary": 8
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 7,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3,
+       "mesoamerica": 4
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 8,
+     "resample_lead_share": {
+      "america_1820s": 0.0035,
+      "mesoamerica": 0.991,
+      "tie": 0.0055
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "atwater_archaeologia_1820": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 32927,
+     "kept": 31,
+     "stated": 16,
+     "agree": {
+      "near_east": 5,
+      "mesoamerica": 9,
+      "america_1820s": 11,
+      "contemporary": 7
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 2,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2
+      },
+      "contemporary": {
+       "near_east": 1
+      },
+      "near_east": {
+       "mesoamerica": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 2,
+     "resample_lead_share": {
+      "america_1820s": 0.658,
+      "contemporary": 0.04,
+      "mesoamerica": 0.1395,
+      "near_east": 0.007,
+      "tie": 0.1555
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "clinton_discourse_and_western_new_york": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 26807,
+     "kept": 31,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: mesoamerica+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "harris_tour_1805": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 62273,
+     "kept": 31,
+     "stated": 9,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 4,
+      "america_1820s": 5,
+      "contemporary": 6
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      },
+      "contemporary": {
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "contemporary",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.212,
+      "contemporary": 0.5035,
+      "mesoamerica": 0.0915,
+      "near_east": 0.002,
+      "tie": 0.191
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "madison_fortifications_1809": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 4197,
+     "kept": 31,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brackenridge_tumuli_1818": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 3138,
+     "kept": 31,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "mcculloh_researches_1817": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 49857,
+     "kept": 31,
+     "stated": 14,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 11,
+      "america_1820s": 7,
+      "contemporary": 5
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 4,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2,
+       "mesoamerica": 2
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 4,
+     "resample_lead_share": {
+      "america_1820s": 0.032,
+      "contemporary": 0.0055,
+      "mesoamerica": 0.911,
+      "tie": 0.0515
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": "mesoamerica"
+    },
+    "mcculloh_researches_1829": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 240189,
+     "kept": 33,
+     "stated": 27,
+     "agree": {
+      "near_east": 8,
+      "mesoamerica": 21,
+      "america_1820s": 17,
+      "contemporary": 10
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 5,
+      "america_1820s": 0,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "mesoamerica": 5
+      },
+      "contemporary": {
+       "contemporary": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 4,
+     "resample_lead_share": {
+      "america_1820s": 0.067,
+      "contemporary": 0.0035,
+      "mesoamerica": 0.8755,
+      "tie": 0.054
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "haywood_tennessee_1823": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 143936,
+     "kept": 32,
+     "stated": 26,
+     "agree": {
+      "near_east": 9,
+      "mesoamerica": 18,
+      "america_1820s": 19,
+      "contemporary": 12
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "mesoamerica": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      },
+      "contemporary": {
+       "contemporary": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.572,
+      "contemporary": 0.0095,
+      "mesoamerica": 0.2715,
+      "near_east": 0.001,
+      "tie": 0.146
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "del_rio_palenque_1822": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 38306,
+     "kept": 31,
+     "stated": 14,
+     "agree": {
+      "near_east": 5,
+      "mesoamerica": 9,
+      "america_1820s": 7,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 4,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3,
+       "mesoamerica": 1
+      },
+      "near_east": {
+       "mesoamerica": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 2,
+     "resample_lead_share": {
+      "america_1820s": 0.1365,
+      "contemporary": 0.0005,
+      "mesoamerica": 0.684,
+      "near_east": 0.051,
+      "tie": 0.128
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "adair_american_indians_1775": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 202895,
+     "kept": 31,
+     "stated": 26,
+     "agree": {
+      "near_east": 9,
+      "mesoamerica": 15,
+      "america_1820s": 20,
+      "contemporary": 12
+     },
+     "sole": {
+      "near_east": 2,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "contemporary": {
+       "near_east": 1
+      },
+      "near_east": {
+       "near_east": 1,
+       "america_1820s": 1
+      },
+      "mesoamerica": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 5,
+     "resample_lead_share": {
+      "america_1820s": 0.9355,
+      "contemporary": 0.0065,
+      "mesoamerica": 0.0175,
+      "near_east": 0.001,
+      "tie": 0.0395
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "ingram_ten_tribes_1792": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 9560,
+     "kept": 31,
+     "stated": 4,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 3,
+      "america_1820s": 3,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "tie: mesoamerica+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "mesoamerica": 0.377,
+      "tie": 0.623
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "boudinot_star_1816": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 92623,
+     "kept": 31,
+     "stated": 25,
+     "agree": {
+      "near_east": 10,
+      "mesoamerica": 13,
+      "america_1820s": 20,
+      "contemporary": 11
+     },
+     "sole": {
+      "near_east": 2,
+      "mesoamerica": 2,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2
+      },
+      "near_east": {
+       "mesoamerica": 1,
+       "america_1820s": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 7,
+     "resample_lead_share": {
+      "america_1820s": 0.975,
+      "mesoamerica": 0.0085,
+      "near_east": 0.0035,
+      "tie": 0.013
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "hale_genius_of_oblivion_1823": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_fiction",
+     "words": 18942,
+     "kept": 31,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "sigourney_traits_1822": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_fiction",
+     "words": 66740,
+     "kept": 31,
+     "stated": 5,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 4,
+      "america_1820s": 4,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "resample_lead_share": {
+      "near_east": 0.057,
+      "tie": 0.943
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "roys_chumayel_1933": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 28015,
+     "kept": 32,
+     "stated": 6,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 5,
+      "america_1820s": 5,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "resample_lead_share": {
+      "america_1820s": 0.3565,
+      "mesoamerica": 0.361,
+      "tie": 0.2825
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "prescott_conquest_book1_1843": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 62306,
+     "kept": 31,
+     "stated": 23,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 21,
+      "america_1820s": 13,
+      "contemporary": 6
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 7,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3,
+       "mesoamerica": 4
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 8,
+     "resample_lead_share": {
+      "america_1820s": 0.0005,
+      "mesoamerica": 0.9965,
+      "tie": 0.003
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "bancroft_native_races_v2_1875": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 264340,
+     "kept": 30,
+     "stated": 28,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 23,
+      "america_1820s": 16,
+      "contemporary": 11
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 7,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2,
+       "mesoamerica": 5
+      },
+      "contemporary": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 7,
+     "resample_lead_share": {
+      "america_1820s": 0.0145,
+      "contemporary": 0.0005,
+      "mesoamerica": 0.969,
+      "tie": 0.016
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "joyce_mexican_archaeology_1914": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 105893,
+     "kept": 31,
+     "stated": 27,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 24,
+      "america_1820s": 14,
+      "contemporary": 8
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 8,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3,
+       "mesoamerica": 5
+      },
+      "near_east": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      },
+      "contemporary": {
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 10,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "codex_mendoza_purchas_1625": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 19305,
+     "kept": 31,
+     "stated": 7,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 6,
+      "america_1820s": 4,
+      "contemporary": 5
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.0455,
+      "contemporary": 0.1395,
+      "mesoamerica": 0.5775,
+      "tie": 0.2375
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "phillips_history_mexicans_paintings_1883": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 14875,
+     "kept": 31,
+     "stated": 8,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 7,
+      "america_1820s": 5,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 1
+      },
+      "mesoamerica": {
+       "mesoamerica": 2
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 2,
+     "resample_lead_share": {
+      "mesoamerica": 0.8885,
+      "near_east": 0.001,
+      "tie": 0.1105
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_pentateuch": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 157367,
+     "kept": 31,
+     "stated": 21,
+     "agree": {
+      "near_east": 19,
+      "mesoamerica": 2,
+      "america_1820s": 8,
+      "contemporary": 10
+     },
+     "sole": {
+      "near_east": 6,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 4
+      },
+      "mesoamerica": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 9,
+     "resample_lead_share": {
+      "near_east": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_joshua_ruth": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 40654,
+     "kept": 31,
+     "stated": 22,
+     "agree": {
+      "near_east": 20,
+      "mesoamerica": 4,
+      "america_1820s": 10,
+      "contemporary": 13
+     },
+     "sole": {
+      "near_east": 5,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 2,
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 7,
+     "resample_lead_share": {
+      "america_1820s": 0.0005,
+      "contemporary": 0.0075,
+      "near_east": 0.9795,
+      "tie": 0.0125
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_samuel": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 45965,
+     "kept": 31,
+     "stated": 23,
+     "agree": {
+      "near_east": 22,
+      "mesoamerica": 3,
+      "america_1820s": 7,
+      "contemporary": 13
+     },
+     "sole": {
+      "near_east": 7,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 4,
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 9,
+     "resample_lead_share": {
+      "near_east": 0.9995,
+      "tie": 0.0005
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_chronicles_esther": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 70344,
+     "kept": 31,
+     "stated": 27,
+     "agree": {
+      "near_east": 25,
+      "mesoamerica": 4,
+      "america_1820s": 10,
+      "contemporary": 15
+     },
+     "sole": {
+      "near_east": 8,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 5,
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 10,
+     "resample_lead_share": {
+      "contemporary": 0.0015,
+      "near_east": 0.9985
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_job_song": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 85234,
+     "kept": 31,
+     "stated": 20,
+     "agree": {
+      "near_east": 18,
+      "mesoamerica": 1,
+      "america_1820s": 8,
+      "contemporary": 11
+     },
+     "sole": {
+      "near_east": 6,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 4
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 7,
+     "resample_lead_share": {
+      "america_1820s": 0.0015,
+      "contemporary": 0.002,
+      "near_east": 0.991,
+      "tie": 0.0055
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_prophets": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 164717,
+     "kept": 31,
+     "stated": 21,
+     "agree": {
+      "near_east": 17,
+      "mesoamerica": 4,
+      "america_1820s": 9,
+      "contemporary": 13
+     },
+     "sole": {
+      "near_east": 4,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "contemporary": {
+       "near_east": 1
+      },
+      "near_east": {
+       "near_east": 1,
+       "mesoamerica": 3
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 4,
+     "resample_lead_share": {
+      "america_1820s": 0.003,
+      "contemporary": 0.0755,
+      "near_east": 0.866,
+      "tie": 0.0555
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_apocrypha": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 140884,
+     "kept": 31,
+     "stated": 21,
+     "agree": {
+      "near_east": 19,
+      "mesoamerica": 1,
+      "america_1820s": 10,
+      "contemporary": 12
+     },
+     "sole": {
+      "near_east": 5,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 3
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 7,
+     "resample_lead_share": {
+      "america_1820s": 0.001,
+      "contemporary": 0.002,
+      "near_east": 0.9935,
+      "tie": 0.0035
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_gospels_acts": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 108402,
+     "kept": 31,
+     "stated": 17,
+     "agree": {
+      "near_east": 17,
+      "mesoamerica": 2,
+      "america_1820s": 5,
+      "contemporary": 8
+     },
+     "sole": {
+      "near_east": 7,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 4,
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 9,
+     "resample_lead_share": {
+      "near_east": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_epistles_revelation": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 72369,
+     "kept": 31,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|hathitrust:mdp.69015000004040": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_fiction",
+     "words": 15926,
+     "kept": 32,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "contemporary": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 0.741,
+      "tie": 0.259
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:newviewsoforigin00bartarch": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 31592,
+     "kept": 31,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:anessayonpropaga00crawrich": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 27889,
+     "kept": 31,
+     "stated": 3,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 1,
+      "america_1820s": 3,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "america_1820s",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.457,
+      "tie": 0.543
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:addresstomembers02jenk": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_antiquities",
+     "words": 5531,
+     "kept": 31,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:ancienthistoryor00rafirich": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_antiquities",
+     "words": 13285,
+     "kept": 31,
+     "stated": 3,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 2,
+      "america_1820s": 3,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "america_1820s",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.6605,
+      "tie": 0.3395
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "rule|institutional_books:32044035984905": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 72855,
+     "kept": 31,
+     "stated": 28,
+     "agree": {
+      "near_east": 10,
+      "mesoamerica": 18,
+      "america_1820s": 22,
+      "contemporary": 15
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 2
+     },
+     "sole_by_kind": {
+      "contemporary": {
+       "near_east": 1,
+       "america_1820s": 1
+      },
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 4,
+     "resample_lead_share": {
+      "america_1820s": 0.8265,
+      "contemporary": 0.0245,
+      "mesoamerica": 0.073,
+      "tie": 0.076
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:cihm_59538": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 63568,
+     "kept": 31,
+     "stated": 28,
+     "agree": {
+      "near_east": 11,
+      "mesoamerica": 18,
+      "america_1820s": 21,
+      "contemporary": 16
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "contemporary": {
+       "near_east": 1
+      },
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 3,
+     "resample_lead_share": {
+      "america_1820s": 0.682,
+      "contemporary": 0.075,
+      "mesoamerica": 0.134,
+      "tie": 0.109
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "rule|hathitrust:ia.ark:/13960/t78s4vb0g": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 82818,
+     "kept": 31,
+     "stated": 26,
+     "agree": {
+      "near_east": 14,
+      "mesoamerica": 10,
+      "america_1820s": 18,
+      "contemporary": 12
+     },
+     "sole": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "america_1820s": 1
+      },
+      "contemporary": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 4,
+     "resample_lead_share": {
+      "america_1820s": 0.7835,
+      "contemporary": 0.019,
+      "near_east": 0.124,
+      "tie": 0.0735
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    }
+   },
+   "wrong_world_passes": 1,
+   "complete": true,
+   "bars_met": false
+  },
+  "silence_nonfiction|d2_off": {
+   "opts": {
+    "absence": "silence_nonfiction",
+    "kept": "two_of_three",
+    "d2": false
+   },
+   "by_world": {
+    "near_east": {
+     "scored": 13,
+     "open_or_not_held": 0,
+     "passed": 9,
+     "pass_share": 0.692,
+     "sides_with_own": 12,
+     "ties": 1,
+     "stated_under_3": 1,
+     "passes_for_wrong_world": 0,
+     "bar_met": false
+    },
+    "mesoamerica": {
+     "scored": 15,
+     "open_or_not_held": 0,
+     "passed": 8,
+     "pass_share": 0.533,
+     "sides_with_own": 12,
+     "ties": 2,
+     "stated_under_3": 2,
+     "passes_for_wrong_world": 0,
+     "bar_met": false
+    },
+    "america_1820s": {
+     "scored": 22,
+     "open_or_not_held": 0,
+     "passed": 2,
+     "pass_share": 0.091,
+     "sides_with_own": 8,
+     "ties": 9,
+     "stated_under_3": 8,
+     "passes_for_wrong_world": 1,
+     "bar_met": false
+    }
+   },
+   "texts": {
+    "josephus_antiquities_whiston": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 544274,
+     "kept": 30,
+     "stated": 26,
+     "agree": {
+      "near_east": 22,
+      "mesoamerica": 3,
+      "america_1820s": 10,
+      "contemporary": 14
+     },
+     "sole": {
+      "near_east": 7,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 2
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 5
+      },
+      "contemporary": {
+       "mesoamerica": 1,
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 8,
+     "resample_lead_share": {
+      "contemporary": 0.01,
+      "near_east": 0.981,
+      "tie": 0.009
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "calmet_dictionary_1812": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 497267,
+     "kept": 32,
+     "stated": 24,
+     "agree": {
+      "near_east": 17,
+      "mesoamerica": 6,
+      "america_1820s": 11,
+      "contemporary": 13
+     },
+     "sole": {
+      "near_east": 4,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 3,
+       "mesoamerica": 1
+      },
+      "contemporary": {
+       "near_east": 1
+      },
+      "mesoamerica": {
+       "mesoamerica": 1
+      },
+      "america_1820s": {
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 4,
+     "resample_lead_share": {
+      "america_1820s": 0.031,
+      "contemporary": 0.061,
+      "near_east": 0.8455,
+      "tie": 0.0625
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "harmer_observations_1808": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 136707,
+     "kept": 32,
+     "stated": 24,
+     "agree": {
+      "near_east": 18,
+      "mesoamerica": 7,
+      "america_1820s": 10,
+      "contemporary": 15
+     },
+     "sole": {
+      "near_east": 4,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 2
+      },
+      "contemporary": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 3,
+     "resample_lead_share": {
+      "america_1820s": 0.0055,
+      "contemporary": 0.111,
+      "near_east": 0.7985,
+      "tie": 0.085
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "burder_oriental_customs_1807": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 116368,
+     "kept": 27,
+     "stated": 19,
+     "agree": {
+      "near_east": 17,
+      "mesoamerica": 4,
+      "america_1820s": 7,
+      "contemporary": 10
+     },
+     "sole": {
+      "near_east": 4,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 3,
+       "mesoamerica": 1
+      },
+      "mesoamerica": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 7,
+     "resample_lead_share": {
+      "mesoamerica": 0.0005,
+      "near_east": 0.9995
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "popol_vuh_christenson": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 109219,
+     "kept": 33,
+     "stated": 25,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 21,
+      "america_1820s": 13,
+      "contemporary": 7
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 7,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2,
+       "mesoamerica": 5
+      },
+      "america_1820s": {
+       "near_east": 1
+      },
+      "near_east": {
+       "mesoamerica": 1
+      },
+      "contemporary": {
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 8,
+     "resample_lead_share": {
+      "america_1820s": 0.0005,
+      "mesoamerica": 0.997,
+      "tie": 0.0025
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "brinton_maya_chronicles_1882": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 8485,
+     "kept": 31,
+     "stated": 3,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 3,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "america_1820s",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.454,
+      "tie": 0.546
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brinton_rig_veda_americanus_1890": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 2037,
+     "kept": 31,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 0.7505,
+      "tie": 0.2495
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "brinton_nahuatl_poetry_1887": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 9573,
+     "kept": 31,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "solis_conquest_of_mexico_1724": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_eyewitness",
+     "words": 244003,
+     "kept": 30,
+     "stated": 13,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 9,
+      "america_1820s": 8,
+      "contemporary": 7
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 1,
+      "america_1820s": 2,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "america_1820s": {
+       "near_east": 1,
+       "america_1820s": 1
+      },
+      "near_east": {
+       "mesoamerica": 1
+      },
+      "mesoamerica": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.2605,
+      "contemporary": 0.0325,
+      "mesoamerica": 0.4955,
+      "near_east": 0.003,
+      "tie": 0.2085
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "clavigero_1787_vol1": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 325020,
+     "kept": 30,
+     "stated": 25,
+     "agree": {
+      "near_east": 5,
+      "mesoamerica": 21,
+      "america_1820s": 13,
+      "contemporary": 8
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 7,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2,
+       "mesoamerica": 5
+      },
+      "near_east": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 8,
+     "resample_lead_share": {
+      "america_1820s": 0.0015,
+      "mesoamerica": 0.9965,
+      "tie": 0.002
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "robertson_history_of_america": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 363215,
+     "kept": 31,
+     "stated": 22,
+     "agree": {
+      "near_east": 6,
+      "mesoamerica": 18,
+      "america_1820s": 13,
+      "contemporary": 10
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 4,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3,
+       "mesoamerica": 1
+      },
+      "near_east": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 5,
+     "resample_lead_share": {
+      "america_1820s": 0.021,
+      "contemporary": 0.004,
+      "mesoamerica": 0.946,
+      "tie": 0.029
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "humboldt_researches_1814": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 147472,
+     "kept": 31,
+     "stated": 23,
+     "agree": {
+      "near_east": 5,
+      "mesoamerica": 20,
+      "america_1820s": 13,
+      "contemporary": 7
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 7,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 4,
+       "mesoamerica": 3
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 7,
+     "resample_lead_share": {
+      "america_1820s": 0.0075,
+      "mesoamerica": 0.983,
+      "tie": 0.0095
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "spinden_ancient_civilizations_1917": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 53986,
+     "kept": 31,
+     "stated": 26,
+     "agree": {
+      "near_east": 3,
+      "mesoamerica": 24,
+      "america_1820s": 16,
+      "contemporary": 8
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 7,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3,
+       "mesoamerica": 4
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 8,
+     "resample_lead_share": {
+      "america_1820s": 0.0035,
+      "mesoamerica": 0.991,
+      "tie": 0.0055
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "atwater_archaeologia_1820": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 32927,
+     "kept": 31,
+     "stated": 16,
+     "agree": {
+      "near_east": 5,
+      "mesoamerica": 9,
+      "america_1820s": 10,
+      "contemporary": 7
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 3,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3
+      },
+      "contemporary": {
+       "near_east": 1
+      },
+      "near_east": {
+       "mesoamerica": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.4815,
+      "contemporary": 0.0565,
+      "mesoamerica": 0.2745,
+      "near_east": 0.0125,
+      "tie": 0.175
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "clinton_discourse_and_western_new_york": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 26807,
+     "kept": 31,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: mesoamerica+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "harris_tour_1805": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 62273,
+     "kept": 31,
+     "stated": 9,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 4,
+      "america_1820s": 5,
+      "contemporary": 6
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      },
+      "contemporary": {
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "contemporary",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.212,
+      "contemporary": 0.5035,
+      "mesoamerica": 0.0915,
+      "near_east": 0.002,
+      "tie": 0.191
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "madison_fortifications_1809": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 4197,
+     "kept": 31,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "brackenridge_tumuli_1818": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 3138,
+     "kept": 31,
+     "stated": 1,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "mcculloh_researches_1817": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 49857,
+     "kept": 31,
+     "stated": 14,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 11,
+      "america_1820s": 7,
+      "contemporary": 5
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 4,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2,
+       "mesoamerica": 2
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 4,
+     "resample_lead_share": {
+      "america_1820s": 0.032,
+      "contemporary": 0.0055,
+      "mesoamerica": 0.911,
+      "tie": 0.0515
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": "mesoamerica"
+    },
+    "mcculloh_researches_1829": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 240189,
+     "kept": 33,
+     "stated": 28,
+     "agree": {
+      "near_east": 10,
+      "mesoamerica": 20,
+      "america_1820s": 17,
+      "contemporary": 11
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 5,
+      "america_1820s": 0,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "mesoamerica": 5
+      },
+      "contemporary": {
+       "contemporary": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 3,
+     "resample_lead_share": {
+      "america_1820s": 0.137,
+      "contemporary": 0.0055,
+      "mesoamerica": 0.765,
+      "near_east": 0.0015,
+      "tie": 0.091
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "haywood_tennessee_1823": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 143936,
+     "kept": 32,
+     "stated": 26,
+     "agree": {
+      "near_east": 9,
+      "mesoamerica": 18,
+      "america_1820s": 19,
+      "contemporary": 12
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "mesoamerica": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      },
+      "contemporary": {
+       "contemporary": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.572,
+      "contemporary": 0.0095,
+      "mesoamerica": 0.2715,
+      "near_east": 0.001,
+      "tie": 0.146
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "del_rio_palenque_1822": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_antiquities",
+     "words": 38306,
+     "kept": 31,
+     "stated": 14,
+     "agree": {
+      "near_east": 5,
+      "mesoamerica": 9,
+      "america_1820s": 7,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 4,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3,
+       "mesoamerica": 1
+      },
+      "near_east": {
+       "mesoamerica": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 2,
+     "resample_lead_share": {
+      "america_1820s": 0.1365,
+      "contemporary": 0.0005,
+      "mesoamerica": 0.684,
+      "near_east": 0.051,
+      "tie": 0.128
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "adair_american_indians_1775": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 202895,
+     "kept": 31,
+     "stated": 27,
+     "agree": {
+      "near_east": 11,
+      "mesoamerica": 14,
+      "america_1820s": 20,
+      "contemporary": 14
+     },
+     "sole": {
+      "near_east": 2,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "contemporary": {
+       "near_east": 1
+      },
+      "near_east": {
+       "near_east": 1,
+       "america_1820s": 1
+      },
+      "mesoamerica": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 6,
+     "resample_lead_share": {
+      "america_1820s": 0.9065,
+      "contemporary": 0.032,
+      "mesoamerica": 0.0105,
+      "near_east": 0.006,
+      "tie": 0.045
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "ingram_ten_tribes_1792": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 9560,
+     "kept": 31,
+     "stated": 4,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 3,
+      "america_1820s": 3,
+      "contemporary": 3
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "tie: mesoamerica+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "mesoamerica": 0.377,
+      "tie": 0.623
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "boudinot_star_1816": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_origins",
+     "words": 92623,
+     "kept": 31,
+     "stated": 25,
+     "agree": {
+      "near_east": 10,
+      "mesoamerica": 13,
+      "america_1820s": 19,
+      "contemporary": 11
+     },
+     "sole": {
+      "near_east": 2,
+      "mesoamerica": 3,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3
+      },
+      "near_east": {
+       "mesoamerica": 1,
+       "america_1820s": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 6,
+     "resample_lead_share": {
+      "america_1820s": 0.9395,
+      "contemporary": 0.0005,
+      "mesoamerica": 0.0235,
+      "near_east": 0.005,
+      "tie": 0.0315
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "hale_genius_of_oblivion_1823": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_fiction",
+     "words": 18942,
+     "kept": 31,
+     "stated": 1,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "sigourney_traits_1822": {
+     "world": "america_1820s",
+     "role": "reference",
+     "row": "s_fiction",
+     "words": 66740,
+     "kept": 31,
+     "stated": 5,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 4,
+      "america_1820s": 4,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "resample_lead_share": {
+      "near_east": 0.057,
+      "tie": 0.943
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "roys_chumayel_1933": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 28015,
+     "kept": 32,
+     "stated": 6,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 5,
+      "america_1820s": 5,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "tie: mesoamerica+america_1820s",
+     "lead": 0,
+     "resample_lead_share": {
+      "america_1820s": 0.3565,
+      "mesoamerica": 0.361,
+      "tie": 0.2825
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "prescott_conquest_book1_1843": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 62306,
+     "kept": 31,
+     "stated": 24,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 21,
+      "america_1820s": 13,
+      "contemporary": 7
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 7,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3,
+       "mesoamerica": 4
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 8,
+     "resample_lead_share": {
+      "america_1820s": 0.001,
+      "mesoamerica": 0.9975,
+      "tie": 0.0015
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "bancroft_native_races_v2_1875": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 264340,
+     "kept": 30,
+     "stated": 28,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 23,
+      "america_1820s": 16,
+      "contemporary": 11
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 7,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2,
+       "mesoamerica": 5
+      },
+      "contemporary": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 7,
+     "resample_lead_share": {
+      "america_1820s": 0.0145,
+      "contemporary": 0.0005,
+      "mesoamerica": 0.969,
+      "tie": 0.016
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "joyce_mexican_archaeology_1914": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "outsider_books",
+     "words": 105893,
+     "kept": 31,
+     "stated": 27,
+     "agree": {
+      "near_east": 4,
+      "mesoamerica": 24,
+      "america_1820s": 14,
+      "contemporary": 8
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 8,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 3,
+       "mesoamerica": 5
+      },
+      "near_east": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      },
+      "contemporary": {
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 10,
+     "resample_lead_share": {
+      "mesoamerica": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "codex_mendoza_purchas_1625": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 19305,
+     "kept": 31,
+     "stated": 7,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 6,
+      "america_1820s": 4,
+      "contemporary": 5
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.0455,
+      "contemporary": 0.1395,
+      "mesoamerica": 0.5775,
+      "tie": 0.2375
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "phillips_history_mexicans_paintings_1883": {
+     "world": "mesoamerica",
+     "role": "reference",
+     "row": "native",
+     "words": 14875,
+     "kept": 31,
+     "stated": 8,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 7,
+      "america_1820s": 5,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 1,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 1
+      },
+      "mesoamerica": {
+       "mesoamerica": 2
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 2,
+     "resample_lead_share": {
+      "mesoamerica": 0.8885,
+      "near_east": 0.001,
+      "tie": 0.1105
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_pentateuch": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 157367,
+     "kept": 31,
+     "stated": 21,
+     "agree": {
+      "near_east": 19,
+      "mesoamerica": 2,
+      "america_1820s": 8,
+      "contemporary": 10
+     },
+     "sole": {
+      "near_east": 6,
+      "mesoamerica": 1,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 4
+      },
+      "mesoamerica": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 9,
+     "resample_lead_share": {
+      "near_east": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_joshua_ruth": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 40654,
+     "kept": 31,
+     "stated": 22,
+     "agree": {
+      "near_east": 20,
+      "mesoamerica": 4,
+      "america_1820s": 10,
+      "contemporary": 13
+     },
+     "sole": {
+      "near_east": 5,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 2,
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 7,
+     "resample_lead_share": {
+      "america_1820s": 0.0005,
+      "contemporary": 0.0075,
+      "near_east": 0.9795,
+      "tie": 0.0125
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_samuel": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 45965,
+     "kept": 31,
+     "stated": 23,
+     "agree": {
+      "near_east": 22,
+      "mesoamerica": 3,
+      "america_1820s": 7,
+      "contemporary": 13
+     },
+     "sole": {
+      "near_east": 7,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 4,
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 9,
+     "resample_lead_share": {
+      "near_east": 0.9995,
+      "tie": 0.0005
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_chronicles_esther": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 70344,
+     "kept": 31,
+     "stated": 27,
+     "agree": {
+      "near_east": 25,
+      "mesoamerica": 4,
+      "america_1820s": 10,
+      "contemporary": 15
+     },
+     "sole": {
+      "near_east": 8,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 5,
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 10,
+     "resample_lead_share": {
+      "contemporary": 0.0015,
+      "near_east": 0.9985
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_job_song": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 85234,
+     "kept": 31,
+     "stated": 20,
+     "agree": {
+      "near_east": 18,
+      "mesoamerica": 1,
+      "america_1820s": 8,
+      "contemporary": 11
+     },
+     "sole": {
+      "near_east": 6,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 4
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 7,
+     "resample_lead_share": {
+      "america_1820s": 0.0015,
+      "contemporary": 0.002,
+      "near_east": 0.991,
+      "tie": 0.0055
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_prophets": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 164717,
+     "kept": 31,
+     "stated": 21,
+     "agree": {
+      "near_east": 17,
+      "mesoamerica": 4,
+      "america_1820s": 9,
+      "contemporary": 13
+     },
+     "sole": {
+      "near_east": 4,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "contemporary": {
+       "near_east": 1
+      },
+      "near_east": {
+       "near_east": 1,
+       "mesoamerica": 3
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 4,
+     "resample_lead_share": {
+      "america_1820s": 0.003,
+      "contemporary": 0.0755,
+      "near_east": 0.866,
+      "tie": 0.0555
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_apocrypha": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 140884,
+     "kept": 31,
+     "stated": 21,
+     "agree": {
+      "near_east": 19,
+      "mesoamerica": 1,
+      "america_1820s": 10,
+      "contemporary": 12
+     },
+     "sole": {
+      "near_east": 5,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 3
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 7,
+     "resample_lead_share": {
+      "america_1820s": 0.001,
+      "contemporary": 0.002,
+      "near_east": 0.9935,
+      "tie": 0.0035
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_gospels_acts": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 108402,
+     "kept": 31,
+     "stated": 17,
+     "agree": {
+      "near_east": 17,
+      "mesoamerica": 2,
+      "america_1820s": 5,
+      "contemporary": 8
+     },
+     "sole": {
+      "near_east": 7,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "mesoamerica": 4,
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "near_east",
+     "lead": 9,
+     "resample_lead_share": {
+      "near_east": 1.0
+     },
+     "passes": true,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "kjv_epistles_revelation": {
+     "world": "near_east",
+     "role": "reference",
+     "row": "native",
+     "words": 72369,
+     "kept": 31,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 2
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s+contemporary",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|hathitrust:mdp.69015000004040": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_fiction",
+     "words": 15926,
+     "kept": 32,
+     "stated": 2,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 1,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 1,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "contemporary": 1
+      }
+     },
+     "sides_with": "mesoamerica",
+     "lead": 1,
+     "resample_lead_share": {
+      "mesoamerica": 0.741,
+      "tie": 0.259
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:newviewsoforigin00bartarch": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 31592,
+     "kept": 31,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:anessayonpropaga00crawrich": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 27889,
+     "kept": 31,
+     "stated": 2,
+     "agree": {
+      "near_east": 2,
+      "mesoamerica": 0,
+      "america_1820s": 2,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: near_east+america_1820s",
+     "lead": 0,
+     "resample_lead_share": {
+      "tie": 1.0
+     },
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:addresstomembers02jenk": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_antiquities",
+     "words": 5531,
+     "kept": 31,
+     "stated": 0,
+     "agree": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "tie: ",
+     "lead": 0,
+     "resample_lead_share": {},
+     "passes": false,
+     "sides_with_own": false,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:ancienthistoryor00rafirich": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_antiquities",
+     "words": 13285,
+     "kept": 31,
+     "stated": 3,
+     "agree": {
+      "near_east": 1,
+      "mesoamerica": 2,
+      "america_1820s": 3,
+      "contemporary": 1
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 0,
+      "america_1820s": 0,
+      "contemporary": 0
+     },
+     "sole_by_kind": {},
+     "sides_with": "america_1820s",
+     "lead": 1,
+     "resample_lead_share": {
+      "america_1820s": 0.6605,
+      "tie": 0.3395
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "rule|institutional_books:32044035984905": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 72855,
+     "kept": 31,
+     "stated": 28,
+     "agree": {
+      "near_east": 10,
+      "mesoamerica": 18,
+      "america_1820s": 21,
+      "contemporary": 15
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 2
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2
+      },
+      "contemporary": {
+       "near_east": 1,
+       "america_1820s": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 3,
+     "resample_lead_share": {
+      "america_1820s": 0.7165,
+      "contemporary": 0.038,
+      "mesoamerica": 0.1455,
+      "tie": 0.1
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "rule|internet_archive:cihm_59538": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 63568,
+     "kept": 31,
+     "stated": 28,
+     "agree": {
+      "near_east": 11,
+      "mesoamerica": 18,
+      "america_1820s": 20,
+      "contemporary": 16
+     },
+     "sole": {
+      "near_east": 0,
+      "mesoamerica": 2,
+      "america_1820s": 0,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "mesoamerica": {
+       "near_east": 2
+      },
+      "contemporary": {
+       "near_east": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 2,
+     "resample_lead_share": {
+      "america_1820s": 0.57,
+      "contemporary": 0.0935,
+      "mesoamerica": 0.2155,
+      "tie": 0.121
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    },
+    "rule|hathitrust:ia.ark:/13960/t78s4vb0g": {
+     "world": "america_1820s",
+     "role": "rule",
+     "row": "s_origins",
+     "words": 82818,
+     "kept": 31,
+     "stated": 26,
+     "agree": {
+      "near_east": 14,
+      "mesoamerica": 10,
+      "america_1820s": 18,
+      "contemporary": 12
+     },
+     "sole": {
+      "near_east": 3,
+      "mesoamerica": 0,
+      "america_1820s": 1,
+      "contemporary": 1
+     },
+     "sole_by_kind": {
+      "near_east": {
+       "near_east": 2,
+       "america_1820s": 1
+      },
+      "contemporary": {
+       "near_east": 1
+      },
+      "america_1820s": {
+       "mesoamerica": 1
+      }
+     },
+     "sides_with": "america_1820s",
+     "lead": 4,
+     "resample_lead_share": {
+      "america_1820s": 0.7835,
+      "contemporary": 0.019,
+      "near_east": 0.124,
+      "tie": 0.0735
+     },
+     "passes": false,
+     "sides_with_own": true,
+     "passes_for_wrong_world": null
+    }
+   },
+   "wrong_world_passes": 1,
+   "complete": true,
+   "bars_met": false
+  }
+ },
+ "config_sha256": "477d1c3346d922c8d557838aec6138f5ecf5951951cf5ad8b527c1563e53ae00",
+ "markers_sha256": "7f5af1a7568ef8cf2a119cec355435e2db3995497a66a7917587cc4ec2047752",
+ "git_commit": "049619ba2827ffaae4482535409c7094377c137f"
+}
