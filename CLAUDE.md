@@ -44,6 +44,8 @@ choose openness, or ask.
 gh issue list --state open --limit 100 --json number,title --jq '.[] | "\(.number) \(.title)"'
 ```
 
+Start with the "Where things stand" section at the top of `docs/next.md`. Issues labelled
+`later-phase` wait on a purchase or rented GPU and are not worked until the owner says so.
 Work the lowest-numbered open `BOM-NN` issue whose "Depends on" issues are all closed. Read
 the issue body (it holds the goal, checklist, and done-when). If an issue is half done, its
 comments say what remains. "Continue" or "move forward" means: pick that issue and do it.

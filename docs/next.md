@@ -5,6 +5,32 @@ everything ahead, never sit waiting). A job monitor (`scripts/jobwatch.py`) repo
 stall or finish at once; an hourly check-in walks this file. Rules: never two heavy GPU jobs on the
 Mac at once; rented GPUs within approvals given; the issue comment carries the next action.
 
+## Where things stand (2026-12-05) — read this first when coming back
+
+**Rule (owner, 2026-12-05):** every GitHub issue is closed except (a) issues labelled
+`later-phase` (need a purchase or rented GPU; owner, 2026-12-04: "I am not going to purchase
+books or rent GPU that may be a later phase") and (b) whatever is running now. Each open
+issue's latest comment carries its state and the next action. To see them:
+`gh issue list --state open --json number,title,labels --jq '.[] | "\(.number) \(.title) [\(.labels|map(.name)|join(","))]"'`
+
+- **Running:** BOM-103 (#114), dating the debates: the 22 passing rules rerun (v4 results in
+  `data/lab/debates/*_v4.json`), then Part B and Vogel; then splice its draft
+  (`paper/studies_page/drafts/BOM-103.md`) into `paper/blog-tests.md`, rebuild the page, close.
+  The Trismegistos people fetch (tmux `tm_people`, for BOM-108's Egyptian names) runs to about
+  2026-12-14 to 16; it does not hold an issue open.
+- **Later phase (open, labelled):** BOM-99, 102, 105, 106, 115, 116, 117, 118, 121, 125, 127
+  (each lists its purchase or GPU item in a "**Later phase.**" paragraph of its section and on
+  its issue), and Part 2, BOM-78 to BOM-86 (GPU, owner's go).
+- **Done and closed:** every other lab test. Write-ups: `paper/blog-tests.md` (one section per
+  test). The public draft page is "Book of Mormon Studies": built by
+  `uv run python paper/studies_page/build.py` into the lifehug.com repo
+  (`~/Workspace/lifehug.com`, branch `book-of-mormon-studies`, draft PR #4, never merged by
+  the AI; publishing is the owner's call). Agent drafts live in `paper/studies_page/drafts/`
+  and go in with `paper/studies_page/splice.py BOM-NNN`.
+- **Writing rules for the page** are in memory and CLAUDE.md: public final-product voice, both
+  audiences, reference notes instead of command blocks, "What's left" means not done, purchases
+  and GPU go under "Later phase".
+
 ## Phase 2 goal (owner, 2026-11-13; tracker BOM-92)
 
 Be able to say, with a measured number, "if the author left other writing in this corpus, this

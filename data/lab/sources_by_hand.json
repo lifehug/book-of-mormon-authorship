@@ -839,6 +839,18 @@
   "tests": "BOM-123",
   "url": "https://www.nyshistoricnewspapers.org/lccn/sn83032054/"
  },
+ "reflector_1829_1831_private_copy": {
+  "bytes": 74086593,
+  "date": "2026-12-05",
+  "group": "newspapers",
+  "note": "The owner's hand-saved copy of the same 454 files as reflector_1829_1831 (453 PDFs + manifest.csv), committed to the private repo (e688d83) to carry them from the MacBook to the Mac mini; the corpus copy was made from it and verified against data/manifests/lab_reflector.jsonl. Kept, not deleted.",
+  "path": "data/private/lab/sources/palmyra_papers/reflector",
+  "sha256": "bb046dc8bbb706c076e5d86dc6056a45b2797ba0361fd81e9ebe636422bf43b1",
+  "state": "fetched",
+  "terms": "Public domain (pre-1924 newspaper); NNYLN scan terms restrict commercial reuse and database incorporation without permission",
+  "tests": "BOM-123",
+  "url": "https://www.nyshistoricnewspapers.org/lccn/sn83032054/"
+ },
  "reynolds2005_lectures_on_faith.pdf": {
   "bytes": 8977012,
   "date": "2026-11-20",
