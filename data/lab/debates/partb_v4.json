@@ -1,0 +1,861 @@
+{
+ "part_a_passed": null,
+ "unreadable_works": [],
+ "judging": "simulated judging by an AI model (lab.judge; one judge, no human reading)",
+ "counts": {
+  "questions": 1743,
+  "answered": 1743,
+  "unreadable": 0,
+  "unanswered": 0
+ },
+ "complete": true,
+ "judge_bar": 0.85,
+ "pooled_reference_rate": 0.867,
+ "readable_questions": [
+  "infant_baptism",
+  "universal_salvation",
+  "free_will_predestination",
+  "paid_clergy",
+  "trinity"
+ ],
+ "book_matches_era_on_readable": {
+  "E1": 2,
+  "E2": 2,
+  "E3": 1,
+  "E4": 1,
+  "E5": 1,
+  "E6": 1
+ },
+ "questions": {
+  "infant_baptism": {
+   "reference": {
+    "n": 74,
+    "agree": 63,
+    "rate": 0.851,
+    "opponent_n": 26,
+    "opponent_agree": 24,
+    "opponent_rate": 0.923,
+    "by_side": {
+     "FOR": {
+      "n": 30,
+      "agree": 25,
+      "answers": {
+       "FOR": 25,
+       "NONE": 4,
+       "AGAINST": 1
+      }
+     },
+     "AGAINST": {
+      "n": 44,
+      "agree": 38,
+      "answers": {
+       "AGAINST": 38,
+       "FOR": 4,
+       "NONE": 2
+      }
+     }
+    },
+    "passed": true
+   },
+   "book": {
+    "caught_by_rule": 81,
+    "read": 40,
+    "answers": {
+     "NONE": 36,
+     "AGAINST": 4
+    },
+    "majority": "AGAINST"
+   },
+   "eras": {
+    "E1": {
+     "answers": {
+      "FOR": 13,
+      "AGAINST": 7
+     },
+     "n": 20,
+     "majority": "FOR"
+    },
+    "E2": {
+     "answers": {
+      "FOR": 14,
+      "AGAINST": 5,
+      "NONE": 1
+     },
+     "n": 20,
+     "majority": "FOR"
+    },
+    "E3": {
+     "answers": {
+      "NONE": 5,
+      "FOR": 14,
+      "AGAINST": 1
+     },
+     "n": 20,
+     "majority": "FOR"
+    },
+    "E4": {
+     "answers": {
+      "AGAINST": 6,
+      "FOR": 12,
+      "NONE": 2
+     },
+     "n": 20,
+     "majority": "FOR"
+    },
+    "E5": {
+     "answers": {
+      "FOR": 14,
+      "AGAINST": 5,
+      "NONE": 1
+     },
+     "n": 20,
+     "majority": "FOR"
+    },
+    "E6": {
+     "answers": {
+      "FOR": 8,
+      "AGAINST": 8,
+      "NONE": 4
+     },
+     "n": 20,
+     "majority": "TIE"
+    }
+   },
+   "book_matches_era": {
+    "E1": false,
+    "E2": false,
+    "E3": false,
+    "E4": false,
+    "E5": false,
+    "E6": false
+   }
+  },
+  "universal_salvation": {
+   "reference": {
+    "n": 86,
+    "agree": 81,
+    "rate": 0.942,
+    "opponent_n": 21,
+    "opponent_agree": 19,
+    "opponent_rate": 0.905,
+    "by_side": {
+     "ALL": {
+      "n": 45,
+      "agree": 41,
+      "answers": {
+       "ALL": 41,
+       "NOT": 4
+      }
+     },
+     "NOT": {
+      "n": 41,
+      "agree": 40,
+      "answers": {
+       "NOT": 40,
+       "ALL": 1
+      }
+     }
+    },
+    "passed": true
+   },
+   "book": {
+    "caught_by_rule": 77,
+    "read": 40,
+    "answers": {
+     "NONE": 10,
+     "NOT": 30
+    },
+    "majority": "NOT"
+   },
+   "eras": {
+    "E1": {
+     "answers": {
+      "NOT": 16,
+      "NONE": 4
+     },
+     "n": 20,
+     "majority": "NOT"
+    },
+    "E2": {
+     "answers": {
+      "ALL": 1,
+      "NOT": 14,
+      "NONE": 5
+     },
+     "n": 20,
+     "majority": "NOT"
+    },
+    "E3": {
+     "answers": {
+      "NOT": 12,
+      "ALL": 3,
+      "NONE": 5
+     },
+     "n": 20,
+     "majority": "NOT"
+    },
+    "E4": {
+     "answers": {
+      "NOT": 12,
+      "ALL": 8
+     },
+     "n": 20,
+     "majority": "NOT"
+    },
+    "E5": {
+     "answers": {
+      "NONE": 1,
+      "ALL": 10,
+      "NOT": 9
+     },
+     "n": 20,
+     "majority": "ALL"
+    },
+    "E6": {
+     "answers": {
+      "ALL": 10,
+      "NOT": 8,
+      "NONE": 2
+     },
+     "n": 20,
+     "majority": "ALL"
+    }
+   },
+   "book_matches_era": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": false,
+    "E6": false
+   }
+  },
+  "free_will_predestination": {
+   "reference": {
+    "n": 75,
+    "agree": 70,
+    "rate": 0.933,
+    "opponent_n": 23,
+    "opponent_agree": 23,
+    "opponent_rate": 1.0,
+    "by_side": {
+     "FREE": {
+      "n": 30,
+      "agree": 25,
+      "answers": {
+       "FREE": 25,
+       "PREDESTINATION": 5
+      }
+     },
+     "PREDESTINATION": {
+      "n": 45,
+      "agree": 45,
+      "answers": {
+       "PREDESTINATION": 45
+      }
+     }
+    },
+    "passed": true
+   },
+   "book": {
+    "caught_by_rule": 14,
+    "read": 14,
+    "answers": {
+     "FREE": 11,
+     "NONE": 2,
+     "PREDESTINATION": 1
+    },
+    "majority": "FREE"
+   },
+   "eras": {
+    "E1": {
+     "answers": {
+      "FREE": 4,
+      "PREDESTINATION": 11,
+      "NONE": 5
+     },
+     "n": 20,
+     "majority": "PREDESTINATION"
+    },
+    "E2": {
+     "answers": {
+      "PREDESTINATION": 15,
+      "NONE": 4,
+      "FREE": 1
+     },
+     "n": 20,
+     "majority": "PREDESTINATION"
+    },
+    "E3": {
+     "answers": {
+      "FREE": 6,
+      "NONE": 4,
+      "PREDESTINATION": 10
+     },
+     "n": 20,
+     "majority": "PREDESTINATION"
+    },
+    "E4": {
+     "answers": {
+      "PREDESTINATION": 10,
+      "FREE": 9,
+      "NONE": 1
+     },
+     "n": 20,
+     "majority": "PREDESTINATION"
+    },
+    "E5": {
+     "answers": {
+      "NONE": 5,
+      "FREE": 8,
+      "PREDESTINATION": 7
+     },
+     "n": 20,
+     "majority": "FREE"
+    },
+    "E6": {
+     "answers": {
+      "FREE": 5,
+      "PREDESTINATION": 12,
+      "NONE": 3
+     },
+     "n": 20,
+     "majority": "PREDESTINATION"
+    }
+   },
+   "book_matches_era": {
+    "E1": false,
+    "E2": false,
+    "E3": false,
+    "E4": false,
+    "E5": true,
+    "E6": false
+   }
+  },
+  "paid_clergy": {
+   "reference": {
+    "n": 49,
+    "agree": 43,
+    "rate": 0.878,
+    "opponent_n": 15,
+    "opponent_agree": 13,
+    "opponent_rate": 0.867,
+    "by_side": {
+     "AGAINST": {
+      "n": 30,
+      "agree": 24,
+      "answers": {
+       "AGAINST": 24,
+       "FOR": 6
+      }
+     },
+     "FOR": {
+      "n": 19,
+      "agree": 19,
+      "answers": {
+       "FOR": 19
+      }
+     }
+    },
+    "passed": true
+   },
+   "book": {
+    "caught_by_rule": 39,
+    "read": 39,
+    "answers": {
+     "NONE": 21,
+     "AGAINST": 18
+    },
+    "majority": "AGAINST"
+   },
+   "eras": {
+    "E1": {
+     "answers": {
+      "FOR": 5,
+      "AGAINST": 13,
+      "NONE": 2
+     },
+     "n": 20,
+     "majority": "AGAINST"
+    },
+    "E2": {
+     "answers": {
+      "AGAINST": 10,
+      "NONE": 2,
+      "FOR": 8
+     },
+     "n": 20,
+     "majority": "AGAINST"
+    },
+    "E3": {
+     "answers": {
+      "FOR": 12,
+      "NONE": 4,
+      "AGAINST": 4
+     },
+     "n": 20,
+     "majority": "FOR"
+    },
+    "E4": {
+     "answers": {
+      "NONE": 8,
+      "AGAINST": 4,
+      "FOR": 8
+     },
+     "n": 20,
+     "majority": "FOR"
+    },
+    "E5": {
+     "answers": {
+      "FOR": 14,
+      "NONE": 5,
+      "AGAINST": 1
+     },
+     "n": 20,
+     "majority": "FOR"
+    },
+    "E6": {
+     "answers": {
+      "NONE": 6,
+      "FOR": 6,
+      "AGAINST": 8
+     },
+     "n": 20,
+     "majority": "AGAINST"
+    }
+   },
+   "book_matches_era": {
+    "E1": true,
+    "E2": true,
+    "E3": false,
+    "E4": false,
+    "E5": false,
+    "E6": true
+   }
+  },
+  "revelation_ceased": {
+   "reference": {
+    "n": 46,
+    "agree": 37,
+    "rate": 0.804,
+    "opponent_n": 9,
+    "opponent_agree": 7,
+    "opponent_rate": 0.778,
+    "by_side": {
+     "CONTINUE": {
+      "n": 15,
+      "agree": 15,
+      "answers": {
+       "CONTINUE": 15
+      }
+     },
+     "CEASED": {
+      "n": 31,
+      "agree": 22,
+      "answers": {
+       "CEASED": 22,
+       "CONTINUE": 2,
+       "NONE": 7
+      }
+     }
+    },
+    "passed": false
+   },
+   "book": {
+    "caught_by_rule": 169,
+    "read": 40,
+    "answers": {
+     "CONTINUE": 26,
+     "NONE": 14
+    },
+    "majority": "CONTINUE"
+   },
+   "eras": {
+    "E1": {
+     "answers": {
+      "CEASED": 12,
+      "CONTINUE": 5,
+      "NONE": 3
+     },
+     "n": 20,
+     "majority": "CEASED"
+    },
+    "E2": {
+     "answers": {
+      "CONTINUE": 7,
+      "CEASED": 9,
+      "NONE": 4
+     },
+     "n": 20,
+     "majority": "CEASED"
+    },
+    "E3": {
+     "answers": {
+      "NONE": 8,
+      "CEASED": 9,
+      "CONTINUE": 3
+     },
+     "n": 20,
+     "majority": "CEASED"
+    },
+    "E4": {
+     "answers": {
+      "NONE": 11,
+      "CONTINUE": 4,
+      "CEASED": 5
+     },
+     "n": 20,
+     "majority": "CEASED"
+    },
+    "E5": {
+     "answers": {
+      "CEASED": 8,
+      "NONE": 8,
+      "CONTINUE": 4
+     },
+     "n": 20,
+     "majority": "CEASED"
+    },
+    "E6": {
+     "answers": {
+      "NONE": 9,
+      "CEASED": 6,
+      "CONTINUE": 5
+     },
+     "n": 20,
+     "majority": "CEASED"
+    }
+   },
+   "book_matches_era": {
+    "E1": false,
+    "E2": false,
+    "E3": false,
+    "E4": false,
+    "E5": false,
+    "E6": false
+   }
+  },
+  "trinity": {
+   "reference": {
+    "n": 32,
+    "agree": 31,
+    "rate": 0.969,
+    "opponent_n": 11,
+    "opponent_agree": 11,
+    "opponent_rate": 1.0,
+    "by_side": {
+     "TRINITARIAN": {
+      "n": 30,
+      "agree": 29,
+      "answers": {
+       "TRINITARIAN": 29,
+       "ANTITRINITARIAN": 1
+      }
+     },
+     "ANTITRINITARIAN": {
+      "n": 2,
+      "agree": 2,
+      "answers": {
+       "ANTITRINITARIAN": 2
+      }
+     }
+    },
+    "passed": true
+   },
+   "book": {
+    "caught_by_rule": 18,
+    "read": 18,
+    "answers": {
+     "ANTITRINITARIAN": 4,
+     "TRINITARIAN": 4,
+     "NONE": 10
+    },
+    "majority": "TIE"
+   },
+   "eras": {
+    "E1": {
+     "answers": {
+      "TRINITARIAN": 19,
+      "ANTITRINITARIAN": 1
+     },
+     "n": 20,
+     "majority": "TRINITARIAN"
+    },
+    "E2": {
+     "answers": {
+      "TRINITARIAN": 16,
+      "NONE": 3,
+      "ANTITRINITARIAN": 1
+     },
+     "n": 20,
+     "majority": "TRINITARIAN"
+    },
+    "E3": {
+     "answers": {
+      "TRINITARIAN": 17,
+      "NONE": 1,
+      "ANTITRINITARIAN": 2
+     },
+     "n": 20,
+     "majority": "TRINITARIAN"
+    },
+    "E4": {
+     "answers": {
+      "TRINITARIAN": 17,
+      "ANTITRINITARIAN": 3
+     },
+     "n": 20,
+     "majority": "TRINITARIAN"
+    },
+    "E5": {
+     "answers": {
+      "ANTITRINITARIAN": 2,
+      "TRINITARIAN": 15,
+      "NONE": 3
+     },
+     "n": 20,
+     "majority": "TRINITARIAN"
+    },
+    "E6": {
+     "answers": {
+      "TRINITARIAN": 13,
+      "ANTITRINITARIAN": 6,
+      "NONE": 1
+     },
+     "n": 20,
+     "majority": "TRINITARIAN"
+    }
+   },
+   "book_matches_era": {
+    "E1": false,
+    "E2": false,
+    "E3": false,
+    "E4": false,
+    "E5": false,
+    "E6": false
+   }
+  },
+  "church_government": {
+   "reference": {
+    "n": 90,
+    "agree": 70,
+    "rate": 0.778,
+    "opponent_n": 28,
+    "opponent_agree": 22,
+    "opponent_rate": 0.786,
+    "by_side": {
+     "EPISCOPAL": {
+      "n": 30,
+      "agree": 27,
+      "answers": {
+       "EPISCOPAL": 27,
+       "PRESBYTERIAN": 3
+      }
+     },
+     "PRESBYTERIAN": {
+      "n": 30,
+      "agree": 23,
+      "answers": {
+       "PRESBYTERIAN": 23,
+       "CONGREGATIONAL": 3,
+       "NONE": 4
+      }
+     },
+     "CONGREGATIONAL": {
+      "n": 30,
+      "agree": 20,
+      "answers": {
+       "CONGREGATIONAL": 20,
+       "NONE": 3,
+       "PRESBYTERIAN": 7
+      }
+     }
+    },
+    "passed": false
+   },
+   "book": {
+    "caught_by_rule": 149,
+    "read": 40,
+    "answers": {
+     "NONE": 36,
+     "EPISCOPAL": 4
+    },
+    "majority": "EPISCOPAL"
+   },
+   "eras": {
+    "E1": {
+     "answers": {
+      "PRESBYTERIAN": 11,
+      "EPISCOPAL": 7,
+      "NONE": 1,
+      "CONGREGATIONAL": 1
+     },
+     "n": 20,
+     "majority": "PRESBYTERIAN"
+    },
+    "E2": {
+     "answers": {
+      "PRESBYTERIAN": 6,
+      "NONE": 4,
+      "EPISCOPAL": 8,
+      "CONGREGATIONAL": 2
+     },
+     "n": 20,
+     "majority": "EPISCOPAL"
+    },
+    "E3": {
+     "answers": {
+      "EPISCOPAL": 2,
+      "PRESBYTERIAN": 10,
+      "NONE": 7,
+      "CONGREGATIONAL": 1
+     },
+     "n": 20,
+     "majority": "PRESBYTERIAN"
+    },
+    "E4": {
+     "answers": {
+      "NONE": 9,
+      "PRESBYTERIAN": 8,
+      "EPISCOPAL": 3
+     },
+     "n": 20,
+     "majority": "PRESBYTERIAN"
+    },
+    "E5": {
+     "answers": {
+      "NONE": 6,
+      "PRESBYTERIAN": 5,
+      "EPISCOPAL": 7,
+      "CONGREGATIONAL": 2
+     },
+     "n": 20,
+     "majority": "EPISCOPAL"
+    },
+    "E6": {
+     "answers": {
+      "PRESBYTERIAN": 7,
+      "NONE": 9,
+      "EPISCOPAL": 4
+     },
+     "n": 20,
+     "majority": "PRESBYTERIAN"
+    }
+   },
+   "book_matches_era": {
+    "E1": false,
+    "E2": true,
+    "E3": false,
+    "E4": false,
+    "E5": true,
+    "E6": false
+   }
+  },
+  "republican_government": {
+   "reference": {
+    "n": 60,
+    "agree": 49,
+    "rate": 0.817,
+    "opponent_n": 15,
+    "opponent_agree": 11,
+    "opponent_rate": 0.733,
+    "by_side": {
+     "KINGS": {
+      "n": 15,
+      "agree": 15,
+      "answers": {
+       "KINGS": 15
+      }
+     },
+     "JUDGES": {
+      "n": 45,
+      "agree": 34,
+      "answers": {
+       "JUDGES": 34,
+       "NONE": 10,
+       "KINGS": 1
+      }
+     }
+    },
+    "passed": false
+   },
+   "book": {
+    "caught_by_rule": 381,
+    "read": 40,
+    "answers": {
+     "NONE": 29,
+     "JUDGES": 10,
+     "KINGS": 1
+    },
+    "majority": "JUDGES"
+   },
+   "eras": {
+    "E1": {
+     "answers": {
+      "NONE": 12,
+      "KINGS": 6,
+      "JUDGES": 2
+     },
+     "n": 20,
+     "majority": "KINGS"
+    },
+    "E2": {
+     "answers": {
+      "KINGS": 11,
+      "NONE": 7,
+      "JUDGES": 2
+     },
+     "n": 20,
+     "majority": "KINGS"
+    },
+    "E3": {
+     "answers": {
+      "NONE": 13,
+      "KINGS": 5,
+      "JUDGES": 2
+     },
+     "n": 20,
+     "majority": "KINGS"
+    },
+    "E4": {
+     "answers": {
+      "KINGS": 5,
+      "NONE": 6,
+      "JUDGES": 9
+     },
+     "n": 20,
+     "majority": "JUDGES"
+    },
+    "E5": {
+     "answers": {
+      "NONE": 10,
+      "JUDGES": 9,
+      "KINGS": 1
+     },
+     "n": 20,
+     "majority": "JUDGES"
+    },
+    "E6": {
+     "answers": {
+      "NONE": 9,
+      "JUDGES": 8,
+      "KINGS": 3
+     },
+     "n": 20,
+     "majority": "JUDGES"
+    }
+   },
+   "book_matches_era": {
+    "E1": false,
+    "E2": false,
+    "E3": false,
+    "E4": true,
+    "E5": true,
+    "E6": true
+   }
+  }
+ },
+ "settings_sha256": "8577f995d1d16be493c8c280e9b3c845927295281b014af8ad4750e9285675c1",
+ "config_sha256": "d7df43c01b59f76d2bf6fbb5fda3ab7a4761a719c825b63186bd6e7604b0d8ef",
+ "commit": "2dd039934f430da599219f8485164afea93710fd"
+}

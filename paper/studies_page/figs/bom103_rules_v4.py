@@ -71,7 +71,8 @@ def figure() -> str:
     return (
         '<figure class="fig"><h4>The topic rules, rewritten once</h4>'
         '<p class="sub">Share of each rule\'s catches really about the topic: open circle before '
-        "the rewrite, filled circle after (a fresh sample of 120 for each rewritten rule).</p>"
+        "the rewrite, filled circle after (a fresh sample of up to 120 for each rewritten "
+        "rule).</p>"
         '<div class="legend"><span><i style="background:var(--s1)"></i>passes (0.8 and at least '
         f"{res['min_rule_hits']} hits)</span>"
         '<span><i style="background:var(--neutral)"></i>dropped</span></div>'
