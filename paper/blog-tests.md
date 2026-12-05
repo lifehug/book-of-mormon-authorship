@@ -3238,6 +3238,118 @@ loose rule only made it look that way. It really does. Half of what the rule cau
 itself, and the rest is the same subject in passing. Which reading explains it is the question
 BOM-123 takes up, by the dates of the phrase in print.
 
+**The rules, rewritten once.** This step is post hoc. The rules were rewritten after the reading
+above was seen, so everything that follows from them carries that label. For each rule below the
+bar I counted which of its words caught passages read as on topic and which caught passages read as
+off it, and read a sample of the misses. Most misses were a passing mention: one "repent" in a
+passage about something else, "paradise" for the Garden of Eden, "lodge" for a guest's room, "the
+heathen" in a psalm. So each rule was rewritten once, in two ways: the words that mostly caught the
+wrong passage were dropped, and the rule's own topic words must now come at least twice in the
+128-word passage. Trinity and regeneration, already at the bar, were left alone. Then a fresh
+sample of up to 20 catches per era for each rewritten rule was read, never a passage read before,
+by the same model with the same question. That is simulated judging again: 3,884 passages, every
+answer readable. Because the machine was busy, the fresh sample was drawn from 400 seeded works per
+era rather than from the whole library, so a few rare rules have fewer than 120 readings (call to
+the ministry 20, lay preaching 23, oaths and war 48, freemasonry 56).[[ref:data/lab/debates/precision_v4.json]]
+
+<!-- fig:bom103_rules_v4 -->
+
+The typical rewritten rule went from right half the time (0.50) to right 82 percent of the time.
+Twenty of the 37 now reach 0.8, so with trinity and regeneration 22 of 39 rules pass. The cost is
+reach: the 22 passing rules caught about 1.86 million passages in the library before and 537,000
+after. Seventeen rules still miss and are dropped, among them who may baptize (0.21), revelation has
+ceased (0.41), the soul after death (0.62) and four of the six topics I had picked as marks of the
+1820s: temperance, missions and Bible societies, slavery and Unitarianism. Sabbath-keeping and
+revivals pass. The new secret-society rule was right on all 56 passages read. In the whole library it
+catches nothing before 1700, 3 passages in 1700-1769, and 1,183 after 1770.[[ref:data/lab/debates/precision_v4.json]]
+
+**Design three again, with the rules that pass.** This rerun is post hoc too. The library was
+scanned again with only the 22 rules that pass, and the known-answer check was run with every bar,
+group, seed and setting as before. Only the topic list changed. It missed every bar again, and by
+more than the first time.[[ref:data/lab/debates/check_v4.json]]
+
+| Group | Bar | Rules as first written (39) | Rules that pass the reading (22) |
+| --- | --- | --- | --- |
+| 1640-1659 | own era at least 55%, own or next at least 80% | 45%, 55% | 20%, 45% |
+| 1660-1699 | same | 40%, 75% | 40%, 65% |
+| 1770-1799 | same | 20%, 70% | 10%, 50% |
+| 1800-1814 | same | 50%, 80% | 15%, 25% |
+| 1815-1829 | same | 35%, 75% | 30%, 45% |
+| Old works reprinted 1815-1829 | at most 25% in 1815-1829; at least 50% in the author's era | 5%; 30% | 25%; 15% |
+| Heresy catalogues of the 1640s | at least 70% early; none in 1815-1829 | 65%; 1 | 55%; 2 |
+| Joseph Smith's revelations, 4 blocks | at least 3 in 1800-1829 | 1 | 0 |
+
+With all 39 rewritten rules, dropped ones included, it also missed every bar.[[ref:data/lab/debates/check_v4_all.json]]
+The Book of Mormon was not scored.[[ref:data/lab/debates/result_v4.json]]
+
+So noisy rules were not what stopped design three. Rules that are right more than 80 percent of the
+time place dated texts no better than rules that are right half the time, and slightly worse. The
+cleaner rules also catch less, about a third as many passages, which leaves each text's mix of topics
+resting on fewer passages. The likelier reason is the one the first run suggested: within a single
+book, the share of its pages spent on each of a few dozen doctrines is not a mark of its date. The
+eras' agendas overlap too much.
+
+**Which side the book takes.** The design had a second part: not which questions the book raises,
+but which side it takes on each, set beside the sides taken in each era's print. It was meant to run
+only after Part A passed. Part A did not pass, and Part B was run anyway, at the owner's request
+that every open item be done. So Part B ran without that gate, and that is post hoc.
+
+Eight questions: infant baptism, universal salvation, free will against predestination, paid
+clergy, whether revelation and spiritual gifts continue, the Trinity, church government, and kings
+against judges. A model reads each passage and names its side, or NONE. Before any question was
+asked I named writers whose side is on record and the works to read: Baxter and Peter Edwards for
+infant baptism, Grantham, Keach and Booth against; Chauncy, Winchester and Ballou for universal
+salvation, Hopkins, the younger Edwards and Cleaveland against; John Goodwin and Wesley for free
+will, Owen, Coles and Jonathan Edwards for predestination; and so on for all eight, 38 works in
+all. The reader had to agree with the writer's known side on at least 85 percent of up to 15
+passages per work, counting NONE as a miss, and on at least 85 percent of the passages where the
+writer is reporting an opponent's view. That is the hard case: a Baptist quoting the case for
+infant baptism in order to answer it. Simulated judging by an AI model, 1,743 passages, every
+answer readable.[[ref:data/lab/debates/partb_v4.json]]
+
+The book's passages for each question were chosen more loosely than the library's, and this was
+also fixed before any answer: the strict rules caught almost nothing in the book (none at all on
+universal salvation), so its pool is every passage where a rule's key words come once, plus, for
+universal salvation, every passage carrying one of Vogel's nineteen phrases (below). Up to 40 were
+read per question. The eras' passages are 20 per question per era, caught by the rewritten rules.
+
+| Question | Reader agrees with known sides (all; opponent reported) | Readable? | Book: sided answers (NONE) | Book's side | 1640-1659 print | 1815-1829 print |
+| --- | --- | --- | --- | --- | --- | --- |
+| Infant baptism | 0.85; 0.92 | yes | against 4 (36) | against | for, 13 to 7 | tied, 8 to 8 |
+| Universal salvation | 0.94; 0.90 | yes | not all saved 30 (10) | not all saved | not all, 16 to 0 | all saved, 10 to 8 |
+| Free will or predestination | 0.93; 1.00 | yes | free will 11, predestination 1 (2) | free will | predestination, 11 to 4 | predestination, 12 to 5 |
+| Paid clergy | 0.88; 0.87 | yes | against 18 (21) | against | against, 13 to 5 | against, 8 to 6 |
+| Revelation and gifts | 0.80; 0.78 | no | continue 26 (14) | not read | ceased, 12 to 5 | ceased, 6 to 5 |
+| The Trinity | 0.97; 1.00 | yes | trinitarian 4, against 4 (10) | tied | trinitarian, 19 to 1 | trinitarian, 13 to 6 |
+| Church government | 0.78; 0.79 | no | episcopal 4 (36) | not read | presbyterian | presbyterian |
+| Kings or judges | 0.82; 0.73 | no | judges 10, kings 1 (29) | not read | kings, 6 to 2 | judges, 8 to 3 |
+
+Five of the eight questions passed the reader's check. On three the reader could not be trusted
+enough, mostly on passages reporting the other side, and the book's answers there are left unread,
+though they lean the way a reader of the book would guess (gifts continue; judges over kings). On
+the Trinity, the check is thin: the antitrinitarian works gave only 2 passages the rule caught, and
+the book's 8 sided passages split evenly.[[ref:data/lab/debates/partb_v4.json]]
+
+On the four readable questions where the book takes a clear side, it is against infant baptism,
+against universal salvation, for free will, and against a paid clergy. Set beside each era's most
+common side, that combination matches print of 1640-1659 on two questions (universal salvation and
+paid clergy) and print of 1815-1829 on one (paid clergy). On universal salvation the 1815-1829
+sample leaned the other way, 10 passages to 8, because so much of the American religious print the
+library holds from those years is Universalist. The book's sides are each a minority view in most
+eras' print, and together they are the sides of a believer-baptist, free-will, anti-Universalist
+dissenter. Parts of that combination are old: Grantham, one of the reference writers, argued believer
+baptism and free will in 1670s England. In the book's own decade it was close to the position of
+the Free Will Baptists. A count of sides cannot tell which of those neighbours the book is nearest.[[ref:data/lab/debates/partb_v4.json]]
+
+What each reading expects. On the 1820s reading, a writer in western New York takes the dissenting
+side his neighbours took, and those sides were argued around him. On the believing reading, the
+book's prophets teach believer baptism (Moroni 8), free agency (2 Nephi 2) and the punishment of the
+unrepentant, and those are doctrines that any later reader would sort into one camp of his own day.
+A tight translation would give that camp's vocabulary only by coincidence; a loose one would give
+it naturally. The sides do not separate the readings. They show only that the book's agenda, read
+for sides, does not single out the 1820s either: it matches the most common side of the 1640s and
+1650s at least as often as that of the 1820s.
+
 **Five phrases, counted.** One small piece is plain counting and needs no rule: five of the book's
 doctrinal phrases, by decade, in 31,901 religious works.
 
@@ -3252,6 +3364,77 @@ doctrinal phrases, by decade, in 31,901 religious works.
 None of the five is new in the 1820s. That neither supports nor undoes Campbell. He said the book
 took sides in the arguments of his day, not that it coined their words.
 
+**Vogel's narrower form, his way.** In 1993 Dan Vogel argued one topic in depth: universal
+salvation ("Anti-Universalist Rhetoric in the Book of Mormon", in *New Approaches to the Book of
+Mormon*, pages 21 to 52). He set the book's arguments beside American preachers against
+Universalism from 1775 to 1825 and found the same ones. Nephi's latter-day voices who say "eat,
+drink, and be merry" and that God "will beat us with a few stripes, and at last we shall be saved"
+(2 Nephi 28:7-8). Amulek's answer that the Lord will not "redeem them in their sins, but to redeem
+them from their sins" (Alma 11:37). Dying in one's sins, the lake of fire and brimstone, the
+unpardonable sin, the state of the soul between death and the resurrection, weeping and gnashing of
+teeth, the second death, "restoration" turned against the sinner (Alma 41), mercy that cannot "rob
+justice" (Alma 42:25), an infinite atonement, this life as "a probationary state", endless
+punishment, unquenchable fire, "no hell" and "no devil", free agency, and the natural man as an
+enemy to God. I wrote each of his arguments as a phrase rule, nineteen in all, each tied to his
+page. All nineteen are in the 1830 text.[[ref:data/lab/debates/vogel_v4.json]]
+
+**What I added.** Vogel compared the book with one side of the argument, in one period. Are these
+phrases a mark of anti-Universalist writing, and of his period in particular? I counted the same
+nineteen in five bodies of print, chosen by title before anything was counted: twelve American
+books against Universalism, 1775 to 1829, including the three he quotes (Croswell, Cleaveland,
+Hopkins); eight Universalist books, 1783 to 1824 (Chauncy, Winchester, Ballou and others); seven
+books defending eternal punishment from 1665 to 1740, before there was an American Universalist
+movement (Hammond, Strong, Whitefield and others); and 100 ordinary religious works from each of
+1700-1769 and 1815-1829. First a check: the phrases must pick out the debate at all. They do. The
+anti-Universalist books use them about 13 times as often as ordinary religious print of the same
+years, against a bar of 3.[[ref:data/lab/debates/vogel_v4.json]]
+
+| Per 100,000 words | Book of Mormon | Against Universalism, 1775-1829 | Universalist, 1783-1824 | Defending hell, 1665-1740 | Religious print, 1815-1829 |
+| --- | --- | --- | --- | --- | --- |
+| All nineteen phrases | 40.2 | 196.1 | 99.4 | 157.1 | 15.3 |
+| Endless, everlasting or eternal punishment | 10.1 | 94.0 | 45.1 | 91.3 | 10.5 |
+| Lake of fire, fire and brimstone | 3.6 | 17.5 | 12.0 | 17.7 | 0.5 |
+| Unquenchable fire | 1.1 | 18.6 | 6.2 | 9.8 | 0.3 |
+| Infinite atonement, sacrifice or guilt | 1.1 | 17.8 | 7.0 | 2.5 | 0.2 |
+| Saved or redeemed *in* their sins | 1.8 | 0.4 | 0 | 0 | 0.03 |
+| A probationary state | 3.3 | 3.1 | 0.9 | 0 | 0.3 |
+| Mercy and the demands of justice | 3.3 | 1.2 | 0.3 | 0.5 | 0.1 |
+| Phrases present, of 19 | 19 | 19 | 17 | 13 | 17 |
+
+Three things come out of it.
+
+The book is about the subject, but much less than the debate's own books are. Its rate is 2.6 times
+ordinary religious print of its own years, and a fifth of the anti-Universalist books'. Most of the
+gap is the imagery of hell: endless punishment, the lake of fire, the fire that is not quenched. The
+book uses them between a fifth and a seventeenth as often as either the American preachers or the
+older defenders of hell.
+
+The American debate does have a vocabulary of its own. Measured by the mix of the nineteen phrases,
+the books against Universalism sit closer to the Universalist books they answered (a distance of
+0.18) than to the defenders of hell of 1665 to 1740 (0.25). The two sides of the 1780s to 1820s
+shared terms the older writers did not use: an infinite atonement, restoration to happiness, a
+probationary state.[[ref:data/lab/debates/vogel_v4.json]]
+
+The book's mix is near none of the five. Its distance to every body is 0.39 to 0.46, nearest the
+ordinary print of 1700-1769 (0.39) and then the anti-Universalist books (0.40). What it has is a
+handful of the arguments about moral logic rather than about torment. Six of its phrases never occur
+in the seven older defenders of hell: "a few stripes", saved "in their sins", restoration to
+happiness, a probationary state, "no law ... no sin", and the natural man as God's enemy. All six do
+occur in the American anti-Universalist books, though rarely. "Saved in their sins" is in the book
+five times and in those twelve books three times, so these are small numbers.
+
+What each reading expects. On the 1820s reading, the book borrows the arguments a western New York
+writer heard against the Universalists around him, and the few arguments that are new after 1770 are
+where that would show. On the believing reading, Alma and Amulek answer an ancient sect that taught
+that all would be saved (Alma 1:4 has Nehor teach it outright). With a tight translation the
+wording is given; with a loose one, Joseph Smith would put an ancient argument in the terms of his
+own day's debate, which would also put these phrases there. The count separates something narrower
+than either reading: the book's agenda on this question is not the old case for hell, and its few
+distinctive phrases are ones the period's debate also used. It does not show the book repeating
+that debate's preaching as a whole. On the measure of the whole mix, the book is not close to the
+American preachers Vogel quotes. Seven older books of 200,000 words are a small body, and a larger
+set of pre-1770 writing on hell would be the next check.
+
 **What it means, and what it doesn't.** Campbell's list, as a list, is not a mark of the 1820s:
 English print of the 1640s covers it as fully. Most of it is what Protestants argued about for two
 hundred years, so finding these questions in the book fits an 1820s writer and an ancient record
@@ -3259,17 +3442,22 @@ written for a later day equally well. The one topic on his list that is new in t
 secret society, and that is where a test can say more (BOM-123).[[ref:data/lab/debates/check.json]][[ref:data/lab/debates/check_v2.json]][[ref:data/lab/debates/replication_v3.json]][[ref:data/lab/debates/precision_v3.json]]
 
 The stronger claim, that the book's mix of topics dates it, could not be tested, because no
-measuring stick built here could date texts whose dates are known. The failure is informative in
+measuring stick built here could date texts whose dates are known, even with rules that read
+correctly more than 80 percent of the time.[[ref:data/lab/debates/check_v4.json]] The failure is informative in
 one direction: if dated texts can't be placed by the doctrines they discuss, then "it discusses the
 questions of the 1820s" can't carry the weight Campbell put on it. But the same goes for the reply.
 "These are timeless questions" can't be shown this way either. Neither reading gains or loses here.
 
-**What's left.** Rules that pass the reading bar: 37 of the 39 rewritten and read again, and the
-third design rerun. Because that would be decided after seeing these scores, it is labelled post
-hoc. Only then, which side the book takes on each question, the part of the design that waits on a
-passed check. Vogel's narrower
-form, his anti-Universalist passages in *New Approaches to the Book of Mormon* (1993), set against
-the library's Universalist and anti-Universalist writing.
+The two narrower measures say a little more. The sides the book takes where a model could read the question and
+the book takes a clear side (against infant baptism, against universal salvation, for free will,
+against a paid clergy) are a dissenter's sides, and they match the commonest side of the 1640s and 1650s at least
+as often as that of the 1820s.[[ref:data/lab/debates/partb_v4.json]] Vogel's narrower form holds in
+part: the book's few distinctive anti-Universalist phrases belong to the American debate after 1770
+and not to the older defence of hell, but the book's overall mix of those arguments is not close to
+the American preachers he quotes.[[ref:data/lab/debates/vogel_v4.json]]
+
+**What's left.** Nothing. The rules were rewritten and read again, design three was rerun, Part B
+was read, and Vogel's narrower form was tested against Universalist and anti-Universalist writing.
 
 ### Chiasmus, with something to compare it to (BOM-107)
 
