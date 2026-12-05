@@ -3706,7 +3706,8 @@ lab:                              # the research lab (exploratory tooling; reads
       cloud: SECURE               # owner, 2026-12-05 (second decision): no community H100 in stock, so one Secure H100 PCIe
       gpu: NVIDIA H100 PCIe       # owner, 2026-12-05: listed at $2.89/h; no other GPU type without asking
       max_price: 2.99             # $/h; above this the pod is not created (owner, 2026-12-05)
-      cap_usd: 40                 # total spend; the run stops before a projection passes it
+      cap_usd: null               # owner, 2026-12-05: "It can go over 40 cap just finish" (was 40); no stop on spend
+      warn_usd: 80                # the account spend limit; a projection past it (or past the balance) is reported at once, never a stop
       image: runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04
       volume_gb: 150              # 81 snapshots of 1.2 GB, the checkpoint and the inputs
       bwlimit_kb: 8000            # one rsync stream at a time, each way (memory: throttle big transfers)

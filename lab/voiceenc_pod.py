@@ -225,6 +225,19 @@ def projection(spent: float, price: float, steps_left: int, sec_per_step: float,
     return spent + price * (max(train_h, fetch_h) + tail_hours)
 
 
+def over_cap(s: dict, proj: float, p: dict) -> bool:
+    """True when ``proj`` passes the stopping cap (none when ``cap_usd`` is null: owner,
+    2026-12-05, "it can go over 40 cap just finish"). Passing ``warn_usd`` (the account's spend
+    limit) or the balance never stops the run; it is logged once, loudly, for the owner."""
+    limit = min(x for x in (p.get("warn_usd"), s.get("balance_before")) if x is not None) if (
+        p.get("warn_usd") or s.get("balance_before")) else None  # fmt: skip
+    if limit is not None and proj > limit and not s.get("warned"):
+        s["warned"] = True
+        log(f"WARNING FUNDS: projected ${proj:.2f} passes ${limit:.2f} (spend limit or balance); "
+            "the pod could be stopped by RunPod; tell the owner now")  # fmt: skip
+    return p.get("cap_usd") is not None and proj > p["cap_usd"]
+
+
 # ---------------------------------------------------------------- the phases
 
 
@@ -318,7 +331,7 @@ def smoke(s: dict, cfg: dict) -> bool:
     proj = projection(spend(s), s["price"], v["steps"], sec, 0, 0, tail_hours=0.6)
     s["sec_per_step_trial"], s["projection_at_start"] = sec, round(proj, 2)
     log(f"smoke test passed: {sec} s a step at 64 authors; projected total ${proj:.2f}")
-    if proj > pod_settings(cfg)["cap_usd"]:
+    if over_cap(s, proj, pod_settings(cfg)):
         return stop(s, f"projected ${proj:.2f} passes the cap")
     remote(s, f"rm -rf {R}/data/corpus/lab/voice_encoder_full/trial_64")
     start(s)
@@ -396,7 +409,7 @@ def train_poll(s: dict, cfg: dict) -> bool:
             f"step {s.get('last_step', 0):,}/{v['steps']:,}, {sps:.2f} s a step, "
             f"{len(s.get('home', {}))} files home, spent ${spend(s):.2f}, projected ${proj:.2f}"
         )
-    if proj > p["cap_usd"]:
+    if over_cap(s, proj, p):
         return stop(s, f"projected ${proj:.2f} passes the ${p['cap_usd']} cap")
     if f"{R}/{RUN}/style.pt" in o:
         s["phase"] = "fetch"
@@ -485,7 +498,7 @@ def verify(s: dict) -> bool:
 def step(s: dict, cfg: dict) -> bool:
     ph = s["phase"]
     p = pod_settings(cfg)
-    if s.get("pod") and ph in ("setup", "upload", "smoke") and spend(s) > p["cap_usd"]:
+    if s.get("pod") and ph in ("setup", "upload", "smoke") and over_cap(s, spend(s), p):
         return stop(s, "cap reached before training")
     if ph == "create":
         return create(s, p)

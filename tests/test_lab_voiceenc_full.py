@@ -125,3 +125,12 @@ def test_verdict_reads_the_never_seen_interval():
     more["scores"]["k"]["cross_voice_macro"]["never_seen"] = 0.70
     v = vfe.verdict(more, held, nob, "k", cfg)
     assert v["never_seen_vs_v2"] == "no" and not v["gain"]
+
+
+def test_no_cap_means_no_stop_but_a_funds_warning(monkeypatch):
+    monkeypatch.setattr(vp, "log", lambda m: None)
+    s = {"balance_before": 146.0}
+    assert vp.over_cap(s, 50.0, {"cap_usd": 40}) and not s.get("warned")
+    assert not vp.over_cap(s, 50.0, {"cap_usd": None, "warn_usd": 80})
+    assert not s.get("warned")
+    assert not vp.over_cap(s, 90.0, {"cap_usd": None, "warn_usd": 80}) and s["warned"]
