@@ -23,6 +23,14 @@ Usage::
     python -m lab.spoken parse    # Old Bailey Corpus 2.0, every session -> data/corpus/lab/spoken/
     python -m lab.spoken check    # known-answer check only -> data/lab/spoken/check.json
     python -m lab.spoken run      # -> data/lab/spoken/result.json
+    python -m lab.spoken reading-jobs   # second reading of the labelled sets: jobs (private)
+    python -m lab.spoken readings       # parse the readings; unreadable ids to logs/lab/
+    python -m lab.spoken heads-jobs     # Davis's outlines: his passages and excerpts (private)
+    python -m lab.spoken heads          # parse and count -> data/lab/spoken/heads.json
+    python -m lab.spoken heads2-jobs    # second design (after the first missed its check)
+    python -m lab.spoken heads2         # both designs -> data/lab/spoken/heads.json
+    python -m lab.spoken whats-left     # refits, more short-hand sermons, the readings' refit
+                                        # -> data/lab/spoken/whats_left.json
 """
 
 from __future__ import annotations
@@ -57,6 +65,9 @@ PRINTERS = Path("data/private/bom/jsp_printers.jsonl")
 ALIGN_OM = Path("data/bom/align_original.jsonl")
 CANDIDATES = Path("data/private/candidates")
 OT1 = Path("data/private/lab/sources/dictated/ot_revision_1/pages.jsonl")
+WHATS_LEFT = NOTES / "owner" / "2026-12-04-spoken-whats-left"
+SPEECH = FAST / "sources" / "speech"
+UNPARSED = Path("logs/lab")
 LETTERS = re.compile(r"[a-z]+")
 APOS = re.compile(r"(?<=[a-z])['’](?=[a-z])")
 AMP_C = re.compile(r"&\s?c\b\.?")
@@ -1039,6 +1050,491 @@ def run(cfg: dict, check_only: bool = False, workers: int = 4) -> dict:
     return res
 
 
+# ------------------------------------------------------------------------------ what's left
+# Card addendum lab/owner/2026-12-04-spoken-whats-left: (A) refits without the repetition marks
+# and "did"; (B) more sermons taken in short-hand, fetched by the first card's title rules; (C) a
+# second reading of the labelled sets by two models (simulated judging by an AI model).
+
+READING_SETS = {"S2_shorthand_sermons": "A", "S3_shorthand_trials": "B",
+                "W1_printed_sermons": "C", "W2_written_prose": "D"}  # fmt: skip
+READING_PROMPT = """You are helping check how a list of old books was sorted. Below are the title,
+the year and a short excerpt (taken about a tenth of the way into the book; the scan's spelling
+and errors are kept) of one book printed between 1700 and 1830.
+
+Which ONE of these best describes the book's main text?
+A. A sermon, discourse, address or prayer taken down as it was spoken (by a short-hand writer or
+   a hearer), not written out beforehand for print.
+B. A trial, debate, hearing, lecture or other proceedings taken down as it was spoken.
+C. A sermon or sermons, or other religious discourse, composed for print or read from a script.
+D. Other composed prose: history, fiction, law, politics, essays, letters and the like.
+E. None of these, or cannot tell.
+
+Title: {title}
+Year: {year}
+Excerpt:
+{excerpt}
+
+Answer with the single letter only."""
+LETTER = re.compile(r"^\W*([A-E])\b")
+
+
+def author_key(meta: dict) -> str:
+    """An Internet Archive creator as the library's ``author_norm`` ("crisp, stephen")."""
+    c = meta.get("creator") or ""
+    c = c[0] if isinstance(c, list) else c
+    c = re.sub(r"[^a-z, ]", " ", c.lower())
+    return " ".join(re.sub(r"\s*,\s*", ", ", c).split()).strip(" ,")
+
+
+def extra_shorthand(cfg: dict, vocab: set[str]) -> tuple[list[dict], dict]:
+    """Windows of the short-hand sermons fetched for (B), labelled S2 and grouped as the library
+    (a preacher already in S2 joins his group); an unreadable item is "not attempted"."""
+    t = cfg["lab"]["spoken"]
+    rows: list[dict] = []
+    rec: dict = {"used": {}, "not_attempted": {}}
+    for i in t["extra_shorthand"]:
+        d = SPEECH / i
+        try:
+            text = (d / "text.txt").read_text(encoding="utf-8", errors="replace")
+            meta = json.loads((d / "metadata.json").read_text())
+        except OSError as e:
+            rec["not_attempted"][i] = f"unreadable: {e}"
+            continue
+        row = {"author_norm": author_key(meta), "title": str(meta.get("title") or ""),
+               "work_id": "internet_archive:" + i}  # fmt: skip
+        g = group_key(row)
+        w = words(dictated.clean(text, cfg), vocab)
+        ws = windows(w, t, t["max_windows_group"], True)
+        if not ws:
+            rec["not_attempted"][i] = f"too short ({len(w)} words)"
+            continue
+        for x in ws:
+            rows.append({"set": "S2_shorthand_sermons", "label": 1, "unit": row["work_id"],
+                         "group": g, **marks(x, t)})  # fmt: skip
+        rec["used"][i] = {"group": g, "words": len(w), "windows": len(ws),
+                          "year": str(meta.get("date") or "")[:4]}  # fmt: skip
+    return rows, rec
+
+
+def reading_jobs(cfg: dict) -> dict:
+    """One question per labelled work and per left-out short-hand title (the same prompt for
+    both readers); jobs and the rule's labels go to the private folder (they hold excerpts)."""
+    t = cfg["lab"]["spoken"]
+    sets, info = library_sets(t)
+    items = [(r, s) for s, v in sets.items() for r in v]
+    cat = door.catalog(set(info["shorthand_matched_neither"]))
+    items += [(cat[w], "left_out") for w in info["shorthand_matched_neither"] if w in cat]
+    jobs, labels, skipped = [], {}, {}
+    for r, s in items:
+        try:
+            w = door.text_of(r).split()
+        except OSError as e:
+            skipped[r["work_id"]] = f"unreadable: {e}"
+            continue
+        a = int(len(w) * t["reading_start"])
+        excerpt = " ".join(w[a : a + t["reading_words"]])
+        title = " ".join((r.get("title") or "").split())[:400]
+        year = r.get("year") or ""
+        prompt = READING_PROMPT.format(title=title, year=year, excerpt=excerpt)
+        jobs.append({"id": r["work_id"], "prompt": prompt})
+        labels[r["work_id"]] = s
+    out(WHATS_LEFT / "jobs_reading.jsonl").write_text(
+        "".join(json.dumps(j, ensure_ascii=False) + "\n" for j in jobs)
+    )
+    out(WHATS_LEFT / "rule_labels.json").write_text(json.dumps(labels, indent=1) + "\n")
+    return {"jobs": len(jobs), "skipped": skipped, "by_set": dict(Counter(labels.values()))}
+
+
+def parse_letter(reply: str) -> str | None:
+    m = LETTER.match(reply or "")
+    return m.group(1) if m else None
+
+
+def readings(cfg: dict) -> dict:
+    """{model: {work_id: letter}} from the answers; ids with an unreadable reply are written to
+    ``logs/lab/spoken_reading_unparsed_<model>.jsonl`` (set aside and asked again, never
+    counted)."""
+    res: dict[str, dict[str, str]] = {}
+    for m in cfg["lab"]["spoken"]["reading_models"]:
+        path = WHATS_LEFT / f"answers_reading_{m}.jsonl"
+        got: dict[str, str] = {}
+        bad = []
+        if path.exists():
+            for line in path.read_text().splitlines():
+                if not line.strip():
+                    continue
+                a = json.loads(line)
+                k = parse_letter(a["reply"])
+                if k is None:
+                    bad.append({"id": a["id"], "reply": a["reply"][:500]})
+                else:
+                    got[a["id"]] = k
+        log = UNPARSED / f"spoken_reading_unparsed_{m}.jsonl"
+        if bad:
+            out(log).write_text("".join(json.dumps(b) + "\n" for b in bad))
+        res[m] = got
+    return res
+
+
+def kappa(a: list[str], b: list[str]) -> float | None:
+    if not a:
+        return None
+    from sklearn.metrics import cohen_kappa_score
+
+    return _r(float(cohen_kappa_score(a, b)))
+
+
+def reading_summary(cfg: dict, read: dict[str, dict[str, str]]) -> dict:
+    labels = json.loads((WHATS_LEFT / "rule_labels.json").read_text())
+    m1, m2 = cfg["lab"]["spoken"]["reading_models"]
+    res: dict = {"label": "simulated judging by an AI model (two models; not a person)",
+                 "models": [m1, m2], "works": len(labels)}  # fmt: skip
+    both = [w for w in labels if w in read[m1] and w in read[m2]]
+    res["answered_by_both"] = len(both)
+    ruled = [w for w in both if labels[w] in READING_SETS]
+    rule = [READING_SETS[labels[w]] for w in ruled]
+    for m in (m1, m2):
+        mine = [read[m][w] for w in ruled]
+        res[f"{m}_agrees_with_rule"] = _r(sum(a == b for a, b in zip(mine, rule, strict=True))
+                                          / len(ruled)) if ruled else None  # fmt: skip
+        res[f"{m}_kappa_with_rule"] = kappa(mine, rule)
+    res["kappa_between_models"] = kappa([read[m1][w] for w in both], [read[m2][w] for w in both])
+    res["models_agree"] = _r(sum(read[m1][w] == read[m2][w] for w in both) / len(both)) if both \
+        else None  # fmt: skip
+    by_set = {}
+    for s, k in READING_SETS.items():
+        ws = [w for w in ruled if labels[w] == s]
+        by_set[s] = {
+            "works": len(ws),
+            **{f"{m}_answers": dict(Counter(read[m][w] for w in ws)) for m in (m1, m2)},
+            "both_disagree_with_rule": sorted(
+                w for w in ws if read[m1][w] != k and read[m2][w] != k
+            ),  # fmt: skip
+        }
+    res["by_set"] = by_set
+    lo = [w for w in both if labels[w] == "left_out"]
+    res["left_out_titles"] = {m: dict(Counter(read[m][w] for w in lo)) for m in (m1, m2)}
+    res["dropped_for_refit"] = sorted(w for v in by_set.values()
+                                      for w in v["both_disagree_with_rule"])  # fmt: skip
+    res["not_answered_by_both"] = sorted(set(labels) - set(both))
+    return res
+
+
+def boot_auc(a: list[float], b: list[float], n: int, seed: int) -> dict:
+    rng = np.random.default_rng(seed)
+    A, B = np.array(a), np.array(b)
+    xs = [auc(list(rng.choice(A, len(A))), list(rng.choice(B, len(B)))) for _ in range(n)]
+    return {"auc": _r(auc(a, b)), "lo": _r(float(np.percentile(xs, 2.5))),
+            "hi": _r(float(np.percentile(xs, 97.5))), "resamples": n}  # fmt: skip
+
+
+def slim(cfg: dict, rows: list[dict], T: dict, feats: list[str], vocab: set[str]) -> dict:
+    """A refit's check, verdict, key placements and whether the book clears the Bible."""
+    t = cfg["lab"]["spoken"]
+    ev = evaluate(cfg, rows, T, feats, vocab)
+    ka = ev["known_answer"]
+    keys = ("auc_all", "auc_sermons", "auc_sermons_tcp_only", "sermon_groups", "windows",
+            "passes", "passed")  # fmt: skip
+    res = {"features": feats, "known_answer": {k: ka[k] for k in keys}}
+    if "places" not in ev:
+        res["stopped"] = ev.get("stopped")
+        return res
+    pl = ev["places"]
+    res["verdict"] = ev["verdict"]
+    res["places"] = {
+        "book_of_mormon_1830": pl["bom"]["whole_1830"],
+        "without_quoted_chapters": pl["bom"]["without_quoted_chapters"],
+        "original_manuscript": pl["bom_manuscripts"]["original_manuscript"],
+        "kjv_all": pl["kjv_all"],
+        "kjv_parts": pl["kjv"],
+        "bible_style": pl["bible_style"],
+        "joseph_smith": pl["joseph_smith"],
+        "labelled_sets_heldout": pl["labelled_sets_heldout"],
+        "received": pl["received"],
+    }
+    models = check([dict(r) for r in rows], feats, t)["models"]
+    kjv_ms = [m for v in T["kjv"].values() if not isinstance(v, str) for m in v]
+    book = score(models, feats, T["bom"]["whole_1830"])
+    kjv = score(models, feats, kjv_ms)
+    b = boot_auc(book, kjv, t["bootstrap"], t["seed"] % 2**31)
+    res["book_against_bible"] = {
+        **b,
+        "book_p": pl["bom"]["whole_1830"]["p"],
+        "kjv_p": pl["kjv_all"]["p"],
+        "clears": bool(pl["bom"]["whole_1830"]["p"] > pl["kjv_all"]["p"] and b["lo"] > 0.5),
+    }
+    return res
+
+
+def whats_left(cfg: dict, workers: int) -> dict:
+    t = cfg["lab"]["spoken"]
+    vocab, _ = twovoices.kjv_vocab_and_grams(5)
+    rows, rec = labelled_windows(cfg, vocab, workers)
+    T = targets(cfg, vocab)
+    res: dict = {"card": "lab/owner/2026-12-04-spoken-whats-left/card.md"}
+    res["main_refit_for_reference"] = slim(cfg, rows, T, FEATURES, vocab)
+    res["refits"] = {}
+    for name, drop in t["refit_variants"].items():
+        feats = [f for f in FEATURES if f not in set(drop)]
+        res["refits"][name] = {"removed": drop, **slim(cfg, rows, T, feats, vocab)}
+    extra, erec = extra_shorthand(cfg, vocab)
+    more = cap_groups(rows + extra, t["max_windows_group"])
+    s2 = [r for r in more if r["set"] == "S2_shorthand_sermons"]
+    res["more_shorthand"] = {
+        "fetched": erec,
+        "s2_windows": len(s2),
+        "s2_groups": len({r["group"] for r in s2}),
+        "s2_windows_before": sum(r["set"] == "S2_shorthand_sermons" for r in rows),
+        "s2_groups_before": len({r["group"] for r in rows if r["set"] == "S2_shorthand_sermons"}),
+        **slim(cfg, more, T, FEATURES, vocab),
+    }
+    read = readings(cfg)
+    if all(read.values()):
+        rs = reading_summary(cfg, read)
+        drop = set(rs["dropped_for_refit"])
+        kept = [r for r in rows if r["unit"] not in drop]
+        rs["refit_without_dropped"] = {"windows_dropped": len(rows) - len(kept),
+                                       **slim(cfg, kept, T, FEATURES, vocab)}  # fmt: skip
+        res["second_reading"] = rs
+    else:
+        res["second_reading"] = {"not_attempted": "readings not complete"}
+    return res
+
+
+# ------------------------------------------------------------------------------ Davis's heads
+# Card addendum, part D revised: Davis's own outline passages (2016 dissertation, pp. 167-174)
+# as the known answer, then the rate of announced outlines in 1,000-word excerpts by group
+# (simulated judging by an AI model, two readers).
+
+HEADS_PROMPT = """Below is an excerpt of about 1,000 words from an old book (the scan's spelling
+and errors are kept). Read it and decide whether it LAYS DOWN AN OUTLINE: announces in advance a
+list of points, heads or coming events that the text will then treat (for example a chapter
+preface summarising what follows, "first ... secondly ... lastly ...", "I will speak of three
+things", or a summary of what is about to be told).
+
+A. No such announced outline.
+B. It announces such an outline, but none of the announced points is taken up within the excerpt.
+C. It announces such an outline, and at least one announced point is then taken up within the
+   excerpt.
+D. Cannot tell.
+
+Excerpt:
+{excerpt}
+
+Answer with the single letter only."""
+
+
+def _excerpt(text: str, at: float, n: int) -> str:
+    w = text.split()
+    a = max(0, min(len(w) - n, int(len(w) * at)))
+    return " ".join(w[a : a + n])
+
+
+def heads_items(cfg: dict) -> list[dict]:
+    """{id, group, excerpt}: Davis's five passages, then the groups' excerpts."""
+    import random
+
+    t = cfg["lab"]["spoken"]
+    n, k = t["heads_words"], t["heads_windows"]
+    rows = [json.loads(x) for x in EDITION.read_text().splitlines()]
+    book = [r for r in rows if r["kind"] in ("body", "synopsis", "preface")]
+    joined = " ".join(r["text"] for r in book)
+    items = []
+    for name, anchor in t["heads_davis"].items():
+        i = joined.find(anchor)
+        if i < 0:
+            items.append({"id": f"davis:{name}", "group": "davis", "missing": True})
+            continue
+        items.append({"id": f"davis:{name}", "group": "davis",
+                      "excerpt": " ".join(joined[i:].split()[:n])})  # fmt: skip
+    words = joined.split()
+    for j in range(k):
+        a = round(j * (len(words) - n) / (k - 1))
+        items.append({"id": f"bom:{j}", "group": "book_of_mormon",
+                      "excerpt": " ".join(words[a : a + n])})  # fmt: skip
+    kjv = " ".join(json.loads(x)["text"] for x in KJV.read_text().splitlines()
+                   if json.loads(x)["section"] in ("OT", "NT")).split()  # fmt: skip
+    for j in range(k):
+        a = round(j * (len(kjv) - n) / (k - 1))
+        items.append({"id": f"kjv:{j}", "group": "king_james", "excerpt": " ".join(kjv[a : a + n])})
+    sets, _info = library_sets(t)
+    rng = random.Random(t["seed"])
+    pools = {"S2_shorthand_sermons": [(r["work_id"], lambda r=r: door.text_of(r))
+                                      for r in sets["S2_shorthand_sermons"]]}  # fmt: skip
+    for i in t["extra_shorthand"]:
+        f = SPEECH / i / "text.txt"
+        pools["S2_shorthand_sermons"].append(
+            ("internet_archive:" + i, lambda f=f: f.read_text(errors="replace"))
+        )
+    for sname in ("W1_printed_sermons", "W2_written_prose"):
+        pools[sname] = [(r["work_id"], lambda r=r: door.text_of(r)) for r in sets[sname]]
+    for sname, pool in pools.items():
+        pool = sorted(pool, key=lambda x: x[0])
+        rng.shuffle(pool)
+        got = 0
+        for wid, read in pool:
+            try:
+                text = read()
+            except OSError:
+                continue
+            if len(text.split()) < 2 * n:
+                continue
+            items.append({"id": f"{sname}:{wid}", "group": sname,
+                          "excerpt": _excerpt(text, 0.5, n)})  # fmt: skip
+            got += 1
+            if got == k:
+                break
+    return items
+
+
+HEADS2_PROMPT = """Below is an excerpt of about 1,000 words from an old book (the scan's spelling
+and errors are kept). Does it LAY DOWN HEADS: give a list or summary of points or events (things
+to come, things to be told or explained, or things already told and now summed up) as a guide to
+what the text treats? It counts whether or not the excerpt itself goes on to fill them in.
+
+A. No.
+B. Yes, it lays down heads.
+C. Cannot tell.
+
+Excerpt:
+{excerpt}
+
+Answer with the single letter only."""
+HEAD_START = re.compile(r"\b(firstly|in the first place)\b", re.I)
+
+
+def fresh_positives(cfg: dict, used: set[str]) -> list[dict]:
+    """Second design's fresh known positives: printed sermons not in the rate, excerpts starting
+    100 words before a numbered head, by rule, in seeded order."""
+    import random
+
+    t = cfg["lab"]["spoken"]
+    n = t["heads_words"]
+    sets, _info = library_sets(t)
+    pool = sorted(
+        (r for r in sets["W1_printed_sermons"] if r["work_id"] not in used),
+        key=lambda r: r["work_id"],
+    )
+    random.Random(t["seed"] + 2).shuffle(pool)
+    got = []
+    for r in pool:
+        try:
+            text = door.text_of(r)
+        except OSError:
+            continue
+        m = HEAD_START.search(text, len(text) // 20)
+        if m is None:
+            continue
+        before = text[: m.start()].split()[-100:]
+        rest = text[m.start() :].split()
+        ex = " ".join(before + rest[: n - len(before)])
+        got.append({"id": f"fresh:{r['work_id']}", "group": "fresh", "excerpt": ex})
+        if len(got) == t["heads_fresh"]:
+            break
+    return got
+
+
+def heads_jobs(cfg: dict, design: int = 1) -> dict:
+    items = heads_items(cfg)
+    prompt = HEADS_PROMPT if design == 1 else HEADS2_PROMPT
+    if design == 2:
+        used = {it["id"].split(":", 1)[1] for it in items if it["group"] == "W1_printed_sermons"}
+        items += fresh_positives(cfg, used)
+    jobs = [
+        {"id": it["id"], "prompt": prompt.format(excerpt=it["excerpt"])}
+        for it in items
+        if "excerpt" in it
+    ]
+    name = "jobs_heads.jsonl" if design == 1 else "jobs_heads2.jsonl"
+    out(WHATS_LEFT / name).write_text(
+        "".join(json.dumps(j, ensure_ascii=False) + "\n" for j in jobs)
+    )
+    return {
+        "jobs": len(jobs),
+        "by_group": dict(Counter(it["group"] for it in items)),
+        "missing": [it["id"] for it in items if it.get("missing")],
+    }
+
+
+def heads_answers(cfg: dict, design: int = 1) -> dict[str, dict[str, str]]:
+    """{model: {id: letter}}; unreadable replies to ``logs/lab/spoken_heads[2]_unparsed_<m>``."""
+    res: dict[str, dict[str, str]] = {}
+    tag = "heads" if design == 1 else "heads2"
+    top = "D" if design == 1 else "C"
+    for m in cfg["lab"]["spoken"]["reading_models"]:
+        path = WHATS_LEFT / f"answers_{tag}_{m}.jsonl"
+        got, bad = {}, []
+        if path.exists():
+            for line in path.read_text().splitlines():
+                if line.strip():
+                    a = json.loads(line)
+                    k = parse_letter(a["reply"])
+                    if k is None or k > top:
+                        bad.append({"id": a["id"], "reply": a["reply"][:500]})
+                    else:
+                        got[a["id"]] = k
+        if bad:
+            out(UNPARSED / f"spoken_{tag}_unparsed_{m}.jsonl").write_text(
+                "".join(json.dumps(b) + "\n" for b in bad)
+            )
+        res[m] = got
+    return res
+
+
+def _share(a: list[str], keep: tuple[str, ...]) -> float | None:
+    return _r(sum(x in keep for x in a) / len(a)) if a else None
+
+
+def heads_result(cfg: dict, design: int = 1) -> dict:
+    t = cfg["lab"]["spoken"]
+    ans = heads_answers(cfg, design)
+    yes = ("B", "C") if design == 1 else ("B",)
+    m1, m2 = t["reading_models"]
+    name = "jobs_heads.jsonl" if design == 1 else "jobs_heads2.jsonl"
+    ids = [json.loads(x)["id"] for x in (WHATS_LEFT / name).read_text().splitlines()]
+    short = {"bom": "book_of_mormon", "kjv": "king_james"}
+    group = {i: short.get(i.split(":")[0], i.split(":")[0]) for i in ids}
+    res: dict = {
+        "label": "simulated judging by an AI model (two models; not a person)",
+        "models": [m1, m2],
+        "design": design,
+    }
+    dav = [i for i in ids if group[i] == "davis"]
+    res["davis_known_answer"] = {
+        "passages": {i.split(":", 1)[1]: {m: ans[m].get(i) for m in (m1, m2)} for i in dav},
+        "outline_found_first_reader": sum(1 for i in dav if ans[m1].get(i) in yes),
+        "outline_found_second_reader": sum(1 for i in dav if ans[m2].get(i) in yes),
+        "of": len(dav),
+    }
+    ok = res["davis_known_answer"]["outline_found_first_reader"] >= t["heads_known_bar"]
+    fresh = [i for i in ids if group[i] == "fresh"]
+    if fresh:
+        found = sum(1 for i in fresh if ans[m1].get(i) in yes)
+        res["fresh_known_answer"] = {
+            "found_first_reader": found,
+            "found_second_reader": sum(1 for i in fresh if ans[m2].get(i) in yes),
+            "of": len(fresh),
+        }
+        ok = ok and found >= t["heads_fresh_bar"]
+    res["passed"] = ok
+    both = [i for i in ids if i in ans[m1] and i in ans[m2]]
+    res["answered_by_both"] = len(both)
+    res["of"] = len(ids)
+    res["kappa_between_models"] = kappa([ans[m1][i] for i in both], [ans[m2][i] for i in both])
+    groups = {}
+    for g in sorted(set(group.values()) - {"davis", "fresh"}):
+        gi = [i for i in ids if group[i] == g]
+        row: dict = {"excerpts": len(gi)}
+        for m in (m1, m2):
+            a = [ans[m][i] for i in gi if i in ans[m]]
+            row[m] = {"answered": len(a), "counts": dict(Counter(a)), "outline": _share(a, yes)}
+            if design == 1:
+                row[m]["outline_taken_up"] = _share(a, ("C",))
+        groups[g] = row
+    res["groups"] = groups
+    return res
+
+
 def _strip(o):
     if isinstance(o, float) and o != o:
         return None
@@ -1064,13 +1560,53 @@ def _commit() -> str:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("command", choices=["parse", "check", "run"])
+    ap.add_argument(
+        "command",
+        choices=[
+            "parse",
+            "check",
+            "run",
+            "reading-jobs",
+            "readings",
+            "whats-left",
+            "heads-jobs",
+            "heads",
+            "heads2-jobs",
+            "heads2",
+        ],  # fmt: skip
+    )
     ap.add_argument("--workers", type=int, default=4)
     a = ap.parse_args(argv)
     if a.command == "parse":
         print(json.dumps(parse_oldbailey(), indent=1))
         return 0
     cfg = config.load()
+    if a.command == "reading-jobs":
+        print(json.dumps(reading_jobs(cfg), indent=1))
+        return 0
+    if a.command in ("heads-jobs", "heads2-jobs"):
+        print(json.dumps(heads_jobs(cfg, 1 if a.command == "heads-jobs" else 2), indent=1))
+        return 0
+    if a.command in ("heads", "heads2"):
+        res = {"first_design": heads_result(cfg, 1)}
+        if (WHATS_LEFT / "jobs_heads2.jsonl").exists():
+            res["second_design"] = heads_result(cfg, 2)
+        res["config_sha256"] = config.sha256_of_config()
+        res["git_commit"] = _commit()
+        out(OUT / "heads.json").write_text(json.dumps(_strip(res), indent=1) + "\n")
+        print(json.dumps({k: v["passed"] for k, v in res.items() if isinstance(v, dict)}))
+        return 0
+    if a.command == "readings":
+        r = readings(cfg)
+        print(json.dumps({m: len(v) for m, v in r.items()}))
+        return 0
+    if a.command == "whats-left":
+        res = whats_left(cfg, a.workers)
+        res["config_sha256"] = config.sha256_of_config()
+        res["git_commit"] = _commit()
+        out(OUT / "whats_left.json").write_text(json.dumps(_strip(res), indent=1) + "\n")
+        print(json.dumps({k: v.get("book_against_bible") for k, v in res["refits"].items()}))
+        return 0
     res = run(cfg, check_only=a.command == "check", workers=a.workers)
     res["config_sha256"] = config.sha256_of_config()
     res["git_commit"] = _commit()

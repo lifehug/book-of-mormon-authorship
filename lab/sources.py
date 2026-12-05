@@ -105,7 +105,24 @@ _IA = {
     },
     "debates": {"BOM-103": ["millennialharbinger1831", "delusionsanalysi00camp"]},
     "names": {"BOM-108": ["americangazettee00mors"]},
-    "speech": {"BOM-106": ["eighteensermonsp00whit"]},
+    "speech": {
+        "BOM-106": [
+            "eighteensermonsp00whit",
+            # 2026-12-04: more sermons taken in short-hand, by the first card's title rules, not
+            # in the library (card lab/owner/2026-12-04-spoken-whats-left)
+            "bim_eighteenth-century_a-sermon-preachd-januar_sacheverell-henry_1715_0",
+            "bim_eighteenth-century_christ-all-in-all-opene_crisp-stephen_1761",
+            "bim_eighteenth-century_discourses-delivered-in-_story-thomas_1738",
+            "bim_eighteenth-century_discourses-delivered-in-_story-thomas_1744",
+            "bim_eighteenth-century_eighteen-sermons-preache_whitefield-george_1771",
+            "bim_eighteenth-century_joshuas-resolution-to-s_thompson-jonah_1745",
+            "bim_eighteenth-century_scotlands-sin-danger-_williamson-david_1720",
+            "bim_eighteenth-century_sermons-preached-by-seve_1775",
+            "bim_eighteenth-century_the-harmony-of-divine-an_1723",
+            "bim_eighteenth-century_the-privilege-and-duty-o_walker-william_1777",
+            "bim_eighteenth-century_two-sermons-and-a-praye_kidd-benjamin_1767",
+        ]
+    },
     "rigdon": {"BOM-104": ["orationdelivered01rigd"]},
     # BOM-122 (2026-12-04): two more scans of Adam Clarke's commentary volume holding Isaiah,
     # New York, Lane & Sandford 1843 and Lane & Tippett 1846, for the verses the 1825 scan in

@@ -23,6 +23,9 @@ Usage::
 
     python -m lab.chiasmus check    # known-answer check only (prints it)
     python -m lab.chiasmus run      # -> data/lab/reruns/chiasmus/result.json
+    python -m lab.chiasmus published  # Welch's and Parry's chiasms, each against library
+                                      # passages of the same length
+                                      # -> data/lab/reruns/chiasmus/published.json
 """
 
 from __future__ import annotations
@@ -629,8 +632,9 @@ def verdict(bom: dict, lib: list[dict], cfg: dict) -> dict:
     }
 
 
-def deepest(s: list[str], w: int, parallel: bool = False) -> int:
-    return max((x[0] for x in candidates(s, w, 1, 2, parallel=parallel)), default=0)
+def deepest(s: list[str], w: int, parallel: bool = False, max_count: int | None = None) -> int:
+    cands = candidates(s, w, 1, 2, max_count=max_count, parallel=parallel)
+    return max((x[0] for x in cands), default=0)
 
 
 def isolated_blocks(cfg: dict, lib_rows: list[dict], kjv: list[str], size: int) -> dict:
@@ -680,6 +684,192 @@ def famous_bom(cfg: dict, rows: list[dict], lib_rows: list[dict], kjv: list[str]
                 }
             by_scale[str(w)] = row
         res[name] = {"words": words, "tokens": len(s), "by_scale": by_scale}
+    return res
+
+
+# ------------------------------------------------------------------------------ published items
+# Card addendum lab/owner/2026-12-04-chiasmus-published-and-detectors, part A: every passage-level
+# chiasm in Welch 1969, Welch 1995, Welch 2002 (Echoes and Evidences) and Parry 2020, scored by
+# the same rule and given a base rate from library passages of the same length.
+
+LETTERS = re.compile(r"[a-z]+")
+
+
+def locate(text: str, start: str, end: str) -> tuple[int, int] | None:
+    """Character span from the opening phrase to the end of the closing phrase (letter words,
+    case and punctuation ignored); the shortest such span. None if either phrase is missing."""
+    ms = [(m.group(0), m.start(), m.end()) for m in LETTERS.finditer(text.lower())]
+    ws = [m[0] for m in ms]
+
+    def hits(ph: str) -> list[int]:
+        p = LETTERS.findall(ph.lower())
+        return [i for i in range(len(ws) - len(p) + 1) if ws[i : i + len(p)] == p]
+
+    a, b = hits(start), hits(end)
+    k = len(LETTERS.findall(end.lower()))
+    pairs = [(j + k - 1 - i, i, j + k - 1) for i in a for j in b if j + k - 1 > i]
+    if not pairs:
+        return None
+    _n, i, j = min(pairs)
+    return ms[i][1], ms[j][2]
+
+
+def published_streams(cfg: dict) -> dict[str, dict]:
+    """{item: {stream, words, ...}} for every published item; a passage not found is listed with
+    ``not_attempted``."""
+    t = cfg["lab"]["chiasmus"]
+    rows = bom_paragraphs()
+    joined = " ".join(r["text"] for r in rows)
+    kjv = kjv_verses()
+    res: dict[str, dict] = {}
+    for name, it in t["published"].items():
+        rec = {"sources": it["sources"], "levels": it.get("levels", {}), "ref": it["ref"]}
+        if "bom_seq" in it:
+            a, b = it["bom_seq"]
+            text = " ".join(r["text"] for r in rows if a <= r["seq"] <= b)
+            rec["book"] = "bom"
+        elif "bom" in it:
+            span = locate(joined, *it["bom"])
+            if span is None:
+                res[name] = {**rec, "not_attempted": "passage not found in the 1830 text"}
+                continue
+            text = joined[span[0] : span[1]]
+            rec["book"] = "bom"
+        else:
+            bk, ch, v1, v2 = it["kjv"]
+            vs = [r["text"] for r in kjv if r["book"] == bk and r["chapter"] == ch
+                  and v1 <= r["verse"] <= v2]  # fmt: skip
+            if not vs:
+                res[name] = {**rec, "not_attempted": "verses not found"}
+                continue
+            text = " . ".join(vs)
+            rec["book"] = "kjv"
+        units, words = units_of(text + " .", cfg)
+        res[name] = {**rec, "stream": flat(units), "words": words}
+    return res
+
+
+def own_scale(n: int, scales: list[int]) -> int:
+    """The smallest scale at least half the passage's content tokens (at most the largest)."""
+    return next((w for w in sorted(scales) if w >= n / 2), max(scales))
+
+
+REF = re.compile(r"^(.+) (\d+):(\d+)(?:-(\d+):(\d+))?$")
+
+
+def parry_streams(cfg: dict, rows: list[dict], joined: str) -> dict[str, dict]:
+    """Parry 2007's chiasmus index, each passage located in the 1830 text by the first and last
+    six words of its 1920 verses (Project Gutenberg 17); else the 1920 words (card note)."""
+    from lab.wherefore import verses_1920
+
+    t = cfg["lab"]["chiasmus"]
+    vs = verses_1920()
+    res: dict[str, dict] = {}
+    for ref in t["parry2007_refs"]:
+        m = REF.match(ref)
+        if m is None:
+            res["parry2007:" + ref] = {"ref": ref, "not_attempted": "reference not read"}
+            continue
+        book, c1, v1 = m.group(1), int(m.group(2)), int(m.group(3))
+        c2, v2 = (int(m.group(4)), int(m.group(5))) if m.group(4) else (c1, v1)
+        ws = [w for b, c, v, x in vs if b == book and (c1, v1) <= (c, v) <= (c2, v2) for w in x]
+        rec = {"sources": ["parry2007"], "levels": {}, "ref": ref, "book": "bom"}
+        if not ws:
+            res["parry2007:" + ref] = {**rec, "not_attempted": "verses not found in the 1920 text"}
+            continue
+        k = t["parry_anchor_words"]
+        span = locate(joined, " ".join(ws[:k]), " ".join(ws[-k:])) if len(ws) >= 2 * k else None
+        text, src = " ".join(ws), "1920"
+        if span is not None:
+            n30 = len(LETTERS.findall(joined[span[0] : span[1]].lower()))
+            lo, hi = t["parry_length_ratio"]
+            if lo <= n30 / len(ws) <= hi:
+                text, src = joined[span[0] : span[1]], "1830"
+        units, words = units_of(text + " .", cfg)
+        res["parry2007:" + ref] = {**rec, "text_from": src, "stream": flat(units), "words": words}
+    return res
+
+
+_LIB: list[list[str]] = []
+_KJV: list[str] = []
+_CFG: dict = {}
+
+
+def _pub_init(lib: list[list[str]], kjv: list[str], cfg: dict) -> None:
+    global _LIB, _KJV, _CFG
+    _LIB, _KJV, _CFG = lib, kjv, cfg
+
+
+def score_item(job: tuple[str, dict]) -> tuple[str, dict]:
+    """One published item by the rule, with its base rates (library and Bible blocks)."""
+    name, it = job
+    t = _CFG["lab"][
+        "chiasmus"
+    ]  # read once per worker: a config being edited mid-run is never reread
+    mc = t["max_count"]
+    s = it.pop("stream")
+    n = len(s)
+    w = own_scale(n, t["scales"])
+    rng = random.Random(t["seed"] + n)
+    lb = [x[(a := rng.randrange(len(x) - n)) : a + n] for x in
+          (_LIB[rng.randrange(len(_LIB))] for _ in range(t["famous_blocks"]))]  # fmt: skip
+    kb = [_KJV[(a := rng.randrange(len(_KJV) - n)) : a + n] for _ in range(t["famous_blocks"])]
+    inv, par = deepest(s, w, max_count=mc), deepest(s, w, True, mc)
+    scales = {str(x): [deepest(s, x, max_count=mc), deepest(s, x, True, mc)] for x in t["scales"]}
+    row = {**it, "content_tokens": n, "own_scale": w, "deepest_inverted": inv,
+           "deepest_parallel": par, "by_scale": scales}  # fmt: skip
+    for g, blocks in (("library", lb), ("king_james", kb)):
+        di = [deepest(b, w, max_count=mc) for b in blocks]
+        dp = [deepest(b, w, True, mc) for b in blocks]
+        row[g] = {
+            "inverted_at_least_as_deep": round(sum(d >= inv for d in di) / len(di), 4),
+            "parallel_at_least_as_deep": round(sum(d >= inv for d in dp) / len(dp), 4),
+            "median_deepest_inverted": sorted(di)[len(di) // 2],
+        }
+    row["rare_in_library"] = row["library"]["inverted_at_least_as_deep"] <= t["published_rare"]
+    return name, row
+
+
+def published(cfg: dict) -> dict:
+    t = cfg["lab"]["chiasmus"]
+    items = published_streams(cfg)
+    rows = bom_paragraphs()
+    items.update(parry_streams(cfg, rows, " ".join(r["text"] for r in rows)))
+    lib_rows = library_sample(cfg, t["library_n"], t["seed"], False)[: t["famous_blocks"]]
+    lib = []
+    for row in lib_rows:
+        text = window_of(row, t["window_words"])
+        if text is not None:
+            lib.append(flat(units_of(text, cfg)[0]))
+    kjv = flat(kjv_units(kjv_verses(), cfg)[0])
+    res: dict = {"library_windows": len(lib), "blocks": t["famous_blocks"], "items": {}}
+    todo = [(k, v) for k, v in items.items() if "stream" in v]
+    res["items"].update({k: v for k, v in items.items() if "stream" not in v})
+    with ProcessPoolExecutor(t["workers"], initializer=_pub_init, initargs=(lib, kjv, cfg)) as ex:
+        for name, row in ex.map(score_item, todo, chunksize=4):
+            res["items"][name] = row
+    groups = {
+        "bom_selected": lambda k, v: v.get("book") == "bom" and not k.startswith("parry2007:"),
+        "bom_parry2007": lambda k, v: k.startswith("parry2007:"),
+        "kjv": lambda k, v: v.get("book") == "kjv",
+    }
+    for g, sel in groups.items():
+        got = [v for k, v in res["items"].items() if sel(k, v) and "own_scale" in v]
+        shares = sorted(v["library"]["inverted_at_least_as_deep"] for v in got)
+        res[f"summary_{g}"] = {
+            "items": len(got),
+            "rare_in_library": sum(v["rare_in_library"] for v in got),
+            "share_rare": round(sum(v["rare_in_library"] for v in got) / len(got), 4)
+            if got
+            else None,  # fmt: skip
+            "deeper_inverted_than_parallel": sum(
+                v["deepest_inverted"] > v["deepest_parallel"] for v in got
+            ),
+            "median_library_share": shares[len(shares) // 2] if shares else None,
+            "mean_library_share": round(sum(shares) / len(shares), 4) if shares else None,
+            "text_from_1920": sum(v.get("text_from") == "1920" for v in got),
+        }
+    res["not_attempted"] = sorted(k for k, v in res["items"].items() if "not_attempted" in v)
     return res
 
 
@@ -796,9 +986,18 @@ def run(cfg: dict) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["check", "run"])
+    ap.add_argument("cmd", choices=["check", "run", "published"])
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.cmd == "published":
+        res = published(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        out(OUT / "published.json").write_text(json.dumps(res, indent=1) + "\n")
+        print(json.dumps({k: v for k, v in res.items() if k.startswith("summary")}, indent=1))
+        return 0
     if a.cmd == "check":
         print(json.dumps(check(cfg), indent=1))
         return 0

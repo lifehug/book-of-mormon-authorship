@@ -12,9 +12,9 @@ from lab.chiasmus import (
     stem,
     units_of,
 )
-from metadata.config import load
+from metadata import config
 
-CFG = load()
+CFG = config.load()
 
 
 def filler(n: int, seed: int = 1) -> list[str]:
@@ -91,3 +91,30 @@ def test_parallel_mode_counts_the_same_order_not_the_inverted() -> None:
     for p, k in zip([22, 24, 27], reversed(keys), strict=True):  # A B C ... C B A
         t[p] = k
     assert candidates(t, 15, 1, 3, 2) and not candidates(t, 15, 1, 3, 2, parallel=True)
+
+
+def test_published_passage_is_located_by_its_shortest_span() -> None:
+    from lab.chiasmus import locate
+
+    text = "Then he knoweth all things; and not any thing save he know it. Save he know it."
+    a, b = locate(text, "he knoweth all things", "save he know it")
+    assert text[a:b].lower().startswith("he knoweth") and text[a:b].endswith("save he know it")
+    assert "Save he know it." not in text[a:b]
+    assert locate(text, "not there", "save he know it") is None
+
+
+def test_own_scale_holds_half_the_passage() -> None:
+    from lab.chiasmus import own_scale
+
+    assert own_scale(10, [15, 40, 150, 400]) == 15
+    assert own_scale(42, [15, 40, 150, 400]) == 40
+    assert own_scale(406, [15, 40, 150, 400]) == 400
+    assert own_scale(5000, [15, 40, 150, 400]) == 400
+
+
+def test_every_published_item_is_located() -> None:
+    from lab.chiasmus import published_streams
+
+    got = published_streams(CFG)
+    assert len(got) == len(CFG["lab"]["chiasmus"]["published"])
+    assert not [k for k, v in got.items() if "not_attempted" in v]

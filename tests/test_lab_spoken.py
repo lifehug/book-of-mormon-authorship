@@ -121,3 +121,20 @@ def test_windows_equal_size_and_too_short():
     assert len(ws) == 2 and all(len(x) == 50 for x in ws)
     assert spoken.target_marks(w[:10], T) == "too short (10 words)"
     assert spoken.target_marks(None, T).startswith("not attempted")
+
+
+def test_reading_letters_and_creators() -> None:
+    from lab.spoken import author_key, parse_letter
+
+    assert parse_letter("A") == "A"
+    assert parse_letter("**C**") == "C"
+    assert parse_letter("The answer is B") is None
+    assert author_key({"creator": "Crisp, Stephen, 1628-1692"}) == "crisp, stephen"
+    assert author_key({"creator": ["Story, Thomas, 1662?-1742"]}) == "story, thomas"
+
+
+def test_boot_auc_brackets_the_auc() -> None:
+    from lab.spoken import boot_auc
+
+    r = boot_auc([1.0, 2.0, 3.0, 4.0], [0.0, 0.5, 2.5, 1.5], 200, 1)
+    assert r["lo"] <= r["auc"] <= r["hi"]

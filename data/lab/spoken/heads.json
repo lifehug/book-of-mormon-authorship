@@ -1,0 +1,293 @@
+{
+ "first_design": {
+  "label": "simulated judging by an AI model (two models; not a person)",
+  "models": [
+   "sonnet",
+   "opus"
+  ],
+  "design": 1,
+  "davis_known_answer": {
+   "passages": {
+    "helaman_preface": {
+     "sonnet": "C",
+     "opus": "C"
+    },
+    "nephi1_preface": {
+     "sonnet": "C",
+     "opus": "C"
+    },
+    "alma_45_11": {
+     "sonnet": "A",
+     "opus": "A"
+    },
+    "mosiah_7_20_28": {
+     "sonnet": "A",
+     "opus": "A"
+    },
+    "mosiah_9_zeniff": {
+     "sonnet": "A",
+     "opus": "C"
+    }
+   },
+   "outline_found_first_reader": 2,
+   "outline_found_second_reader": 3,
+   "of": 5
+  },
+  "passed": false,
+  "answered_by_both": 273,
+  "of": 273,
+  "kappa_between_models": 0.5463,
+  "groups": {
+   "S2_shorthand_sermons": {
+    "excerpts": 28,
+    "sonnet": {
+     "answered": 28,
+     "counts": {
+      "A": 23,
+      "C": 5
+     },
+     "outline": 0.1786,
+     "outline_taken_up": 0.1786
+    },
+    "opus": {
+     "answered": 28,
+     "counts": {
+      "A": 23,
+      "C": 5
+     },
+     "outline": 0.1786,
+     "outline_taken_up": 0.1786
+    }
+   },
+   "W1_printed_sermons": {
+    "excerpts": 60,
+    "sonnet": {
+     "answered": 60,
+     "counts": {
+      "C": 16,
+      "A": 44
+     },
+     "outline": 0.2667,
+     "outline_taken_up": 0.2667
+    },
+    "opus": {
+     "answered": 60,
+     "counts": {
+      "C": 31,
+      "A": 29
+     },
+     "outline": 0.5167,
+     "outline_taken_up": 0.5167
+    }
+   },
+   "W2_written_prose": {
+    "excerpts": 60,
+    "sonnet": {
+     "answered": 60,
+     "counts": {
+      "A": 52,
+      "C": 8
+     },
+     "outline": 0.1333,
+     "outline_taken_up": 0.1333
+    },
+    "opus": {
+     "answered": 60,
+     "counts": {
+      "A": 40,
+      "C": 18,
+      "B": 2
+     },
+     "outline": 0.3333,
+     "outline_taken_up": 0.3
+    }
+   },
+   "book_of_mormon": {
+    "excerpts": 60,
+    "sonnet": {
+     "answered": 60,
+     "counts": {
+      "C": 5,
+      "A": 54,
+      "B": 1
+     },
+     "outline": 0.1,
+     "outline_taken_up": 0.0833
+    },
+    "opus": {
+     "answered": 60,
+     "counts": {
+      "C": 11,
+      "A": 47,
+      "B": 2
+     },
+     "outline": 0.2167,
+     "outline_taken_up": 0.1833
+    }
+   },
+   "king_james": {
+    "excerpts": 60,
+    "sonnet": {
+     "answered": 60,
+     "counts": {
+      "A": 60
+     },
+     "outline": 0.0,
+     "outline_taken_up": 0.0
+    },
+    "opus": {
+     "answered": 60,
+     "counts": {
+      "A": 54,
+      "C": 5,
+      "B": 1
+     },
+     "outline": 0.1,
+     "outline_taken_up": 0.0833
+    }
+   }
+  }
+ },
+ "second_design": {
+  "label": "simulated judging by an AI model (two models; not a person)",
+  "models": [
+   "sonnet",
+   "opus"
+  ],
+  "design": 2,
+  "davis_known_answer": {
+   "passages": {
+    "helaman_preface": {
+     "sonnet": "B",
+     "opus": "B"
+    },
+    "nephi1_preface": {
+     "sonnet": "B",
+     "opus": "B"
+    },
+    "alma_45_11": {
+     "sonnet": "A",
+     "opus": "A"
+    },
+    "mosiah_7_20_28": {
+     "sonnet": "A",
+     "opus": "A"
+    },
+    "mosiah_9_zeniff": {
+     "sonnet": "A",
+     "opus": "B"
+    }
+   },
+   "outline_found_first_reader": 2,
+   "outline_found_second_reader": 3,
+   "of": 5
+  },
+  "fresh_known_answer": {
+   "found_first_reader": 9,
+   "found_second_reader": 5,
+   "of": 10
+  },
+  "passed": false,
+  "answered_by_both": 283,
+  "of": 283,
+  "kappa_between_models": 0.5509,
+  "groups": {
+   "S2_shorthand_sermons": {
+    "excerpts": 28,
+    "sonnet": {
+     "answered": 28,
+     "counts": {
+      "A": 22,
+      "B": 6
+     },
+     "outline": 0.2143
+    },
+    "opus": {
+     "answered": 28,
+     "counts": {
+      "A": 24,
+      "B": 4
+     },
+     "outline": 0.1429
+    }
+   },
+   "W1_printed_sermons": {
+    "excerpts": 60,
+    "sonnet": {
+     "answered": 60,
+     "counts": {
+      "B": 29,
+      "A": 31
+     },
+     "outline": 0.4833
+    },
+    "opus": {
+     "answered": 60,
+     "counts": {
+      "B": 19,
+      "A": 41
+     },
+     "outline": 0.3167
+    }
+   },
+   "W2_written_prose": {
+    "excerpts": 60,
+    "sonnet": {
+     "answered": 60,
+     "counts": {
+      "A": 49,
+      "B": 11
+     },
+     "outline": 0.1833
+    },
+    "opus": {
+     "answered": 60,
+     "counts": {
+      "A": 47,
+      "B": 13
+     },
+     "outline": 0.2167
+    }
+   },
+   "book_of_mormon": {
+    "excerpts": 60,
+    "sonnet": {
+     "answered": 60,
+     "counts": {
+      "B": 8,
+      "A": 52
+     },
+     "outline": 0.1333
+    },
+    "opus": {
+     "answered": 60,
+     "counts": {
+      "B": 12,
+      "A": 48
+     },
+     "outline": 0.2
+    }
+   },
+   "king_james": {
+    "excerpts": 60,
+    "sonnet": {
+     "answered": 60,
+     "counts": {
+      "A": 60
+     },
+     "outline": 0.0
+    },
+    "opus": {
+     "answered": 60,
+     "counts": {
+      "A": 55,
+      "B": 5
+     },
+     "outline": 0.0833
+    }
+   }
+  }
+ },
+ "config_sha256": "d5fc58d9097b1f1a10722658f8073b2cc5899ddd62c4ac54e5c9c82b08afcfb2",
+ "git_commit": "e90da60"
+}

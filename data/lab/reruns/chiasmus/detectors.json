@@ -1,0 +1,1069 @@
+{
+ "settings": {
+  "spacy_model": "en_core_web_md",
+  "dn_train": "annotated0t16M_i_0t16J.xml",
+  "dn_test": "annotated16t24M_i_16t24J.xml",
+  "dn_window": 30,
+  "schneider_window": 20,
+  "schneider_pos_blacklist": [
+   "SPACE",
+   "PUNCT",
+   "PROPN",
+   "DET"
+  ],
+  "schneider_c": 1.0,
+  "detector_auc_bar": 0.8,
+  "detector_words": 10000,
+  "schneider_blocks": 20,
+  "schneider_blocks_library": 4,
+  "schneider_block_words": 500,
+  "top": 10
+ },
+ "check": {
+  "annotations": {
+   "train": {
+    "items": 204,
+    "true": 31,
+    "unmatched": 13
+   },
+   "test": {
+    "items": 515,
+    "true": 13,
+    "unmatched": 39
+   }
+  },
+  "dubremetz_nivre": {
+   "train": {
+    "auc": 0.9523,
+    "average_precision": 0.753
+   },
+   "test": {
+    "auc": 0.9118,
+    "average_precision": 0.5611
+   },
+   "threshold_from_train": {
+    "threshold": 0.04584334462381906,
+    "f1": 0.7458,
+    "precision": 0.6667,
+    "recall": 0.8462
+   },
+   "test_at_threshold": {
+    "true_found": 10,
+    "of_true": 13,
+    "false_above": 19,
+    "precision": 0.3448
+   },
+   "published_average_precision_2015": 0.61,
+   "passed": true
+  },
+  "schneider": {
+   "train": {
+    "auc": 0.9758,
+    "average_precision": 0.8211
+   },
+   "test": {
+    "auc": 0.9821,
+    "average_precision": 0.6632
+   },
+   "threshold_from_train": {
+    "threshold": 1.0503519242962858,
+    "f1": 0.8214,
+    "precision": 0.7667,
+    "recall": 0.8846
+   },
+   "test_at_threshold": {
+    "true_found": 10,
+    "of_true": 13,
+    "false_above": 12,
+    "precision": 0.4545
+   },
+   "features": 33,
+   "passed": true
+  }
+ },
+ "texts": {
+  "book_of_mormon": {
+   "words": 268326,
+   "dn_candidates_pairs": 96199,
+   "dn_above": 19,
+   "sch_on_dn_above": 85,
+   "sch_on_dn_per_10k": 3.1678,
+   "dn_blocks_per_10k": [
+    0.0,
+    1.0,
+    0.0,
+    3.0,
+    1.0,
+    8.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "sch_words": 9999,
+   "sch_candidates_pairs": 10507,
+   "sch_above": 995,
+   "dn_per_10k": 0.7081,
+   "sch_per_10k": 995.0995,
+   "dn_top": [
+    {
+     "score": 0.9977,
+     "unit": "p1351",
+     "words": [
+      "Coriantumr",
+      "Shiz",
+      "Shiz",
+      "Coriantumr"
+     ]
+    },
+    {
+     "score": 0.8343,
+     "unit": "p525",
+     "words": [
+      "husbands",
+      "wives",
+      "wives",
+      "husbands"
+     ]
+    },
+    {
+     "score": 0.4749,
+     "unit": "p459",
+     "words": [
+      "Ephraim",
+      "Judah",
+      "Judah",
+      "Ephraim"
+     ]
+    },
+    {
+     "score": 0.3961,
+     "unit": "p436",
+     "words": [
+      "bitter",
+      "sweet",
+      "sweet",
+      "bitter"
+     ]
+    },
+    {
+     "score": 0.3961,
+     "unit": "p436",
+     "words": [
+      "darkness",
+      "light",
+      "light",
+      "darkness"
+     ]
+    },
+    {
+     "score": 0.2656,
+     "unit": "p552",
+     "words": [
+      "first",
+      "last",
+      "last",
+      "first"
+     ]
+    },
+    {
+     "score": 0.2457,
+     "unit": "p525",
+     "words": [
+      "wives",
+      "husbands",
+      "husbands",
+      "wives"
+     ]
+    },
+    {
+     "score": 0.2412,
+     "unit": "p292",
+     "words": [
+      "last",
+      "first",
+      "first",
+      "last"
+     ]
+    },
+    {
+     "score": 0.187,
+     "unit": "p944",
+     "words": [
+      "soul",
+      "body",
+      "body",
+      "soul"
+     ]
+    },
+    {
+     "score": 0.1746,
+     "unit": "p436",
+     "words": [
+      "evil",
+      "good",
+      "good",
+      "evil"
+     ]
+    }
+   ],
+   "sch_top": [
+    {
+     "score": 5.9921,
+     "unit": "p678",
+     "words": [
+      "mortal",
+      "immortality",
+      "corruption",
+      "incorruption"
+     ]
+    },
+    {
+     "score": 4.8939,
+     "unit": "p1339",
+     "words": [
+      "horses",
+      "asses",
+      "elephants",
+      "cureloms"
+     ]
+    },
+    {
+     "score": 4.7732,
+     "unit": "p523",
+     "words": [
+      "hearts",
+      "wives",
+      "confidence",
+      "children"
+     ]
+    },
+    {
+     "score": 4.6457,
+     "unit": "p1165",
+     "words": [
+      "hast",
+      "life",
+      "hath",
+      "will"
+     ]
+    },
+    {
+     "score": 4.6304,
+     "unit": "p950",
+     "words": [
+      "people",
+      "breast",
+      "plates",
+      "arm"
+     ]
+    },
+    {
+     "score": 4.515,
+     "unit": "p738",
+     "words": [
+      "committing",
+      "whoredoms",
+      "manner",
+      "iniquities"
+     ]
+    },
+    {
+     "score": 4.4608,
+     "unit": "p615",
+     "words": [
+      "place",
+      "you",
+      "you",
+      "paths"
+     ]
+    },
+    {
+     "score": 4.3475,
+     "unit": "p1339",
+     "words": [
+      "man",
+      "more",
+      "especially",
+      "cureloms"
+     ]
+    },
+    {
+     "score": 4.1866,
+     "unit": "p738",
+     "words": [
+      "plundering",
+      "committing",
+      "whoredoms",
+      "manner"
+     ]
+    },
+    {
+     "score": 4.066,
+     "unit": "p613",
+     "words": [
+      "suffered",
+      "speak",
+      "commanded",
+      "declare"
+     ]
+    }
+   ]
+  },
+  "king_james_all": {
+   "words": 791671,
+   "dn_candidates_pairs": 310571,
+   "dn_above": 120,
+   "sch_on_dn_above": 271,
+   "sch_on_dn_per_10k": 3.4231,
+   "dn_blocks_per_10k": [
+    2.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    8.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    36.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.0,
+    3.0,
+    5.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    19.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    6.0,
+    0.0,
+    0.0,
+    2.0,
+    0.0,
+    0.0,
+    1.0,
+    7.0,
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    3.0
+   ],
+   "sch_words": 9999,
+   "sch_candidates_pairs": 10764,
+   "sch_above": 1069,
+   "dn_per_10k": 1.5158,
+   "sch_per_10k": 1069.1069,
+   "dn_top": [
+    {
+     "score": 0.9347,
+     "unit": "2 Kings 14:6",
+     "words": [
+      "fathers",
+      "children",
+      "children",
+      "fathers"
+     ]
+    },
+    {
+     "score": 0.8343,
+     "unit": "Leviticus 27:10",
+     "words": [
+      "good",
+      "bad",
+      "bad",
+      "good"
+     ]
+    },
+    {
+     "score": 0.7729,
+     "unit": "1 Corinthians 7:14",
+     "words": [
+      "husband",
+      "wife",
+      "wife",
+      "husband"
+     ]
+    },
+    {
+     "score": 0.7219,
+     "unit": "Luke 12:53",
+     "words": [
+      "mother",
+      "daughter",
+      "daughter",
+      "mother"
+     ]
+    },
+    {
+     "score": 0.6262,
+     "unit": "1 Corinthians 11:11",
+     "words": [
+      "man",
+      "woman",
+      "woman",
+      "man"
+     ]
+    },
+    {
+     "score": 0.5942,
+     "unit": "Luke 12:53",
+     "words": [
+      "mother",
+      "daughter",
+      "daughter",
+      "mother"
+     ]
+    },
+    {
+     "score": 0.5599,
+     "unit": "John 17:10",
+     "words": [
+      "mine",
+      "thine",
+      "thine",
+      "mine"
+     ]
+    },
+    {
+     "score": 0.5135,
+     "unit": "Deuteronomy 24:16",
+     "words": [
+      "fathers",
+      "children",
+      "children",
+      "fathers"
+     ]
+    },
+    {
+     "score": 0.4749,
+     "unit": "Isaiah 11:13",
+     "words": [
+      "Ephraim",
+      "Judah",
+      "Judah",
+      "Ephraim"
+     ]
+    },
+    {
+     "score": 0.4432,
+     "unit": "Nehemiah 12:11",
+     "words": [
+      "begat",
+      "Jonathan",
+      "Jonathan",
+      "begat"
+     ]
+    }
+   ],
+   "sch_top": [
+    {
+     "score": 5.5553,
+     "unit": "Genesis 1:11",
+     "words": [
+      "grass",
+      "herb",
+      "seed",
+      "fruit"
+     ]
+    },
+    {
+     "score": 5.4057,
+     "unit": "2 Chronicles 32:7",
+     "words": [
+      "that",
+      "him",
+      "there",
+      "us"
+     ]
+    },
+    {
+     "score": 5.2803,
+     "unit": "Ephesians 5:23",
+     "words": [
+      "husband",
+      "head",
+      "wife",
+      "head"
+     ]
+    },
+    {
+     "score": 5.2122,
+     "unit": "Psalms 119:105",
+     "words": [
+      "lamp",
+      "feet",
+      "light",
+      "path"
+     ]
+    },
+    {
+     "score": 4.8815,
+     "unit": "Isaiah 23:8",
+     "words": [
+      "city",
+      "merchants",
+      "princes",
+      "traffickers"
+     ]
+    },
+    {
+     "score": 4.8402,
+     "unit": "Job 33:17",
+     "words": [
+      "pride",
+      "man",
+      "soul",
+      "pit"
+     ]
+    },
+    {
+     "score": 4.7492,
+     "unit": "Hosea 7:3",
+     "words": [
+      "king",
+      "wickedness",
+      "princes",
+      "lies"
+     ]
+    },
+    {
+     "score": 4.7051,
+     "unit": "Genesis 1:11",
+     "words": [
+      "grass",
+      "herb",
+      "seed",
+      "tree"
+     ]
+    },
+    {
+     "score": 4.701,
+     "unit": "Job 33:18",
+     "words": [
+      "soul",
+      "pit",
+      "life",
+      "sword"
+     ]
+    },
+    {
+     "score": 4.6894,
+     "unit": "Matthew 18:25",
+     "words": [
+      "wife",
+      "all",
+      "he",
+      "payment"
+     ]
+    }
+   ]
+  }
+ },
+ "groups": {
+  "bible_style": {
+   "n": 25,
+   "dn": {
+    "pooled_per_10k": 0.3414,
+    "quantiles": {
+     "5": 0.0,
+     "25": 0.0,
+     "50": 0.0,
+     "75": 0.9739,
+     "90": 1.0532,
+     "97.5": 1.1769
+    }
+   },
+   "sch": {
+    "pooled_per_10k": 1152.5763,
+    "quantiles": {
+     "5": 815.4077,
+     "25": 900.4502,
+     "50": 1120.5603,
+     "75": 1390.6953,
+     "90": 1570.7854,
+     "97.5": 2046.023
+    }
+   },
+   "sch_on_dn": {
+    "pooled_per_10k": 1.1948,
+    "quantiles": {
+     "5": 0.0,
+     "25": 0.0,
+     "50": 1.0364,
+     "75": 2.0375,
+     "90": 2.4384,
+     "97.5": 4.2127
+    }
+   }
+  },
+  "book_of_mormon": {
+   "n": 1,
+   "dn": {
+    "pooled_per_10k": 0.7081,
+    "quantiles": {
+     "5": 0.7081,
+     "25": 0.7081,
+     "50": 0.7081,
+     "75": 0.7081,
+     "90": 0.7081,
+     "97.5": 0.7081
+    }
+   },
+   "sch": {
+    "pooled_per_10k": 995.0995,
+    "quantiles": {
+     "5": 995.0995,
+     "25": 995.0995,
+     "50": 995.0995,
+     "75": 995.0995,
+     "90": 995.0995,
+     "97.5": 995.0995
+    }
+   },
+   "sch_on_dn": {
+    "pooled_per_10k": 3.1678,
+    "quantiles": {
+     "5": 3.1678,
+     "25": 3.1678,
+     "50": 3.1678,
+     "75": 3.1678,
+     "90": 3.1678,
+     "97.5": 3.1678
+    }
+   }
+  },
+  "joseph_smith": {
+   "n": 12,
+   "dn": {
+    "pooled_per_10k": 5.3603,
+    "quantiles": {
+     "5": 0.0,
+     "25": 1.0276,
+     "50": 1.9376,
+     "75": 3.2041,
+     "90": 22.1953,
+     "97.5": 22.8263
+    }
+   },
+   "sch": {
+    "pooled_per_10k": 1351.926,
+    "quantiles": {
+     "5": 605.3027,
+     "25": 1035.5178,
+     "50": 1460.7304,
+     "75": 1740.8704,
+     "90": 1910.9555,
+     "97.5": 2006.003
+    }
+   },
+   "sch_on_dn": {
+    "pooled_per_10k": 4.7755,
+    "quantiles": {
+     "5": 0.0,
+     "25": 3.0829,
+     "50": 5.3402,
+     "75": 6.6472,
+     "90": 8.3005,
+     "97.5": 9.0799
+    }
+   }
+  },
+  "king_james": {
+   "n": 1,
+   "dn": {
+    "pooled_per_10k": 1.5158,
+    "quantiles": {
+     "5": 1.5158,
+     "25": 1.5158,
+     "50": 1.5158,
+     "75": 1.5158,
+     "90": 1.5158,
+     "97.5": 1.5158
+    }
+   },
+   "sch": {
+    "pooled_per_10k": 1069.1069,
+    "quantiles": {
+     "5": 1069.1069,
+     "25": 1069.1069,
+     "50": 1069.1069,
+     "75": 1069.1069,
+     "90": 1069.1069,
+     "97.5": 1069.1069
+    }
+   },
+   "sch_on_dn": {
+    "pooled_per_10k": 3.4231,
+    "quantiles": {
+     "5": 3.4231,
+     "25": 3.4231,
+     "50": 3.4231,
+     "75": 3.4231,
+     "90": 3.4231,
+     "97.5": 3.4231
+    }
+   }
+  },
+  "library": {
+   "n": 360,
+   "dn": {
+    "pooled_per_10k": 0.2943,
+    "quantiles": {
+     "5": 0.0,
+     "25": 0.0,
+     "50": 0.0,
+     "75": 0.0,
+     "90": 1.0319,
+     "97.5": 2.0896
+    }
+   },
+   "sch": {
+    "pooled_per_10k": 1235.5761,
+    "quantiles": {
+     "5": 610.3052,
+     "25": 920.4602,
+     "50": 1175.5878,
+     "75": 1430.7154,
+     "90": 1725.8629,
+     "97.5": 2156.078
+    }
+   },
+   "sch_on_dn": {
+    "pooled_per_10k": 1.2523,
+    "quantiles": {
+     "5": 0.0,
+     "25": 0.0,
+     "50": 1.0217,
+     "75": 2.0346,
+     "90": 3.0716,
+     "97.5": 4.5387
+    }
+   }
+  }
+ },
+ "percentiles_in_library": {
+  "book_of_mormon": {
+   "dn": 81.4,
+   "sch": 30.0,
+   "sch_on_dn": 92.2,
+   "dn_blocks": {
+    "blocks": 26,
+    "library_p90": 1.0319,
+    "library_p975": 2.0896,
+    "share_above_p90": 0.0769,
+    "share_above_p975": 0.0769,
+    "share_with_none": 0.6538,
+    "library_share_with_none": 0.8139
+   }
+  },
+  "king_james_all": {
+   "dn": 96.4,
+   "sch": 37.8,
+   "sch_on_dn": 93.6,
+   "dn_blocks": {
+    "blocks": 79,
+    "library_p90": 1.0319,
+    "library_p975": 2.0896,
+    "share_above_p90": 0.1772,
+    "share_above_p975": 0.1139,
+    "share_with_none": 0.5823,
+    "library_share_with_none": 0.8139
+   }
+  }
+ },
+ "sets_the_book_apart": {
+  "dn": false,
+  "sch": false
+ },
+ "named": {
+  "joseph_smith/js-1828-1829-revelations": {
+   "words": 9393,
+   "dn_per_10k": 2.1292,
+   "sch_per_10k": 1345.6728,
+   "sch_on_dn_per_10k": 3.1939
+  },
+  "joseph_smith/js-journal-1832-1834": {
+   "words": 7080,
+   "dn_per_10k": 1.4124,
+   "sch_per_10k": 605.3027,
+   "sch_on_dn_per_10k": 0.0
+  },
+  "joseph_smith/js-letterbook-1": {
+   "words": 9754,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 1035.5178,
+   "sch_on_dn_per_10k": 4.1009
+  },
+  "joseph_smith/revelations-later-1830": {
+   "words": 7522,
+   "dn_per_10k": 2.6589,
+   "sch_per_10k": 1740.8704,
+   "sch_on_dn_per_10k": 6.6472
+  },
+  "joseph_smith/revelations-later-1831": {
+   "words": 9389,
+   "dn_per_10k": 1.0651,
+   "sch_per_10k": 2006.003,
+   "sch_on_dn_per_10k": 6.3905
+  },
+  "joseph_smith/revelations-later-1832": {
+   "words": 9638,
+   "dn_per_10k": 22.8263,
+   "sch_per_10k": 1910.9555,
+   "sch_on_dn_per_10k": 8.3005
+  },
+  "joseph_smith/revelations-later-1833": {
+   "words": 9363,
+   "dn_per_10k": 3.2041,
+   "sch_per_10k": 1560.7804,
+   "sch_on_dn_per_10k": 5.3402
+  },
+  "joseph_smith/revelations-later-1834": {
+   "words": 5161,
+   "dn_per_10k": 1.9376,
+   "sch_per_10k": 1365.6828,
+   "sch_on_dn_per_10k": 5.8128
+  },
+  "joseph_smith/dictated-abraham_1842": {
+   "words": 6293,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 735.3677,
+   "sch_on_dn_per_10k": 1.5891
+  },
+  "joseph_smith/dictated-ot_revision_1": {
+   "words": 9912,
+   "dn_per_10k": 22.1953,
+   "sch_per_10k": 1580.7904,
+   "sch_on_dn_per_10k": 9.0799
+  },
+  "joseph_smith/dictated-ot_revision_2": {
+   "words": 9371,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 875.4377,
+   "sch_on_dn_per_10k": 2.1342
+  },
+  "joseph_smith/js-letters-1829-1833-all": {
+   "words": 9731,
+   "dn_per_10k": 1.0276,
+   "sch_per_10k": 1460.7304,
+   "sch_on_dn_per_10k": 3.0829
+  },
+  "bible_style/bible_style/americanrevoluti00snow": {
+   "words": 9421,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 1150.5753,
+   "sch_on_dn_per_10k": 0.0
+  },
+  "bible_style/bible_style/bib_fict_4103140": {
+   "words": 9495,
+   "dn_per_10k": 1.0532,
+   "sch_per_10k": 1270.6353,
+   "sch_on_dn_per_10k": 4.2127
+  },
+  "bible_style/bible_style/bim_eighteenth-century_the-chronicle-of-the-kin_dodsley-robert_1741": {
+   "words": 7055,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 815.4077,
+   "sch_on_dn_per_10k": 1.4174
+  },
+  "bible_style/bible_style/bookofnullificat00char": {
+   "words": 9704,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 1120.5603,
+   "sch_on_dn_per_10k": 1.0305
+  },
+  "bible_style/bible_style/chroniclesoferib02ocon": {
+   "words": 9649,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 1205.6028,
+   "sch_on_dn_per_10k": 1.0364
+  },
+  "bible_style/bible_style/firstbooknapole00gruagoog": {
+   "words": 9490,
+   "dn_per_10k": 1.0537,
+   "sch_per_10k": 1735.8679,
+   "sch_on_dn_per_10k": 1.0537
+  },
+  "bible_style/bible_style/firstbookofameri00unse": {
+   "words": 9657,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 1560.7804,
+   "sch_on_dn_per_10k": 2.071
+  },
+  "bible_style/wordtree/Chronicles of Andrew - Jesse Denson - 1815": {
+   "words": 8112,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 1435.7179,
+   "sch_on_dn_per_10k": 1.2327
+  },
+  "bible_style/wordtree/History of Anti-Christ - Elias Smith - 1811": {
+   "words": 9860,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 895.4477,
+   "sch_on_dn_per_10k": 0.0
+  },
+  "bible_style/wordtree/The American Revolution - Richard Snowden - 1802": {
+   "words": 9739,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 950.4752,
+   "sch_on_dn_per_10k": 3.0804
+  },
+  "bible_style/wordtree/The Chronicle of the Kings of England, 1st Book - Robert Dodsley - 1744": {
+   "words": 8497,
+   "dn_per_10k": 1.1769,
+   "sch_per_10k": 1090.5453,
+   "sch_on_dn_per_10k": 2.3538
+  },
+  "bible_style/wordtree/The Chronicle of the Kings of England, 2nd Book - Robert Dodsley - 1744": {
+   "words": 8202,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 220.1101,
+   "sch_on_dn_per_10k": 2.4384
+  },
+  "bible_style/wordtree/The Conquest of Canaan - Timothy Dwight - 1785": {
+   "words": 9849,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 2046.023,
+   "sch_on_dn_per_10k": 0.0
+  },
+  "bible_style/wordtree/The Epistles of Ignatius and Polycarp - 1827": {
+   "words": 9503,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 1165.5828,
+   "sch_on_dn_per_10k": 0.0
+  },
+  "bible_style/wordtree/The First Book of Napoleon - 1809": {
+   "words": 9587,
+   "dn_per_10k": 1.0431,
+   "sch_per_10k": 1570.7854,
+   "sch_on_dn_per_10k": 1.0431
+  },
+  "bible_style/wordtree/The First Book of Napoleon - 1809b": {
+   "words": 9666,
+   "dn_per_10k": 1.0346,
+   "sch_per_10k": 1390.6953,
+   "sch_on_dn_per_10k": 1.0346
+  },
+  "bible_style/wordtree/The First Book of the American Chronicles - John Leacock - 1775": {
+   "words": 9816,
+   "dn_per_10k": 1.0187,
+   "sch_per_10k": 1210.6053,
+   "sch_on_dn_per_10k": 2.0375
+  },
+  "bible_style/wordtree/The Late War - Gilbert Hunt - 1816": {
+   "words": 8715,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 920.4602,
+   "sch_on_dn_per_10k": 0.0
+  },
+  "bible_style/wordtree/The Late War - Gilbert Hunt - 1817 (archive.org)": {
+   "words": 9198,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 1105.5528,
+   "sch_on_dn_per_10k": 0.0
+  },
+  "bible_style/wordtree/The Late War - Gilbert Hunt - 1819": {
+   "words": 8737,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 845.4227,
+   "sch_on_dn_per_10k": 0.0
+  },
+  "bible_style/wordtree/True Relation of the Holy War - 1806": {
+   "words": 9775,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 860.4302,
+   "sch_on_dn_per_10k": 2.046
+  },
+  "bible_style/eri/institutional_books:32044086799061": {
+   "words": 10541,
+   "dn_per_10k": 0.9487,
+   "sch_per_10k": 965.4827,
+   "sch_on_dn_per_10k": 0.9487
+  },
+  "bible_style/eri/institutional_books:32044090306911": {
+   "words": 9959,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 890.4452,
+   "sch_on_dn_per_10k": 2.0082
+  },
+  "bible_style/eri/internet_archive:chronicleseri00ocogoog": {
+   "words": 10268,
+   "dn_per_10k": 0.9739,
+   "sch_per_10k": 900.4502,
+   "sch_on_dn_per_10k": 0.9739
+  },
+  "bible_style/eri/internet_archive:chronicleserior01ocogoog": {
+   "words": 9855,
+   "dn_per_10k": 0.0,
+   "sch_per_10k": 1490.7454,
+   "sch_on_dn_per_10k": 0.0
+  }
+ },
+ "config_sha256": "2faecaf6c071820f3fb47cd4f136bdae48f4186f6690c681cc632edcbdbc17ec",
+ "commit": "e9ae92ae408a68781dca1db7cc6b3fc34891a2b3"
+}

@@ -1945,6 +1945,422 @@ lab:                              # the research lab (exploratory tooling; reads
     famous_bom:                    # 1830 paragraph numbers (seq), first and last
       alma_36: [927, 929]
       alma_41: [945, 945]
+    # BOM-107 What's left (2026-12-04; card lab/owner/2026-12-04-chiasmus-published-and-detectors; exploratory)
+    published_rare: 0.05           # a published chiasm is "rare" when at most this share of library passages of its length reach its depth
+    published:                     # every passage-level chiasm in Welch 1969, Welch 1995, Welch 2002 (Echoes and Evidences), Parry 2020; levels as each source displays them (null: not stated); bom: opening and closing phrase in the 1830 text (shortest span)
+      nephi2_29_13: {ref: "2 Nephi 29:13", sources: [welch1969], levels: {welch1969: 3}, bom: ["the Jews shall have the words of the Nephites", "lost tribes of Israel shall have the words of the Nephites and the Jews"]}
+      mosiah_3_18_19: {ref: "Mosiah 3:18-19", sources: [welch1969, welch1995, parry2020], levels: {welch1969: 7, welch1995: null, parry2020: 6}, bom: ["men drinketh damnation to their own souls", "becometh as a child submissive meek humble"]}
+      mosiah_5_10_12: {ref: "Mosiah 5:10-12", sources: [welch1969], levels: {welch1969: 6}, bom: ["whosoever shall not take upon them the name of Christ", "the name by which he shall call you"]}
+      nephi1_15_9_11: {ref: "1 Nephi 15:9-11", sources: [welch1969], levels: {welch1969: 4}, bom: ["we have not for the Lord maketh no such thing known unto us", "these things shall be made known unto you"]}
+      nephi1_17_36_39: {ref: "1 Nephi 17:36-39", sources: [welch1969], levels: {welch1969: 2}, bom: ["the Lord hath created the earth that it should be inhabited", "the earth is his footstool"]}
+      nephi2_27_1_5: {ref: "2 Nephi 26:33-27:5", sources: [welch1969], levels: {welch1969: 4}, bom: ["both Jew and Gentile but behold in the last days", "the seers hath he covered because of your iniquities"]}
+      alma_41_13_15: {ref: "Alma 41:13-15", sources: [welch1969, welch1995], levels: {welch1969: 5, welch1995: null}, bom: ["the meaning of the word restoration is to bring back", "justifieth him not at all"]}
+      alma_36: {ref: "Alma 36", sources: [welch1969, welch1995, welch2002], levels: {welch1969: 10, welch1995: null, welch2002: null}, bom_seq: [927, 929]}
+      helaman_6_7_13: {ref: "Helaman 6:7-13", sources: [welch1995, welch2002], levels: {welch1995: null, welch2002: 5}, bom: ["there was peace in all the land", "the sixty and fourth year did pass away in peace"]}
+      helaman_6_10: {ref: "Helaman 6:10", sources: [welch1995, welch2002], levels: {welch1995: null, welch2002: 5}, bom: ["now the land south was called Lehi", "and Lehi into the land south"]}
+      nephi2_9_20: {ref: "2 Nephi 9:20", sources: [parry2020], levels: {parry2020: 2}, bom: ["for he knoweth all things", "save he know it"]}
+      alma_34_10: {ref: "Alma 34:10", sources: [parry2020], levels: {parry2020: 3}, bom: ["there should be a great and last sacrifice", "an infinite and an eternal sacrifice"]}
+      mosiah_2_5_6: {ref: "Mosiah 2:5-6", sources: [parry2020], levels: {parry2020: 4}, bom: ["when they came up to the temple", "round about the temple"]}
+      isaiah_5_20: {ref: "Isaiah 5:20", sources: [parry2020], levels: {parry2020: 2}, kjv: [ISA, 5, 20, 20]}
+      isaiah_6_10: {ref: "Isaiah 6:10", sources: [parry2020], levels: {parry2020: 3}, kjv: [ISA, 6, 10, 10]}
+      isaiah_60_1_3: {ref: "Isaiah 60:1-3", sources: [welch1969, parry2020], levels: {welch1969: 7, parry2020: 7}, kjv: [ISA, 60, 1, 3]}
+      isaiah_55_8: {ref: "Isaiah 55:8", sources: [welch1969], levels: {welch1969: 2}, kjv: [ISA, 55, 8, 8]}
+      isaiah_9_21: {ref: "Isaiah 9:21", sources: [welch1995], levels: {welch1995: 2}, kjv: [ISA, 9, 21, 21]}
+      matthew_10_39: {ref: "Matthew 10:39", sources: [welch1969, welch1995], levels: {welch1969: 2, welch1995: null}, kjv: [MAT, 10, 39, 39]}
+      matthew_13_13_18: {ref: "Matthew 13:13-18", sources: [welch1969], levels: {welch1969: 8}, kjv: [MAT, 13, 13, 18]}
+      matthew_19_30: {ref: "Matthew 19:30", sources: [welch1995], levels: {welch1995: null}, kjv: [MAT, 19, 30, 30]}
+      matthew_23_12: {ref: "Matthew 23:12", sources: [welch1995], levels: {welch1995: null}, kjv: [MAT, 23, 12, 12]}
+      psalms_3_7_8: {ref: "Psalms 3:7-8", sources: [welch1969], levels: {welch1969: 5}, kjv: [PSA, 3, 7, 8]}
+      psalms_58: {ref: "Psalms 58", sources: [welch1969], levels: {welch1969: 9}, kjv: [PSA, 58, 1, 11]}
+      genesis_7_21_23: {ref: "Genesis 7:21-23", sources: [welch1969, welch1995], levels: {welch1969: 9, welch1995: null}, kjv: [GEN, 7, 21, 23]}
+      genesis_1_27: {ref: "Genesis 1:27", sources: [welch1995], levels: {welch1995: 2}, kjv: [GEN, 1, 27, 27]}
+      genesis_9_6: {ref: "Genesis 9:6", sources: [welch1995], levels: {welch1995: 3}, kjv: [GEN, 9, 6, 6]}
+      leviticus_24_13_23: {ref: "Leviticus 24:13-23", sources: [welch1995], levels: {welch1995: null}, kjv: [LEV, 24, 13, 23]}
+      amos_5_4_6: {ref: "Amos 5:4-6", sources: [welch1969], levels: {welch1969: 4}, kjv: [AMO, 5, 4, 6]}
+      proverbs_1_25: {ref: "Proverbs 1:25", sources: [welch1995], levels: {welch1995: null}, kjv: [PRO, 1, 25, 25]}
+      proverbs_2_2: {ref: "Proverbs 2:2", sources: [welch1995], levels: {welch1995: null}, kjv: [PRO, 2, 2, 2]}
+      proverbs_2_4: {ref: "Proverbs 2:4", sources: [welch1995], levels: {welch1995: null}, kjv: [PRO, 2, 4, 4]}
+      proverbs_3_10: {ref: "Proverbs 3:10", sources: [welch1995], levels: {welch1995: null}, kjv: [PRO, 3, 10, 10]}
+      proverbs_10_4: {ref: "Proverbs 10:4", sources: [welch1995], levels: {welch1995: null}, kjv: [PRO, 10, 4, 4]}
+      proverbs_13_24: {ref: "Proverbs 13:24", sources: [welch1995], levels: {welch1995: null}, kjv: [PRO, 13, 24, 24]}
+      proverbs_23_15_16: {ref: "Proverbs 23:15-16", sources: [welch1995], levels: {welch1995: null}, kjv: [PRO, 23, 15, 16]}
+    parry_anchor_words: 6          # Parry 2007 items: first and last this many words of the 1920 verses locate the passage in the 1830 text
+    parry_length_ratio: [0.7, 1.4] # the 1830 span is used when its length is within this ratio of the 1920 words; else the 1920 words
+    parry2007_refs:                # Parry 2007, Index of Poetic Forms, "chiasmus" (p. 565): all 360 passages, modern chapter and verse
+      - "1 Nephi 1:1-1:3"
+      - "1 Nephi 1:15-1:18"
+      - "1 Nephi 1:20-2:1"
+      - "1 Nephi 2:2-2:5"
+      - "1 Nephi 2:11-2:12"
+      - "1 Nephi 3:3-3:12"
+      - "1 Nephi 3:16-3:22"
+      - "1 Nephi 4:5-4:24"
+      - "1 Nephi 4:32"
+      - "1 Nephi 4:33-4:35"
+      - "1 Nephi 4:38-5:6"
+      - "1 Nephi 5:7-5:9"
+      - "1 Nephi 5:14-5:16"
+      - "1 Nephi 5:17-5:20"
+      - "1 Nephi 6:1-6:2"
+      - "1 Nephi 7:3-7:5"
+      - "1 Nephi 7:13"
+      - "1 Nephi 7:16-7:19"
+      - "1 Nephi 8:8-8:9"
+      - "1 Nephi 8:10-8:12"
+      - "1 Nephi 8:22-8:23"
+      - "1 Nephi 9:3-9:5"
+      - "1 Nephi 11:11"
+      - "1 Nephi 11:16-11:22"
+      - "1 Nephi 11:32"
+      - "1 Nephi 11:34-11:35"
+      - "1 Nephi 12:19"
+      - "1 Nephi 13:16-13:19"
+      - "1 Nephi 13:26"
+      - "1 Nephi 13:29-13:30"
+      - "1 Nephi 13:39-13:42"
+      - "1 Nephi 14:15-14:16"
+      - "1 Nephi 14:20-14:25"
+      - "1 Nephi 15:7-15:12"
+      - "1 Nephi 15:24"
+      - "1 Nephi 15:25"
+      - "1 Nephi 15:33-15:35"
+      - "1 Nephi 16:1-16:3"
+      - "1 Nephi 16:13-16:14"
+      - "1 Nephi 16:28-16:29"
+      - "1 Nephi 17:7"
+      - "1 Nephi 17:13"
+      - "1 Nephi 17:18-17:19"
+      - "1 Nephi 17:31"
+      - "1 Nephi 17:38"
+      - "1 Nephi 17:46"
+      - "1 Nephi 17:48-17:52"
+      - "1 Nephi 18:24"
+      - "1 Nephi 19:13-19:14"
+      - "1 Nephi 20:21"
+      - "1 Nephi 21:1"
+      - "1 Nephi 21:11"
+      - "1 Nephi 21:24-21:25"
+      - "1 Nephi 22:1-22:3"
+      - "1 Nephi 22:25"
+      - "2 Nephi 1:13-1:23"
+      - "2 Nephi 1:28-1:29"
+      - "2 Nephi 2:7"
+      - "2 Nephi 3:1"
+      - "2 Nephi 5:2-5:4"
+      - "2 Nephi 5:16"
+      - "2 Nephi 5:25"
+      - "2 Nephi 6:13"
+      - "2 Nephi 6:14-6:15"
+      - "2 Nephi 6:16-6:17"
+      - "2 Nephi 7:1"
+      - "2 Nephi 8:11"
+      - "2 Nephi 8:15"
+      - "2 Nephi 8:19"
+      - "2 Nephi 9:20"
+      - "2 Nephi 9:28"
+      - "2 Nephi 9:38"
+      - "2 Nephi 9:42"
+      - "2 Nephi 9:44-9:46"
+      - "2 Nephi 11:2-11:8"
+      - "2 Nephi 12:3"
+      - "2 Nephi 12:10-12:19"
+      - "2 Nephi 15:7"
+      - "2 Nephi 15:20"
+      - "2 Nephi 15:25"
+      - "2 Nephi 16:10"
+      - "2 Nephi 17:10-17:12"
+      - "2 Nephi 18:17"
+      - "2 Nephi 19:21"
+      - "2 Nephi 20:20-20:21"
+      - "2 Nephi 20:24"
+      - "2 Nephi 21:4"
+      - "2 Nephi 22:2"
+      - "2 Nephi 24:9-24:18"
+      - "2 Nephi 25:4"
+      - "2 Nephi 25:7"
+      - "2 Nephi 25:15"
+      - "2 Nephi 25:24-25:27"
+      - "2 Nephi 26:1-26:9"
+      - "2 Nephi 27:1-27:4"
+      - "2 Nephi 27:5"
+      - "2 Nephi 28:3"
+      - "2 Nephi 28:16-28:20"
+      - "2 Nephi 28:21"
+      - "2 Nephi 28:32"
+      - "2 Nephi 29:3-29:6"
+      - "2 Nephi 29:13"
+      - "2 Nephi 30:9"
+      - "2 Nephi 32:2"
+      - "Jacob 1:11"
+      - "Jacob 1:14"
+      - "Jacob 2:6-2:10"
+      - "Jacob 3:6"
+      - "Jacob 4:9"
+      - "Jacob 5:7-5:9"
+      - "Jacob 5:46-5:47"
+      - "Jacob 5:61-5:64"
+      - "Jacob 7:19"
+      - "Enos 1:8-1:12"
+      - "Enos 1:13-1:16"
+      - "Jarom 1:1-1:15"
+      - "Omni 1:5-1:7"
+      - "Omni 1:12-1:13"
+      - "Omni 1:14"
+      - "Words of Mormon 1:3-1:11"
+      - "Mosiah 2:5-2:6"
+      - "Mosiah 2:7-2:8"
+      - "Mosiah 2:15-2:16"
+      - "Mosiah 2:25"
+      - "Mosiah 2:26"
+      - "Mosiah 3:1-3:3"
+      - "Mosiah 3:11-3:16"
+      - "Mosiah 3:18-3:19"
+      - "Mosiah 4:6-4:7"
+      - "Mosiah 4:11-4:12"
+      - "Mosiah 4:14-4:15"
+      - "Mosiah 4:18-4:23"
+      - "Mosiah 5:8-5:9"
+      - "Mosiah 5:10-5:12"
+      - "Mosiah 7:4"
+      - "Mosiah 7:7-7:8"
+      - "Mosiah 8:17"
+      - "Mosiah 10:17"
+      - "Mosiah 11:20-11:25"
+      - "Mosiah 11:28"
+      - "Mosiah 12:1-12:8"
+      - "Mosiah 12:19"
+      - "Mosiah 12:24"
+      - "Mosiah 12:25"
+      - "Mosiah 14:7"
+      - "Mosiah 15:20-15:24"
+      - "Mosiah 15:26-15:27"
+      - "Mosiah 15:31"
+      - "Mosiah 16:7-16:8"
+      - "Mosiah 18:1-18:3"
+      - "Mosiah 18:21"
+      - "Mosiah 23:7"
+      - "Mosiah 24:14-24:15"
+      - "Mosiah 24:21"
+      - "Mosiah 26:1-26:3"
+      - "Mosiah 26:21-26:28"
+      - "Mosiah 27:24-27:25"
+      - "Mosiah 27:34"
+      - "Mosiah 28:10-29:2"
+      - "Mosiah 29:20"
+      - "Alma 1:1"
+      - "Alma 2:22"
+      - "Alma 3:6-3:7"
+      - "Alma 5:7-5:9"
+      - "Alma 5:11"
+      - "Alma 5:20-5:25"
+      - "Alma 5:44-5:49"
+      - "Alma 5:62"
+      - "Alma 6:5"
+      - "Alma 7:11-7:13"
+      - "Alma 7:14-7:15"
+      - "Alma 8:4"
+      - "Alma 9:12"
+      - "Alma 9:31-9:32"
+      - "Alma 10:6"
+      - "Alma 10:7-10:11"
+      - "Alma 11:40"
+      - "Alma 12:11-12:17"
+      - "Alma 13:2-13:3"
+      - "Alma 13:6-13:10"
+      - "Alma 14:2-14:3"
+      - "Alma 14:29"
+      - "Alma 15:3"
+      - "Alma 16:1"
+      - "Alma 17:37-17:38"
+      - "Alma 18:6"
+      - "Alma 18:7"
+      - "Alma 18:12-18:14"
+      - "Alma 18:16"
+      - "Alma 18:38"
+      - "Alma 18:39"
+      - "Alma 19:6-19:7"
+      - "Alma 19:13"
+      - "Alma 20:10-20:13"
+      - "Alma 20:26-20:27"
+      - "Alma 25:16"
+      - "Alma 26:29"
+      - "Alma 27:22"
+      - "Alma 29:1-29:7"
+      - "Alma 29:8-29:17"
+      - "Alma 30:4-30:5"
+      - "Alma 30:6-30:12"
+      - "Alma 30:44"
+      - "Alma 30:50-30:52"
+      - "Alma 31:17-31:23"
+      - "Alma 31:31-31:33"
+      - "Alma 32:1"
+      - "Alma 32:5"
+      - "Alma 32:9-32:10"
+      - "Alma 32:12"
+      - "Alma 33:11"
+      - "Alma 34:9"
+      - "Alma 34:10"
+      - "Alma 34:11-34:12"
+      - "Alma 34:13-34:14"
+      - "Alma 34:34"
+      - "Alma 34:36"
+      - "Alma 35:15"
+      - "Alma 36:1-36:30"
+      - "Alma 37:1-37:13"
+      - "Alma 37:21-37:26"
+      - "Alma 37:35"
+      - "Alma 40:23"
+      - "Alma 41:10-41:12"
+      - "Alma 42:5-42:8"
+      - "Alma 42:13"
+      - "Alma 42:14"
+      - "Alma 42:15"
+      - "Alma 43:38"
+      - "Alma 46:15"
+      - "Alma 46:23-46:24"
+      - "Alma 49:2-49:3"
+      - "Alma 49:18-49:19"
+      - "Alma 49:26-49:27"
+      - "Alma 50:14"
+      - "Alma 52:3"
+      - "Alma 52:28-52:31"
+      - "Alma 53:1"
+      - "Alma 53:8-53:9"
+      - "Alma 54:12"
+      - "Alma 56:38"
+      - "Alma 57:25-57:26"
+      - "Alma 60:15-60:16"
+      - "Alma 60:22"
+      - "Alma 61:12-61:13"
+      - "Alma 63:11-63:13"
+      - "Helaman 1:3-1:4"
+      - "Helaman 2:1-2:2"
+      - "Helaman 3:13-3:15"
+      - "Helaman 3:24-3:26"
+      - "Helaman 4:9-4:19"
+      - "Helaman 5:48-5:50"
+      - "Helaman 6:7-6:13"
+      - "Helaman 6:10"
+      - "Helaman 6:15"
+      - "Helaman 6:21-6:26"
+      - "Helaman 7:1-7:3"
+      - "Helaman 7:6-7:9"
+      - "Helaman 7:29"
+      - "Helaman 8:20"
+      - "Helaman 8:27"
+      - "Helaman 10:4-10:5"
+      - "Helaman 10:7"
+      - "Helaman 10:13-10:15"
+      - "Helaman 11:2"
+      - "Helaman 11:5-11:6"
+      - "Helaman 11:21"
+      - "Helaman 12:22-12:23"
+      - "Helaman 13:5-13:9"
+      - "Helaman 13:11"
+      - "Helaman 13:20"
+      - "Helaman 13:24-13:25"
+      - "Helaman 13:27"
+      - "Helaman 14:2-14:8"
+      - "Helaman 14:15-14:17"
+      - "Helaman 14:21-14:22"
+      - "Helaman 14:23"
+      - "Helaman 15:3"
+      - "Helaman 15:10-15:11"
+      - "Helaman 16:2-16:3"
+      - "3 Nephi 1:15"
+      - "3 Nephi 1:25"
+      - "3 Nephi 2:7-2:8"
+      - "3 Nephi 2:14-2:16"
+      - "3 Nephi 4:15"
+      - "3 Nephi 4:24-4:25"
+      - "3 Nephi 5:8"
+      - "3 Nephi 5:24-5:26"
+      - "3 Nephi 6:1-6:2"
+      - "3 Nephi 6:13"
+      - "3 Nephi 6:18"
+      - "3 Nephi 6:20"
+      - "3 Nephi 7:2-7:4"
+      - "3 Nephi 8:10"
+      - "3 Nephi 8:16"
+      - "3 Nephi 9:16-9:17"
+      - "3 Nephi 9:19"
+      - "3 Nephi 10:4-10:5"
+      - "3 Nephi 10:12"
+      - "3 Nephi 11:5-11:8"
+      - "3 Nephi 11:29"
+      - "3 Nephi 12:10-12:12"
+      - "3 Nephi 12:19"
+      - "3 Nephi 12:23-12:25"
+      - "3 Nephi 12:42"
+      - "3 Nephi 13:22"
+      - "3 Nephi 13:24"
+      - "3 Nephi 13:34"
+      - "3 Nephi 15:5-15:9"
+      - "3 Nephi 15:17-15:21"
+      - "3 Nephi 16:20"
+      - "3 Nephi 17:6-17:7"
+      - "3 Nephi 17:12-17:13"
+      - "3 Nephi 17:24"
+      - "3 Nephi 18:22"
+      - "3 Nephi 18:27-18:35"
+      - "3 Nephi 19:2-19:3"
+      - "3 Nephi 20:35"
+      - "3 Nephi 23:3"
+      - "3 Nephi 23:6-23:14"
+      - "3 Nephi 25:1"
+      - "3 Nephi 25:5-25:6"
+      - "3 Nephi 26:16-26:18"
+      - "3 Nephi 27:7-27:9"
+      - "3 Nephi 27:13"
+      - "3 Nephi 27:19"
+      - "3 Nephi 28:1-28:4"
+      - "3 Nephi 28:13-28:14"
+      - "3 Nephi 28:37-28:38"
+      - "4 Nephi 1:31-1:34"
+      - "Mormon 1:16"
+      - "Mormon 2:8"
+      - "Mormon 9:10"
+      - "Mormon 9:13"
+      - "Mormon 9:15"
+      - "Mormon 9:18"
+      - "Mormon 9:19"
+      - "Mormon 9:32-9:33"
+      - "Ether 1:5"
+      - "Ether 1:35"
+      - "Ether 1:38"
+      - "Ether 3:4-3:5"
+      - "Ether 3:19-3:20"
+      - "Ether 6:9"
+      - "Ether 6:14-6:20"
+      - "Ether 10:23"
+      - "Ether 12:7"
+      - "Ether 12:17"
+      - "Ether 12:23-12:25"
+      - "Ether 12:32"
+      - "Ether 13:4-13:6"
+      - "Ether 13:12"
+      - "Moroni 1:2-1:3"
+      - "Moroni 1:4"
+      - "Moroni 2:1-2:3"
+      - "Moroni 7:11"
+      - "Moroni 7:14"
+      - "Moroni 7:27-7:29"
+      - "Moroni 9:22"
+      - "Moroni 10:4-10:5"
+    detectors:                     # part B: two published detectors as a second rule (lab.chiasmus_detectors)
+      spacy_model: en_core_web_md  # tokens, lemmas, tags, parse and vectors (for CoreNLP and German fastText; stated)
+      dn_train: annotated0t16M_i_0t16J.xml   # Dubremetz and Nivre's agreed annotations: training file
+      dn_test: annotated16t24M_i_16t24J.xml  # held-out test file
+      dn_window: 30                # MainS.py: the A pair within this many tokens
+      schneider_window: 20         # find_candidates window_size
+      schneider_pos_blacklist: [SPACE, PUNCT, PROPN, DET]   # as their example run
+      schneider_c: 1.0
+      detector_auc_bar: 0.8        # each port must rank the test file's True items above the rest at least this well
+      detector_words: 10000        # library windows and named texts: the middle this many words
+      schneider_blocks: 20         # Book of Mormon and Bible: this many evenly spaced blocks for Schneider (cubic cost)
+      schneider_blocks_library: 4  # library windows and named texts
+      schneider_block_words: 500
+      top: 10                      # top candidates shown for the Book of Mormon and the Bible (four words, reference)
     workers: 8
   geography:                       # BOM-116 (lab; exploratory): the book's directions and distances against real regions and decoy regions
     seed: 116
@@ -2609,6 +3025,37 @@ lab:                              # the research lab (exploratory tooling; reads
       prophets: [Isaiah, Malachi]
       gospels_acts: [Matthew, Acts]
       epistles_revelation: [Romans, Revelation]
+    # BOM-106 What's left (2026-12-04; card lab/owner/2026-12-04-spoken-whats-left; exploratory)
+    refit_variants:                # (A) refits: marks removed
+      no_repetition_did: [mattr, formula_4gram, recent_3gram, do_rate]
+      no_repetition_did_that: [mattr, formula_4gram, recent_3gram, do_rate, that]
+    bootstrap: 2000                # resamples of windows for the book-against-Bible AUC interval
+    extra_shorthand:               # (B) Internet Archive items by the first card's title rules, not in the library (lab.sources group speech)
+      - bim_eighteenth-century_a-sermon-preachd-januar_sacheverell-henry_1715_0
+      - bim_eighteenth-century_christ-all-in-all-opene_crisp-stephen_1761
+      - bim_eighteenth-century_discourses-delivered-in-_story-thomas_1738
+      - bim_eighteenth-century_discourses-delivered-in-_story-thomas_1744
+      - bim_eighteenth-century_eighteen-sermons-preache_whitefield-george_1771
+      - bim_eighteenth-century_joshuas-resolution-to-s_thompson-jonah_1745
+      - bim_eighteenth-century_scotlands-sin-danger-_williamson-david_1720
+      - bim_eighteenth-century_sermons-preached-by-seve_1775
+      - bim_eighteenth-century_the-harmony-of-divine-an_1723
+      - bim_eighteenth-century_the-privilege-and-duty-o_walker-william_1777
+      - bim_eighteenth-century_two-sermons-and-a-praye_kidd-benjamin_1767
+    reading_words: 250             # (C) second reading: excerpt length, words
+    reading_start: 0.1             # excerpt starts this share into the text (past front matter)
+    reading_models: [sonnet, opus] # first and second (blind) reader; simulated judging by an AI model
+    heads_words: 1000              # (D) Davis's heads: excerpt length, words with their punctuation
+    heads_windows: 60              # excerpts per group
+    heads_known_bar: 4             # at least this many of Davis's five passages read as an announced outline (first reader)
+    heads_fresh: 10                # second design: fresh known positives (printed sermons outside the rate, at a numbered head)
+    heads_fresh_bar: 8             # second design: at least this many read as laying down heads (first reader)
+    heads_davis:                   # Davis 2016 dissertation pp. 167-174: his own passages, by their opening words in the 1830 text
+      helaman_preface: "An account of the Nephites. Their wars and contentions"
+      nephi1_preface: "An account of Lehi and his wife Sariah"
+      alma_45_11: "I perceive that this very people"
+      mosiah_7_20_28: "because of our iniquities and abominations"
+      mosiah_9_zeniff: "THE RECORD OF ZENIFF"
   voice_reference:                 # BOM-100 (lab; exploratory): author models scored against a scripture-voice reference model instead of the base; author models, chunks and recipe are lab.two_voices_alm's
     runs: [masked_small, masked_larger]   # lab.two_voices_alm runs reused (the two doses); each reference model gets that run's dose
     seed: voice_reference          # derive_seed("<alm.train_seed>:<seed>:<run>:<reference>")
