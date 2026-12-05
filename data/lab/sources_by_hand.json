@@ -255,7 +255,7 @@
   "bytes": 1820158,
   "date": "2026-11-29",
   "group": "judaism",
-  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Zohar: Bereshith to Lekh Lekha, tr. Nurho de Manhar (1900–14 / ST edition); 113 files, 1,820,158 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_de_manhar_zohar_bereshith_1900.jsonl",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: The Zohar: Bereshith to Lekh Lekha, tr. Nurho de Manhar (1900\u201314 / ST edition); 113 files, 1,820,158 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_de_manhar_zohar_bereshith_1900.jsonl",
   "path": "data/corpus/lab/sources/judaism/de_manhar_zohar_bereshith_1900",
   "sha256": "8c33a790c5cbd5211415607b89a972aa778060f6e48c18f95e040b43ee810709",
   "state": "fetched",
@@ -387,7 +387,7 @@
   "bytes": 281766,
   "date": "2026-11-29",
   "group": "setting",
-  "note": "fetched by a research agent, 2026-11-29, at the owner's request: Iroquoian Cosmology, J. N. B. Hewitt (1903, ARBAE 21:127–339); 8 files, 281,766 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_hewitt_iroquoian_cosmology_1903.jsonl",
+  "note": "fetched by a research agent, 2026-11-29, at the owner's request: Iroquoian Cosmology, J. N. B. Hewitt (1903, ARBAE 21:127\u2013339); 8 files, 281,766 bytes, kept raw as downloaded; planned as a translation-anachronism / translator-voice control (not yet wired into a test); manifest data/manifests/lab_hewitt_iroquoian_cosmology_1903.jsonl",
   "path": "data/corpus/lab/sources/setting/hewitt_iroquoian_cosmology_1903",
   "sha256": "5977445495e67c9d77b9e16186c303de338e2db5e4c856fa603f57aebfb72dda",
   "state": "fetched",
@@ -1138,6 +1138,18 @@
   "terms": "public domain (1823-1859 newspaper; US pre-1924); NYS Historic Newspapers (NNYLN) scan, free for noncommercial, educational, and research use; site terms bar copying, re-sale, database incorporation, commercial use, or unauthorized mass scraping without NNYLN permission",
   "tests": "BOM-123",
   "url": "https://www.nyshistoricnewspapers.org/lccn/sn84024337/"
+ },
+ "webster1976_becan_pp96_97": {
+  "bytes": 397652,
+  "date": "2026-12-05",
+  "group": "setting",
+  "note": "Screenshot taken by the owner on 2026-12-05 from the Internet Archive lending copy of David L. Webster, Defensive Earthworks at Becan, Campeche, Mexico: Implications for Maya Warfare (MARI Publication 41, Tulane 1976), pages 96-97 (Functional Interpretation / Defensibility), sent in chat. Holds the 'possibly screened by a palisade' (p. 96) and 'possibly a palisade' and 'dry-ditch and parapet type' summary (p. 97).",
+  "path": "data/private/lab/sources/setting/webster1976_becan_pp96-97.webp",
+  "sha256": "650fcfe77291475deaff2e18fb49e602c4358233b1577b4292eb49a10e5486e1",
+  "state": "fetched",
+  "terms": "Copyright Tulane University (MARI Publication 41, 1976); owner's screenshot of a borrowed lending copy; private, never redistributed",
+  "tests": "BOM-115",
+  "url": "https://archive.org/details/bwb_P9-BJX-060"
  },
  "webster_ball_2021_becan": {
   "bytes": 2254963,

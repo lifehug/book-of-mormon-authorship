@@ -5,38 +5,39 @@ everything ahead, never sit waiting). A job monitor (`scripts/jobwatch.py`) repo
 stall or finish at once; an hourly check-in walks this file. Rules: never two heavy GPU jobs on the
 Mac at once; rented GPUs within approvals given; the issue comment carries the next action.
 
-## Where things stand (2026-12-05) — read this first when coming back
+## Where things stand (2026-12-05, 13:00) — read this first when coming back
 
 **Rule (owner, 2026-12-05):** every GitHub issue is closed except (a) issues labelled
-`later-phase` (need a purchase or rented GPU; owner, 2026-12-04: "I am not going to purchase
-books or rent GPU that may be a later phase") and (b) whatever is running now. Each open
-issue's latest comment carries its state and the next action. To see them:
+`later-phase`, which need a purchase or rented GPU *that could change a verdict* (anything that
+couldn't is dropped without mention), and (b) whatever is running now. Each open issue's latest
+comment gives its state and the next action:
 `gh issue list --state open --json number,title,labels --jq '.[] | "\(.number) \(.title) [\(.labels|map(.name)|join(","))]"'`
 
-- **Running:** BOM-108 (#119), the names: done except the Late Period Egyptian names, which
-  wait on the Trismegistos people fetch (tmux `tm_people`, log `logs/lab/sources_tm.log`, about
-  2026-12-19 at its pace on 2026-12-05). Label `running`. BOM-103 closed 2026-12-05 (b173cac).
-  Also running from 2026-12-05 ~10:00 (agents; label `running`): BOM-115 (Becan, Ruppert and
-  Denison 1943), BOM-125 (A Course in Miracles), BOM-117 (Stubbs, Changes in Languages 2025),
-  BOM-116 (Sorenson's Source Book models). Sources the owner supplied that day; 115 should close,
-  the others keep a later-phase item.
-  BOM-101 full-size run approved by the owner 2026-12-05 (one community H100, cap $40, balance
-  $146): an agent trains, brings back every snapshot to `data/corpus/lab/voice_encoder_full/`,
-  terminates the pod, scores on the Mac. If the session is lost: check RunPod for a live pod
-  first (GraphQL `myself { pods }`, token in ~/.config/runpod/token) and stop it if training is
-  done; issue #112 carries the state.
-- **Later phase (open, labelled):** BOM-99, 102, 105, 106, 115, 116, 117, 118, 121, 125, 127
-  (each lists its purchase or GPU item in a "**Later phase.**" paragraph of its section and on
-  its issue), and Part 2, BOM-78 to BOM-86 (GPU, owner's go).
-- **Done and closed:** every other lab test. Write-ups: `paper/blog-tests.md` (one section per
-  test). The public draft page is "Book of Mormon Studies": built by
-  `uv run python paper/studies_page/build.py` into the lifehug.com repo
-  (`~/Workspace/lifehug.com`, branch `book-of-mormon-studies`, draft PR #4, never merged by
-  the AI; publishing is the owner's call). Agent drafts live in `paper/studies_page/drafts/`
-  and go in with `paper/studies_page/splice.py BOM-NNN`.
-- **Writing rules for the page** are in memory and CLAUDE.md: public final-product voice, both
-  audiences, reference notes instead of command blocks, "What's left" means not done, purchases
-  and GPU go under "Later phase".
+- **The page.** The owner is writing the final draft of the lifehug.com "Book of Mormon Studies"
+  page on another machine. Everything needed is in `paper/studies_page/README.md`: where the text
+  lives (`paper/blog-tests.md`), how to build, the lifehug.com branch and draft PR #4, and the
+  owner's writing rules (copied there from the AI's local memory, which other machines don't have).
+  On 2026-12-05: 37 tests, 31 done, 1 partly done, 5 couldn't be tested, 0 not done.
+- **Running: BOM-101 (#112), full-size voice-ignoring encoder.** One Secure H100 SXM on RunPod
+  ($4.39/h, pod `bom101-voice-full`), training since 12:26, 0.8 s a step for 20,000 steps:
+  ends about 17:00, projected about $24. The owner lifted the $40 cap ("just finish"). The driver
+  is `lab.voiceenc_pod` (log `logs/lab/voiceenc_pod/watch.log`, state `state.json`). It brings
+  every snapshot to `data/corpus/lab/voice_encoder_full/` with SHA-256 checks, then terminates the
+  pod. Then `lab.voiceenc_full_eval` scores on the Mac and the BOM-101 section is redrafted.
+  **If the session is lost:** check RunPod for a live pod first (GraphQL `myself { pods
+  currentSpendPerHr }`, token in ~/.config/runpod/token). Never leave one running once its
+  snapshots are home. Issue #112 carries the restart steps.
+- **Running: BOM-108 (#119), the names.** Done except the Late Period Egyptian names, which wait
+  on the Trismegistos people fetch (tmux `tm_people`, log `logs/lab/sources_tm.log`; id 301,000
+  of 500,000 at 12:38; about 2026-12-19).
+- **Later phase (open, labelled):** only Part 2, stages 1 to 3 (BOM-78 to BOM-85, rented GPU,
+  about $650 for stage 1). Two items depend on results still to come, and neither has an issue:
+  BOM-100's larger reference model (decide after BOM-101), and *An Ancient American Setting* for
+  Sorenson's stated north turn (written up as "What could be tested further" in BOM-116).
+- **Closed 2026-12-05:** BOM-103, 104, 107, 110 to 114, 115 (Becan, with Webster 1976 pp. 96-97
+  from the owner's borrowed copy, private), 116 (Sorenson's Source Book models), 117 (Stubbs
+  2025), 119, 120, 123 to 126, 125 (A Course in Miracles). Also BOM-99, 102, 105, 106, 118, 121
+  and 127, whose later-phase items couldn't change the verdict. BOM-86 was closed as not planned.
 
 ## Phase 2 goal (owner, 2026-11-13; tracker BOM-92)
 
