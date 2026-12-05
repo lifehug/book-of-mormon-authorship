@@ -576,7 +576,8 @@ def _stage_items(stage: str, cfg: dict, names: list[str]) -> dict:
         ids = [j["id"] for j in jobs if j["id"].split("|")[2] == name]
         lib = [j for j in ids if j.split("|")[1].startswith("lib:")]
         a_ids = [j for j in ids if first.get(j) == "A"]
-        open_ = sum(1 for j in ids if first.get(j) is None) + sum(
+        gone = unanswerable(stage)
+        open_ = sum(1 for j in ids if first.get(j) is None and j not in gone) + sum(
             1 for j in a_ids if j in second_jobs_ and second.get(j) is None
         )
         n = own_passages(counted.get(name, []), keys, cfg)
@@ -603,9 +604,19 @@ def _stage_items(stage: str, cfg: dict, names: list[str]) -> dict:
             "changed_by_assistant": sum(1 for j in a_ids if j in mine and mine[j] != second.get(j)),
             "latest_decade": max(decs, default=None),
             "works": sorted({j.split("|")[3] for j in counted.get(name, [])}),
+            "unanswerable": sorted(j for j in ids if j in gone),
             "verdict": verdict,
         }
     return res
+
+
+def unanswerable(stage: str, times: int = 6) -> set[str]:
+    """Questions whose every reply, asked at least ``times`` times, was unreadable: genuinely
+    unanswerable in the required form, reported and never counted (not a transient failure)."""
+    side = PRIVATE / f"answers_{stage}_unreadable.jsonl"
+    n = Counter(r["id"] for r in _read_jobs(side))
+    done = set(senses(PRIVATE / f"answers_{stage}.jsonl"))
+    return {j for j, k in n.items() if k >= times and j not in done}
 
 
 def score(cfg: dict) -> dict:

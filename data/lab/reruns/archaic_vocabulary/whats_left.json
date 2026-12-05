@@ -373,166 +373,291 @@
     "questions": 125,
     "library_questions": 125,
     "first_reading": {
-     "open": 125
+     "A": 44,
+     "B": 81
     },
-    "second_reading_of_A": {},
+    "second_reading_of_A": {
+     "own_words": 25,
+     "quotation_or_reprint": 7,
+     "not_claimed": 12
+    },
     "controls_claimed_sense_both": 0,
-    "own_words_uses": 0,
-    "own_words_passages": 0,
+    "own_words_uses": 25,
+    "own_words_passages": 13,
     "changed_by_assistant": 0,
-    "latest_decade": null,
-    "works": [],
-    "verdict": "pending (questions open)"
+    "latest_decade": 1820,
+    "works": [
+     "hathitrust:aeu.ark:/13960/t2s47gg6g",
+     "hathitrust:mdp.39015073766746",
+     "hathitrust:yale.39002005319901",
+     "institutional_books:AH6M9L",
+     "internet_archive:MN5158ucmf_2",
+     "internet_archive:antijacobinrevi02conggoog",
+     "internet_archive:antijacobinrevi16unkngoog",
+     "internet_archive:b21727971_0001",
+     "internet_archive:b29333453_0001",
+     "internet_archive:bim_eighteenth-century_advice-from-a-lady-of-qu_lady-of-quality_1786",
+     "internet_archive:bim_eighteenth-century_the-whole-works-of-flavi_josephus-flavius_1785",
+     "internet_archive:bim_eighteenth-century_travels-in-north-america_chastellux-franois-jea_1787",
+     "internet_archive:cihm_40681",
+     "internet_archive:columbianmagazin17861787phil",
+     "internet_archive:compendiousviewo0000brow",
+     "internet_archive:essaysonphysiogn01lava",
+     "internet_archive:harmoniesnature01meesgoog",
+     "internet_archive:marquistravels00chasrich",
+     "internet_archive:remarksonmarquis00simciala",
+     "internet_archive:selectremainsofr00brow",
+     "internet_archive:sermons00smit_0",
+     "internet_archive:sim_walkers-hibernian-magazine_1782-05_11",
+     "internet_archive:travelsinnortham01chas",
+     "tcp:N22668"
+    ],
+    "unanswerable": [],
+    "verdict": "persists"
    },
    "give": {
     "questions": 177,
     "library_questions": 175,
     "first_reading": {
-     "open": 177
+     "A": 5,
+     "B": 172
     },
-    "second_reading_of_A": {},
+    "second_reading_of_A": {
+     "own_words": 5
+    },
     "controls_claimed_sense_both": 0,
     "own_words_uses": 0,
     "own_words_passages": 0,
-    "changed_by_assistant": 0,
+    "changed_by_assistant": 5,
     "latest_decade": null,
     "works": [],
-    "verdict": "pending (questions open)"
+    "unanswerable": [],
+    "verdict": "not found"
    },
    "molten": {
     "questions": 232,
     "library_questions": 232,
     "first_reading": {
-     "open": 232
+     "B": 152,
+     "A": 79,
+     "U": 1
     },
-    "second_reading_of_A": {},
+    "second_reading_of_A": {
+     "own_words": 26,
+     "quotation_or_reprint": 43,
+     "not_claimed": 10
+    },
     "controls_claimed_sense_both": 0,
     "own_words_uses": 0,
     "own_words_passages": 0,
-    "changed_by_assistant": 0,
+    "changed_by_assistant": 26,
     "latest_decade": null,
     "works": [],
-    "verdict": "pending (questions open)"
+    "unanswerable": [],
+    "verdict": "not found"
    },
    "rebellion": {
     "questions": 39,
     "library_questions": 39,
     "first_reading": {
-     "open": 39
+     "B": 30,
+     "A": 9
     },
-    "second_reading_of_A": {},
+    "second_reading_of_A": {
+     "own_words": 2,
+     "not_claimed": 7
+    },
     "controls_claimed_sense_both": 0,
-    "own_words_uses": 0,
-    "own_words_passages": 0,
+    "own_words_uses": 2,
+    "own_words_passages": 1,
     "changed_by_assistant": 0,
-    "latest_decade": null,
-    "works": [],
-    "verdict": "pending (questions open)"
+    "latest_decade": 1820,
+    "works": [
+     "institutional_books:HWNNNU",
+     "internet_archive:napoleoninexileo01omeaiala"
+    ],
+    "unanswerable": [],
+    "verdict": "attested once"
    },
    "rent": {
     "questions": 154,
     "library_questions": 154,
     "first_reading": {
-     "open": 154
+     "B": 148,
+     "A": 5,
+     "U": 1
     },
-    "second_reading_of_A": {},
+    "second_reading_of_A": {
+     "not_claimed": 5
+    },
     "controls_claimed_sense_both": 0,
     "own_words_uses": 0,
     "own_words_passages": 0,
     "changed_by_assistant": 0,
     "latest_decade": null,
     "works": [],
-    "verdict": "pending (questions open)"
+    "unanswerable": [],
+    "verdict": "not found"
    },
    "somewhat_contentions": {
     "questions": 326,
     "library_questions": 326,
     "first_reading": {
-     "open": 326
+     "B": 317,
+     "A": 9
     },
-    "second_reading_of_A": {},
+    "second_reading_of_A": {
+     "not_claimed": 8,
+     "quotation_or_reprint": 1
+    },
     "controls_claimed_sense_both": 0,
     "own_words_uses": 0,
     "own_words_passages": 0,
     "changed_by_assistant": 0,
     "latest_decade": null,
     "works": [],
-    "verdict": "pending (questions open)"
+    "unanswerable": [],
+    "verdict": "not found"
    },
    "to_that": {
     "questions": 484,
     "library_questions": 478,
     "first_reading": {
-     "open": 484
+     "B": 475,
+     "A": 8,
+     "U": 1
     },
-    "second_reading_of_A": {},
+    "second_reading_of_A": {
+     "not_claimed": 7,
+     "own_words": 1
+    },
     "controls_claimed_sense_both": 0,
     "own_words_uses": 0,
     "own_words_passages": 0,
-    "changed_by_assistant": 0,
+    "changed_by_assistant": 1,
     "latest_decade": null,
     "works": [],
-    "verdict": "pending (questions open)"
+    "unanswerable": [],
+    "verdict": "not found"
    },
    "views": {
     "questions": 315,
     "library_questions": 315,
     "first_reading": {
-     "open": 315
+     "B": 284,
+     "A": 31
     },
-    "second_reading_of_A": {},
+    "second_reading_of_A": {
+     "own_words": 23,
+     "not_claimed": 7,
+     "quotation_or_reprint": 1
+    },
     "controls_claimed_sense_both": 0,
-    "own_words_uses": 0,
-    "own_words_passages": 0,
+    "own_words_uses": 23,
+    "own_words_passages": 16,
     "changed_by_assistant": 0,
-    "latest_decade": null,
-    "works": [],
-    "verdict": "pending (questions open)"
+    "latest_decade": 1820,
+    "works": [
+     "institutional_books:AH4NQD",
+     "institutional_books:HN1HTX",
+     "internet_archive:annualregisteror0023vari",
+     "internet_archive:arminianmagazine0013jame",
+     "internet_archive:bim_eighteenth-century_a-complete-edition-of-th_1795_11",
+     "internet_archive:bim_eighteenth-century_an-account-of-the-gospel_churchman-john_1780",
+     "internet_archive:bim_eighteenth-century_an-account-of-the-gospel_churchman-john_1781",
+     "internet_archive:bim_eighteenth-century_poems-and-imitations-of-_church-ey-walter_1789",
+     "internet_archive:collectionofpoem04pear",
+     "internet_archive:ladyspoeticalmag03londuoft",
+     "internet_archive:lifeofmrsmaryfl00moor",
+     "internet_archive:lifeofmrsmaryfle0006moor",
+     "internet_archive:memoirslifeandr00pottgoog",
+     "internet_archive:methodistmagazin0000john",
+     "internet_archive:practicaldiscou02doddgoog",
+     "internet_archive:s25id13211080",
+     "internet_archive:sim_christian-secretary_1829-01-31_8_2",
+     "internet_archive:sim_monthly-magazine_1805-06-01_19_129",
+     "internet_archive:someremarkablepa00dodd_0",
+     "internet_archive:systematicanalys01aspiuoft",
+     "internet_archive:worksofrevpdoddr02dodd",
+     "tcp:K093079.004",
+     "tcp:N08263"
+    ],
+    "unanswerable": [],
+    "verdict": "persists"
    },
    "welfare": {
     "questions": 224,
     "library_questions": 224,
     "first_reading": {
-     "open": 224
+     "B": 207,
+     "A": 17
     },
-    "second_reading_of_A": {},
+    "second_reading_of_A": {
+     "own_words": 13,
+     "quotation_or_reprint": 3,
+     "not_claimed": 1
+    },
     "controls_claimed_sense_both": 0,
-    "own_words_uses": 0,
-    "own_words_passages": 0,
+    "own_words_uses": 13,
+    "own_words_passages": 10,
     "changed_by_assistant": 0,
-    "latest_decade": null,
-    "works": [],
-    "verdict": "pending (questions open)"
+    "latest_decade": 1820,
+    "works": [
+     "hathitrust:mdp.39015019211443",
+     "hathitrust:uc2.ark:/13960/t7sn09x64",
+     "institutional_books:32044055074538",
+     "institutional_books:32044092547512",
+     "institutional_books:AH3SG1",
+     "institutional_books:HXJ8DA",
+     "internet_archive:historyofameri01robe",
+     "internet_archive:periodicalaccoun04mora",
+     "internet_archive:sim_christian-observer-from-the-london-ed_1807-09_6_69",
+     "internet_archive:sim_farmers-magazine_1815-05-08_16_62",
+     "internet_archive:sim_great-britain-house-of-commons-journal_august-10-1790-december-20-1791_46",
+     "internet_archive:sim_weekly-entertainer-and-west-of-england-miscellany_1799-11-18_34",
+     "internet_archive:voyagesofchristc01irvirich"
+    ],
+    "unanswerable": [],
+    "verdict": "persists"
    },
    "where_unto": {
     "questions": 431,
     "library_questions": 405,
     "first_reading": {
-     "open": 431
+     "B": 428,
+     "A": 3
     },
-    "second_reading_of_A": {},
+    "second_reading_of_A": {
+     "not_claimed": 3
+    },
     "controls_claimed_sense_both": 0,
     "own_words_uses": 0,
     "own_words_passages": 0,
     "changed_by_assistant": 0,
     "latest_decade": null,
     "works": [],
-    "verdict": "pending (questions open)"
+    "unanswerable": [],
+    "verdict": "not found"
    },
    "whereby": {
     "questions": 357,
     "library_questions": 357,
     "first_reading": {
-     "open": 357
+     "B": 348,
+     "A": 9
     },
-    "second_reading_of_A": {},
+    "second_reading_of_A": {
+     "not_claimed": 7,
+     "quotation_or_reprint": 2
+    },
     "controls_claimed_sense_both": 0,
     "own_words_uses": 0,
     "own_words_passages": 0,
     "changed_by_assistant": 0,
     "latest_decade": null,
     "works": [],
-    "verdict": "pending (questions open)"
+    "unanswerable": [],
+    "verdict": "not found"
    }
   }
  },
@@ -623,12 +748,12 @@
     "questions": 169,
     "library_questions": 168,
     "first_reading": {
-     "B": 51,
-     "open": 117,
-     "A": 1
+     "B": 166,
+     "A": 2,
+     "open": 1
     },
     "second_reading_of_A": {
-     "open": 1
+     "not_claimed": 2
     },
     "controls_claimed_sense_both": 0,
     "own_words_uses": 0,
@@ -636,14 +761,16 @@
     "changed_by_assistant": 0,
     "latest_decade": null,
     "works": [],
-    "verdict": "pending (questions open)"
+    "unanswerable": [
+     "m|lib:1820|break|internet_archive:completeconcor00crud|510364"
+    ],
+    "verdict": "not found"
    },
    "but": {
     "questions": 107,
     "library_questions": 107,
     "first_reading": {
-     "B": 25,
-     "open": 82
+     "B": 107
     },
     "second_reading_of_A": {},
     "controls_claimed_sense_both": 0,
@@ -652,14 +779,14 @@
     "changed_by_assistant": 0,
     "latest_decade": null,
     "works": [],
-    "verdict": "pending (questions open)"
+    "unanswerable": [],
+    "verdict": "not found"
    },
    "idleness": {
     "questions": 94,
     "library_questions": 94,
     "first_reading": {
-     "B": 28,
-     "open": 66
+     "B": 94
     },
     "second_reading_of_A": {},
     "controls_claimed_sense_both": 0,
@@ -668,67 +795,217 @@
     "changed_by_assistant": 0,
     "latest_decade": null,
     "works": [],
-    "verdict": "pending (questions open)"
+    "unanswerable": [],
+    "verdict": "not found"
    },
    "opinion": {
     "questions": 214,
     "library_questions": 214,
     "first_reading": {
-     "A": 44,
-     "B": 4,
-     "open": 166
+     "A": 194,
+     "B": 20
     },
     "second_reading_of_A": {
-     "open": 44
+     "not_claimed": 73,
+     "own_words": 114,
+     "quotation_or_reprint": 7
     },
     "controls_claimed_sense_both": 0,
-    "own_words_uses": 0,
-    "own_words_passages": 0,
+    "own_words_uses": 114,
+    "own_words_passages": 110,
     "changed_by_assistant": 0,
-    "latest_decade": null,
-    "works": [],
-    "verdict": "pending (questions open)"
+    "latest_decade": 1820,
+    "works": [
+     "hathitrust:mdp.39015068278509",
+     "institutional_books:32044054765136",
+     "institutional_books:32044089242887",
+     "institutional_books:32044106510092",
+     "institutional_books:HNF7AK",
+     "institutional_books:HNX1NI",
+     "institutional_books:HW28H1",
+     "institutional_books:HWJNUV",
+     "institutional_books:HXG8V1",
+     "institutional_books:HXG8VR",
+     "institutional_books:HXJ2IF",
+     "institutional_books:HXJ8Y7",
+     "institutional_books:HXJA7I",
+     "institutional_books:HXJG5L",
+     "institutional_books:HXJG5W",
+     "internet_archive:10050360bsb",
+     "internet_archive:10069912bsb",
+     "internet_archive:10237126bsb",
+     "internet_archive:10714020bsb",
+     "internet_archive:10746135bsb",
+     "internet_archive:Americanornitho6Wils",
+     "internet_archive:anaccountenglis00collgoog",
+     "internet_archive:annalshonorable00brucgoog",
+     "internet_archive:b21288215",
+     "internet_archive:b21288379",
+     "internet_archive:b21288410",
+     "internet_archive:b2146229x_0001",
+     "internet_archive:b2151317x",
+     "internet_archive:b21982831",
+     "internet_archive:b29347622",
+     "internet_archive:b31899055",
+     "internet_archive:b3308578x_0001",
+     "internet_archive:b33490004_0001",
+     "internet_archive:b33492797_0001",
+     "internet_archive:bim_eighteenth-century_a-letter-to-the-right-ho_stuart-andrew_1781",
+     "internet_archive:bim_eighteenth-century_droit-des-gens-english_vattel-emerich-de_1797",
+     "internet_archive:bim_eighteenth-century_encyclopaedia-or-a-dic_1798_14",
+     "internet_archive:bim_eighteenth-century_facts-and-observations-r_baylies-william-md_1781",
+     "internet_archive:bim_eighteenth-century_grecian-history-abridg_goldsmith-oliver_1787",
+     "internet_archive:bim_eighteenth-century_historical-view-of-plans_bruce-john_1793",
+     "internet_archive:bim_eighteenth-century_history-of-new-england_backus-isaac_1796",
+     "internet_archive:bim_eighteenth-century_plutarchs-lives-transl_plutarch_1792_4",
+     "internet_archive:bim_eighteenth-century_slavery-inconsistent-wit_rice-david_1793",
+     "internet_archive:bim_eighteenth-century_the-annual-register-or-_1781",
+     "internet_archive:bim_eighteenth-century_the-history-of-england-_rapin-de-thoyras-m-pa_1789_5",
+     "internet_archive:bim_eighteenth-century_the-whole-genuine-and-co_josephus-flavius_1792_0",
+     "internet_archive:britishreviewan06unkngoog",
+     "internet_archive:bub_gb_NKMDAAAAYAAJ",
+     "internet_archive:bub_gb_zOhDEK1WiEcC",
+     "internet_archive:bub_gb_zccNAAAAQAAJ",
+     "internet_archive:casescontrovert00peckgoog",
+     "internet_archive:generalbiography08aiki",
+     "internet_archive:generalcollectio12pink",
+     "internet_archive:historyofamerica02rams",
+     "internet_archive:medobse05unse",
+     "internet_archive:miscellaniesrela04lond",
+     "internet_archive:navalhistoryofgr03campiala",
+     "internet_archive:newgeneralbiogra08lond3",
+     "internet_archive:novelistsmagazin08londuoft",
+     "internet_archive:nugaecanoraepoem00lloy",
+     "internet_archive:practicalobserva00swed",
+     "internet_archive:proofsofconspira1797robi",
+     "internet_archive:reportscasestri05courgoog",
+     "internet_archive:royalmilitaryca03goog",
+     "internet_archive:s0id11783680",
+     "internet_archive:s23id11852510",
+     "internet_archive:s25id13211190",
+     "internet_archive:s5id13407300",
+     "internet_archive:sim_american-museum-or-universal-magazine_1787-02_1_2",
+     "internet_archive:sim_anti-masonic-review-and-magazine_1830-12_2_12",
+     "internet_archive:sim_christian-advocate-1823_the-christian-advocate_1825-11_3",
+     "internet_archive:sim_christian-observer-from-the-london-ed_1805-11_4_47",
+     "internet_archive:sim_examiner-a-weekly-paper-on-politics-literature-music_1810-04-08_119",
+     "internet_archive:sim_great-britain-house-of-commons-journal_november-20-1788-december-10-1789_44",
+     "internet_archive:sim_new-universal-magazine-or-miscellany_1804-09_2_10",
+     "internet_archive:sim_saturday-magazine_1819-11-06_2_19",
+     "internet_archive:sim_select-review-of-literature-spirit-foreign-magazines_1809-04_1",
+     "internet_archive:sim_universalist_1822-07-13_4_3",
+     "internet_archive:sim_westminster-magazine-or-the-pantheon-of-taste_1780-02_8",
+     "internet_archive:statisticaltable00clel",
+     "internet_archive:systemofsurgery02bell",
+     "internet_archive:transactionssoc04unkngoog",
+     "internet_archive:universalhistor30mavogoog",
+     "internet_archive:workstowhichispr06robe",
+     "tcp:K001176.000",
+     "tcp:K016527.003",
+     "tcp:K016527.005",
+     "tcp:K029505.000",
+     "tcp:K032085.000",
+     "tcp:K049304.002",
+     "tcp:K049357.001",
+     "tcp:K053453.000",
+     "tcp:K057094.000",
+     "tcp:K057408.000",
+     "tcp:K091832.000",
+     "tcp:K113571.000",
+     "tcp:K113592.001",
+     "tcp:K113610.001",
+     "tcp:K113641.001",
+     "tcp:N03744",
+     "tcp:N05540",
+     "tcp:N07602",
+     "tcp:N08042",
+     "tcp:N09212",
+     "tcp:N09284",
+     "tcp:N09401",
+     "tcp:N10485",
+     "tcp:N12247",
+     "tcp:N13150",
+     "tcp:N31326"
+    ],
+    "unanswerable": [],
+    "verdict": "persists"
    },
    "reserve": {
     "questions": 138,
     "library_questions": 138,
     "first_reading": {
-     "A": 20,
-     "B": 22,
-     "open": 96
+     "A": 78,
+     "B": 60
     },
     "second_reading_of_A": {
-     "open": 20
+     "own_words": 56,
+     "quotation_or_reprint": 21,
+     "not_claimed": 1
     },
     "controls_claimed_sense_both": 0,
-    "own_words_uses": 0,
-    "own_words_passages": 0,
-    "changed_by_assistant": 0,
-    "latest_decade": null,
-    "works": [],
-    "verdict": "pending (questions open)"
+    "own_words_uses": 25,
+    "own_words_passages": 22,
+    "changed_by_assistant": 30,
+    "latest_decade": 1820,
+    "works": [
+     "hathitrust:uiuc.5616926_001",
+     "institutional_books:32044054763610",
+     "institutional_books:HXJF8B",
+     "institutional_books:HXJFRF",
+     "institutional_books:HXJNJJ",
+     "internet_archive:bim_eighteenth-century_a-brief-history-of-nonco_cornish-joseph_1797",
+     "internet_archive:bim_eighteenth-century_anecdotes-religious-mo_1799",
+     "internet_archive:bim_eighteenth-century_false-friendship-or-na_1799_2",
+     "internet_archive:bim_eighteenth-century_sermons-by-the-right-re_wilson-thomas_1795_3",
+     "internet_archive:bim_eighteenth-century_the-country-gentleman-g_ellis-william-ca-1700_1780",
+     "internet_archive:bim_eighteenth-century_the-life-and-adventures-_kimber-edward_1783",
+     "internet_archive:bim_eighteenth-century_the-miscellaneous-works-_atterbury-francis_1789_1",
+     "internet_archive:bim_eighteenth-century_the-new-encyclopdia-or_hall-william-henry_1797_3",
+     "internet_archive:bim_eighteenth-century_the-self-tormentor-a-no_1789_1",
+     "internet_archive:cihm_18532",
+     "internet_archive:dissertationonth00pant_0",
+     "internet_archive:dissertationonth00pant_1",
+     "internet_archive:nilesweeklyregis9181balt",
+     "internet_archive:plainpositiveref0000kean",
+     "internet_archive:plainpositiveref00kean",
+     "internet_archive:sim_american-museum-or-universal-magazine_1788-10_4_4",
+     "internet_archive:sim_beauties-of-the-evangelical-magazine_1802_1_1",
+     "internet_archive:sim_critical-review-or-annals-of-literature_1806_7_5",
+     "internet_archive:sim_literary-magnet-or-monthly-journal-of-the-belles-lettres_1824_2",
+     "internet_archive:sim_london-magazine_1824-11-01_10"
+    ],
+    "unanswerable": [],
+    "verdict": "persists"
    },
    "tell": {
     "questions": 117,
     "library_questions": 117,
     "first_reading": {
-     "B": 40,
-     "A": 4,
-     "open": 73
+     "B": 102,
+     "A": 15
     },
     "second_reading_of_A": {
-     "open": 4
+     "quotation_or_reprint": 9,
+     "own_words": 6
     },
     "controls_claimed_sense_both": 0,
-    "own_words_uses": 0,
-    "own_words_passages": 0,
+    "own_words_uses": 6,
+    "own_words_passages": 5,
     "changed_by_assistant": 0,
-    "latest_decade": null,
-    "works": [],
-    "verdict": "pending (questions open)"
+    "latest_decade": 1810,
+    "works": [
+     "institutional_books:HWQVH4",
+     "internet_archive:bookofwondersmar00sout",
+     "internet_archive:curfewinfiveact00tobigoog",
+     "internet_archive:curfewplayinfive00tobiuoft",
+     "internet_archive:fixedstarsoranal00beau",
+     "internet_archive:lifeandworksaco00soutgoog"
+    ],
+    "unanswerable": [],
+    "verdict": "persists"
    }
   }
  },
- "config_sha256": "4619773705a2b8f4419ce161a84492ef5e271353e863d93d3d8a7263784fdffe",
- "commit": "4e2437255b814d5a6c73f2966e31f629d8b304c2"
+ "config_sha256": "477d1c3346d922c8d557838aec6138f5ecf5951951cf5ad8b527c1563e53ae00",
+ "commit": "d516fce8e070e8d19e72acacabfb213fbf1e8568"
 }
