@@ -2558,9 +2558,11 @@ histories of Cortés. Searched by meaning, the library's nearest passages are th
 Josephus's sieges, not descriptions of mounds. Sorenson's seasons rest on his inferred months; the months the book names are
 too few to show a season. All of this is words, not how anyone fought.
 
-**What's left.** A native war text of real size: the native texts in English we hold or could
-find free are short, and little of them is war. Descriptions of Maya earthwork forts such as Becan
-(Ruppert and Denison, 1943) are not free.
+One limit stays: no native war text of real size exists in English that is held or free; the
+native texts are short, and little of them is war.
+
+**Later phase.** Descriptions of Maya earthwork forts such as Becan (Ruppert and Denison, 1943),
+which have to be bought.
 
 ### The inventory of things (BOM-111)
 
