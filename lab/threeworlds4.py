@@ -736,7 +736,9 @@ def cmd_jobs(cfg: dict, dry: bool = False) -> dict:
                                                                       r["passage"])})  # fmt: skip
     pool = qualifying(texts, ments, answers, cfg, ("known", "reference", "rule"))
     pool = [(t, x) for t, x in pool if t["name"] not in new and not is_vocab(x["id"])]
-    real = d2_real_draw(pool, cfg)
+    # the check's real mentions are drawn once, before any answer: a later ``jobs`` (written for
+    # d2_new) must not redraw them when new first readings enlarge the pool (BOM-109, 2026-12-05)
+    real = meta_of().get("d2_real") or d2_real_draw(pool, cfg)
     real_set = set(real)
     by_id = {x["id"]: (t, x) for t, x in pool}
     for i in real:

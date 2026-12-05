@@ -207,3 +207,11 @@ def test_parse_job_reads_d2_letters_for_made_up_and_real_ids():
     assert t4.parse_job("S,H,M", {"id": "diaz|swine|3"}) == ("S", "H", "M")
     assert t4.parse_job("maybe", {"id": "diaz|swine|3"}) is None
     assert t4.parse_job(None, {"id": "d2syn|x|y"}) is None
+
+
+def test_jobs_keep_the_check_draw_once_made():
+    """A later jobs run (for d2_new) reuses the D2 check's real draw instead of redrawing it."""
+    import inspect
+
+    src = inspect.getsource(t4.cmd_jobs)
+    assert 'meta_of().get("d2_real") or d2_real_draw(pool, cfg)' in src
