@@ -1,0 +1,104 @@
+{
+ "volumes": {
+  "text_I": {
+   "words_on_pages": 395863,
+   "body_words": 332232,
+   "ids_removed": 0,
+   "pages": [
+    39,
+    1017
+   ]
+  },
+  "workbook_II": {
+   "words_on_pages": 175891,
+   "body_words": 142461,
+   "ids_removed": 13,
+   "pages": [
+    1033,
+    1682
+   ]
+  },
+  "manual_III": {
+   "words_on_pages": 31844,
+   "body_words": 24788,
+   "ids_removed": 0,
+   "pages": [
+    1687,
+    1764
+   ]
+  },
+  "terms_IV": {
+   "words_on_pages": 6146,
+   "body_words": 5135,
+   "ids_removed": 54,
+   "pages": [
+    1767,
+    1784
+   ]
+  },
+  "psychotherapy_V": {
+   "words_on_pages": 12660,
+   "body_words": 9550,
+   "ids_removed": 0,
+   "pages": [
+    1787,
+    1816
+   ]
+  },
+  "song_of_prayer_VI": {
+   "words_on_pages": 13811,
+   "body_words": 10197,
+   "ids_removed": 0,
+   "pages": [
+    1821,
+    1852
+   ]
+  }
+ },
+ "rows": {
+  "schucman_course_in_miracles": {
+   "volumes": [
+    "text_I",
+    "workbook_II",
+    "manual_III",
+    "terms_IV"
+   ],
+   "file": "data/private/lab/dictated_texts/schucman_course_in_miracles.txt",
+   "words_on_pages": 609744,
+   "body_words": 504616,
+   "body_share": 0.8276,
+   "editor_phrases_left": {
+    "crossed out": 0,
+    "mark-up": 0,
+    "Urtext manuscript": 0,
+    "the Notes": 15
+   },
+   "ids_left": 0,
+   "check_passed": true
+  },
+  "schucman_course_I_to_VI": {
+   "volumes": [
+    "text_I",
+    "workbook_II",
+    "manual_III",
+    "terms_IV",
+    "psychotherapy_V",
+    "song_of_prayer_VI"
+   ],
+   "file": "data/private/lab/dictated_texts/schucman_course_I_to_VI.txt",
+   "words_on_pages": 636215,
+   "body_words": 524363,
+   "body_share": 0.8242,
+   "editor_phrases_left": {
+    "crossed out": 0,
+    "mark-up": 0,
+    "Urtext manuscript": 0,
+    "the Notes": 15
+   },
+   "ids_left": 0,
+   "check_passed": true
+  }
+ },
+ "config_sha256": "81b44b76b54563cac5c74551c61aa2163fa1072d2d5c237371ffa1d5fccdddc4",
+ "git_commit": "f33b104"
+}

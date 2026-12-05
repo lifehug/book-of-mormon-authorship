@@ -2626,6 +2626,26 @@ lab:                              # the research lab (exploratory tooling; reads
       schucman_course_in_miracles: ["not held: copyright contested; the owner's decision, as for Urantia", [], 413230]
       walsch_conversations_with_god: ["not held: in copyright (1995)", [], 69130]
     parts_sizes: [5000, 20000]     # 2026-12-04: the book's own parts (its books), scored at these window sizes
+    acim:                          # 2026-12-05 (card 2026-12-05-dictated-acim): A Course in Miracles, Urtext combined edition (private); scored only by `prep-acim` / `run-acim`
+      pdf: data/private/lab/sources/received/acim_urtext_combined_edition.pdf
+      body_height: 11.14           # points: the dictated body's word-box height (most common size in every counted volume)
+      height_tol: 0.05
+      volumes:                     # name: [first PDF page, last PDF page], after each volume's front matter
+        text_I: [39, 1017]
+        workbook_II: [1033, 1682]
+        manual_III: [1687, 1764]
+        terms_IV: [1767, 1784]
+        psychotherapy_V: [1787, 1816]
+        song_of_prayer_VI: [1821, 1852]
+      rows:                        # the main row (the Course as Hales counted it) and the sensitivity row; Volume VII (Schucman's own poems) not counted
+        schucman_course_in_miracles: [text_I, workbook_II, manual_III, terms_IV]
+        schucman_course_I_to_VI: [text_I, workbook_II, manual_III, terms_IV, psychotherapy_V, song_of_prayer_VI]
+      out_dir: data/private/lab/dictated_texts   # the prepared private texts (derived, rebuilt by `prep-acim`; not a source)
+      check_phrases: ["crossed out", "mark-up", "Urtext manuscript", "the Notes"]
+      check_phrases_max: 20
+      check_ids_max: 20
+      check_body_share_min: 0.70
+      hales_words: 413230
     translations:                  # control 2: genuine translations of the period (Koran is also in the received set)
       josephus_antiquities_whiston: [sources/names/josephus_antiquities_whiston.txt]
       josephus_wars_whiston: [sources/names/josephus_wars_whiston.txt]

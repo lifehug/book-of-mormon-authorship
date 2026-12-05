@@ -23,6 +23,8 @@ Usage::
     python -m lab.dictated run-added  # with the texts added later -> result_added.json
     python -m lab.dictated run-more   # Hales's sixteen, all of Oahspe, the 1920 punctuation,
                                       # the book's parts -> result_more.json
+    python -m lab.dictated prep-acim  # the Course: prepared private text -> acim_prep.json
+    python -m lab.dictated run-acim   # the Course beside the others -> result_acim.json
 """
 
 from __future__ import annotations
@@ -892,6 +894,169 @@ def run_more(cfg: dict) -> dict:
     }  # fmt: skip
 
 
+# ---------------------------------------------------------------------- A Course in Miracles
+
+ACIM_WORD = re.compile(
+    r'<word xMin="[\d.]+" yMin="([\d.]+)" xMax="[\d.]+" yMax="([\d.]+)">([^<]*)</word>'
+)
+ACIM_ID = re.compile(r"\b[TWMUPS] \d+ (?:[A-Z]{1,3} )?(?:\d+[a-z]?|[A-Z]{1,3} ?\d*[a-z]?)\.")
+ACIM_FOOTER = re.compile(r"^[IVX]+[\u2010-][ivxlc\d]+$")
+
+
+def acim_pages(pdf: Path, first: int, last: int) -> list[list[tuple[float, float, str]]]:
+    """Every word of PDF pages ``first``..``last`` as (top, box height, word), page by page."""
+    xml = subprocess.run(
+        ["pdftotext", "-bbox", "-f", str(first), "-l", str(last), str(pdf), "-"],
+        capture_output=True, text=True, check=True,
+    ).stdout  # fmt: skip
+    import html
+
+    pages = []
+    for chunk in xml.split("<page ")[1:]:
+        pages.append(
+            [
+                (float(a), float(b) - float(a), html.unescape(w))
+                for a, b, w in ACIM_WORD.findall(chunk)
+            ]
+        )
+    return pages
+
+
+def acim_body(pages: list, t: dict) -> tuple[str, dict]:
+    """The dictated body: only words set at the body size, rejoined into their printed lines, with
+    paragraph numbers and footer labels that share the body size removed (card 2026-12-05)."""
+    lines: list[str] = []
+    n_all = n_body = n_ids = 0
+    for words in pages:
+        n_all += len(words)
+        cur_top, cur = None, []
+        for top, h, w in words:
+            if abs(h - t["body_height"]) > t["height_tol"] or ACIM_FOOTER.match(w):
+                continue
+            n_body += 1
+            if cur_top is None or abs(top - cur_top) > 2.0:
+                if cur:
+                    lines.append(" ".join(cur))
+                cur_top, cur = top, []
+            cur.append(w)
+        if cur:
+            lines.append(" ".join(cur))
+    kept = []
+    for line in lines:
+        line, k = ACIM_ID.subn(" ", line)
+        n_ids += k
+        line = " ".join(line.split())
+        if line:
+            kept.append(re.sub("\u2010$", "-", line))
+    return "\n".join(kept), {"words_on_pages": n_all, "body_words": n_body, "ids_removed": n_ids}
+
+
+def prep_acim(cfg: dict) -> dict:
+    """Write each configured row of the Course as a prepared private text; return counts only."""
+    a = cfg["lab"]["dictated"]["acim"]
+    pdf = Path(a["pdf"])
+    vols: dict[str, str] = {}
+    stats: dict = {}
+    for name, (first, last) in a["volumes"].items():
+        text, st = acim_body(acim_pages(pdf, first, last), a)
+        vols[name] = text
+        st["pages"] = [first, last]
+        stats[name] = st
+    out_dir = Path(a["out_dir"])
+    out_dir.mkdir(parents=True, exist_ok=True)
+    rows = {}
+    for row, names_ in a["rows"].items():
+        text = "\n".join(vols[n] for n in names_)
+        dest = out(out_dir / f"{row}.txt")
+        dest.write_text(text)
+        low = text.lower()
+        phrases = {p: low.count(p.lower()) for p in a["check_phrases"]}
+        on_pages = sum(stats[n]["words_on_pages"] for n in names_)
+        body = sum(stats[n]["body_words"] for n in names_)
+        left_ids = len(ACIM_ID.findall(text))
+        share = body / on_pages if on_pages else 0.0
+        rows[row] = {
+            "volumes": names_,
+            "file": str(dest),
+            "words_on_pages": on_pages,
+            "body_words": body,
+            "body_share": round(share, 4),
+            "editor_phrases_left": phrases,
+            "ids_left": left_ids,
+            "check_passed": sum(phrases.values()) < a["check_phrases_max"]
+            and left_ids <= a["check_ids_max"]
+            and share >= a["check_body_share_min"],
+        }
+    return {"volumes": stats, "rows": rows}
+
+
+def run_acim(cfg: dict) -> dict:
+    """The card addendum of 2026-12-05: the Course beside the 23 received texts and Hales's list,
+    and the book against Hales's list with the Course added. The first run's check and measures."""
+    t = cfg["lab"]["dictated"]
+    a = t["acim"]
+    prep = prep_acim(cfg)
+    if not all(r["check_passed"] for r in prep["rows"].values()):
+        return {"preparation": prep, "scored": False, "why": "preparation check missed"}
+    vocab, grams = twovoices.kjv_vocab_and_grams(t["kjv_ngram"])
+    ka = known_answer(cfg, vocab, grams)
+    if not ka["kept"]:
+        return {"preparation": prep, "known_answer": ka, "scored": False}
+    kept = [m for m in ka["kept"] if m in MEASURES]
+    book = book_doc(cfg, vocab)
+    acim = {row: load_any([r["file"]], cfg, vocab) for row, r in prep["rows"].items()}
+    main_row = next(iter(a["rows"]))
+    hales, missing = {}, {}
+    for name, (held, files, _words) in t["hales_sixteen"].items():
+        if held != "held":
+            continue
+        try:
+            hales[name] = load_any(files, cfg, vocab)
+        except (OSError, ValueError) as e:
+            missing[name] = str(e)
+    docs = {}
+    for name, (_role, verse, files) in t["received"].items():
+        try:
+            docs[name] = load_doc(files, cfg, vocab, bool(verse))
+        except (OSError, ValueError) as e:
+            missing[name] = str(e)
+    mw = t["max_windows"]
+    sizes: dict = {}
+    for size in t["sample_sizes"]:
+        S: dict = {"book": score_doc(book, size, cfg, grams, mw, False)}
+        S["acim"] = {r: score_doc(d, size, cfg, grams, mw, True) for r, d in acim.items()}
+        S["hales"] = {n: score_doc(d, size, cfg, grams, mw, True) for n, d in hales.items()}
+        S["received"] = {n: score_doc(d, size, cfg, grams, mw, True) for n, d in docs.items()}
+        h12 = {n: v for n, v in S["hales"].items() if "mean" in v}
+        r23 = {n: v for n, v in S["received"].items() if "mean" in v}
+        h13 = {**h12, main_row: S["acim"][main_row]}
+        at = [m for m in kept if not m.startswith("types_") or int(m[6:]) <= size]
+        S["measures_at_size"] = at
+        S["acim_positions"] = {
+            r: {m: {"vs_received_23": position(sc, r23, m), "vs_hales_12": position(sc, h12, m)}
+                for m in at}
+            for r, sc in S["acim"].items() if "mean" in sc
+        }  # fmt: skip
+        S["positions_hales_13"] = {m: position(S["book"], h13, m) for m in at}
+        S["verdict_hales_12"] = verdict({"book": S["book"], "received": h12}, at, cfg)
+        S["verdict_hales_13"] = verdict({"book": S["book"], "received": h13}, at, cfg)
+        S["verdict_received_24"] = verdict(
+            {"book": S["book"], "received": {**r23, main_row: S["acim"][main_row]}}, at, cfg
+        )
+        sizes[str(size)] = S
+    return {
+        "preparation": prep,
+        "known_answer": ka,
+        "scored": True,
+        "measures": kept,
+        "main_row": main_row,
+        "acim_words": {r: len(d) for r, d in acim.items()},
+        "hales_words": a["hales_words"],
+        "sizes": sizes,
+        "not_attempted": missing,
+    }
+
+
 def _log(x: float) -> float:
     return math.log(x)
 
@@ -917,9 +1082,32 @@ def _commit() -> str:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("command", choices=["check", "run", "run-added", "run-more"])
+    ap.add_argument(
+        "command", choices=["check", "run", "run-added", "run-more", "prep-acim", "run-acim"]
+    )
     a = ap.parse_args(argv)
     cfg = config.load()
+    if a.command == "prep-acim":
+        res = prep_acim(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        res["git_commit"] = _commit()
+        out(OUT / "acim_prep.json").write_text(json.dumps(res, indent=1))
+        ok = all(r["check_passed"] for r in res["rows"].values())
+        print(f"wrote {OUT / 'acim_prep.json'}; preparation check passed: {ok}")
+        return 0
+    if a.command == "run-acim":
+        res = run_acim(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        res["git_commit"] = _commit()
+        res["card"] = "data/private/lab/owner/2026-12-05-dictated-acim/card.md"
+        res["rule_set"] = "everything (named texts)"
+        out(OUT / "result_acim.json").write_text(json.dumps(_strip(res), indent=1))
+        v = res.get("sizes", {}).get(str(cfg["lab"]["dictated"]["sample_sizes"][0]), {})
+        print(
+            f"wrote {OUT / 'result_acim.json'}; Hales's list with the Course: "
+            f"{v.get('verdict_hales_13', {}).get('answer')}"
+        )
+        return 0
     if a.command == "run-more":
         res = run_more(cfg)
         res["config_sha256"] = config.sha256_of_config()

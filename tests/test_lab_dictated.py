@@ -112,3 +112,37 @@ def test_hales_sixteen_is_his_table_in_order_with_a_status_each() -> None:
 def test_grade_stats_on_a_small_text() -> None:
     g = D.grade_stats(doc("It came to pass. And he went with the king."))
     assert g["words"] == 10 and g["sentences"] == 2 and g["words_per_sentence"] == 5.0
+
+
+def test_acim_body_keeps_body_size_and_drops_notes_ids_and_footers() -> None:
+    a = T["acim"]
+    h = a["body_height"]
+    page = [
+        (10.0, 9.27, "Running"),  # running head
+        (30.0, 8.10, "T"),  # paragraph number in its own size
+        (30.0, 8.10, "1"),
+        (30.0, h, "Miracles"),
+        (30.0, h, "are"),
+        (30.0, 6.58, "3"),  # note number
+        (30.0, h, "natu‐"),
+        (45.0, h, "ral."),
+        (45.0, h, "U"),  # paragraph number set at body size
+        (45.0, h, "1"),
+        (45.0, h, "A"),
+        (45.0, h, "2."),
+        (45.0, h, "Love"),
+        (45.0, h, "is."),
+        (60.0, 7.18, "Originally"),  # footnote
+        (70.0, h, "I‐2"),  # footer label at body size
+    ]
+    text, st = D.acim_body([page], a)
+    assert text == "Miracles are natu-\nral. Love is."
+    assert st["ids_removed"] == 1 and st["body_words"] == 10
+    assert "Natural" not in D.clean(text, CFG) and "natural." in D.clean(text, CFG)
+
+
+def test_acim_rows_name_configured_volumes() -> None:
+    a = T["acim"]
+    for vols in a["rows"].values():
+        assert all(v in a["volumes"] for v in vols)
+    assert "gifts_of_god_VII" not in a["volumes"]  # Schucman's own poems: not counted
