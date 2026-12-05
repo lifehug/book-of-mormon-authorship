@@ -1,8 +1,8 @@
 {
  "judging": "simulated judging by an AI model (lab.judge): sonnet, blind second reading opus; models, not persons",
  "config_sha256": "d7df43c01b59f76d2bf6fbb5fda3ab7a4761a719c825b63186bd6e7604b0d8ef",
- "commit": "a581cad6b1d2786a7b91be7c992b92ca8103ce24",
- "source": "Wayne Sentinel 1823-1830, NYS Historic Newspapers OCR, BOM-14 cleaned (data/newspapers/wayne_sentinel/); the Palmyra Reflector is not on this machine",
+ "commit": "810a04242edda95621c1db31b4934cad0861556b",
+ "source": "Wayne Sentinel 1823-1830, NYS Historic Newspapers OCR, BOM-14 cleaned (data/newspapers/wayne_sentinel/); Palmyra Reflector, all 453 pages of 65 issues (1829-1831)",
  "counter_check": {
   "before": {
    "years": [
@@ -42,6 +42,39 @@
   "sentinel|1830": 0
  },
  "by_year": {
+  "reflector|1829": {
+   "pages": 72,
+   "words": 111835,
+   "uses": 0,
+   "mason_words": 45,
+   "anti_mason_words": 26,
+   "uses_per_million_words": 0.0,
+   "labels_first": {},
+   "labels_second": {},
+   "both_say_freemasonry": 0
+  },
+  "reflector|1830": {
+   "pages": 317,
+   "words": 611563,
+   "uses": 0,
+   "mason_words": 44,
+   "anti_mason_words": 24,
+   "uses_per_million_words": 0.0,
+   "labels_first": {},
+   "labels_second": {},
+   "both_say_freemasonry": 0
+  },
+  "reflector|1831": {
+   "pages": 64,
+   "words": 115403,
+   "uses": 0,
+   "mason_words": 0,
+   "anti_mason_words": 0,
+   "uses_per_million_words": 0.0,
+   "labels_first": {},
+   "labels_second": {},
+   "both_say_freemasonry": 0
+  },
   "sentinel|1823": {
    "pages": 56,
    "words": 298477,
@@ -170,6 +203,16 @@
    "other_society": 1
   },
   "same_label": 2
+ },
+ "vogel_reflector": {
+  "1829-09-30": {
+   "pages_held": 4,
+   "uses": 0
+  },
+  "1829-10-21": {
+   "pages_held": 4,
+   "uses": 0
+  }
  },
  "labels_by_id": {
   "sentinel|1828-07-18|1|0": [
