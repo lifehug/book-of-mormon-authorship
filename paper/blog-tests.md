@@ -1521,8 +1521,10 @@ percent), and none of 341 books marked as translations. Of 12,889 sermons printe
 ten reach it. Joseph Smith's other texts, from the revelations of 1828 to the Book of Abraham of
 1842, all sit between 0 and 1.6 percent.
 
-One Bible-style book outside that list does come level. *The Chronicles of Eri* (1822), by Roger O'Connor, presents
-itself as a translation of ancient Irish records, in the style of the Bible. Its second volume
+One Bible-style book outside that list does come level. *The Chronicles of Eri* (London, 1822), by
+the Irish lawyer and nationalist Roger O'Connor, is a two-volume literary invention presented as a
+literal translation of ancient Irish records from a lost script. There is no record that Joseph
+Smith ever read or owned it; it serves here as a control from the same decade. Its second volume
 uses "did" in 19.3 percent of its past tenses, level with the Book of Mormon. Its first volume uses
 it in under 4 percent. A shorter book, *The Chronicles of Andrew* (1815), reaches 13.4 percent on
 about 8,000 words. So a writer of mock-ancient scripture in the 1820s did produce this rate.[[ref:data/lab/reruns/emode_syntax/result.json]]
@@ -1787,12 +1789,24 @@ or wrote, including the Book of Moses, dictated about a year later in the same s
 That fits the tight view of translation well: an English text given to him would not have to sound
 like him. It is harder to fit to the loose view, since the habit is not his. For the reading of the
 book as an 1820s work, it is the hard part: the author would have had a habit that is not in the
-Bible, not in his other writing, and not in other Bible imitations. What *The Chronicles of Eri*
-shows is that the habit, the same storytelling kind at the same rate, was within reach of a writer
-in 1822 who wanted an ancient sound. *Eri* has almost none of the book's other old forms (one "it
-grieveth me" in 130,000 words), and no other Bible-style book I could count comes near the book on
-them. It shows the rate and the kind could be produced in the
-period, not that they were produced that way here.
+Bible, not in his other writing, and not in other Bible imitations.
+
+**A closer look at *The Chronicles of Eri*.** *Eri* is worth pausing on, because it is the one book
+after 1700 that matches the Book of Mormon's storytelling "did" in both rate and kind. It is not a
+proposed source — there is no public record that Joseph Smith ever saw or possessed it. It is an
+1822 literary fabrication written in London by an educated Irish barrister who wanted his invented
+chronicle to read like a translated ancient record. Without copying the King James Bible (whose
+storytelling "did" is 1.3 percent), he landed on the same storytelling habit at 18.0 percent of past
+tenses, against the Book of Mormon's 17.4. His own two volumes even show a single writer turning the
+habit on: under 4 percent in volume 1, then 18.0 percent in volume 2.
+
+That cuts both ways. For the 1820s reading, *Eri* shows that the "did" rate and kind were not out of
+reach in 1822: an author inventing ancient-sounding scripture in that decade did produce them. For
+the tight-translation reading, *Eri* is still a single exception out of nearly 180,000 books after
+1700, written by a very different kind of author, and it has almost none of the Book of Mormon's
+other old forms — one "it grieveth me" in 130,000 words, and none of the rest. *Eri* shows the "did"
+habit could be produced in the period, not that it was produced that way here, and not how the rest
+of the cluster got there.
 
 Carmack's other features mostly hold up when counted again. Where my rule can follow his definition,
 my numbers come close to his. On every feature I could count, the book stands well apart from the
