@@ -1,0 +1,19 @@
+{
+ "what": "BOM-115 card addendum 1: the five cluster features at Becan as reported from excavation, read from Webster and Ball 2021 (no count, no model; a reading)",
+ "card": "data/private/lab/owner/2026-12-05-warfare-becan/card.md (addendum 1)",
+ "source": "webster_ball_2021_becan (Ancient Mesoamerica 32 (2021): 371-395, doi 10.1017/S0956536121000262, CC BY 4.0)",
+ "excavation": "Webster and Ball, 1970 season (reported in Webster 1976, Ball 1977b; summarised here)",
+ "features": {
+  "ditch": {"status": "found", "pages": [374, 375, 382], "what": "dry ditch, never water-filled; about 117,607 cubic m of fill dug out"},
+  "bank_of_earth": {"status": "found", "pages": [375, 376], "what": "inner embankment of sascab thrown up from the ditch along its inner edge only (sections, figs. 4-5)"},
+  "timbers": {"status": "proposed", "pages": [374, 384], "what": "a timber palisade on the embankment: Armillas 1951 thought so; Webster 1976:97 allows for one or a thorn hedge; no timber remains reported"},
+  "pickets_or_palisade": {"status": "proposed", "pages": [374, 384], "what": "as timbers: suggested, no remains reported"},
+  "towers": {"status": "absent", "pages": [390], "what": "no defensive towers reported; the towers at Becan are the later Rio Bec twin-tower temples"}
+ },
+ "found": 2, "proposed": 2, "absent": 1,
+ "undecided_by_the_article": ["timbers", "pickets_or_palisade"],
+ "would_decide": "Webster 1976, Defensive Earthworks at Becan, Campeche, Mexico (MARI Publication 41), p. 97 and the embankment sections; Internet Archive copy lending-only: https://archive.org/details/bwb_P9-BJX-060",
+ "dating": {"period": "Late Preclassic", "years": "AD 100-200 (Ball's ceramic dating)", "latest_possible": "about AD 350 (floors built on the embankment)", "pages": [374, 375]},
+ "attack": {"years": "about AD 440-460", "pages": [374]},
+ "purpose_disputed": {"status": "yes", "pages": [371, 377, 379, 382], "rivals": ["water-filled moat", "domestic water", "flood barrier", "social boundary", "borrow pit", "Terminal Classic reservoir (Bueno Cano 1999; Campana 2014)"], "authors_view": "dry ditch and embankment fortification"}
+}

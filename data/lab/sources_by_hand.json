@@ -1139,6 +1139,30 @@
   "tests": "BOM-123",
   "url": "https://www.nyshistoricnewspapers.org/lccn/sn84024337/"
  },
+ "webster_ball_2021_becan": {
+  "bytes": 2254963,
+  "date": "2026-12-05",
+  "group": "setting",
+  "note": "Fetched by an agent with curl 2026-12-05 from Cambridge Core (no bot check). David Webster and Joseph Ball, Rehabilitating Becan, Ancient Mesoamerica (2021), doi 10.1017/S0956536121000262, pp. 371-395, whole article PDF (25 pages). Reports Webster's 1970s excavation of the Becan ditch and embankment.",
+  "path": "data/corpus/lab/sources/setting/webster_ball_2021_becan/rehabilitating-becan.pdf",
+  "sha256": "c8d446e2cc2f6cabcdd5764b65a58caa9c632a3f58f2cba245b4ca021842d276",
+  "state": "fetched",
+  "terms": "CC BY 4.0 (open access, Cambridge University Press)",
+  "tests": "BOM-115",
+  "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3DC9948ECF7AF5244C993E9240D68AE8/S0956536121000262a.pdf/rehabilitating-becan.pdf"
+ },
+ "webster_ball_2021_becan_text": {
+  "bytes": 174342,
+  "date": "2026-12-05",
+  "group": "setting",
+  "note": "pdftotext -layout of webster_ball_2021_becan, 2026-12-05.",
+  "path": "data/corpus/lab/sources/setting/webster_ball_2021_becan/rehabilitating-becan.pdftotext.txt",
+  "sha256": "3d8bee128c1ff8e9424c58e87dca8689829b1653f62dc150879f2a0c6b70e38a",
+  "state": "fetched",
+  "terms": "CC BY 4.0 (open access, Cambridge University Press)",
+  "tests": "BOM-115",
+  "url": "derived"
+ },
  "welch1969_chiasmus_in_the_book_of_mormon.pdf": {
   "bytes": 692504,
   "date": "2026-12-04",
