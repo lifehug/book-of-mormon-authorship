@@ -2547,6 +2547,30 @@ lab:                              # the research lab (exploratory tooling; reads
           wondrous_isles: [morris_water_of_the_wondrous_isles]
           glittering_plain: [morris_glittering_plain]
           child_christopher: [morris_child_christopher]
+    sourcebook:                    # BOM-116 Source Book addendum (lab; exploratory), set 2026-12-05 before any reading or score. Card data/private/lab/owner/2026-12-05-geography-sourcebook-models/card.md. lab.geography2_sourcebook
+      text: data/private/lab/sources/sorenson/sorenson1992_geography_sourcebook.txt
+      start: 'Allen 1989 \(External\)'   # first entry title of Part 2 (after the list of models)
+      end: '\n\s*Part 3\s*\n'
+      first_model: sonnet
+      second_model: opus           # blind second reading of every entry
+      places: [narrow neck, land northward, land southward, Zarahemla, Nephi, Sidon, Bountiful, Desolation, Cumorah, east sea, west sea, Manti, waters of Mormon, Moroni, Jershon, Gideon, Melek, Ammonihah, Antionum, Mulek, Lehi, Moron, Shilom, Cumeni, Minon, Nephihah, Teancum, east wilderness, west wilderness]
+      aliases: {Nephi: [lehi-nephi], waters of Mormon: [mormon]}   # book-table names that share a placement (the table's "mormon" is coded as water)
+      feature_classes:             # GeoNames class.code prefixes allowed per stated type; none matching: any class
+        river: [H.STM]
+        lake: [H.LK]
+        sea: [H.BAY, H.GULF, H.SEA, H.OCN, H.COVE]
+        isthmus: [T.ISTH]
+        hill: [T.HLL, T.MT, T.MTS, T.PK]
+        town: [P., S.ANS, S.RUIN]
+        region: [A.ADM1, A.ADM2, L.RGN, L.AREA, T.VAL, T.PLN, T.PLAT]
+      agree_km: 100                # both readings locate a place within this: "agreed"
+      min_statements: 5            # the extractor's rule
+      random_placements: 1000      # placebo 1, scattered in the model's own disc
+      moved_centres: 1000          # placebo 2, the layout moved whole to random land centres
+      percentile_bar: 99           # the extractor's percentile bar
+      yardstick_share: 0.6154      # the Bible at true coordinates (check.json); reported beside each share, not a bar
+      sorenson_entry: 'Sorenson 1955'
+      sorenson_extra_rotations: [-1, -2]   # the Mesoamerican setting's configured turn (his later writing)
   dictated:                        # BOM-125 (lab; exploratory): complexity of the book against other long dictated or "received" texts (Hales 2019)
     seed: 20261121
     sample_sizes: [20000, 5000]    # words per window; the first is the main run, the second lets shorter texts and the Joseph Smith dictations in
