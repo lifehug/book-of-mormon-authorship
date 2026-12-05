@@ -508,8 +508,6 @@ outline like this fits an 1820s writer who knew Bunyan, and on the believing rea
 features are ones a prophet-martyr story tends to have, from Jeremiah to Stephen, though Stephen's
 own story shares only three of them.
 
-**What's left.** Nothing for this test.
-
 ### Numbers, and the weights in Alma 11 (BOM-114)
 
 **The claim.** Two questions about the book's numbers sit together here.
@@ -2029,8 +2027,6 @@ letters written over other letters are missed. Most of the signal is one scribe 
 words. The dictated references now number three: two chosen in advance that show nothing, and one,
 found after the fact, that shows Cowdery's habit. And the rule's classes are narrower than an
 editor's: beside Skousen's own calls, it names the same cause twice in 29.
-
-**What's left.** Nothing for this test.
 
 **Later phase.** Skousen's complete sorting, beside the rule's, error by error. It is in his
 *Analysis of Textual Variants of the Book of Mormon* (volume 4 of the critical text, six parts).
@@ -6725,8 +6721,8 @@ models' readings, and the models have surely read 2 Nephi 28 and commentary on i
 reading of the chapter may be tidier than their reading of an obscure sermon. The verse matching
 was checked by a second model, not by a person.
 
-**What's left.** Nothing for this test. If the reader sets out his own verse-by-verse
-matching, it can be run through the same check against the same group in seconds.
+If the reader sets out his own verse-by-verse matching, it can be run through the same check against
+the same group in seconds.
 
 ### Joined Bible phrases (BOM-128)
 

@@ -211,7 +211,8 @@ for s in sections:
     r = rows.get(key, {})
     claim = CLAIM.get(s["ids"][0]) or r.get("claim") or s["title"]
     lab, cls = label(s["ids"])
-    if "**What's left" in s["md"] and cls != "run":
+    left = re.search(r"\*\*What's left\.?\*\*\s*(Nothing|None)\b", s["md"]) is None
+    if "**What's left" in s["md"] and left and cls != "run":
         lab, cls = "Not done", "nd"
     means = para(s["md"], ["**What it means, and what it doesn't.**", "**What it means.**"])
     status = re.sub(r"\*\*", "", r.get("status", "")).strip()
