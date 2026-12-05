@@ -13,10 +13,9 @@ books or rent GPU that may be a later phase") and (b) whatever is running now. E
 issue's latest comment carries its state and the next action. To see them:
 `gh issue list --state open --json number,title,labels --jq '.[] | "\(.number) \(.title) [\(.labels|map(.name)|join(","))]"'`
 
-- **Running:** BOM-103 closed 2026-12-05 (b173cac).
-  BOM-108 (#119), the names: done except the Late Period Egyptian names, which wait on the
-  Trismegistos people fetch (tmux `tm_people`, log `logs/lab/sources_tm.log`, about 2026-12-14
-  to 16). Both issues carry the label `running`.
+- **Running:** BOM-108 (#119), the names: done except the Late Period Egyptian names, which
+  wait on the Trismegistos people fetch (tmux `tm_people`, log `logs/lab/sources_tm.log`, about
+  2026-12-19 at its pace on 2026-12-05). Label `running`. BOM-103 closed 2026-12-05 (b173cac).
 - **Later phase (open, labelled):** BOM-99, 102, 105, 106, 115, 116, 117, 118, 121, 125, 127
   (each lists its purchase or GPU item in a "**Later phase.**" paragraph of its section and on
   its issue), and Part 2, BOM-78 to BOM-86 (GPU, owner's go).
