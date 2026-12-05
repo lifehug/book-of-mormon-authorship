@@ -1,0 +1,734 @@
+{
+ "card": "data/private/lab/owner/2026-12-04-archaic-whats-left/card.md",
+ "judging": "simulated judging by an AI model throughout (lab.judge); no person read anything; the AI assistant read the passages behind every new find",
+ "settings": {
+  "seed": 20261204,
+  "thin_max_passages": 10,
+  "thin_cap": 60,
+  "large_sample": 10,
+  "blind_model": "opus",
+  "first_model": "sonnet",
+  "frame_cap": 60,
+  "second_cap": 30,
+  "missed": [
+   "break",
+   "mar",
+   "but",
+   "idleness",
+   "opinion",
+   "reserve",
+   "tell",
+   "search_knowledge"
+  ]
+ },
+ "wider_frames": {
+  "molten": "\\b(?:did|do|doth|to|will|shall|would|could|can|must|and|they|he|we|i|had|have|has)\\s+molten\\b|\\bmolten\\s+(?:out|from|it|them|the\\s+ore|down|into\\s+(?:a|an|the)\\s+\\w+\\s+of)\\b",
+  "consigned": "\\bconsigned\\s+(?:that|to\\s+(?:be|suffer|see|die|live|bear|endure|witness|remain|behold|perish|wander|mourn|weep))\\b",
+  "give": "\\b(?:give|gives|gave|given|giving)\\s+(?:all\\s+)?the\\s+(?:land|lands|country|region|territory)\\s+(?:which|that|on|to\\s+be|as)\\b",
+  "rebellion": "\\brebellion\\s+against\\s+(?:\\w+\\s+){0,2}(?:people|brethren|neighbou?rs|enemies|enemy|nations?|tribes?|countrymen|indians|savages|armies|army|foes?)\\b",
+  "rent": "\\b(?:the|a)\\s+rent\\s+(?:of|from)\\s+(?:\\w+\\s+){0,2}(?:garment|coat|cloak|mantle|robe|clothes|vesture|vest|gown|shirt|banner|flag|veil|sail|cloth|dress|skirt|sleeve|apparel)\\b|\\b(?:waving|waved|held|holding|bore|bearing|carried|carrying|took|taking|wrote|writing)\\s+(?:upon\\s+)?(?:the|a)\\s+rent\\b",
+  "views": "\\b(?:heavenly|celestial|glorious|prophetic|visionary|divine|wonderful|marvell?ous|ecstatic)\\s+views\\b|\\bviews?\\s+(?:of|in)\\s+(?:a\\s+)?(?:vision|visions|dream|dreams|trance)\\b|\\bviews\\s+(?:have|has|had)\\s+been\\s+(?:so\\s+)?(?:glorious|great|marvell?ous|wonderful|heavenly|bright|clear|sublime|exalted|enlarged|extended|opened)\\b",
+  "welfare": "\\b(?:because\\s+of|by\\s+reason\\s+of|on\\s+account\\s+of|rejoic\\w*\\s+(?:at|in|over|for)|glad\\s+(?:of|at|for)|joy\\s+(?:at|of|in|for))\\s+(?:the|their|his|our|my|your)\\s+welfare\\b|\\bwelfare\\s+(?:of|in)\\s+(?:the|their|his|our|this|that)\\s+(?:\\w+\\s+)?(?:undertaking|enterprise|expedition|attempt|war|battle|campaign|voyage|journey|mission|design|scheme|plan)\\b",
+  "whereby": "(?:^|[.?!;:,]\\s*|[\"\u201c]\\s*)whereby\\b[^.?!;:]{0,100}\\?",
+  "somewhat_contentions": "\\b(?:was|were|had|have|has|there|arose|arise|be|been)\\s+somewhat\\s+(?!(?:less|more|better|worse|different|similar|the|a|an|like|above|below|after|before|longer|shorter|larger|smaller|higher|lower|greater|farther|further|nearer|earlier|later|afraid|disappointed|surprised|was|is|as|of|so|this|his|its)\\b)[a-z]{3,}s\\b",
+  "to_that": "\\b(?:even|until|till|unto)\\s+to\\s+that\\b|\\bto\\s+that\\s+(?:they|he|she|we|ye|i|it|there)\\s+(?!(?:is|was|are|were|be|which|who)\\b)\\w+",
+  "where_unto": "\\bwhere\\s?unto\\s+(?:thou|ye|you|he|they|we|i|it|she)\\s+\\w+"
+ },
+ "A_blind_reading": {
+  "judging": "simulated judging by an AI model: the full run's verdicts (sonnet, then opus told the first verdict, then the AI assistant's reading) against a blind reading by opus",
+  "questions": 406,
+  "answered": 406,
+  "kappa_three_classes": 0.8518,
+  "kappa_own_words_or_not": 0.8442,
+  "agreement": 0.9039,
+  "table": {
+   "not_claimed|not_claimed": 152,
+   "not_claimed|own_words": 10,
+   "not_claimed|quotation_or_reprint": 2,
+   "own_words|not_claimed": 14,
+   "own_words|own_words": 130,
+   "own_words|quotation_or_reprint": 2,
+   "quotation_or_reprint|not_claimed": 8,
+   "quotation_or_reprint|own_words": 3,
+   "quotation_or_reprint|quotation_or_reprint": 85
+  },
+  "items": {
+   "arrive_to": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 8,
+    "own_words_confirmed_blind": 7,
+    "own_words_blind_any": 7,
+    "passages_full_run_in_set": 8,
+    "passages_both_readings": 7
+   },
+   "be_aware": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 8,
+    "own_words_confirmed_blind": 8,
+    "own_words_blind_any": 8,
+    "passages_full_run_in_set": 8,
+    "passages_both_readings": 8
+   },
+   "begin_to": {
+    "group": "thin",
+    "asked": 60,
+    "answered": 60,
+    "own_words_full_run_in_set": 3,
+    "own_words_confirmed_blind": 2,
+    "own_words_blind_any": 2,
+    "passages_full_run_in_set": 3,
+    "passages_both_readings": 2,
+    "verdict_both_readings": "persists"
+   },
+   "belief_on": {
+    "group": "thin",
+    "asked": 38,
+    "answered": 38,
+    "own_words_full_run_in_set": 12,
+    "own_words_confirmed_blind": 11,
+    "own_words_blind_any": 12,
+    "passages_full_run_in_set": 10,
+    "passages_both_readings": 9,
+    "verdict_both_readings": "persists"
+   },
+   "belove": {
+    "group": "thin",
+    "asked": 21,
+    "answered": 21,
+    "own_words_full_run_in_set": 2,
+    "own_words_confirmed_blind": 2,
+    "own_words_blind_any": 3,
+    "passages_full_run_in_set": 2,
+    "passages_both_readings": 2,
+    "verdict_both_readings": "persists"
+   },
+   "call": {
+    "group": "thin",
+    "asked": 8,
+    "answered": 8,
+    "own_words_full_run_in_set": 3,
+    "own_words_confirmed_blind": 1,
+    "own_words_blind_any": 1,
+    "passages_full_run_in_set": 3,
+    "passages_both_readings": 1,
+    "verdict_both_readings": "attested once"
+   },
+   "counsel": {
+    "group": "thin",
+    "asked": 8,
+    "answered": 8,
+    "own_words_full_run_in_set": 1,
+    "own_words_confirmed_blind": 1,
+    "own_words_blind_any": 1,
+    "passages_full_run_in_set": 1,
+    "passages_both_readings": 1,
+    "verdict_both_readings": "attested once"
+   },
+   "course": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 1,
+    "own_words_confirmed_blind": 1,
+    "own_words_blind_any": 1,
+    "passages_full_run_in_set": 1,
+    "passages_both_readings": 1
+   },
+   "cross": {
+    "group": "thin",
+    "asked": 14,
+    "answered": 14,
+    "own_words_full_run_in_set": 1,
+    "own_words_confirmed_blind": 0,
+    "own_words_blind_any": 3,
+    "passages_full_run_in_set": 1,
+    "passages_both_readings": 0,
+    "verdict_both_readings": "not found"
+   },
+   "depressed": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 10,
+    "own_words_confirmed_blind": 10,
+    "own_words_blind_any": 10,
+    "passages_full_run_in_set": 6,
+    "passages_both_readings": 6
+   },
+   "desirous": {
+    "group": "thin",
+    "asked": 9,
+    "answered": 9,
+    "own_words_full_run_in_set": 8,
+    "own_words_confirmed_blind": 8,
+    "own_words_blind_any": 8,
+    "passages_full_run_in_set": 7,
+    "passages_both_readings": 7,
+    "verdict_both_readings": "persists"
+   },
+   "devour": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 6,
+    "own_words_confirmed_blind": 3,
+    "own_words_blind_any": 3,
+    "passages_full_run_in_set": 6,
+    "passages_both_readings": 3
+   },
+   "do_away": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 4,
+    "own_words_confirmed_blind": 2,
+    "own_words_blind_any": 2,
+    "passages_full_run_in_set": 4,
+    "passages_both_readings": 2
+   },
+   "extinct": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 6,
+    "own_words_confirmed_blind": 5,
+    "own_words_blind_any": 5,
+    "passages_full_run_in_set": 5,
+    "passages_both_readings": 4
+   },
+   "flatter": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 7,
+    "own_words_confirmed_blind": 7,
+    "own_words_blind_any": 7,
+    "passages_full_run_in_set": 7,
+    "passages_both_readings": 7
+   },
+   "for_the_cause_of": {
+    "group": "thin",
+    "asked": 23,
+    "answered": 23,
+    "own_words_full_run_in_set": 9,
+    "own_words_confirmed_blind": 9,
+    "own_words_blind_any": 11,
+    "passages_full_run_in_set": 5,
+    "passages_both_readings": 5,
+    "verdict_both_readings": "persists"
+   },
+   "hail": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 7,
+    "own_words_confirmed_blind": 7,
+    "own_words_blind_any": 7,
+    "passages_full_run_in_set": 7,
+    "passages_both_readings": 7
+   },
+   "hurl_away": {
+    "group": "thin",
+    "asked": 38,
+    "answered": 38,
+    "own_words_full_run_in_set": 11,
+    "own_words_confirmed_blind": 9,
+    "own_words_blind_any": 12,
+    "passages_full_run_in_set": 3,
+    "passages_both_readings": 2,
+    "verdict_both_readings": "persists"
+   },
+   "in_the_favor_of": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 10,
+    "own_words_confirmed_blind": 10,
+    "own_words_blind_any": 10,
+    "passages_full_run_in_set": 10,
+    "passages_both_readings": 10
+   },
+   "in_the_fourth_day": {
+    "group": "thin",
+    "asked": 60,
+    "answered": 60,
+    "own_words_full_run_in_set": 19,
+    "own_words_confirmed_blind": 18,
+    "own_words_blind_any": 18,
+    "passages_full_run_in_set": 10,
+    "passages_both_readings": 10,
+    "verdict_both_readings": "persists"
+   },
+   "into_an_effect": {
+    "group": "thin",
+    "asked": 7,
+    "answered": 7,
+    "own_words_full_run_in_set": 2,
+    "own_words_confirmed_blind": 2,
+    "own_words_blind_any": 5,
+    "passages_full_run_in_set": 2,
+    "passages_both_readings": 2,
+    "verdict_both_readings": "persists"
+   },
+   "on_the_seventh_month": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 2,
+    "own_words_confirmed_blind": 2,
+    "own_words_blind_any": 2,
+    "passages_full_run_in_set": 2,
+    "passages_both_readings": 2
+   },
+   "strong_hold": {
+    "group": "large",
+    "asked": 10,
+    "answered": 10,
+    "own_words_full_run_in_set": 5,
+    "own_words_confirmed_blind": 4,
+    "own_words_blind_any": 4,
+    "passages_full_run_in_set": 5,
+    "passages_both_readings": 4
+   }
+  }
+ },
+ "B_wider": {
+  "library_works_scanned": 207082,
+  "cited_verse": {
+   "molten": {
+    "found": true,
+    "matches": true,
+    "seq": 332
+   },
+   "consigned": {
+    "found": true,
+    "matches": true,
+    "seq": 1156
+   },
+   "give": {
+    "found": true,
+    "matches": true,
+    "seq": 971
+   },
+   "rebellion": {
+    "found": true,
+    "matches": true,
+    "seq": 645
+   },
+   "rent": {
+    "found": true,
+    "matches": true,
+    "seq": 971
+   },
+   "views": {
+    "found": true,
+    "matches": true,
+    "seq": 370
+   },
+   "welfare": {
+    "found": true,
+    "matches": true,
+    "seq": 1078
+   },
+   "whereby": {
+    "found": true,
+    "matches": true,
+    "seq": 1337
+   },
+   "somewhat_contentions": {
+    "found": true,
+    "matches": true,
+    "seq": 603
+   },
+   "to_that": {
+    "found": true,
+    "matches": true,
+    "seq": 345
+   },
+   "where_unto": {
+    "found": true,
+    "matches": true,
+    "seq": 1347
+   }
+  },
+  "frame_hits": {
+   "molten": 1055,
+   "consigned": 251,
+   "give": 228,
+   "rebellion": 40,
+   "rent": 201,
+   "views": 1257,
+   "welfare": 584,
+   "whereby": 3670,
+   "somewhat_contentions": 3546,
+   "to_that": 27403,
+   "where_unto": 15476
+  },
+  "items": {
+   "consigned": {
+    "questions": 125,
+    "library_questions": 125,
+    "first_reading": {
+     "open": 125
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "give": {
+    "questions": 177,
+    "library_questions": 175,
+    "first_reading": {
+     "open": 177
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "molten": {
+    "questions": 232,
+    "library_questions": 232,
+    "first_reading": {
+     "open": 232
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "rebellion": {
+    "questions": 39,
+    "library_questions": 39,
+    "first_reading": {
+     "open": 39
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "rent": {
+    "questions": 154,
+    "library_questions": 154,
+    "first_reading": {
+     "open": 154
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "somewhat_contentions": {
+    "questions": 326,
+    "library_questions": 326,
+    "first_reading": {
+     "open": 326
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "to_that": {
+    "questions": 484,
+    "library_questions": 478,
+    "first_reading": {
+     "open": 484
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "views": {
+    "questions": 315,
+    "library_questions": 315,
+    "first_reading": {
+     "open": 315
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "welfare": {
+    "questions": 224,
+    "library_questions": 224,
+    "first_reading": {
+     "open": 224
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "where_unto": {
+    "questions": 431,
+    "library_questions": 405,
+    "first_reading": {
+     "open": 431
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "whereby": {
+    "questions": 357,
+    "library_questions": 357,
+    "first_reading": {
+     "open": 357
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   }
+  }
+ },
+ "C_missed": {
+  "check_by_second_model": {
+   "break": {
+    "cited": "A",
+    "ordinary": [
+     "B",
+     "B"
+    ],
+    "complete": true,
+    "passed": true
+   },
+   "mar": {
+    "cited": "B",
+    "ordinary": [
+     "B"
+    ],
+    "complete": true,
+    "passed": false
+   },
+   "but": {
+    "cited": "A",
+    "ordinary": [
+     "B",
+     "B"
+    ],
+    "complete": true,
+    "passed": true
+   },
+   "idleness": {
+    "cited": "A",
+    "ordinary": [
+     "B",
+     "B"
+    ],
+    "complete": true,
+    "passed": true
+   },
+   "opinion": {
+    "cited": "A",
+    "ordinary": [
+     "B",
+     "B"
+    ],
+    "complete": true,
+    "passed": true
+   },
+   "reserve": {
+    "cited": "A",
+    "ordinary": [
+     "B",
+     "B"
+    ],
+    "complete": true,
+    "passed": true
+   },
+   "tell": {
+    "cited": "A",
+    "ordinary": [
+     "B",
+     "B"
+    ],
+    "complete": true,
+    "passed": true
+   },
+   "search_knowledge": {
+    "cited": "A",
+    "ordinary": [
+     "A",
+     "A"
+    ],
+    "complete": true,
+    "passed": false
+   }
+  },
+  "passed": [
+   "break",
+   "but",
+   "idleness",
+   "opinion",
+   "reserve",
+   "tell"
+  ],
+  "items": {
+   "break": {
+    "questions": 169,
+    "library_questions": 168,
+    "first_reading": {
+     "B": 51,
+     "open": 117,
+     "A": 1
+    },
+    "second_reading_of_A": {
+     "open": 1
+    },
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "but": {
+    "questions": 107,
+    "library_questions": 107,
+    "first_reading": {
+     "B": 25,
+     "open": 82
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "idleness": {
+    "questions": 94,
+    "library_questions": 94,
+    "first_reading": {
+     "B": 28,
+     "open": 66
+    },
+    "second_reading_of_A": {},
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "opinion": {
+    "questions": 214,
+    "library_questions": 214,
+    "first_reading": {
+     "A": 44,
+     "B": 4,
+     "open": 166
+    },
+    "second_reading_of_A": {
+     "open": 44
+    },
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "reserve": {
+    "questions": 138,
+    "library_questions": 138,
+    "first_reading": {
+     "A": 20,
+     "B": 22,
+     "open": 96
+    },
+    "second_reading_of_A": {
+     "open": 20
+    },
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   },
+   "tell": {
+    "questions": 117,
+    "library_questions": 117,
+    "first_reading": {
+     "B": 40,
+     "A": 4,
+     "open": 73
+    },
+    "second_reading_of_A": {
+     "open": 4
+    },
+    "controls_claimed_sense_both": 0,
+    "own_words_uses": 0,
+    "own_words_passages": 0,
+    "changed_by_assistant": 0,
+    "latest_decade": null,
+    "works": [],
+    "verdict": "pending (questions open)"
+   }
+  }
+ },
+ "config_sha256": "4619773705a2b8f4419ce161a84492ef5e271353e863d93d3d8a7263784fdffe",
+ "commit": "4e2437255b814d5a6c73f2966e31f629d8b304c2"
+}
