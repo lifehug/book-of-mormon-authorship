@@ -4377,6 +4377,57 @@ clearly. The literal translations barely have it, and even those few hits mostly
 translators keep, and without if-and there are two. The check fails, and the book is not scored.
 The if-and rule is weak in any case: of the eleven cited cases in the 1830 text, it finds four.
 
+**A second reading of the hits.** The design also needed the hits read by someone other than the
+first model. A sample of 140 (50 doubled verbs, 50 "in his eating", 40 if-and) went blind to a
+second, stronger model. This is simulated judging too: a model, not a person, did this check. The
+two models agreed on 95 percent of the hits (kappa 0.90). But the bar was that at least 80 percent
+of a rule's hits be the real construction, and the second model found fewer than that for every
+rule:[[ref:data/lab/translation/whats_left.json]]
+
+| Rule | Hits read | Real, second model | Share |
+| --- | --- | --- | --- |
+| Doubled verb | 50 | 39 | 78% |
+| "In his eating" | 50 | 31 | 62% |
+| If-and | 40 | 3 | 8% |
+
+The doubled verb misses by one hit. The other two miss clearly.
+
+**A better if-and rule.** The first if-and rule stopped at the first ", and" it met, and it treated
+quoted speech inside the condition ("if he say unto the earth, Thou shalt go back") as a second main
+clause. The new rule reads past both, and allows "and behold" and a noun subject. It finds all eleven
+of the book's cited cases that read "and" in 1830, where the old rule found four. It keeps the
+written examples right, with one exception: it also fires on a made-up near miss, "if he would go,
+and they would not let him, he stayed", where the "and" opens a second condition. No word rule can
+tell those apart. At Peterson's ten Genesis places, the King James and Young still write "then" or
+nothing.[[ref:data/lab/translation/whats_left.json]]
+
+Then it was measured where it matters. At every place where the Hebrew Bible has if-and, 230 of them,
+the King James verse has the English shape in 12 (5 percent) and Young's in 20 (9 percent). Over
+whole texts the rule fires at almost the same rate in the King James Old Testament, Young and
+Ainsworth: 0.69, 0.78 and 0.73 times per 10,000 words. And read by the models, almost none of those
+hits is the real thing: the first model passed 2 of 42 in the King James, 5 of 47 in Young and none of
+12 in Ainsworth, and the second model passed 1 of a sample of 50.[[ref:data/lab/translation/whats_left.json]] With a rule that finds every one
+of the book's cases, the answer is the same as before. The most literal translators of Hebrew into
+English did not write if-and. The King James was not alone in dropping it.
+
+**A third construction: casus pendens.** Hebrew often sets a noun phrase first and picks it up again
+with a pronoun: "The woman whom thou gavest to be with me, she gave me of the tree" (Genesis 3:12).
+Grammarians call it casus pendens. A Hebrew database with the clauses marked (the ETCBC's, freely
+offered for research) lists 1,291 of them. At those places the King James keeps the English shape in
+104 (8 percent), so it does mostly drop it. But Young keeps it no more, 94 places (7 percent).[[ref:data/lab/translation/whats_left.json]]
+
+Over whole texts the English rule fires everywhere, and mostly wrongly. Read by the first model, 28
+of 60 sampled hits in Ainsworth are real, 13 of 60 in the King James, 15 of 60 in Young, and 0 of 60
+in *The Late War*. On those readings Ainsworth has the construction at 3.8 times the King James rate
+and Young at 1.1 times. Ainsworth alone would carry it past the first bar. But the second model,
+reading a sample of 50 hits blind, found the real construction in only 3. The two models agreed only
+moderately on these new features (kappa 0.62).[[ref:data/lab/translation/whats_left.json]]
+
+**The check again.** For the book to be scored, at least three constructions had to pass: kept by a
+literal translator at three times the King James rate, dropped by the King James, and with at least
+80 percent of the rule's hits real on the second reading. None passed the last part. The doubled verb
+came closest (78 percent). So the check fails again, and the book is still not scored.[[ref:data/lab/translation/whats_left.json]]
+
 **What it means, and what it doesn't.** Their examples check out, almost to the verse. The book does
 contain these constructions. The question is what they show.[[ref:data/lab/translation/result.json]][[ref:data/lab/translation/result_marc_only.json]][[ref:data/lab/translation/step1_v2.json]]
 
@@ -4388,19 +4439,21 @@ contain these constructions. The question is what they show.[[ref:data/lab/trans
   view this is the style of the English that was given; on the 1820s reading it is an imitator's
   emphasis. The count does not choose between them.
 - If-and is the one construction that could separate the readings, since the King James does not
-  have it. But even the most literal English translators of Hebrew almost never wrote it, so there is
-  nothing to measure the book's eleven cases against. That cuts both ways. Nothing here shows an
-  imitator would write it, and nothing shows a translator would.
+  have it. But even the most literal English translators of Hebrew almost never wrote it, and a rule
+  that finds all of the book's cases confirms this: at 230 Hebrew if-and places, Young writes it in 9
+  percent. So there is nothing to measure the book's eleven cases against. That cuts both ways.
+  Nothing here shows an imitator would write it, and nothing shows a translator would.
+- The test of constructions the King James removed could not be built to its own standard. With a
+  second reading, no word rule found the real construction often enough, and casus pendens, the third
+  candidate, is kept by Young no more than by the King James.
 
 So this test does not show the book reads like a translation, and it does not show it doesn't.
 With the evidence used here, the Hebraism argument cannot be separated from King James style. One
 more limit: the copy of Young's translation used is probably his revised edition of 1898, not the
 1862 first edition.
 
-**What's left.** A person's reading of a sample of the rules' hits; so far only a model has read
-them. A better if-and rule, and a third construction that literal translators keep and the King
-James drops (two candidates are the "casus pendens", a topic set first and picked up by a pronoun,
-and the split cognate). And Skousen's further if-and case.
+**Later phase.** Skousen's further if-and case, from his *Analysis of Textual Variants*, needs his
+book, which is a purchase.
 
 ### Spoken or written? (BOM-106)
 
@@ -6426,6 +6479,97 @@ forever, judgement, resurrection, expedient, baptized. Several are spelling ("fo
 "wo"). The rest are New Testament and church words. For "church", "resurrection", "baptized", "gospel"
 and "charity", no Hebrew word carries that meaning in the dictionaries at all.
 
+**Reading the top-50 table again.** Some of the book's most frequent "outside" words are not new
+words at all. "Forever" is the Old Testament's "for ever" run together; "judgement" is its
+"judgment" with an extra e; "wo" is "woe". So the 50 words were read again, blind, by two AI models,
+one after the other, each sorting every word into a real word the Old Testament lacks, a spelling
+of one it has, another form of one it has, or scanning noise. This is simulated judging, a model's
+reading, not a person's. The two agreed on 43 of the 50 (kappa 0.71): 31 real words, 7 spellings
+(forever, judgement, judgements, wo, seashore, inquire, inquired), 4 other forms (engraven,
+happiness, partake, shewn) and one piece of noise ("c", from "&c.").[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
+
+With those twelve read as Old Testament words in every text, the count barely moves:[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
+
+| Text | Median before | Median with the 12 read as inside |
+| --- | --- | --- |
+| **Book of Mormon, before Christ** | **199** | **179** |
+| Jasher (1840, from Hebrew) | 184 | 183 |
+| Thomson's Old Testament (from Greek) | 320 | 312 |
+| Josephus, *Antiquities* I to XI | 450 | 443 |
+| *The Late War* (1816) | 915 | 914 |
+| *View of the Hebrews* (1825) | 1,397 | 1,388 |
+
+The book drops from just above Jasher to just below it. The order does not change.
+
+**Setting aside Bible paraphrase by meaning.** The count leaves out the long quotations, but a
+sentence can follow a Bible verse closely without quoting it, and every such sentence pulls the
+book towards the King James. To catch those, every 40-word stretch was scored by meaning, with the
+study's search model, against every verse of the King James Bible. A stretch that sits closer to an
+Old Testament verse than to any New Testament verse, by more than a set margin, was set aside. The
+margin was fixed first on Thomson's translations, which say the Bible's things in other words: it
+had to flag his Old Testament and not his New. It did (AUC 0.996; 97.5 percent of his Old
+Testament stretches flagged, 5 percent of his New).[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
+
+Then it was run on the book and on everything it is compared with, except the two Bible texts
+themselves. It set aside far more than paraphrase. It took 3,668 of the book's 5,200 stretches (71
+percent), but also 92 percent of Jasher, 80 percent of Josephus's Old Testament history, 75 percent
+of *The Late War* and 69 percent of *View of the Hebrews*. In Bible-style English, nearly everything
+sounds more like the Old Testament than the New, so the instrument removes the style along with the
+borrowing. What is left still keeps its order:[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
+
+| Text | Words left | Median of what is left |
+| --- | --- | --- |
+| **Book of Mormon, before Christ** | **59,384** | **230** |
+| Thomson's Old Testament (left whole) | 577,172 | 320 |
+| Jasher (1840) | 13,031 | 471 |
+| Josephus, *Antiquities* I to XI | 56,014 | 536 |
+| Joseph Smith's revelations, 1828-1831 | 29,694 | 586 |
+| *The Late War* (1816) | 13,368 | 994 |
+| *View of the Hebrews* (1825) | 31,075 | 1,462 |
+
+The book's least Bible-like third still uses fewer words from outside the Old Testament than any
+other text here, translations included. Short paraphrase is not what keeps its count low.
+
+**More habits like "parents".** "Father and mother" is one place where the Hebrew Bible needs a
+phrase and English has a word. To find others, every word that the King James Old Testament never
+uses and that the book uses at least three times before Christ, or the New Testament and Apocrypha
+five times, was put to the same two models: 420 words. For each, does the Hebrew Bible say it with
+one word, a fixed phrase, or not at all, and if a phrase, what does the King James print? The two
+agreed only moderately (kappa 0.53). And the first model failed the check set before it ran: it said
+the Hebrew Bible has no way to say "parent" or "grandfather", where the King James prints "father
+and mother" and "father's father". The second model got both. So the list is a description, not a
+result.[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
+
+A habit was listed when both models called it a phrase and the phrase stands at least three times in
+the King James Old Testament. Fourteen did: endless and "no end", numberless and "without number",
+unknown and "not known", citizens and "men of the city", cousin and "uncle's son", unquenchable and
+"shall not be quenched", and eight more. Each text's single words against the phrases, pooled:[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
+
+<!-- fig:bom132_habits -->
+
+| Text | Single word | Phrase | Single word's share |
+| --- | --- | --- | --- |
+| King James Old Testament | 0 | 126 | 0% |
+| Young's Old Testament | 1 | 198 | 1% |
+| Jasher (from Hebrew) | 2 | 31 | 6% |
+| Thomson's Old Testament (from Greek) | 24 | 101 | 19% |
+| Book of Moses, manuscript 2 | 5 | 15 | 25% |
+| Joseph Smith's revelations, 1828-1831 | 8 | 15 | 35% |
+| King James New Testament | 80 | 29 | 73% |
+| **Book of Mormon, before Christ** | **72** | **24** | **75%** |
+| *The Late War* (1816) | 31 | 9 | 78% |
+| Josephus, *Antiquities* I to XI | 69 | 18 | 79% |
+| Sermons of 1800 to 1829, pooled | 8,635 | 1,341 | 87% |
+| *View of the Hebrews* (1825) | 18 | 1 | 95% |
+
+"Parents" was no accident. Across fourteen habits the book takes the single English word three
+times in four, like Josephus, the New Testament and *The Late War*, and unlike Jasher, Young or the
+King James Old Testament. The second model's own longer list, 23 habits with "parent" among them,
+read after the first model's miss and so post hoc, gives the same picture: the book 62 percent,
+Jasher 40, Thomson 11, Young 4.[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]] Joseph Smith's revelations and his
+reworking of Genesis, by contrast, sit nearer the Old Testament than the book does, at 35 and 25
+percent.
+
 **What it means, and what it doesn't.** The two results point in different directions, and both are
 real.
 
@@ -6434,23 +6578,20 @@ real translation from Hebrew does, and far closer than anyone imitating the Bibl
 managed: *The Late War* and *View of the Hebrews* are about five and seven times further out. That is what the
 believing reading expects of a translation. It is not what the 1820s reading predicts by default. But
 the count cannot tell a translator from an author who knew the Old Testament's English very well;
-both would score low. It also does not catch short Bible paraphrase that stays in the book's count and
-pulls it towards the King James. And Jasher, the nearest translation, was itself made in 1840 in King
-James style.
+both would score low. It is not short Bible paraphrase that keeps the count low: with the stretches
+nearest the Old Testament set aside, the rest still scores below every translation. And Jasher, the
+nearest translation, was itself made in 1840 in King James style.
 
-On "parents" and the church words, the book does what the English of its own day does. Translators of
-the Hebrew Bible in the period kept "father and mother", with one exception in about 400 places; the
-book reverses it, 20 to 2, the way English writers and translators of much later Hebrew do. On the
+On "parents", on the church words and on the other habits of the same kind, the book does what the
+English of its own day does. Translators of the Hebrew Bible in the period kept "father and mother",
+with one exception in about 400 places; the book reverses it, 20 to 2, the way English writers and
+translators of much later Hebrew do, and it takes the single English word over the Hebrew phrase
+three times in four across fourteen such habits. On the
 loose view and on the 1820s reading, that is simply the English speaker's word. On the tight view, it
 means the English given was freer than the period's translators of Hebrew were, which the view allows
 but does not predict. What the count cannot settle is the reader's own premise: whether Nephi's
 original, in Hebrew or "reformed Egyptian", had a noun or a phrase there is not something the English
 can show.
-
-**What's left.** A list of every habit of this kind, a phrase in the Hebrew Bible against a single
-English word, not just two. A reading by hand of the top-50 word table, since several entries are
-spelling or dictionary noise. And the same count with the book's shorter Bible paraphrases set aside
-by meaning, not only its long quotations.
 
 ### 2 Nephi 28 and the books a reader named (BOM-130)
 
