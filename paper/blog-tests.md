@@ -5432,9 +5432,75 @@ same on both lists. What the check failure means is that the Israel column canno
 measure of how "Israelite" each book is, so it cannot settle whether the Book of Mormon's lead on
 the Maya list is specific to the Maya.
 
+**A third list, drawn from the King James histories themselves.** A list a source does not carry
+cannot test anything, so I drew one that its source must carry: features of the people's life
+taken from the King James histories (Joshua to Esther) themselves. A model (Opus) read the
+histories in their 18 reading sections and wrote down every feature of the people's society,
+land, religion, warfare and crafts that each section states or shows, as general lines in the
+Dales' style, naming no person, people or place. That gave 1,171 distinct features after merging.
+From those, 131 were drawn by seed in the Dales' six categories and counts, again without looking
+at any of the books it scores.[[ref:data/lab/setting/dale_checklist/kjv_list.json]] Some of the
+lines, side by side with the Dales':
+
+| The Dales' Maya list | The list from the King James histories |
+| --- | --- |
+| Capital or leading city-state dominates a cluster of other communities | The people ask for a king to be like neighbouring nations. |
+| Some subordinate city-states shift their allegiance | Vassal kings swear loyalty to an overlord and rebel, especially when he dies. |
+| (kept because the Book of Mormon matched it) | (drawn without looking at any scored book) |
+
+The seven books were read exactly as before: same reader (Sonnet), same sections, same 20
+made-up items mixed in, same second reader (Opus). All of it is simulated: models read, not people.
+
+**What each reading expects.** If the Book of Mormon's lead on the Maya list is something it would
+show on any list of an ancient kingdom's features, it should lead the 1800s books by about as much
+here. If the lead is about the Maya list in particular, it should not. Set in advance: the Maya
+lead is "more specific to the Maya" only if the Maya lead minus this list's lead stays above zero
+across 2,000 resamples of the items. Neither result separates an ancient record from an 1820s
+book: a people out of Jerusalem and an author steeped in the Bible both predict Israelite features.
+
+**The checks: passed.** The King James histories carry all 131 items (the bar was 75 percent;
+here it mostly checks the reader, which has to find in the source what was drawn from it). Every
+book rejected all 20 made-up items. The second reader agreed on the Book of Mormon's sections with
+a kappa of 0.69 (bar 0.6).[[ref:data/lab/setting/dale_checklist/kjv_list.json]]
+
+**The result.** The counts, beside the two earlier lists:[[ref:data/lab/setting/dale_checklist/kjv_list.json]]
+
+| Book | King James list (of 131) | Day's Israel list (of 131; missed its check) | Maya list (of 131) |
+| --- | --- | --- | --- |
+| King James historical books (Joshua to Esther) | 131 | 90 | 88 |
+| Book of Mormon | 42 | 44 | 107 |
+| Book of Mormon, without the Bible-quotation chapters | 40 | 39 | 105 |
+| *Chronicles of Eri* (1822) | 38 | 39 | 63 |
+| *View of the Hebrews* (1825) | 30 | 17 | 56 |
+| Snowden, *American Revolution* (Bible style) | 22 | 10 | 29 |
+| Spalding's manuscript | 21 | 23 | 51 |
+| *The Late War* (1816) | 19 | 11 | 29 |
+
+<!-- fig:bom112_kjvlist -->
+
+On a list drawn blind from an ancient kingdom's own histories, the Book of Mormon has 42 items and
+*Chronicles of Eri* 38. Its lead over the best 1800s book is 4 items, 3 percent of the list. On the
+Maya list it is 44 items, 34 percent. The difference, 31 points, has a 95 percent range of 17 to
+43 points, above zero, so by the rule set in advance the Maya lead is more specific to the Maya.[[ref:data/lab/setting/dale_checklist/kjv_list.json]]
+The Book of Mormon has a third of what the histories carry, among them "The people ask for a king
+to be like neighbouring nations", "Royal decrees cannot be altered" and "Sieges last for years and
+cause famine". *Eri* has others the book lacks: land divided among tribes by lot, child kings ruling
+under a regent. Fifty-one of the items are in the histories alone, none of the other six books.
+
+Two cautions sit beside that. First, the two lists were not made the same way. The Dales kept the
+statements from Coe that the Book of Mormon matched; this list was drawn without looking. A list
+kept for matching puts the book well ahead by construction, so part of the Maya lead may be the
+keeping, not the Maya. What this test does show is that on a list nobody chose for the book, it is
+barely ahead of *Eri*. Second, the second reader agreed less well on two controls (*View of the
+Hebrews*, kappa 0.32; Spalding, 0.40); no bar was set for the controls, and their counts are the
+first reader's.[[ref:data/lab/setting/dale_checklist/kjv_list.json]]
+
 **What it means, and what it doesn't.** On the Dales' own list, read fairly, the Book of Mormon is
 first and the Bible's histories second. No other book read here comes close. That part of their
-claim survives a fair control, and it is the part a Mesoamerican reading predicts. Three things
+claim survives a fair control, and it is the part a Mesoamerican reading predicts. On a list drawn
+blind from the Bible's own histories, the book's lead over the 1800s books nearly vanishes (42 to
+*Eri*'s 38), so the size of its lead belongs to the Maya list, and perhaps to how that list was
+kept. Three things
 limit what it can show. Most of what the list measures is shared with the Bible: a long book in
 Bible style about kings, wars and cities starts far up the scale, and that fits both an author
 steeped in the Bible and a people who came from Jerusalem. The controls the Dales used were scored
@@ -5445,10 +5511,6 @@ is itself soft: three models agree on most of them, yet ten items either way swi
 odds across even. All of it is models' reading, checked against made-up items and a second model,
 not a person's. Whether each item is a fair
 reading of Coe is untested here.
-
-**What's left.** The question the Israel list was meant to answer, whether the lead on the Maya
-list is specific to the Maya, is still open: it needs a comparison list that its own source texts
-carry, and the one drawn here missed that check.
 
 ### The anachronism tally (BOM-113)
 
@@ -7862,11 +7924,38 @@ times. Cities and written records move the same way, and epistles, churches and 
 Adena and Hopewell, as far as anyone can tell, had none of them. Little moves the other way: 7 items
 in all, 5 of them silver, which Hopewell graves do hold.
 
-Some of the change is not the setting at all. The model also moved many plain words, such as army,
-city, sea and servant, from attested to "cannot tell" (165 items), and a few back. A second reading
-under the Mesoamerican setting would show how much of that is the setting and how much is the model
-reading the same passage twice. That was not run. But the main change, kings and cities and
-writing, is exactly what the archaeology of the two regions would predict.
+The model also moved many plain words, such as army, city, sea and servant, from attested to
+"cannot tell" (165 items), and a few back. Is that the setting, or is it the model reading the same
+passage twice? To find out, I had the same model code the same 1,239 items again, under the same
+Mesoamerican setting, with the same prompt, word for word. Then the use question again on what it
+now called anachronisms. A model reading, not a person's, as before.
+
+**What each reading expects.** If the heartland change is mostly the reader's own wobble, the
+repeat should move about as many items, and the rates should shift about as much. If it is the
+setting, the repeat should leave the rates where they were.
+
+**The result.** Three readings of the same 140 passages, per 10,000 words:[[ref:data/lab/setting/anachronism_rules/reread.json]]
+
+| Reading | Setting | Every anachronism | Things | Items coded differently from the first | Agreement with the first (kappa) |
+| --- | --- | --- | --- | --- | --- |
+| First (BOM-134, BOM-137) | Mesoamerica | 52.1 (44.1-60.7) | 29.1 (22.4-36.0) | (itself) | (itself) |
+| Repeat | Mesoamerica | 51.2 (42.9-60.0) | 30.2 (23.3-37.6) | 199 of 1,239 (16%) | 0.74 |
+| Heartland | Eastern North America | 69.3 (59.5-79.5) | 48.1 (39.5-57.1) | 381 of 1,239 (31%) | 0.52 |
+
+The model is not perfectly steady. Read twice under the same setting, it changed one item in six,
+mostly between "attested" and "cannot tell" in both directions (69 one way, 58 the other). But the
+changes cancel. The repeat's rates are within one point of the first's: every anachronism down
+0.95, things up 1.19, and the 95% ranges of those differences (-6.4 to 4.3, and -1.7 to 4.5) sit
+on zero. The heartland is another matter: it is 18.1 above the repeat in every anachronism (range
+11.0 to 25.5) and 17.9 above it in things (11.7 to 24.8).[[ref:data/lab/setting/anachronism_rules/reread.json]]
+
+Item by item, the same picture. Of the 165 items that went from attested to "cannot tell" under the
+heartland, 69 is about what reading twice does by itself; the other 96 are the setting. And the
+things the setting moved did not move in the repeat. "King" was coded attested in both
+Mesoamerican readings 27 times, and not attested in the heartland 19 of those times. "Army" was
+attested in both Mesoamerican readings 12 times and "cannot tell" in the heartland 11 of those. Records,
+cities and epistles go the same way.[[ref:data/lab/setting/anachronism_rules/reread.json]] So the
+heartland change is the setting, not the reader.
 
 **What it means.** The book's count is not mostly the cost of choosing Mesoamerica. Moving it to the
 setting some believers prefer makes it worse, because the book is a story of kings, cities, armies
@@ -7875,7 +7964,37 @@ argument Mesoamerican-setting scholars themselves have made against the heartlan
 measures it and agrees. It does not test any other setting, and it does not say there is no place
 that fits.
 
-**What's left.** A second reading of the book under the Mesoamerican setting, to show how much of the
-heartland change is the setting and how much is the model reading the same passage twice. The
-translation-word rule under the heartland setting, which was not run.
+**The translation-word rule, under the heartland.** The rule above was applied under Mesoamerica.
+Under the heartland, does it bring the book's things down as far? I put the same question, word for
+word, to every item the heartland reading counted as a thing the people have: 202 items in 82
+passages. This is simulated judging by the same model.
+
+**What each reading expects.** If the heartland were the book's place and its things were
+translators' words, the rule should bring the book down near the genuine texts, which keep at most
+2.6 per 10,000 words. If the things fit no ancient American setting, it should leave more than it
+left under Mesoamerica.
+
+**The check: half met.** Four short passages I wrote for it, set in the heartland, with sixteen
+items: eight a translator could fairly use for something the Adena and Hopewell had (a
+"breastplate" for a hammered copper one, a "mirror" for a sheet of mica, a "fortress" for a hilltop
+enclosure, a "crown" for a copper headdress), and eight that nothing then resembled (a musket, a
+telegraph, a steam-boat, spectacles). The bar was 14 of 16; it got all 16. But the second model
+(Opus), answering 101 of the real items again, agreed on only 73 percent of them, a kappa of 0.47
+against a bar of 0.6. The two models disagree most on the hard middle: Sonnet left an item standing
+where Opus found a native thing 19 times, and the other way 8 times. Set in advance: when the check
+misses, the counts are reported and not interpreted. So here they are as counts.[[ref:data/lab/setting/anachronism_rules/heartland_words.json]]
+
+| Setting | Things before the rule | Things after the rule |
+| --- | --- | --- |
+| Mesoamerica | 29.1 (22.1-36.0) | 9.3 (5.5-13.3) |
+| Eastern North America (check missed) | 48.1 (39.1-57.4) | 26.9 (21.0-33.1) |
+
+The heartland items the model let pass are mostly the trappings of rule: "king" 20 times, as a
+Hopewell or Adena paramount chief; the plates, as hammered copper sheets; a tower, as a platform
+mound. The ones it kept are mostly the written and the domestic: epistles, records and scriptures,
+flocks and herds, judges and the judgement seat, and churches. Swords went both ways, five passed
+and four kept.[[ref:data/lab/setting/anachronism_rules/heartland_words.json]] On the 101 items both
+models read, Sonnet kept 60 and Opus 49, so a reader trusting Opus would put the heartland count
+somewhat lower. Both are far above the Mesoamerican 9.3, but because the readers did not agree well
+enough, that is a description of these answers, not a finding.
 
