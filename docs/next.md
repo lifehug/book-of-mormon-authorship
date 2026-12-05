@@ -13,9 +13,7 @@ books or rent GPU that may be a later phase") and (b) whatever is running now. E
 issue's latest comment carries its state and the next action. To see them:
 `gh issue list --state open --json number,title,labels --jq '.[] | "\(.number) \(.title) [\(.labels|map(.name)|join(","))]"'`
 
-- **Running:** BOM-103 (#114), dating the debates: the 22 passing rules rerun (v4 results in
-  `data/lab/debates/*_v4.json`), then Part B and Vogel; then splice its draft
-  (`paper/studies_page/drafts/BOM-103.md`) into `paper/blog-tests.md`, rebuild the page, close.
+- **Running:** BOM-103 closed 2026-12-05 (b173cac).
   BOM-108 (#119), the names: done except the Late Period Egyptian names, which wait on the
   Trismegistos people fetch (tmux `tm_people`, log `logs/lab/sources_tm.log`, about 2026-12-14
   to 16). Both issues carry the label `running`.
