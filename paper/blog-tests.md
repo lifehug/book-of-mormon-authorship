@@ -265,9 +265,9 @@ Mormon.
 
 Thomas Donofrio says the war chapters (Alma 43 to 62) borrow their wording from histories of the
 American Revolution, above all Mercy Otis Warren's *History of the Rise, Progress and Termination
-of the American Revolution* (1805) and David Ramsay's histories. He points to shared phrases such
-as "the cause of liberty". His lists circulated as talks and online essays; they are best known
-through a reply published by FAIR.
+of the American Revolution* (1805) and David Ramsay's histories. He points to shared phrases
+such as "the cause of liberty". His lists are set out in full in his essay "Early American
+Influences on the Book of Mormon" on the MormonThink site.
 
 William Davis, in "Hiding in Plain Sight" (*Los Angeles Review of Books*, 2012), says the story of
 Abinadi before King Noah (Mosiah 11 to 17) follows the trial of Faithful at Vanity Fair in
@@ -297,11 +297,11 @@ was given, any parallels are chance. On a "loose" view, in which Joseph Smith pu
 his own words, his English could carry phrases from books he knew. A few shared phrases would then
 fit either reading. A whole scene laid out in the order of Bunyan's would be harder to fit.
 
-**Their way first.** Both claims were made by reading, not counting. Davis's fourteen elements
-have not yet been checked one by one in the Abinadi story, in Faithful's trial, and in other
-martyr stories; that is the first item under "What's left". Donofrio's phrases are known only
-through the summary in the reply, so his list was not scored item by item either. What can be
-tested is the claim behind both lists: that the named book is an unusually close neighbour.
+**Their way first.** Both claims were made by reading, not counting, and both can be rerun their
+own way. Davis numbers his fourteen elements, so each can be looked for in the Abinadi story, in
+Faithful's trial, and in other martyr stories. Donofrio sets out each phrase with its page and
+verse, so each can be scored by how rare it is in the library. Both are done below, after the
+claim behind both lists: that the named book is an unusually close neighbour.
 
 **What I did.** The first study already has a fair way to ask that question. It scored every
 volume in a library of about 200,000 volumes printed from the 1780s to 1830 against the Book of
@@ -393,22 +393,122 @@ kind of book, sermons and devotional writing fill nearly half of them (2,026 of 
 stands out by comparing it with books of the same kind and length, and for Bunyan that is fiction,
 not religious writing, so his rank looks stronger than it is.
 
+**Davis's fourteen, element by element.** Davis's own sentence is a strong one: "no other
+narrative follows Bunyan's variation of the story in all of these fourteen elements as closely as
+Smith's account of Abinadi." Martyr stories are many, so that can be checked. I took his fourteen
+elements as he numbers them: bound and thrown into prison; a leader assembles a group to examine
+him; brought before the leaders and tried; accused of being mad, of stirring up contention, of
+slandering the leaders; speaks boldly; condemned to death; scourged; burned; seals his testimony
+with his blood; converts a witness who becomes a main character; other converts follow and leave
+the city; they enter into a covenant.
+
+Each was looked for in Abinadi's story (Mosiah 11 to 18), in Faithful's trial (Bunyan's first
+edition, 1678, from Vanity Fair to Hopeful joining Christian), in Stephen's (Acts 6 to 9, the
+story Davis says Bunyan reworked), and in 30 martyr narratives drawn at random from an American
+edition of Foxe's *Book of Martyrs*. One model read each story with the list (simulated judging by
+an AI model); a second model, blind to the first, did the same. They agreed on 97 percent of the
+476 story-and-element pairs (kappa 0.93).[[ref:data/lab/reruns/claimed_sources/davis.json]]
+
+The check passed first: Faithful 13 of 14, Abinadi all 14, and a war chapter of Alma none.
+
+| Story | Elements shared with Abinadi, first model | Elements shared with Abinadi, second model |
+| --- | --- | --- |
+| Faithful's trial, Bunyan | 13 | 13 |
+| Stephen, Acts 6 to 9 | 3 | 2 |
+| Foxe, best of 30 | 7 | 9 |
+| Foxe, middle of 30 | 5 | 5 |
+| Foxe, fewest of 30 | 0 | 0 |
+
+<!-- fig:bom126_elements -->
+
+On Davis's own terms, his sentence holds in this sample. No Foxe narrative comes near (three of
+the thirty share none, by the first model): the best
+share 7 of the fourteen with Faithful (9 by the second model), where Abinadi shares 13. The Foxe
+stories have the arrest, the trial, the bold defence, the sentence and the fire. What they lack
+are Davis's middle and last elements: none of the 30 has the martyr accused of stirring up
+contention or of slandering the rulers, only 2 have a scourging, one has a witness converted who
+then carries the story, and none has converts leaving the city or entering into a covenant.
+Stephen's story, Bunyan's base, shares only three.
+
+There is a catch built into this count, and it should be plain. Davis drew the fourteen from these
+two stories. Any two stories, compared by a list made from what they share, will share all of it.
+So the count shows that the Abinadi-Faithful pairing is unusual among martyr stories on the
+features Davis picked, which is his claim. It cannot show how unusual such a pairing would be if
+one went looking for it among many stories, which is how it was found.
+
+**The story-order comparison.** The study has a measure built for this: it has a model list the
+events of each story in order, names replaced by roles, and lines two lists up, counting a match
+only when two events mean the same thing by a fixed threshold, then asks whether the matched
+events come in the same order more often than chance. I ran it as the study did, Abinadi against
+Faithful, Stephen and the 30 Foxe narratives.[[ref:data/lab/reruns/claimed_sources/davis.json]]
+
+It finds nothing. Abinadi's story gives 48 events and Faithful's 24, and not one pair reaches the
+threshold. Faithful comes 21st of 32, tied with 11 others at zero. No story, Foxe or Stephen, lines
+up more than two events with Abinadi's, and none comes near the order test's bar. At the grain
+of single events in plain words, Abinadi before Noah and Faithful at Vanity Fair do not read as
+the same story.
+
+**Donofrio's lists, phrase by phrase.**
+
+Donofrio's essay sets out 456 pairs: a phrase from Warren, Ramsay, Washington's letters and
+other writers of the founding era, and beside it a Book of Mormon phrase with its verse. I parsed
+every pair and looked for every phrase of two words or more in each of 195,062 library works
+printed from 1780 to 1829. The check came first: the scan had to find Donofrio's own Warren and
+Ramsay wording in a held copy of that author for at least 8 items in 10. It found 109 of 120 for
+Warren and 102 of 106 for Ramsay.[[ref:data/lab/reruns/claimed_sources/donofrio.json]]
+
+Most of the phrases are everywhere. Of the 546 Book of Mormon phrases listed and scanned, 213 are in more than
+a thousand works and 67 more in over a hundred. "The cause of liberty" is in 10,746 works; "a free
+government" in 8,225; "the blessings of liberty" in 2,789. Only 15 listings, 10 different phrases, are rare by
+the study's rule (in five works or fewer). Another 190 are in no work at all, and these are telling: they are the Book
+of Mormon's own wording where it differs from the history beside it ("to conquer in this place or
+die" against Warren's "to conquer or die"; "thousands did flock unto his standard" against
+"multitudes flocked to the American standard").
+
+| Donofrio's pair | Warren or Ramsay | Book of Mormon | Works holding the Book of Mormon wording |
+| --- | --- | --- | --- |
+| Warren p. 24 / Alma 51:17 | the cause of liberty | the cause of liberty | 10,746 |
+| Ramsay p. 85 / Alma 46:13 | the blessings of liberty | the blessings of liberty | 2,789 |
+| Warren p. 109 / Alma 14:6 | a consciousness of their own guilt | a consciousness of his own guilt | 7 |
+| Warren p. 202 / Alma 56:17 | to conquer or die | to conquer in this place or die | 0 |
+
+Then the question that matters: which of the rare phrases are actually in Warren or Ramsay? None.
+The 10 rare Book of Mormon phrases turn up in Thomas Chalkley's journal, a Peninsular War
+narrative, Hannah Adams's history of New England, sermons and magazines, never in a copy of Warren
+or Ramsay. Of the list phrases that a held copy of Warren does share word for word with the Book of
+Mormon, 51 of 65 are in over a thousand works; for Ramsay, 64 of 71. (This last count was added
+after the scan, to say which shared phrases are the authors' own; it was not on the card.)
+
+Donofrio's own lists also fail to single out his books. Warren's best copy holds 38 of the 149
+Book of Mormon phrases on his Warren list; nine other works hold more, among them histories of
+England and of America. Ramsay's best copy holds 54 of his 134, first, but a history of Great
+Britain holds 53 and the *London Chronicle* 49. Any long history of a war in that period shares
+most of these phrases.
+
 **What it means, and what it doesn't.** For the war chapters, the nearest books in print are not
 histories of the American Revolution but Josephus. For the Abinadi story, the nearest are not
 Bunyan's trial scene but martyr stories in general, Foxe above all, with Josephus and sermons
-filling more of the nearest places still. Both claims, as made, single out a book that the library does not single out.
+filling more of the nearest places still. Both claims, as made, single out a book that the library
+does not single out, and Donofrio's own phrase list, scored, says the same: its shared phrases are the common wording of the age.
 
 That is a result about these two claims, not about where the book came from. It fits a book
 written in the 1820s by someone steeped in the Bible, Josephus and martyr literature rather than
 in Warren or Bunyan. It fits as well a translation of an ancient record whose wars and trials
 resemble ancient wars and trials, as Josephus's do. Nearness to Josephus does not separate those.
 Nor does this rule out a handful of borrowed sentences, which whole-book and passage ranks would
-not see, or a borrowed outline of events, which this search is not built to see.
+not see.
 
-**What's left.** Davis's fourteen elements, each checked in the Abinadi story, in Faithful's trial
-and in Foxe's martyrs, with the study's story-order comparison run on them. That comparison needs a
-hosted model to label the events, so it waits on paid model time. Donofrio's original lists, so
-that each of his phrases can be scored by how rare it is in the library.
+Davis's elements make a different point from the searches, and the two should be kept apart. On
+the fourteen features he picked from the two stories, Abinadi and Faithful match as no Foxe martyr
+does. On wording, on passage meaning and on the sequence of events read blind, Bunyan's trial
+scene is not close. Readers who see a borrowed outline will point to the first; readers who see a
+common story of arrest, trial and fire told twice will point to the second, and to the fact that
+the list was drawn from the pair. Neither reading of the book's origin is settled by it: an
+outline like this fits an 1820s writer who knew Bunyan, and on the believing reading the shared
+features are ones a prophet-martyr story tends to have, from Jeremiah to Stephen, though Stephen's
+own story shares only three of them.
+
+**What's left.** Nothing for this test.
 
 ### Numbers, and the weights in Alma 11 (BOM-114)
 
@@ -1757,8 +1857,8 @@ the believing reading from the composed-aloud reading, because both have the wor
 over the whole manuscript, and published in full in his transcription volumes of 2001. It is not
 a rule anyone can rerun. The first study did a rough version (BOM-34): a fixed list of
 sound-alike word pairs, counted in the original manuscript and in the printer's manuscript. It
-found 36 in the original against 8 in the copy, which agreed with him. Checking my sorting
-against his, correction by correction, is still to do.
+found 36 in the original against 8 in the copy, which agreed with him. Where Skousen names the
+cause of a particular error, his call is set beside the rule's below.
 
 **What I added.** Two things that count had lacked.
 
@@ -1834,6 +1934,73 @@ result. There the rule finds 8 sound-alikes in 148 one-word corrections, 6 of th
 Joseph Smith's dictation shows the same habit as Cowdery. The other dictated draft, the first one,
 does not.
 
+**A fresh dictated reference.** That finding needed a dictated manuscript chosen before looking.
+The Joseph Smith Papers' notes give one: the New Testament revision. Its first draft (Matthew 1 to
+26) is the original, in Sidney Rigdon's hand. Its second draft opens with John Whitmer's copy of the
+first, up to Matthew 26, and then carries on the revision itself, mostly in Rigdon's hand. I fixed
+those roles from the editors' notes, and the page where the copy ends from the transcript's own
+chapter heading, before counting a single correction.
+
+The reference does not show the mark. Rigdon's first draft has no sound-alike at all in 242
+one-word corrections. The dictated later pages of the second draft have 11 in 697 (1.6 percent),
+and only one of them is "there" for "their". Whitmer's copied pages have 2 in 229 (0.9 percent).
+Pooled, the dictated pages come out at 1.2 percent against the copy's 0.9: a ratio of 1.3, where
+the bar set in advance was 2. A difference that small turns up by chance about half the time.[[ref:data/lab/reruns/manuscript_errors/more.json]]
+
+<!-- fig:bom127_references -->
+
+So the "there" for "their" habit belongs to particular scribes on particular days. Cowdery has
+it in the original manuscript and not in his copy. The later Old Testament pages, chiefly in
+Rigdon's hand, show it (six of their eight sound-alikes), but Rigdon's 752 one-word corrections
+in the New Testament revision, which he also took down from Joseph Smith, show it once. His other
+slips there are sound-alikes of the ordinary kind: "meet" for "meat", "hear" for "here", "by" for
+"buy".
+
+| Dictated reference | Scribe | Sound-alike corrections | "there" for "their" | One-word corrections |
+| --- | --- | --- | --- | --- |
+| Old Testament, first draft (chosen before) | several | 1 (0.6%) | 0 | 168 |
+| Old Testament, second draft, later pages (found after) | Rigdon and others | 8 (5.4%) | 6 | 148 |
+| New Testament, first draft (chosen before) | Rigdon | 0 (0.0%) | 0 | 242 |
+| New Testament, second draft, later pages (chosen before) | Rigdon and others | 11 (1.6%) | 1 | 697 |
+| New Testament, second draft, copied pages | Whitmer | 2 (0.9%) | 0 | 229 |
+
+**Skousen's own calls, beside the rule.** Skousen's complete sorting is in his *Analysis of
+Textual Variants*, which I do not hold. His 1998 article and his chapters in *Uncovering the
+Original Text of the Book of Mormon* (2002) name a cause for 31 particular errors: 7 he puts down
+to the ear, 21 to the eye, one to the scribe jumping ahead, and two to names spelled out. I listed
+them from those texts before running the rule on any of them. Seven are corrections on the page,
+and I found five of them among the rule's events. The other 24 were never corrected, so the rule
+never sees them; I put each word pair through it as if it had been.[[ref:data/lab/reruns/manuscript_errors/more.json]]
+
+The rule agrees with him twice in 29. Of his seven ear mistakes, it calls one a sound-alike: "hole"
+for "whole". The rest it calls something else.
+
+| Skousen's example | What was written | What was meant | Skousen | The rule |
+| --- | --- | --- | --- | --- |
+| 1 Nephi 7:5 | hole | whole | heard | sound-alike |
+| 1 Nephi 17:48 | weed | reed | heard | spelling |
+| Alma 57:22 | meet | beat | heard | other |
+| 1 Nephi 13:24 | land | lamb | heard | other |
+| Alma 30:52 | also | always | seen | other |
+| 1 Nephi 8:31 | feeling | pressing | seen | other |
+| 1 Nephi 12:18 | word | sword | seen | spelling |
+| Mosiah 15:9 (corrected) | sanctified | satisfied | seen | spelling |
+
+Not one of his 20 eye mistakes that the rule could classify lands in its eye class. Thirteen
+land in "other" and five in "spelling". The reason is plain from the rule as written. Its
+sound-alike class is for true homophones only: two words that are spelled differently and said
+the same. "Weed" and "reed" are near in sound, and Skousen counts them as heard; the rule does
+not. Its eye class asks for words of equal length differing only in letters of similar shape, or
+a run repeated or skipped. "Also" and "always" look alike to a reader, but they are not the same
+length.
+
+So the two sortings measure different things. The rule's sound-alike count is a narrow, strict
+count of homophones, and its eye count is narrower still. Skousen's calls are broad and rest on
+context. That does not change the counts above, but it changes what they can say: the rule's
+small eye counts in every manuscript, dictated or copied, are not evidence against Skousen's
+reading of the printer's manuscript as visual. His eye mistakes simply fall outside the rule's eye
+class.
+
 **The names.** Skousen also argued that the first spelling of a new name is often phonetic, then
 corrected, as if Joseph spelled it out. Of 86 names found on the surviving pages of the original,
 69 are spelled the first time the way they were printed. Of the 17 that are not, 10 differ only
@@ -1842,8 +2009,10 @@ Names start a little less settled in the original, but the counts are small.
 
 **What it means, and what it doesn't.** The original manuscript carries one clear mark of
 dictation: its main scribe wrote "there" for "their" over and over while taking it down, and almost
-never while copying it. Outside that one pair, its corrections look like a copy's, and the
-dictated Bible draft chosen in advance as the reference does not show the mark at all. The result fits every account in which the
+never while copying it. Outside that one pair, its corrections look like a copy's. Neither dictated
+reference chosen in advance shows the mark: not the first Old Testament draft, and not the New
+Testament revision in Rigdon's hand. The habit is Cowdery's, and Rigdon's on some pages, not a
+property of dictation itself. The result fits every account in which the
 words were spoken to the scribe, and weighs only against an account in which the scribe copied
 from a written page.
 
@@ -1852,17 +2021,21 @@ separate them. Nor does it separate a "tight" translation from a "loose" one. A 
 "their" tells us how a word reached the paper. It says nothing about where the speaker's words
 came from, or whether he was reading something himself. A scribe reading a page aloud to himself
 as he copied would also hold the words as sounds, though the printer's manuscript shows Cowdery
-did not make this mistake when he copied.
+did not make this mistake when he copied. And since two dictated references in other hands show no
+more sound-alikes than a copy, the absence of the mark would not show that a text was copied.
 
 Limits of the evidence: the rule reads published transcripts, not the page photographs, so
 letters written over other letters are missed. Most of the signal is one scribe and one pair of
-words. And the dictated references are few: one draft that shows nothing, and one, found after the
-fact, that shows the same habit.
+words. The dictated references now number three: two chosen in advance that show nothing, and one,
+found after the fact, that shows Cowdery's habit. And the rule's classes are narrower than an
+editor's: beside Skousen's own calls, it names the same cause twice in 29.
 
-**What's left.** Skousen's own sorting, correction by correction, set beside this rule's. More
-dictated references taken in other scribes' hands, chosen before looking: the later dictated
-pages of the Bible revision were found after the result, so they need a fresh dictated manuscript
-to confirm them.
+**What's left.** Nothing for this test.
+
+**Later phase.** Skousen's complete sorting, beside the rule's, error by error. It is in his
+*Analysis of Textual Variants of the Book of Mormon* (volume 4 of the critical text, six parts).
+The Interpreter Foundation lets anyone read it online, but in a viewer with saving switched off;
+the printed parts are for sale. With a copy, the same comparison runs on every error he names.
 
 ### Prophets in two voices (BOM-105, BOM-99)
 
@@ -3713,6 +3886,31 @@ The Book of Mormon's own 20 uses read as robber bands (15), some other secret so
 political plots (2). None reads as Freemasonry. Joseph Smith's other texts have 4, all crime or a
 society. The Bible-style imitation scriptures of the period have none.
 
+**A second reader.** Every label above is one model's reading. So a second, different model read
+the same passages blind, word for word the same question, without seeing the first model's labels.
+This is a model's check, not a person's. It read every sampled use from 1827 to 1830 (the 157 that
+decide the answer), every Book of Mormon, Joseph Smith and control use (28), and 60 uses drawn at
+random from the other years.[[ref:data/lab/reruns/secret_combinations/second_reading.json]]
+
+First it had to pass the same check as the first model, and it did: it called 20 of the 26
+passages in Masonic-titled books Freemasonry (bar: 75 percent) and none of the 75 passages in books
+on trade or politics.
+
+The two models gave the same label to 192 of the 245 uses (kappa 0.72), and agreed on Freemasonry
+or not for 236 of them (96 percent, kappa 0.89). Most disagreements are between neighbouring
+labels: a plot against a government called "political" by one and "other" by the other, a band of
+robbers called "crime" or "another society".
+
+| Uses of 1827 to 1830 that mean Freemasonry | First model | Second model | Both models |
+| --- | --- | --- | --- |
+| Uses read | 157 | 157 | 157 |
+| Labelled Freemasonry | 58 | 51 | 50 |
+| Share, weighted as above | 38% | 34% | 33% |
+
+The second reader puts the Masonic share a little lower, not higher. Neither comes near 9 in 10.
+For the Book of Mormon's 20 uses, the second model gives no Freemasonry either: political plots
+(9), robber bands (7) and other secret societies (4).
+
 **What it means, and what it doesn't.** Peterson's side is right that the phrase was old and
 general, used for a century of factions and plots. Vogel's side is right that a Masonic meaning
 rose after 1826, to about half the uses by 1829. "Almost exclusively" does not hold in the print
@@ -3727,10 +3925,9 @@ ordinary word for a conspiracy. The likeness of the bands to Freemasonry as its 
 separate question that this test does not touch.
 
 The newspapers are the weak point. Anti-Masonry was strongest in western New York, and of its
-papers of 1827 to 1830 I could read only one, the *Palmyra Freeman*, and only for 1829. The labels are simulated judging; a sample has not yet been
-checked by hand.
+papers of 1827 to 1830 I could read only one, the *Palmyra Freeman*, and only for 1829. The labels are simulated judging by two models; no person has checked them.
 
-**What's left.** A hand check of a sample of the model's labels. The Palmyra *Wayne Sentinel*,
+**What's left.** The Palmyra *Wayne Sentinel*,
 published by E. B. Grandin, who printed the Book of Mormon, and the Palmyra *Reflector* of 1827 to
 1830. Both are free to read at the New York State Historic Newspapers site
 (https://www.nyshistoricnewspapers.org/) and at Old Fulton NY Post Cards (fultonhistory.com),
@@ -6396,9 +6593,10 @@ was the standard plan of a New England sermon from the Puritans on; the "uses" w
 "improvement". Many sermons of the time have Chapin's shape. That is why the comparison group
 below is made of them.
 
-**Their way first.** The reader read the two side by side. I put his question in a form that can be
-checked: does the chapter's order of argument match Chapin's more than it matches other sermons of
-the time?
+**Their way first.** The reader read the two side by side. He did not set out which verse answers
+which of Chapin's points, so I did that matching myself, the way he describes it, further down. I
+also put his question in a form that can be checked against other sermons: does the chapter's
+order of argument match Chapin's more than it matches other sermons of the time?
 
 **What I did.** An AI model wrote an ordered outline of each text (simulated reading): at most 12
 points, names replaced by roles, no titles, and nothing in the instructions about the claim, the
@@ -6450,8 +6648,70 @@ version he is 4th, tied with three ordinary sermons, and three points lined up c
 chance below about 1 in 6. When the model outlined the same 20 blocks a second time, the two
 outlines agreed on a median of 92 percent of points.
 
+**The matching, verse by verse.** The reader's own form of the claim is Chapin's three proofs
+and seven lessons laid against the chapter's verses. Two models did that independently, without
+seeing each other's answers (simulated judging by AI models, not a person). Each got the 32
+verses of 2 Nephi 28, numbered, and one of Chapin's ten heads at a time, in full, and named the
+verses that make the same point, or none.[[ref:data/lab/reruns/sermon_outline/verses.json]]
+
+<!-- fig:bom135_verses -->
+
+Nine of the ten heads find a verse, by both models. But they find the same few verses: most land
+on verses 7, 8, 9 and 12.
+
+| Chapin's head | Verses (sonnet) | Verses (opus) |
+| --- | --- | --- |
+| Proof 1: From other passages of scripture | 7, 8, 12 | 7, 8, 9, 12 |
+| Proof 2: There is an invincible proneness in man to act as he thinks | 7, 8, 12 | 12, 14 |
+| Proof 3: Facts will confirm our doctrine | 7, 8 | 7, 8, 9, 12 |
+| Lesson 1: Then it is highly important men embrace the truth | 8, 9, 12 | 8, 9, 12 |
+| Lesson 2: Why "demortalizers" seek "to subvert good, and to establish bad sentiments" | 7, 8, 22 | 7, 8, 21, 22 |
+| Lesson 3: The importance of sentimental (doctrinal) preaching | 12 | 12 |
+| Lesson 4: The importance of a critical examination of candidates for the ministry | 9, 12, 15, 31 | 12, 14, 15 |
+| Lesson 5: The importance of catechetical instruction | none | none |
+| Lesson 6: Good reasons to expect a day of unexampled wickedness | 9, 12, 16, 17 | 9, 12, 14, 15, 16, 17 |
+| Lesson 7: Faithful preaching is "the great mean to correct the erroneous", so this town is in danger | 8, 12, 21, 22 | 8, 21, 22 |
+
+Verse 7 is "Eat, drink, and be merry, for tomorrow we die"; verse 8, "fear God—he will justify in
+committing a little sin"; verse 12, "because of false teachers, and false doctrine, their churches
+have become corrupted".
+
+They share one theme, wrong doctrine leads to wrong living, and the chapter states it in a few
+verses near its start. Laid in Chapin's order, the verses go up and down. Sonnet puts 6 of the 9
+matched heads in rising order, opus 5; a random order does as well 30 and 65 times in a hundred.
+Chapin's fifth lesson, on catechising children, matches nothing. The two models agree well:
+kappa 0.75 over every head-and-verse pair, and they agree on which heads match at all.
+
+**The same matching, against the comparison group.** A match like this means something only
+beside other sermons. So the same question went to every text in the group: each text's outline,
+point by point, against the 32 verses. Both models again, blind to each other.[[ref:data/lab/reruns/sermon_outline/verses.json]]
+
+Before reading the group, the matching had to pass a check set in advance: the chapter's own
+outline must find its verses in order (at least 9 of 12 points, chance 1 in 100 or less), and the
+Alma war chapter must match at most 3 points. The chapter's own outline passed easily with both
+models: all 12 points matched, 12 and 11 of them in order, chance 1 in 1,000. The war chapter
+passed with opus (2 points) but not with sonnet, which matched 4, mostly to verse 13 ("they rob
+the poor"). By the rule set in advance, sonnet's reading is reported, not scored, and the verdict
+below rests on opus and on the points where both models agree.
+
+| 2 Nephi 28 against | Points matched (opus) | In order (opus) | Place of 61 (opus) | Chance of the order (opus) | Points matched (both models) | Verdict |
+| --- | --- | --- | --- | --- | --- | --- |
+| Chapin's outline | 3 of 12 | 2 | 4, tied with two | 0.85 | 2 of 12 | cannot tell |
+| *Scripture Inquiry* | 1 of 12 | 1 | 7, tied with 14 | 1.0 | 1 of 12 | |
+| Best of the other 60 | 6 of 12 | 4 | 1 | 0.40 | 2 of 12 | |
+| The chapter's own outline (check) | 12 of 12 | 11 | | 0.001 | 12 of 12 | passed |
+
+Most of the group matches nothing: under opus, 40 of the 62 texts (the 60, Chapin and *Scripture
+Inquiry*) match no point at all. Chapin is among the few that match one or two points, and the points he matches are
+the shared theme again: his "denying the resurrection leads men to live for pleasure" goes to
+verse 7, "Eat, drink, and be merry, for tomorrow we die". That is 1 Corinthians 15:32, which
+both texts draw on. By the rule set in advance, fourth place is inside the top tenth, so the
+verdict is "cannot tell", not "no". But the order is nowhere near the bar: two points in order
+is what chance gives, 85 times in a hundred.
+
 **What it means, and what it doesn't.** On this measure, 2 Nephi 28 does not follow Chapin's order
-of argument any more than it follows an ordinary sermon of the time. The two make different moves.
+of argument any more than it follows an ordinary sermon of the time. Laid out verse by verse, as
+the reader proposed, his heads meet the chapter at one shared theme and in no particular order. The two make different moves.
 Chapin argues that wrong belief leads to wrong living and proves it from scripture, from human
 nature and from history. The chapter is a prophecy of proud churches and false teachers, with woes.
 They share a theme, error in doctrine, and that shows up as a point in common, as it does with half
@@ -6460,12 +6720,13 @@ the group.
 For the two readings, this removes one specific link. It leaves both where they were: a chapter
 that matches no particular sermon fits a prophecy, and fits as well an 1820s writer who had heard
 many sermons and followed none. The common sermon form itself is not tested here: Chapin is no
-closer to the chapter than that common form is, and that is all. The outlines are one model's
-reading, and the model has surely read 2 Nephi 28 and commentary on it, so its outline of the
-chapter may be tidier than its outline of an obscure sermon.
+closer to the chapter than that common form is, and that is all. The outlines and matchings are
+models' readings, and the models have surely read 2 Nephi 28 and commentary on it, so their
+reading of the chapter may be tidier than their reading of an obscure sermon. The verse matching
+was checked by a second model, not by a person.
 
-**What's left.** A verse-by-verse matching of Chapin's three proofs and seven lessons to the
-chapter, if the reader sets one out, can be checked point by point against the same group.
+**What's left.** Nothing for this test. If the reader sets out his own verse-by-verse
+matching, it can be run through the same check against the same group in seconds.
 
 ### Joined Bible phrases (BOM-128)
 
