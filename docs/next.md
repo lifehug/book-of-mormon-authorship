@@ -16,8 +16,9 @@ issue's latest comment carries its state and the next action. To see them:
 - **Running:** BOM-103 (#114), dating the debates: the 22 passing rules rerun (v4 results in
   `data/lab/debates/*_v4.json`), then Part B and Vogel; then splice its draft
   (`paper/studies_page/drafts/BOM-103.md`) into `paper/blog-tests.md`, rebuild the page, close.
-  The Trismegistos people fetch (tmux `tm_people`, for BOM-108's Egyptian names) runs to about
-  2026-12-14 to 16; it does not hold an issue open.
+  BOM-108 (#119), the names: done except the Late Period Egyptian names, which wait on the
+  Trismegistos people fetch (tmux `tm_people`, log `logs/lab/sources_tm.log`, about 2026-12-14
+  to 16). Both issues carry the label `running`.
 - **Later phase (open, labelled):** BOM-99, 102, 105, 106, 115, 116, 117, 118, 121, 125, 127
   (each lists its purchase or GPU item in a "**Later phase.**" paragraph of its section and on
   its issue), and Part 2, BOM-78 to BOM-86 (GPU, owner's go).
