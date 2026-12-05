@@ -1,0 +1,2884 @@
+{
+ "settings": {
+  "seed": 20261205,
+  "train_share": 0.8,
+  "max_chunk": 3,
+  "em_iterations": 15,
+  "min_context_count": 2,
+  "match_n": 300,
+  "test_n": 50,
+  "splices_n": 1000,
+  "splice_piece_min": 2,
+  "examples_shown": 40
+ },
+ "pairs": {
+  "joined_by": {
+   "pointed": 1075,
+   "no_match": 213,
+   "consonants": 117,
+   "ambiguous": 8
+  },
+  "hebrew_pairs": 1179,
+  "cuneiform_pairs": 262,
+  "kjv_spellings": 1142,
+  "held_out_spellings": 228
+ },
+ "rules_hebrew": {
+  "a": [
+   [
+    "a",
+    696
+   ],
+   [
+    "e",
+    60
+   ],
+   [
+    "o",
+    14
+   ]
+  ],
+  "y": [
+   [
+    "i",
+    234
+   ],
+   [
+    "j",
+    140
+   ],
+   [
+    "(nothing)",
+    6
+   ]
+  ],
+  "l": [
+   [
+    "l",
+    275
+   ],
+   [
+    "le",
+    17
+   ],
+   [
+    "el",
+    2
+   ]
+  ],
+  "m": [
+   [
+    "m",
+    276
+   ],
+   [
+    "me",
+    1
+   ],
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "i": [
+   [
+    "e",
+    176
+   ],
+   [
+    "i",
+    61
+   ],
+   [
+    "(nothing)",
+    35
+   ]
+  ],
+  "r": [
+   [
+    "r",
+    235
+   ],
+   [
+    "er",
+    22
+   ],
+   [
+    "re",
+    6
+   ]
+  ],
+  "ʾ": [
+   [
+    "(nothing)",
+    241
+   ],
+   [
+    "e",
+    10
+   ]
+  ],
+  "n": [
+   [
+    "n",
+    233
+   ],
+   [
+    "ns",
+    2
+   ]
+  ],
+  "ī": [
+   [
+    "i",
+    229
+   ],
+   [
+    "(nothing)",
+    2
+   ],
+   [
+    "u",
+    2
+   ]
+  ],
+  "ȧ": [
+   [
+    "e",
+    122
+   ],
+   [
+    "a",
+    95
+   ],
+   [
+    "i",
+    14
+   ]
+  ],
+  "b": [
+   [
+    "b",
+    217
+   ],
+   [
+    "esh",
+    1
+   ],
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "ʿ": [
+   [
+    "(nothing)",
+    156
+   ],
+   [
+    "a",
+    49
+   ],
+   [
+    "e",
+    12
+   ]
+  ],
+  "ā": [
+   [
+    "a",
+    121
+   ],
+   [
+    "ah",
+    76
+   ],
+   [
+    "iah",
+    1
+   ]
+  ],
+  "ḥ": [
+   [
+    "h",
+    146
+   ],
+   [
+    "ah",
+    20
+   ],
+   [
+    "ha",
+    17
+   ]
+  ],
+  "š": [
+   [
+    "sh",
+    166
+   ],
+   [
+    "s",
+    12
+   ],
+   [
+    "as",
+    1
+   ]
+  ],
+  "d": [
+   [
+    "d",
+    165
+   ],
+   [
+    "de",
+    7
+   ],
+   [
+    "ed",
+    3
+   ]
+  ],
+  "h": [
+   [
+    "h",
+    154
+   ],
+   [
+    "(nothing)",
+    5
+   ],
+   [
+    "ha",
+    4
+   ]
+  ],
+  "ō": [
+   [
+    "o",
+    147
+   ],
+   [
+    "e",
+    4
+   ],
+   [
+    "ai",
+    1
+   ]
+  ],
+  "ū": [
+   [
+    "u",
+    109
+   ],
+   [
+    "(nothing)",
+    17
+   ],
+   [
+    "eba",
+    1
+   ]
+  ],
+  "t": [
+   [
+    "th",
+    73
+   ],
+   [
+    "t",
+    28
+   ],
+   [
+    "eth",
+    6
+   ]
+  ],
+  "z": [
+   [
+    "z",
+    100
+   ],
+   [
+    "as",
+    1
+   ],
+   [
+    "e",
+    1
+   ]
+  ],
+  "p": [
+   [
+    "ph",
+    47
+   ],
+   [
+    "p",
+    27
+   ],
+   [
+    "phe",
+    2
+   ]
+  ],
+  "[y]": [
+   [
+    "(nothing)",
+    73
+   ],
+   [
+    "e",
+    1
+   ]
+  ],
+  "k": [
+   [
+    "ch",
+    55
+   ],
+   [
+    "c",
+    15
+   ],
+   [
+    "dan",
+    1
+   ]
+  ],
+  "(ʾ)": [
+   [
+    "(nothing)",
+    65
+   ],
+   [
+    "chb",
+    1
+   ],
+   [
+    "a",
+    1
+   ]
+  ],
+  "q": [
+   [
+    "k",
+    61
+   ],
+   [
+    "ac",
+    3
+   ],
+   [
+    "ek",
+    2
+   ]
+  ],
+  "u": [
+   [
+    "o",
+    32
+   ],
+   [
+    "u",
+    26
+   ],
+   [
+    "a",
+    2
+   ]
+  ],
+  "ï": [
+   [
+    "e",
+    36
+   ],
+   [
+    "a",
+    21
+   ],
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "g": [
+   [
+    "g",
+    49
+   ],
+   [
+    "ga",
+    1
+   ],
+   [
+    "ge",
+    1
+   ]
+  ],
+  "ṣ": [
+   [
+    "z",
+    47
+   ],
+   [
+    "s",
+    2
+   ],
+   [
+    "ze",
+    1
+   ]
+  ],
+  "ṭ": [
+   [
+    "t",
+    38
+   ],
+   [
+    "kat",
+    1
+   ]
+  ],
+  "s": [
+   [
+    "s",
+    35
+   ],
+   [
+    "ss",
+    1
+   ],
+   [
+    "sa",
+    1
+   ]
+  ],
+  "˙": [
+   [
+    "e",
+    27
+   ],
+   [
+    "(nothing)",
+    3
+   ],
+   [
+    "a",
+    1
+   ]
+  ],
+  "ē": [
+   [
+    "e",
+    25
+   ],
+   [
+    "ee",
+    4
+   ],
+   [
+    "al",
+    1
+   ]
+  ],
+  "ś": [
+   [
+    "s",
+    26
+   ],
+   [
+    "sh",
+    2
+   ]
+  ],
+  "(i)": [
+   [
+    "(nothing)",
+    11
+   ],
+   [
+    "i",
+    6
+   ]
+  ],
+  "[n]": [
+   [
+    "(nothing)",
+    9
+   ],
+   [
+    "t",
+    5
+   ],
+   [
+    "s",
+    1
+   ]
+  ],
+  "[w]": [
+   [
+    "(nothing)",
+    15
+   ]
+  ],
+  "w": [
+   [
+    "v",
+    7
+   ],
+   [
+    "u",
+    4
+   ],
+   [
+    "ev",
+    1
+   ]
+  ],
+  "(w)": [
+   [
+    "(nothing)",
+    10
+   ]
+  ],
+  "[ʾ]": [
+   [
+    "(nothing)",
+    9
+   ]
+  ],
+  "[l]": [
+   [
+    "(nothing)",
+    8
+   ]
+  ],
+  "[m]": [
+   [
+    "(nothing)",
+    8
+   ]
+  ],
+  "u̇": [
+   [
+    "e",
+    4
+   ],
+   [
+    "a",
+    2
+   ],
+   [
+    "o",
+    1
+   ]
+  ],
+  "[r]": [
+   [
+    "(nothing)",
+    7
+   ]
+  ],
+  "[ya]": [
+   [
+    "(nothing)",
+    6
+   ]
+  ],
+  "[b]": [
+   [
+    "(nothing)",
+    2
+   ],
+   [
+    "m",
+    2
+   ],
+   [
+    "o",
+    1
+   ]
+  ],
+  "[ʾi]": [
+   [
+    "(nothing)",
+    4
+   ]
+  ],
+  "[ʾȧ]": [
+   [
+    "(nothing)",
+    3
+   ]
+  ],
+  "(ȧh)": [
+   [
+    "(nothing)",
+    2
+   ],
+   [
+    "eh",
+    1
+   ]
+  ],
+  "ǟ": [
+   [
+    "eh",
+    2
+   ],
+   [
+    "ah",
+    1
+   ]
+  ],
+  "[ḥ]": [
+   [
+    "(nothing)",
+    3
+   ]
+  ],
+  "[z]": [
+   [
+    "(nothing)",
+    3
+   ]
+  ],
+  "(a)": [
+   [
+    "a",
+    2
+   ]
+  ],
+  "[ī]": [
+   [
+    "(nothing)",
+    2
+   ]
+  ],
+  "[h]": [
+   [
+    "(nothing)",
+    2
+   ]
+  ],
+  "[zï]": [
+   [
+    "e",
+    2
+   ]
+  ],
+  "[a]": [
+   [
+    "a",
+    2
+   ]
+  ],
+  "(ha)": [
+   [
+    "ham",
+    1
+   ],
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "[g]": [
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "(ḥ)": [
+   [
+    "h",
+    1
+   ]
+  ],
+  "[aḥ]": [
+   [
+    "je",
+    1
+   ]
+  ],
+  "[un]": [
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "[ōd]": [
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "[tan]": [
+   [
+    "h",
+    1
+   ]
+  ],
+  "[il[l]": [
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "[ē]": [
+   [
+    "e",
+    1
+   ]
+  ],
+  "[ki]": [
+   [
+    "a",
+    1
+   ]
+  ],
+  "(m)": [
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "[iy]": [
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "[p]": [
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "[tï]": [
+   [
+    "e",
+    1
+   ]
+  ],
+  "(˙h)": [
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "[ō]": [
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "(iy)": [
+   [
+    "i",
+    1
+   ]
+  ],
+  "(y)": [
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "[ta]": [
+   [
+    "sa",
+    1
+   ]
+  ],
+  "[li]": [
+   [
+    "a",
+    1
+   ]
+  ],
+  "(h)": [
+   [
+    "h",
+    1
+   ]
+  ],
+  "[ww]": [
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "(ȧʾ)": [
+   [
+    "e",
+    1
+   ]
+  ],
+  "@": [
+   [
+    "(nothing)",
+    1
+   ]
+  ]
+ },
+ "rules_cuneiform": {
+  "a": [
+   [
+    "(nothing)",
+    238
+   ],
+   [
+    "a",
+    80
+   ],
+   [
+    "ah",
+    5
+   ]
+  ],
+  "i": [
+   [
+    "(nothing)",
+    137
+   ],
+   [
+    "i",
+    38
+   ],
+   [
+    "iah",
+    11
+   ]
+  ],
+  "u": [
+   [
+    "(nothing)",
+    131
+   ],
+   [
+    "u",
+    2
+   ],
+   [
+    "kuk",
+    1
+   ]
+  ],
+  "m": [
+   [
+    "m",
+    52
+   ],
+   [
+    "iah",
+    16
+   ],
+   [
+    "(nothing)",
+    3
+   ]
+  ],
+  "n": [
+   [
+    "an",
+    24
+   ],
+   [
+    "n",
+    19
+   ],
+   [
+    "(nothing)",
+    12
+   ]
+  ],
+  "r": [
+   [
+    "r",
+    40
+   ],
+   [
+    "re",
+    4
+   ],
+   [
+    "ur",
+    3
+   ]
+  ],
+  "b": [
+   [
+    "b",
+    42
+   ],
+   [
+    "(nothing)",
+    2
+   ],
+   [
+    "be",
+    2
+   ]
+  ],
+  "l": [
+   [
+    "el",
+    31
+   ],
+   [
+    "al",
+    12
+   ],
+   [
+    "l",
+    3
+   ]
+  ],
+  "d": [
+   [
+    "d",
+    26
+   ],
+   [
+    "(nothing)",
+    14
+   ],
+   [
+    "da",
+    5
+   ]
+  ],
+  "ḫ": [
+   [
+    "h",
+    33
+   ],
+   [
+    "(nothing)",
+    5
+   ],
+   [
+    "ah",
+    4
+   ]
+  ],
+  "ʾ": [
+   [
+    "(nothing)",
+    21
+   ],
+   [
+    "hea",
+    1
+   ],
+   [
+    "el",
+    1
+   ]
+  ],
+  "t": [
+   [
+    "th",
+    9
+   ],
+   [
+    "(nothing)",
+    6
+   ],
+   [
+    "ith",
+    4
+   ]
+  ],
+  "z": [
+   [
+    "za",
+    12
+   ],
+   [
+    "az",
+    4
+   ],
+   [
+    "ze",
+    2
+   ]
+  ],
+  "s": [
+   [
+    "sh",
+    8
+   ],
+   [
+    "se",
+    5
+   ],
+   [
+    "s",
+    3
+   ]
+  ],
+  "š": [
+   [
+    "sh",
+    9
+   ],
+   [
+    "esh",
+    4
+   ],
+   [
+    "sa",
+    3
+   ]
+  ],
+  "e": [
+   [
+    "(nothing)",
+    12
+   ],
+   [
+    "e",
+    1
+   ],
+   [
+    "n",
+    1
+   ]
+  ],
+  "q": [
+   [
+    "k",
+    11
+   ],
+   [
+    "oda",
+    1
+   ],
+   [
+    "ok",
+    1
+   ]
+  ],
+  "k": [
+   [
+    "chi",
+    5
+   ],
+   [
+    "ech",
+    3
+   ],
+   [
+    "ach",
+    2
+   ]
+  ],
+  "y": [
+   [
+    "a",
+    4
+   ],
+   [
+    "i",
+    2
+   ],
+   [
+    "je",
+    2
+   ]
+  ],
+  "g": [
+   [
+    "ga",
+    2
+   ],
+   [
+    "ge",
+    2
+   ],
+   [
+    "g",
+    2
+   ]
+  ],
+  "p": [
+   [
+    "pa",
+    2
+   ],
+   [
+    "pe",
+    2
+   ],
+   [
+    "jap",
+    1
+   ]
+  ],
+  "ḥ": [
+   [
+    "ah",
+    2
+   ],
+   [
+    "ho",
+    1
+   ],
+   [
+    "hel",
+    1
+   ]
+  ],
+  "ṣ": [
+   [
+    "isa",
+    2
+   ],
+   [
+    "za",
+    1
+   ],
+   [
+    "zai",
+    1
+   ]
+  ],
+  "x": [
+   [
+    "(nothing)",
+    2
+   ],
+   [
+    "a",
+    2
+   ]
+  ],
+  "ṭ": [
+   [
+    "ttu",
+    1
+   ],
+   [
+    "at",
+    1
+   ],
+   [
+    "ita",
+    1
+   ]
+  ],
+  "j": [
+   [
+    "ia",
+    1
+   ],
+   [
+    "(nothing)",
+    1
+   ]
+  ],
+  "ʿ": [
+   [
+    "aa",
+    1
+   ],
+   [
+    "phi",
+    1
+   ]
+  ],
+  "w": [
+   [
+    "eva",
+    1
+   ]
+  ]
+ },
+ "list_sizes": {
+  "hebrew_inscr_kjv_dress": 716,
+  "cuneiform_ctij_kjv_dress": 1270,
+  "hebrew_inscr_kjv_dress_not_biblical": 511,
+  "cuneiform_ctij_kjv_dress_not_biblical": 1254
+ },
+ "not_rendered": {
+  "egyptian": "no held list gives King James Egyptian names beside their Egyptological transliteration; Strong's has 41 proper-name entries that mention Egypt, in Hebrew letters only",
+  "sumerian": "the King James Bible has no Sumerian names to learn from"
+ },
+ "known_answer": {
+  "held_out": {
+   "hebrew": {
+    "names": 233,
+    "exact": 117,
+    "exact_share": 0.502,
+    "letter_error_rate": 0.115,
+    "train_pairs": 946,
+    "aligned_train_pairs": 946,
+    "examples": [
+     {
+      "transcription": "ʾȧbīʿalbōn",
+      "rendered": "abialbon",
+      "kjv": "abialbon"
+     },
+     {
+      "transcription": "ʾȧbīʾasap",
+      "rendered": "abiasaph",
+      "kjv": "abiasaph"
+     },
+     {
+      "transcription": "ʾȧbīhayl",
+      "rendered": "abihail",
+      "kjv": "abihail"
+     },
+     {
+      "transcription": "ʾȧbīnuʿm",
+      "rendered": "abineam",
+      "kjv": "abinoam"
+     },
+     {
+      "transcription": "ʾȧbīšay",
+      "rendered": "abishai",
+      "kjv": "abishai"
+     },
+     {
+      "transcription": "ʾabnēr",
+      "rendered": "abner",
+      "kjv": "abner"
+     },
+     {
+      "transcription": "ʾibṣān",
+      "rendered": "ebzan",
+      "kjv": "ibzan"
+     },
+     {
+      "transcription": "ʾuhlīʾab",
+      "rendered": "ohliab",
+      "kjv": "aholiab"
+     },
+     {
+      "transcription": "ʾūlam",
+      "rendered": "ulam",
+      "kjv": "ulam"
+     },
+     {
+      "transcription": "ʾu̇ḥuzzam",
+      "rendered": "ehuzzam",
+      "kjv": "ahuzam"
+     },
+     {
+      "transcription": "ʾȧḥ(i)yah",
+      "rendered": "ahiah",
+      "kjv": "ahijah"
+     },
+     {
+      "transcription": "ʾaḥyō",
+      "rendered": "ahjo",
+      "kjv": "ahio"
+     },
+     {
+      "transcription": "ʾȧḥīmaʿṣ",
+      "rendered": "ahimaaz",
+      "kjv": "ahimaaz"
+     },
+     {
+      "transcription": "ʾȧḥīnadab",
+      "rendered": "ahinadab",
+      "kjv": "ahinadab"
+     },
+     {
+      "transcription": "ʾȧḥīnuʿm",
+      "rendered": "ahineam",
+      "kjv": "ahinoam"
+     },
+     {
+      "transcription": "ʾȧḥīʿazr",
+      "rendered": "ahiezer",
+      "kjv": "ahiezer"
+     },
+     {
+      "transcription": "ʾȧḥīrām",
+      "rendered": "ahiram",
+      "kjv": "ahiram"
+     },
+     {
+      "transcription": "ʾȧḥīrïʿ",
+      "rendered": "ahidea",
+      "kjv": "ahira"
+     },
+     {
+      "transcription": "ʾȧḥī[ya]šār",
+      "rendered": "ahishar",
+      "kjv": "ahishar"
+     },
+     {
+      "transcription": "ʾȧḥarḥil",
+      "rendered": "aharhel",
+      "kjv": "aharhel"
+     },
+     {
+      "transcription": "ʾaytan",
+      "rendered": "aithan",
+      "kjv": "ethan"
+     },
+     {
+      "transcription": "ʾildād",
+      "rendered": "eldad",
+      "kjv": "eldad"
+     },
+     {
+      "transcription": "ʾïlīplihu(w)",
+      "rendered": "eliphleho",
+      "kjv": "elipheleh"
+     },
+     {
+      "transcription": "ʾilyaqīm",
+      "rendered": "eliakim",
+      "kjv": "eliakim"
+     },
+     {
+      "transcription": "ʾilnaʿm",
+      "rendered": "elnaam",
+      "kjv": "elnaam"
+     },
+     {
+      "transcription": "ʾilqan[y]ā",
+      "rendered": "elkanah",
+      "kjv": "elkanah"
+     },
+     {
+      "transcription": "ʾamu(w)n",
+      "rendered": "amon",
+      "kjv": "amon"
+     },
+     {
+      "transcription": "ʾimmir",
+      "rendered": "immer",
+      "kjv": "immer"
+     },
+     {
+      "transcription": "ʾȧnīʿam[m]",
+      "rendered": "aniam",
+      "kjv": "aniam"
+     },
+     {
+      "transcription": "ʾaplal",
+      "rendered": "aphlal",
+      "kjv": "ephlal"
+     },
+     {
+      "transcription": "ʾȧryʾil",
+      "rendered": "eriel",
+      "kjv": "ariel"
+     },
+     {
+      "transcription": "ʾaryē(h)",
+      "rendered": "arieh",
+      "kjv": "arieh"
+     },
+     {
+      "transcription": "ʾitnī",
+      "rendered": "ethni",
+      "kjv": "ethni"
+     },
+     {
+      "transcription": "b(ʾ)ērā(ʾ)",
+      "rendered": "beera",
+      "kjv": "beera"
+     },
+     {
+      "transcription": "bȧdān",
+      "rendered": "bedan",
+      "kjv": "bedan"
+     },
+     {
+      "transcription": "būz",
+      "rendered": "buz",
+      "kjv": "buz"
+     },
+     {
+      "transcription": "bawway",
+      "rendered": "bauvai",
+      "kjv": "bavai"
+     },
+     {
+      "transcription": "bikrī",
+      "rendered": "bechri",
+      "kjv": "bichri"
+     },
+     {
+      "transcription": "binyamīn",
+      "rendered": "beniamin",
+      "kjv": "benjamin"
+     },
+     {
+      "transcription": "buʿz",
+      "rendered": "buaz",
+      "kjv": "boaz"
+     }
+    ]
+   },
+   "cuneiform": {
+    "names": 49,
+    "exact": 2,
+    "exact_share": 0.041,
+    "letter_error_rate": 0.55,
+    "train_pairs": 213,
+    "aligned_train_pairs": 212,
+    "examples": [
+     {
+      "transcription": "abinaḫmi",
+      "rendered": "abnhm",
+      "kjv": "abinoam"
+     },
+     {
+      "transcription": "aḥiyau",
+      "rendered": "aha",
+      "kjv": "ahio"
+     },
+     {
+      "transcription": "aḫiramu",
+      "rendered": "ahrm",
+      "kjv": "ahiram"
+     },
+     {
+      "transcription": "iluqana",
+      "rendered": "elkan",
+      "kjv": "elkanah"
+     },
+     {
+      "transcription": "badanu",
+      "rendered": "badan",
+      "kjv": "bedan"
+     },
+     {
+      "transcription": "busi",
+      "rendered": "bhos",
+      "kjv": "buz"
+     },
+     {
+      "transcription": "belyadaḫ",
+      "rendered": "beeradh",
+      "kjv": "beeliada"
+     },
+     {
+      "transcription": "baʿalraia",
+      "rendered": "baaalr",
+      "kjv": "baara"
+     },
+     {
+      "transcription": "barukaʾ",
+      "rendered": "barcal",
+      "kjv": "baruch"
+     },
+     {
+      "transcription": "barakiama",
+      "rendered": "barchiiah",
+      "kjv": "berechiah"
+     },
+     {
+      "transcription": "battilu",
+      "rendered": "bothel",
+      "kjv": "bethuel"
+     },
+     {
+      "transcription": "zabidu",
+      "rendered": "zab",
+      "kjv": "zebudah"
+     },
+     {
+      "transcription": "zabinaʾ",
+      "rendered": "zabn",
+      "kjv": "zebina"
+     },
+     {
+      "transcription": "zakariama",
+      "rendered": "zacalariahiah",
+      "kjv": "zechariah"
+     },
+     {
+      "transcription": "ḫagga",
+      "rendered": "hge",
+      "kjv": "haggai"
+     },
+     {
+      "transcription": "ḫaʾla",
+      "rendered": "hel",
+      "kjv": "holon"
+     },
+     {
+      "transcription": "ḫilqiau",
+      "rendered": "helk",
+      "kjv": "helek"
+     },
+     {
+      "transcription": "ḫananu",
+      "rendered": "hanan",
+      "kjv": "hanan"
+     },
+     {
+      "transcription": "ḫananiama",
+      "rendered": "hananiah",
+      "kjv": "hananiah"
+     },
+     {
+      "transcription": "iazini",
+      "rendered": "azan",
+      "kjv": "jaazaniah"
+     },
+     {
+      "transcription": "iaʾiru",
+      "rendered": "r",
+      "kjv": "jair"
+     },
+     {
+      "transcription": "iaua",
+      "rendered": "",
+      "kjv": "jehu"
+     },
+     {
+      "transcription": "iaḫunatannu",
+      "rendered": "acnthan",
+      "kjv": "jonathan"
+     },
+     {
+      "transcription": "iahi",
+      "rendered": "h",
+      "kjv": "joah"
+     },
+     {
+      "transcription": "iabibu",
+      "rendered": "bb",
+      "kjv": "jobab"
+     },
+     {
+      "transcription": "iaḫuzabaddu",
+      "rendered": "aczaba",
+      "kjv": "jozabad"
+     },
+     {
+      "transcription": "aida",
+      "rendered": "d",
+      "kjv": "joiada"
+     },
+     {
+      "transcription": "yaʾiru",
+      "rendered": "jer",
+      "kjv": "jair"
+     },
+     {
+      "transcription": "anie",
+      "rendered": "ani",
+      "kjv": "jaanai"
+     },
+     {
+      "transcription": "kusa",
+      "rendered": "achsh",
+      "kjv": "cushi"
+     },
+     {
+      "transcription": "laḫišu",
+      "rendered": "lihsh",
+      "kjv": "halohesh"
+     },
+     {
+      "transcription": "malakkiama",
+      "rendered": "malchichiiah",
+      "kjv": "malchiah"
+     },
+     {
+      "transcription": "maʿianu",
+      "rendered": "maaan",
+      "kjv": "maai"
+     },
+     {
+      "transcription": "miḫsa",
+      "rendered": "maash",
+      "kjv": "maasiai"
+     },
+     {
+      "transcription": "marda",
+      "rendered": "mrd",
+      "kjv": "mered"
+     },
+     {
+      "transcription": "mietinti",
+      "rendered": "miothnoth",
+      "kjv": "mattathah"
+     },
+     {
+      "transcription": "nabal",
+      "rendered": "nbel",
+      "kjv": "nabal"
+     },
+     {
+      "transcription": "akbaru",
+      "rendered": "chibar",
+      "kjv": "achbor"
+     },
+     {
+      "transcription": "ḫumria",
+      "rendered": "hlonriah",
+      "kjv": "omri"
+     },
+     {
+      "transcription": "amramu",
+      "rendered": "aiahrm",
+      "kjv": "amram"
+     }
+    ]
+   }
+  },
+  "with_cuneiform": {
+   "lists": {
+    "census_1790": 15380,
+    "classical": 2279,
+    "cuneiform_ctij_kjv_dress": 879,
+    "hebrew_inscr_kjv_dress": 691,
+    "kjv": 4094,
+    "native_places": 1292,
+    "treaty_signers": 1896
+   },
+   "mean_recall": 0.628,
+   "held_out_recall": {
+    "census_1790": 0.651,
+    "classical": 0.693,
+    "cuneiform_ctij_kjv_dress": 0.851,
+    "hebrew_inscr_kjv_dress": 0.663,
+    "kjv": 0.409,
+    "native_places": 0.623,
+    "treaty_signers": 0.508
+   },
+   "passed_held_out": true,
+   "hebrew": {
+    "rendered_sent_to": {
+     "census_1790": [
+      0.039,
+      0.013,
+      0.082
+     ],
+     "cuneiform_ctij_kjv_dress": [
+      0.116,
+      0.064,
+      0.167
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.488,
+      0.403,
+      0.562
+     ],
+     "kjv": [
+      0.293,
+      0.219,
+      0.374
+     ],
+     "treaty_signers": [
+      0.035,
+      0.008,
+      0.069
+     ]
+    },
+    "real_kjv_spelling_sent_to": {
+     "census_1790": [
+      0.039,
+      0.009,
+      0.082
+     ],
+     "classical": [
+      0.021,
+      0.0,
+      0.052
+     ],
+     "cuneiform_ctij_kjv_dress": [
+      0.107,
+      0.06,
+      0.163
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.433,
+      0.356,
+      0.519
+     ],
+     "kjv": [
+      0.343,
+      0.266,
+      0.425
+     ],
+     "treaty_signers": [
+      0.04,
+      0.013,
+      0.073
+     ]
+    },
+    "bar": 0.266,
+    "passed": true
+   },
+   "cuneiform": {
+    "rendered_sent_to": {
+     "census_1790": [
+      0.026,
+      0.0,
+      0.091
+     ],
+     "cuneiform_ctij_kjv_dress": [
+      0.648,
+      0.455,
+      0.819
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.228,
+      0.113,
+      0.386
+     ],
+     "kjv": [
+      0.066,
+      0.0,
+      0.159
+     ]
+    },
+    "real_kjv_spelling_sent_to": {
+     "census_1790": [
+      0.048,
+      0.0,
+      0.123
+     ],
+     "classical": [
+      0.026,
+      0.0,
+      0.103
+     ],
+     "cuneiform_ctij_kjv_dress": [
+      0.129,
+      0.041,
+      0.245
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.452,
+      0.265,
+      0.633
+     ],
+     "kjv": [
+      0.291,
+      0.122,
+      0.449
+     ],
+     "treaty_signers": [
+      0.036,
+      0.0,
+      0.123
+     ]
+    },
+    "bar": 0.122,
+    "passed": false
+   }
+  },
+  "without_cuneiform": {
+   "lists": {
+    "census_1790": 15380,
+    "classical": 2279,
+    "hebrew_inscr_kjv_dress": 691,
+    "kjv": 4094,
+    "native_places": 1292,
+    "treaty_signers": 1896
+   },
+   "mean_recall": 0.613,
+   "held_out_recall": {
+    "census_1790": 0.667,
+    "classical": 0.708,
+    "hebrew_inscr_kjv_dress": 0.721,
+    "kjv": 0.446,
+    "native_places": 0.624,
+    "treaty_signers": 0.514
+   },
+   "passed_held_out": true,
+   "hebrew": {
+    "rendered_sent_to": {
+     "census_1790": [
+      0.043,
+      0.017,
+      0.082
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.54,
+      0.463,
+      0.618
+     ],
+     "kjv": [
+      0.349,
+      0.266,
+      0.43
+     ],
+     "treaty_signers": [
+      0.037,
+      0.009,
+      0.069
+     ]
+    },
+    "real_kjv_spelling_sent_to": {
+     "census_1790": [
+      0.04,
+      0.009,
+      0.077
+     ],
+     "classical": [
+      0.023,
+      0.0,
+      0.056
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.486,
+      0.403,
+      0.567
+     ],
+     "kjv": [
+      0.389,
+      0.305,
+      0.472
+     ],
+     "treaty_signers": [
+      0.045,
+      0.013,
+      0.09
+     ]
+    },
+    "bar": 0.305,
+    "passed": true
+   }
+  },
+  "cuneiform_used": false,
+  "passed": true
+ },
+ "comparison": {
+  "lists": {
+   "census_1790": 15380,
+   "classical": 2279,
+   "hebrew_inscr_kjv_dress": 691,
+   "kjv": 4311,
+   "native_places": 1292,
+   "treaty_signers": 1896
+  },
+  "mean_recall": 0.612,
+  "passed_held_out": true,
+  "shares": {
+   "book_of_mormon": {
+    "names": 163,
+    "share": {
+     "census_1790": [
+      0.104,
+      0.049,
+      0.178
+     ],
+     "classical": [
+      0.191,
+      0.117,
+      0.282
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.217,
+      0.141,
+      0.325
+     ],
+     "kjv": [
+      0.366,
+      0.258,
+      0.479
+     ],
+     "native_places": [
+      0.051,
+      0.012,
+      0.104
+     ],
+     "treaty_signers": [
+      0.071,
+      0.012,
+      0.129
+     ]
+    }
+   },
+   "invented_pooled": {
+    "names": 274,
+    "share": {
+     "census_1790": [
+      0.294,
+      0.204,
+      0.372
+     ],
+     "classical": [
+      0.216,
+      0.153,
+      0.296
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.083,
+      0.04,
+      0.128
+     ],
+     "kjv": [
+      0.162,
+      0.095,
+      0.226
+     ],
+     "native_places": [
+      0.11,
+      0.058,
+      0.157
+     ],
+     "treaty_signers": [
+      0.135,
+      0.08,
+      0.193
+     ]
+    }
+   },
+   "spalding": {
+    "names": 43,
+    "share": {
+     "census_1790": [
+      0.216,
+      0.069,
+      0.419
+     ],
+     "classical": [
+      0.12,
+      0.023,
+      0.279
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.154,
+      0.047,
+      0.302
+     ],
+     "kjv": [
+      0.085,
+      0.0,
+      0.233
+     ],
+     "native_places": [
+      0.218,
+      0.093,
+      0.395
+     ],
+     "treaty_signers": [
+      0.207,
+      0.07,
+      0.372
+     ]
+    }
+   },
+   "swift": {
+    "names": 37,
+    "share": {
+     "census_1790": [
+      0.336,
+      0.189,
+      0.541
+     ],
+     "classical": [
+      0.126,
+      0.026,
+      0.27
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.09,
+      0.0,
+      0.19
+     ],
+     "kjv": [
+      0.131,
+      0.027,
+      0.298
+     ],
+     "native_places": [
+      0.161,
+      0.027,
+      0.324
+     ],
+     "treaty_signers": [
+      0.156,
+      0.0,
+      0.351
+     ]
+    }
+   },
+   "ossian": {
+    "names": 194,
+    "share": {
+     "census_1790": [
+      0.304,
+      0.216,
+      0.397
+     ],
+     "classical": [
+      0.258,
+      0.185,
+      0.356
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.066,
+      0.015,
+      0.119
+     ],
+     "kjv": [
+      0.178,
+      0.093,
+      0.284
+     ],
+     "native_places": [
+      0.077,
+      0.026,
+      0.139
+     ],
+     "treaty_signers": [
+      0.118,
+      0.052,
+      0.191
+     ]
+    }
+   },
+   "spenser": {
+    "names": 217,
+    "share": {
+     "census_1790": [
+      0.345,
+      0.267,
+      0.424
+     ],
+     "classical": [
+      0.36,
+      0.272,
+      0.443
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.025,
+      0.004,
+      0.055
+     ],
+     "kjv": [
+      0.105,
+      0.055,
+      0.166
+     ],
+     "native_places": [
+      0.082,
+      0.037,
+      0.138
+     ],
+     "treaty_signers": [
+      0.083,
+      0.032,
+      0.138
+     ]
+    }
+   },
+   "eri": {
+    "names": 265,
+    "share": {
+     "census_1790": [
+      0.289,
+      0.208,
+      0.377
+     ],
+     "classical": [
+      0.233,
+      0.158,
+      0.309
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.089,
+      0.053,
+      0.136
+     ],
+     "kjv": [
+      0.149,
+      0.094,
+      0.215
+     ],
+     "native_places": [
+      0.112,
+      0.06,
+      0.17
+     ],
+     "treaty_signers": [
+      0.126,
+      0.068,
+      0.2
+     ]
+    }
+   },
+   "bible_style_1810s_1820s": {
+    "names": 354,
+    "share": {
+     "census_1790": [
+      0.296,
+      0.217,
+      0.362
+     ],
+     "classical": [
+      0.217,
+      0.158,
+      0.285
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.071,
+      0.039,
+      0.113
+     ],
+     "kjv": [
+      0.136,
+      0.09,
+      0.186
+     ],
+     "native_places": [
+      0.132,
+      0.087,
+      0.181
+     ],
+     "treaty_signers": [
+      0.148,
+      0.102,
+      0.201
+     ]
+    }
+   },
+   "book_of_mormon_letters_shuffled": {
+    "names": 163,
+    "share": {
+     "census_1790": [
+      0.113,
+      0.049,
+      0.19
+     ],
+     "classical": [
+      0.154,
+      0.086,
+      0.227
+     ],
+     "hebrew_inscr_kjv_dress": [
+      0.232,
+      0.141,
+      0.307
+     ],
+     "kjv": [
+      0.223,
+      0.141,
+      0.319
+     ],
+     "native_places": [
+      0.144,
+      0.086,
+      0.209
+     ],
+     "treaty_signers": [
+      0.134,
+      0.067,
+      0.202
+     ]
+    }
+   }
+  },
+  "usual_list": {
+   "abinadi": "hebrew_inscr_kjv_dress",
+   "abinadom": "hebrew_inscr_kjv_dress",
+   "abish": "hebrew_inscr_kjv_dress",
+   "ablom": "hebrew_inscr_kjv_dress",
+   "agosh": "kjv",
+   "ahah": "hebrew_inscr_kjv_dress",
+   "akish": "hebrew_inscr_kjv_dress",
+   "alma": "classical",
+   "amaleki": "hebrew_inscr_kjv_dress",
+   "amalickiah": "hebrew_inscr_kjv_dress",
+   "amaron": "kjv",
+   "amgid": "kjv",
+   "aminadi": "hebrew_inscr_kjv_dress",
+   "amlici": "classical",
+   "ammaron": "kjv",
+   "ammonihah": "kjv",
+   "ammoron": "kjv",
+   "amnigaddah": "hebrew_inscr_kjv_dress",
+   "amnihu": "hebrew_inscr_kjv_dress",
+   "amoron": "kjv",
+   "amulek": "kjv",
+   "amulon": "classical",
+   "ani": "hebrew_inscr_kjv_dress",
+   "anti": "classical",
+   "antiomno": "classical",
+   "antionah": "native_places",
+   "antionum": "classical",
+   "antiparah": "kjv",
+   "antipus": "classical",
+   "antum": "classical",
+   "archeantus": "classical",
+   "cezoram": "kjv",
+   "chemish": "kjv",
+   "cohor": "census_1790",
+   "com": "census_1790",
+   "comnor": "classical",
+   "corianton": "classical",
+   "coriantor": "classical",
+   "coriantum": "classical",
+   "coriantumr": "classical",
+   "corihor": "classical",
+   "corom": "classical",
+   "cumeni": "treaty_signers",
+   "emer": "census_1790",
+   "emron": "kjv",
+   "ethem": "kjv",
+   "gaddianton": "census_1790",
+   "gadiandi": "hebrew_inscr_kjv_dress",
+   "gadianton": "native_places",
+   "gadiomnah": "hebrew_inscr_kjv_dress",
+   "gazelem": "kjv",
+   "gid": "kjv",
+   "giddianhi": "kjv",
+   "giddonah": "hebrew_inscr_kjv_dress",
+   "gidgiddonah": "hebrew_inscr_kjv_dress",
+   "gidgiddoni": "hebrew_inscr_kjv_dress",
+   "gilgah": "hebrew_inscr_kjv_dress",
+   "gimgimno": "kjv",
+   "hagoth": "kjv",
+   "hearthom": "census_1790",
+   "helaman": "hebrew_inscr_kjv_dress",
+   "helorum": "classical",
+   "hermounts": "census_1790",
+   "heshlon": "kjv",
+   "himni": "kjv",
+   "irreantum": "classical",
+   "isabel": "kjv",
+   "jacobugath": "hebrew_inscr_kjv_dress",
+   "jacom": "hebrew_inscr_kjv_dress",
+   "jarom": "kjv",
+   "jashon": "kjv",
+   "jershon": "kjv",
+   "joneam": "hebrew_inscr_kjv_dress",
+   "josh": "hebrew_inscr_kjv_dress",
+   "kib": "kjv",
+   "kim": "kjv",
+   "kishkumen": "treaty_signers",
+   "korihor": "kjv",
+   "kumen": "treaty_signers",
+   "kumenonhi": "treaty_signers",
+   "lachoneus": "classical",
+   "lamah": "kjv",
+   "laman": "census_1790",
+   "lamoni": "classical",
+   "lehonti": "kjv",
+   "lib": "kjv",
+   "limhah": "kjv",
+   "limher": "census_1790",
+   "limhi": "kjv",
+   "luram": "kjv",
+   "mahah": "hebrew_inscr_kjv_dress",
+   "manti": "classical",
+   "mathoni": "kjv",
+   "mathonihah": "hebrew_inscr_kjv_dress",
+   "melek": "kjv",
+   "middoni": "hebrew_inscr_kjv_dress",
+   "minon": "native_places",
+   "mocum": "native_places",
+   "moriancumer": "census_1790",
+   "morianton": "classical",
+   "moriantum": "classical",
+   "mormon": "census_1790",
+   "moron": "kjv",
+   "moroni": "kjv",
+   "moronihah": "kjv",
+   "mosiah": "kjv",
+   "mulek": "native_places",
+   "muloki": "treaty_signers",
+   "nahom": "hebrew_inscr_kjv_dress",
+   "nehor": "kjv",
+   "nephihah": "kjv",
+   "neum": "classical",
+   "ogath": "kjv",
+   "omner": "census_1790",
+   "omni": "classical",
+   "onidah": "kjv",
+   "onihah": "hebrew_inscr_kjv_dress",
+   "orihah": "hebrew_inscr_kjv_dress",
+   "paanchi": "treaty_signers",
+   "pachus": "classical",
+   "pacumeni": "classical",
+   "pagag": "native_places",
+   "pahoran": "kjv",
+   "rabbanah": "hebrew_inscr_kjv_dress",
+   "rameumptom": "census_1790",
+   "riplah": "hebrew_inscr_kjv_dress",
+   "riplakish": "kjv",
+   "ripliancum": "classical",
+   "sam": "hebrew_inscr_kjv_dress",
+   "sariah": "hebrew_inscr_kjv_dress",
+   "seantum": "classical",
+   "sebus": "classical",
+   "seezoram": "kjv",
+   "shared": "kjv",
+   "shazer": "hebrew_inscr_kjv_dress",
+   "shelem": "hebrew_inscr_kjv_dress",
+   "shemlon": "kjv",
+   "shemnon": "kjv",
+   "sherem": "kjv",
+   "sherrizah": "hebrew_inscr_kjv_dress",
+   "shez": "hebrew_inscr_kjv_dress",
+   "shiblom": "kjv",
+   "shim": "kjv",
+   "shimnilom": "kjv",
+   "shiz": "hebrew_inscr_kjv_dress",
+   "shule": "treaty_signers",
+   "shurr": "census_1790",
+   "sidom": "kjv",
+   "siron": "kjv",
+   "teancum": "native_places",
+   "teomner": "census_1790",
+   "tubaloth": "kjv",
+   "zarahemla": "kjv",
+   "zeezrom": "kjv",
+   "zemnarihah": "kjv",
+   "zenephi": "kjv",
+   "zeniff": "kjv",
+   "zenock": "native_places",
+   "zenos": "kjv",
+   "zerahemnah": "kjv",
+   "zeram": "kjv",
+   "zerin": "kjv",
+   "zoram": "kjv"
+  },
+  "verdict": {
+   "closest_set": null,
+   "invented_names_closest_set": null,
+   "distinct_from_invention": false
+  }
+ },
+ "not_biblical": {
+  "lists": {
+   "census_1790": 15380,
+   "classical": 2279,
+   "hebrew_inscr_kjv_dress_not_biblical": 499,
+   "kjv": 4094,
+   "native_places": 1292,
+   "treaty_signers": 1896
+  },
+  "mean_recall": 0.617,
+  "held_out_recall": {
+   "census_1790": 0.66,
+   "classical": 0.703,
+   "hebrew_inscr_kjv_dress_not_biblical": 0.73,
+   "kjv": 0.461,
+   "native_places": 0.628,
+   "treaty_signers": 0.522
+  },
+  "passed_held_out": true,
+  "shares": {
+   "book_of_mormon": {
+    "names": 163,
+    "to_kjv": [
+     0.373,
+     0.258,
+     0.503
+    ],
+    "to_hebrew_not_biblical": [
+     0.212,
+     0.123,
+     0.319
+    ]
+   },
+   "invented_pooled": {
+    "names": 274,
+    "to_kjv": [
+     0.162,
+     0.098,
+     0.245
+    ],
+    "to_hebrew_not_biblical": [
+     0.081,
+     0.04,
+     0.124
+    ]
+   },
+   "spalding": {
+    "names": 43,
+    "to_kjv": [
+     0.088,
+     0.0,
+     0.21
+    ],
+    "to_hebrew_not_biblical": [
+     0.16,
+     0.069,
+     0.302
+    ]
+   },
+   "swift": {
+    "names": 37,
+    "to_kjv": [
+     0.144,
+     0.0,
+     0.324
+    ],
+    "to_hebrew_not_biblical": [
+     0.1,
+     0.0,
+     0.243
+    ]
+   },
+   "ossian": {
+    "names": 194,
+    "to_kjv": [
+     0.186,
+     0.108,
+     0.278
+    ],
+    "to_hebrew_not_biblical": [
+     0.058,
+     0.015,
+     0.103
+    ]
+   },
+   "spenser": {
+    "names": 217,
+    "to_kjv": [
+     0.113,
+     0.064,
+     0.18
+    ],
+    "to_hebrew_not_biblical": [
+     0.023,
+     0.0,
+     0.051
+    ]
+   },
+   "eri": {
+    "names": 265,
+    "to_kjv": [
+     0.156,
+     0.094,
+     0.245
+    ],
+    "to_hebrew_not_biblical": [
+     0.09,
+     0.045,
+     0.14
+    ]
+   },
+   "bible_style_1810s_1820s": {
+    "names": 354,
+    "to_kjv": [
+     0.137,
+     0.087,
+     0.184
+    ],
+    "to_hebrew_not_biblical": [
+     0.071,
+     0.037,
+     0.107
+    ]
+   },
+   "book_of_mormon_letters_shuffled": {
+    "names": 163,
+    "to_kjv": [
+     0.227,
+     0.147,
+     0.331
+    ],
+    "to_hebrew_not_biblical": [
+     0.231,
+     0.165,
+     0.307
+    ]
+   },
+   "kjv_splices": {
+    "names": 1000,
+    "to_kjv": [
+     0.509,
+     0.465,
+     0.552
+    ],
+    "to_hebrew_not_biblical": [
+     0.212,
+     0.175,
+     0.251
+    ]
+   },
+   "kjv_held_out_real": {
+    "names": 233,
+    "to_kjv": [
+     0.431,
+     0.343,
+     0.511
+    ],
+    "to_hebrew_not_biblical": [
+     0.429,
+     0.339,
+     0.515
+    ]
+   }
+  },
+  "ratio_hebrew_not_biblical_over_hebrew_plus_kjv": {
+   "book_of_mormon": [
+    0.363,
+    0.211,
+    0.516
+   ],
+   "invented_pooled": [
+    0.337,
+    0.184,
+    0.501
+   ],
+   "spalding": [
+    0.655,
+    0.235,
+    1.0
+   ],
+   "swift": [
+    0.425,
+    0.0,
+    1.0
+   ],
+   "ossian": [
+    0.24,
+    0.074,
+    0.435
+   ],
+   "spenser": [
+    0.169,
+    0.0,
+    0.37
+   ],
+   "eri": [
+    0.37,
+    0.193,
+    0.543
+   ],
+   "bible_style_1810s_1820s": [
+    0.345,
+    0.205,
+    0.5
+   ],
+   "book_of_mormon_letters_shuffled": [
+    0.506,
+    0.361,
+    0.658
+   ],
+   "kjv_splices": [
+    0.294,
+    0.245,
+    0.344
+   ],
+   "kjv_held_out_real": [
+    0.499,
+    0.386,
+    0.592
+   ]
+  },
+  "book_above_splices": false,
+  "book_overlaps_or_below_splices": true,
+  "close_to_hebrew_not_biblical": {
+   "book_of_mormon": {
+    "names": 163,
+    "share": [
+     0.104,
+     0.061,
+     0.147
+    ]
+   },
+   "invented_pooled": {
+    "names": 274,
+    "share": [
+     0.018,
+     0.004,
+     0.033
+    ]
+   },
+   "spalding": {
+    "names": 43,
+    "share": [
+     0.047,
+     0.0,
+     0.116
+    ]
+   },
+   "swift": {
+    "names": 37,
+    "share": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "ossian": {
+    "names": 194,
+    "share": [
+     0.015,
+     0.0,
+     0.036
+    ]
+   },
+   "spenser": {
+    "names": 217,
+    "share": [
+     0.009,
+     0.0,
+     0.023
+    ]
+   },
+   "eri": {
+    "names": 265,
+    "share": [
+     0.045,
+     0.023,
+     0.075
+    ]
+   },
+   "bible_style_1810s_1820s": {
+    "names": 354,
+    "share": [
+     0.034,
+     0.017,
+     0.057
+    ]
+   },
+   "book_of_mormon_letters_shuffled": {
+    "names": 163,
+    "share": [
+     0.031,
+     0.006,
+     0.061
+    ]
+   },
+   "kjv_splices": {
+    "names": 1000,
+    "share": [
+     0.058,
+     0.043,
+     0.072
+    ]
+   },
+   "kjv_held_out_real": {
+    "names": 233,
+    "share": [
+     0.27,
+     0.227,
+     0.331
+    ]
+   }
+  },
+  "book_names_equal_to_a_rendered_inscription_name": [
+   "shim"
+  ],
+  "splices_shown": [
+   "hamoer",
+   "baaca",
+   "pharastus",
+   "kearmoth",
+   "disath",
+   "thaekah",
+   "ozeldrach",
+   "eliphaek",
+   "pelethahmai",
+   "appiicaiah",
+   "meelius",
+   "ajiah",
+   "simojew",
+   "kues",
+   "elakkon",
+   "sarulu",
+   "azeimi",
+   "jerana",
+   "oniite",
+   "manoes",
+   "hadebe",
+   "mnaslite",
+   "elliah",
+   "irebed",
+   "jases",
+   "rhegiummath",
+   "jahdrabah",
+   "grhah",
+   "ephah",
+   "letusha",
+   "zavaenetus",
+   "lyddaah",
+   "ashhubael",
+   "carim",
+   "harodevah",
+   "jamlus",
+   "chulech",
+   "zacdees",
+   "arhua",
+   "tryes"
+  ]
+ },
+ "rendered_shown": {
+  "hebrew_inscr_kjv_dress": [
+   "aba",
+   "abbaal",
+   "abgail",
+   "abi",
+   "abtobiah",
+   "abiah",
+   "abiau",
+   "jehohai",
+   "abmaaz",
+   "abneam",
+   "ebusi",
+   "abiezer",
+   "abariah",
+   "absha",
+   "abshua",
+   "agur",
+   "adoniah",
+   "adoniau",
+   "adonmalch",
+   "adona",
+   "adotta",
+   "adonihai",
+   "adonuzz",
+   "ohl",
+   "iadah",
+   "iam",
+   "ahab",
+   "ahiab",
+   "aha",
+   "ahi",
+   "ahiel",
+   "ahimmoh",
+   "aham",
+   "ahiam",
+   "ahban",
+   "ahiezar",
+   "ahlai",
+   "ahimah",
+   "aahma",
+   "aahmalch"
+  ],
+  "cuneiform_ctij_kjv_dress": [
+   "abeleldr",
+   "aba",
+   "abd",
+   "abdmelech",
+   "abdaac",
+   "abn",
+   "abdiachr",
+   "abr",
+   "abelgilira",
+   "abeloth",
+   "abnr",
+   "abrh",
+   "abshalm",
+   "abatb",
+   "abelez",
+   "abjo",
+   "abaiah",
+   "aabirb",
+   "addacidan",
+   "addan",
+   "addephelidan",
+   "addephelisaira",
+   "addabelisaira",
+   "addhoth",
+   "addhan",
+   "addban",
+   "addezr",
+   "addm",
+   "addpakez",
+   "addkb",
+   "addattan",
+   "addchielelan",
+   "addmelechiresh",
+   "addnadira",
+   "adderb",
+   "adderi",
+   "adderman",
+   "addshcal",
+   "addshr",
+   "addeshalm"
+  ],
+  "hebrew_inscr_kjv_dress_not_biblical": [
+   "aba",
+   "abbaal",
+   "abtobiah",
+   "abiau",
+   "jehohai",
+   "abmaaz",
+   "abneam",
+   "ebusi",
+   "abariah",
+   "absha",
+   "abshua",
+   "adoniah",
+   "adoniau",
+   "adonmalch",
+   "adona",
+   "adotta",
+   "adonihai",
+   "adonuzz",
+   "iadah",
+   "iam",
+   "ahiab",
+   "aha",
+   "ahiel",
+   "ahimmoh",
+   "aham",
+   "ahiezar",
+   "ahimah",
+   "aahma",
+   "aahmalch",
+   "aahmalcah",
+   "aahmoth",
+   "ahneam",
+   "ahkam",
+   "ahtub",
+   "ahiia",
+   "ahhur",
+   "ahiau",
+   "elba",
+   "eleash",
+   "eluzz"
+  ],
+  "cuneiform_ctij_kjv_dress_not_biblical": [
+   "abeleldr",
+   "aba",
+   "abd",
+   "abdmelech",
+   "abdaac",
+   "abn",
+   "abdiachr",
+   "abr",
+   "abelgilira",
+   "abeloth",
+   "abnr",
+   "abrh",
+   "abshalm",
+   "abatb",
+   "abelez",
+   "abjo",
+   "abaiah",
+   "aabirb",
+   "addacidan",
+   "addephelidan",
+   "addephelisaira",
+   "addabelisaira",
+   "addhoth",
+   "addhan",
+   "addban",
+   "addezr",
+   "addm",
+   "addpakez",
+   "addkb",
+   "addattan",
+   "addchielelan",
+   "addmelechiresh",
+   "addnadira",
+   "adderb",
+   "adderi",
+   "adderman",
+   "addshcal",
+   "addshr",
+   "addeshalm",
+   "addeshiah"
+  ]
+ },
+ "config_sha256": "45fcdabbd9317f048ec3406fbf00db0099266feb87d8f3030c9611521cc45fad",
+ "commit": "400ab5b33da73de69e161700d117632d334f6f74"
+}

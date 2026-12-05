@@ -1113,6 +1113,17 @@ lab:                              # the research lab (exploratory tooling; reads
         nullification_1830: [bible_style/bookofnullificat00char]
       bible_style_min_count: {default: 2, eri: 5}   # capitalised mid-sentence this often (more for Eri's heavy OCR, as for Ossian)
       scan_words: [google, digitized]   # the scanner's own words on every page of a Google copy
+    render:                        # BOM-108 addendum (2026-12-04): the ancient lists in King James dress, rules learned from pairs (card data/private/lab/owner/2026-12-04-names-kjv-dress)
+      seed: 20261205
+      train_share: 0.8             # share of King James spellings whose pairs train the rules; the rest are held out
+      max_chunk: 3                 # a transcription unit becomes at most this many King James letters
+      em_iterations: 15            # expectation-maximisation passes over every monotone alignment
+      min_context_count: 2         # a rule with neighbours is used only when seen this often
+      match_n: 300                 # names per list in each draw (the non-biblical rendered inscription list sets it)
+      test_n: 50                   # held-out names per list in each draw
+      splices_n: 1000              # synthetic King James recombinations
+      splice_piece_min: 2          # each part of a recombination has at least this many letters
+      examples_shown: 40           # held-out renderings written out in the result
   judge:                           # lab: paced model judging on the owner's Claude subscription (owner, 2026-11-20); simulated judging, labelled so
     model: haiku                   # the small model; a test may name another for a check
     per_hour: 300                  # most calls an hour

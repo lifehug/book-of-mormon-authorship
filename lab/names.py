@@ -18,6 +18,7 @@ Usage::
     python -m lab.names check     # known-answer checks only (held-out names; spelling)
     python -m lab.names run       # -> data/lab/names/result.json
     python -m lab.names sounds    # every list in one sound form -> data/lab/names/sounds.json
+    python -m lab.names render    # ancient lists in King James dress -> data/lab/names/render.json
 """
 
 from __future__ import annotations
@@ -551,8 +552,17 @@ def score(models: np.ndarray, names: list[str]) -> np.ndarray:
     return (sums / np.array([len(e) for e in enc])).T
 
 
-def design(sets: dict[str, list[str]], targets: dict[str, list[str]], w: dict, seed: int) -> dict:
-    """Size-matched repeats: held-out confusion, and each target list's share per set."""
+def design(
+    sets: dict[str, list[str]],
+    targets: dict[str, list[str]],
+    w: dict,
+    seed: int,
+    keep_draws: bool = False,
+) -> dict:
+    """Size-matched repeats: held-out confusion, and each target list's share per set.
+
+    ``keep_draws`` adds ``draws``: per target, the (repeats x sets) shares, for statistics
+    computed per draw (not JSON; the caller removes it)."""
     rng = np.random.default_rng(seed)
     labels = sorted(sets)
     k = len(labels)
@@ -607,6 +617,8 @@ def design(sets: dict[str, list[str]], targets: dict[str, list[str]], w: dict, s
             },
             "usual_set": {n: labels[int(votes[t][i].argmax())] for i, n in enumerate(names)},
         }
+    if keep_draws:
+        res["draws"] = {t: np.array(v) for t, v in shares.items()}
     return res
 
 
@@ -1431,7 +1443,7 @@ def sounds(cfg: dict) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["lists", "check", "run", "sounds"])
+    ap.add_argument("cmd", choices=["lists", "check", "run", "sounds", "render"])
     a = ap.parse_args(argv)
     cfg = config.load()
     if a.cmd == "lists":
@@ -1464,6 +1476,27 @@ def main(argv: list[str] | None = None) -> int:
                     if k in v
                 }
                 for d, v in res["designs"].items()
+            },
+        }
+        print(json.dumps(brief, indent=1))
+        return 0
+    if a.cmd == "render":
+        from lab import names_render
+
+        res = names_render.run(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        out(OUT / "render.json").write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
+        brief = {k: res.get(k) for k in ("pairs", "stopped", "list_sizes")}
+        ka = res["known_answer"]
+        brief["known_answer"] = {
+            "passed": ka["passed"],
+            "cuneiform_used": ka["cuneiform_used"],
+            **{
+                k: {x: v[x] for x in ("exact_share", "letter_error_rate")}
+                for k, v in ka["held_out"].items()
             },
         }
         print(json.dumps(brief, indent=1))
