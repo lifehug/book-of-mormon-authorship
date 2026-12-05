@@ -1,0 +1,1212 @@
+{
+ "judging": "simulated judging by an AI model: first reading sonnet, second reading opus (lab.judge); a model, not a person",
+ "config_sha256": "4619773705a2b8f4419ce161a84492ef5e271353e863d93d3d8a7263784fdffe",
+ "commit": "fa829ff60da7c0996aa9b5f63877efd4a5de31b6",
+ "sample": {
+  "questions": 245,
+  "in_years": 157,
+  "book_of_mormon_and_controls": 28,
+  "answered": 245,
+  "unparsed_set_aside": 0
+ },
+ "known_answer_second_model": {
+  "classes": {
+   "masonic": {
+    "uses": 37,
+    "uses_labelled": 37,
+    "labels_raw": {
+     "freemasonry": 28,
+     "other_society": 5,
+     "political": 1,
+     "trade": 2,
+     "crime": 0,
+     "religious": 0,
+     "other": 1,
+     "unclear": 0
+    },
+    "passages": 26,
+    "passages_labelled": 26,
+    "labels_dedup": {
+     "freemasonry": 20,
+     "other_society": 3,
+     "political": 1,
+     "trade": 1,
+     "crime": 0,
+     "religious": 0,
+     "other": 1,
+     "unclear": 0
+    }
+   },
+   "trade": {
+    "uses": 20,
+    "uses_labelled": 20,
+    "labels_raw": {
+     "freemasonry": 0,
+     "other_society": 0,
+     "political": 2,
+     "trade": 0,
+     "crime": 5,
+     "religious": 0,
+     "other": 13,
+     "unclear": 0
+    },
+    "passages": 4,
+    "passages_labelled": 4,
+    "labels_dedup": {
+     "freemasonry": 0,
+     "other_society": 0,
+     "political": 2,
+     "trade": 0,
+     "crime": 1,
+     "religious": 0,
+     "other": 1,
+     "unclear": 0
+    }
+   },
+   "politics": {
+    "uses": 170,
+    "uses_labelled": 170,
+    "labels_raw": {
+     "freemasonry": 0,
+     "other_society": 16,
+     "political": 137,
+     "trade": 5,
+     "crime": 1,
+     "religious": 7,
+     "other": 4,
+     "unclear": 0
+    },
+    "passages": 71,
+    "passages_labelled": 71,
+    "labels_dedup": {
+     "freemasonry": 0,
+     "other_society": 10,
+     "political": 50,
+     "trade": 4,
+     "crime": 1,
+     "religious": 5,
+     "other": 1,
+     "unclear": 0
+    }
+   }
+  },
+  "dedup_rule": {
+   "words": 10,
+   "overlap": 0.8
+  },
+  "questions": 227,
+  "not_yet_answered": 0,
+  "unparsed": 0,
+  "measures_raw": {
+   "masonic_titled_labelled_freemasonry": 0.7568,
+   "trade_politics_titled_not_freemasonry": 1.0,
+   "trade_titled_labelled_trade": 0.0,
+   "politics_titled_labelled_political": 0.8059
+  },
+  "measures_dedup": {
+   "masonic_titled_labelled_freemasonry": 0.7692,
+   "trade_politics_titled_not_freemasonry": 1.0,
+   "trade_titled_labelled_trade": 0.0,
+   "politics_titled_labelled_political": 0.7042
+  },
+  "sizes_dedup": {
+   "masonic": 26,
+   "trade_politics": 75
+  },
+  "minimums": {
+   "masonic": 20,
+   "trade_politics": 30
+  },
+  "bars_required": {
+   "masonic_titled_labelled_freemasonry": 0.75,
+   "trade_politics_titled_not_freemasonry": 0.9
+  },
+  "bars_reported_not_required": {
+   "trade_titled_labelled_trade": 0.5,
+   "politics_titled_labelled_political": 0.5
+  },
+  "met": {
+   "masonic_titled_labelled_freemasonry": true,
+   "trade_politics_titled_not_freemasonry": true
+  },
+  "reported_met": {
+   "trade_titled_labelled_trade": false,
+   "politics_titled_labelled_political": true
+  },
+  "attempted": true,
+  "passed": true,
+  "models": [
+   "opus"
+  ],
+  "judging": "simulated judging by an AI model (lab.judge)"
+ },
+ "agreement_all": {
+  "items": 245,
+  "same_label": 192,
+  "raw_agreement": 0.7837,
+  "kappa_labels": 0.7231,
+  "freemasonry_or_not_agreement": 0.9633,
+  "kappa_freemasonry_or_not": 0.8939,
+  "disagreements": {
+   "crime -> political": 6,
+   "freemasonry -> other_society": 6,
+   "political -> other": 6,
+   "crime -> other_society": 5,
+   "other_society -> political": 5,
+   "other -> political": 3,
+   "other_society -> crime": 2,
+   "freemasonry -> other": 2,
+   "crime -> unclear": 2,
+   "unclear -> religious": 2,
+   "political -> religious": 2,
+   "political -> other_society": 2,
+   "crime -> other": 2,
+   "other -> religious": 2,
+   "unclear -> trade": 1,
+   "trade -> other_society": 1,
+   "other_society -> religious": 1,
+   "unclear -> other": 1,
+   "other_society -> freemasonry": 1,
+   "trade -> other": 1
+  }
+ },
+ "agreement_1827_1830": {
+  "items": 157,
+  "same_label": 131,
+  "raw_agreement": 0.8344,
+  "kappa_labels": 0.785,
+  "freemasonry_or_not_agreement": 0.9427,
+  "kappa_freemasonry_or_not": 0.8738,
+  "disagreements": {
+   "freemasonry -> other_society": 6,
+   "political -> other": 5,
+   "freemasonry -> other": 2,
+   "other -> political": 2,
+   "political -> other_society": 2,
+   "crime -> other": 2,
+   "unclear -> trade": 1,
+   "other_society -> religious": 1,
+   "other_society -> freemasonry": 1,
+   "trade -> other": 1,
+   "other -> religious": 1,
+   "crime -> political": 1,
+   "political -> religious": 1
+  }
+ },
+ "share_1827_1830": {
+  "first_sonnet": {
+   "judged": 157,
+   "freemasonry": 58,
+   "share": 0.3694,
+   "weighted_share": 0.379
+  },
+  "second_opus": {
+   "judged": 157,
+   "freemasonry": 51,
+   "share": 0.3248,
+   "weighted_share": 0.3367
+  },
+  "both_say_freemasonry": {
+   "judged": 157,
+   "freemasonry": 50,
+   "share": 0.3185,
+   "weighted_share": 0.3284
+  },
+  "bar": "Vogel's 'almost exclusively' = at least 0.9; half or fewer = no"
+ },
+ "book_of_mormon": {
+  "uses": 20,
+  "first_sonnet": {
+   "crime": 15,
+   "political": 2,
+   "other_society": 3
+  },
+  "second_opus": {
+   "other_society": 4,
+   "crime": 7,
+   "political": 9
+  }
+ },
+ "labels_by_id": {
+  "chronicling_america:sn83020874/1830-02-03-ed1-seq4|801": [
+   "unclear",
+   "trade"
+  ],
+  "chronicling_america:sn83021206/1827-10-24-ed1-seq3|802": [
+   "political",
+   "political"
+  ],
+  "chronicling_america:sn83021402/1830-10-08-ed1-seq1|804": [
+   "freemasonry",
+   "other_society"
+  ],
+  "chronicling_america:sn83021402/1830-11-19-ed1-seq2|806": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021402/1830-11-23-ed1-seq4|807": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021402/1830-12-28-ed1-seq2|808": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1828-09-10-ed1-seq2|809": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1828-09-17-ed1-seq2|811": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1828-09-17-ed1-seq3|812": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1828-10-15-ed1-seq3|814": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1828-10-22-ed1-seq2|816": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1828-10-29-ed1-seq1|817": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1828-10-29-ed1-seq2|818": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1828-11-19-ed1-seq2|820": [
+   "freemasonry",
+   "other"
+  ],
+  "chronicling_america:sn83021574/1828-12-03-ed1-seq2|822": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-03-18-ed1-seq2|827": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-03-25-ed1-seq2|828": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-04-01-ed1-seq1|829": [
+   "freemasonry",
+   "other"
+  ],
+  "chronicling_america:sn83021574/1829-05-20-ed1-seq2|831": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-06-03-ed1-seq2|832": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-07-08-ed1-seq1|833": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-08-05-ed1-seq1|834": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-09-02-ed1-seq2|836": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-09-16-ed1-seq1|838": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-09-23-ed1-seq2|839": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-11-18-ed1-seq3|842": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-11-25-ed1-seq1|843": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-12-30-ed1-seq2|844": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83021574/1829-12-30-ed1-seq2|845": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "chronicling_america:sn83026172/1828-07-26-ed1-seq3|857": [
+   "other",
+   "political"
+  ],
+  "chronicling_america:sn83026172/1829-03-23-ed1-seq2|858": [
+   "religious",
+   "religious"
+  ],
+  "chronicling_america:sn83045110/1827-03-16-ed1-seq2|859": [
+   "political",
+   "political"
+  ],
+  "chronicling_america:sn83045110/1830-09-17-ed1-seq3|860": [
+   "freemasonry",
+   "other_society"
+  ],
+  "chronicling_america:sn85025006/1828-10-07-ed1-seq2|868": [
+   "political",
+   "political"
+  ],
+  "hathitrust:dul1.ark:/13960/t1fj30r51|917": [
+   "other",
+   "other"
+  ],
+  "hathitrust:ia.ark:/13960/t35171n3j|908": [
+   "political",
+   "political"
+  ],
+  "hathitrust:ia.ark:/13960/t3sv2jn7n|901": [
+   "other",
+   "other"
+  ],
+  "hathitrust:loc.ark:/13960/t6n01nf3v|906": [
+   "political",
+   "political"
+  ],
+  "hathitrust:loc.ark:/13960/t6n01nf3v|907": [
+   "political",
+   "political"
+  ],
+  "hathitrust:mdp.39015016761291|878": [
+   "political",
+   "other"
+  ],
+  "hathitrust:mdp.39015069808098|872": [
+   "trade",
+   "trade"
+  ],
+  "hathitrust:uc2.ark:/13960/t6k073m91|875": [
+   "trade",
+   "trade"
+  ],
+  "hathitrust:uc2.ark:/13960/t77s7q55t|905": [
+   "political",
+   "other"
+  ],
+  "hathitrust:uc2.ark:/13960/t86h4dj72|883": [
+   "political",
+   "political"
+  ],
+  "hathitrust:uiuo.ark:/13960/t3423tq5f|925": [
+   "religious",
+   "religious"
+  ],
+  "institutional_books:32044010165876|162": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "institutional_books:32044010275048|134": [
+   "political",
+   "political"
+  ],
+  "institutional_books:32044014165674|135": [
+   "political",
+   "political"
+  ],
+  "institutional_books:32044019317395|136": [
+   "political",
+   "political"
+  ],
+  "institutional_books:32044024054439|163": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "institutional_books:32044024149429|153": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "institutional_books:32044031571433|137": [
+   "political",
+   "political"
+  ],
+  "institutional_books:32044036455707|138": [
+   "trade",
+   "trade"
+  ],
+  "institutional_books:32044036455707|139": [
+   "trade",
+   "trade"
+  ],
+  "institutional_books:32044054765235|154": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "institutional_books:32044054765235|155": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "institutional_books:32044092547819|68": [
+   "trade",
+   "trade"
+  ],
+  "institutional_books:32044092793454|166": [
+   "other",
+   "other"
+  ],
+  "institutional_books:32044094406485|167": [
+   "political",
+   "other"
+  ],
+  "institutional_books:32044106510050|82": [
+   "political",
+   "other_society"
+  ],
+  "institutional_books:AH4EJP|146": [
+   "political",
+   "political"
+  ],
+  "institutional_books:AH6E7K|140": [
+   "religious",
+   "religious"
+  ],
+  "institutional_books:AH6EYG|141": [
+   "religious",
+   "religious"
+  ],
+  "institutional_books:AH6HIF|142": [
+   "religious",
+   "religious"
+  ],
+  "institutional_books:AH6MAS|168": [
+   "religious",
+   "religious"
+  ],
+  "institutional_books:HN2ZDN|148": [
+   "political",
+   "political"
+  ],
+  "institutional_books:HN3LGP|170": [
+   "other_society",
+   "other_society"
+  ],
+  "institutional_books:HN5NW5|156": [
+   "political",
+   "other_society"
+  ],
+  "institutional_books:HN5NW9|157": [
+   "political",
+   "political"
+  ],
+  "institutional_books:HNPP2F|171": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "institutional_books:HNPP2F|172": [
+   "other_society",
+   "religious"
+  ],
+  "institutional_books:HNPP2F|174": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "institutional_books:HNTFLN|175": [
+   "religious",
+   "religious"
+  ],
+  "institutional_books:HWADVG|159": [
+   "other_society",
+   "other_society"
+  ],
+  "institutional_books:HWRIXR|152": [
+   "political",
+   "political"
+  ],
+  "institutional_books:HX1E58|143": [
+   "political",
+   "political"
+  ],
+  "institutional_books:HX4K6I|176": [
+   "other_society",
+   "other_society"
+  ],
+  "institutional_books:HX4K6I|177": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "institutional_books:HX6HCD|178": [
+   "political",
+   "other"
+  ],
+  "institutional_books:HXJ8UZ|92": [
+   "political",
+   "political"
+  ],
+  "institutional_books:HXJGC9|144": [
+   "political",
+   "other"
+  ],
+  "internet_archive:10280311bsb|760": [
+   "political",
+   "political"
+  ],
+  "internet_archive:31383040982756|677": [
+   "other",
+   "other"
+  ],
+  "internet_archive:addressadoptedat00unse|737": [
+   "freemasonry",
+   "other_society"
+  ],
+  "internet_archive:adigestlawsengl11cruigoog|678": [
+   "crime",
+   "other"
+  ],
+  "internet_archive:americantracts00unkngoog|679": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:annegeiersteino01scotgoog|738": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:annegeiersteino06scotgoog|739": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:anneofgeierstein02scot|740": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:areplytomrbalfo01hudsgoog|698": [
+   "religious",
+   "religious"
+  ],
+  "internet_archive:asolemnwarninga00murdgoog|680": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:asolemnwarninga00murdgoog|681": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:asolemnwarninga00murdgoog|682": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:asolemnwarninga00murdgoog|683": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:asolemnwarninga00murdgoog|684": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:asolemnwarninga00murdgoog|685": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:asolemnwarninga00murdgoog|686": [
+   "freemasonry",
+   "other_society"
+  ],
+  "internet_archive:atreatiselawcon00jonegoog|687": [
+   "crime",
+   "crime"
+  ],
+  "internet_archive:atreatiselawcon01jonegoog|688": [
+   "crime",
+   "crime"
+  ],
+  "internet_archive:b29317046|699": [
+   "other",
+   "other"
+  ],
+  "internet_archive:b29333027_0001|741": [
+   "other",
+   "other"
+  ],
+  "internet_archive:b3302926x_0003|764": [
+   "political",
+   "political"
+  ],
+  "internet_archive:biblicalreperto00unkngoog|742": [
+   "other",
+   "other"
+  ],
+  "internet_archive:bub_gb_LYEDAAAAQAAJ|765": [
+   "political",
+   "political"
+  ],
+  "internet_archive:bub_gb_R3ZMAAAAMAAJ|766": [
+   "political",
+   "political"
+  ],
+  "internet_archive:bub_gb_oARAAQAAMAAJ|700": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:bub_gb_oARAAQAAMAAJ|701": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:bub_gb_oARAAQAAMAAJ|704": [
+   "other_society",
+   "freemasonry"
+  ],
+  "internet_archive:bub_gb_oARAAQAAMAAJ|706": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:collectionss3v2mass|250": [
+   "political",
+   "political"
+  ],
+  "internet_archive:congressionalgl01blaigoog|767": [
+   "religious",
+   "religious"
+  ],
+  "internet_archive:edinburghencyclo07brew|768": [
+   "political",
+   "political"
+  ],
+  "internet_archive:fornottak00reasonsshrerich|709": [
+   "political",
+   "political"
+  ],
+  "internet_archive:germanromancego00tiecgoog|689": [
+   "trade",
+   "other"
+  ],
+  "internet_archive:germanromancesp00unkngoog|690": [
+   "trade",
+   "trade"
+  ],
+  "internet_archive:gospelswithmoral03ques|769": [
+   "other",
+   "religious"
+  ],
+  "internet_archive:historicalsketc00wysegoog|744": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:historicalsketc00wysegoog|745": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:historicalsketc01wysegoog|747": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:historicalsketch01wyse|748": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:historicalsketch01wyse|749": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:historyengland04unkngoog|710": [
+   "political",
+   "political"
+  ],
+  "internet_archive:historyscotland00robegoog|712": [
+   "political",
+   "political"
+  ],
+  "internet_archive:lifeandvoyagesc11irvigoog|770": [
+   "crime",
+   "political"
+  ],
+  "internet_archive:proceedingsunit00hollgoog|773": [
+   "freemasonry",
+   "other_society"
+  ],
+  "internet_archive:proceedingsunit00hollgoog|774": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:proceedingsunit01hollgoog|778": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:proceedingsunit01hollgoog|779": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:proceedingsunit01hollgoog|780": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:proceedingsunit01hollgoog|781": [
+   "freemasonry",
+   "other_society"
+  ],
+  "internet_archive:proceedingsunit01hollgoog|782": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:reasonsfornottak0000shre|714": [
+   "political",
+   "political"
+  ],
+  "internet_archive:reportscasesdet11appegoog|554": [
+   "crime",
+   "other"
+  ],
+  "internet_archive:sim_american-monthly-magazine-1829_the-american-monthly-mag_1830-07_2_4|783": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:sim_american-quarterly-review_1829-03_5_9|750": [
+   "political",
+   "political"
+  ],
+  "internet_archive:sim_anti-masonic-review-and-magazine_1828-03_1_3|717": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:sim_anti-masonic-review-and-magazine_1830-03_2_3|784": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:sim_anti-masonic-review-and-magazine_1830-09_2_9|785": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:sim_boston-pearl-and-galaxy_1829-02-13_12_592|751": [
+   "political",
+   "political"
+  ],
+  "internet_archive:sim_christian-telescope-and-universalist-miscellany_1827-09-01_4_1|691": [
+   "other",
+   "other"
+  ],
+  "internet_archive:sim_corrector_1828-04-14_6|721": [
+   "other",
+   "political"
+  ],
+  "internet_archive:sim_evangelical-magazine-and-gospel-advocate_1828-09-06_2_12|722": [
+   "religious",
+   "religious"
+  ],
+  "internet_archive:sim_london-co-operative-magazine_1828-10_3_6|724": [
+   "other",
+   "other"
+  ],
+  "internet_archive:sim_london-magazine_1828-09_2_6|727": [
+   "political",
+   "political"
+  ],
+  "internet_archive:sim_reformer-and-christian_1828-10_9_106|728": [
+   "political",
+   "religious"
+  ],
+  "internet_archive:sim_reformer-and-christian_1829-11_10_119|754": [
+   "religious",
+   "religious"
+  ],
+  "internet_archive:sim_united-states-congress-register-of-debates-in-congress_december-16-1828-february-12-1829_5|730": [
+   "religious",
+   "religious"
+  ],
+  "internet_archive:sim_watchman-examiner_1829-09-04_10_36|755": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:sim_watchman-examiner_1829-09-04_10_36|756": [
+   "freemasonry",
+   "freemasonry"
+  ],
+  "internet_archive:speechesrightho01thergoog|731": [
+   "political",
+   "political"
+  ],
+  "internet_archive:tractsinprosean00lowngoog|692": [
+   "political",
+   "political"
+  ],
+  "internet_archive:tractsinprosean01lowngoog|693": [
+   "political",
+   "political"
+  ],
+  "internet_archive:tractsinprosean04lowngoog|694": [
+   "political",
+   "political"
+  ],
+  "internet_archive:unitedstatestele02wash|732": [
+   "political",
+   "political"
+  ],
+  "internet_archive:uticaevangelical00utic|735": [
+   "political",
+   "political"
+  ],
+  "internet_archive:vol5speechofrigh00cann|736": [
+   "political",
+   "political"
+  ],
+  "internet_archive:workswilliamrob14stewgoog|695": [
+   "political",
+   "political"
+  ],
+  "bom|1126|4": [
+   "crime",
+   "other_society"
+  ],
+  "bom|1153|5": [
+   "crime",
+   "crime"
+  ],
+  "bom|1204|6": [
+   "crime",
+   "crime"
+  ],
+  "bom|1205|7": [
+   "crime",
+   "crime"
+  ],
+  "bom|1208|8": [
+   "political",
+   "political"
+  ],
+  "bom|1219|9": [
+   "crime",
+   "political"
+  ],
+  "bom|1297|10": [
+   "crime",
+   "other_society"
+  ],
+  "bom|1337|11": [
+   "crime",
+   "political"
+  ],
+  "bom|1337|12": [
+   "crime",
+   "political"
+  ],
+  "bom|1337|13": [
+   "crime",
+   "other_society"
+  ],
+  "bom|1337|14": [
+   "crime",
+   "other_society"
+  ],
+  "bom|1338|15": [
+   "other_society",
+   "political"
+  ],
+  "bom|1345|16": [
+   "crime",
+   "political"
+  ],
+  "bom|1350|17": [
+   "political",
+   "political"
+  ],
+  "bom|1350|18": [
+   "crime",
+   "political"
+  ],
+  "bom|1350|19": [
+   "other_society",
+   "political"
+  ],
+  "bom|401|0": [
+   "crime",
+   "crime"
+  ],
+  "bom|480|1": [
+   "crime",
+   "crime"
+  ],
+  "bom|934|2": [
+   "crime",
+   "crime"
+  ],
+  "bom|934|3": [
+   "other_society",
+   "crime"
+  ],
+  "control_js|dictated-ot_revision_1|0": [
+   "other_society",
+   "crime"
+  ],
+  "control_js|dictated-ot_revision_2|0": [
+   "crime",
+   "other_society"
+  ],
+  "control_js|js-1828-1829-revelations|0": [
+   "crime",
+   "unclear"
+  ],
+  "control_js|revelations-later-1831|0": [
+   "crime",
+   "unclear"
+  ],
+  "translations|hathitrust:loc.ark:/13960/t6n01nf3v|906": [
+   "political",
+   "political"
+  ],
+  "translations|hathitrust:loc.ark:/13960/t6n01nf3v|907": [
+   "political",
+   "political"
+  ],
+  "translations|hathitrust:mdp.39015065448162|885": [
+   "political",
+   "political"
+  ],
+  "translations|hathitrust:yale.39002004574415|916": [
+   "unclear",
+   "religious"
+  ],
+  "chronicling_america:sn83025442/1815-08-08-ed1-seq1|846": [
+   "political",
+   "political"
+  ],
+  "chronicling_america:sn83025442/1815-08-08-ed1-seq1|847": [
+   "political",
+   "political"
+  ],
+  "chronicling_america:sn83026172/1823-08-14-ed1-seq2|853": [
+   "political",
+   "political"
+  ],
+  "chronicling_america:sn84038147/1808-07-12-ed1-seq2|867": [
+   "political",
+   "political"
+  ],
+  "chronicling_america:sn85059525/1806-08-29-ed1-seq1|870": [
+   "political",
+   "political"
+  ],
+  "hathitrust:aeu.ark:/13960/t9w105c8j|923": [
+   "trade",
+   "other_society"
+  ],
+  "hathitrust:yale.39002004574415|916": [
+   "unclear",
+   "religious"
+  ],
+  "hathitrust:yale.39002088379038|912": [
+   "political",
+   "religious"
+  ],
+  "institutional_books:32044086660370|124": [
+   "political",
+   "other"
+  ],
+  "institutional_books:32044106509375|35": [
+   "religious",
+   "religious"
+  ],
+  "institutional_books:32044106510001|80": [
+   "other_society",
+   "political"
+  ],
+  "institutional_books:AH54IL|70": [
+   "other",
+   "other"
+  ],
+  "institutional_books:HNYN27|129": [
+   "other",
+   "other"
+  ],
+  "institutional_books:HWX4ZS|99": [
+   "political",
+   "political"
+  ],
+  "institutional_books:HXJFEZ|28": [
+   "political",
+   "political"
+  ],
+  "institutional_books:HXJU9J|5": [
+   "political",
+   "political"
+  ],
+  "internet_archive:10064862bsb|539": [
+   "other",
+   "other"
+  ],
+  "internet_archive:10215682bsb|320": [
+   "political",
+   "political"
+  ],
+  "internet_archive:10278552bsb|288": [
+   "political",
+   "political"
+  ],
+  "internet_archive:10281546bsb|234": [
+   "political",
+   "political"
+  ],
+  "internet_archive:10722748bsb|540": [
+   "political",
+   "political"
+  ],
+  "internet_archive:10936856bsb|441": [
+   "trade",
+   "trade"
+  ],
+  "internet_archive:11683418bsb|524": [
+   "political",
+   "political"
+  ],
+  "internet_archive:11690794bsb|367": [
+   "unclear",
+   "other"
+  ],
+  "internet_archive:PUVE011092_TO0324_PNI-14494_000003|223": [
+   "other",
+   "other"
+  ],
+  "internet_archive:aristotlesethics02aris|323": [
+   "political",
+   "political"
+  ],
+  "internet_archive:b2932323x|506": [
+   "other",
+   "other"
+  ],
+  "internet_archive:bim_eighteenth-century_a-sermon-preached-before_magee-william_1796|304": [
+   "political",
+   "political"
+  ],
+  "internet_archive:bim_eighteenth-century_measure-for-measure-an-_clarke-edward-daniel_1796|306": [
+   "political",
+   "political"
+  ],
+  "internet_archive:bim_eighteenth-century_proceedings-1798-08-21_ireland-parliament-hou_1798|334": [
+   "political",
+   "political"
+  ],
+  "internet_archive:bim_eighteenth-century_the-duty-of-citizens-in-_1793|259": [
+   "other",
+   "political"
+  ],
+  "internet_archive:bim_eighteenth-century_the-history-of-england-_hume-david_1793_2|261": [
+   "political",
+   "political"
+  ],
+  "internet_archive:bub_gb_O6DtIA8brboC|336": [
+   "political",
+   "political"
+  ],
+  "internet_archive:citizanofphilade00philrich|461": [
+   "other",
+   "other"
+  ],
+  "internet_archive:europeamericain01prad|543": [
+   "political",
+   "political"
+  ],
+  "internet_archive:ferishtashistory02firi|278": [
+   "political",
+   "political"
+  ],
+  "internet_archive:historicalreview04plowiala|395": [
+   "political",
+   "political"
+  ],
+  "internet_archive:historyenglandf33humegoog|474": [
+   "political",
+   "political"
+  ],
+  "internet_archive:modernprecedent05bartgoog|528": [
+   "other",
+   "other"
+  ],
+  "internet_archive:parliamentary-debates_february-april-1823_8|579": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:pli.kerala.rare.12959|281": [
+   "political",
+   "political"
+  ],
+  "internet_archive:publicprivatelif00huisuoft|531": [
+   "political",
+   "political"
+  ],
+  "internet_archive:refutationofcalu00holl|553": [
+   "political",
+   "political"
+  ],
+  "internet_archive:s25id13211610|342": [
+   "political",
+   "political"
+  ],
+  "internet_archive:s25id13211620|361": [
+   "political",
+   "political"
+  ],
+  "internet_archive:sim_belfast-monthly-magazine_1813-11-30_11_64|450": [
+   "other_society",
+   "political"
+  ],
+  "internet_archive:sim_edinburgh-annual-register_1823_16_0|588": [
+   "other_society",
+   "other_society"
+  ],
+  "internet_archive:sim_german-correspondent_1820-03-27_1_3|515": [
+   "political",
+   "political"
+  ],
+  "internet_archive:sim_great-britain-house-of-commons-journal_december-15-1806-december-17-1807_62|401": [
+   "political",
+   "political"
+  ],
+  "internet_archive:sim_great-britain-parliament-parliamentary-debates_february-04-april-30-1823_8|592": [
+   "other_society",
+   "political"
+  ],
+  "internet_archive:sim_literary-and-scientific-repository-and-critical-review_1820-06_1_1|516": [
+   "political",
+   "political"
+  ],
+  "internet_archive:sim_new-york-medical-and-physical-journal_january-march-1825_4_1|654": [
+   "other",
+   "other"
+  ],
+  "internet_archive:sim_oriental-herald-and-journal-of-general-literature_1824-02_1_2|625": [
+   "political",
+   "political"
+  ],
+  "internet_archive:sim_the-monthly-review_1823-11_102|593": [
+   "other",
+   "other"
+  ],
+  "internet_archive:sim_united-states-congress-debates-and-proceedings_1823-12|595": [
+   "political",
+   "political"
+  ],
+  "internet_archive:translationsfro00seilgoog|438": [
+   "other",
+   "religious"
+  ],
+  "internet_archive:vermontstatepape1779verm|602": [
+   "political",
+   "political"
+  ],
+  "internet_archive:workscorneliust00tacigoog|451": [
+   "political",
+   "political"
+  ],
+  "tcp:K035393.000|791": [
+   "other",
+   "other"
+  ],
+  "tcp:K080051.000|794": [
+   "trade",
+   "trade"
+  ]
+ }
+}
