@@ -1,0 +1,35 @@
+{
+ "label": "simulated judging by an AI model (lab.judge): sonnet first, opus second; not a person",
+ "post_hoc": "asked after the 2026-11-28 sonnet answers were seen",
+ "second_model": "opus",
+ "asked": 300,
+ "answered": 300,
+ "overall": {
+  "items": 299,
+  "unreadable": 1,
+  "observed": 0.876,
+  "kappa": 0.739,
+  "yes_first": 0.609,
+  "yes_second": 0.619
+ },
+ "Biblical Hebrew": {
+  "items": 149,
+  "unreadable": 1,
+  "observed": 0.893,
+  "kappa": 0.781,
+  "yes_first": 0.55,
+  "yes_second": 0.591
+ },
+ "Coptic": {
+  "items": 150,
+  "unreadable": 0,
+  "observed": 0.86,
+  "kappa": 0.69,
+  "yes_first": 0.667,
+  "yes_second": 0.647
+ },
+ "unreadable_second": 1,
+ "complete": false,
+ "config_sha256": "4619773705a2b8f4419ce161a84492ef5e271353e863d93d3d8a7263784fdffe",
+ "commit": "64448f8119cfdb5b9fa5a12e564615fd452795fd"
+}
