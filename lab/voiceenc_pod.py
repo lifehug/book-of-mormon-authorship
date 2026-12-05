@@ -1,8 +1,9 @@
-"""BOM-101 full size: drive the voice-trained encoder's run on one rented community H100 (lab).
+"""BOM-101 full size: drive the voice-trained encoder's run on one rented H100 (lab).
 
-The owner approved one run on 2026-12-05 (one community H100 at no more than $2.69/h, total spend
+The owner approved one run on 2026-12-05 (one H100; first community at $2.69/h, then, with no
+community stock, one Secure H100 PCIe at no more than $2.99/h; total spend
 at most $40, every snapshot kept). One resumable state machine, run under tmux on the Mac, modelled
-on ``scripts/style_pod.py`` (the second encoder's run): check the community price -> create the pod
+on ``scripts/style_pod.py`` (the second encoder's run): check the listed price -> create the pod
 -> set it up -> upload the inputs one stream at a time, each file's SHA-256 checked on the pod ->
 a 30-step smoke test that measures seconds per step and projects the spend -> train in tmux on the
 pod (``python -m lab.voiceenc train --full``), restarting a dead process from its checkpoint at
@@ -141,11 +142,12 @@ def account() -> dict:
     return graphql("query { myself { clientBalance currentSpendPerHr } }")["myself"]
 
 
-def community_price(gpu: str) -> float | None:
-    d = graphql(f'query {{ gpuTypes(input: {{id: "{gpu}"}}) {{ id communityPrice '
-                "communityCloud } }")  # fmt: skip
+def cloud_price(gpu: str, cloud: str) -> float | None:
+    """The listed price of ``gpu`` on ``cloud`` (COMMUNITY or SECURE), or None if not offered."""
+    k = "community" if cloud == "COMMUNITY" else "secure"
+    d = graphql(f'query {{ gpuTypes(input: {{id: "{gpu}"}}) {{ id {k}Price {k}Cloud }} }}')
     g = d["gpuTypes"][0] if d.get("gpuTypes") else {}
-    return g.get("communityPrice") if g.get("communityCloud") else None
+    return g.get(f"{k}Price") if g.get(f"{k}Cloud") else None
 
 
 def sh(cmd: list[str], timeout: int = 900) -> tuple[int, str]:
@@ -227,15 +229,15 @@ def projection(spent: float, price: float, steps_left: int, sec_per_step: float,
 
 
 def create(s: dict, p: dict) -> bool:
-    price = community_price(p["gpu"])
+    price = cloud_price(p["gpu"], p["cloud"])
     if price is None or price > p["max_price"]:
-        log(f"no community {p['gpu']} at or under ${p['max_price']}/h (offered: {price}); "
-            "no pod created. Report to the owner (no secure cloud, no other GPU).")  # fmt: skip
+        log(f"no {p['cloud']} {p['gpu']} at or under ${p['max_price']}/h (offered: {price}); "
+            "no pod created. Report to the owner (no other cloud or GPU).")  # fmt: skip
         s["phase"] = "failed"
         return False
     s["create_tries"] = s.get("create_tries", 0) + 1
     if s["create_tries"] > 5:
-        log("pod creation failed 5 times (no community machine free?); no pod; report")
+        log("pod creation failed 5 times (no machine free?); no pod; report")
         s["phase"] = "failed"
         return False
     save(s)
@@ -249,7 +251,7 @@ def create(s: dict, p: dict) -> bool:
         terminate(s)
         s["phase"] = "failed"
         return False
-    log(f"pod {s['pod']} created: community {p['gpu']}, ${s['price']}/h")
+    log(f"pod {s['pod']} created: {p['cloud']} {p['gpu']}, ${s['price']}/h")
     s["phase"] = "setup"
     return True
 

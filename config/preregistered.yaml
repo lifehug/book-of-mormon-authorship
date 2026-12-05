@@ -3703,9 +3703,9 @@ lab:                              # the research lab (exploratory tooling; reads
     ordinary_max_markers: 0       # ordinary voice: no marker at all
     kjv_ngram: 10                 # a scripture-voice passage sharing a run this long with the King James Bible is a quotation, not the writer's voice, and is dropped
     pod:                          # lab.voiceenc_pod
-      cloud: COMMUNITY            # owner, 2026-12-05; never SECURE without asking
-      gpu: NVIDIA H100 80GB HBM3
-      max_price: 2.69             # $/h; above this the pod is not created
+      cloud: SECURE               # owner, 2026-12-05 (second decision): no community H100 in stock, so one Secure H100 PCIe
+      gpu: NVIDIA H100 PCIe       # owner, 2026-12-05: listed at $2.89/h; no other GPU type without asking
+      max_price: 2.99             # $/h; above this the pod is not created (owner, 2026-12-05)
       cap_usd: 40                 # total spend; the run stops before a projection passes it
       image: runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04
       volume_gb: 150              # 81 snapshots of 1.2 GB, the checkpoint and the inputs
