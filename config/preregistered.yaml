@@ -4047,6 +4047,8 @@ lab:                              # the research lab (exploratory tooling; reads
       clics_min_families: 3        # two meanings "linked" when colexified in at least this many families (CLICS3)
       judged:                      # the model's readings of step 1 (simulated judging; card section 2026-11-23, written before scoring)
         rating_level: {SAME: 0, RELATED: 1, DISTANT: 2}   # model's gloss rating set beside the rule's meaning level
+    stubbs2025:                    # his 2025 book (Changes in Languages, 3rd ed.; private copy): table check, his showcase his way (card 2026-12-05-stubbs-2025)
+      section_strands: {'5.1': p, '5.2': e, '6.1': kw}   # strand by the section the example is printed in; elsewhere the 2015 set's strand
     shuffles: 10000                # meaning permutations per test (Kessler)
     alpha: 0.01                    # detection and target bar (one-sided, permutation p)
     decoy_alpha: 0.05              # hard decoys must give p above this
