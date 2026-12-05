@@ -20,6 +20,11 @@ issue's latest comment carries its state and the next action. To see them:
   Denison 1943), BOM-125 (A Course in Miracles), BOM-117 (Stubbs, Changes in Languages 2025),
   BOM-116 (Sorenson's Source Book models). Sources the owner supplied that day; 115 should close,
   the others keep a later-phase item.
+  BOM-101 full-size run approved by the owner 2026-12-05 (one community H100, cap $40, balance
+  $146): an agent trains, brings back every snapshot to `data/corpus/lab/voice_encoder_full/`,
+  terminates the pod, scores on the Mac. If the session is lost: check RunPod for a live pod
+  first (GraphQL `myself { pods }`, token in ~/.config/runpod/token) and stop it if training is
+  done; issue #112 carries the state.
 - **Later phase (open, labelled):** BOM-99, 102, 105, 106, 115, 116, 117, 118, 121, 125, 127
   (each lists its purchase or GPU item in a "**Later phase.**" paragraph of its section and on
   its issue), and Part 2, BOM-78 to BOM-86 (GPU, owner's go).
