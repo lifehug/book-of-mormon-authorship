@@ -4880,205 +4880,76 @@ translation used is probably his 1898 revision rather than the 1862 first editio
 
 ### Spoken or written? (BOM-106)
 
-**The claim.** Everyone who was there said the Book of Mormon was spoken aloud to scribes. William
-Davis argued in 2020 (*Visions in a Seer Stone: Joseph Smith and the Making of the Book of
-Mormon*) that the text itself shows the habits of a practised oral performer. His main example is
-"laying down heads", a preacher's technique of the time: announce an outline, then expand each
-point on the spot. Davis argues that Joseph Smith learned it from the preaching and schooling
-around him.
+**The claim.** Every witness said the Book of Mormon was dictated aloud to scribes. William Davis
+argued in 2020 (*Visions in a Seer Stone*) that the text itself bears the marks of an
+extemporaneous oral performer — formula, repetition, and "laying down heads" (announcing an outline
+and expanding each point on the spot). Because composed writing read aloud keeps the marks of
+writing while speech improvised in the moment repeats itself and leans on formulas, the question is
+not whether the book was *dictated*, but whether it reads like **talk composed in the moment** or
+**finished writing read aloud**.
 
-**The logic.** Speech made up in the moment is not like writing. It repeats itself, leans on
-set phrases, uses fewer different words, restarts ("I say", "or rather"), and runs clause after
-clause together. Writing that has been composed, revised and then read aloud keeps the marks of
-writing. So if the Book of Mormon reads like speech, its words were put together as they were
-spoken. If it reads like writing, they were composed before they were spoken, whoever composed
-them.
+**What each reading expects.** Both Davis's 1820s oral-composition model and a *loose* believing
+translation (Joseph Smith voicing ideas in his own words as he went) predict marks of speech. Both
+a *tight* translation (reading off pre-formed English words) and an 1820s written-draft theory
+predict the marks of composed writing — though the book also contains many in-story speeches.
 
-**What each reading expects.** For Latter-day Saints, the source was a record written on plates,
-and Joseph Smith dictated its translation. Writers on the believing side differ on how. On a
-"tight" view, he read English words he was shown, so the English was formed before he spoke it,
-and the text could read like composed writing. On a "loose" view, he put what he received into his
-own words as he went, which would give it some marks of speech. The book also holds many speeches
-and sermons within its story, which could carry spoken features either way.
-
-For readers who take the book as written in the 1820s, Davis's reading expects the marks of
-composition in the moment: formula, repetition, an outline announced and filled in. A reading in
-which Joseph worked from a written draft expects the marks of writing.
-
-**Their way first.** Davis gives examples, not a rate. His "heads" passages have not been checked
-one by one here. One simple version can be counted: numbered heads, such as "firstly ... secondly"
-(see below). The broader question, whether the text reads like speech, needed something nobody had
-built: speech from the period to compare with.
-
-**What I added.** The best record of spoken English from the period: witnesses' answers from
-212 sessions of the Old Bailey court in London, taken down in shorthand as they spoke (the Old
-Bailey Corpus); 139 other trials reported the same way; and 17 sermons taken down by shorthand
-writers in the pews. On the other side, printed sermons and ordinary written prose. I counted 25 marks of
-speech in 1,000-word pieces (short words, few different words, repeated phrases, "did", "that",
-restarts like "I say" and "or rather", and others) and trained a simple score on them. Zero is the
-middle of the written texts and one is the middle of the spoken ones. All punctuation was stripped
-first, since the original manuscript has virtually none. The scribes wrote "&" for "and", and the
-reader counts it as "and".
-
-**The check.** The score had to tell speech from writing on pieces it had not been trained on: put
-a spoken piece above a written one at least 85 times in 100. It did, 96. The hard case was a
-sermon taken down from the pulpit against a sermon written for print. The bar was 75. It got 76,
-which just clears. One more rule was set before the book was scored: if the King James Bible or
-the Bible-style imitations scored as speech, the score would only be reading Bible manner, and the
-answer would be "cannot tell" whatever the book did.
-
-**The result.**[[ref:data/lab/spoken/result.json]]
-
-| Text | Score |
-| --- | --- |
-| Old Bailey testimony | 1.09 |
-| **Book of Mormon, 1830** | **0.88** |
-| Book of Mormon, original manuscript | 0.72 |
-| Joseph Smith's Book of Moses | 0.65 |
-| Joseph Smith's revelations | 0.57 |
-| Trials taken in shorthand | 0.50 |
-| King James Bible | 0.46 |
-| Joseph Smith's letters in his own hand | 0.33 |
-| Sermons taken in shorthand | 0.32 |
-| Late Henry James (dictated) | 0.26 to 0.33 |
-| Bible-style imitations (middle) | 0.17 |
-| Translations | 0.10 to 0.27 |
-| Printed sermons | 0.04 |
-| Scott's dictated novel | 0.02 |
-| Milton, *Paradise Lost* (dictated) | -0.43 |
+**1. The spoken-vs.-written score.** I trained a 25-feature score on unpunctuated 1,000-word
+stretches (`&` counted as `and`; short words, narrow vocabulary, repeated phrases, "did", "that",
+restarts like "I say" and "or rather") separating shorthand-recorded speech (212 Old Bailey court
+sessions, 139 shorthand trials, 17 shorthand sermons) from printed sermons and written prose (0 =
+written middle, 1 = spoken middle). Check passed: 96% speech vs. writing, and 76% shorthand vs.
+printed sermons — strengthening to **85%** after adding 11 more 1715–1777 shorthand sermon books
+from 7 more preachers (20 preachers total).[[ref:data/lab/spoken/result.json]]
 
 <!-- fig:bom106_scores -->
 
-By the rule set in advance, the Book of Mormon reads like speech. It scores higher than anything
-except courtroom testimony, well above the Bible, and far above the imitations of the Bible. Every
-main narrator does (Nephi 0.98, Jacob 0.81, Mormon 0.85, Moroni 1.07), and the book's sermons
-score about the same as its narration (0.82 against 0.90). The original manuscript, with its own
-spelling, scores 0.72; the printed text of the same passages 0.86. Both are on the spoken side.
-Taking the "and" marks out changes nothing (0.95).
+By the pre-set rule, **the Book of Mormon reads like speech**. The 1830 text scores **0.88** (0.86
+on the updated body-text table; original manuscript **0.72** vs. 0.86 for the same printed
+passages) — higher than everything except Old Bailey testimony (1.09), well above the King James
+Bible (**0.46**) and far above Bible-style imitations (**0.17**), translations (0.10–0.27), and
+other *dictated* works (Milton's *Paradise Lost* **-0.43**, Scott's dictated novel **0.02**, late
+Henry James **0.26–0.33**). Every main narrator sits on the spoken side (Nephi 0.98, Jacob 0.81,
+Mormon 0.85, Moroni 1.07), sermons and narration match (0.82 vs. 0.90), and the quoted Isaiah
+chapters drop right to the Bible's own level (**0.44**). Joseph Smith's Book of Moses (0.65) and
+revelations (0.57) lean spoken; his handwritten letters (0.33) lean written.
 
-One internal comparison is telling. The chapters of Isaiah that the book quotes score 0.44, about
-where the King James Bible itself sits. The rest of the book scores twice that.
-
-Davis's heads, counted the simple way: the book announces numbered points 0.03 times per 1,000
-words. Printed sermons do it 0.19 times. On that narrow version the book does it less than
-written sermons do. That does not test his fuller claim, an outline announced in plain words and
-then filled in That needs his passages; see below.
-
-**What lifts the score.** Mostly repetition and formula: few different words, the same four-word
-phrases coming round again, "that", "did", and short words. "I say" is in fact common in the
-book, as in "I say unto you": about once in every 1,000 words, and three and a half times per
-1,000 in its sermons. But the score gives it almost no weight, because the courtroom witnesses who
-anchor the spoken side hardly ever say it; it is a preacher's phrase, not a witness's.
-
-**What it means, and what it doesn't.** By this measure the Book of Mormon reads more like speech
-than anything else tested except courtroom testimony, and far more than the Bible or its
-imitators. What lifts it is mostly repetition and formula, not the slips of talk. And dictation
-alone does not produce the score: Milton, Scott and Henry James dictated books that score as
-writing.
-
-So the score does not measure whether a text was dictated; the book was dictated by every
-account. It measures whether the text was put together the way people talk, in the moment,
-leaning on formulas. On that the Book of Mormon sits with the talkers. That fits Davis's reading,
-and it fits a "loose" believing reading in which Joseph Smith voiced the translation in his own
-words as he went. It sits less easily with a reading in which a finished English text, composed
-beforehand by anyone, was read out: the dictated novels and Milton show that reading out composed
-writing keeps it sounding written.
-
-There are limits on how far that goes. The marks that lift the score are also simply marks of
-this book's style. It has nearly the narrowest vocabulary of the dictated books (see "Other books
-that were dictated or 'received'"), and its "did" and "that" ("it came to pass that", "did go")
-are features some scholars read as older English rather than as speech (see "The grammar of the
-1500s"). The King James Bible sits at 0.46, just under the line drawn at 0.5, so the score does
-read part of the Bible's manner; by the threshold that best splits speech from writing in the
-check, two-thirds of the Bible's pieces would count as spoken. And the check passed narrowly on the
-case that matters most, sermons against sermons. The score tells courtroom talk from print far
-better than it tells preached speech from print. The three parts below test those limits.
-
-**Taking out repetition and "did".** The obvious objection is that the score is mostly
-counting a formulaic, archaic style, which the book shares with the Bible. So I fitted the score
-again without the four marks that carry it: the rate of new words, repeated four-word formulas,
-repeated recent phrasing, and "do/did". The check still passes without them (speech against
-writing 0.95; sermons taken down against printed sermons 0.79).[[ref:data/lab/spoken/whats_left.json]]
-
-| Fit | Marks | Book of Mormon | King James Bible | Bible-style imitations (middle) | Book piece above a Bible piece |
-| --- | --- | --- | --- | --- | --- |
-| All marks | 25 | 0.86 | 0.46 | 0.17 | 87 in 100 |
-| Without repetition and "did" | 21 | 0.59 | 0.29 | 0.09 | 80 in 100 (77 to 83) |
-| Without "that" as well | 20 | 0.43 | 0.22 | 0.11 | 73 in 100 (70 to 76) |
-| With 11 more short-hand sermons | 25 | 0.81 | 0.43 | 0.15 | 87 in 100 (84 to 89) |
-
-The last column is the chance that a random 1,000-word piece of the book scores above a random
-piece of the Bible, with its 95 percent range. The first row is the full score fitted again on
-today's 1830 table (one opening paragraph of Mormon has since been reclassed as body text), which
-puts the book at 0.86 rather than 0.88.[[ref:data/lab/spoken/whats_left.json]]
+**2. Stress-checks: archaic formulas, training labels, and Davis's "heads".** Three follow-ups
+tested the obvious objections:[[ref:data/lab/spoken/whats_left.json]][[ref:data/lab/spoken/heads.json]]
 
 <!-- fig:bom106_refits -->
 
-So the lead over the Bible survives. Without repetition and "did", the book falls from 0.86 to
-0.59, which is no longer "like speech" by the rule set in advance; it is in between. The Bible
-falls too, to 0.29, and the book still scores above a Bible piece four times in five. Taking "that" out as well brings the book to 0.43 and the Bible to 0.22; the gap
-narrows but stays clear of chance.[[ref:data/lab/spoken/whats_left.json]] So a good part of the
-book's distance from print comes from the marks it shares with an archaic, formulaic style, and
-the rest comes from the marks that remain. One detail goes the other way: the original manuscript, without those
-marks, scores 0.77, above the printed 1830 text of the whole book.[[ref:data/lab/spoken/whats_left.json]]
+- **Does the score just measure repetitive, archaic Bible style?** Mostly repetition (narrow
+  vocabulary, repeated 4-word formulas, recent phrasing), "did", and "that" lift the score ("I say"
+  is common in the book at 1.0 per 1,000 words — 3.5 in sermons — but gets little weight because
+  courtroom witnesses rarely say it). Refitting *without* the four repetition and "did" marks
+  (check still passes: 0.95 speech/writing, 0.79 sermons) drops the book from 0.86 to **0.59**
+  (in-between, though the original manuscript stays 0.77) and removing "that" too drops it to
+  **0.43** — yet the King James Bible falls alongside it (0.46 → 0.29 → 0.22), so a random piece of
+  the book still outscores a Bible piece **80%** (and **73%**) of the time. Adding the 11 extra
+  shorthand sermons leaves the book at **0.81** vs. Bible **0.43** (87% above).
+- **Did sloppy title-based sorting skew the training sets?** Two AI models (Sonnet and Opus,
+  simulated judging) re-sorted all 569 training books blind from 250-word excerpts, agreeing with
+  the title rules 95% and 94% (kappa 0.94 with each other; 17/17 on shorthand sermons). Removing
+  the 19 books both models disputed barely moved the result (book **0.87**, Bible **0.45**).
+- **Davis's "heads".** On simple numbered heads ("firstly ... secondly"), the book uses them less
+  than printed sermons (0.03 vs. 0.19 per 1,000 words). Testing Davis's fuller claim (unnumbered
+  outlines laid down and later expanded) on five passages from his 2016 dissertation (1 Nephi and
+  Helaman prefaces, Record of Zeniff heading, Limhi's summary Mosiah 7:20–28, Alma 45:11) missed
+  its pre-set 4-of-5 check twice under simulated AI judging (Sonnet found only the two prefaces
+  under both prompt wordings; Opus found 3; kappa 0.55), because embedded summaries filled in
+  chapters later cannot be recognised inside an isolated 1,000-word excerpt. Unscored raw rates put
+  the book (13–20%) below printed sermons (32–48%) and level with written prose (18–22%).
 
-**More sermons taken down as spoken.** The weak part of the check was the sermon pair: 17 sermon
-books taken down in shorthand, from 13 preachers. I searched the Internet Archive for every book
-of 1700 to 1830 whose title says it was taken in short-hand or verbatim, kept the ones the
-original title rules count as sermons, and left out any already in the library. That gave 11
-more: Henry Sacheverell (1715), David Williamson (1720), the Quaker collection *The harmony of
-divine and heavenly doctrines* (1723), Thomas Story (1738 and 1744), Jonah Thompson (1745),
-Stephen Crisp (1761), Benjamin Kidd (1767), George Whitefield's *Eighteen sermons* (1771), the
-1775 *Sermons preached by several of the people called Quakers*, and William Walker (1777). With
-them the spoken sermons come from 20 preachers instead of 13, and the sermon pair goes from a
-thin 0.76 to 0.85. Nothing else moves much: the book 0.81, the Bible 0.43, the imitations
-0.15.[[ref:data/lab/spoken/whats_left.json]]
-
-**A second reading of the sorted list.** The labelled sets were sorted by rules on the title
-alone: a book whose title says it was "taken in short-hand" and calls itself a sermon went to
-the spoken sermons, and so on. Nobody had checked the sorting. A model, not a person, did this
-check: Claude Sonnet read every one of the 569 books, with its title, year and a 250-word
-excerpt, and put it in one of five classes without seeing the rule's answer; Claude Opus did
-the same, separately (simulated judging by an AI model). Sonnet agreed with the title rules on
-95 percent of the books and Opus on 94 percent; the two models agreed with each other on 96
-percent (kappa 0.94).[[ref:data/lab/spoken/whats_left.json]]
-
-| Set (by title rule) | Books | Sonnet's reading agrees | Opus's reading agrees | Both readers disagree |
-| --- | --- | --- | --- | --- |
-| Sermons taken in shorthand | 17 | 17 | 17 | 0 |
-| Trials taken in shorthand | 139 | 133 | 131 | 5 |
-| Printed sermons | 200 | 188 | 190 | 9 |
-| Other written prose | 200 | 192 | 185 | 5 |
-
-Where both readers disagreed with the rule (19 books), I took those books out and fitted the
-score again. The check still passes (speech against writing 0.96, the sermon pair 0.78), and the
-book stays where it was: 0.87, the Bible 0.45.[[ref:data/lab/spoken/whats_left.json]] The
-sorting by title was good enough; its mistakes do not move the result.
-
-**Davis's heads, on his own passages.** Davis's 2016 dissertation, the free forerunner of his
-book, names his own examples of an outline laid down and then filled in: the prefaces of 1 Nephi
-and Helaman, the heading of the Record of Zeniff, Limhi's summary of his people's history
-(Mosiah 7:20-28) and Alma's prediction of the Nephites' end (Alma 45:11). I used them as the
-known answer for a count: two models read 1,000-word excerpts, blind, and said whether each lays
-down an outline (simulated judging by an AI model). The count was to stand only if the first
-reader saw an outline in at least four of Davis's five passages.
-
-It did not, twice. The first wording asked for an outline that the text then takes up; Claude
-Sonnet found it in the two prefaces and nowhere else among Davis's five (Claude Opus found three,
-adding the Zeniff heading). The second wording, written after that miss, asked for any list or
-summary of points or events given as a guide, taken up or not. Sonnet found 9 of 10 fresh
-examples, sermons opening their numbered heads, but still only the two prefaces among Davis's
-five.[[ref:data/lab/spoken/heads.json]] So the readers find heads where a text numbers them, and
-find Davis's prefaces, but they do not read Limhi's summary or Alma's prediction as outlines. A
-reader of one excerpt cannot know that a summary is filled in chapters later; only a reader who
-knows the whole book sees those passages as heads. By the rule set in advance, the rates from
-both readings are not a result. For the record they put the book (13 and 20 percent of excerpts
-in the second reading) below printed sermons (48 and 32) and about level with written prose (18
-and 22).[[ref:data/lab/spoken/heads.json]] The readers agreed only moderately with each other
-(kappa 0.55).
-
-That is the limit of this count: Davis's embedded summaries can only be judged by a reader who
-holds the whole book in mind.
+**What it means, and what it doesn't.** On this measure the Book of Mormon reads more like
+extemporaneous speech than anything tested except courtroom testimony — far more than the Bible,
+Bible imitations, or dictated literary prose (Milton, Scott and Henry James show dictation alone
+does not produce a spoken score). Stripping repetition, "did" and "that" pulls the book down into
+the middle ground, but its lead over the King James Bible survives every refit, as well as adding
+11 shorthand sermons and auditing the training labels. That fits Davis's oral-composition model and
+a *loose* believing translation better than a finished English text composed beforehand and read
+aloud. Two limits remain: the features that lift the score overlap with the book's narrow
+vocabulary and archaic "did"/"that" style (examined in BOM-119), and Davis's broader book-wide
+"heads" pattern cannot be tested on isolated excerpts.
 
 ### The Isaiah chapters and Adam Clarke (BOM-122)
 
@@ -6078,174 +5949,71 @@ different question, is the next test (BOM-135).
 
 ### 2 Nephi 28 and a farewell sermon's outline (BOM-135)
 
-**The setting.** In the 1820s one of the loudest religious arguments in New England and New York
-was over Universalism: the teaching that God will in the end save everyone, so that punishment
-after death is short or nothing. Its opponents answered that such a belief took away the reason to
-live a good life. 2 Nephi 28 reads like a reply to it. Nephi foretells people who will say "God
-will beat us with a few stripes, and at last we shall be saved", and a devil who tells them "there
-is no hell".
+**The claim.** 2 Nephi 28 reads like a reply to 1820s Universalism ("God will beat us with a few
+stripes, and at last we shall be saved"). A 2026 Reddit reader argued it follows the exact order of
+argument of Stephen Chapin's 1809 farewell sermon (*The Immoral Tendency of Error in Sentiment*: a
+doctrine, three numbered proofs, and an "IMPROVEMENT" with seven numbered lessons). BOM-130 already
+found no shared rare wording; this tests **sequence of argument** against 60 other 1780–1829
+sermons and Universalism tracts (plus *Scripture Inquiry*, 1828), since "doctrine → numbered
+reasons → numbered uses/improvement" was the standard New England sermon form.
 
-**The claim.** A reader on Reddit (r/mormon, 2026) argued that 2 Nephi 28 follows the order of
-argument of one particular sermon: Stephen Chapin's farewell sermon, *The Immoral Tendency of
-Error in Sentiment*, preached at Hillsborough, New Hampshire, on 30 July 1809. Chapin's shape is
-plain on the page: a doctrine, proved three ways ("This is evident, 1. From other passages of
-scripture", "2. There is an invincible proneness in man", "3. Facts will confirm our doctrine"),
-then a heading, "IMPROVEMENT", with seven numbered lessons.
+**What each reading expects.** If 2 Nephi 28 was modelled on Chapin's sermon, its sequence should
+match Chapin more closely than 60 other period sermons and beat chance (bar: 1st of 61 at p ≤
+0.01; "no" outside the top tenth). Neither a believing reading (tight or loose) nor a general 1820s
+reading without Chapin predicts a tie to this particular sermon — so a "no" removes Chapin as a
+source without separating translation from composition.
 
-**What the claim would mean.** A shared subject proves little; many people wrote against
-Universalism. A shared order is a stronger sign. Two writers can each choose to argue that error
-leads to sin, but making the same moves in the same sequence suggests one followed the other. The
-wording test (BOM-130) found no shared rare phrase between the chapter and this sermon. Order is a
-separate question: two texts can share no wording and still follow the same plan.
-
-**What each reading expects.** If the chapter was composed in the 1820s by someone who knew this
-sermon, its outline might follow Chapin's more closely than other sermons of the time. If the
-chapter is a translation of Nephi's prophecy, there is no reason for it to follow an 1809 New
-Hampshire sermon at all. Under a looser view of translation, in which Joseph Smith put revealed
-ideas into his own words, the form of his English could follow the sermons he heard, but there is
-still no reason for it to follow this sermon in particular. So the test separates "this sermon" from
-"no particular sermon". It cannot separate composition from translation if the answer is "no
-particular sermon".
-
-One thing should be said before any number. "Doctrine, then numbered reasons, then numbered uses"
-was the standard plan of a New England sermon from the Puritans on; the "uses" were often headed
-"improvement". Many sermons of the time have Chapin's shape. That is why the comparison group
-below is made of them.
-
-**Their way first.** The reader read the two side by side. He did not set out which verse answers
-which of Chapin's points, so I did that matching myself, the way he describes it, further down. I
-also put his question in a form that can be checked against other sermons: does the chapter's
-order of argument match Chapin's more than it matches other sermons of the time?
-
-**What I did.** An AI model wrote an ordered outline of each text (simulated reading): at most 12
-points, names replaced by roles, no titles, and nothing in the instructions about the claim, the
-sermon or the Book of Mormon. The points of two outlines are matched by meaning and lined up in
-order. A shuffle test asks how often a random order would line up as well.
-
-Chapin's sermon went into a group of 60 pieces printed 1780 to 1829: 30 sermons, and 30 pieces
-from the Universalism debate. *Scripture Inquiry* (1828), another book a reader named, went in too. The rule, set
-before scoring: Chapin stands out only if he comes first in the group and the chance of his order
-is 1 in 100 or less; he is a "no" if he falls outside the top tenth. As a decoy, a war chapter of
-Alma goes through the same steps.
-
-Two grains were planned. One outline per whole text, which is closest to the "three plus seven"
-shape of the claim, decides. One outline per 2,000-word block is reported beside it.
-
-**The check.** A method that claims to see order has to be shown to see it. One sermon from the
-group was reworded by the model, block by block, keeping its order. The reworded copy had to find
-its original first among the 60, with the chance of its order at 1 in 100 or less. The same copy
-with its paragraphs scrambled had to fail.
-
-**When it failed, why, and what changed.** The block version passed cleanly. The whole-text version
-did not: the scrambled copy also matched its original's order (a chance of 3 in 1,000). Asked to
-outline a whole text at once, the model lists the argument in its logical order, not in the order
-the paragraphs stand on the page. Shuffle the paragraphs and much the same outline comes back. That
-version could not see order, so it was not used for anything.
-
-The fix kept the whole-text grain and took the order from the page. Each text went to the model
-with a numbered marker every 100 words, and each point had to end with the marker of the place
-where the text makes it. The points were then put in marker order, whatever order the model listed
-them in. A scrambled copy has its paragraphs under different markers, so its order changes. Same
-group, same rule. This version passed: the reworded copy found its original first of 60 (chance 3
-in 1,000, 9 of 12 points lined up), and the scrambled copy did not (chance 0.83).
+**1. Whole-text order across 61 sermons.** An AI model (simulated reading, blind to titles and
+names) outlined each text in up to 12 points tagged with 100-word page-position markers (added
+after an unmarked whole-text draft failed its scrambled-paragraph check; with page markers, a
+paraphrased sermon found its original 1st of 60 at p = 0.003 while its scrambled copy failed at
+p = 0.83).[[ref:data/lab/reruns/sermon_outline/result.json]][[ref:data/lab/reruns/sermon_outline/check.json]]
 
 <!-- fig:bom135_order -->
 
-**The result.** In the deciding version, Chapin's outline lines up with 1 of the chapter's 12
-points. That puts him 41st of 61, at the middle of the group. No sermon comes near the bar.[[ref:data/lab/reruns/sermon_outline/result.json]][[ref:data/lab/reruns/sermon_outline/check.json]]
+On the deciding whole-text marker test, Chapin's outline lines up with just **1 of 12** points —
+**41st of 61** (p = 1.0, verdict: **no**; *Scripture Inquiry* also 41st; the best of all 60 aligns
+only 2 of 12, p ≈ 0.5). In 2,000-word blocks (reported alongside; 92% repeat stability), Chapin
+ties 4th (3 of 12, p = 0.17, "cannot tell") — and on a decoy Alma war chapter Chapin actually ranks
+*higher* (5th of 61), showing how noisy small overlaps are.
 
-| 2 Nephi 28 against | Points lined up | Place of 61 | Chance of the order | Verdict |
-| --- | --- | --- | --- | --- |
-| Chapin, whole text with markers (decides) | 1 of 12 | 41 | 1.0 | no |
-| Chapin, 2,000-word blocks (reported) | 3 of 12 | 4, tied with three others | 0.17 | cannot tell |
-| *Scripture Inquiry*, whole text with markers | 1 of 12 | 41 | 1.0 | no |
-| Best of the other 60, whole text with markers | 2 of 12 | 1, two tied | about 0.5 | |
-
-The decoy puts these places in proportion. Chapin comes 5th of 61 for the Alma war chapter, higher
-than he comes for 2 Nephi 28. A place near the top at this grain means little. In the block
-version he is 4th, tied with three ordinary sermons, and three points lined up can't bring the
-chance below about 1 in 6. When the model outlined the same 20 blocks a second time, the two
-outlines agreed on a median of 92 percent of points.
-
-**The matching, verse by verse.** The reader's own form of the claim is Chapin's three proofs
-and seven lessons laid against the chapter's verses. Two models did that independently, without
-seeing each other's answers (simulated judging by AI models, not a person). Each got the 32
-verses of 2 Nephi 28, numbered, and one of Chapin's ten heads at a time, in full, and named the
-verses that make the same point, or none.[[ref:data/lab/reruns/sermon_outline/verses.json]]
+**2. Matching Chapin's ten heads verse by verse.** To test the reader's own framing directly, two
+AI models (Sonnet and Opus, independent; kappa 0.75) matched Chapin's exact three proofs and seven
+lessons against all 32 verses of 2 Nephi 28.[[ref:data/lab/reruns/sermon_outline/verses.json]]
 
 <!-- fig:bom135_verses -->
 
-Nine of the ten heads find a verse, by both models. But they find the same few verses: most land
-on verses 7, 8, 9 and 12.
+Nine of Chapin's ten heads find a verse under both models (only Lesson 5, catechising children,
+matches nothing), **but nearly every head lands on the same four verses near the start** — verses
+7, 8, 9 and 12 ("eat, drink, and be merry", "justify in committing a little sin", "false teachers
+and false doctrine"). Laid in Chapin's order, the matched verses bounce up and down (6 of 9 rising
+under Sonnet, 5 of 9 under Opus — random chance 30% and 65%).
 
-| Chapin's head | Verses (sonnet) | Verses (opus) |
-| --- | --- | --- |
-| Proof 1: From other passages of scripture | 7, 8, 12 | 7, 8, 9, 12 |
-| Proof 2: There is an invincible proneness in man to act as he thinks | 7, 8, 12 | 12, 14 |
-| Proof 3: Facts will confirm our doctrine | 7, 8 | 7, 8, 9, 12 |
-| Lesson 1: Then it is highly important men embrace the truth | 8, 9, 12 | 8, 9, 12 |
-| Lesson 2: Why "demortalizers" seek "to subvert good, and to establish bad sentiments" | 7, 8, 22 | 7, 8, 21, 22 |
-| Lesson 3: The importance of sentimental (doctrinal) preaching | 12 | 12 |
-| Lesson 4: The importance of a critical examination of candidates for the ministry | 9, 12, 15, 31 | 12, 14, 15 |
-| Lesson 5: The importance of catechetical instruction | none | none |
-| Lesson 6: Good reasons to expect a day of unexampled wickedness | 9, 12, 16, 17 | 9, 12, 14, 15, 16, 17 |
-| Lesson 7: Faithful preaching is "the great mean to correct the erroneous", so this town is in danger | 8, 12, 21, 22 | 8, 21, 22 |
+Running every sermon's outline point-by-point against the 32 verses confirms the same picture
+(check: the chapter's own outline matched 12/12, 11–12 in order, p = 0.001; the Alma war decoy
+passed Opus at 2 points and missed Sonnet at 4, so the verdict rests on Opus and agreement):
 
-Verse 7 is "Eat, drink, and be merry, for tomorrow we die"; verse 8, "fear God—he will justify in
-committing a little sin"; verse 12, "because of false teachers, and false doctrine, their churches
-have become corrupted".
+| 2 Nephi 28 verses against | Points matched (Opus) | In order | Place of 61 | Order chance (p) | Both models |
+| --- | --- | --- | --- | --- | --- |
+| **Chapin's outline** | **3 of 12** | **2** | 4th (tied with 2) | **0.85** | 2 of 12 |
+| *Scripture Inquiry* | 1 of 12 | 1 | 7th (tied with 14) | 1.00 | 1 of 12 |
+| Best of the other 60 | 6 of 12 | 4 | 1st | 0.40 | 2 of 12 |
+| Chapter's own outline (check) | 12 of 12 | 11 | — | 0.001 | 12 of 12 |
 
-They share one theme, wrong doctrine leads to wrong living, and the chapter states it in a few
-verses near its start. Laid in Chapin's order, the verses go up and down. Sonnet puts 6 of the 9
-matched heads in rising order, opus 5; a random order does as well 30 and 65 times in a hundred.
-Chapin's fifth lesson, on catechising children, matches nothing. The two models agree well:
-kappa 0.75 over every head-and-verse pair, and they agree on which heads match at all.
+Forty of the 62 texts match nothing; Chapin's handful of hits rest on the shared anti-Universalism
+theme (including 1 Corinthians 15:32, "eat, drink, and be merry"), and two points in order happens
+by chance 85% of the time.
 
-**The same matching, against the comparison group.** A match like this means something only
-beside other sermons. So the same question went to every text in the group: each text's outline,
-point by point, against the 32 verses. Both models again, blind to each other.[[ref:data/lab/reruns/sermon_outline/verses.json]]
-
-Before reading the group, the matching had to pass a check set in advance: the chapter's own
-outline must find its verses in order (at least 9 of 12 points, chance 1 in 100 or less), and the
-Alma war chapter must match at most 3 points. The chapter's own outline passed easily with both
-models: all 12 points matched, 12 and 11 of them in order, chance 1 in 1,000. The war chapter
-passed with opus (2 points) but not with sonnet, which matched 4, mostly to verse 13 ("they rob
-the poor"). By the rule set in advance, sonnet's reading is reported, not scored, and the verdict
-below rests on opus and on the points where both models agree.
-
-| 2 Nephi 28 against | Points matched (opus) | In order (opus) | Place of 61 (opus) | Chance of the order (opus) | Points matched (both models) | Verdict |
-| --- | --- | --- | --- | --- | --- | --- |
-| Chapin's outline | 3 of 12 | 2 | 4, tied with two | 0.85 | 2 of 12 | cannot tell |
-| *Scripture Inquiry* | 1 of 12 | 1 | 7, tied with 14 | 1.0 | 1 of 12 | |
-| Best of the other 60 | 6 of 12 | 4 | 1 | 0.40 | 2 of 12 | |
-| The chapter's own outline (check) | 12 of 12 | 11 | | 0.001 | 12 of 12 | passed |
-
-Most of the group matches nothing: under opus, 40 of the 62 texts (the 60, Chapin and *Scripture
-Inquiry*) match no point at all. Chapin is among the few that match one or two points, and the points he matches are
-the shared theme again: his "denying the resurrection leads men to live for pleasure" goes to
-verse 7, "Eat, drink, and be merry, for tomorrow we die". That is 1 Corinthians 15:32, which
-both texts draw on. By the rule set in advance, fourth place is inside the top tenth, so the
-verdict is "cannot tell", not "no". But the order is nowhere near the bar: two points in order
-is what chance gives, 85 times in a hundred.
-
-**What it means, and what it doesn't.** On this measure, 2 Nephi 28 does not follow Chapin's order
-of argument any more than it follows an ordinary sermon of the time. Laid out verse by verse, as
-the reader proposed, his heads meet the chapter at one shared theme and in no particular order. The two make different moves.
-Chapin argues that wrong belief leads to wrong living and proves it from scripture, from human
-nature and from history. The chapter is a prophecy of proud churches and false teachers, with woes.
-They share a theme, error in doctrine, and that shows up as a point in common, as it does with half
-the group.
-
-For the two readings, this removes one specific link. It leaves both where they were: a chapter
-that matches no particular sermon fits a prophecy, and fits as well an 1820s writer who had heard
-many sermons and followed none. The common sermon form itself is not tested here: Chapin is no
-closer to the chapter than that common form is, and that is all. The outlines and matchings are
-models' readings, and the models have surely read 2 Nephi 28 and commentary on it, so their
-reading of the chapter may be tidier than their reading of an obscure sermon. The verse matching
-was checked by a second model, not by a person.
-
-If the reader sets out his own verse-by-verse matching, it can be run through the same check against
-the same group in seconds.
+**What it means, and what it doesn't.** 2 Nephi 28 does not follow Stephen Chapin's order of
+argument any more closely than an ordinary sermon of the period (41st of 61 on whole-text order;
+his ten heads pile onto verses 7–12 in random order). Chapin argues systematically from scripture,
+human nature and history; 2 Nephi 28 is a prophecy of proud churches and false teachers, meeting
+Chapin only on the shared theme of doctrinal error. This removes one specific sermon link while
+leaving both broader readings untouched (fitting either a prophecy or an 1820s author who heard
+many sermons and copied none). The standard New England sermon template itself was not tested here,
+all outlines and matchings are simulated AI readings (which may read well-known 2 Nephi 28 more
+cleanly than obscure sermons), and any hand-mapped verse list can be checked against the same
+60-text group.
 
 ### Joined Bible phrases (BOM-128)
 
