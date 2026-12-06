@@ -1,7 +1,8 @@
 # The Book of Mormon Studies page
 
-The public page at lifehug.com/book-of-mormon-studies/: one accordion row per test, with a simple
-view and a full view. It is built from this repo and lives in the lifehug.com repo.
+The public page, **live since 2026-12-06 at https://lifehug.com/book-of-mormon-research/**
+(renamed from book-of-mormon-studies when the owner posted it): one accordion row per test, with a
+simple view and a full view. It is built from this repo and lives in the lifehug.com repo.
 
 ## Where everything is
 
@@ -12,16 +13,16 @@ view and a full view. It is built from this repo and lives in the lifehug.com re
 | The builder | `paper/studies_page/build.py` |
 | Figures, one file each | `paper/studies_page/figs/<name>.py` (rules in `figs/README.md`); BOM-120 figures in `figures.py` |
 | Agent drafts of a section | `paper/studies_page/drafts/BOM-NNN.md`, spliced in with `splice.py` |
-| The built page | lifehug.com repo, branch `book-of-mormon-studies`, file `book-of-mormon-studies/index.html` |
-| The pull request | https://github.com/lifehug/lifehug.com/pull/4 (draft). Never merged by the AI; publishing is the owner's call. |
+| The built page | lifehug.com repo, branch `main`, file `book-of-mormon-research/index.html` (live). Rebuild into that path; changes to the live page go on a new branch and PR, merged only by the owner. |
+| The first pull request | https://github.com/lifehug/lifehug.com/pull/4, merged by the owner 2026-12-06. Never merged by the AI; publishing is the owner's call. |
 
 ## Build it
 
 ```
 git clone https://github.com/lifehug/book-of-mormon-authorship   # or pull
-git clone https://github.com/lifehug/lifehug.com && (cd lifehug.com && git checkout book-of-mormon-studies)
+git clone https://github.com/lifehug/lifehug.com && (cd lifehug.com && git checkout main)
 cd book-of-mormon-authorship && uv sync
-uv run python paper/studies_page/build.py paper/blog-tests.md ../lifehug.com/book-of-mormon-studies/index.html
+uv run python paper/studies_page/build.py paper/blog-tests.md ../lifehug.com/book-of-mormon-research/index.html
 ```
 
 It prints the count of tests per label. The figures read result files under `data/lab/`, which
