@@ -8028,392 +8028,124 @@ vision, or in the story's own world. BOM-137 sorts every item on that question a
 
 ### Things the people have, or words in a vision? (BOM-137)
 
-*The last of three steps. BOM-134 counted anachronisms in genuine ancient texts, known fakes and
-the Book of Mormon, read the same way. BOM-136 added more genuine texts and the pseudepigrapha,
-ancient books that claim to be older than they are. In both, the book came out above every genuine
-text. This step asks whether that is because of how the count was made.*
+*The last of three steps. BOM-134 and BOM-136 counted every anachronism alike, putting the Book of
+Mormon above every genuine ancient text. This step tests the three main replies: removing visions,
+quotations and names; applying a fair translation-word rule to every text; and trying the eastern
+North American ("heartland") setting.*
 
-**Why.** The first two steps counted every anachronism the same way, however the passage used it.
-That is too blunt. A prophet who foresees "the Gentiles" is not describing his own world. A
-vineyard in an allegory is not a vineyard anyone owns. A name such as Jerusalem tells you where
-people came from, not what they had. And an editor's note printed among Hesiod's verses is not
-Hesiod.
+**Why it matters, and what each reading expects.** The raw counts treated a prophet foreseeing "the
+Gentiles", Zenos's allegory of a vineyard, a place name like Jerusalem, and an editor's footnote
+the same as a sword in a soldier's hand. Much of the Book of Mormon — and almost all of the
+pseudepigrapha like *Pistis Sophia* and *Enoch* — is prophecy or quotation. Both an ancient-record
+reading and an 1820s reading expect the count to fall once non-narrative uses are set aside; they
+differ on whether what remains looks like a genuine ancient history or still carries things from
+the Bible and the 1820s.
 
-This matters most for the comparison that counts. Much of the Book of Mormon is prophecy and
-quotation. Nephi sees the future of his people and of the Gentiles. Isaiah is quoted at length, from
-the brass plates the book says Lehi's family brought from Jerusalem. Jacob quotes Zenos's long
-allegory of the olive tree and the vineyard. The pseudepigrapha are mostly visions too. In BOM-136,
-*Pistis Sophia* scored 91 almost entirely on its picture of heaven.
-
-**What each reading expects.** If the book is an ancient record, a large share of its count
-should be prophecy, quotation from Old World scripture, and names from the Old World. Take those
-out, and what is left should fit the setting much better: perhaps as well as a genuine history.
-If the book was written in the 1820s, prophecy and quotation would also fall away, but what the
-people themselves have, use and fight with should still be out of place: drawn from the Bible and
-the writer's own world. Both readings predict the count will fall. They differ on how far.
-
-**What I did.** I did not re-read every text. I took only the items already coded as
-anachronisms in the two earlier steps: 2,667 items in 1,019 passages. For each passage, an AI
-model got the passage, the text's claimed setting and those items. For each item it said how the
-passage uses it (simulated judging). It picks the first of these that applies:
-
-1. an editor's or translator's **note**, introduction or heading;
-2. **quoted** from another book;
-3. in a **vision**, prophecy, dream or heaven, or teaching about them;
-4. a **figure** of speech: metaphor, simile, parable, allegory, proverb;
-5. a bare **name** of a person, people or place;
-6. a **thing** the story's own people have, use, make or meet.
-
-Then three rates, on exactly the same passages and words as before: things only; things plus
-names; and everything except notes (the text's own words). Things also keep BOM-134's split: a
-thing in the story, or a translator's word for a known original.
-
-**The check.** I wrote 12 made-up passages set in Israel about 900 BC, with 48 items, 8 of each
-use. A musket on the rack is a thing. "His anger is as gunpowder" is a figure. Ships of iron in a
-prophet's dream are a vision. Pocket-watches in a scroll read aloud are quoted. A mother named
-Washington is a name. Niebuhr's *Description of Arabia* cited at the foot of the page is a note.
-The bar was 43 of 48 right, and at least 6 of 8 for every use. It got 48 of 48. A second model
-(Opus) re-read 107 real items and agreed at kappa 0.875, against a bar of 0.6.
-
-**The result.** Per 10,000 words:[[ref:data/lab/setting/anachronism_use/result.json]][[ref:data/lab/setting/ancient_anachronisms/result.json]]
-
-| Text | Group | Things | + names | Own words |
-| --- | --- | --- | --- | --- |
-| *Didache*, *Sacontala* | genuine | 0.0 | 0.0 | 0.0, 0.3 |
-| *Book of the Dead*, Koran (Rodwell), Herodotus, *Legends*, *Geeta*, Koran (Sale) | genuine | 0.3-0.7 | 0.3-0.7 | 0.4-2.0 |
-| *Pistis Sophia* | pseudepigraphon | 1.4 | 1.9 | 91.4 |
-| *Seven Tablets*, Mesoamerican texts, Legge | genuine | 1.2-3.4 | 1.2-3.4 | 1.2-4.6 |
-| *The Late War* (1816) | own time | 2.7 | 2.7 | 3.2 |
-| Hone's *Apocryphal New Testament* | pseudepigraphon | 3.0 | 4.2 | 7.2 |
-| *Enoch* (Charles / Laurence) | pseudepigraphon | 3.7 / 3.8 | 4.4 / 4.3 | 31.5 / 21.3 |
-| *Biblical Antiquities*, Josephus, King James histories | genuine | 4.4-6.4 | 6.0-10.2 | 7.9-11.3 |
-| Hesiod (Elton), Hammurabi, *Gilgamish* | genuine | 7.2-7.8 | 7.7-8.7 | 7.7-9.2 |
-| *Twelve Patriarchs*, *Jubilees* | pseudepigraphon | 9.5, 10.7 | 13.7, 25.5 | 33.7, 33.6 |
-| *Odyssey*, *Iliad* (Pope) | genuine | 11.0, 15.7 | 12.6, 18.3 | 15.2, 22.1 |
-| *Ossian* | fake | 19.9 | 23.8 | 31.6 |
-| **Book of Mormon** | | **29.1** (22.4-36.0) | **34.1** | **52.1** |
-| *Chronicles of Eri*, Spalding | fake | 70.4, 111.6 | 118.7, 123.0 | 122.4, 133.3 |
+**Step 1: Things the people actually have.** I took all 2,667 items previously coded as
+anachronisms across 1,019 passages and had an AI model (simulated judging) sort each into six uses,
+in priority order: (1) editor's or translator's note, (2) quoted scripture, (3) vision, prophecy or
+heaven, (4) figure of speech, (5) bare person/place name, or (6) a **thing** the story's own people
+have, use or meet. On 48 made-up test items it scored 48 of 48, and a second model (Opus) agreed on
+107 real items at kappa 0.875 (bar 0.6).[[ref:data/lab/setting/anachronism_use/result.json]][[ref:data/lab/setting/ancient_anachronisms/result.json]]
 
 <!-- fig:bom137_rates -->
-
-Things also split, as in BOM-134, into things in the story and translators' words:
-
-- **Genuine texts, things in the story:** 0 to 4.4 per 10,000 words. Pope's Homer is high only on
-  his English. The *Iliad* has 14.3 in translators' words and 1.4 in the story.
-- **Pseudepigrapha, things in the story:** 1.4 to 10.0.
-- **The book:** 29.1. All of it counts in the story, because with no original to check, the rule
-  gives no item the translator's-word kind. None of the book's items was a note.
-
 <!-- fig:bom137_uses -->
 
-Five things come out of it.
+Three sharp outcomes emerge on the Mesoamerican setting (per 10,000 words):
 
-**1. The pseudepigrapha fall a long way. The book falls by less.** *Enoch* goes from 22 and 32 to
-under 4. Its horses, chariots, iron and swords are in Enoch's visions, not in his house. *Pistis
-Sophia* goes from 91 to 1.4: 370 of its 384 items are in heaven ("the Treasury of the Light", the
-aeons). *Jubilees* keeps the most, 10.7: camels, frankincense, Levites, and the feasts of weeks
-and tabernacles kept in the patriarchs' own day. The book goes from 52 to 29. Of its 219 items, 44
-are in visions or prophecy (the Gentiles, the Messiah, Zion), 24 are quoted (Zenos's vineyard,
-Isaiah's wine and sackcloth), 21 are names (Jerusalem, the house of Israel, Zarahemla), 8 are
-figures of speech (the hen and her chickens, the anchor), and 122 are things the people have.
+- **The pseudepigrapha collapse; the Book of Mormon falls by less.** *Pistis Sophia* drops from
+  91.4 to 1.4 (370 of 384 items are in heaven), and *Enoch* drops from 21.3 / 31.5 to 3.7 / 3.8.
+  Hesiod's and Hone's editors' notes drop out (leaving 7.2 and 3.0). The Book of Mormon drops
+  nearly in half, from 52.1 to **29.1** (95% range 22.4–36.0; 34.1 with names). Of its 219 items,
+  44 are in visions, 24 quoted, 21 names, 8 figures of speech, and 122 are things the people have.
+- **On things alone, the book sits further above genuine texts and pseudepigrapha, not closer.**
+  All 19 genuine texts run 0.0 to 15.7 (and only 0.0 to 4.4 for *in-story* things, because Pope's
+  *Iliad* at 15.7 is 14.3 translators' words). Genuine histories — the King James histories (6.4),
+  Josephus (6.3) and *Biblical Antiquities* (4.4) — are a quarter to a seventh of the book's rate.
+  All 6 pseudepigrapha fall to 1.4–10.7 (*Jubilees* highest), and *Ossian* (19.9) drops below the
+  book too; only *Chronicles of Eri* (70.4) and Spalding (111.6) remain higher.
+- **The things sit in Mormon's narrative history, not Nephi's small plates.** Splitting the 140
+  passages by section separates the visionary small plates from the narrative
+  abridgment:[[ref:data/lab/setting/anachronism_use/parts.json]]
 
-**2. On things alone, the book moves further from the pseudepigrapha, not closer.** Counting
-everything, the book (52) was about one and a half times the highest of *Enoch*, *Jubilees* and the
-*Twelve Patriarchs* (22 to 34). Counting things the people have, it is 29 against their 1.4 to
-10.7: nearly three times the highest. *Ossian* (19.9) is now below it too. Only *Eri* and Spalding
-are higher. On this rate the book is above all 19 genuine texts, all 6 pseudepigrapha and 1 of the
-3 fakes.
-
-**3. Form matters, and it cuts both ways.** A text that is mostly visions escapes this count, and
-the pseudepigrapha are mostly visions. The book is mostly history. So the fairest comparison is with
-genuine histories: the King James histories (6.4), Josephus (6.3), the *Biblical Antiquities* (4.4).
-The book is four to seven times those. What makes up its count is ordinary narrative: swords (13),
-judges and chief judges (12), churches (12), flocks and herds (10), synagogues (5), and plates,
-silver and scriptures (5 each). The horses are there, once.
-
-**4. The editors' notes are now out.** In BOM-136, Hesiod and Hone were counted with some of
-their editors' notes. Here 16 of Hesiod's items and 2 of Hone's are notes, and drop out. That
-leaves Hesiod at 7.2 for things (3.1 in the story, 4.1 translators' words) and Hone at 3.0 (1.7 in
-the story). Neither changes where the book falls.
-
-**5. The things are in Mormon's history, not in Nephi's small plates.** The book is not one kind
-of writing. The small plates (1 Nephi to Words of Mormon) are mostly Nephi's visions and Isaiah.
-Mormon's abridgment (Mosiah to Mormon) is a long history of wars, judges and churches. Ether is
-Moroni's short version of an older people's history. So I split the book's 140 passages by part,
-each passage going to the part that holds most of its words, and counted again on the same
-answers and the same words. Per 10,000 words, with the 95% range from resampling the passages:[[ref:data/lab/setting/anachronism_use/parts.json]]
-
-| Part | Passages | Things | + names | Own words |
+| Part | Passages | Things (per 10,000 words) | + names | Own words |
 | --- | --- | --- | --- | --- |
-| Small plates | 36 | 9.3 (2.8-17.6) | 14.8 (7.4-24.1) | 58.3 (39.8-78.7) |
-| Mormon's abridgment | 97 | 34.4 (26.8-43.6) | 39.2 (30.9-49.1) | 48.8 (39.2-59.1) |
-| Ether | 7 | 57.1 (14.3-104.8) | 61.9 (23.8-104.8) | 66.7 (33.3-104.8) |
-| Moroni | 0 | | | |
+| Small plates (1 Ne–WoM) | 36 | 9.3 (2.8–17.6) | 14.8 (7.4–24.1) | 58.3 (39.8–78.7) |
+| Mormon's abridgment (Mos–Morm) | 97 | 34.4 (26.8–43.6) | 39.2 (30.9–49.1) | 48.8 (39.2–59.1) |
+| Ether | 7 | 57.1 (14.3–104.8) | 61.9 (23.8–104.8) | 66.7 (33.3–104.8) |
+| Moroni | 0 | — | — | — |
 
-Counting everything, the small plates are as high as the rest. But most of what they have is
-prophecy and quotation, and on things alone they fall to 9.3: plates, brass, steel, money and the
-ball with its spindles. That is within the range of the genuine texts and the pseudepigrapha. The
-abridgment stays at 34, and its range does not touch the small plates'. That is where the swords,
-judges, churches, herds and synagogues are. So point 3 sharpens: the part of the book that is
-written as a history has five to eight times the things of the genuine histories. Ether's seven
-passages give 57, but seven are too few to say much; its range runs from 14 to 105. Moroni is
-short, and none of the 140 passages fell in it.
+On things alone, the small plates (9.3) fall inside the genuine/pseudepigrapha range (plates, brass,
+steel, money, the ball). Mormon's abridgment stays at 34.4 — five to eight times the genuine
+histories — driven by ordinary narrative items: swords (13), judges and chief judges (12), churches
+(12), flocks and herds (10), synagogues (5), and plates, silver and scriptures (5 each), with
+horses sampled once.
 
-This split does not separate the readings either. On the book's own account the small plates and
-the abridgment have different writers. On any account they are different kinds of writing, and a
-text of visions has fewer things to count.
-
-**What it means, and what it doesn't.** Part of the believing reading's objection holds. The raw
-count did overstate the book: 97 of its 219 items are prophecy, quotation, names or figures of
-speech, and taking them out cuts its rate nearly in half. But what remains does not fit the claimed
-setting the way a genuine history does. Take out notes, quotations, visions, figures and names, so
-that a thing counts only when the story's own people have it in front of them. The book is still
-above every genuine ancient text, at four times the nearest history. It is above every
-pseudepigraphon, by nearly three times. The fake it sits nearest is still *Ossian*.
-
-For the readings:
-
-- A *tight* translation of an ancient history would be expected near the genuine histories, at 4
-  to 6 things per 10,000 words. The book is at 29.
-- The *translation-word* reading says some of these English words name other things: "sword" for a
-  Mesoamerican obsidian-edged club, "horse" for a native animal. With no original, this count
-  cannot check that word by word; a later section tests it as a rule instead. The count can
-  give the scale. The most any genuine text here owes to
-  translators' words is Pope's *Iliad*, at 14.3 things per 10,000 words, and Pope is a free
-  translator. For all of the book's 29 to be translators' words, its translation would need about
-  twice that.
-- Some items are open to dispute as anachronisms at all. Judges are an office many societies have.
-  "Church" can mean any gathering of believers. The coder judged them against the setting as
-  written, and the counts are listed so a reader can take out any they reject. The test did not
-  re-judge them; it asked only how each item is used.
-- A *loose* translation, in Joseph Smith's own words for real ancient things, and a composition of
-  the 1820s both predict about what is seen: ordinary things of the Bible and of 19th-century
-  America in the narrative. This test does not separate them.
-
-So the three steps together say this. Genuine ancient texts, read in old English against their own
-settings, have few anachronisms in the things their people have. Books that claim to be older than
-they are can score high, but mostly through visions, and they fall away once those are set aside.
-The Book of Mormon's count falls too, but less, and what is left is the people's own swords, flocks,
-silver, judges and churches. It does not say when the book was written or by whom. It says that the
-things in its story fit the setting it is usually given (Mesoamerica, 600 BC to AD 421, as BOM-113
-set it) worse than the things in any ancient text here fit theirs, including the books that claim to
-be older than they are.
-
-The limits of the evidence:
-
-- **Whether each item is really an anachronism.** This step kept the earlier coding and asked only
-  how each item is used. Swords, silver and judges in Mesoamerica are exactly what the two sides
-  argue about.
-- **Every code is one model's** (simulated judging). The check was perfect and the second model
-  agreed closely, but it is still one model's reading.
-- **The setting is one choice.** A second one, the North American "heartland", was tried below; it
-  makes the book's count higher, not lower.
-- **The rates use the same words as before.** A visionary text is not corrected for being
-  visionary. It simply has fewer things to count.
-
-**A rule for translation words, applied to everyone.** The believing reading's main reply to all
-of this is about translation. Joseph Smith, on this view, used English words for things he had no
-name for: "horse" for some other animal, "sword" for the macuahuitl, the wooden club edged with
-obsidian blades that Mesoamerican warriors carried. That is a fair point, and it is one every
-translator relies on. The King James translators wrote "steel" where the Hebrew meant bronze; Pope
-gave Homer's heroes falchions and cutlasses. So I stated one rule and applied it to every text
-alike, the genuine ones, the pseudepigrapha, the fakes and the book:
-
-> A word in a translation may stand for a native thing it resembles (for example, "horse" for
-> another animal, "sword" for a macuahuitl).
-
-Then, for every item BOM-137 counted as a thing the people have, in every text (1,312 items in 613
-passages), one question: is there a well-attested thing, in the claimed setting and period, that
-this word could plausibly name? If yes, the model names it, and the item stops counting. If no, it
-stays. This is simulated judging again.
-
-**What each reading expects.** If the book is a translation of an ancient American record, most of
-its out-of-place things should be translators' words with a native thing behind them, and the rule
-should bring it down among the genuine texts. If it was written in the 1820s, some things should be
-left that no native thing could stand for, because the writer was describing his own world and the
-Bible's.
-
-**The check.** Twelve short passages I wrote for it, with 48 items: 24 that a translator could
-fairly use for a real thing of the time (a "candle" in Solomon's Israel for an oil lamp, a "frigate"
-at Troy for a war galley, "writing-paper" among the Maya for bark paper), and 24 that nothing then
-resembled (a pocket-watch, a musket, a telegraph, a printing press). The rule's own two examples,
-horses and swords, were kept out. The bar was 43 of 48. It got 47. The miss: rice at a Trojan feast,
-which it let stand as boiled barley. A second model (Opus) answered 102 of the real items again and
-agreed on 86 percent (kappa 0.67, against a bar of 0.6).
-
-**The result.** Things per 10,000 words, before and after the rule:[[ref:data/lab/setting/anachronism_rules/translation_words.json]]
-
-| Text | Group | Before | After |
-| --- | --- | --- | --- |
-| King James histories, Herodotus, both Korans, Hammurabi, *Seven Tablets*, *Legends*, *Geeta*, Legge, *Didache*, *Sacontala* | genuine | 0.0-7.7 | 0.0 |
-| *Enoch* (Laurence) | pseudepigraphon | 3.8 | 0.0 |
-| *Pistis Sophia*, Hone, *Enoch* (Charles), *Twelve Patriarchs* | pseudepigraphon | 1.4-9.5 | 0.2-0.7 |
-| *Book of the Dead*, *Biblical Antiquities*, *Odyssey*, *Gilgamish*, Josephus, *Iliad*, Mesoamerican texts | genuine | 0.3-15.7 | 0.3-1.1 |
-| *The Late War* (1816) | own time | 2.7 | 0.5 |
-| Hesiod (Elton) | genuine | 7.2 | 2.6 |
-| *Jubilees* | pseudepigraphon | 10.7 | 4.8 |
-| *Ossian* | fake | 19.9 | 5.9 |
-| **Book of Mormon** | | **29.1** | **9.3** (5.5-13.3) |
-| *Chronicles of Eri*, Spalding | fake | 70.4, 111.6 | 45.8, 65.7 |
+**Step 2: Applying a translation-word rule equally to every text.** The main believing reply is
+that Joseph Smith used familiar English words for unfamiliar native things ("sword" for an
+obsidian-edged macuahuitl, "horse" for another animal), just as the King James translators wrote
+"steel" for bronze and Pope gave Homer's heroes falchions. To test this fairly, I applied one
+generous rule to all 1,312 "things" across every text (simulated judging): if a well-attested thing
+in the claimed setting and period could plausibly stand behind the word, the model names it and the
+item stops counting. On 48 made-up check items it got 47 right (missing only "rice" at Troy,
+allowed as boiled barley); Opus agreed on 86% of 102 real items (kappa 0.67, bar
+0.6).[[ref:data/lab/setting/anachronism_rules/translation_words.json]]
 
 <!-- fig:bom137_words -->
 
-The rule is generous, and generous to everyone. Pope's *Iliad* drops from 15.7 to 1.0: his steel is
-bronze, his falchions are swords. The King James histories drop to zero, and the model even let
-the King James camels stand, among the best-known anachronisms in the Bible. The book drops by two thirds, from
-29 to 9. Its swords pass (13 times, as the macuahuitl), and so does its one horse, as the rule's own
-examples would lead anyone to expect. Its flocks pass as turkeys, its wine as balché, a drink of
-fermented honey and bark, its plates as inscribed plaques.
+The rule cuts every text sharply, yet barely changes the ranking. Pope's *Iliad* drops from 15.7 to
+1.0, the King James histories drop to 0.0 (even letting Abraham's camels pass), and every one of
+the 19 genuine texts falls to **2.6 or below** (Hesiod highest at 2.6; *Jubilees* 4.8; *Ossian*
+5.9). The Book of Mormon drops by two-thirds, from 29.1 to **9.3** (5.5–13.3): its swords (13), its
+one sampled horse, flocks (as turkeys), wine (as balché) and plates (as inscribed plaques) all
+pass. Only *Eri* (45.8) and Spalding (65.7) remain above it.
 
-What is left in the book, 39 items, falls into a few kinds:
+The 39 items left standing in the book fall into a few clusters: **metals and money** (silver 5,
+brass 3, steel, iron, gold, "metals"), **cattle** (herds 4, cattle), **Christian institutions**
+(churches / church of God or Christ 8, gospel, disciples, cross), **offices** (judges 3, lawyers,
+synagogues), plus single items (barley, silk, cimeters, interpreters, ball, Lamanites). The model
+was not perfectly consistent across passages — it let "judges" pass eight times and kept it once,
+and split on churches — so 39 is approximate, though still three and a half times the highest
+genuine text.
 
-- **Metals and money:** silver (5), brass (3), steel, iron, gold, "metals".
-- **Cattle:** herds (4) and cattle.
-- **Christian institutions:** the church of God, the church of Christ and churches (8), the gospel,
-  disciples, the cross.
-- **Offices and the like:** judges, chief judges and the reign of the judges (3), lawyers,
-  synagogues.
-- **Single items:** barley, silk, cimeters, the interpreters, a ball, and the Lamanites once.
+**Step 3: Trying a second setting — eastern North America ("heartland").** Some believers place the
+book not in Mesoamerica but in eastern North America (the Mississippi/Ohio valleys and Great Lakes,
+Adena and Hopewell cultures, 600 BC–AD 421). I re-coded all 1,239 listed items across the book's
+140 passages under that setting with the exact same prompt (simulated judging; check: 31 of 32
+made-up items right, 7 of 8 place-dependent items right, missing Hopewell grizzly bear teeth). To
+separate genuine setting shifts from model wobble, I also ran a blind repeat under Mesoamerica,
+and tested the translation-word rule under the heartland
+setting:[[ref:data/lab/setting/anachronism_rules/second_setting.json]][[ref:data/lab/setting/anachronism_rules/reread.json]][[ref:data/lab/setting/anachronism_rules/heartland_words.json]]
 
-The judge is not perfectly consistent from passage to passage. It let "judges" stand for a native
-office eight times and refused it once, and churches went both ways. So the book's 39 could reasonably be
-a little higher or lower. The counts are kept so that anyone can move any item.
-
-Even so, the order barely changes. The book is above every one of the 19 genuine texts, the highest
-of which is now Hesiod at 2.6. It is above every pseudepigraphon, the highest being *Jubilees* at 4.8
-(its camels, its Levites, and its feasts kept in the patriarchs' own day). It is now above *Ossian*
-too. Only *Eri* and Spalding are higher, and they keep well over half their count. *Eri*'s leftovers
-are schools, letters, written laws and rolls of chronicles in ancient Ireland, which nothing native
-could stand for.
-
-**What it means.** The translation-word reply accounts for most of the book's count, as it does for
-everyone's. What it cannot account for is the remainder. A genuine text read under this rule keeps
-at most 2.6 things per 10,000 words; the book keeps 9.3, three and a half times that. What remains is
-the kind of thing that separates the two readings: precious metals worked and traded, herds of
-cattle, and churches named for Christ. On the believing reading,
-these are either things archaeology has not yet found, or words for things the model could not name.
-On the 1820s reading, they are a writer's own world showing through. The test cannot rule out the
-first. It can say that no genuine ancient text here, put through the same rule, leaves anything
-like as much.
-
-**A second setting: North America.** Everything above judged the book against Mesoamerica, the
-setting most believing scholars now give it. Some believers place it instead in eastern North
-America: the Mississippi and Ohio valleys and the Great Lakes, with the Hill Cumorah in New York
-where the plates were found. This is often called the heartland setting. The archaeology of that
-region in the same centuries, 600 BC to AD 421, is the Adena and Hopewell cultures: great earthworks
-and burial mounds, hammered copper, freshwater pearls, mica, trade reaching to the Rockies and the
-Gulf. How much of the book's count is the choice of Mesoamerica?
-
-**What each reading expects.** If the count is mostly a matter of picking the wrong place, some
-other place should fit better. The heartland's defenders say it does. If the things in the story
-fit no place in the ancient Americas, a second setting should do no better, and may do worse.
-
-**What I did.** I re-coded only the book. The same 140 passages, the same items the lister found in
-them (1,239), and the same coding prompt as BOM-134, word for word, with one change: the setting.
-Then the same use question as above, on everything now coded an anachronism, so the "things" rate
-can be compared too. All of it is simulated judging by the same model.
-
-**The check.** Four short passages I wrote for it, with sixteen items, each coded under both
-settings. Four items are attested in both (deer, flint knives, squash, dugout canoes). Four are in
-neither (horses, chariots, wheat, swords of steel). Four are attested only in Mesoamerica (jaguar
-hides, cacao, a stone pyramid, glyphs carved on a stone monument). Four are attested only in the
-heartland (copper ornaments, grizzly bear teeth, beaver, birch trees). The bar was 29 of the 32
-codes right, and 7 of the 8 place-dependent items right under both settings. It got 31 and 7. The
-miss: grizzly bear teeth in the heartland, coded not attested. In fact Hopewell graves hold them,
-traded from the Rockies. The model kept saying so in the same reply and correcting itself, and
-those replies, with two answers in them, could not be read. They were set aside and asked again,
-eight times, until one came back readable, and that one kept the wrong code.
-
-**The result.** Per 10,000 words, the same passages and words:[[ref:data/lab/setting/anachronism_rules/second_setting.json]]
-
-| Setting | Every anachronism | Things | + names | Own words |
+| Reading (same 140 passages) | Every anachronism | Things | After translation words | Agreement with first (kappa) |
 | --- | --- | --- | --- | --- |
-| Mesoamerica (BOM-134, BOM-137) | 52.1 (44.1-60.7) | 29.1 (22.6-36.7) | 34.1 | 52.1 |
-| Eastern North America | 69.3 (60.0-79.1) | 48.1 (39.3-57.1) | 54.5 | 69.3 |
+| Mesoamerica (first) | 52.1 (44.1–60.7) | 29.1 (22.4–36.0) | 9.3 (5.5–13.3) | (itself) |
+| Mesoamerica (repeat check) | 51.2 (42.9–60.0) | 30.2 (23.3–37.6) | — | 0.74 (16% shifted; cancels out) |
+| Eastern North America (heartland) | 69.3 (59.5–79.5) | 48.1 (39.5–57.1) | 26.9* (21.0–33.1) | 0.52 (31% shifted; +17.9 things vs. repeat) |
 
-The count goes up by a third, and the things the people have go up by two thirds. Against the other
-texts, the heartland's 48 things per 10,000 words is three times the highest genuine text (Pope's
-*Iliad*, 15.7), four and a half times the highest pseudepigraphon (*Jubilees*, 10.7), and more than
-twice *Ossian* (19.9). Only *Eri* and Spalding are higher.
+*Heartland translation-word check missed: 16 of 16 on made-up items, but Opus agreed on only 73% of
+101 real items (kappa 0.47 vs. 0.60 bar; Sonnet kept 60, Opus 49), so 26.9 is reported as raw
+counts rather than a finding.*
 
-What moves is plain from the items. The heartland setting turns the trappings of a kingdom into
-anachronisms. Kings, coded attested in Mesoamerica, are coded not attested in the heartland twenty
-times. Cities and written records move the same way, and epistles, churches and towers move from
-"cannot tell" to not attested. Mesoamerica had kings, cities and writing in these centuries; the
-Adena and Hopewell, as far as anyone can tell, had none of them. Little moves the other way: 7 items
-in all, 5 of them silver, which Hopewell graves do hold.
+Switching to eastern North America raises total anachronisms by a third and in-story things by two
+thirds (48.1, nearly +18 above the repeat check, 95% range +11.7 to +24.8), because the book's
+trappings of a state — kings (20 times), cities, armies, written records, epistles and towers — fit
+Mesoamerica better than Adena/Hopewell societies. Only 7 items move the other way (5 of them
+silver, attested in Hopewell graves). Under the unscored heartland translation-word pass, kings,
+plates and towers mostly pass (as chiefs, copper sheets and mounds), while epistles, scriptures,
+flocks, herds, judges and churches stay.
 
-The model also moved many plain words, such as army, city, sea and servant, from attested to
-"cannot tell" (165 items), and a few back. Is that the setting, or is it the model reading the same
-passage twice? To find out, I had the same model code the same 1,239 items again, under the same
-Mesoamerican setting, with the same prompt, word for word. Then the use question again on what it
-now called anachronisms. A model reading, not a person's, as before.
-
-**What each reading expects.** If the heartland change is mostly the reader's own wobble, the
-repeat should move about as many items, and the rates should shift about as much. If it is the
-setting, the repeat should leave the rates where they were.
-
-**The result.** Three readings of the same 140 passages, per 10,000 words:[[ref:data/lab/setting/anachronism_rules/reread.json]]
-
-| Reading | Setting | Every anachronism | Things | Items coded differently from the first | Agreement with the first (kappa) |
-| --- | --- | --- | --- | --- | --- |
-| First (BOM-134, BOM-137) | Mesoamerica | 52.1 (44.1-60.7) | 29.1 (22.4-36.0) | (itself) | (itself) |
-| Repeat | Mesoamerica | 51.2 (42.9-60.0) | 30.2 (23.3-37.6) | 199 of 1,239 (16%) | 0.74 |
-| Heartland | Eastern North America | 69.3 (59.5-79.5) | 48.1 (39.5-57.1) | 381 of 1,239 (31%) | 0.52 |
-
-The model is not perfectly steady. Read twice under the same setting, it changed one item in six,
-mostly between "attested" and "cannot tell" in both directions (69 one way, 58 the other). But the
-changes cancel. The repeat's rates are within one point of the first's: every anachronism down
-0.95, things up 1.19, and the 95% ranges of those differences (-6.4 to 4.3, and -1.7 to 4.5) sit
-on zero. The heartland is another matter: it is 18.1 above the repeat in every anachronism (range
-11.0 to 25.5) and 17.9 above it in things (11.7 to 24.8).[[ref:data/lab/setting/anachronism_rules/reread.json]]
-
-Item by item, the same picture. Of the 165 items that went from attested to "cannot tell" under the
-heartland, 69 is about what reading twice does by itself; the other 96 are the setting. And the
-things the setting moved did not move in the repeat. "King" was coded attested in both
-Mesoamerican readings 27 times, and not attested in the heartland 19 of those times. "Army" was
-attested in both Mesoamerican readings 12 times and "cannot tell" in the heartland 11 of those. Records,
-cities and epistles go the same way.[[ref:data/lab/setting/anachronism_rules/reread.json]] So the
-heartland change is the setting, not the reader.
-
-**What it means.** The book's count is not mostly the cost of choosing Mesoamerica. Moving it to the
-setting some believers prefer makes it worse, because the book is a story of kings, cities, armies
-and written records, and those fit Mesoamerica better than they fit the mounds of Ohio. That is the
-argument Mesoamerican-setting scholars themselves have made against the heartland. This test
-measures it and agrees. It does not test any other setting, and it does not say there is no place
-that fits.
-
-**The translation-word rule, under the heartland.** The rule above was applied under Mesoamerica.
-Under the heartland, does it bring the book's things down as far? I put the same question, word for
-word, to every item the heartland reading counted as a thing the people have: 202 items in 82
-passages. This is simulated judging by the same model.
-
-**What each reading expects.** If the heartland were the book's place and its things were
-translators' words, the rule should bring the book down near the genuine texts, which keep at most
-2.6 per 10,000 words. If the things fit no ancient American setting, it should leave more than it
-left under Mesoamerica.
-
-**The check: half met.** Four short passages I wrote for it, set in the heartland, with sixteen
-items: eight a translator could fairly use for something the Adena and Hopewell had (a
-"breastplate" for a hammered copper one, a "mirror" for a sheet of mica, a "fortress" for a hilltop
-enclosure, a "crown" for a copper headdress), and eight that nothing then resembled (a musket, a
-telegraph, a steam-boat, spectacles). The bar was 14 of 16; it got all 16. But the second model
-(Opus), answering 101 of the real items again, agreed on only 73 percent of them, a kappa of 0.47
-against a bar of 0.6. The two models disagree most on the hard middle: Sonnet left an item standing
-where Opus found a native thing 19 times, and the other way 8 times. Set in advance: when the check
-misses, the counts are reported and not interpreted. So here they are as counts.[[ref:data/lab/setting/anachronism_rules/heartland_words.json]]
-
-| Setting | Things before the rule | Things after the rule |
-| --- | --- | --- |
-| Mesoamerica | 29.1 (22.1-36.0) | 9.3 (5.5-13.3) |
-| Eastern North America (check missed) | 48.1 (39.1-57.4) | 26.9 (21.0-33.1) |
-
-The heartland items the model let pass are mostly the trappings of rule: "king" 20 times, as a
-Hopewell or Adena paramount chief; the plates, as hammered copper sheets; a tower, as a platform
-mound. The ones it kept are mostly the written and the domestic: epistles, records and scriptures,
-flocks and herds, judges and the judgement seat, and churches. Swords went both ways, five passed
-and four kept.[[ref:data/lab/setting/anachronism_rules/heartland_words.json]] On the 101 items both
-models read, Sonnet kept 60 and Opus 49, so a reader trusting Opus would put the heartland count
-somewhat lower. Both are far above the Mesoamerican 9.3, but because the readers did not agree well
-enough, that is a description of these answers, not a finding.
+**What it means, and what it doesn't.** Part of the believing objection holds: taking out visions,
+quotations, figures and names nearly halves the book's count (52.1 to 29.1), and a generous
+translation-word rule cuts it by two-thirds again (29.1 to 9.3), while the visionary small plates
+sit inside the genuine range on things alone. Yet at every step, the Book of Mormon stays well
+above every genuine ancient text (4–7× genuine histories on things; 3.5× the highest genuine text
+after translation words) and above every pseudepigraphon, and moving the setting to eastern North
+America makes the fit worse rather than better. For the readings: a *tight* translation of an
+ancient history would be expected near genuine histories (4–6 things; 0–2.6 after translation
+words). What remains — precious metals, cattle herds, Christian churches and offices — fits either
+a *loose* translation (or items archaeology has not found, or native equivalents the model missed)
+or an *1820s composition*, and this test cannot separate those two. Every code here is simulated AI
+judging (checked by a second model, not a person), disputed items like judges and churches remain
+open to argument, and only two proposed American settings were tested.
 
