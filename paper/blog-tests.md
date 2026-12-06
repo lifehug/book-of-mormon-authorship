@@ -1585,353 +1585,43 @@ God*), Lorber is in modern translation, and the ten measures cluster into five c
 
 ### The geography (BOM-116)
 
-**The claim.** The Book of Mormon describes its lands in hundreds of scattered remarks: a narrow
-neck of land between an east sea and a west sea, a river Sidon running north from a southern
-wilderness, cities "up" from other cities, journeys of so many days. People have fitted these to
-real ground in several places. John Sorenson (*An Ancient American Setting*, 1985, and later
-books) put them in southern Mexico and Guatemala, with the Isthmus of Tehuantepec as the narrow
-neck; that is the view of most Latter-day Saint scholars who have written on it. Others put them in
-western New York, in the Mississippi and Ohio valleys (the "Heartland" model, promoted since the
-2000s), or across the whole hemisphere with Panama as the neck. The Church itself takes no
-position on where the events took place.
+**The question.** Hundreds of scattered remarks in the Book of Mormon describe a narrow neck of land between two seas, a river Sidon running north from a southern wilderness, cities "up" from other cities, and journeys measured in days. Two separate claims rest on them:
 
-Behind all of these sits a second claim. John Clark (1989) and Sorenson (*Mormon's Map*, 2000)
-built a map from the text alone before putting it on any real ground. Clark reduced it to ten
-points: the neck between two seas, the Sidon flowing from the south, the land of Nephi in a
-highland about three weeks' travel south of Zarahemla, and so on. Their point is that a long book
-dictated in about three months, with scattered remarks about places, never contradicts that map.
+1. **Real-world fit:** John Sorenson (*An Ancient American Setting*, 1985) and most Latter-day Saint scholars place these lands in southern Mexico and Guatemala (with the Isthmus of Tehuantepec as the narrow neck, rotating "north" 45–90 degrees); others favour the Great Lakes, the Ohio–Mississippi "Heartland", or the whole hemisphere with Panama as the neck (the Church takes no official position). A real-world fit means something only if other regions fit worse.
+2. **Internal consistency:** John Clark (1989, ten points) and Sorenson (*Mormon's Map*, 2000) argue that a book dictated in ~3 months never contradicts its own internal map. That means something only if invented geographies contradict themselves more often than real ones.
 
-**The logic.** There are two arguments here, and they work differently. The first is fit: if the
-book's geography matches region X much better than it matches other regions, that is evidence for
-a real setting in region X. The second is consistency: if the remarks never contradict each other,
-that is evidence that the writer had a real map in mind. Critics answer the first by noting that
-the Mexican fit needs the book's "north" turned by 45 to 90 degrees, and the second by noting that a
-careful storyteller can keep an invented map straight.
+On a believing reading, the text should fit one region far better than the rest of Earth and stay internally consistent. On an 1820s reading, an imagined map could still be consistent if kept simple, but should not single out one real region above chance. Neither prediction can be tested until a method passes on texts whose real setting is known — and neither half passed its check.
 
-Both arguments need a comparison that has not been made. A fit means something only if other
-regions fit worse. Consistency means something only if invented geographies contradict themselves
-more often than real ones.
+**1. Why "real-world fit" could not be tested.** Two designs were tried on known texts first.[[ref:data/lab/setting/geography2/check.json]]
 
-**What each reading expects.** On the believing reading the book describes real places, so its
-statements should fit one region much better than the rest of the earth, and should rarely
-contradict each other. The settings believers propose disagree about which region; a working test
-would separate them. On the nineteenth-century reading the map was imagined. It could still be
-consistent, if it was small or planned with care, but it should not fit one real region much
-better than others. Neither prediction can be checked until the method passes on texts whose
-setting is known.
-
-**Their way first.** On every side the method is to read the verses, draw a map, and compare it
-with a region point by point. None of it is a count, so there is no number to rerun. Clark's ten
-points were keyed by hand from his 1989 article. Sorenson's *Mormon's Map* deliberately stays with
-the text and places nothing on real ground. But Sorenson also gathered every proposal he could find
-into *The Geography of Book of Mormon Events: A Source Book* (1990, revised 1992): 67 models, each
-with its key placements on a real map. That book is here, and every model in it is graded below on
-its own placements.
-
-**First design: a map of towns.** One fixed rule pulled out every sentence that places one named
-place against another: north of, up from, by the sea, near, so many days' journey. For a region, a
-program then found the best real towns for each place, and the region's score was compared with
-about 400 random patches of the earth.
-
-**The check.** Texts whose setting is known came first. Step one worked: with the Bible's places at
-their true coordinates, 71 percent of its statements hold, against 29 percent when the same places
-are scattered at random. So the sentences carry real geography. Step two was the real test. Each
-text had to pick out its own region ahead of 95 percent of the random ones.
-
-| Text | Its real region | Random regions that fit as well or better |
-| --- | --- | --- |
-| The Bible's narrative | Palestine | 149 of 398 |
-| Josephus, *Antiquities* | Palestine | 119 |
-| Josephus, *War* | Palestine | 296 |
-| Clavigero's history of Mexico | Mexico | 50 |
-| Ramsay's American Revolution | Philadelphia | 327 |
-
-None passed. With a few hundred towns to choose from, the program could make almost any set of
-directions fit almost anywhere. The bar was not loosened until the Bible passed; that would have
-fitted the check to its answer. So the Book of Mormon was not scored against any region.
-
-What the rule found in the book: 33 statements about 23 places, none contradicting another. That
-is few. The rule reads only sentences that name both places, so it misses the long description in
-Alma 22. Too few statements, read too crudely, against
-a map of towns that gave the program too much freedom.
-
-**Second design: real terrain, and a different question.** This time a model read every passage
-with a place in it (simulated reading) and turned each into a typed statement: north of, up from,
-by the sea on which side, a river running from here to there, so many days' travel. A program then
-laid the places out on real coastlines, rivers and elevation (Natural Earth and NOAA's ETOPO, both
-public), on circles of land the size the story covers. The question became: on how many circles
-on Earth can the whole map hold at once? If almost none, a fit means something. If a quarter of the
-earth, a fit is cheap. That is exactly what a "fits region X" claim needs and never reports.
-
-Five known texts had to pass first: the Bible's narrative books, Josephus, Xenophon's march, Lewis
-and Clark, and *The Late War*. Each had to fit its own region and at most 5 percent of the earth.
-And Clark's own method, tried on the Bible, had to rebuild three plain features of Palestine.
-
-None passed.
+- **First design (matching extracted relations onto real towns across ~400 random patches):** Every known text failed. The Bible's Palestine was matched or beaten by 149 of 398 random patches, Josephus by 119 and 296, Clavigero's Mexico by 50, and Ramsay's Philadelphia by 327. Given hundreds of towns to pick from, any layout fits almost anywhere.
+- **Second design (simulated AI reading of place relations laid onto real coastlines, rivers and elevation from Natural Earth and NOAA ETOPO):** Every known text failed the ≤5 percent earth-coverage bar too:
 
 <!-- fig:bom116_fit -->
 
-The Bible's narrative fits 58 percent of the earth's circles, Josephus 96 and *The Late War* 93.
-Xenophon fits 12 percent but not his own route. Lewis and Clark, with 338 statements, fits nowhere,
-its own country included. Two more parts failed. When the model read the same passages twice in
-different formats, the two readings agreed barely better than chance (kappa 0.26, against a bar of
-0.7). And Clark's method on the Bible rebuilt one of the three features of Palestine (the Jordan
-running south into the Salt Sea), not the sea to the west or the hill country up from Jericho.
+The Bible's narrative fits **58 percent** of Earth's circles, Josephus **96 percent**, and *The Late War* **93 percent**. Xenophon fits 12 percent — and misses his own actual route. Lewis and Clark (338 statements) fits **nowhere (0 percent)**, including its own country, because a single misread statement rules out every region. Worse, two AI readings of the same passages in different formats agreed barely above chance (**kappa 0.26**, vs. a 0.7 bar), and Clark's own method applied to the Bible rebuilt only 1 of 3 plain features of Palestine. Until a method can pick out Palestine for the Bible, it cannot score the Book of Mormon's setting.
 
-The two failures explain each other. The more a text says, the more chances one misread statement
-has to rule out every place, its own included; that is what happened to Lewis and Clark. The less
-it says, the more places it fits. So the count measured how much each text says and how well it
-was read, not where it is set.
-
-**Consistency.** The second half of the design asked the other question: do real geographies
-contradict themselves less often than invented ones? The model read every place passage in seven
-real first-hand accounts and ten invented stories. The real ones gave plenty: Park's African
-travels 308 statements, Pike 158, the Bible's narrative 104. The invented ones gave almost
-nothing: *Gulliver* 9, *Treasure Island* 2, the Oz books 2 and 1, Spalding's manuscript 4. Only
-*The Mysterious Island*, with 16, gave enough for a single chance to contradict itself.
-
-So invented worlds were chosen for their geography. Thirty works were screened by a plain count of
-phrases like "north of", "to the west" and "days' journey", and the nine that state directions most
-often were read: Burroughs's Caspak, Pellucidar and later Barsoom books, Joseph Hall's *Discovery
-of a New World* (1613), *Symzonia* (1820), Verne's *Off on a Comet*, William Morris's *The
-Sundering Flood* and *The Roots of the Mountains*, and *The Worm Ouroboros*. They said more: *The
-Worm Ouroboros* 70 statements, Hall 37, *The Roots of the Mountains* 23. Most still gave a
-handful: *Symzonia* 1, Caspak 6, *Off on a Comet* 8.
+**2. Why "internal consistency" could not be tested.** Reading the Book of Mormon gave **29 geographical statements, 2 chances to contradict, and 0 contradictions**. To see if zero contradictions is unusual, I compared seven real travel/historical accounts against three escalating panels of invented worlds: first ten well-known stories (*Gulliver* 9 statements, *Treasure Island* 2, Oz 1–2, Spalding 4); then nine geography-heavy fantasies screened from 30 (*The Worm Ouroboros* 70, Hall 37, Morris *Roots of the Mountains* 23, Burroughs, Verne); and finally 38 novels from authors who literally drew maps of their worlds (Hardy's Wessex, Trollope's Barsetshire, later Oz, Brontë's Glass Town, Cabell's Poictesme, Dunsany's Elfland — only two cleared the direction-phrase screen, yielding 9 and 3 statements).[[ref:data/lab/setting/geography2/maps_screen.json]][[ref:data/lab/setting/geography2/result_maps_panel.json]][[ref:data/lab/setting/geography2/result_invented_added.json]]
 
 <!-- fig:bom116_statements -->
 
-The check needed six invented worlds with a measurable rate of self-contradiction, and got three.
-Real and invented maps did not separate either: an AUC of 0.71 pooled and 0.61 for the new worlds
-alone, against a bar of 0.8. A second, blind reading of a sample of each text agreed with the first
-only weakly, with kappa from 0.63 (Pellucidar) down to about zero (*The Roots of the Mountains*).
-Morris's medieval world of dales, fords and burgs is hard to pin down even for a careful reader.
-So "this map contradicts itself" is partly the reader's uncertainty, not the author's.
+Across all three panels, only **3** invented worlds produced enough dense statements for a measurable contradiction rate (6 were needed), real and invented worlds did not separate (**AUC 0.71** vs. 0.80 bar), and blind re-reading agreement fell as low as kappa 0.00–0.63. Even authors who drew maps keep the map on the endpaper rather than stating directions densely in prose. So the Book of Mormon's 29 statements with zero contradictions stand as a fact about the text, with no working baseline to call it usual or unusual.
 
-One more search went after the strongest case: worlds whose authors drew them on a map, and
-wrote about them at length. Hardy drew Wessex for his novels, Trollope drew Barsetshire, Baum
-printed a map of Oz in 1914, and Branwell Brontë drew the Glass Town that he and Charlotte wrote
-about as children. Cabell's Poictesme, Dunsany's Elfland and three more of Morris's worlds were
-added as long invented worlds of the same era. I screened 38 books by the same phrase count:
-eleven Wessex novels and story collections, six
-Barsetshire novels, twelve later Oz books, four of Cabell's, Charlotte Brontë's Glass Town stories,
-Dunsany's *The King of Elfland's Daughter* and three more of Morris.[[ref:data/lab/setting/geography2/maps_screen.json]]
-Only two cleared the bar: Dunsany at 3.9 phrases per 10,000 words, and *Rinkitink in Oz* at exactly
-3.5. The rest stated directions rarely. The best of Hardy managed 1.3, and Trollope's Barsetshire
-novels 0.1 to 0.4.
-
-| World | Books screened | Best screen rate (bar 3.5) | Read | Consistency statements (12 needed) |
-| --- | --- | --- | --- | --- |
-| Hardy's Wessex | 11 | 1.3 | no | not read |
-| Trollope's Barsetshire | 6 | 0.4 | no | not read |
-| Baum's Oz, later books | 12 | 3.5 | *Rinkitink in Oz* only | 9 |
-| Cabell's Poictesme | 4 | 0.8 | no | not read |
-| Brontë's Glass Town | 1 | 2.4 | no | not read |
-| Dunsany's Elfland | 1 | 3.9 | yes | 3 |
-| Morris, three more books | 3 | 2.0 | no | not read |
-
-The two that were read said almost nothing a contradiction could be counted on: *Rinkitink* gave 9
-consistency statements and Dunsany 3, with no chance to contradict in either. Two readers barely
-agreed on what they said (kappa 0.14 and 0.00; the second reading here was by opus).[[ref:data/lab/setting/geography2/result_maps_panel.json]]
-Across all three panels, still only three invented worlds have a measurable rate: Hall's southern
-continent, the later Barsoom books and *The Mysterious Island*. Six are needed. Real and invented
-maps still do not separate (AUC 0.71). This is the finding. Even worlds their authors drew on
-maps, told over hundreds of pages, do not put their geography into words densely enough to be
-caught contradicting themselves this way. The map stays on the endpaper; the story only travels
-across it.[[ref:data/lab/setting/geography2/result_maps_panel.json]]
-
-The Book of Mormon gave 29 statements, 2 chances to contradict, and no contradictions. With no
-working comparison, that cannot be called either usual or unusual.
-
-**Two scholars' readings beside the model's.** Everything above rests on one model's reading of
-the book. Two careful human readings of the same map exist and are free to read: John Sorenson's
-*Mormon's Map* (2000) and John Clark's 1989 key. Both build the map from the text alone, before
-putting it anywhere on Earth. So I turned each into a table of the same kind as the model's: every
-relation between two of the book's places that the author says the text states, such as "Manti is
-south of Zarahemla" or "the land of Nephi is up from Zarahemla". Then I asked how much of each
-scholar's table the model's own reading of the book also states, and how much it contradicts.
-
-The keying itself was done by models, not by hand: sonnet read each passage of the two scholars,
-and opus read every passage again without seeing the first answer. That is simulated judging by an
-AI model, and two checks were set on it first. The two readings had to agree (kappa of at least
-0.7), and the first reading of Clark's article had to recover at least 70 percent of his ten
-points as I had keyed them by hand earlier. Both missed. The two models agreed with a kappa of 0.51
-on Clark and 0.27 on Sorenson, whose long book argues, hedges and revises as it goes. The keying
-recovered 17 of the 29 features of Clark's ten points (59 percent) and rebuilt 7 of the 10
-points. So what follows is a reading, not a result, and it uses only the relations both models
-keyed.[[ref:data/lab/setting/geography2/result_scholars.json]]
-
-| | Sorenson, *Mormon's Map* | Clark, 1989 key |
-| --- | --- | --- |
-| Relations keyed by both models | 75 | 120 |
-| On places the model's reading also names | 52 | 84 |
-| Of those, also stated by the model | 28 (54%) | 39 (46%) |
-| Of those, contradicted by the model | 0 | 0 |
-| The model's relations on this scholar's places | 48 | 56 |
-| Of those, also stated by the scholar | 24 (50%) | 33 (59%) |
-
-The yardstick is the two scholars against each other. Of Sorenson's relations on places Clark
-names, Clark states 62 percent; of Clark's on Sorenson's places, Sorenson states 46 percent. In
-the first readings they contradict each other once: Sorenson's text, as keyed, puts the city of
-Zeezrom west of Manti and Clark's east of it, both from Alma 56. The model's reading contradicts
-neither scholar anywhere.[[ref:data/lab/setting/geography2/result_scholars.json]]
+**3. How the AI reading compares to Sorenson and Clark.** Two AI models (simulated judging, Sonnet and Opus) extracted every stated place relation from Sorenson's *Mormon's Map* (2000) and Clark's 1989 key. That keying missed its 0.7 agreement bar (kappa 0.51 on Clark, 0.27 on Sorenson; recovering 7 of Clark's 10 points), so only relations keyed by *both* models were compared (75 for Sorenson, 120 for Clark).[[ref:data/lab/setting/geography2/result_scholars.json]]
 
 <!-- fig:bom116_scholars -->
 
-So where the model's reading and the scholars' talk about the same places, the model reads the
-map much as the scholars read each other: about half of either one's relations show up in the
-other, and none is turned around. What the model misses is coverage. About a third of each
-scholar's relations involve a place the model's table never names at all (23 of Sorenson's 75,
-36 of Clark's 120). A believer who reads the map as Sorenson does and a reader who thinks the map was imagined should both expect
-this: a careful reader of a consistent text finds the same relations, whoever wrote it. The
-comparison tests the reading, not the origin.
+Where the AI reading and the scholars name the same places, they match as well as the two scholars match each other: the AI also states **54 percent** of Sorenson's relations (28/52) and **46 percent** of Clark's (39/84), against the scholars' mutual overlap of 62% and 46%, with **zero contradictions** (the two scholars contradict each other once, putting Zeezrom west vs. east of Manti). Where the AI falls short is coverage — missing about a third of each scholar's named places.
 
-**The published models, on their own ground.** Everything above asked whether the book's map
-picks out a region. A narrower question can be put to each published model: put the book's places
-where its author put them, and count how many of the book's own statements hold. Sorenson's
-*Source Book* summarises 67 models, from the 1830s to 1992, each with its key placements: the narrow
-neck, the river Sidon, the cities of Zarahemla and Nephi, Bountiful, Cumorah, and more.
-
-His own model appears there as "Sorenson 1955", and the entry names *An Ancient American Setting*
-(1985), chapter 1, as its source. The neck is the Isthmus of Tehuantepec, the Sidon the Grijalva,
-Zarahemla the ruin of Santa Rosa in Chiapas, Nephi the ruin of Kaminaljuyu in Guatemala City,
-Bountiful the east side of the Coatzacoalcos basin, and Cumorah Cerro El Vigía in the Tuxtla
-mountains. This is his model as given in the Source Book. The 1985 book adds a city-by-city list,
-which I did not use, and need not. Those cities hang off the same anchors. A misfit at the anchors
-cannot be rescued by adding cities, and a fit at the anchors stands on its own.
-
-A model read each entry for the modern place it names for each of 29 of the book's places, and a
-second model read every entry again without seeing the first answer. That is simulated judging by
-an AI model (sonnet, then opus). The two agreed well: on whether an entry places a given place at
-all, kappa 0.90; where both placed it, 363 of 377 times within 100 km.[[ref:data/lab/setting/geography2/result_sourcebook.json]] Each name was then looked
-up in GeoNames, the open world gazetteer, by a fixed rule and no model: the same name, in the same
-country and state, of the stated kind (river, hill, town or ruin). A name not found was left out.
-
-The scoring is the one this section already uses. The book's statements, as the model read them,
-are tested at the model's points, against 1,000 random placements of the same places inside the
-model's own region. The rule was rerun on the Bible first: its places at their true coordinates hold
-62 percent of its statements, ahead of every random placement.[[ref:data/lab/setting/geography2/result_sourcebook.json]] A model needed at least five of the
-book's statements on places it locates, and passed if it beat 99 percent of the random placements.
-A second comparison moves each model's whole layout, shape intact, to 1,000 random places on land
-elsewhere on Earth.
-
-Thirty-six of the 67 models have five statements or more. Eight place nothing on a real map (internal
-maps such as Clark's own and Ludlow's), and 23 locate too few of the book's places.[[ref:data/lab/setting/geography2/result_sourcebook.json]]
-
-Sorenson's 1955 model meets six of the book's statements, and five hold. The Sidon is a river. There
-is sea within reach on both sides of Bountiful. The land of Nephi stands higher than Zarahemla (the
-reading has this twice, for Nephi and for Lehi-Nephi). The one that fails is Zarahemla "near" Nephi:
-Santa Rosa and Kaminaljuyu are about 200 km apart. Five of six is 83 percent, above the Bible's 62.
-But the same places scattered at random in the same region, a circle 1,200 km across, hold half the
-statements on the median, and 4 percent of scatters do as well as his. That puts him at the 96th
-percentile, under the bar. With six statements the bar can only be cleared by meeting all six. The
-same holds without the chapters that quote the Bible (96th percentile), and with his north turned 45
-or 90 degrees, as he later proposed (95th and 97th).[[ref:data/lab/setting/geography2/result_sourcebook.json]]
-
-None of the six is a direction or a distance. The places his entry names happen to meet only the
-book's statements about water and height. His Desolation, the Tuxtla mountains, was not found in the
-gazetteer under the rule, and his land northward is an area, not a point. So at his anchors the
-book's own directions and distances, as the model read them, could not be tested at all. Moved
-elsewhere on Earth, his layout holds none of the six on the median, and his real ground beats 99
-percent of those places: the ground under it has a river, two seas and a highland where the book
-wants them.[[ref:data/lab/setting/geography2/result_sourcebook.json]] Any layout drawn on a real map with the book in hand should manage that.
-
-Clark's ten points carry the directions and distances. At Sorenson's points, 15 of the 21 features
-that can be graded pass with north as printed; with north turned 45 degrees, 18 of 21; at 90 degrees,
-16. Random placements pass about half. His 18 beat every one of them.[[ref:data/lab/setting/geography2/result_sourcebook.json]] With the turn, the land of
-Nephi lies south of Zarahemla and Cumorah north of Bountiful as Clark's key wants. At every turn the
-isthmus fails (it is wider than Clark's key allows), and so do the waters of Mormon and Bountiful's
-point. This comparison had no bar set in advance, and Clark's points are Clark's reading of the
-book, not the model's.
-
-Among the other models, one of 36 clears the bar: Holley's 1983 western New York, five of nine at
-the 99th percentile. It drops under the bar (94th) when only the placements both readers agree on are
-used. Pierce 1954 (Honduras), Curtis 1988 (Niagara), Driggs 1925 and Sorenson come next, at the 96th
-to 98th. With 36 models tested, one at the 1-in-100 level is about what chance alone gives. On
-Clark's points, 6 of the 58 models that can be graded beat 99 percent of random placements with
-north as printed: three hemispheric models (Gunsolley 1922, Reynolds 1880, Ricks 1904), two
-Mesoamerican (Palmer 1981, Porritt 1985) and Pierce 1954.[[ref:data/lab/setting/geography2/result_sourcebook.json]]
+**4. Grading all 67 published models on their own anchors.** Sorenson's *Source Book* (1992) summarises 67 proposed geographies (1830s–1992). Two AI models read each model's modern anchor placements for 29 Book of Mormon places (simulated judging, kappa 0.90; 363 of 377 within 100 km), matched them by rule in GeoNames, and tested the book's statements at those coordinates against 1,000 random scatters inside each model's own region (benchmark: the Bible at its true coordinates holds 62% of its statements, beating 100% of random scatters; bar: ≥5 statements, 99th percentile).[[ref:data/lab/setting/geography2/result_sourcebook.json]]
 
 <!-- fig:bom116_models -->
 
-| Model (Source Book) | Area | Places located | Book statements scored | Of them, direction or distance | Statements that hold | Random placements, median | Percentile among random placements (bar 99) | Percentile, layout moved elsewhere | Percentile, agreed placements only | Clark's features passing | Clark: percentile among random placements |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Holley 1983 | New York area | 11 | 9 | 3 | 5 | 22% | 99.0 | 99.4 | 94.3 | 10 of 14 | 95.7 |
-| Pierce 1954 | Honduras | 10 | 9 | 4 | 5 | 22% | 97.6 | 99.7 | 97.3 | 12 of 14 | 99.0 |
-| Curtis 1988 | Northeastern North America | 14 | 13 | 6 | 6 | 15% | 97.5 | 99.7 | 96.3 | 13 of 20 | 98.8 |
-| Driggs 1925 | Northern Central America | 7 | 10 | 2 | 5 | 20% | 96.9 | 99.3 | 98.5 | 7 of 9 | 95.9 |
-| Sorenson 1955 | Mesoamerica | 8 | 6 | 0 | 5 | 50% | 95.8 | 99.3 | 96.2 | 15 of 21 | 98.2 |
-| Allen 1989 | Mesoamerica | 11 | 11 | 3 | 5 | 27% | 90.1 | 96.7 | 56.5 | 11 of 15 | 78.8 |
-| Hauck 1988 | Mesoamerica | 11 | 10 | 3 | 4 | 20% | 89.2 | 83.2 | 89.4 | 11 of 14 | 93.0 |
-| Lowe 1960a | Mesoamerica | 9 | 11 | 3 | 4 | 18% | 89.0 | 96.0 | 84.9 | 12 of 15 | 98.9 |
-| Kocherhans 1986 | Andean South America | 5 | 5 | 1 | 3 | 40% | 88.2 | 75.5 | 88.0 | 7 of 11 | 75.0 |
-| Peay 1992 | Southern Mesoamerica | 4 | 7 | 4 | 3 | 29% | 83.8 | 42.4 | not scored | 2 of 4 | 35.5 |
-| Lowe 1970s | Mesoamerica | 7 | 5 | 3 | 2 | 20% | 82.9 | 94.7 | 81.3 | 9 of 11 | 97.3 |
-| Palmer 1981 | Mesoamerica | 12 | 11 | 3 | 5 | 27% | 82.5 | 99.6 | 88.2 | 16 of 24 | 99.2 |
-| Hammond 1959 | Mesoamerica | 6 | 6 | 2 | 2 | 17% | 77.4 | 39.8 | 77.8 | 9 of 12 | 93.8 |
-| Priddis 1975 | Northwestern South America | 10 | 14 | 5 | 5 | 29% | 76.3 | 87.5 | 67.7 | 5 of 13 | 57.5 |
-| Sahlin 1987 | Mesoamerica | 13 | 16 | 7 | 5 | 25% | 74.8 | 97.8 | 76.9 | 4 of 11 | 52.0 |
-| Quilter 1988 | Mesoamerica | 8 | 9 | 5 | 3 | 22% | 66.0 | 46.9 | 65.1 | 2 of 7 | 29.2 |
-| Hills 1917 | Mesoamerica | 11 | 14 | 5 | 4 | 21% | 64.7 | 77.7 | 71.5 | 9 of 18 | 22.6 |
-| Porritt 1985 | Mesoamerica | 8 | 7 | 2 | 4 | 57% | 63.2 | 96.0 | 67.2 | 13 of 17 | 99.8 |
-| Ricks 1904 | Hemispheric | 9 | 7 | 0 | 4 | 43% | 63.1 | 100.0 | 62.0 | 17 of 25 | 100.0 |
-| Layton 1940 | Mesoamerica | 10 | 8 | 2 | 4 | 50% | 60.5 | 100.0 | 62.2 | 13 of 20 | 95.7 |
-| Steede 1975 | Mesoamerica | 5 | 6 | 2 | 2 | 33% | 59.6 | 96.8 | 58.2 | 7 of 12 | 28.7 |
-| Lowe 1960b | Mesoamerica | 5 | 5 | 2 | 1 | 20% | 58.7 | 44.5 | not scored | 2 of 3 | 61.6 |
-| Simmons 1948 | Mesoamerica | 9 | 10 | 2 | 3 | 30% | 41.0 | 76.6 | 28.6 | 11 of 20 | 51.5 |
-| Ferguson 1947 | Mesoamerica | 5 | 6 | 2 | 1 | 33% | 39.0 | 47.6 | 37.3 | 8 of 11 | 88.2 |
-| Hobby and Smith 1988 | North America and northern South America | 8 | 9 | 3 | 2 | 33% | 33.1 | 91.7 | 40.9 | 9 of 15 | 75.6 |
-| Vincent 1960 | Mesoamerica | 9 | 9 | 4 | 2 | 33% | 31.2 | 89.1 | 30.8 | 7 of 15 | 17.7 |
-| Lesh 1980 | Mesoamerica | 11 | 10 | 2 | 2 | 30% | 30.9 | 74.6 | 30.1 | 13 of 20 | 88.5 |
-| Jakeman 1940s | Mesoamerica | 7 | 7 | 2 | 2 | 43% | 30.5 | 95.7 | 53.7 | 6 of 13 | 9.2 |
-| Warren 1961 | Mesoamerica | 10 | 12 | 6 | 2 | 25% | 29.3 | 97.4 | 30.9 | 11 of 16 | 94.6 |
-| Robison 1977 | Mesoamerica | 11 | 14 | 7 | 3 | 29% | 28.8 | 23.3 | 18.6 | 7 of 16 | 58.2 |
-| "Plain Facts" 1887 | South America | 6 | 8 | 1 | 2 | 38% | 28.1 | 60.3 | 48.3 | 11 of 17 | 88.5 |
-| Norman 1966 | Mesoamerica | 8 | 8 | 2 | 1 | 25% | 27.1 | 42.4 | 25.8 | 9 of 15 | 68.0 |
-| Warren 1960 | Mesoamerica | 9 | 10 | 5 | 2 | 30% | 22.2 | 92.4 | 47.2 | 9 of 18 | 51.8 |
-| Davila 1961 | Mesoamerica | 6 | 7 | 1 | 1 | 29% | 16.2 | 40.8 | 16.4 | 5 of 10 | 7.0 |
-| Bagley 1927 | Mesoamerica | 12 | 8 | 1 | 0 | 38% | 5.5 | 25.3 | 5.2 | 10 of 22 | 30.6 |
-| Loving 1976 | Mesoamerica | 8 | 10 | 3 | 0 | 20% | 5.5 | 40.6 | 7.8 | 5 of 12 | 7.7 |
+Of the 67 models, **36** locate enough places for at least five statements (8 are internal-only maps like Clark's; 23 locate too few places). Under the pre-set bar, **only 1 of 36** clears the 99th percentile — Holley 1983 (Western NY, 5 of 9, 99.0th; dropping to 94.3rd on agreed placements alone) — right at the 1-in-100 rate expected by chance across 36 tries. Next come Pierce 1954 (Honduras, 97.6th), Curtis 1988 (Niagara, 97.5th), Driggs 1925 (96.9th), and **Sorenson 1955** (Mesoamerica — Tehuantepec, Grijalva, Santa Rosa, Kaminaljuyu, Coatzacoalcos, Cerro El Vigía): **5 of 6** statements hold (83%, failing only Zarahemla "near" Nephi at ~200 km), putting him at the **95.8th percentile** (random scatters in that 1,200 km region average 50%; rotating north 45° or 90° gives 95th and 97th). None of Sorenson's six scored anchor statements is a direction or distance — only water and elevation — though moving his whole layout to random spots elsewhere on Earth beats 99.3% of them, as any map drawn with the book in hand should.
 
-The 31 not scored, because they place nothing on a real map or locate too few of the book's places for five statements: Birrell 1948, Christensen 1969, Clark 1989, Comer and Maeser 1880, DeLong-Steede-Simmons 1977, Dixon 1958, Ellsworth 1980, Erickson 1991, Ferguson and Hunter 1950, General 1830s, Gunsolley 1922, Hanson 1951, Holmes 1903, Lauritzen n.d., Layton 1938, Le Poidevin 1977, Ludlow et al. n.d., Ludlow 1976, Nielson 1987, Pratt 1866, Proctor 1988, Reynolds 1880, RLDS/Weston 1900, Roberts 1903, Sjodahl 1927, Stout 1950, Times and Seasons 1842, Tyler n.d., Washburn and Washburn 1939, Wilde 1947, Young pre-1920.[[ref:data/lab/setting/geography2/result_sourcebook.json]]
+Testing anchors against **Clark's fuller ten-point key** (which includes directions and distances; no pre-set bar): Sorenson's anchors pass **15 of 21** as printed (98.2nd percentile), **18 of 21** with north turned 45 degrees (beating every random scatter, while still failing isthmus width, waters of Mormon and Bountiful's point), and 16 at 90 degrees. Six of 58 gradable models beat 99 percent on Clark's key with *no* rotation at all: three hemispheric (Gunsolley 1922, Reynolds 1880, Ricks 1904), two Mesoamerican (Palmer 1981, Porritt 1985), and Pierce 1954. (A separate check of the open radiocarbon database `p3k14c` — 5 dates near Tehuantepec, 0 Panama, 398 Great Lakes, 970 Heartland — reflects uneven data sharing rather than ancient population and cannot compare settings.)
 
-On the believing reading, the right model should fit its own anchors clearly better than chance,
-and the wrong ones should not. On the nineteenth-century reading no model should, beyond what
-choosing anchors with the book in hand gives. The result does not separate them. Each model's
-anchors meet at most 16 of the book's statements as the model read them, and Sorenson's meet six,
-none of them about direction or distance. On Clark's fuller key his anchors, turned as he turned
-them, do better than any random placement; several hemispheric models do too, as printed.
-
-**A side fact.** It needs no reading. The open radiocarbon
-database p3k14c holds 5 dates from about 1000 BC to AD 1000 within 300 km of Tehuantepec, none near
-Panama, 398 near the Great Lakes and 970 in the Heartland. That reflects where dating has been
-collected and shared, not where people lived; the database cannot be used to compare dated
-occupation between the settings.
-
-**What it means, and what it doesn't.** Neither argument could be tested, and the reason applies to
-every side. "The geography fits region X" needs two things no one has shown for any region: a
-reading of the book's statements that two readers agree on, and a scale at which even the Bible
-picks out Palestine from the rest of the world. That applies equally to the claim that it fits
-nowhere, and it applies to the Mesoamerican and Heartland models alike. "The geography never
-contradicts itself" needs invented worlds that say enough to contradict themselves, and even
-invented worlds chosen for their geography rarely do, nor do worlds their authors drew on maps.
-The two scholars' readings, keyed by models, share about half their relations with the model's
-reading where they talk about the same places, as they do with each other, and none is turned
-around; but the check on that keying missed its bar. The book's 29 statements with no
-contradiction stand as a fact about the book, with nothing yet to compare them to. Graded on its own
-placements, no published model beats random placements of the same places by the bar, once chance
-across 36 models is allowed for; Sorenson's anchors meet too few of the book's statements to tell,
-and none of its directions or distances, though on Clark's key they beat every random placement.[[ref:data/lab/setting/geography2/result_sourcebook.json]][[ref:data/lab/setting/geography2/check.json]][[ref:data/lab/setting/geography2/result_invented_added.json]]
-
-**What could be tested further.** One result here leans one way without settling it. On Clark's
-key, Sorenson's anchors match 15 of 21 features with north as printed, and 18 of 21 with north
-turned 45 degrees, better than every random placement.[[ref:data/lab/setting/geography2/result_sourcebook.json]] Sorenson's model is known for a "Nephite
-north" turned from true north, so this is the comparison that could favour it. It is not a
-finding yet, for two reasons. The turn was tried after the fact, at three angles. And 6 of the 58
-models beat 99 percent of random placements on Clark's key with no turn at all. A fair test would
-take the turn Sorenson himself states, in degrees, from *An Ancient American Setting for the Book
-of Mormon* (1985), fix it and a bar before running, and score his anchors once against random
-placements at that turn. If they clear the bar, that would be the first result in this test that
-separates his reading from chance. If they do not, the lean was the extra tries.
+**What it means, and what it doesn't.** Neither the "fits real ground" claim nor the "unusually consistent" claim could be tested, and that limit applies equally to every side — Mesoamerican, Heartland, hemispheric, and skeptical. No automated method yet reads a text's geography reliably enough for even the Bible to pick out Palestine, and even mapped fantasy worlds rarely state enough directions in prose to serve as a contradiction baseline. Graded on their own anchor coordinates across 36 testable models, no published geography beats random placement once multiple tries are accounted for; Sorenson's anchors meet too few model-read statements (and no directions or distances) to decide, though on Clark's key with a 45° rotation they beat every random scatter — a lead that would need one pre-registered test at the exact rotation Sorenson stated in 1985 (without trying three angles after the fact) to count as a finding.
 
 ### "Secret combinations" (BOM-123)
 
