@@ -4399,3 +4399,44 @@ lab:                              # the research lab (exploratory tooling; reads
       pitman: {label: "John Rogers Pitman, Critical Commentary", volumes: ['internet_archive:criticalcommenta05pitmuoft', 'internet_archive:criticalcommenta04pitmuoft', 'internet_archive:criticalcommenta06pitmuoft']}
       macknight: {label: "James Macknight, Harmony of the Gospels", volumes: ['institutional_books:AH4429', 'institutional_books:AH4428', 'internet_archive:harmonyoffourgos02mack', 'internet_archive:harmonyoffourgos01mack']}
       brown: {label: "John Brown, Self-Interpreting Bible", volumes: ['internet_archive:gtu_32400000046924', 'internet_archive:holybiblecontain00brow', 'internet_archive:holybiblecontain00brow_1']}
+  moretext:                        # BOM-80/82/83/85 (lab, 2026-12-06; owner "let's just do everything else for now then see if it even matters"): the study's searches over library plus added text (older TCP books, newspapers), existing models only; card data/private/lab/owner/2026-12-06-more-text/card.md; set 2026-12-06 before any result
+    older_before: 1780             # older books: eligible volumes with an effective year before this (1700-1779 BOM-83, before 1700 BOM-85)
+    older_split: 1700
+    reprints:                      # newspaper reprint flags (passages cut as semantic.passage_words / min_passage_words)
+      shingle: 5                   # character 5-grams (lowercase, other runs one space); changed 2026-12-06 from word 5-grams on a 3,000-page pilot, before any search result: OCR slips broke most word 5-grams
+      hashes: 128
+      bands: 64                    # 64 bands x 2 rows
+      jaccard: 0.3                 # MinHash agreement for a reprint pair (pilot: reprints at an offset overlap about half, agreement 0.3-0.5; unrelated passages under 0.15)
+      min_shingles: 100            # shorter passages are not tested
+      seed: bom80-reprints
+    copied:                        # search A bars (study 3.1)
+      study_longest_tokens: 46
+      study_share: 0.0016
+    rare:                          # search B bars (study 3.2)
+      top: 20
+      max_p: 0.01
+      min_shared: 12
+    paraphrase:                    # search C bars (study 3.3)
+      top: 20
+      min_josephus: 10
+      pairs_per_source: 5
+      second_share: 0.2
+      second_seed: bom82-second
+      first_model: sonnet
+      second_model: opus
+    story:
+      study_longest_run: 9
+      max_p: 0.01
+    sweep:
+      check_authors: 200
+      check_seed: bom83-sweep-check
+      check_tol: 0.0001
+      nearest: 20
+    dating:
+      pages_per_year: 40
+      years: [1800, 1830]
+      seed: bom80-dating
+    control:
+      min_sealed_pages: 3
+      planted_pages: 10
+      planted_seed: bom80-planted
