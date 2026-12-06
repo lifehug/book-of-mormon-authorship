@@ -5538,222 +5538,83 @@ not checked.
 
 ### The anachronism tally (BOM-113)
 
-**The claim.** Since 1830, critics have pointed to things in the Book of Mormon that seem out of
-place in the ancient Americas: horses, steel, wheat, silk, chariots, and over two hundred more.
-Matthew Roper's 2025 study (*Interpreter*) gathers every such criticism and gives each a status. He
-reports that 174 of 226 have since been confirmed, 31 partly confirmed, and 21 not. He also reports
-a trend: of the items raised by 1844, 7 were confirmed by then; by 1965, 36; by 2024, 174. The list
-of problems shrinks as archaeology goes on.
+**The claim.** Critics since 1830 have listed items in the Book of Mormon that seem out of place in
+the ancient Americas (horses, steel, wheat, silk, chariots, etc.). Matthew Roper's 2025 study
+(*Interpreter*) gathers 226 such criticisms (227 in his chapter headings: 175 confirmed, 31 partly
+confirmed, 21 not) and charts a rising trend: 7 confirmed by 1844, 36 by 1965, 174 by 2024. The
+argument turns on what "confirmed" means — **strict** (attested in the book's own region and
+600 BC–AD 421 period) vs. **loose** (attested anywhere before AD 421, in any sense of the word) —
+and how 1800s books set in antiquity score under the same rules.
 
-**The logic.** If the book is an ancient record, things that looked wrong in 1830 should keep
-turning up as knowledge grows, and the list of problems should shrink. If it was written in the
-1820s, the problems should stay. Roper's tally and trend are offered as evidence of the first. The
-argument depends on what "confirmed" means. A thing can be attested in Mesoamerica in the book's
-own centuries, or somewhere in the Americas at another time, or only in the Old World, or by
-reading the word as something else (the "horse" that may have been a deer or a tapir). Those are
-very different kinds of confirmation. And a tally means little without a control: how would books
-known to come from the 1800s, set in antiquity, do on the same list?
+**What each reading expects.** A believing reading expects many items to be attested in the
+claimed setting (Mesoamerica, eastern North America, or the Great Lakes, 600 BC–AD 421); on a
+*loose* translation view, familiar English words standing for native things ("horse" for deer or
+tapir) are fair confirmations, whereas a *tight* view makes word substitution harder. An *1820s
+reading* predicts high loose confirmation (just like any antique-set 1800s book drawing on the
+Bible and everyday life) but low strict confirmation in the claimed setting.
 
-**What each reading expects.** On the believing reading, many of the book's things should be
-attested in its own setting and period. For a reader who places the book in Mesoamerica, that means
-Mesoamerica between about 600 BC and AD 421, the span of the book's main story. For a Heartland reader it means eastern North America
-in the same centuries, and for some, the Great Lakes alone. Both are asked below. How a confirmation is counted also
-depends on the view of the translation. On a "loose" view, in which the English is the translator's
-own, a familiar word standing for an unfamiliar thing is expected, and confirming "horse" by a deer
-is fair. On a "tight" view, in which the words themselves were given, it is harder to accept.
+**1. Strict vs. loose on Roper's 227 items — across three settings.** Being in the King James
+Bible does not explain Roper's confirmations (80% of biblical items confirmed vs. 70% of
+non-biblical, p = 0.25), though where his own headings state the evidence type, New World items
+are confirmed least often (2 of 6 "in Book of Mormon times", 20 of 34 New World undated, vs. 9 of
+10 Old World and 8 of 8 word substitutions).
 
-On the nineteenth-century reading, the book's things come from the Bible and the writer's own
-world. They would be attested somewhere, in some sense, as easily as the things in any other book
-of the 1800s set in antiquity. But they should rarely be attested in the book's own setting and
-period.
+An AI model (simulated judging; check: 12 of 12 undisputed items right for every setting) coded all
+227 items against both the **strict** and **loose** bars across three proposed settings. A second
+model re-read all 227 Mesoamerican items blind (also 12/12; agreed at kappa 0.77 strict, 0.83
+loose).[[ref:data/lab/setting/anachronisms/judged.json]][[ref:data/lab/setting/anachronisms/second_reading.json]][[ref:data/lab/setting/anachronisms/other_settings.json]]
 
-So the useful comparison is two-sided: confirmation in the strict sense against confirmation in
-the loose sense, and the Book of Mormon against books of the 1800s read the same way.
-
-**Their way first.** Roper's introduction and nine chapters are open access, and his list was keyed
-from them. His headings hold 227 items, not 226, with 175 confirmed. The extra item is a
-"confirmed", and the paper does not show which. His charts by date do not quite match his headings
-either: the chart for 2024 has 213 labels, and the charts for 1844 and 1965, read from the images,
-give 101 of his 102 items and 164 of his 168, with three items in both the confirmed and
-unconfirmed columns. None of this changes the picture, and nothing was altered to make it fit.
-
-**What I did.** Two questions his tally never asked. First: is "confirmed" just "is in the Bible"?
-A sword is easy to confirm. Second: a control. How do books of the 1800s set in antiquity do on the
-same list?
-
-**The check.** Before counting anything, the counter had to find words planted in text: 113 of
-113. It had to find horses and chariots in the King James Old Testament (138 and 172), maize in the
-Mexican native texts (168), and no New World word anywhere in the King James Bible (none). All
-passed. The counter reads the 1830 spellings ("firy darts", "breast-plates", "bellowses"), and no
-form was added or removed because of a control book's count.
-
-**Is "confirmed" just "in the Bible"? No.**
-
-| | Confirmed by his count | Not confirmed |
-| --- | --- | --- |
-| Item is named in the King James Bible | 86 | 21 |
-| Item is not | 26 | 11 |
-
-Bible things are confirmed 80 percent of the time and the rest 70 percent. That difference is what
-chance gives (p = 0.25). Being biblical does not explain his confirmations.
-
-What his own headings do show is where confirmations are thin. For 59 items the heading says what
-kind of evidence he means. Those he ties to the New World are confirmed less often than the rest:
-2 of 6 that he places "in Book of Mormon times", and 20 of 34 where he names the New World but no
-period. Against that, 9 of 10 Old World items are confirmed, and all 8 he confirms by reading the
-word as something else. For the other 168 the heading does not say, and that needs a reader.
-
-**The controls, as words.** 144 of his items can be counted as words. A nineteenth-century book set
-in antiquity uses 30 to 60 percent of them.
-
-| Book | Share of his items that appear in it |
-| --- | --- |
-| *View of the Hebrews* (1825) | 58% |
-| Mathews, *Behemoth* (1839, mound builders) | 58% |
-| *The Late War* (Bible style, War of 1812) | 48% |
-| *Chronicles of Eri* (1822) | 44% |
-| *Book of Jasher* (1751) | 42% |
-| Snowden (Bible style, the Revolution) | 39% |
-| Spalding's manuscript | 38% |
-| Hale, *Genius of Oblivion* (1823) | 31% |
-
-The two Bible-style books about their own day are decoys. If they scored as high as the books set
-in antiquity, the count would be following Bible diction, not setting. They do. So word counts
-alone cannot answer the question; whether those books' horses and steel would count as "confirmed"
-by Roper's standard is a judgment about evidence, and that needs a reader.
-
-**The reader.** A model (simulated judging) read every item in the passages where the book uses it
-and said where and when that thing is attested: in Mesoamerica in the book's period, in the
-Americas at another time or place, only in the Old World, nowhere, or that the question does not
-apply. It also answered a looser question: is it attested anywhere before the book's period ends,
-in any sense of the word? Before it read Roper's items it had to code 12 things whose answer is not
-in dispute: maize, cacao, turkey and jaguar in ancient Mesoamerica; llama and potato in the
-Americas but elsewhere; wheat, war chariots and silk in the Old World only; gunpowder, the
-telescope and movable type nowhere before AD 421. It got all 12.
-
-Writing down the scoring rule before any answers came back showed a flaw in the control questions.
-They asked about Mesoamerica for every book, but Spalding's manuscript and *Behemoth* are set in
-the Ohio country, and *Eri* and *Jasher* in the Old World. Asking whether Spalding's things are
-attested in Mesoamerica is a harsh test for a book that never claims to be there. So the controls
-were asked twice: once against Mesoamerica, and once against each book's own claimed region and
-period. Both are reported, and neither replaces the other.
-
-**The result: Roper's items.** Roper's tally "holds strictly" if at least three quarters of his
-confirmed items are coded as attested in Mesoamerica in the book's period.[[ref:data/lab/setting/anachronisms/judged.json]]
-
-| Roper's items | Mesoamerica, in period (strict) | Attested somewhere, some sense (loose) |
-| --- | --- | --- |
-| The 175 he calls confirmed | 54 (31%) | 148 (85%) |
-| The 31 he calls partly confirmed | 2 (6%) | 19 (61%) |
-| The 21 he calls not confirmed | 0 | 14 (67%) |
-
-His tally holds only under the loose rule: 85 percent of his confirmed items pass it, but only 31
-percent pass the strict one, far below three quarters. The most common code for his confirmed items
-is "Old World only" (60 of 175), and 39 more are coded as not things at all, mostly names and
-phrases. The loose rule is generous: it passes two thirds of the items Roper himself calls not
-confirmed.
-
-By topic: animals, 28 of 28 pass loosely and 3 strictly; metals, 16 of 16 loosely and none
-strictly. Customs and "other" things do best on the strict rule (41 and 33 percent). By when the
-criticism was first raised, the newest are confirmed most, as Roper says.
+| Roper's items | Mesoamerica strict (1st / 2nd reader) | Eastern N. America strict | Great Lakes strict | Loose (any setting / sense) |
+| --- | --- | --- | --- | --- |
+| **Confirmed by Roper (175)** | **54 (31%)** / **53 (30%)** | **35 (20%)** | **23 (13%)** | **148 (85%)** / 146 (83%) |
+| Partly confirmed (31) | 2 (6%) | 3 | 2 | 19 (61%) |
+| Not confirmed (21) | 0 | 0 | 0 | 14 (67%) |
 
 <!-- fig:bom113_era -->
 
-**The result: the controls, read the same way.** The same reader coded 209 things from five books
-of the 1800s set in antiquity. Each is compared with the book's 144 countable items, of which 20
-percent pass strictly and 82 percent loosely.
+Roper's tally holds only under the **loose** rule (85% vs. 31% strict in Mesoamerica, far below
+the pre-set 75% bar). The most common code for his 175 confirmed items is "Old World only" (60;
+second reader 57), plus 39 non-things (mostly names and phrases). By topic, animals pass 28/28
+loosely vs. 3 strictly; metals 16/16 loosely vs. 0 strictly; customs and "other" do best strictly
+(41% and 33%). The loose rule is so forgiving it passes two-thirds (14 of 21) of the items Roper
+himself calls *not* confirmed. As Roper notes, newer criticisms are confirmed most often.
 
-| Control book | Loose, book's scale | Strict, Mesoamerica | Strict, its own claimed region |
-| --- | --- | --- | --- |
-| Spalding's manuscript | 89%, same | 32%, same | 30%, same |
-| Mathews, *Behemoth* | 93%, same | 35%, higher | 40%, higher |
-| Hale, *Genius of Oblivion* | 80%, same | 20%, same | 33%, same |
-| *Chronicles of Eri* | 91%, same | (not set in the Americas) | 61%, higher |
-| *Book of Jasher* | 83%, same | (not set in the Americas) | 76%, higher |
+Narrowing the setting to North America drops strict confirmations further — **20%** in eastern
+North America and **13%** around the Great Lakes — because copper, fortifications, corn, barley
+and bows survive while writing, inscribed stone monuments, kings, palaces, temples, cities, cement
+and armies of conquest drop out (leaving 66 and 72 of the 175 coded "Old World only").
 
-"Same" means Fisher's test finds no difference at the 0.05 level. Under the loose rule every
-control is confirmed as often as the Book of Mormon; Spalding's story comes out at 89 percent
-against the book's 82. On the strict rules the controls do as well or better. The two Old World
-books do much better on their own region, because swords, kings and goats really are attested in
-ancient Ireland and Israel.
+**2. Five 1800s control books, scored the same way.** Mere word counts already show 1800s books
+(including contemporary Bible-style decoys *The Late War* at 48% and Snowden at 39%) use 31%–58%
+of Roper's 144 countable items. Coding 209 items from five antique-set 1800s books with the exact
+same reader (both against Mesoamerica and against each book's own claimed region) puts the Book of
+Mormon's 144 countable items in context:
 
 <!-- fig:bom113_controls -->
 
-**A second reader.** Every code above is one model's. So a second, different model answered the
-same 239 questions blind, without seeing the first model's answers. This is simulated: a model
-checked the codes, not a person. It also got all 12 known items right. The two agree on the five-way
-code for 175 of Roper's 227 items (kappa 0.69), on the strict yes or no for 207 (kappa 0.77), and on
-the loose yes or no for 215 (kappa 0.83).[[ref:data/lab/setting/anachronisms/second_reading.json]]
+| Book (countable items) | Loose confirmation | Strict: Mesoamerica | Strict: own claimed region |
+| --- | --- | --- | --- |
+| **Book of Mormon** (144) | **82%** | **20%** | 20% Meso. / 17% E. NA / 9% Gr. Lakes |
+| Spalding's manuscript (37) | 89% (same) | 32% (same) | 30% (same vs. E. NA; higher vs. Gr. Lakes) |
+| Mathews, *Behemoth* (57) | 93% (same) | 35% (higher) | 40% (higher) |
+| Hale, *Genius of Oblivion* (1823) | 80% (same) | 20% (same) | 33% (same) |
+| *Chronicles of Eri* (1822) | 91% (same) | — | 61% (higher) |
+| *Book of Jasher* (1751) | 83% (same) | — | 76% (higher) |
 
-The item asked most about the two places where the first reader could have been too quick. Of
-the 85 items it coded "Old World only", the second reader also put 68 there, moved 10 to the
-Americas at another time or place, and 6 to Mesoamerica in the book's period. Of its 181 loose
-yeses, the second reader kept 176, including all 33 of the generous ones, on items Roper himself
-calls only partly or not confirmed.[[ref:data/lab/setting/anachronisms/second_reading.json]] Kappa is not a fair measure inside these groups, because
-one reader gives a single answer throughout, so the counts are given instead.
+*(Fisher's test at p < 0.05; "same" = no statistically significant difference.)* Under the loose
+rule, every 1800s control matches the Book of Mormon — Spalding scores 89% to the book's 82%.
+Under the strict rule for each book's own claimed setting, every control matches or beats it
+(*Behemoth* beats the book in both North American settings, and Spalding beats it for the Great
+Lakes).
 
-| Roper's 175 confirmed items | First reader | Second reader |
-| --- | --- | --- |
-| Mesoamerica, in period (strict) | 54 (31%) | 53 (30%) |
-| Attested somewhere, some sense (loose) | 148 (85%) | 146 (83%) |
-| Coded "Old World only" | 60 | 57 |
-
-The headline does not move.[[ref:data/lab/setting/anachronisms/second_reading.json]] The second reader is a little more willing to call something
-attested in the Americas at another time, and a little less willing to call it "Old World only".
-The loose rule's generosity is not one reader's habit: both pass two thirds of the items Roper
-does not confirm.
-
-**The same question for North America.** The strict rule above asks about Mesoamerica. Readers
-who place the book in North America propose two other settings. The same 227 questions were asked
-again, with only the setting and the scale changed. Eastern North America uses the wording of the
-next anachronism test (BOM-137): the Mississippi and Ohio valleys and the Great Lakes region, about
-600 BC to AD 421. The Great Lakes setting is the lands around the five lakes with western New York,
-same period. Each setting first had to code 12 things of its own whose answer is not in dispute:
-native copper and burial mounds in the region in period; cacao and llamas in the Americas but not
-there; wheat and war chariots in the Old World only; gunpowder nowhere. Both got 12 of 12.[[ref:data/lab/setting/anachronisms/other_settings.json]]
-
-| Roper's items | Mesoamerica (strict) | Eastern North America (strict) | Great Lakes (strict) | Loose, the three readings |
-| --- | --- | --- | --- | --- |
-| The 175 he calls confirmed | 54 (31%) | 35 (20%) | 23 (13%) | 148 / 151 / 148 |
-| The 31 he calls partly confirmed | 2 | 3 | 2 | 19 / 18 / 21 |
-| The 21 he calls not confirmed | 0 | 0 | 0 | 14 / 17 / 16 |
-
-The strict share falls as the setting narrows.[[ref:data/lab/setting/anachronisms/other_settings.json]] What passes in eastern North America is copper,
-fortifications, breastplates, bows, spears and shields, corn and barley, pearls, salt, tents and
-highways. What Mesoamerica could answer for and eastern North America cannot: writing, inscribed
-stone monuments, kings, palaces, temples, large cities, cement, armies and wars of conquest. Most
-of the rest is coded "Old World only" (66 and 72 of the 175).[[ref:data/lab/setting/anachronisms/other_settings.json]]
-
-The controls give the scale. Spalding's manuscript and *Behemoth* both claim this region, and
-their own things were already coded against it. On the book's 144 countable items:
-
-| Text, strict rule for its claimed region | Strict | Loose |
-| --- | --- | --- |
-| Book of Mormon, eastern North America | 25 of 144 (17%) | 116 of 144 (81%) |
-| Book of Mormon, the Great Lakes | 13 of 144 (9%) | 116 of 144 (81%) |
-| Spalding's manuscript, its own region | 11 of 37 (30%) | 29 of 37 (78%) |
-| Mathews, *Behemoth*, its own region | 23 of 57 (40%) | 52 of 57 (91%) |
-
-Under the loose rule all are the same by Fisher's test. Under the strict rule *Behemoth* is higher
-than the book in both settings, and Spalding is higher for the Great Lakes (for eastern North
-America the gap, 30 against 17 percent, is within chance).[[ref:data/lab/setting/anachronisms/other_settings.json]]
-
-**What it means, and what it doesn't.** Roper's list is real, and his trend is real in this reading
-too: the later criticisms are the ones most often met. But "confirmed" in his sense is mostly the
-loose kind, a thing attested somewhere or in some sense of the word. Only about a third of his
-confirmed items are attested in Mesoamerica in the book's period, and a second model reading blind
-finds the same. The loose kind comes just as easily to books of the 1800s set in antiquity:
-Spalding's story gets it as often as the Book of Mormon does. So a high rate of loose confirmation
-does not tell an ancient record from a modern one. It cuts both ways. By the same reading, the Book
-of Mormon has no more out-of-place things than the controls, and 54 of Roper's items do meet the
-strict test.
-
-For a reader who places the book in North America, the strict test does not help. Fewer of Roper's
-items are attested there in period than in Mesoamerica, and two novels of the 1800s set in that
-region do as well or better on their own things. On a loose view of the translation, many of these
-words can stand for something else, and the loose column is the fair one; there the book, the
-controls and every setting look alike. What this removes is the tally as evidence either way.
-All the codes are models' readings, two models for Mesoamerica, one for each North American setting.
+**What it means, and what it doesn't.** Roper's historical trend is real, and 54 of his items do
+meet the strict Mesoamerican test (and the book has no more out-of-place items than the controls).
+Yet "confirmed" in Roper's tally is mostly the loose kind — attested somewhere or in some sense —
+which 1800s fiction like Spalding's passes just as easily. Narrowing to North American settings
+drops strict confirmation well below Mesoamerica and below 1800s novels set in the same region. On
+a loose translation view, the loose column is fair and every book and setting looks alike. Result:
+the tally itself does not settle the question either way. All codes are simulated AI readings (two
+models for Mesoamerica, one for each North American setting).
 
 ### Where the three worlds disagree (BOM-109)
 
@@ -6584,207 +6445,84 @@ need pairs of notes that clearly disagree, and on Luke 12 there are few.
 
 ### Would a real ancient text have zero anachronisms? (BOM-134)
 
-*This is the first of three steps. This one asks whether real ancient texts have anachronisms,
-and how many. BOM-136 adds more ancient texts and books that claim to be older than they are.
-BOM-137 asks how each anachronism is used: a thing the people have, or a word in a vision.*
+*First of three steps. This step measures how many anachronisms genuine ancient texts carry when
+read the same way as the Book of Mormon. BOM-136 adds more ancient texts and pseudepigrapha;
+BOM-137 separates things the people have from visions, quotations, and translation words.*
 
-**The claim.** Since 1830 critics have listed things in the Book of Mormon that seem out of place
-in ancient America: horses, steel, wheat, silk, chariots, coins. A common form of the argument
-says that a real ancient record would have none, so a book with dozens must be modern. Defenders
-answer item by item. Some items have since been found, they say; others are translation words,
-like "horse" used for a native animal. Matthew Roper's 2025 tally (BOM-113) lists 227 items and
-counts most as confirmed.
+**The claim.** Critics often argue that a genuine ancient record would have *zero* anachronisms,
+while defenders answer items one by one. Neither side had measured genuine ancient texts on the
+same scale. Real ancient texts do carry anachronisms — Genesis gives Abraham camels centuries early,
+and the King James Bible writes "steel" for Hebrew bronze. The real question is not "zero or not",
+but *how many, compared with what?*
 
-Both sides argue about one book. Neither has asked what an ancient text known to be genuine
-looks like when it is read the same way. And genuine texts do have anachronisms. Genesis gives
-Abraham camels, centuries before camels were kept in that land. The King James Bible says "steel"
-where the Hebrew means bronze. So the question is not "zero or not". It is "how many, compared
-with what?"
+**What each reading expects.** A *tight* translation should sit near genuine ancient texts read in
+old English. A *loose* translation and an *1820s composition* both allow the writer's own world
+through and predict a high count (so this test cannot separate those two). The *translation-word*
+reading ("horse" for a native animal, "sword" for a macuahuitl) predicts the raw English rate
+overstates the original — tested directly in BOM-137.
 
-**What each reading expects.** If the book is a modern composition, its things come from the
-Bible and from the writer's own world. Read against an ancient American setting, it should look
-like the known fakes. If the book is an ancient record translated, the prediction depends on how
-the translation worked:
-
-- In a *tight* translation, the English closely follows an original. The things in it should
-  fit the setting about as well as the things in other genuine texts fit theirs.
-- In a *loose* translation, Joseph Smith put the meaning into his own words. Then his own world's
-  words could come through, even from a genuine original. This predicts a high count too, the same
-  as a modern composition. This test cannot tell those two apart.
-- In the *translation-word* reading, some English words stand for different original things:
-  "horse" for a deer or tapir, "sword" for a wooden club edged with obsidian. Then a count of
-  anachronisms in the English overstates the original.
-
-**Their way first.** The lists on both sides look at the book alone. Roper counts confirmations
-for the book's items only, and so does every critic's list. No one has read a genuine ancient
-text the same way and counted what turns up.
-
-**What I did.** I read twelve texts the same way. Seven are genuine ancient texts, mostly in the
-English of 1611 to 1820: the King James histories (Genesis to Kings), Whiston's Josephus
-(*Antiquities*, books 1 to 11), Pope's *Iliad* and *Odyssey*, Beloe's Herodotus (1791), Sale's
-Koran (1734), and the native Mesoamerican texts used in BOM-111. Old English translations are the
-fair comparison, because the book is itself an English text of that age that presents itself as a
-translation. Three are fakes presented as ancient: Macpherson's *Ossian* (1760s), O'Connor's
-*Chronicles of Eri* (1822) and Solomon Spalding's manuscript (about 1812). One is a novel set in
-its own time, *The Late War* (1816), which should have almost nothing to find. The twelfth is the
-1830 Book of Mormon.
-
-From each text I drew 140 passages of 300 words by a fixed random seed. An AI model listed the
-concrete things in each passage. Then, for each thing, it said whether that thing is attested in
-the text's own claimed place and time: Abraham's Canaan for Genesis 12, Troy about 1200 BC for the
-*Iliad*. For the book, the setting is Mesoamerica from about 600 BC to AD 421, as in BOM-113.
-This is simulated judging by an AI model throughout.
-
-An anachronism comes in two kinds. Either the thing itself is in the story, or the English is a
-translator's word for an original word that meant something correct for the period, like the King
-James "steel" for bronze. The second kind needs an original you can check. Where there is none
-(the book, *Ossian*, *Eri*, Spalding), every anachronism counts as in the story. I report both
-kinds and the total, per 10,000 words so that long and short texts compare.
-
-**The check.** Before any real text was scored, the model had to pass four known answers:
-
-- find planted anachronisms (gunpowder, a printed book, a clock, a pistol) dropped into genuine
-  passages: at least 36 of 40;
-- catch the textbook cases scholars already agree on, at least 6 of 7: camels with Abraham
-  (domesticated camels reach the land around the tenth century BC); Philistines with Abraham and
-  Isaac (they settle the coast around the twelfth century BC); Ur "of the Chaldees" (the Chaldeans
-  appear centuries after Abraham); the town of Dan in Genesis 14 (it gets that name only in
-  Judges 18); the King James "steel"; "Easter" in Acts 12 (the Greek is Passover); and iron
-  among Homer's Bronze Age heroes;
-- a second model (Opus) agrees on at least 100 item codes, with kappa at least 0.6;
-- BOM-113's twelve reader questions still come out right.
-
-The planted check first found 29 of 40. Nine of the eleven misses were plants that had landed in
-footnotes or editors' notes. Beloe's Herodotus and Sale's Koran print their notes inside the text,
-and the model said, rightly, that those passages were not the ancient text. The main count never
-scores such passages, so the check was testing something the count does not do. The other two
-misses were in the Mesoamerican texts, whose setting runs into the Spanish conquest, when pistols
-and clocks did exist there. So the check was set to count only plants in the text's own words,
-outside the Mesoamerican texts, and 32 more plants were drawn to fill the places. The bar stayed
-the same. On that, it found 37 of 40 (all three misses in Herodotus). The textbook cases came out
-7 of 7, agreement kappa 0.61 on 102 items, and the reader questions 12 of 12.
-
-**The result.**[[ref:data/lab/setting/ancient_anachronisms/result.json]]
-
-| Text | Kind | Passages scored | In the story, per 10,000 words | Translation words | All | 95% range (all) |
-| --- | --- | --- | --- | --- | --- | --- |
-| Koran (Sale) | genuine | 91 | 0.0 | 0.7 | 0.7 | 0.0-1.8 |
-| Herodotus (Beloe) | genuine | 97 | 0.7 | 1.0 | 1.7 | 0.3-3.4 |
-| Mesoamerican native texts | genuine | 94 | 1.8 | 2.5 | 4.3 | 1.8-7.1 |
-| King James histories | genuine | 140 | 4.0 | 5.7 | 9.8 | 5.7-14.8 |
-| Josephus (Whiston) | genuine | 121 | 9.4 | 2.5 | 11.9 | 8.0-16.0 |
-| *Odyssey* (Pope) | genuine | 140 | 1.7 | 13.6 | 15.2 | 11.4-19.1 |
-| *Iliad* (Pope) | genuine | 140 | 2.4 | 19.8 | 22.1 | 17.9-26.9 |
-| *The Late War* (own time) | 1816 | 135 | 3.2 | – | 3.2 | 1.5-5.4 |
-| *Ossian* | fake | 136 | 34.6 | – | 34.6 | 26.5-44.1 |
-| **Book of Mormon** | | **140** | **52.1** | **–** | **52.1** | **43.6-61.0** |
-| *Chronicles of Eri* | fake | 134 | 124.1 | – | 124.1 | 103.5-145.0 |
-| Spalding's manuscript | fake | 135 | 135.6 | – | 135.6 | 119.8-151.9 |
-
-Passages that are notes or front matter are not scored. That is why the Koran has 91 passages and
-Herodotus 97.
+**How twelve texts were measured, and the result.** I drew 140 random 300-word passages from each
+of twelve texts: seven genuine ancient texts in 1611–1820 English (King James histories, Whiston's
+Josephus, Pope's *Iliad* and *Odyssey*, Beloe's Herodotus, Sale's Koran, and native Mesoamerican
+texts), three known ancient-style fakes (*Ossian*, *Chronicles of Eri*, Spalding's manuscript),
+one contemporary book (*The Late War*, 1816, measuring false alarms), and the 1830 Book of Mormon
+(judged against Mesoamerica, 600 BC–AD 421). An AI model (simulated judging) listed concrete items
+and checked whether each was attested in that text's own claimed setting, splitting **in-story**
+anachronisms from **translators' words** where an extant original exists. Check passed (after
+excluding footnotes/front matter and conquest-era Mesoamerica from planted items): 37 of 40 planted
+anachronisms found, 7 of 7 textbook cases caught (Abraham's camels, Philistines, Ur of the
+Chaldees, Dan, KJV "steel", Acts 12 "Easter", Homer's iron), 12 of 12 BOM-113 items right, and
+second-model Opus agreement kappa 0.61 on 102 items.[[ref:data/lab/setting/ancient_anachronisms/result.json]]
 
 <!-- fig:bom134_rates -->
 
-Three things come out of it.
+Three clear outcomes emerge (per 10,000 words, notes excluded):
 
-First, genuine ancient texts are not at zero. Every one has some: 0.7 to 22 per 10,000 words.
-Most of the high counts are translators' words: Pope's "steel" and "brass" for Homer's bronze,
-the King James "brass". Counting only things in the story, the genuine texts run from 0 to 9.4.
-Josephus is highest. The King James histories are at 4, mostly the textbook cases: camels with
-Abraham, Philistines, place names before their time. *The Late War*, which has no reason to
-contain any, still scores 3.2. That is roughly the coder's level of false alarms.
+1. **Genuine ancient texts are not at zero** — every one carries **0.7 to 22.1** total (Koran 0.7,
+   Herodotus 1.7, Mesoamerican texts 4.3, KJV histories 9.8, Josephus 11.9, Pope's *Odyssey* 15.2,
+   *Iliad* 22.1). Most of Homer's count is translators' English (*Iliad*: 19.8 translators' words,
+   only 2.4 in-story); genuine **in-story** rates run **0.0 to 9.4** (Josephus highest, KJV
+   histories 4.0). *The Late War* scores **3.2**, roughly the coder's false-alarm floor.
+2. **The measure cleanly separates genuine texts from known fakes.** All three fakes score above
+   every genuine text on both totals and in-story rates (*Ossian* **34.6**, *Chronicles of Eri*
+   **124.1**, Spalding **135.6**).
+3. **The Book of Mormon scores 52.1** (95% range 43.6–61.0) — 2.4× the highest genuine total
+   (*Iliad*) and 5.6× the highest in-story rate (Josephus), landing among the fakes between
+   *Ossian* and *Eri*/Spalding. Its 219 items mix physical things (swords 15, flocks/herds 11,
+   wine/vineyards 10, silver 6, plates 5) with religious, prophetic and quoted words (church, Zion,
+   Israel, Gentiles) — sorted out in BOM-137.
 
-Second, the measure works. All three fakes come out above all seven genuine texts, on both
-counts. The test tells a known fake from a genuine ancient text read in old English.
+**Does any single item (like horses) settle it?** Checking the headline debated items across
+BOM-109's book-wide mentions, BOM-113's Roper codes, this sample, and genuine ancient texts shows
+why no single item decides:
 
-Third, the book is at 52 per 10,000 words, all of it counted in the story by the rule. That is
-above every genuine text: 2.4 times the highest total (the *Iliad*) and 5.6 times the highest
-in-story count (Josephus). It sits among the fakes, between *Ossian* (35; the ranges just touch)
-and *Eri* and Spalding (124 and 136).
+| Debated item | In the book (BOM-109) | This sample (140 passages) | Nearest match in genuine ancient texts |
+| --- | --- | --- | --- |
+| **Horses** | people 11, figure 2, prophecy 1 of 14 | 1 anachronism | nearest kind: **Abraham's camels** below |
+| **Asses & camels** | people 2, figure 4 of 6 | 0 sampled | **camels in Genesis (KJV 3, Josephus 1), in-story** |
+| **Cattle, sheep, swine** | cattle people 7/15; sheep mostly figure 12/15; swine people 1/2 | 7 (flocks 6, cattle 1) | none |
+| **Wheat, barley, vine, olive** | grain people 5/6; vine/olive 15/15 figure or quote | 14 (wine 6, vineyard 4, olive 2, grain 2) | none |
+| **Silk & linen** | people 10, prophecy 4, figure 1 of 15 | 3 | none |
+| **Iron, steel, brass** | iron/steel people 5, figure 9 of 15; brass people 15/15 | 5 (brass 3, iron/steel 2) | **translators' words:** Pope's *Iliad* "steel" 14 / "brass" 11; KJV "brass" 9, "bow of steel" |
+| **Chariots, elephants, money** | chariots people 5/8; elephants people 2/2 | 1 ("money") | KJV "money" 2 (translator's word) |
 
-The book's 219 items are a mix. Some are swords (15), silver (6), plates (5), flocks and herds
-(11), wine and vineyards (10). Many are religious and Israelite words judged against
-Mesoamerica: church, Zion, the house of Israel, Gentiles, scriptures. Some are in prophecy or
-quotation, and some are names (Zarahemla). The coder counts unattested names in every text the
-same way: Heshbon and Edom in Genesis, Selma and Lochlin in *Ossian*. This count does not yet ask
-how each item is used. BOM-137 does.
+**Abraham's camels in Genesis are the exact genuine-text analogue to Book of Mormon horses** — an
+anachronistic animal owned in the story — and Homer's "steel" / KJV "brass" mirror the metals as
+translators' words (though crediting that requires an extant original). Yet Genesis holds the
+camels and still sits at **4.0** in-story; horses are just 1 of the Book of Mormon's 219 items
+(vineyards and flocks add far more). What separates the book from genuine ancient texts is not any
+single item, but the overall **rate**.
 
-**Is there one item that settles it, like the horses?** The debate keeps returning to a handful of
-items. For each, the table gives: whose it is in the book (BOM-109's reading of every mention:
-the book's own people, a figure of speech or quotation, or a prophecy); its standing in Roper's
-tally, with BOM-113's code; what this test coded in the book's 140 passages; and what turned up of
-the same kind in the genuine texts.
-
-| Item | In the book, whose (BOM-109, readings) | Roper's status (BOM-113's code) | This test, book's sample | Same kind in the genuine texts |
-| --- | --- | --- | --- | --- |
-| Horses | the book's people 11, figure 2, prophecy 1 of 14; "have" 13 | 3 confirmed, 1 partial ("in Book of Mormon times"); BOM-113: all four "the Americas, another time or place" (the Ice Age horses) | 1 anachronism | none in the sample; the nearest kind is camels with Abraham (below) |
-| Asses and camels | people 2, figure 4 of 6 | 2 partial, 1 unconfirmed; Old World only | none sampled | **camels: King James histories 3, Josephus 1**, all in the story |
-| Cattle | people 7, prophecy 3, figure 5 of 15 | 5 confirmed; Old World only | 1 | none |
-| Sheep and goats | figure (a "flock" of people) 12, people 3 of 15 | 3 confirmed; mostly Old World only | 6 ("flocks") | none |
-| Swine | people 1, figure 1 of 2 | 1 confirmed; Old World only | none sampled | none |
-| Wheat and barley | people 5 of 6 | wheat unconfirmed; barley confirmed (BOM-113: in the Americas, another time or place) | 2 | none |
-| Vine, olive, fig | figure or quotation 15 of 15 (the olive-tree allegory, Isaiah) | grapes, wine confirmed; Old World only | 12 (wine 6, vineyard 4, olive 2) | none |
-| Silk and linen | people 10, prophecy 4, figure 1 of 15 | both confirmed; Old World only | 3 | none |
-| Iron and steel | people 5, figure 9, others 1 of 15 | 5 confirmed, 1 partial, 3 unconfirmed (steel in the New World, steel swords there, iron smelting); mostly Old World only | 2 anachronisms, 1 attested, 1 can't tell | **translation words: Pope's *Iliad* 18 ("steel" 14), *Odyssey* 5, the King James "bow of steel"** |
-| Brass and bronze | the book's people 15 of 15; have 13, brought 2 | 2 confirmed (Old World only), copper partial | 3 | **translation words: King James "brass" 9, *Iliad* 11, *Odyssey* 7, Josephus 3** |
-| Chariots | people 5, figure 2, prophecy 1 of 8 | partial; Old World only | none sampled | none |
-| Elephants | people 2 of 2 | 2 confirmed, 1 partial; BOM-113: the Americas, another time (mammoths) | none sampled | none |
-| Coins and money | (not a BOM-109 feature) | metal money confirmed, gold money partial, silver money unconfirmed, money names partial | 1 ("money") | King James "money" 2, translation word |
-
-Genuine ancient texts have the same kinds of thing. **The camels in Genesis are the genuine case
-nearest the horses.** An animal is in the story, owned and used by the people, before the animal
-was there, and this test catches it the same way. The metals have neighbours too, but of the other
-kind. Homer's "steel" and the King James "brass" are a translator's word for a known original that
-meant bronze. That defence needs the original. For the book there is none to check, so by this
-test's rule its brass and steel count in the story, as *Ossian*'s harps do.
-
-No single item settles it. Genesis carries the camels and is still at 4 per 10,000 in the story.
-What separates the book from the genuine texts is not any one item but the rate. The horses
-matter less here than the debate makes them seem. In the book they belong to the people (11 of
-14 readings), so they are hard to read as a figure of speech. But they are one coded item in 140
-passages. The vineyard and the flocks, mostly figures of speech in BOM-109's reading, add more to
-the count than the horses do.
-
-**What it means, and what it doesn't.** The claim as usually put, "if ancient, zero", is wrong. No
-genuine ancient text read this way has zero, and the *Iliad* has 22 per 10,000 words. A fairer form
-of it holds on this measure. Read the same way, the book carries anachronisms at more than twice
-the rate of any genuine text here, and at five times the highest in-story rate. It falls among the
-known fakes.
-
-For the readings:
-
-- A *tight* translation of an ancient record would be expected among the genuine texts. The book
-  is not among them on this count.
-- The *translation-word* reading cannot be tested here, because there is no original to check. What
-  the count does show is the scale it would need. Even counting every translator's word as an
-  anachronism, no genuine text reaches half the book's rate.
-- A *loose* translation and a modern composition both predict a high count. This result does not
-  separate them.
-
-What it measures is how well the book's things fit Mesoamerica from 600 BC to AD 421, as this coder
-judges them, against how well other texts' things fit their own settings. It does not say who wrote
-the book or when. Archaeology may still find things that are not known now. The same is true for
-every text here, and each is judged against what is known today.
-
-The limits of the evidence:
-
-- Every count is one model's coding (simulated judging). A second model agreed at kappa 0.61 on
-  the check items. That is moderate.
-- The setting is BOM-113's: Mesoamerica. A reader who places the book elsewhere in the Americas
-  would set the questions differently. Items attested nowhere in the pre-Columbian Americas, such as
-  wheat, cattle and swine, would not change.
-- The coder does not tell a figure of speech or a prophecy from a thing in the story. The vineyard
-  of an allegory counts like a vineyard. That is true for every text, but it need not affect every
-  text equally.
-- The translation-word kind cannot be given to any text without an extant original. That is why
-  the fakes and the book show none. *Ossian* also claimed to be a translation.
-
-**Next.** Two things, and the next two sections take them up. Seven genuine texts and three
-modern fakes leave out the closest comparison: books that are truly ancient but claim to be older
-than they are. BOM-136 adds them, with twelve more genuine texts from Babylon to China. And the
-count treats every mention alike, a sword in a battle and a sword in a prophecy. BOM-137 sorts each
-item by how it is used.
+**What it means, and what it doesn't.** The popular claim "if ancient, zero" is false — every
+genuine ancient text here carries anachronisms. A fairer version holds on this measure: read the
+same way, the Book of Mormon carries anachronisms at more than twice the highest genuine total and
+five times the highest in-story rate, sitting among the known fakes. A *tight* translation would be
+expected among the genuine texts; even counting every translator's word against genuine texts, none
+reaches half the book's rate. A *loose* translation and an *1820s composition* both predict a high
+count and cannot be separated here. Four limits carry into the next two steps: simulated AI judging
+(kappa 0.61), the Mesoamerican setting, no extant original to credit translation words, and no
+separation yet between visions/metaphors and things in the story — addressed in BOM-136 and
+BOM-137.
 
 ### "A few stripes": a new sense, but whose? (BOM-129)
 
