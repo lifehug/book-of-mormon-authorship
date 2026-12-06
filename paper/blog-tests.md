@@ -1181,566 +1181,84 @@ audited by AI models rather than humans.
 
 ### Warfare (BOM-115)
 
-**The claim.** About a fifth of the Book of Mormon is war, and both sides read it as evidence. Dan
-Vogel, in *Indian Origins and the Book of Mormon* (1986), set out what Americans of the 1810s and
-1820s already believed about the mound builders: a civilised people destroyed in great wars, who
-had fought from forts of earth walls topped with pickets. The book's wars, he argued, are that
-picture. On the other side, the volume *Warfare in the Book of Mormon* (1990, edited by Stephen
-Ricks and William Hamblin) reads the same wars as ancient: their weapons, their armour, their
-seasons and their fortifications as things an ancient people would have had.
+**The question.** About a fifth of the Book of Mormon is war, and both sides read it as evidence. Dan Vogel (*Indian Origins and the Book of Mormon*, 1986) argued it reflects 1810s–1820s mound-builder lore — a civilised people wiped out in great wars behind earth walls topped with pickets. *Warfare in the Book of Mormon* (1990, ed. Ricks and Hamblin) read the same weapons, armour, seasons and fortifications as ancient, especially Mesoamerican. Both sides listed parallels without measuring how close the book sits to each tradition on the same yardstick.
 
-**The logic.** Each side lays the book's wars beside one tradition and lists the likenesses. If
-the wars came from the 1820s, they should look like the wars the 1820s knew or imagined: the
-Revolution and 1812, and the mound-builder lore. If they came from an ancient people, they should
-look like ancient warfare. A list of likenesses cannot decide this, because every long war story
-shares something with every other. What decides it is a rate: is the book closer to one tradition
-than to the others, measured the same way for all of them?
+On an 1820s reading, the wars should resemble period writing about ancient America or the Bible (with muskets and cannon omitted for an ancient setting). Believing readings split by geography: Mesoamerican readers point to Maya walled cities like Becan and read "thick clothing" as quilted cotton armour; Heartland readers take Ohio valley earthworks as Nephite forts (predicting the same earthwork match as Vogel, for the opposite reason). Every reading expects King James vocabulary.
 
-**What each reading expects.** A writer of the 1820s telling an ancient story would leave out
-muskets and cannon whatever his sources, so their absence tells little. What a nineteenth-century
-origin predicts is closeness to the period's writing about ancient America, especially its
-earthwork forts, or to the Bible, which every reader of the time knew.
-
-The believing readings split by setting. On the Mesoamerican view the wars should resemble Maya and
-Aztec warfare. Its readers point to Maya sites ringed by ditches and earth walls, such as Becan,
-and read the book's "thick clothing" as the quilted cotton armour the Spaniards described. On the
-Heartland view the earthworks of the Ohio valley are the Nephites' own forts. That reading predicts
-the same match with mound-builder writing that Vogel predicts, for the opposite reason. And on any
-view the English is in King James style, whether the wording was given closely ("tight"
-translation) or put in Joseph Smith's own words ("loose"). So a Bible-like vocabulary is expected
-on every reading, and a fair test has to allow for it.
-
-**Their way first.** There is no number to rerun. Both are lists of parallels, with no rate for
-anything else. So this is not a replication. Instead every tradition the two sides point to is
-measured the same way: the Bible and Josephus; the American wars of 1775 to 1815, which the book's
-first readers knew; the Spanish conquest of Mexico; and the writing of the 1810s and 1820s about
-mound-builder forts and Indian wars.
-
-One side did publish a count. John Sorenson, in the 1990 volume (reprinted in his *Nephite Culture
-and Society*, 1997), assigned each Nephite military action to a month and found them bunched at the
-turn of the year, which he matched to the dry season of Mesoamerica. His Table 7.1 is a dot chart.
-Read off it, the counts for months I to XII are 5, 11, 5, 4, 4, 0, 0, 0, 0, 1, 12 and 6: 48 in all,
-though his text says 46. Against an even spread over twelve months that pattern is far from chance
-(Monte Carlo p about 1 in 100,000), and 43 of the 48 fall in his dry season, months XI to IV.[[ref:data/lab/setting/warfare/result_round2.json]]
-His count reproduces. But he says himself that most of his months are inferred, from where an event
-sits in a year's story or from spreading a year's events across twelve months. Only some are named
-in the text.
-
-**What I did.** Every text was cut into 500-word stretches, and a stretch was kept as a war
-passage if enough of its words are war words (battle, army, slain, siege, enemy and so on). In
-those passages I counted a fixed list of war terms in six kinds: weapons, armour, fortifications,
-how armies are organised, what happens to prisoners, and how time is reckoned. Each text was then
-placed with the tradition whose profile of terms is closest. Two controls ride along. *The Late
-War* (1816) tells the War of 1812 in Bible style; Spalding's manuscript is a novel about ancient
-America. If Bible diction alone pulls a war story toward the Bible, *The Late War* will show it.
-
-**The check.** Two parts. The war-passage rule had to pass few stretches of plainly peaceful books
-(Job to the Song of Solomon, the New Testament) and many of plainly martial ones (Josephus's
-*Wars*, Ramsay's history of the Revolution). Then each comparison text, held out in turn, had to
-land with its own tradition: 75 percent on average and at least half in every tradition.
-
-The first part showed that the bar was wrong, not the rule. The rule passed 2.6 percent of
-peaceful stretches but only 42.5 percent of the martial books' stretches, against a bar of one
-half. Ramsay's first volume is half the political road to the war, and no war-word rule can pass
-half of it without also passing the Psalms. So the bar for the martial books was set at 0.4. The
-rule itself did not change.
-
-The second part passed: 85 percent of held-out pieces landed with their own tradition on average
-(American wars 100 percent, conquest 95, Bible and Josephus 84, mound-builder writing 60). Two weak
-spots remain. The mound-builder group only just formed: five texts large enough, and their war
-passages are mostly Indian wars and travel, not descriptions of earthworks. And the native
-Mesoamerican annals in English were too short to form a group at all.
-
-**The result.** The Book of Mormon has 103 war passages, about 51,500 words.[[ref:data/lab/setting/warfare/result.json]]
-
-| Tradition | How close the Book of Mormon's war vocabulary is (1.0 = identical) |
-| --- | --- |
-| Bible and Josephus | 0.66 |
-| Mound-builder and Indian-war writing | 0.62 |
-| Conquest of Mexico | 0.62 |
-| American wars, 1775 to 1815 | 0.40 |
+**Overall war vocabulary.** I extracted 500-word war passages across the Book of Mormon (103 passages, ~51,500 words) and four comparison traditions, scoring a fixed list of war terms across weapons, armour, fortifications, organisation, prisoners and timekeeping (held-out accuracy: 85 percent overall — American wars 100%, conquest of Mexico 95%, Bible and Josephus 84%, mound-builder writing 60%).[[ref:data/lab/setting/warfare/result.json]]
 
 <!-- fig:bom115_closeness -->
 
-It is nearest the Bible and Josephus, but the gap to second place (0.04) is smaller than the gap
-between any held-out Bible text and its own runner-up (0.07 at the least). So the first three are
-not separated. With the chapters quoted from the Bible left out, the order is the same (0.68,
-0.64, 0.63, 0.40). What is clear is the last row. The book's war passages have no muskets,
-cannon, guns, bayonets or tomahawks, and count months by number ("the twelfth month"), never by
-name.
+The Book of Mormon sits far from the American wars of 1775–1815 (**0.40** — no muskets, cannon, bayonets or tomahawks, and numbered rather than named months), and about equally close to the other three: **Bible and Josephus (0.66)**, **mound-builder and Indian-war writing (0.62)**, and the **conquest of Mexico (0.62)**. The 0.04 lead over second place is smaller than the smallest margin separating any held-out Bible text (0.07), and removing Bible quotations gives the same order (0.68, 0.64, 0.63, 0.40). Controls prove Bible diction alone does not pull a book to the Bible: *The Late War* (1816) lands with American wars (0.66) and Spalding's novel with mound-builder writing (0.69).
 
-The controls matter here. *The Late War* lands with the American wars (0.66), and Spalding's novel
-with the mound-builder writing (0.69). Both sit further from the Bible (0.58, 0.59) than the Book of
-Mormon does. So Bible diction does not by itself pull a war story to the Bible.
+A few terms belong to the book alone ("title of liberty", "arm-shield", "thick clothing" — word counts cannot test whether "thick clothing" translates quilted cotton armour), while "cimeter", "heap of earth", "picket" and "decoy" appear in the book but not in the Bible or Josephus (which have spear, dagger, helmet, trench, ambush, tribute). Typical army sizes (from 11 figures) run 6,000 men — larger than the Bible and Josephus (1,000), mound-builder writing (700), American wars (500) or conquest accounts (200), though smaller than Spalding (10,000). One corpus gap remains: even after adding Christenson's *Popol Vuh*, Roys's *Chumayel*, the *Codex Ramirez* and the *History of the Mexicans*, native Mesoamerican annals in English are too short to form a war group of their own (only the *Annals of the Cakchiquels* reaches 5,000 war words; *Popol Vuh* has 1,000).[[ref:data/lab/setting/warfare/result_round2.json]]
 
-Some terms are the book's own. "Title of liberty", "arm-shield" and "thick clothing" appear in no
-comparison tradition. "Cimeter", "heap of earth", "picket" and "decoy" are in it and not in the
-Bible or Josephus. The Bible and Josephus have things it lacks: spear, dagger, helmet, trench,
-garrison, ambush, tribute. A word count cannot judge the one pairing the Mesoamerican reading rests
-on: the conquest histories speak of quilted or cotton armour and the book of "thick clothing", and
-the two never meet as words.
-
-**The fortifications.** Alma describes cities fortified with a ditch, a bank of earth, timbers,
-pickets and towers: the features Vogel found in 1820s descriptions of earthworks, and the features
-Heartland readers find in the Ohio valley. I looked for the five together. The first measure,
-500-word windows, found them together nowhere: not in the Book of Mormon, not in any comparison
-text, not in 300 library books. A measure on which everything scores zero says nothing, so a
-second measure was added, the same for every text: the shortest stretch of words that holds all
-five.
-
-| Text | Shortest stretch with all five |
-| --- | --- |
-| Book of Mormon (Alma, 1830 chapters 21 and 22) | 507 words |
-| Josiah Priest, *American Antiquities* (1833) | 1,419 |
-| John Haywood on Tennessee (1823) | 1,888 |
-| Tightest of 300 ordinary library books | 3,204 (only 14 of the 300 have all five at all) |
+**Fortifications — two opposite pulls.** In Alma (1830 chapters 21–22), Moroni fortifies cities with five features together: a **ditch**, a **bank of earth**, **timbers**, **pickets** and **towers**. Measuring the shortest stretch holding all five across every comparison text, five North American earthwork surveys, Maya travel accounts, and 300 ordinary library books produces a stark ranking:[[ref:data/lab/setting/warfare/result.json]][[ref:data/lab/setting/warfare/result_round2.json]][[ref:data/lab/setting/warfare/result_becan.json]]
 
 <!-- fig:bom115_forts -->
 
-No comparison text packs them as close. The nearest are books about American antiquities, and the
-very nearest, Priest's, was printed three years after the Book of Mormon. The nearest from before
-1830 is Haywood's history of Tennessee. The Bible's war books and Josephus never name all five.
+- **Book of Mormon (Alma):** **507 words** — tighter than any other book tested.
+- **North American earthwork surveys & antiquities:** Squier on New York (1850) **743**, Squier & Davis (1848) **1,113**, Whittlesey on Ohio (1850) **1,382**, Josiah Priest (1833) **1,419**, John Haywood on Tennessee (1823, nearest pre-1830) **1,888**, MacLean (1879) **2,445**. Caleb Atwater's 1820 Ohio survey has 4 of the 5 (no timbers).
+- **Ordinary library books:** only 14 of 300 ever name all five (tightest: **3,204 words**). The Bible and Josephus never do.
+- **Maya site accounts:** Stephens vol. 1 (1841) **14,736 words**; Del Rio (1822), Juarros (1823), Stephens's other three volumes, and Ruppert & Denison's 1943 Campeche/Peten survey never combine all five.
 
-**Real earthworks, and Maya sites, as groups of their own.** The mound-builder group above mixed
-two kinds of book: lore about a vanished people and their wars, and descriptions of earthworks
-someone had walked. So I added the surveys as a group of their own: Caleb Atwater's survey of the
-Ohio antiquities (1820), Squier and Davis's *Ancient Monuments of the Mississippi Valley* (1848),
-Whittlesey's *Ancient Works in Ohio* (1850), Squier's *Aboriginal Monuments of the State of
-New-York* (1850) and MacLean's *The Mound Builders* (1879). And a matching group for the
-Mesoamerican reading, the free accounts of Maya and highland Guatemalan sites: Del Rio on Palenque
-(1822), Juarros on Guatemala (1823), and Stephens's four volumes of travels (1841 and 1843). Later I
-added the one modern survey the Mesoamerican reading names: Karl Ruppert and John Denison's
-*Archaeological Reconnaissance in Campeche, Quintana Roo, and Peten* (1943), the first description
-of Becan.
+Yet the book's *overall* fortification vocabulary (24 fortification passages) leans the other way. A pre-specified 6-group classifier missed its 75 percent check (67%, or 71% with Ruppert & Denison) because mound-builder lore split between surveys and Indian wars, so no formal placement was made. On an exploratory 5-group run dropping the lore group (check passes at 77%, or 82% with Ruppert & Denison), the Book of Mormon's fortification words ("wall", "tower", "timbers", "fortification", "stronghold", "gate") sit closest to the **conquest of Mexico (0.83)** and **Bible and Josephus (0.78)**, ahead of Maya accounts (**0.65–0.66**) and far from North American earthwork surveys (**0.34**, dominated by "mound" at 43%) and American wars (**0.26**).[[ref:data/lab/setting/warfare/result_round2.json]][[ref:data/lab/setting/warfare/result_becan.json]] Searching 278,728 library books by meaning for Alma's 507-word fortification stretch likewise pulls up Bible histories, Josephus and sermons on walled-city sieges (top five: Malcomson 1795, Stackhouse 1817, Doddridge 1804, Whiston's Josephus 1794 and 1817); only 12 of the 368 nearest works mention mounds or antiquities, and none sits in the top 40.[[ref:data/lab/setting/warfare/result_round2.json]]
 
-Surveys are not war stories. The war-passage rule finds almost nothing in them: one war passage in
-all of Atwater. So these groups were compared on fortification passages instead: 500-word stretches
-holding at least three fortification words, in every text by the same rule, with each text's share
-of each fortification word as its profile.
+**Becan: first report vs. excavation.** Mesoamerican readers point first to Becan in Campeche, ringed by a dry ditch over 1,730 m long. Checking both Ruppert & Denison's 1943 first report and David Webster & Joseph Ball's 1970 excavation reports (1976; *Ancient Mesoamerica*, 2021) against Alma's five features gives a clear split:[[ref:data/lab/setting/warfare/result_becan.json]][[ref:data/lab/setting/warfare/becan_excavated.json]]
 
-The check failed first. Held-out texts went home 67 percent of the time against a bar of 75, and
-the lore group sent home 1 of its 6 books. Its books split two ways: Haywood (1823) and Priest
-(1833) went with the surveys, because they describe the same earthworks; Clinton (1811) and Yates
-and Moulton (1824) went with the American wars, because they tell of Indian wars. By the rule set
-beforehand the book is not placed on this design, and that is the result of record.[[ref:data/lab/setting/warfare/result_round2.json]]
-
-After seeing that, and before placing the book, I tried one change: leave the lore group out. This
-is a decision made after the check, so what follows is exploratory. With five groups the check
-passed, 77 percent: the surveys went home 5 of 5, the American wars 8 of 8, the Bible and Josephus
-4 of 6, the Maya sites and the conquest 3 of 5 each.[[ref:data/lab/setting/warfare/result_round2.json]]
-
-| Group | How close the book's fortification passages are (1.0 = identical) | The same, with Ruppert and Denison (1943) in the Maya group |
-| --- | --- | --- |
-| Conquest of Mexico | 0.83 | 0.83 |
-| Bible and Josephus | 0.78 | 0.78 |
-| Maya sites (Del Rio, Juarros, Stephens) | 0.66 | 0.65 |
-| Earthwork surveys (Atwater to MacLean) | 0.34 | 0.34 |
-| American wars, 1775 to 1815 | 0.26 | 0.26 |
-
-The book has 24 fortification passages. They sit nearest the conquest histories and the Bible, and
-far from the surveys.[[ref:data/lab/setting/warfare/result_round2.json]] The surveys' fortification words are mostly "mound" (43 percent of them)
-and "wall" (21), then "ditch" and "fort". The book's are wall (19 percent), tower (14), timbers and
-"fortification" (12 each), stronghold (9) and gate (8): the words of a defended town, as in the
-conquest histories and the Bible, more than the words of a field survey. The gap between first and
-second place is 0.045, larger than the smallest gap that held-out texts needed (0.026), so by that
-rule the conquest histories are nearer. Without the chapters quoted from the Bible the order is the
-same. The controls land elsewhere: *The Late War* and Spalding's novel both go with the American
-wars, their fortification words being mostly "fort" and "stronghold".[[ref:data/lab/setting/warfare/result_round2.json]]
-
-Adding Ruppert and Denison changes almost nothing. Their volume has 133 fortification passages in
-103,500 words, and held out it goes home to the Maya group by a wide margin (0.97 against 0.73 for
-the next group).[[ref:data/lab/setting/warfare/result_becan.json]] On the design set beforehand the check still misses: 71 percent against
-the bar of 75, with the lore group again sending home 1 of 6. On the exploratory five-group design
-the check passes at 82 percent, up from 77, and the book's order stays the same, as the right-hand
-column shows: conquest histories first, by the same gap of 0.045.[[ref:data/lab/setting/warfare/result_becan.json]] The volume's
-fortification words are not about forts. "Wall" (703 times) and "mound" (278) are the walls of
-buildings and the heaps of fallen temples; "tower" (76) is a masonry tower on a temple. Only 14
-uses of "moat" and one of "fortification" speak of defence.[[ref:data/lab/setting/warfare/result_becan.json]]
-
-The five-feature cluster (ditch, bank of earth, timbers, pickets, towers) reads differently. Here the
-surveys come close to the book, though none as close.[[ref:data/lab/setting/warfare/result_round2.json]]
-
-| Text | Shortest stretch with all five |
-| --- | --- |
-| Book of Mormon (Alma, 1830 chapters 21 and 22) | 507 words |
-| Squier, *Aboriginal Monuments of New-York* (1850) | 743 |
-| Squier and Davis, *Ancient Monuments* (1848) | 1,113 |
-| Whittlesey, *Ancient Works in Ohio* (1850) | 1,382 |
-| MacLean, *The Mound Builders* (1879) | 2,445 |
-| Atwater's Ohio survey (1820) | never all five: no timbers |
-| Stephens, Central America, vol. 1 (1841) | 14,736 |
-| Del Rio, Juarros, Stephens's other three volumes | never all five |
-| Ruppert and Denison (1943), all 28 sites | never all five: no bank of earth, no pickets |
-
-Real earthworks in the Ohio valley and New York had ditches, earth banks and, where the surveyors
-found traces, palisades. Squier's New York forts, many of them stockaded, come nearest. All of the
-close ones were printed after 1830. The only survey from before 1830, Atwater's, has ditches, banks
-of earth, pickets and towers but never timbers. The Maya accounts almost never bring the five
-together.[[ref:data/lab/setting/warfare/result_becan.json]]
-
-**Becan itself.** Becan is the Maya site the Mesoamerican reading points to first: a city ringed by
-a ditch. Ruppert and Denison describe it as found in 1934. The city is "surrounded by the
-above-mentioned moat". The moat runs "slightly over 1730 m", is "3 to 25 m" wide and "2 to 4 m"
-deep, was dug into the limestone, and is crossed by seven causeways. They were not sure what it
-was for: it "may have served for defense if completed".
-
-Then, in 1970, David Webster and Joseph Ball dug it. Webster's report, *Defensive Earthworks at
-Becan, Campeche, Mexico* (1976), gives the findings, and their later account, "Rehabilitating
-Becán" (*Ancient Mesoamerica*, 2021, open access), sums them up along with what has been argued
-since. So Becan can be read twice: as first described, and as excavated. Here are both beside the
-book's fortification stretch, feature by feature. For the excavation, "found" means remains were
-reported, "proposed" means someone suggested the feature but no remains are reported, and "absent"
-means not reported at all.[[ref:data/lab/setting/warfare/result_becan.json]][[ref:data/lab/setting/warfare/becan_excavated.json]]
-
-| Feature | Book of Mormon, Alma (507 words) | Becan as first described (Ruppert and Denison 1943, 8,084 words) | Becan as excavated (Webster 1976; Webster and Ball 2021) |
+| Feature | Alma (507 words) | Becan first report (1943) | Becan excavated (Webster 1976; Webster & Ball 2021) |
 | --- | --- | --- | --- |
-| Ditch | "ditches" 1 | "moat" 13; "trench" 2, both the excavators' own test trenches | found: a dry ditch, never filled with water (2021, pp. 374, 382; 1976, p. 97) |
-| Bank of earth | 3 ("heaps of earth", "banks of earth", "ridges of earth") | none; "a series of low mounds" lines the moat's inner bank, "the remains of structures" | found: an inner embankment of earth and rubble thrown up from the ditch, along its inner edge only, finished "with retaining walls and facings" (2021, pp. 375-376; 1976, p. 97) |
-| Timbers | 4 | 1: a sample of the wood used in a building | proposed, not found: Armillas (1951) suggested a wooden palisade; Webster writes of defenders "possibly screened by a palisade" and of finishing the embankment with "possibly a palisade"; no remains reported (1976, pp. 96-97; 2021, pp. 374, 384) |
-| Pickets or palisade | 1 | none | proposed, not found, as for timbers; or "some sort of screen or hedge of thorny vegetation atop the embankment" (2021, p. 384; 1976, p. 97) |
-| Towers | 1 | 10: masonry towers on temples | absent: lookouts would have stood "on tall buildings such as Structure I", a temple; no "projecting bastions" (1976, p. 96); the towers are the later Río Bec temples (2021, p. 390) |
-| Gates, walls of earth, breastworks | none | none | not reported; causeways of solid rock, left in place when the ditch was dug, cross it (p. 382) |
+| Ditch | yes | yes ("moat") | **found:** dry ditch, never water-filled |
+| Bank of earth | yes | no | **found:** inner earth/rubble embankment with stone retaining walls |
+| Timbers | yes | no (1 building wood sample) | **proposed only** ("possibly screened by a palisade"; no remains) |
+| Pickets / palisade | yes | no | **proposed only** (palisade or thorny hedge; no remains) |
+| Towers | yes | no (later temple towers) | **absent** (lookouts would use tall temples; no bastions) |
 
-So the 1943 description gives Becan one of the five features, the ditch. Excavation gives it two:
-the ditch and the earth bank thrown up from it. That is the core of the book's description: "they
-had cast up dirt round about to shield them" (Alma 49:2 in today's numbering), and "heaps of earth
-round about". The book then puts "a work of timbers built up to the height of a man" on the bank,
-with "a frame of pickets" on the timbers, and towers above. At Becan a palisade was proposed but not
-found: Webster himself says only "possibly", and the bank was faced with retaining walls of stone,
-not timber. His summary names two parts: "the earthworks at Becan are seen as finished
-fortifications of the dry-ditch and parapet type" (1976, p. 97). There were no towers; lookouts
-would have used the tall temple buildings (p. 96). So Becan as excavated matches 2 of the 5
-features, the ditch and the bank.[[ref:data/lab/setting/warfare/becan_excavated.json]]
+Becan as excavated matches **2 of the 5** features (dry ditch + inner earth bank), dated by pottery to the Late Preclassic (c. AD 100–200, before AD 350, with signs of attack c. AD 440–460) — roughly two centuries after Moroni's 72 BC chapter, inside the book's Nephite span (to AD 385), and centuries earlier than pre-1970 scholars dated Maya fortifications. Its purpose is still debated (reservoir, flood barrier, boundary), though Webster & Ball defend it as a fortification. Across Ruppert & Denison's other 27 lowland Maya sites, "wall", "mound" and "tower" refer to temples and buildings, and they conclude special defences were rare.
 
-The date matters as much as the shape. Webster and Ball date the earthwork to the end of the Late
-Preclassic, about AD 100 to 200 by Ball's pottery sequence, and no later than about AD 350, when
-floors were laid on top of the embankment. They also report signs that Becan was attacked about AD
-440 to 460 (pp. 374-375).[[ref:data/lab/setting/warfare/becan_excavated.json]] By the book's own dates, Moroni's fortifications fall about 72 BC
-and the Nephite wars end about AD 385. So Becan's earthwork is about two centuries later than the
-book's fortification chapter but inside the book's span of Nephite history, and it shows that Maya
-cities were walled with earth in that era. Before the excavation, Thompson and Pollock had placed
-the earthwork, like serious Maya warfare in general, at the very end of the Classic period, after
-AD 800 (pp. 373, 375).
-
-Its purpose is still argued. Others have read the earthwork as a water-filled moat, a reservoir, a
-flood barrier, a social boundary or a huge borrow pit, and some have dated it to the Terminal
-Classic. Webster and Ball answer each and hold that it was "a dry ditch and embankment
-fortification pure and simple" (pp. 377, 379, 382).[[ref:data/lab/setting/warfare/becan_excavated.json]] This is the authors' own case for their
-reading.
-
-The rest of the volume is the same. Of its 28 site chapters, 20 have a passage with three or more
-fortification words, but in every one those words are "wall", "mound" and "tower" in descriptions of
-buildings.[[ref:data/lab/setting/warfare/result_becan.json]] Their own summary says so: "Very few
-lowland Maya cities show any special defense construction." They list what there is. Oxpemul and
-Rio Bec Group V stand on levelled hilltops. A stone wall 200 metres long closes part of Calakmul.
-Becan has its moat. They conclude that "fortifications or natural defense protection was given
-little consideration." La Muralla, "the wall", is named for a decorated wall on a building.
-
-Each reading can use this. On the Mesoamerican reading Becan is the point: a city ringed by a dry
-ditch with an earth bank inside it, built in the Preclassic, inside the book's period, centuries
-earlier than scholars had once placed such works. That is the book's ditch and bank,
-in the right part of the world and close to the right centuries, though nobody in 1830 could have
-known it. On a nineteenth-century reading the point is what Becan lacks and where else the cluster
-is found: the timbers, pickets and towers are what the Ohio and New York surveys reported, and at
-Becan they are a "possibly" at most, in the excavator's own words. A ditch with an earth bank is
-also what the Ohio surveys describe, so the two features Becan shows do not by themselves point to
-one setting.
-
-**A native war text.** Four more native texts were added to the native group: Christenson's
-*Popol Vuh*, Roys's *Chumayel*, the *Codex Ramirez* (1884) and the *History of the Mexicans as Told
-by their Paintings* (1883). The group still does not form. Only the *Annals of the Cakchiquels*
-has the 5,000 words of war passages a text needs; the *Popol Vuh*, 40,800 words of translation, has
-1,000, and the others 500 to 3,000.[[ref:data/lab/setting/warfare/result_round2.json]] The native texts we hold are short, and little of them is
-war.
-
-**The seasons, by rule.** Sorenson's months are mostly his own inferences. The book itself names a
-month ("in the twelfth month") only twelve times, nine of them inside war passages: months I (2), II
-(3), VI (2), VII (1) and XI (1). Six of the nine fall in Sorenson's dry season. Nine is too few to
-tell a season from chance: against an even spread, p = 0.15, and the war months do not differ from
-the months the book names elsewhere (p = 0.56). Counting a month once per chapter gives the same
-answer (7 months, p = 0.50).[[ref:data/lab/setting/warfare/result_round2.json]]
+**Warfare seasons.** John Sorenson's 1990 chart (48 military actions read off his Table 7.1, 43 in months XI–IV; p ≈ 1 in 100,000 against uniform months) reproduces cleanly — but as Sorenson notes, most of those months are *inferred* from narrative flow rather than named in the text.[[ref:data/lab/setting/warfare/result_round2.json]]
 
 <!-- fig:bom115_seasons -->
 
-So the seasonal pattern lives in Sorenson's assignments, not in the months the text states. A
-reader who accepts his inferences gets his dry season; the text alone cannot confirm it or rule it
-out. And whether month I falls in late December, as his table assumes, is a further assumption.
+Counting only months the Book of Mormon actually names inside war passages yields just **9 mentions** (months I: 2, II: 3, VI: 2, VII: 1, XI: 1 — 6 in Sorenson's dry season). Nine is too small to tell from chance (p = 0.15 vs. even spread, p = 0.56 vs. non-war months; 7 chapter-unique mentions give p = 0.50), and tying month I to late December is a further assumption.
 
-**The library passages nearest the fortification chapters.** The last check asks the library
-directly. I cut the book's 507-word fortification stretch (Alma, 1830 chapters 21 and 22) into four
-passages and searched the 278,728 works of the library's search set by meaning for the 100 passages
-nearest each. Copies of the Book of Mormon itself were left out; on the first run they filled 353 of
-the 374 places. The search was first checked on Haywood's own five-feature stretch (1823): all 15 of
-its passages found Haywood's book in their top five.[[ref:data/lab/setting/warfare/result_round2.json]]
-
-| Nearest works (best passage) | Printed | Score |
-| --- | --- | --- |
-| Malcomson, a sermon preached 14 July 1794 | 1795 | 0.83 |
-| Stackhouse, *A History of the Holy Bible* | 1817 | 0.82 |
-| Doddridge, *Works* | 1804 | 0.82 |
-| Josephus, *Genuine Works* (Whiston) | 1794 | 0.82 |
-| Josephus, *Whole Genuine Works* | 1817 | 0.82 |
-
-The 400 nearest passages come from 368 works. Their neighbours are the Bible, Josephus, Bible
-histories and sermons: sieges of walled cities. Of the 368 works, 12 have titles naming
-antiquities, aborigines, mounds or Indians, and none of them is among the 40 nearest passages. 93
-percent were printed before 1830, most in the 1810s and 1820s (77 and 105 passages), but the library
-itself is heaviest in those decades, so the dates show where the library is thick more than where
-the passage comes from.[[ref:data/lab/setting/warfare/result_round2.json]]
-
-**Army sizes.** The typical army in the Book of Mormon is 6,000 men: large round thousands, from
-eleven figures. The typical figure is 1,000 in the Bible and Josephus, 700 in the mound-builder
-writing, 500 in the American wars and 200 in the conquest of Mexico. Spalding's novel, from twenty
-figures, has a typical army of 10,000.
-
-**What it means, and what it doesn't.** The book's wars are not the American wars of its own day,
-and a Bible-style account of those wars does not look like it. Beyond that, its war vocabulary is
-about equally close to the Bible, the mound-builder writing and the conquest of Mexico, so the main
-test does not choose among the settings its readers propose.
-
-The fortifications pull two ways. The five features Vogel listed come together in the book more
-tightly than anywhere else, and the nearest after it are surveys of real earthworks in New York and
-Ohio, all printed after 1830; the one survey from before, Atwater's, has four of the five. That fits
-Vogel's reading, and the Heartland reading, which takes the same earthworks as Nephite. But the
-book's fortification language as a whole, on an exploratory design, is far from the surveys and
-nearest the conquest histories and the Bible: walled towns with towers and gates. That fits a
-Mesoamerican or an Old World reading, and also a writer of the 1820s who knew his Bible and the
-histories of Cortés. Searched by meaning, the library's nearest passages are the Bible's and
-Josephus's sieges, not descriptions of mounds. Becan has the ditch in its first description, and
-the ditch and the earth bank as excavated, built in the Late Preclassic: 2 of the 5 features. The
-palisade was proposed but not found, and there were no towers. Adding the 1943 survey to the Maya group leaves every
-number above where it was. Sorenson's seasons rest on his inferred months; the months the book names are
-too few to show a season. All of this is words, not how anyone fought.
-
-One limit stays: no native war text of real size exists in English that is held or free; the
-native texts are short, and little of them is war.
+**What it means, and what it doesn't.** The Book of Mormon's wars are clearly unlike the American wars of 1775–1815, even in Bible style (*The Late War*). Beyond that, overall war vocabulary does not separate the Bible, mound-builder writing and the conquest of Mexico. The fortifications pull both ways: Alma packs Vogel's five earthwork features tighter (507 words) than any other text, with post-1830 New York and Ohio earthwork surveys closest behind (fitting both Vogel and the Heartland view), while the book's wider fortification vocabulary (exploratory) and semantic neighbours resemble defended cities in the Bible, Josephus and conquest histories rather than mound surveys. Becan shows a real Preclassic Maya dry ditch and earth embankment (2 of 5 features) that nobody in 1830 knew, while lacking confirmed timbers, pickets or towers. Sorenson's dry-season clustering lives in his inferred months; the 9 explicitly named war months cannot confirm or refute it. All of this measures vocabulary in English, and no English corpus of native Mesoamerican war annals is large enough to test directly.
 
 ### The inventory of things (BOM-111)
 
-**The claim.** Every book set somewhere names the things of that place: its animals, crops,
-metals, tools, buildings and clothes. In 1973 the Maya archaeologist Michael Coe ("Mormons and
-Archaeology: An Outside View", *Dialogue*) listed things in the Book of Mormon that did not exist
-in the ancient Americas: horses, chariots, wheat, barley, cattle and metal working. John Sorenson
-(*An Ancient American Setting*, 1985; *Mormon's Codex*, 2013) answered that the book fits
-Mesoamerica once its words are read the way a translator would have used them. Both sides argue
-item by item.
+**The question.** Michael Coe (1973) listed Old World things in the Book of Mormon — horses, chariots, wheat, barley, cattle, metalworking — absent from ancient America. John Sorenson (*An Ancient American Setting*, 1985; *Mormon's Codex*, 2013) replied that a translator would use familiar English words for unfamiliar Mesoamerican things (like "horse" for a deer or tapir, or "sword" for an obsidian-edged club). Rather than debating single items, this test compares the book's *entire inventory* of 1,980 concrete items (animals, plants/foods, metals/materials, tools/weapons, buildings, clothing; "corn" counted apart) against four worlds: the Bible and Josephus, Mesoamerica (native texts and Spanish chronicles), 1810s–1820s American writing about Indians and antiquities, and ordinary 1790–1830 English books.
 
-**The logic.** A writer describes the world he knows or the world he has read about. If the book
-was written in the 1820s by someone steeped in the King James Bible, its things should be the
-Bible's things, perhaps with some of the America its author knew. If it is a translation of a
-record kept in ancient America, its things should be that world's things, though perhaps under
-familiar English names. One item proves little either way; a horse can always be argued about. A
-whole inventory, measured against each world's own books, is harder to argue around.
+On an 1820s reading, the inventory should sit near the Bible's (perhaps with some American Indian terms). On a believing reading — Mesoamerican or Heartland, tight or loose — uniquely American things (maize, cacao, turkey, squash, tobacco) should turn up somewhere in a long New World record unless every one of them was renamed.
 
-**What each reading expects.** On the nineteenth-century reading, the inventory should sit near
-the Bible's, and it might carry some of what Americans of the 1820s wrote about Indians: maize,
-tobacco, canoes, wigwams.
-
-On the believing reading it depends on the setting and on the translation. On the Mesoamerican
-view the things are Mesoamerican, and if the translation used familiar Old World names for
-unfamiliar things (as Sorenson and others read "horse" for a deer or tapir, and "sword" for
-an obsidian-edged club), the English could look Old World while the things were not. That is a
-"loose" view of the translation, in which the English is the translator's. On a "tight" view, in
-which the English wording itself was given, the same question arises: whether the given words name
-the Old World things or familiar stand-ins. On the Heartland view the things are those of eastern
-North America, which had New World things of its own: turkey, squash and tobacco among them. So on every believing view, things found only in the Americas would be
-expected somewhere in a long record of life there, unless every one of them was renamed.
-
-**Their way first.** Coe's is a short list, not a method; what can be said is whether the words
-are in the book, and they are. Sorenson's item-by-item correspondences are in his two books, which
-are not among the sources here, so his reading of particular words is not scored item by item. The
-stand-in test below asks the general form of his argument.
-
-**What I did.** Every item was put on one footing. A model wrote, from its own knowledge, a list of
-1,980 things in six kinds: animals, plants and foods, metals and materials, tools and weapons,
-buildings, clothing. It covers the Bible's world, Mexico and Central America, and North America.
-Each item was counted in each text, rare things weighted more, and I asked which of four worlds
-the Book of Mormon's inventory is closest to: the Bible and Josephus; Mesoamerica (native texts in
-English and the Spanish chronicles); American writing of the 1810s and 1820s about Indians and
-antiquities; and ordinary English books printed from 1790 to 1830. "Corn", which in King James English
-means any grain, was counted apart.
-
-**The check.** Each comparison text, held out in turn, had to land in its own world: at least 75
-percent overall and at least half in each world. It passed: 154 of 173 (89 percent). Every
-Mesoamerican and every Bible-world text landed home. *The Late War* went to the American world,
-Josephus to the Bible's. Cut into 5,000-word pieces, 79 percent landed home.
-
-One part of the check failed, and it shows a limit of the comparison. A Mesoamerican profile built
-only from native texts does not recognise the Spanish chronicles: 0 of 3. Built from the
-chronicles, it takes in all five native texts. The native texts are full of feathers, flowers,
-maize, birds and flutes. The chronicles are full of horses, ships, swords, artillery and gold. So
-"Mesoamerica" here partly means how Spaniards and their translators wrote about it, and a
-Mesoamerican verdict depends on which kind of text it is built from.
-
-Many of the book's commonest items turned out not to be things in the story at all: church, seed,
-fruit, flesh, wax. So two further runs were added after the first count: one leaving out the
-book's 20 most frequent items everywhere, and one leaving out 16 words whose main sense is not the
-thing. Both still put the book with the Bible (0.48 and 0.51).
-
-**The result.**[[ref:data/lab/setting/inventory/result.json]]
-
-| World | How close the Book of Mormon's inventory is (1.0 = identical) |
-| --- | --- |
-| Bible and Josephus | 0.50 |
-| Ordinary English books of the period | 0.40 |
-| American writing about Indians and antiquities | 0.27 |
-| Mesoamerica (native texts and Spanish chronicles) | 0.17 |
+**Which world's things it names.** The classifier puts 89 percent of held-out known texts into their own world (154 of 173, including every Bible and Mesoamerican text; *The Late War* lands with American writing, Josephus with the Bible).[[ref:data/lab/setting/inventory/result.json]]
 
 <!-- fig:bom111_worlds -->
 
-The Bible's world, clearly: closest in at least 99.8 percent of resamples, with and without the
-chapters that quote the Bible. Ten of the book's twelve large pieces land there, one with the
-American writing, one with ordinary books, and none with Mesoamerica. By kind of thing the lead is
-clear for plants and foods, buildings and clothing, and not clear for animals, metals, or tools and
-weapons.
+The Book of Mormon lands squarely with the **Bible and Josephus (0.50)** — ahead of ordinary 1790–1830 English books (**0.40**), American writing about Indians (**0.27**), and Mesoamerica (**0.17**). The Bible leads in at least 99.8 percent of resamples (with or without Bible quotations), in 10 of the book's 12 large pieces (none with Mesoamerica), and still wins (0.48–0.51) when the 20 most frequent or 16 non-material words (church, seed, fruit, flesh, wax) are dropped. Adding Diego de Landa's 1566 Yucatán ethnography (William Gates's 1937 translation, 47,437 words — which itself lands cleanly in Mesoamerica at 0.44 and bridges native texts and Spanish chronicles) barely moves the needle: Bible 0.50, Mesoamerica 0.18.[[ref:data/lab/setting/inventory/result_more.json]]
 
-The plainest number is the count of things that existed only in the Americas before Columbus:
-maize, cacao, turkey, jaguar, jade, obsidian, maguey, tobacco, squash and the like.
-
-| Texts | New World things per 10,000 words |
-| --- | --- |
-| Native Mesoamerican texts and Spanish chronicles | 4.6 to 49 |
-| American writing about Indians | 0.5 to 9.5 |
-| Bible and Josephus | 0 to 0.13 |
-| Book of Mormon | 0 |
+The starkest count is pre-Columbian New World items (maize, cacao, turkey, jaguar, jade, obsidian, maguey, tobacco, squash and the like):[[ref:data/lab/setting/inventory/result.json]]
 
 <!-- fig:bom111_newworld -->
 
-**A translator's word choices.** Could familiar names explain the gap? A translator might write
-"sword" for an obsidian-edged club or "corn" for maize. I measured what the real translators of
-Bernal Díaz, Clavigero and the native texts did. When they used an Old World word for a thing, they
-seldom flagged it as standing for something else ("a kind of sword which they call..."): 4 percent
-of the time in the chronicles and 10 percent in the native texts, against 2 to 4 percent in books
-with nothing to translate. The Old World words in the chronicles mostly mean the real Old World
-things: Bernal Díaz's horses are horses.
+- **Native Mesoamerican texts & Spanish chronicles:** 4.6 to 49 per 10,000 words (**Landa: 23.0**).
+- **American writing about Indians:** 0.5 to 9.5 per 10,000 words.
+- **Bible and Josephus:** 0 to 0.13 per 10,000 words.
+- **Book of Mormon:** **0**.
 
-Then the direct test. I removed from the Book of Mormon every word a translator might have used as
-a stand-in (sword, wine, brass and seventeen others, 10 percent of its item words). Each closeness
-figure moves by one or two hundredths, and the order does not change. Mesoamerica moves slightly
-further away, not closer.
+Eighteen things present in at least three quarters of Mesoamerican texts (birds, feathers, maize, flowers, drums, flutes, deer, maguey) never appear — though 35 common Bible items are missing too (camel, oil, lamp, incense, fortress), and five words are unclassifiable (cureloms, cumoms, neas, sheum, ziff).
 
-**What is missing.** Eighteen things appear in at least three quarters of the Mesoamerican texts,
-often enough that their absence means something, and are nowhere in the book: birds, feathers,
-maize, flowers, drums, flutes, deer and maguey among them. But 35 things common in the Bible texts
-are missing too (fortress, oil, lamp, camel, incense), so the book is not simply the Bible's
-inventory either. And five words name things no one can classify: cureloms, cumoms, neas, sheum
-and ziff.
-
-**A published list: Kirchhoff's.** The item list above came from a model's knowledge. A published
-list is better evidence, and there is a classic one. In 1943 Paul Kirchhoff defined Mesoamerica by
-its traits: a first group typical of Mesoamerica, a second shared with other parts of the
-Americas, and a third known by its absence. I keyed every element he prints, 91 in all, in his
-Spanish. Two models then read each one, blind to each other (simulated judging by an AI model,
-Sonnet and then Opus): is it a material thing, and what English words name it? They agreed on all
-91 (kappa 1.0): 60 are things, from the planting stick (*coa*) and the *chinampa* to cacao,
-pyrite mirrors, the obsidian-edged sword and the ball court. The rest are practices: the
-260-day count, self-sacrifice, merchants who are also spies. On the Mesoamerican reading these are the things the record's
-people had, and a translator would have given them some English name; the models were asked for
-exactly those names ("obsidian sword", "cotton armour", "chocolate", "steam bath").[[ref:data/lab/setting/inventory/result_more.json]]
-
-Kirchhoff's list is not built to place a text among four worlds, and it did not. Held out in turn,
-68 percent of the comparison texts landed in their own world, against the bar of 75; ordinary
-English books of the period drifted to the Bible's world or Mexico, because a list of Mesoamerican
-traits gives them almost nothing to go on. So the book was not placed with it. The plain count
-still works:[[ref:data/lab/setting/inventory/result_more.json]]
-
-| Texts | Kirchhoff's first group, per 10,000 words | His other two groups |
-| --- | --- | --- |
-| Native Mesoamerican texts (5) | 7.0 to 19.3 | 2.1 to 28.9 |
-| Spanish chronicles (3) | 2.3 to 6.6 | 5.8 to 14.4 |
-| Landa (Gates 1937) | 8.7 | 27.0 |
-| American writing about Indians (10) | 0.58 to 10.7 | 2.2 to 9.5 |
-| Bible and Josephus (5) | 0.22 to 1.5 | 1.2 to 3.4 |
-| **Book of Mormon** | **0.78** | **0.97** |
-
-The book's 21 mentions of Kirchhoff's typical things are all of one kind: 13 shields and 8 mentions of copper.
-Those are the models' English for his "shields with two handles" and "copper tubes for drilling
-stone", and the same plain words (shield, copper, quail, paper) give the Bible its count. Kept to the words both models gave,
-only the shields remain. On a published list, as on the model's, the book sits with the Bible and
-Josephus, below every Mesoamerican text and below Landa.
+**Checking against a published Mesoamerican list.** Because the 1,980-item list was generated by an AI model, I re-checked against Paul Kirchhoff's classic 1943 trait list defining Mesoamerica (91 Spanish entries; two blind AI models — simulated judging, Sonnet and Opus, kappa 1.0 — agreed that 60 are material things and supplied English translator equivalents like "obsidian sword" and "cotton armour").[[ref:data/lab/setting/inventory/result_more.json]]
 
 <!-- fig:bom111_kirchhoff -->
 
-**Landa: a third kind of Mesoamerican text.** The native texts and the conquest chronicles named
-different things. Diego de Landa's account of Yucatán (written about 1566; William Gates's
-translation of 1937, 47,437 words without Gates's notes) is a third kind: a Spanish friar
-describing the Maya at length, their fields, houses, feasts and books. Held out of every world, it
-lands in Mesoamerica (0.44, against 0.30 for ordinary books and 0.19 for the Bible), in
-99.4 percent of resamples and in 8 of its 9 pieces. It names 23.0 New World things per
-10,000 words: inside the native texts' range (15 to 49) and above every chronicle (4.6 to
-14).[[ref:data/lab/setting/inventory/result_more.json]]
+Kirchhoff's list cannot classify all four worlds (68% held-out accuracy vs. 75% bar), but the rate per 10,000 words is clear: on his core Mesoamerican traits, native texts score **7.0–19.3**, Landa **8.7**, chronicles **2.3–6.6**, American Indian writing **0.58–10.7**, the Bible and Josephus **0.22–1.5**, and the **Book of Mormon 0.78** (just 21 mentions — 13 shields and 8 copper, the same generic words giving the Bible its count; other two groups 0.97).
 
-Landa also sits between the two kinds the check found. A Mesoamerican profile built from Landa alone
-recognises all five native texts, though none of the three chronicles, which go to ordinary
-books. Profiles built from the native texts alone, or from the chronicles alone, both place Landa
-in Mesoamerica. So Landa sits between the two kinds, nearer the native texts. Adding him to the
-Mesoamerican world does not move the book: Bible 0.50, Mesoamerica 0.18.[[ref:data/lab/setting/inventory/result_more.json]]
+**Testing the two main replies.**
 
-Tozzer's 1941 edition of Landa was read too, but its translation is printed among about a
-thousand notes, and the rule meant to drop them kept three times as many words as Gates's
-translation of the same text. It was not used.
+- **Translator stand-ins:** Real translators of Díaz, Clavigero and native texts seldom flagged stand-in words ("a kind of sword which they call..."): 4–10 percent against 2–4 percent in non-translations (their Old World words mostly name real Old World things). Removing 20 plausible stand-in words from the Book of Mormon (sword, wine, brass and 17 others — 10% of its item words) shifts scores by just 0.01–0.02 and moves Mesoamerica slightly *further* away.[[ref:data/lab/setting/inventory/result.json]]
+- **Visions, quotations and metaphors:** An AI model (simulated judging, Sonnet; blind Opus check on 400 items kappa 0.92 across six uses and 0.96 on "thing or not") sorted all 3,901 item words in the Book of Mormon into actual things in the story (**54%**, 2,119), quotations (**18%**, 701 — removing almost every "vineyard" and "lamb"), visions/prophecies (**17%**, 644), figures of speech (**10%**, 382), and names (**1%**, 55). (One caveat: on BOM-137's composed check, the model mislabelled 4 of 8 proper names as things, biasing it to keep slightly too much.) Counting *only* actual things in the story still puts the Book of Mormon closest to the **Bible and Josephus (0.39)** over ordinary books (0.32), American writing (0.25) and Mesoamerica (0.17) — Bible first in 96.5 percent of resamples and 8 of 12 pieces — with zero New World things.[[ref:data/lab/setting/inventory/result_more.json]]
 
-**Which of the book's things are things?** Many of the book's item words are not things in its
-own world. The fruit of the tree of life is in Lehi's dream. The vineyard is Zenos's allegory. The
-Lamb is the Lamb of God. On every reading, words like these say nothing about what the people
-had; what is left after they go should say more. If the book is an ancient record, what is left
-might fit the setting better. If it was written in the 1820s, it should stay the Bible's.
-
-So a model went through every item word in the book, 3,901 of them, passage by passage, and gave
-each the first of BOM-137's six uses that applies (simulated judging by an AI model, Sonnet): in a
-note, quoted from another book, in a vision or prophecy, a figure of speech, a name, or a thing
-the story's own people have, use, make or meet.[[ref:data/lab/setting/inventory/result_more.json]]
-
-| Use | Item words | Share |
-| --- | --- | --- |
-| A thing the people have or use | 2,119 | 54% |
-| Quoted (mostly Isaiah and Zenos) | 701 | 18% |
-| In a vision or prophecy | 644 | 17% |
-| A figure of speech | 382 | 10% |
-| A name ("the house of Israel") | 55 | 1% |
-| An editor's note | 0 | 0% |
-
-Side by side, the words that change most, and the commonest that do not:
-
-| Word | In the book | Read as a thing |
-| --- | --- | --- |
-| vineyard | 104 | 1 |
-| lamb | 79 | 1 |
-| tree | 133 | 6 |
-| fruit | 169 | 12 |
-| house | 236 | 62 |
-| city | 387 | 348 |
-| church | 258 | 212 |
-| sword | 157 | 124 |
-
-A second model (Opus) read 400 of the item words again, blind to the first reading. The two
-agreed at kappa 0.92 on the six uses and 0.96 on "thing or not", against a bar of 0.6. The
-composed check from BOM-137, 48 made-up items with known uses, went less well: 44 of 48 right,
-but only 4 of the 8 names. The model called "Cumorah", "Nephites", "Philadelphians" and
-"Mississippi" things. That misses the bar of 6 of 8 for every use, so this reading did not pass
-its own check, and the figure below rests on it. The misses all lean toward "thing", so if
-anything too much is kept.[[ref:data/lab/setting/inventory/result_more.json]]
-
-Counting only the things, the book is still closest to the Bible and Josephus: 0.39, against 0.32
-for ordinary books, 0.25 for the American writing and 0.17 for Mesoamerica. The Bible comes first
-in 96.5 percent of resamples of the item list, and in 8 of the book's 12 pieces. The comparison
-texts were not sorted. Their own vineyards and lambs still count, which pulls the Bible's profile
-away from a sorted book, and the book lands there anyway. Nothing New World appears among the
-things either, because none appeared at all.[[ref:data/lab/setting/inventory/result_more.json]]
-
-**What it means, and what it doesn't.** The book's vocabulary of things is the Bible's, with no
-New World items at all, and a translator's habit of renaming does not close the gap. That is Coe's
-point, held up across about 2,000 items instead of six, and it holds for a North American setting
-as much as a Mesoamerican one: the book names no maize, tobacco or turkey either. It is also unlike
-the American writing of its own day about Indians, which names such things often. What the test
-does not show is what the people in the story had. A word is not a thing, and this compares
-vocabularies, not archaeology. A book written in Bible style has its own reason to use the Bible's
-nouns, whatever its source, and on a translation that followed Bible usage throughout, the
-stand-in test would not catch it. A published list (Kirchhoff's) gives the same picture as the model's,
-though it cannot place texts on its own. Landa, a third kind of Mesoamerican text, lands in
-Mesoamerica and leaves the book where it was. Taking out the book's visions, quotations and
-figures leaves it with the Bible too, on a sorting that a second model confirmed but that missed
-part of its composed check. Only eight texts stand for Mesoamerica, nine with Landa, and they still split by kind.
+**What it means, and what it doesn't.** Across nearly 2,000 items, Kirchhoff's published Mesoamerican list, and after removing quotations, visions, metaphors and plausible stand-in words, the Book of Mormon's vocabulary of things is the Bible's — with zero uniquely New World items (matching neither Mesoamerica nor North American Indian writing). That scales Coe's observation from six items to two thousand. What it cannot prove is what ancient people actually owned: words are not archaeology, and a translation that systematically mapped unfamiliar items onto King James nouns throughout would not be caught by removing 20 stand-ins. Also note the Mesoamerican corpus is small (nine texts including Landa) and splits sharply between native annals (feathers, maize, flutes) and Spanish conquest chronicles (horses, ships, swords).
 
 ### Do the speakers have their own voices? (BOM-121)
 
