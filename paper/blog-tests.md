@@ -4781,98 +4781,28 @@ apart.
 
 ### Does it read like a translation? (BOM-102)
 
-**The claim.** The Book of Mormon presents itself as a translation. Its first writer, Nephi, says he
-writes in "the language of the Egyptians" with "the learning of the Jews" (1 Nephi 1:2), and its
-last, Moroni, says the record is in a "reformed Egyptian" and that its writers would have used
-Hebrew if their plates had had room (Mormon 9:32-33). Translations often keep traces of their
-source. A literal translation from Hebrew can keep Hebrew word order and Hebrew idioms that English
-would not produce on its own.
+**The claim.** The Book of Mormon presents itself as a translation from a record written in "reformed
+Egyptian" with "the learning of the Jews" (1 Nephi 1:2; Mormon 9:32-33). That yields two claims: a
+broad one (the prose reads like a translation) and a narrow one made by John Tvedtnes (1970, 1991),
+Donald Parry (2002), Daniel Peterson (2002), and Royal Skousen (1994) — that it carries Hebrew turns
+of phrase such as "plates of brass", "dreamed a dream", "and it came to pass", and Skousen's
+strongest case, "if ye will ..., and ye shall ...", with "and" where English puts "then".
 
-Two versions of the claim follow from that. The broad one: the book reads like a translation,
-whatever the source. The narrow one, made by John Tvedtnes (1970, 1991), Donald Parry (2002),
-Daniel Peterson (2002) and Royal Skousen (1994): it has particular Hebrew turns of phrase. "Plates
-of brass" for "brass plates". "Dreamed a dream". "And it came to pass". And the one Skousen stresses
-most: sentences of the shape "if ye will ..., and ye shall ...", with "and" where English puts
-"then". He found these in the earliest manuscript and showed they were edited out of later
-editions.
+**Why it would matter, and the catch.** Hebrew constructions that English does not produce on its own
+would point to a Hebrew-like source. The catch is the King James Bible. It was translated quite
+literally from Hebrew, so it already puts most of these turns of phrase in front of every 1820s
+reader — and 1820s Americans wrote whole books in Bible style (*The Late War*, *First Book of
+Napoleon*) with no Hebrew behind them. Any test that cannot tell those imitations from real
+translations measures Bible style, not translation.
 
-**Why it would matter, and the difficulty.** If the English carries Hebrew constructions that an
-English writer would not produce, that points to a Hebrew-like original behind it. The difficulty
-is the King James Bible. It was translated from Hebrew quite literally, so it is full of these
-constructions already, and every American writer of 1829 knew it. In the decades before the Book of
-Mormon, several Americans wrote whole books in Bible style on purpose: *The Late War* (1816), a
-history of the War of 1812; *The First Book of Napoleon* (1809); and others. None had a Hebrew
-original. A test that cannot tell those books from real translations detects Bible style, not
-translation.
+**What each reading expects.** On a "tight" believing view (word-for-word English given to Joseph
+Smith), the book could keep Hebrew structures even where the King James smoothed them away. On a
+"loose" believing view, or an 1820s composition reading, the English should carry King James idioms
+— sometimes more heavily than the Bible, as imitators often do — without non-King-James Hebrew
+structures. Only features the King James Bible *dropped* can separate the two readings.
 
-**What each reading expects.** For readers who take the book as an ancient record translated by the
-gift of God, it depends on how the English came about. On the "tight" view, which Skousen holds,
-Joseph Smith read off an English text given word for word. If that text rendered a Hebrew-like
-original closely, it could keep Hebrew constructions, including ones the King James translators
-smoothed away. On the "loose" view, he put the ideas into his own words, and any Hebrew would come
-through his Bible-shaped English. Then the book would look much like King James English.
-
-For readers who take the book as written in the 1820s, the author was writing in Bible style. He
-would have the King James constructions, perhaps more of them than the Bible, as imitators often
-do, and he would not have Hebrew constructions that the King James does not have.
-
-So the features that could tell these apart are the ones the King James Bible does *not* carry.
-Features it does carry are expected on every reading.
-
-**First design: two parts.** The broad part was a classifier. It was trained on 695 books that the
-library catalogue marks as translations and 1,387 written in English, and it learned from common
-words and sentence shape. To pass, it had to separate unseen translations from unseen originals; it
-had to call four known translations translations (the King James Bible, Sale's Koran, Whiston's two
-Josephus books); and it had to *not* call most of the Bible-style imitations translations.
-
-The narrow part was ten rules, one for each claimed construction. A rule was kept if its
-construction is at least twice as common in the King James Old Testament as in ordinary prose of the
-period.
-
-**The check, and what failed.** The classifier separated the two kinds well: given an unseen
-translation and an unseen original, it ranked the translation higher 88 percent of the time, and at
-its cut-off it got about 80 percent of each right. But no version did all three things at once. As
-built, it called all four known translations translations, but it also let most imitations through.
-It scored *The Late War* as more of a translation than the King James Bible. Trained only on books
-whose catalogue record names the source language, it pushed every imitation below the line, but it
-pushed both Josephus translations below the line too. The check missed both ways, so the book was
-not scored on "reads like a translation". What the classifier had learned was something the
-imitators share with translations: an old, formal style.
-
-The narrow part ran. Seven of the ten rules passed. Three did not, if-and among them: the King James
-Old Testament uses if-and no more often than ordinary prose, so the rule had nothing to stand on.
-Per 10,000 words:
-
-| Construction | Book of Mormon | King James Old Testament | Highest Bible-style imitation | Other translations from Hebrew | Ordinary prose |
-| --- | --- | --- | --- | --- | --- |
-| "it came to pass" | 59.3 | 8.7 | 38.8 | 0.6 | 0.1 |
-| "of" + material ("rod of iron") | 2.8 | 5.7 | 4.7 | 1.3 | 1.0 |
-| "dreamed a dream" kind | 0.36 | 0.54 | 1.36 | 0.07 | 0.05 |
-| "by the hand of", "from before" | 4.5 | 3.6 | 4.2 | 0.5 | 0.1 |
-| "and ... and ... and" | 13.3 | 18.2 | 47.1 | 1.6 | 2.4 |
-| "his ... and his ... and his" | 11.9 | 9.1 | 19.1 | 1.7 | 1.2 |
-| "because that" | 1.2 | 0.25 | 0.64 | 0.02 | 0.06 |
-
-<!-- fig:bom102_constructions -->
-
-On four of the seven, some imitator with no Hebrew in front of him uses the construction as much as
-the Book of Mormon does, or more. On the other three ("it came to pass", the compound prepositions,
-"because that") none quite does.
-
-The fifth column matters most. Nine other translations from Hebrew, made between 1783 and 1819
-(Lowth's Isaiah, Blayney's Jeremiah and others), barely use any of these. So they are not what
-happens when Hebrew is put into English. They are what happens in the King James Bible's English in
-particular. The Book of Mormon uses four of them more than the King James Old Testament does: "it
-came to pass" seven times as often, "because that" five times. Joseph Smith's Book of Moses, his
-1830 dictation of the opening of Genesis, does the same with "it came to pass" (27.8).
-
-**What that changed.** Any feature the King James Bible carries cannot answer the question, because
-an imitator takes it straight from the Bible. What can answer it are constructions the King James
-translators removed, which an imitator could not have learned from them. That became the second
-design. And before it, the claim's own examples had to be checked.
-
-**Their way.** Every verse that Tvedtnes, Parry, Peterson and Skousen cite for a Hebraism was keyed,
-170 items, and checked in the 1830 text.
+**Their examples first.** Every cited Hebraism from Tvedtnes, Parry, Peterson, and Skousen (170
+items) was checked in the 1830 text.[[ref:data/lab/translation/step1_v2.json]]
 
 | Source | Found as cited | Reads differently in 1830 | Not as cited |
 | --- | --- | --- | --- |
@@ -4881,136 +4811,72 @@ design. And before it, the claim's own examples had to be checked.
 | Parry 2002 | 47 | 5 | 3 |
 | The if-and lists (Skousen 1994, Parry 2007) | 12 | 0 | 1 |
 
-Their examples are there, nearly all of them. Most of the "reads differently" are spelling or a
-word or two ("marvellous"). Parry's counts of "and"s in his long verses are exact, five of five, and
-his counts of repeated "his" are exact in six of seven (Alma 44:5 has ten, not nine). Tvedtnes's
-count of "land of promise", 22, is right; "promised land" is 20, not 10. Of the if-and cases, one
-verse (Helaman 12:13) could not be located. Eleven are cases that should still read "and" in the
-1830 text, and all eleven do, as they do in the printer's manuscript. One more, 1 Nephi 17:50, has
-"and" in the original manuscript but not in the printer's copy, as Skousen says. Peterson's point
-about Genesis holds: at the ten Hebrew if-and verses he lists, neither the King James nor Young's
-literal translation of 1862 writes "and"; they write "then", or nothing. One further case Skousen
-gives from his *Analysis of Textual Variants* was not checked.
+Almost every cited passage is really there. Most differences are minor spelling; Parry's counts of
+repeated "and" and "his" check out; Tvedtnes's "land of promise" (22) is exact ("promised land" is
+20, not 10). All eleven 1830 if-and cases read "and" as cited, and 1 Nephi 17:50 has "and" in the
+original manuscript before disappearing in the printer's copy, just as Skousen reports. (One verse,
+Helaman 12:13, could not be located, and one case from Skousen's *Analysis of Textual Variants* was
+not checked.) The question is not whether the examples exist, but what they show.
 
-**Second design: what the King James removed.** The list of removed constructions came from the
-Hebrew text itself. In a random sample of 100 places each, the King James keeps the doubled verb
-("dying thou shalt die") once, the "in his eating" construction (for "when he ate") never, and
-if-and once. These were the candidates.
+**Test 1: Does it read like a translation overall?** A classifier trained on 695 library translations
+and 1,387 English originals separated unseen pairs 88 percent of the time, but no version cleared its
+known-answer check: the main version scored *The Late War* as more of a translation than the King
+James Bible, and a stricter version trained only on named-language translations pushed both Whiston's
+Josephus translations below the line. It learned archaic formal style rather than translation, so the
+Book of Mormon was not scored.[[ref:data/lab/translation/result.json]][[ref:data/lab/translation/result_marc_only.json]]
 
-The check had four parts, and the book would be scored only if all passed.
+**Test 2: Seven claimed King James Hebraisms.** Seven of ten claimed constructions passed a baseline
+check (at least twice as common in the King James Old Testament as in ordinary 1780–1830 prose;
+if-and did not, because the King James rarely uses it). Here are all seven per 10,000 words:
 
-- Very literal English translations from Hebrew had to show each construction at three times the
-  King James rate or more. For the doubled verb, Henry Ainsworth's 1627 translation has it 35 times
-  as often, and Young 3 times. For "in his eating", Young has it 27 times as often. If-and failed.
-  Ainsworth and Young, the two most literal translations held, use if-and no more than the King
-  James does.
-- Books that only pretend to be translations had to score like the King James. *The Late War* did.
-  *The Chronicles of Eri*, Horace Walpole's *Castle of Otranto* and Psalmanazar's invented *Formosa*
-  did. Macpherson's *Ossian*, presented as a translation from Gaelic, scored 3.8 times the King James
-  level, and the fake *Book of Jasher* of 1751 scored 3.0. This part failed.
-- In pieces of 20,000 words, literal translations had to score above imitations and pretend
-  translations. They did (0.97, on a scale where 1 is perfect separation and 0.5 is chance).
-- The rules' hits had to be the real construction. That part is next.
+<!-- fig:bom102_constructions -->
 
-**Checking the rules' hits.** A model read the hits, up to 150 per feature and text, and said
-whether each is the real construction. This is simulated judging, a model reading, not a person.
-First the model had to pass its own check on sentences with known answers: 20 of 20 on the doubled
-verb, 20 of 20 on if-and, 18 of 20 on "in his eating", against a bar of 18. Then the hits:
+The chart tells two clear stories.[[ref:data/lab/translation/result.json]] First, on four of the
+seven constructions, a Bible-style imitation with no Hebrew behind it matches or beats the Book of
+Mormon; on the other three ("it came to pass" at 59.3 vs. 8.7 in the King James and 38.8 in the
+highest imitator, compound prepositions at 4.5 vs. 4.2, and "because that" at 1.2 vs. 0.64) the book
+overshoots the Bible much the way Joseph Smith's Book of Moses does ("it came to pass" at 27.8).
+Second, the green dots — nine other translations from Hebrew made between 1783 and 1819 (Lowth,
+Blayney, and others) — sit near ordinary prose on every row. These seven features are not what
+happens whenever Hebrew becomes English; they are King James English specifically.
 
-| Feature | Where the rule found it | Real, as the model read them |
-| --- | --- | --- |
-| Doubled verb | Ainsworth | 98 of 104 |
-| Doubled verb | Young | 24 of 35 |
-| Doubled verb | King James | 3 of 11 |
-| "In his eating" | Young | 145 of 150 |
-| "In his eating" | King James | 12 of 21 |
-| "In his eating" | *Ossian* | 2 of 43 |
-| "In his eating" | *A True Relation of the Holy War* | 2 of 16 |
-| If-and | Young | 3 of 18 |
-| If-and | Ainsworth | 0 of 4 |
-| If-and | King James | 0 of 15 |
+**Test 3: Constructions the King James dropped.** To separate translation from Bible imitation, a
+second design tested four Hebrew constructions that the King James mostly removes: the doubled verb
+("dying thou shalt die", kept in 1% of sampled Hebrew places), the possessive infinitive ("in his
+eating", 0%), *casus pendens* ("The woman whom thou gavest to be with me, she gave me", 8% of 1,291
+marked Hebrew clauses), and Skousen's if-and (5% of 230 Hebrew places). To score the Book of Mormon,
+at least three constructions had to be kept by very literal Hebrew translators (Ainsworth 1627 or
+Young's Literal) at three times the King James rate, *and* have at least 80 percent of the word
+rule's hits confirmed as real by a blind second AI reading (simulated judging, not a person; the two
+models agreed well, kappa 0.90 on the first three features and 0.62 on the revised rules).
 
-*Ossian*'s high score was mostly the rule's error: 41 of its 43 "in his eating" hits are something
-else. So the pretend-translation part failed partly on false matches. And if-and fails again, more
-clearly. The literal translations barely have it, and even those few hits mostly are not real: 3 of
-18 in Young, none in Ainsworth. The design needs three removed constructions that literal
-translators keep, and without if-and there are two. The check fails, and the book is not scored.
-The if-and rule is weak in any case: of the eleven cited cases in the 1830 text, it finds four.
+<!-- fig:bom102_removed -->
 
-**A second reading of the hits.** The design also needed the hits read by someone other than the
-first model. A sample of 140 (50 doubled verbs, 50 "in his eating", 40 if-and) went blind to a
-second, stronger model. This is simulated judging too: a model, not a person, did this check. The
-two models agreed on 95 percent of the hits (kappa 0.90). But the bar was that at least 80 percent
-of a rule's hits be the real construction, and the second model found fewer than that for every
-rule:[[ref:data/lab/translation/whats_left.json]]
+None cleared both bars, so the Book of Mormon was not scored.[[ref:data/lab/translation/whats_left.json]]
+Two findings stand out:
 
-| Rule | Hits read | Real, second model | Share |
-| --- | --- | --- | --- |
-| Doubled verb | 50 | 39 | 78% |
-| "In his eating" | 50 | 31 | 62% |
-| If-and | 40 | 3 | 8% |
+- **Even hyper-literal translators drop if-and and *casus pendens*.** Even with a revised rule that
+  catches all 11 of the Book of Mormon's 1830 if-and cases, Young's Literal keeps if-and in only 9
+  percent of 230 Hebrew places (against the King James's 5 percent) and keeps *casus pendens* in 7
+  percent of 1,291 places (against the King James's 8 percent). Over whole texts, Ainsworth and Young
+  show almost no confirmed if-and hits (0 of 12 and 5 of 47 on the first reading; 1 of 50 on the
+  second). The King James was not alone in smoothing it out.
+- **Word rules misfire too often in real prose.** On the blind second reading, even the best rule —
+  doubled verbs — reached 78 percent accuracy (39 of 50, one hit short of the 80 percent bar),
+  "in his eating" hit 62 percent (31 of 50), *casus pendens* 6 percent (3 of 50), and if-and 2
+  percent (1 of 50).
 
-The doubled verb misses by one hit. The other two miss clearly.
-
-**A better if-and rule.** The first if-and rule stopped at the first ", and" it met, and it treated
-quoted speech inside the condition ("if he say unto the earth, Thou shalt go back") as a second main
-clause. The new rule reads past both, and allows "and behold" and a noun subject. It finds all eleven
-of the book's cited cases that read "and" in 1830, where the old rule found four. It keeps the
-written examples right, with one exception: it also fires on a made-up near miss, "if he would go,
-and they would not let him, he stayed", where the "and" opens a second condition. No word rule can
-tell those apart. At Peterson's ten Genesis places, the King James and Young still write "then" or
-nothing.[[ref:data/lab/translation/whats_left.json]]
-
-Then it was measured where it matters. At every place where the Hebrew Bible has if-and, 230 of them,
-the King James verse has the English shape in 12 (5 percent) and Young's in 20 (9 percent). Over
-whole texts the rule fires at almost the same rate in the King James Old Testament, Young and
-Ainsworth: 0.69, 0.78 and 0.73 times per 10,000 words. And read by the models, almost none of those
-hits is the real thing: the first model passed 2 of 42 in the King James, 5 of 47 in Young and none of
-12 in Ainsworth, and the second model passed 1 of a sample of 50.[[ref:data/lab/translation/whats_left.json]] With a rule that finds every one
-of the book's cases, the answer is the same as before. The most literal translators of Hebrew into
-English did not write if-and. The King James was not alone in dropping it.
-
-**A third construction: casus pendens.** Hebrew often sets a noun phrase first and picks it up again
-with a pronoun: "The woman whom thou gavest to be with me, she gave me of the tree" (Genesis 3:12).
-Grammarians call it casus pendens. A Hebrew database with the clauses marked (the ETCBC's, freely
-offered for research) lists 1,291 of them. At those places the King James keeps the English shape in
-104 (8 percent), so it does mostly drop it. But Young keeps it no more, 94 places (7 percent).[[ref:data/lab/translation/whats_left.json]]
-
-Over whole texts the English rule fires everywhere, and mostly wrongly. Read by the first model, 28
-of 60 sampled hits in Ainsworth are real, 13 of 60 in the King James, 15 of 60 in Young, and 0 of 60
-in *The Late War*. On those readings Ainsworth has the construction at 3.8 times the King James rate
-and Young at 1.1 times. Ainsworth alone would carry it past the first bar. But the second model,
-reading a sample of 50 hits blind, found the real construction in only 3. The two models agreed only
-moderately on these new features (kappa 0.62).[[ref:data/lab/translation/whats_left.json]]
-
-**The check again.** For the book to be scored, at least three constructions had to pass: kept by a
-literal translator at three times the King James rate, dropped by the King James, and with at least
-80 percent of the rule's hits real on the second reading. None passed the last part. The doubled verb
-came closest (78 percent). So the check fails again, and the book is still not scored.[[ref:data/lab/translation/whats_left.json]]
-
-**What it means, and what it doesn't.** Their examples check out, almost to the verse. The book does
-contain these constructions. The question is what they show.[[ref:data/lab/translation/result.json]][[ref:data/lab/translation/result_marc_only.json]][[ref:data/lab/translation/step1_v2.json]]
-
-- The constructions people usually cite are King James English. Other translators from Hebrew rarely
-  use them, and Bible-style imitators use most of them as much as the book does. They show the book's
-  closeness to the King James Bible, which no reading disputes, and they fit every reading equally.
-- Where the book goes past the Bible, as with "it came to pass" at seven times the rate, it behaves
-  like the imitators, who also overshoot. Joseph Smith's Book of Moses does the same. On the tight
-  view this is the style of the English that was given; on the 1820s reading it is an imitator's
-  emphasis. The count does not choose between them.
-- If-and is the one construction that could separate the readings, since the King James does not
-  have it. But even the most literal English translators of Hebrew almost never wrote it, and a rule
-  that finds all of the book's cases confirms this: at 230 Hebrew if-and places, Young writes it in 9
-  percent. So there is nothing to measure the book's eleven cases against. That cuts both ways.
-  Nothing here shows an imitator would write it, and nothing shows a translator would.
-- The test of constructions the King James removed could not be built to its own standard. With a
-  second reading, no word rule found the real construction often enough, and casus pendens, the third
-  candidate, is kept by Young no more than by the King James.
-
-So this test does not show the book reads like a translation, and it does not show it doesn't.
-With the evidence used here, the Hebraism argument cannot be separated from King James style. One
-more limit: the copy of Young's translation used is probably his revised edition of 1898, not the
-1862 first edition.
+**What it means, and what it doesn't.** This test is neither a proof that the book was translated
+from Hebrew nor a proof that it wasn't. Their 170 cited examples check out almost to the verse, so
+the constructions are genuinely there. Most of them, however, are King James English — other
+translations from Hebrew barely use them, while Bible-style imitations match the Book of Mormon on
+four of seven and overshoot the Bible on the rest, leaving every reading intact. The one
+non-King-James feature that could separate the readings, if-and, is dropped almost as completely by
+the most literal English translators of Hebrew (9 percent in Young) as by the King James (5 percent),
+so there is no translator baseline to measure the book's eleven cases against: nothing here shows an
+imitator would write it, and nothing shows a translator would. With the evidence tested here, the
+Hebraism argument cannot be separated from King James style. One small limit: the copy of Young's
+translation used is probably his 1898 revision rather than the 1862 first edition.
 
 ### Spoken or written? (BOM-106)
 
