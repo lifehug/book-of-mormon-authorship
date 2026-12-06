@@ -5082,343 +5082,123 @@ holds the whole book in mind.
 
 ### The Isaiah chapters and Adam Clarke (BOM-122)
 
-**The claim.** The Book of Mormon quotes about a third of the book of Isaiah: 420 verses, most of
-them whole chapters (Isaiah 48 and 49 in 1 Nephi; 50, 51 and the start of 52, and 2 to 14, in
-2 Nephi; 53 in Mosiah; 54 in 3 Nephi). Most of the wording is the King James Bible's, word for word. But not all
-of it. Some words are dropped, some added, some changed.
+**The claim.** The Book of Mormon quotes 420 verses of Isaiah (about a third of the book), mostly
+word for word from the King James Bible, with hundreds of small changes. In 2025 Colby Townsend
+(*Journal of the Bible and its Reception* 12) argued from twelve passages that Joseph Smith
+dictated Isaiah out of Methodist scholar Adam Clarke's Bible commentary (1810–1826), claiming he
+could not find these phrases in any other pre-1830 English commentary (p. 64). Kent Jackson
+replied the same year (*Interpreter* 66) that none of Townsend's examples shows dependence on
+Clarke.
 
-In 2025 Colby Townsend argued that some of those changes come from Adam Clarke's commentary on the
-Bible ("Early Nineteenth-Century Biblical Scholarship and the Production of The Book of Mormon",
-*Journal of the Bible and its Reception* 12, pages 57 to 84). Clarke was a Methodist scholar whose
-commentary on the whole Bible came out in parts between 1810 and 1826 and was widely reprinted in
-America. Kent Jackson replied the same year (*Interpreter* 66, pages 131 to 150) that none of
-Townsend's cases shows any dependence on Clarke.
+**What each reading expects.** Any commentary will occasionally agree with a text by chance. If
+someone revising Isaiah in the 1820s worked from Clarke, Clarke should match the book's changes
+more often than other commentaries of the period and more often than chance. On a believing
+reading (tight or loose), nothing predicts a special tie to Clarke, though an ancient-record
+reading does predict that some changes will agree with ancient Hebrew and Greek witnesses to
+Isaiah.
 
-**Why it would matter.** A commentary like Clarke's prints the King James text with notes under
-it. Where scholars thought the King James got a verse wrong, the note says so and offers a better
-reading, often from Bishop Robert Lowth's new translation of Isaiah (1778) or from Hebrew
-manuscripts. Townsend's argument runs like this: if the Book of Mormon's changes to Isaiah land
-where Clarke's notes propose a change, and in the direction he proposes, then the person
-dictating had Clarke open, and the changes were made in English in the 1820s. In his own words, he
-is "convinced, based on the evidence, that Smith was dictating the text of Isaiah out of Clarke's
-commentary" (p. 66). The idea that a Bible was open during the dictation of these chapters is not
-only a critics' idea. Townsend notes that Latter-day Saint scholars H. Grant Vest and Sidney Sperry
-argued for something like it in the twentieth century.
+**1. Italics and pre-1830 wording.** Lining up all 420 verses against the King James Bible yields
+552 changes in 263 verses (523 once split/joined spellings like "for ever"/"forever" are excluded).
+One stark pattern shows at once: **30%** of the King James words the book changes or drops are
+King James *italics* (words supplied by the 1611 translators), against **2%** of words kept. Both
+sides explain this — critics as an English reviser eyeing italic weak spots, believers as an older
+text differing where the King James supplied words — so italics alone do not separate the readings.
 
-**What each reading expects.**
-
-- *The book as an ancient record, translated.* The Isaiah chapters stand for an older copy of
-  Isaiah, on the brass plates. On a *tight* view of the translation, where the English was given
-  word for word, the changes reflect that older text. They have no reason to follow an English
-  commentary, though some might agree with the ancient manuscripts a commentary also cites. On a
-  *loose* view, where Joseph Smith put the meaning into his own words, using the familiar King
-  James wording, the changes could carry some of his own phrasing. Even then, nothing predicts that
-  they would follow Clarke more than any other commentary.
-- *The book as written in the 1820s.* The changes were made in English by someone revising the
-  King James text. If that person worked from a commentary, the changes should match that
-  commentary's notes more often than they match other commentaries. If not, the changes would be
-  his own, matching no particular book.
-
-So the test is not whether Clarke ever agrees with the book. Any commentary will, sometimes. It is
-whether Clarke agrees more often than other commentaries of the time, and more often than chance.
-
-**Their way first.** Townsend works by close reading. He discusses twelve passages and ties eleven
-to Clarke. For the twelfth, "ships of the sea" at Isaiah 2:16, he points to Wesley's notes and
-others, not Clarke. He gives no counts: not how many of the book's changes he checked against
-Clarke, how many matched, or how another commentary would have done. He does make one testable
-claim: that he could not find these phrases "in any other commentaries for the passages in Isaiah
-of the English-speaking world prior to 1830" (p. 64). He used the 1825 New York printing of
-Clarke, the same printing I used, with two later New York printings for the verses my scan of it
-garbles (more on that below). Jackson's reply answers the same eleven passages one by one.
-
-I looked up each of his examples in the results below. Across the twelve passages he names 25
-changes. Eighteen of them are short enough to line up word by word with the King James text; the
-rest are long additions, or paraphrase too free to line up.
-
-| Isaiah | What Townsend says Clarke has | What I found | Jackson's reply |
-| --- | --- | --- | --- |
-| 11:6 (2 Ne 30:12) | "then shall the wolf" | Clarke's note does not argue for it; other works 0 of 10 | "then" is added in four other places too |
-| 11:4 (2 Ne 30:10) | cross-references | a 40-word addition; outside a word-by-word test | it's Nephi's own comment |
-| 50:2 (2 Ne 7:2) | "their fish is dried up" | Clarke's note: no. Other works 0 of 8 | in the book the waters dry up, not the fish |
-| 2:10, 19, 21 | a line Clarke restores to verse 10 | verse 10's addition is too long to line up; "shall smite them" at 19 and 21: Clarke no, other works 0 of 11 each | no words in common |
-| 2:12-14 | cedars mean princes, hills mean kingdoms | "upon all the nations": Clarke no, other works 0 of 11 | no shared wording |
-| 2:16 | Townsend says not Clarke | too long to line up | not discussed |
-| 9:3 | "thou hast increased their joy" | **Clarke yes; the other eleven works all no** | Clarke reads "its joy", which isn't the same as dropping "not" |
-| 14:3-4 | "in that day" | Clarke's note: no. Printed at this verse in 2 older books, of 1669 and 1682 | "in that day" is common in Isaiah |
-| 14:32 | "the ambassadors of nations" | Clarke's note: no. "Messengers of the nations" is printed at this verse in 16 books before 1830 | the plural is the commoner phrase |
-| 48:11 | "my name be blasphemed"; first person | Clarke's note: no. Other works 0 of 6 | one shared pronoun |
-| 49:1 | "O ye distant lands" | the verse itself is unchanged; the new words sit before it | same point |
-| 29:11 | "I cannot read it; for it is sealed up" | 2 Nephi 27 rewrites Isaiah 29 too freely to line up | "read it" comes after a long insertion |
-
-Judged by the one change Townsend ties to Clarke in each passage: Clarke's note argues for the
-book's reading in 1 (9:3); it does not in 6 (11:6, 50:2, 2:12-14, 14:3, 14:32, 48:11); 4 are outside what a word-by-word test can line up (11:4, 2:10,
-49:1, 29:11); and Townsend himself credits 1 to other books (2:16). At the 18 changes that line up,
-the other eleven commentaries were asked 171 times whether their note argues for the book's
-reading, and said yes 0 times.
-
-His page 64 claim does not hold for two examples. "In that day" at 14:3 is printed at that verse in
-Arthur Jackson's *Annotations upon Isaiah* (1682) and in a book of 1669 by Increase Mather.
-"Messengers of the nations" at 14:32 is in 16 books before 1830, Catholic Douay Bibles and Matthew
-Henry among them.
-
-Isaiah 9:3 is the one example that stands. The King James reads "Thou hast multiplied the nation,
-and not increased the joy"; the Book of Mormon drops the "not". Clarke's note argues for exactly
-that, following Lowth and the Hebrew manuscripts collated by Kennicott and De Rossi. The Hebrew
-text itself has a well-known written-and-read pair at this word: it is written "not" but
-traditionally read "to it". So the reading without "not" is both an ancient one and one Clarke
-printed.
-
-**What I added.** One commentary checked alone cannot answer the question. So I lined up every
-quoted verse against the King James text and listed every change: 552 of them, in 263 of the 420
-verses.
-
-One thing shows at once. It is not new, but it is stark. Of the King James words the book changes
-or drops, 30 percent are words the King James translators printed in italics, the words they
-supplied to make the English read. Of the words the book keeps, 2 percent are italic. Critics,
-David Wright among them, have read this as the mark of someone revising the English text, who would naturally see the
-italic words as the weak points. Readers who take the translation as real answer that the italic
-words are exactly the ones not in the Hebrew, so they are where an older text would be expected to
-differ. The pattern fits both, and this test does not separate them.
-
-Then two tests. The first asks about wording: is each change printed, at its verse, in any of the
-252,431 books in the library printed before 1830? To know what a match is worth, I also made up
-changes the Book of Mormon does not make and searched for those too. A book that rewords Isaiah
-freely will "match" made-up changes by accident, and the made-up changes measure how much. The
-second asks about ideas: does the note at that verse, in Clarke and in eleven other commentaries
-and annotated Bibles, argue for the book's reading? An AI model reads each note and answers yes or
-no (simulated judging). This is the part that fits Townsend's claim, since most of his examples are
-about what Clarke's note argues, not about shared words.
-
-**The check, for the wording search.** Lowth's Isaiah was the known answer. Given Lowth's own
-changes as if they were the Book of Mormon's, the search had to put other printings of Lowth at
-the top, find real changes far more often than made-up ones, and the made-up changes had to turn
-up anywhere in the library less than 10 percent of the time.
-
-**When it failed, and what changed.** The first two parts passed easily: the top six books in the
-library were all printings of Lowth. The third part missed: 13.5 percent of the made-up changes
-turned up somewhere. The reason was length. Short made-up strings are ordinary English: about half
-of Lowth's made-up changes of four words were found somewhere, and almost none of six words or
-more. With a quarter of a million books, a short phrase will match
-something. So the bar was measuring how common a phrase is, not whether the search finds a source.
-
-Three changes followed, made before the Book of Mormon was searched. Each reading was widened to at
-least six words. Each book was judged against its own rate of made-up matches, not the library's.
-And words merely split or joined ("for ever" and "forever") count as spelling, not as changes. On
-the check again, the top six books were the six printings of Lowth, the best with 3,533 real
-matches and no made-up ones, and 6 percent of made-up changes turned up anywhere. It passed.
-
-**The result, by wording.**[[ref:data/lab/reruns/isaiah_variants/result_v2.json]][[ref:data/lab/reruns/isaiah_variants/result_judged_v2.json]]
-
-| | Book of Mormon's real changes (523) | Made-up changes (1,080) |
-| --- | --- | --- |
-| Found in Clarke's commentary | 2 | 4 |
-| Found in any printing of Lowth | 13 | 4 |
-| Found in some book somewhere | 36% | 17% |
-| Found nowhere | 333 | |
-
-Clarke matches 2 real changes and 4 made-up ones. That is chance. Ranked by real matches net of
-made-up ones, he comes about 3,300th in the library. His two matches are small: "in the generations
-of old" dropped, and "briers" spelled "briars", which 45 books share.
-
-No other single book stands out either. The best does 16 of 523: a *Complete Family Bible* of 1785
-and an annotated Bible of 1796. Old commentaries such as William Day on Isaiah (1654) follow. About
-two thirds of the changes are in no book I hold.
-
-For comparison, 60 sermons of the 1820s went through the same steps, using their own quotations
-of Isaiah. Their changes are in print 71 percent of the time, against 36 percent for the Book of
-Mormon's. Preachers who misquote Isaiah mostly misquote it the way others already had. Most of the
-Book of Mormon's changes are in no earlier book.
+Next, I searched all 523 changes (widened to at least six words after a shorter pilot gave 13.5%
+false alarms; check passed with Lowth's six printings ranking 1–6 and 6% made-up matches) across
+252,431 pre-1830 books, alongside 1,080 made-up changes and 60 sermons of the
+1820s:[[ref:data/lab/reruns/isaiah_variants/result_v2.json]][[ref:data/lab/reruns/isaiah_variants/result_judged_v2.json]]
 
 <!-- fig:bom122_found -->
 
-**The check, for reading the notes.** Before any answer counted, the model had to say no to 200
-made-up readings (bar 90 percent) and yes to 76 readings that a note prints word for word (bar 80
-percent). It said no to all 200 and yes to 63 of the 76, 83 percent. It passed.
+Clarke matches **2** real changes ("in the generations of old" dropped; "briars" for "briers",
+shared by 45 books) and **4** made-up ones — pure chance, ranking about 3,300th in the library.
+Lowth matches 13 real vs. 4 made-up; no single book exceeds 16 of 523 (a 1785 *Complete Family
+Bible* and a 1796 annotated Bible). Almost two-thirds of the book's changes (**333 of 523**) appear
+in no earlier book I hold — **36%** found anywhere (vs. 17% made-up), far below the **71%** of
+Isaiah changes found in print for 1820s sermons (preachers recycled familiar misquotations).
 
-**A design problem in the notes, and the fix.** The questions are asked where a work prints the
-verse, found by its King James wording. Clarke's scan garbles that wording at many verses: "lorp"
-for "lord", page-margin dates dropped into the middle of a line, "zt" for "it". So on the first
-pass Clarke was asked about only 237 of the book's changes, while the other works were asked about
-397 to 484 each. Four of Townsend's main examples (11:6, 14:3, 14:32, 48:11) were among those
-missed. To fix it, Clarke's verse is found by overlapping runs of three words, so one broken word
-does not hide it. That found 191 of the 286 missing places. The same question went to the same
-model at those places, with 20 made-up readings mixed in; it said no to all 20.
-
-That still left 95 changes at verses the 1825 scan prints too badly to find, and no other copy of
-that volume is in the library. So I went looking for another scan. The Internet Archive has the
-same commentary's Isaiah volume in two later New York printings by the Methodist publishers, of
-1843 and 1846, both with clean text. Clarke died in 1832, so these printings came after him, but
-the notes are his. I read them only at the verses the 1825 scan hides, with the same verse-finder
-and the same question. The 1843 printing found 66 of the 95, the 1846 printing 7 more: 73 in all.
-Twenty new made-up readings went in at each printing, and the model said no to all 40.[[ref:data/lab/reruns/isaiah_variants/result_clarke_gap2.json]]
-
-That left 22 changes, at eight verses, unreadable in all three scans. A fourth scan turned up on
-the Internet Archive: the London printing of 1839 (Tegg), whose volume 2 holds Isaiah, scanned by
-the Digital Library of India, twice. The first of those two scans found all 22. The same question
-went to the same model, with 40 more made-up readings across the two scans; it said no to all 40,
-and no to all 22 of the book's changes.[[ref:data/lab/reruns/isaiah_variants/result_clarke_gap3.json]] So every one of the book's 523 changes has
-now been put to Clarke's note.
-
-**The result, by reading the notes.** All questions were answered.
-
-| | Notes read | Argue for the book's reading |
-| --- | --- | --- |
-| Clarke | 523 | 13 (2.5%) |
-| The other eleven, together | 4,754 | 93 (2.0%) |
-
-Clarke ranks third of the twelve works.[[ref:data/lab/reruns/isaiah_variants/result_clarke_gap3.json]] A gap that size in his favour would arise by
-chance about one time in four (p = 0.25).[[ref:data/lab/reruns/isaiah_variants/result_clarke_gap3.json]] Each time I could read more of his notes, he
-moved up a little, then stopped: tenth on the first pass, with only the verses his scan prints
-cleanly (2 of 237); sixth with the repaired verse-finder (9 of 428); third with the two later New
-York printings (13 of 501); still third with the London printing (13 of 523). He never came
-first.
-The best is the annotated Bible of 1796, at 17 of 445, and a second annotated Bible is just ahead
-of him at 12 of 423.
+**2. Does Clarke's commentary argue for the book's changes?** Because Townsend's argument rests on
+what Clarke's *notes* propose rather than exact shared wording, an AI model (simulated judging;
+check: 200 of 200 made-up readings rejected, 63 of 76 verbatim note readings accepted) read the
+note at each of the 523 changes across Clarke and eleven other pre-1830 commentaries and annotated
+Bibles. Where the 1825 New York scan of Clarke garbled text, a three-word verse-finder plus clean
+Methodist 1843/1846 New York and 1839 London scans of Clarke's same commentary filled every gap,
+with 100 of 100 interleaved made-up readings rejected — so all 523 changes were put to Clarke's
+note.[[ref:data/lab/reruns/isaiah_variants/result_clarke_gap2.json]][[ref:data/lab/reruns/isaiah_variants/result_clarke_gap3.json]]
 
 <!-- fig:bom122_notes -->
 
-Of Clarke's thirteen yeses, one is 9:3. The rest are small: "briars" for "briers", "honorable" for
-"honourable", "inhabitants" for "inhabitant", "iniquities" for "iniquity", "astonished" for
-"astonied", "wo" for "woe is", "sack cloth" for "sackcloth and", "a" for "an", and four little
-words dropped or added. None of those is one of Townsend's examples. At his four examples that the
-first pass missed, the model read Clarke's note and said no each time: the King James wording is
-there, but the note does not argue for the book's change.
+Clarke does not stand out. Across all 523 changes, his notes argue for the book's reading **13
+times (2.5%)**, against **93 of 4,754 (2.0%)** across the other eleven works (ranking third,
+behind a 1796 annotated Bible at 17 of 445 and a second annotated Bible at 12 of 423; p = 0.25).
+When a second, stronger model (Opus) re-read all 106 yeses and 106 random nos blind (kappa 0.58;
+confirmed 62 of 106 yeses, 0 of 106 nos flipped), Clarke fell to **7 of 523** (fifth of twelve, p
+= 0.42) vs. 55 of 4,754.[[ref:data/lab/reruns/isaiah_variants/result_second_reading.json]]
 
-**A second reading of the yeses.** Every yes above was one model's reading. So a second, larger
-model (Opus, where the first was Sonnet) read again, blind, all 106 notes the first model had
-called yes, mixed with 106 it had called no, drawn at random. This is a check by a model, not by
-a person. The two agreed fairly well: Cohen's kappa 0.58, where 1 is full agreement and 0 is
-chance.[[ref:data/lab/reruns/isaiah_variants/result_second_reading.json]] The second model never turned a no into a yes (0 of 106), but it confirmed
-only 62 of the 106 yeses.[[ref:data/lab/reruns/isaiah_variants/result_second_reading.json]] It was stricter about small changes of form. Of Clarke's 13,
-it confirmed 7: Isaiah 9:3, and six changes of spelling or number ("briars", "honorable",
-"inhabitants", "iniquities", "astonished", "a" for "an"). It said no to "wo" for "woe is",
-"sack cloth", "shew" added, "also" added and "it is" dropped, and was unsure about "it" dropped at
-14:27.[[ref:data/lab/reruns/isaiah_variants/result_second_reading.json]] With its answers in place of the first model's on those 212 notes, Clarke has 7
-yeses of 523 and the other eleven 55 of 4,754. Clarke ranks fifth, and a gap like his would arise
-by chance about two times in five (p = 0.42).[[ref:data/lab/reruns/isaiah_variants/result_second_reading.json]] Isaiah 9:3 stands under both readings.
+Checking Townsend's own twelve passages (25 named changes, 18 alignable word for word; the other
+eleven works answered 0 of 171):
 
-**Against the ancient witnesses.** Clarke aside, there is a question that bears on the two
-readings more directly. If the book's Isaiah stands for an older Hebrew text, some of its changes
-should agree with the oldest witnesses to Isaiah we have: the Greek translation of the Septuagint,
-made two centuries or more before Christ, and the Great Isaiah Scroll from Qumran (1QIsa^a), copied
-about 100 BC. If the changes were made in English in the 1820s, they should agree with those
-witnesses no more than chance and the nature of English allow.
+- **1 stands — Isaiah 9:3:** Dropping "not" in "not increased the joy" is supported by Clarke's
+  note (confirmed by both models) and by none of the other eleven works. It is also a famous Hebrew
+  written/read (*ketiv/qere*) variant backed by Lowth and the Septuagint.
+- **6 do not hold in Clarke's note:** Isaiah 11:6 ("then shall the wolf"), 50:2 ("their fish"),
+  2:12–14 ("upon all the nations"), 14:3–4 ("in that day"), 14:32 ("ambassadors/messengers of the
+  nations") and 48:11 ("my name be blasphemed"). Two also contradict Townsend's p. 64 claim: "in
+  that day" at 14:3 appears in 1669 (Increase Mather) and 1682 (Arthur Jackson), and "messengers of
+  the nations" at 14:32 appears in 16 pre-1830 books including Douay Bibles and Matthew Henry.
+- **5 sit outside word-for-word alignment:** Four are long additions or free rewrites (11:4, 2:10,
+  49:1, Isaiah 29), and Townsend himself credits 2:16 ("ships of the sea") to Wesley and others,
+  not Clarke.
 
-I used each witness in English, since the question compares readings in English: the Septuagint
-in Sir Lancelot Brenton's translation of 1844, and the scroll in Fred P. Miller's word-for-word
-translation, which marks where the scroll differs from the standard Hebrew text. I tried Charles
-Thomson's 1808 Septuagint first, since it is older and already held, but its scan has lost most of
-its verse numbers, and a finder that placed each verse by meaning put only 83 percent of them in
-the right order, short of the 90 percent I had set. So Brenton's numbered text took its place.[[ref:data/lab/reruns/isaiah_variants/witnesses_located.json]]
+Clarke's remaining 6 confirmed yeses are minor spelling or number tweaks ("briars", "honorable",
+"inhabitants", "iniquities", "astonished", "a" for "an") — none among Townsend's examples.
 
-For each of the book's 523 changes, a model saw the King James verse, the one point where "a
-second English text" differs, and the same verse in the witness. It was never told the second text
-was the Book of Mormon. It answered whether the witness sides with the second text, with the King
-James, or with neither (simulated judging by an AI model). Beside each real change went a made-up
-one of the same kind: the same words changed, dropped or added at a verse of Isaiah the book does
-not quote. The check came first: at documented places where each witness differs from the Hebrew
-behind the King James (Isaiah 40:6 "and I said" in the Septuagint; 1:15 "and your fingers with
-iniquity" in the scroll), the model had to say the witness sides with the second text, and for the
-made-up changes it mostly had to say it does not. It did: 9 of 9 and 10 of 10 documented
-readings, and 93 and 90 percent of the made-up changes not sided with.[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]]
+**3. Against the ancient witnesses.** Clarke aside, do the book's changes agree with the oldest
+witnesses to Isaiah — the Septuagint (in Brenton's 1844 English, used after Thomson's 1808 scan
+misaligned 17% of verses[[ref:data/lab/reruns/isaiah_variants/witnesses_located.json]]) and the
+Great Isaiah Scroll from Qumran (1QIsa^a, in Miller's literal English)? A model saw each verse and
+change blind (never told the text was the Book of Mormon; check: 9 of 9 Septuagint and 10 of 10
+scroll documented variants caught, 93% and 90% of made-up edits rejected), alongside made-up edits
+and a post-hoc control: 300 of Noah Webster's 1833 KJV modernisations (made in English with no
+ancient source).[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]][[ref:data/lab/reruns/isaiah_variants/witnesses_webster.json]]
 
-Three of the book's changes the Septuagint sides with, as both readers below read them:
-
-| Isaiah | King James | Book of Mormon | Septuagint (Brenton) |
+| Witness and reading | Book of Mormon changes | Made-up changes | Webster's 1833 revisions |
 | --- | --- | --- | --- |
-| 53:12 (Mosiah 14:12) | "he bare the sin of many" | "he bare the sins of many" | "he bore the sins of many" |
-| 6:11 (2 Nephi 16:11) | "And he answered, Until" | "And he said, Until" | "And he said, Until" |
-| 9:3 (2 Nephi 19:3) | "and not increased the joy" | "and increased the joy" | "which thou hast brought down in thy joy" (no "not") |
-
-At 9:3, the example that stood for Clarke, the scroll goes the other way: in Miller's English it
-keeps the "not".[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]]
-
-The witnesses did side with the book's changes more often than with made-up ones:
-
-| | The book's changes | Made-up changes | Webster's 1833 revisions |
-| --- | --- | --- | --- |
-| Septuagint (Brenton): witness sides with the change | 75 of 428 (17.5%) | 24 of 351 (6.8%) | 33 of 231 (14.3%) |
-| Great Isaiah Scroll (Miller): witness sides with the change | 82 of 493 (16.6%) | 42 of 433 (9.7%) | 85 of 272 (31.3%) |
-
-Against made-up changes the gap is clear (p = 0.000004 for the Septuagint, 0.001 for the
-scroll).[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]] But reading the yeses showed why I could not stop there. Many were changes of
-English form: "has" for "hath", "wo" for "woe is", a word like "doeth" dropped. A made-up change moves an
-edit to a place where it may not fit; a real change was chosen to read well where it stands. So
-any sensible revision of the King James English might agree with a modern English rendering of a
-witness more often than a misplaced edit does. I added a control after seeing the result, and
-label it so: Noah Webster's 1833 revision of the King James Bible, which modernises its English
-("unto" to "to", "mine" to "my", "which" to "who") with no ancient source behind it. 300 of
-Webster's Isaiah changes, spelling apart, went through the same question, mixed in blind.[[ref:data/lab/reruns/isaiah_variants/witnesses_webster.json]]
-
-On this first reading, Webster's changes do as well as the book's. The Septuagint sides with 14.3
-percent of them, against the book's 17.5; a gap that size would arise by chance about one time in
-six (p = 0.17). The scroll in Miller's English sides with 31 percent of Webster's, almost twice
-the book's share.[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]] The commonest of those yeses is "to" for "unto". The first reader was
-counting a modern translation's modern English as agreement, though it had been told to ignore
-style.
-
-**A second, stricter reader.** So a second model (Opus; the first was Sonnet) read again, blind,
-every one of the 341 questions the first had answered "sides with the change", mixed with 341 it
-had answered otherwise. This is a check by a model, not by a person. The two readers agreed only
-moderately (kappa 0.34): the second turned down two thirds of the first one's yeses, confirming
-118 of 341, and turned only 3 of the 341 others into yeses.[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]] It turned down most of the
-modern English: of Webster's 118 yeses, it kept 12. Counting only the changes both readers say the
-witness sides with:
-
-| Both readers agree the witness sides with the change | The book's changes | Made-up changes | Webster's 1833 revisions |
-| --- | --- | --- | --- |
-| Septuagint (Brenton) | 49 of 428 (11.4%) | 19 of 351 (5.4%) | 9 of 231 (3.9%) |
-| Great Isaiah Scroll (Miller) | 29 of 493 (5.9%) | 9 of 433 (2.1%) | 3 of 272 (1.1%) |
-
-Now the book's changes stand above both controls, for both witnesses (above Webster's, p = 0.0005
-for the Septuagint and 0.0006 for the scroll).[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]] What are they? Mostly two kinds of small
-change. One is number: "the sins of many" for "the sin of many" (53:12), "transgressions" (53:8),
-"iniquities" (53:6), "precepts" (29:13), "nations" (14:32, 49:7), "eyes" (13:18), found in both
-witnesses or in one. The other is "and": the book adds or keeps an "and" where the King James has
-none, as at 3:14, 29:18, 48:4 and 50:2. Hebrew joins clauses with "and" far more often than the King
-James English does, and the Septuagint follows it.[[ref:data/lab/reruns/isaiah_variants/result_witnesses.json]]
-
-How to read that is the open question, and the two readers' disagreement is part of the answer.
-On the ancient-record reading, number and "and" are just the small points where an older Hebrew
-text would show through an English rendering. On the 1820s reading, the book's own English is full
-of "and", so an English writer who added "and" and made nouns plural by habit could land on the
-same small points more often than a misplaced made-up edit does. The made-up changes
-are the same edits moved elsewhere, and they agree less, which is some evidence that the book's
-changes fall where the witnesses differ, not just that its habits are common. But the result rests
-on the stricter reader, whose reading the first reader shares only in part, and the control that
-would separate the two readings best, an English revision of Isaiah made with the book's own
-habits but no ancient source, is not one I have.
+| **Septuagint (Brenton)** — 1st model (loose) | 75 of 428 (17.5%) | 24 of 351 (6.8%) | 33 of 231 (14.3%) |
+| **Septuagint (Brenton)** — both models agree (strict) | **49 of 428 (11.4%)** | 19 of 351 (5.4%) | 9 of 231 (3.9%) |
+| **Great Isaiah Scroll (Miller)** — 1st model (loose) | 82 of 493 (16.6%) | 42 of 433 (9.7%) | 85 of 272 (31.3%) |
+| **Great Isaiah Scroll (Miller)** — both models agree (strict) | **29 of 493 (5.9%)** | 9 of 433 (2.1%) | 3 of 272 (1.1%) |
 
 <!-- fig:bom122_witnesses -->
 
-**What it means, and what it doesn't.** By wording and by reading the notes, Clarke's commentary
-is no closer to the Book of Mormon's Isaiah than other commentaries of the time, and no single book
-is a source for the changes. Every one of the book's changes has now been put to Clarke's note, in
-one scan or another, and he still does not stand out; under a second model's reading he stands out
-even less. Townsend's case comes back as one real example, Isaiah 9:3, not a pattern; Jackson's
-reply is borne out on the examples a word-level test can line up. Most of the book's changes are
-in no earlier book at all, unlike the misquotations in 1820s sermons. For the 1820s reading, this
-means that if the changes were made in English, they were not made by following Clarke, or any
-one commentary I hold. For the believing reading, nothing here points to a commentary; the
-agreement at 9:3 is with a reading that also has support in the Septuagint and the Hebrew
-tradition, so it fits either account.
+The two readings split sharply. The first model (Sonnet) counted modern English ("to" for "unto")
+as agreement, so Webster matched as well as or better than the book (Septuagint p = 0.17; scroll
+31.3% vs. 16.6%). When Opus re-read all 341 yeses and 341 nos blind (kappa 0.34; confirmed 118 of
+341 yeses, stripping out 106 of Webster's 118 modernisms), the book stood clearly above both
+controls on both witnesses (vs. Webster: Septuagint p = 0.0005, scroll p = 0.0006).
 
-The ancient witnesses give a mixed answer. Read loosely, they side with the book's changes no more
-than with Webster's modernising of the English, and the test separates nothing. Read strictly,
-counting only changes of sense, they side with about one in nine of the book's changes (the
-Septuagint) or one in seventeen (the scroll), more than with made-up changes and more than with
-Webster's. Those agreements are small, mostly number and "and", the points where Hebrew differs
-from King James English. That is what an older text behind some changes would produce; it is also
-what an English writer with the book's own habits could produce, and this test cannot tell those
-two apart. So the strict result is the one an older text predicts and not the one plain English
-modernising predicts, but it does not rule out an English writer's own habits, and it rests on a
-reading that two models share only in part.
+What are those confirmed agreements? Mostly small shifts of **number** ("the sins of many" at
+53:12, "transgressions" at 53:8, "iniquities" at 53:6, "nations" at 14:32 and 49:7) and added
+**"and"** (3:14, 29:18, 48:4, 50:2), plus Isaiah 6:11 ("said" for "answered") and 9:3 in the
+Septuagint (the scroll keeps the "not" at 9:3). An older Hebrew text behind the changes would
+produce exactly those small Hebrew-to-English differences; so could an 1820s writer with the Book
+of Mormon's own habit of adding "and" and pluralising nouns — though the made-up control moves the
+same edits to other Isaiah verses and agrees less, suggesting the book's changes land where the
+witnesses differ.
 
-What the test does not reach: the five passages that are about ideas rather than words (11:4,
-2:10, 2:16, 49:1, Isaiah 29), and the strong tilt of the changes toward italic words, which both
-readings explain. And the witnesses were read in English translations, by a model: a translation
-smooths over some differences, so agreements in the Greek and the Hebrew themselves that do not
-survive into English are out of its reach.
+**What it means, and what it doesn't.** By both wording and note readings across all 523 changes,
+Adam Clarke's commentary is no closer to the Book of Mormon's Isaiah than other commentaries of the
+period, and no single pre-1830 book explains the changes. Townsend's case reduces to one genuine
+agreement, Isaiah 9:3 (which also has Septuagint and Hebrew-tradition support), and Jackson's reply
+holds on the word-aligned examples; most of the book's changes appear in no earlier book at all.
+Against ancient witnesses, the result depends on strictness: read loosely, modernising English
+(Webster) matches just as often; read strictly by two models (who agree only moderately, kappa
+0.34), the book agrees with the Septuagint (11.4%) and Great Isaiah Scroll (5.9%) well above
+made-up edits and Webster — mostly on plural nouns and added "and", which fits an older Hebrew text
+without ruling out an English writer's own style habits. Five non-word-aligned passages (11:4, 2:10,
+2:16, 49:1, Isaiah 29), the KJV italics pattern, and Greek/Hebrew agreements lost in English
+translation remain outside this test's reach.
 
 
 ### Can the scripture voice be subtracted out? (BOM-100)
