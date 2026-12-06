@@ -1330,211 +1330,64 @@ and the library is thin between 1700 and 1780 (about 3,500 books against over 17
 
 ### Heard or copied? The manuscript's corrections (BOM-127)
 
-**The claim.** Royal Skousen, editor of the critical text of the Book of Mormon, argued in 1998
-("How Joseph Smith Translated the Book of Mormon: Evidence from the Original Manuscript", *Journal
-of Book of Mormon Studies* 7/1) that the mistakes in the original manuscript are mistakes of the
-ear. His clearest example is 1 Nephi 13:29. The scribe wrote "& exceeding great many" where the
-text reads "an exceeding great many". He heard "an" as the spoken form of "and", and wrote the
-ampersand. A copyist with the page in front of him makes a different kind of mistake. In the
-printer's manuscript, which Oliver Cowdery copied from the original, Alma 30:52 reads "I also knew"
-where the original has "I always knew". The two words look alike; they do not sound alike.
+**The claim.** Royal Skousen (*JBMS* 1998; 2001 critical text) argued that corrections in the Book
+of Mormon's **original manuscript** are mistakes of the *ear* (e.g., "& exceeding great many" for
+"an exceeding great many" in 1 Nephi 13:29), confirming dictation, whereas the **printer's
+manuscript** — copied by Oliver Cowdery from the original — shows *eye* mistakes ("also" for
+"always" in Alma 30:52).
 
-**Why it matters.** Everyone who watched the book being produced said it was spoken aloud to a
-scribe. The mistakes are a way to check that from the paper itself. If the corrections in the
-original manuscript are ear mistakes, the scribe was writing what he heard. If they are eye
-mistakes, he was copying a page.
+**What each reading expects.** Every witness said the book was dictated aloud, so ear mistakes are
+expected on a *tight* translation, a *loose* translation, an oral composition, or a speaker reading
+from notes — all have a scribe writing what he hears. Only a scribe *copying from a written page*
+predicts eye mistakes.
 
-**What each reading expects.** For Latter-day Saints, Joseph Smith dictated the translation
-while looking at the plates or into a seer stone, and the scribe wrote what he heard. That
-predicts ear mistakes. It does so whether the translation was "tight" (Skousen's own view: Joseph
-saw specific English words, and spelled out names) or "loose" (Joseph received ideas and put them
-into his own words). Both have a scribe writing from speech.
-
-For readers who take the book as written in the 1820s, the answer depends on how. If Joseph
-composed aloud, as William Davis has argued (see "Spoken or written?" below), the scribe heard the
-words, and ear mistakes are expected. If Joseph read aloud from notes or a draft, the scribe still
-heard the words, and ear mistakes are still expected. Only an account in which the scribe copied
-from a written page predicts eye mistakes.
-
-So the test can separate "the scribe heard it" from "the scribe copied it". It cannot separate
-the believing reading from the composed-aloud reading, because both have the words spoken.
-
-**Their way first.** Skousen's reading is an expert's judgement, made correction by correction
-over the whole manuscript, and published in full in his transcription volumes of 2001. It is not
-a rule anyone can rerun. The first study did a rough version (BOM-34): a fixed list of
-sound-alike word pairs, counted in the original manuscript and in the printer's manuscript. It
-found 36 in the original against 8 in the copy, which agreed with him. Where Skousen names the
-cause of a particular error, his call is set beside the rule's below.
-
-**What I added.** Two things that count had lacked.
-
-First, a written rule that sorts every correction into one kind: spelling, sound-alike, slip of
-the eye (letters of similar shape, a doubled run, a line skipped between two copies of the same
-word), a word jumped ahead to or repeated from just before, grammar, or other. The rule reads the
-Joseph Smith Papers transcripts, which mark what was struck out and what was written in.
-
-Second, manuscripts where the answer is known. The printer's manuscript is a copy of the
-original, mostly in the same scribe's hand, so its mistakes are copying mistakes. Joseph Smith's
-Bible revision gives a second pair. Its first draft of Genesis (which includes the Book of Moses)
-was dictated. A second draft of the same chapters, in John Whitmer's hand, is a copy of the
-first.
-
-**The check.** Four parts had to pass before the original manuscript was scored.
-
-- The sound rule had to join known sound-alike pairs and not join others. It joined 45 of 49 and
-  none of 40.
-- The printer's manuscript, a copy, had to come out at no more than 10 percent sound-alike. It
-  came out at 0.6 percent (5 of 854).
-- Mistakes planted in clean King James text had to be found again. Each kind was found 97 to 100
-  percent of the time. For the eye-slip kinds that is close to circular, since the rule was
-  written to find exactly what was planted.
-- The dictated Bible draft had to show at least twice the copied draft's share of sound-alikes.
-
-The last part could not be decided. The dictated draft has 1 sound-alike in 168 one-word
-corrections, the copy 2 in 236. That is too few to tell anything. The rule set in advance said
-the run would go ahead in that case, marked as unconfirmed on its own dictated reference. So the
-one manuscript known to be dictated did not show the pattern the test looks for. That limits
-everything below.
-
-**The result.**[[ref:data/lab/reruns/manuscript_errors/result.json]]
-
-| Manuscript | Sound-alike corrections | One-word corrections |
-| --- | --- | --- |
-| Original manuscript | 28 (3.9%) | 720 |
-| Printer's manuscript (a copy) | 5 (0.6%) | 854 |
-| All copied text pooled (printer's, the copied Bible draft, a letterbook of copies) | 7 (0.6%) | 1,114 |
-| Oliver Cowdery in the original | 28 (4.6%) | 615 |
-| Oliver Cowdery in the printer's manuscript | 5 (0.7%) | 759 |
-
-By the rule set in advance, the original is "heard-like". The same scribe makes about seven times
-as many ear mistakes, as a share of his corrections, in the original as in his own copy of it
-(4.6 percent against 0.7). A difference that large would turn
-up by chance about twice in a million tries.
+**1. Sound-alike corrections: Cowdery's habit, not a broad pattern.** I wrote an explicit rule to
+classify every one-word correction in the Joseph Smith Papers transcripts (homophones, spelling,
+narrow eye-slips, jumped-ahead words, grammar, other; checks passed: 45/49 known homophones, 0/40
+non-homophones, 97–100% planted errors, printer's manuscript 0.6% sound-alike) and compared the
+original manuscript against known copies and dictated drafts of Joseph Smith's Bible
+revision:[[ref:data/lab/reruns/manuscript_errors/result.json]][[ref:data/lab/reruns/manuscript_errors/more.json]]
 
 <!-- fig:bom127_soundalike -->
 
-**What the 28 are.** Twenty-three of the 28 are one pair of words, "there" and "their", all in
-Cowdery's hand: 21 "there" written for "their", and 2 the other way. Take that pair out and the
-original has 5 sound-alikes in 720, the copies 6 in 1,114. No difference. Within Cowdery alone it
-is 5 of 615 against 4 of 759.
-
-A copyist has the right spelling in front of him. A scribe taking dictation does not. So the
-contrast shows that, for Cowdery, the words were not on a page before him when he wrote the
-original. It does not show a broad range of mishearings. It shows one habit, repeated.
-
-**The eye.** Skousen wrote that eye mistakes like "also" for "always" do not appear in the
-original manuscript. By this rule they do, at the same rate as in the copies: 14 of 720 in the
-original (1.9 percent), 20 of 1,114 in the copied texts (1.8 percent), and 3 of 168 in the
-dictated Bible draft (1.8 percent). The last figure matters most. The rule's eye class fires as
-often in a dictated draft as in a copy, so it does not mark copying. Some of those corrections may
-be the scribe's own slips while writing fast; the rule cannot tell. Testing the rules in a
-different order (jumped-ahead words before sounds) changed no count.
-
-**A later finding.** The second draft of the Bible revision does not stop where Whitmer's copy
-stops. Its later pages continue the revision in other hands, chiefly Sidney Rigdon's, and the
-editors of the 2004 edition of these manuscripts (Faulring, Jackson and Matthews, *Joseph Smith's
-New Translation of the Bible: Original Manuscripts*) describe that part as taken down from Joseph
-Smith's dictation. Those pages were not part of the plan, so this comparison was made after the
-result. There the rule finds 8 sound-alikes in 148 one-word corrections, 6 of them "there" and
-"their", against 2 in 236 on the copied pages of the same manuscript. A second scribe taking
-Joseph Smith's dictation shows the same habit as Cowdery. The other dictated draft, the first one,
-does not.
-
-**A fresh dictated reference.** That finding needed a dictated manuscript chosen before looking.
-The Joseph Smith Papers' notes give one: the New Testament revision. Its first draft (Matthew 1 to
-26) is the original, in Sidney Rigdon's hand. Its second draft opens with John Whitmer's copy of the
-first, up to Matthew 26, and then carries on the revision itself, mostly in Rigdon's hand. I fixed
-those roles from the editors' notes, and the page where the copy ends from the transcript's own
-chapter heading, before counting a single correction.
-
-The reference does not show the mark. Rigdon's first draft has no sound-alike at all in 242
-one-word corrections. The dictated later pages of the second draft have 11 in 697 (1.6 percent),
-and only one of them is "there" for "their". Whitmer's copied pages have 2 in 229 (0.9 percent).
-Pooled, the dictated pages come out at 1.2 percent against the copy's 0.9: a ratio of 1.3, where
-the bar set in advance was 2. A difference that small turns up by chance about half the time.[[ref:data/lab/reruns/manuscript_errors/more.json]]
+- **The headline holds — driven by one word pair:** The original manuscript has **28 sound-alike
+  corrections in 720** (3.9%), vs. **5 in 854** (0.6%) in the printer's manuscript and **7 in
+  1,114** (0.6%) across all copies pooled. Within Oliver Cowdery's own hand it is **4.6% (28/615)**
+  in the original vs. **0.7% (5/759)** in his copy (~7× higher, p ≈ 2 in a million).
+- **Remove "there"/"their" and the gap vanishes:** **23 of the 28** original sound-alikes are
+  Cowdery writing "there" for "their" (21 times) or the reverse (2). Without that single pair, the
+  original has **5 of 720** vs. copies' **6 of 1,114** (Cowdery: 5/615 vs. 4/759 — no difference).
+- **Other dictated manuscripts mostly don't show the mark:** Neither pre-chosen dictated reference
+  cleared the 2× check bar — the dictated Old Testament first draft had **1 in 168** (0.6%) and
+  Rigdon's dictated New Testament drafts pooled **1.2%** (0/242 in draft 1, 11/697 in draft 2) vs.
+  Whitmer's copied pages at **0.9%** (2/229). Only a post-hoc check of Rigdon's dictated *later*
+  Old Testament pages showed the same habit (**8 in 148**, 5.4%, 6 of them "there"/"their").
 
 <!-- fig:bom127_references -->
 
-So the "there" for "their" habit belongs to particular scribes on particular days. Cowdery has
-it in the original manuscript and not in his copy. The later Old Testament pages, chiefly in
-Rigdon's hand, show it (six of their eight sound-alikes), but Rigdon's 752 one-word corrections
-in the New Testament revision, which he also took down from Joseph Smith, show it once. His other
-slips there are sound-alikes of the ordinary kind: "meet" for "meat", "hear" for "here", "by" for
-"buy".
+**2. Eye mistakes, names, and how the rule compares with Skousen.**
 
-| Dictated reference | Scribe | Sound-alike corrections | "there" for "their" | One-word corrections |
-| --- | --- | --- | --- | --- |
-| Old Testament, first draft (chosen before) | several | 1 (0.6%) | 0 | 168 |
-| Old Testament, second draft, later pages (found after) | Rigdon and others | 8 (5.4%) | 6 | 148 |
-| New Testament, first draft (chosen before) | Rigdon | 0 (0.0%) | 0 | 242 |
-| New Testament, second draft, later pages (chosen before) | Rigdon and others | 11 (1.6%) | 1 | 697 |
-| New Testament, second draft, copied pages | Whitmer | 2 (0.9%) | 0 | 229 |
+- **Narrow rule vs. Skousen's broader editor calls:** Comparing 29 errors where Skousen (1998,
+  2002) named a cause against this rule shows they measure different things (agreeing only **2 of
+  29** times): the rule counts only strict homophones ("hole"/"whole", not near-sounds like
+  "weed"/"reed") and equal-length similar-letter swaps (missing "also"/"always"). Under that narrow
+  eye rule, original (1.9%), copies (1.8%), and dictated Bible draft (1.8%) all look alike — which
+  shows the narrow eye rule does not separate copying from fast dictation, not that Skousen's
+  broader visual calls are wrong.
+- **First spellings of new names:** On surviving original-manuscript pages, 69 of 86 names start in
+  their printed spelling (17 differ, 10 by one vowel), slightly less settled than the printer's
+  manuscript (13 of 123 differ), though counts are small.
 
-**Skousen's own calls, beside the rule.** Skousen's complete sorting is in his *Analysis of
-Textual Variants*, which I do not hold. His 1998 article and his chapters in *Uncovering the
-Original Text of the Book of Mormon* (2002) name a cause for 31 particular errors: 7 he puts down
-to the ear, 21 to the eye, one to the scribe jumping ahead, and two to names spelled out. I listed
-them from those texts before running the rule on any of them. Seven are corrections on the page,
-and I found five of them among the rule's events. The other 24 were never corrected, so the rule
-never sees them; I put each word pair through it as if it had been.[[ref:data/lab/reruns/manuscript_errors/more.json]]
-
-The rule agrees with him twice in 29. Of his seven ear mistakes, it calls one a sound-alike: "hole"
-for "whole". The rest it calls something else.
-
-| Skousen's example | What was written | What was meant | Skousen | The rule |
-| --- | --- | --- | --- | --- |
-| 1 Nephi 7:5 | hole | whole | heard | sound-alike |
-| 1 Nephi 17:48 | weed | reed | heard | spelling |
-| Alma 57:22 | meet | beat | heard | other |
-| 1 Nephi 13:24 | land | lamb | heard | other |
-| Alma 30:52 | also | always | seen | other |
-| 1 Nephi 8:31 | feeling | pressing | seen | other |
-| 1 Nephi 12:18 | word | sword | seen | spelling |
-| Mosiah 15:9 (corrected) | sanctified | satisfied | seen | spelling |
-
-Not one of his 20 eye mistakes that the rule could classify lands in its eye class. Thirteen
-land in "other" and five in "spelling". The reason is plain from the rule as written. Its
-sound-alike class is for true homophones only: two words that are spelled differently and said
-the same. "Weed" and "reed" are near in sound, and Skousen counts them as heard; the rule does
-not. Its eye class asks for words of equal length differing only in letters of similar shape, or
-a run repeated or skipped. "Also" and "always" look alike to a reader, but they are not the same
-length.
-
-So the two sortings measure different things. The rule's sound-alike count is a narrow, strict
-count of homophones, and its eye count is narrower still. Skousen's calls are broad and rest on
-context. That does not change the counts above, but it changes what they can say: the rule's
-small eye counts in every manuscript, dictated or copied, are not evidence against Skousen's
-reading of the printer's manuscript as visual. His eye mistakes simply fall outside the rule's eye
-class.
-
-**The names.** Skousen also argued that the first spelling of a new name is often phonetic, then
-corrected, as if Joseph spelled it out. Of 86 names found on the surviving pages of the original,
-69 are spelled the first time the way they were printed. Of the 17 that are not, 10 differ only
-in a vowel. In the printer's manuscript, a copy, 13 of 123 names are first spelled differently.
-Names start a little less settled in the original, but the counts are small.
-
-**What it means, and what it doesn't.** The original manuscript carries one clear mark of
-dictation: its main scribe wrote "there" for "their" over and over while taking it down, and almost
-never while copying it. Outside that one pair, its corrections look like a copy's. Neither dictated
-reference chosen in advance shows the mark: not the first Old Testament draft, and not the New
-Testament revision in Rigdon's hand. The habit is Cowdery's, and Rigdon's on some pages, not a
-property of dictation itself. The result fits every account in which the
-words were spoken to the scribe, and weighs only against an account in which the scribe copied
-from a written page.
-
-That covers both the believing account and an account of Joseph Smith composing aloud. It does not
-separate them. Nor does it separate a "tight" translation from a "loose" one. A "there" for
-"their" tells us how a word reached the paper. It says nothing about where the speaker's words
-came from, or whether he was reading something himself. A scribe reading a page aloud to himself
-as he copied would also hold the words as sounds, though the printer's manuscript shows Cowdery
-did not make this mistake when he copied. And since two dictated references in other hands show no
-more sound-alikes than a copy, the absence of the mark would not show that a text was copied.
-
-Limits of the evidence: the rule reads published transcripts, not the page photographs, so
-letters written over other letters are missed. Most of the signal is one scribe and one pair of
-words. The dictated references now number three: two chosen in advance that show nothing, and one,
-found after the fact, that shows Cowdery's habit. And the rule's classes are narrower than an
-editor's: beside Skousen's own calls, it names the same cause twice in 29.
+**What it means, and what it doesn't.** The original manuscript carries one unmistakable mark of
+dictation: Oliver Cowdery repeatedly wrote "there" for "their" while taking it down and almost
+never while copying it from a page. Outside that one pair, the rule's corrections look like a
+copy's, and two pre-chosen dictated Bible drafts in other hands don't show the homophone jump — so
+the habit belongs to specific scribes rather than dictation in general. This weighs against a
+scribe copying from a written page, while fitting *every* spoken-aloud account (tight translation,
+loose translation, oral composition, or reading from notes) equally well; it tells how words
+reached paper, not where the speaker got them. Limits: based on transcripts (missing overwritten
+letters), narrow automated classes (matching Skousen 2/29), and signal resting largely on one
+scribe and one word pair.
 
 ### Prophets in two voices (BOM-105, BOM-99)
 
@@ -2376,269 +2229,83 @@ part of its composed check. Only eight texts stand for Mesoamerica, nine with La
 
 ### Do the speakers have their own voices? (BOM-121)
 
-**The claim.** The Book of Mormon presents itself as the work of many writers and speakers:
-Nephi, Jacob, Alma, Mormon, Moroni and others. The claim is that they really do write
-differently, in the small common words ("and", "of", "unto", "that") that nobody chooses on
-purpose, and that they differ more than one author's characters normally do. The older form is
-Larsen, Rencher and Layton's "wordprint" study of 1980 (*BYU Studies* 20/3). The newer one is by
-Fields, Bassist and Roper, about 2021, as reported by Scripture Central: 28 distinct voices, and a
-spread among them more than twice the average of eight novels by Austen, Cooper, Dickens and
-Twain.
+**The claim.** Book of Mormon "wordprint" studies — Larsen, Rencher and Layton (1980, *BYU
+Studies*) and Fields, Bassist and Roper (~2021, Scripture Central) — argue that the book's named
+speakers (Nephi, Alma, Mormon, Moroni, etc.) differ in their small common words ("and", "of",
+"unto", "that") more than a single novelist's characters do. (The first study reproduced Larsen's
+result on 17 speakers; Fields et al. haven't published their data, so this tests the claim itself.)
 
-**The logic.** These small words are habits. A writer can change his subject, his plot and his
-vocabulary at will, but his rate of "and" and "of" moves much less. So if one person wrote every
-speech in the book, the speeches should share his habits, and their spread should look like a
-novelist's characters. If many people wrote them, the spread should look like many authors.
+**What each reading expects.** A *tight* translation predicts distinct ancient voices (though
+Mormon abridged most of the book); a *loose* translation or *1820s composition* puts one voice over
+everything, so speakers should differ no more than one author's characters — or one author shifting
+between story, sermon and prophecy. The real test is two-part: do the speakers differ more than one
+author's characters, and is that difference about *who* is speaking or *what kind of passage* it
+is?
 
-**What each reading expects.** For Latter-day Saints, the speakers are real ancient people whose
-words were translated. If the translation kept close to each writer's words (the "tight" view),
-their habits could come through, and the speakers would differ. If Joseph Smith put revealed
-ideas into his own English (the "loose" view), his habits would sit over all of them, and the
-speakers would differ less. The book also says that Mormon abridged most of it, so many voices
-passed through one editor's hand even on the believing reading.
-
-For readers who take the book as written in the 1820s, one person wrote every voice. The speakers
-should then differ about as much as one author's characters do, or as much as one author's
-writing changes when he moves from story to sermon to prophecy.
-
-So the test asks two things. Do the speakers differ more than one author's characters? And if they
-do, is the difference about who is speaking, or about what kind of passage it is?
-
-**Their way first.** The first study reproduced Larsen's (BOM-22): with the speakers relabelled,
-17 speakers differ, with odds against chance as extreme as theirs. The newer claim cannot be
-rerun: its titles, word list and values are not published. What follows tests the same claim by
-a stated method; it does not reproduce that paper.
-
-**What I added.** The question that matters is what one author writing many characters produces.
-Plays are the first place to look: in a play every speech carries its speaker's name. (Novels told
-in letters, where every letter carries its writer's name, come further down.) So the comparison is 354 plays printed
-between 1660 and 1700, from the Text Creation Partnership.
-
-A "voice" is a stretch of one speaker's words. The "spread" of five voices is how far apart they
-sit on the 150 most common words, averaged over every pair (Burrows's Delta, the usual distance in
-authorship work). The Book of Mormon's five largest speakers, Mormon, Nephi, Alma, Moroni and the
-Lord, as labelled in the first study and checked against Larsen's word counts, are compared with
-five characters from one play, five leads from five plays by one playwright, and five leads by
-five different playwrights.
-
-**The check.** Before the book was scored, the measure had to tell five different playwrights
-from one playwright's five leads: the many-author set had to come out wider at least 70 percent
-of the time across all plays, and 60 percent in comedies. Two ways of measuring spread were set
-in advance: the average distance between voices, and the "volume" the voices fill, which is how
-the newer study describes its own measure.
-
-**What failed, and what changed.** At the planned length, 1,000 words a voice, the average
-distance missed: 65 percent against the 70 percent bar on all plays. The volume measure missed
-everywhere (64 and 58 percent at 2,000 words). So the book was not scored at 1,000 words.
-
-A thousand words is short for this kind of measure: there are too few uses of each common word to
-pin a habit down. So the voice length was raised to 2,000 words, tested on the plays only, with
-the book untouched. At 2,000 words the average distance passed, narrowly: 71 percent on all plays,
-68 percent in comedies. Longer voices were not an option: only five plays have five speakers with
-3,000 words each. The volume measure never passed and is not used. Even passing, this is a weak
-instrument: it puts five authors above one author 71 times in 100.
-
-**The result.**[[ref:data/lab/reruns/voice_diversity/result.json]]
-
-| Five voices taken from | Spread |
-| --- | --- |
-| One play (one author's characters) | 0.72 |
-| The leads of five plays by one author | 0.79 |
-| The leads of five plays by five authors | 0.84 |
-| **The Book of Mormon's five largest speakers** | **1.07** |
-
-The book's speakers are further apart than one playwright's characters in 99 percent of draws,
-and further apart than five different playwrights. By the rule set in advance, that is "beyond".
-It holds with King James phrases taken out (1.09). Taken alone, that would look like the claim
-confirmed.
-
-The next table is the control that decides what it means. It measures the same spread on stretches
-chosen with no regard to who is speaking.
-
-| Five voices taken from | Spread |
-| --- | --- |
-| Random 2,000-word stretches of the Book of Mormon, speakers ignored | 0.99 |
-| Random stretches of one play, speakers ignored | 0.67 |
-| Random stretches of Joseph Smith's other dictations | 0.80 |
-| Four Bible-style books of 1811 to 1822, by four different people | 0.97 |
-| One writer in two kinds of writing (six writers, Joseph Smith among them) | 0.94 to 1.16 |
+**1. Common words: wider than play characters — yet random stretches are almost just as wide.**
+Measuring spread across five 2,000-word voices on the 150 most common words (Burrows's Delta;
+1,000-word voices and the "volume" metric failed their checks, and 2,000-word Delta cleared its
+check narrowly, placing 5 playwrights above 1 playwright's leads 71% of the time across 354 plays
+of 1660–1700), the Book of Mormon's five largest speakers (Mormon, Nephi, Alma, Moroni, the Lord)
+score **1.07** (1.09 without King James phrases) — above 99% of one playwright's characters
+(**0.72**) and above five *different* playwrights (**0.84**).[[ref:data/lab/reruns/voice_diversity/result.json]]
 
 <!-- fig:bom121_spread -->
 
-Any five stretches of the book are almost as far apart as its five speakers. Knowing who is
-speaking adds 8 percent. The book is a varied book: sermon, war story, letter, prophecy, quoted
-scripture. And a spread of about 1.0 is what one person produces by changing the kind of writing.
-Joseph Smith's own letters set against his revelations come out at 0.97. The English prophets
-Joanna Southcott and John Wroe, each in two kinds of writing, come out at 1.13 and 1.15.
+**The control that explains why:** taking five **random 2,000-word stretches** of the Book of
+Mormon while *ignoring who is speaking* gives **0.99** — knowing the speaker adds only **8%**! And
+a spread around **1.0** is what *one* person produces simply by switching genres: Joseph Smith's
+letters vs. revelations score **0.97**, and English prophets Joanna Southcott (**1.13**) and John
+Wroe (**1.15**) sit higher still.
 
-**Who is speaking, or which part of the book?** The control above says random stretches of the book
-are nearly as far apart as its speakers. That leaves the question open: is the spread about the
-speaker or about the passage? A narrator who appears in several parts of the book can split the two.
-Mormon narrates Mosiah, Alma, Helaman, 3 Nephi and his own book, and his letters and sermon are in
-Moroni. If the voice belongs to the speaker, Mormon in Helaman should be closer to Mormon in his own
-book than to Samuel the Lamanite in Helaman. If it belongs to the part, the reverse.
+**2. Two sharper reality checks: single-author letter novels, and three other style instruments.**
+Plays are dialogue and mostly verse. Comparing the Book of Mormon against **eight prose novels told
+in letters** (Richardson's *Clarissa*, Smollett's *Humphry Clinker*, Burney's *Evelina*, Austen's
+*Lady Susan*, etc.; check passed strongly at 87–88% separation) and running **three independent
+style instruments** (the study's two neural style encoders and fine-tuned author language models;
+all passed their play checks) changes the picture:[[ref:data/lab/reruns/voice_diversity/letters.json]][[ref:data/lab/reruns/voice_diversity/encoders.json]][[ref:data/lab/reruns/voice_diversity/author_models.json]]
 
-So the book was cut into cells: one speaker in one of its books, wherever the cell has 2,000 words.
-There are 26. Every pair of cells is measured the same way as before, and the pairs fall into three
-kinds: the same speaker in different parts, different speakers in the same part, and different in
-both.[[ref:data/lab/reruns/voice_diversity/who_where.json]]
+<!-- fig:bom121_checks -->
 
-First the check, set in advance. Isaiah's chapters in 2 Nephi are King James text, another hand on
-every reading of the book. So Isaiah in 2 Nephi had to come out further from Nephi in 2 Nephi than
-Nephi in 1 Nephi is from Nephi in 2 Nephi, in at least 90 percent of draws. It did in 38 percent.
-Nephi in 2 Nephi sits closer to the Isaiah he quotes and explains (0.92) than to his own narration in
-1 Nephi (0.98).[[ref:data/lab/reruns/voice_diversity/who_where.json]] The instrument cannot see a
-known different hand when it shares a part with the speaker. By the rule set in advance, the
-comparison below is reported and not read as an answer.
+- **Single-author letter novels gain just as much from naming the speaker:** On five voices,
+  knowing the speaker adds **+7%** over random stretches in the Book of Mormon (1.07 vs. 1.00) —
+  *inside* the **+3% to +10%** range of single-author letter novels (Smollett's *Humphry Clinker*
+  adds +10%, *The Coquette* +8%, *Emily Montague* +8%). Only on the *three* largest speakers does
+  the book edge the novels (+10% vs. +2% to +6%).
+- **Only common words put the book "beyond" one author:** Both style encoders (5 voices: beating
+  only 54% and 34% of one playwright's leads; speaker/random-stretch ratios 1.08 and 0.83) and
+  author language models (3 voices: beating just 12% of one playwright's leads) place the Book of
+  Mormon's speakers squarely **within the range of a single playwright**.
 
-| Pairs of cells | Pairs | Median distance |
-| --- | --- | --- |
-| Same speaker, different parts | 18 | 0.95 |
-| Different speakers, same part | 33 | 0.99 |
-| Different in both | 274 | 1.09 |
-| Mormon in Helaman and Mormon in Mormon | 1 | 0.86 |
-| Mormon in Helaman and Samuel the Lamanite in Helaman | 1 | 1.15 |
+**3. Speaker vs. part of the book, second labelling, and Hilton's Nephi-vs.-Alma test.**
 
-Taken at face value, a different speaker in the same part is further away than the same speaker in
-another part 56 percent of the time (58 without Isaiah), close to a coin toss. For comparison, the six
-writers of the two-voices test (BOM-105), each in a prophetic and an ordinary kind of writing, give
-64 percent: another writer in the same kind of writing is further away than the same writer in the
-other kind, a little more often than not.[[ref:data/lab/reruns/voice_diversity/who_where.json]]
-Mormon is the clearest case: his narration in five books sits together (0.80 to 0.97), and further
-from the other speakers in those books (median 1.17). His letters and sermon in Moroni sit apart from
-his narration (1.13 to 1.32), as far as from other speakers. With King James phrases taken out, the
-share is 62 percent.
+- **Who is speaking vs. where in the book:** Comparing 26 speaker-by-book cells (≥2,000 words
+  each), common-word Delta failed its known-answer Isaiah check (putting 2 Nephi's Nephi closer to
+  King James Isaiah [0.92] than to his own 1 Nephi narration [0.98]; passed only 38% vs. 90% bar).
+  On the second style encoder and author models — which *do* pass the Isaiah check — a different
+  speaker in the same book sits further away than the same speaker in another book **59%** and
+  **56%** of the time (leaning slightly toward speaker, though Mormon in Helaman still sits closer
+  to Samuel the Lamanite [0.25] than to Mormon in Mormon [0.30]).[[ref:data/lab/reruns/voice_diversity/who_where.json]]
+- **Blind second labelling (18,051 units):** A second AI model (Opus, simulated labelling)
+  re-labelled every speaker blind and agreed on 94% (kappa 0.93). The five-speaker spread stayed
+  **1.09** and the speaker-vs.-part check stayed flat (54%; Isaiah check missed at 42%).
+  [[ref:data/lab/reruns/voice_diversity/second_labelling.json]][[ref:data/lab/reruns/voice_diversity/who_where_second.json]]
+- **Hilton's (1990) Nephi-vs.-Alma split:** Comparing three 5,000-word blocks of Nephi against
+  three of Alma separates them **89%** of the time on both labellings — more cleanly than Mormon
+  split across two parts of the book (57–67%). That fits Hilton, yet Nephi lives solely in 1–2
+  Nephi and Alma solely in Alma, so speaker and book-section are confounded (and book-section alone
+  already moves Mormon 57–67%).
 
-**Novels told in letters.** Plays are dialogue, often in verse. A closer comparison is prose in which
-one author writes as several people: the novel told in letters, where every letter carries its
-writer's name in the heading or the signature. Eight such novels, one author each, came from Project
-Gutenberg: Richardson's *Clarissa* (1748), Gunning's *Barford Abbey* (1768), Brooke's *Emily
-Montague* (1769), Smollett's *Humphry Clinker* (1771), Burney's *Evelina* (1778), Brown's *The Power
-of Sympathy* (1789), Austen's *Lady Susan* (about 1794) and Foster's *The Coquette* (1797). Each
-letter went to its writer by a written rule, with no guessing: a letter that names no writer was left
-out. Between 82 and 100 percent of each novel's letter text found its writer.[[ref:data/lab/reruns/voice_diversity/letters.json]]
-
-The check came first: the leading letter-writers of different novels, by different authors, had to
-be further apart than one novel's writers in at least 70 percent of draws. They were, 87 percent of
-the time with three writers and 88 with five. This instrument does better on letters than on plays
-(71).[[ref:data/lab/reruns/voice_diversity/letters.json]]
-
-| Five voices taken from | Spread | Random stretches of the same text | Writers above stretches |
-| --- | --- | --- | --- |
-| *Humphry Clinker* (Jery, Matt Bramble, Lydia, Win, Tabitha) | 0.79 | 0.72 | 10% |
-| *The Coquette* (Eliza, Julia, Sanford, Boyer, Lucy) | 0.73 | 0.68 | 8% |
-| *Emily Montague* (Ed Rivers, Arabella, Emily, William Fermor, Temple) | 0.81 | 0.75 | 8% |
-| *Clarissa* (Lovelace, Clarissa, Belford, Anna Howe, Morden) | 0.86 | 0.83 | 4% |
-| *Barford Abbey* (Miss Warley, Molesworth, Risby, Darcey, Miss Delves) | 0.71 | 0.69 | 3% |
-| **The Book of Mormon's five largest speakers** | **1.07** | **1.00** | **7%** |
-| Leads of five novels by five authors | 0.88 | | |
-
-The book's speakers are further apart than any novelist's letter-writers, and further apart than the
-leads of five novels by five different authors. But any stretches of the book are further apart too
-(1.00, against 0.68 to 0.83 for the novels). Set against its own stretches, knowing who is speaking
-adds 7 percent in the book. In the novels it adds 3 to 10 percent: Smollett's five letter-writers,
-built as comic voices with their own spellings, add more than the book's five.[[ref:data/lab/reruns/voice_diversity/letters.json]]
-
-With three voices the order changes. The book's three largest speakers (Mormon, Nephi, Alma) add 10
-percent over its stretches; the three leading writers of seven novels add 2 to 6 percent. So the
-book's largest speakers stand further apart than any novelist's main letter-writers, while its five
-largest, taken together, do not.[[ref:data/lab/reruns/voice_diversity/letters.json]]
-
-**Two other instruments.** Small common words are one way to measure a voice. The main study had two
-more, and both were run on the same sets: its two style encoders (models trained to place passages by
-the same author near each other; nothing was retrained here), and author models (a copy of the
-study's small language model tuned on each voice, then asked how well it predicts the others). Each
-had to pass the same check on the plays before the book was scored.[[ref:data/lab/reruns/voice_diversity/encoders.json]][[ref:data/lab/reruns/voice_diversity/author_models.json]]
-
-The encoders passed: five different playwrights spread wider than one playwright's five leads 73
-and 72 percent of the time (the bar was 70). The author models needed more text per voice than most
-play characters have, so only two plays could give five voices; with three voices, eleven plays could,
-and that version passed (74 percent; 63 in comedies against a bar of 60). The five-voice version
-missed, because too few comedies qualified, and the book was not scored on it.[[ref:data/lab/reruns/voice_diversity/author_models.json]]
-
-| The book's largest speakers, against one playwright's sets | Verdict | Share of one playwright's characters below the book | Share of one playwright's leads below the book |
-| --- | --- | --- | --- |
-| Small common words (the result above) | beyond | 99% | 100% |
-| BOM-30's style encoder, five voices | within the range | 90% | 54% |
-| The second style encoder, five voices | within the range | 87% | 34% |
-| Author models, three voices | within the range | 73% | 12% |
-
-On the two other instruments the book's speakers are no further apart than one playwright's leading
-characters across his plays. The "beyond" result belongs to the small common words.[[ref:data/lab/reruns/voice_diversity/encoders.json]][[ref:data/lab/reruns/voice_diversity/author_models.json]]
-Set against the book's own random stretches, the speakers come out at 1.08 times the stretches on
-BOM-30's encoder and 0.83 on the second, where knowing the speaker brings the passages closer, not
-further apart. On the novels, the encoders separate different authors almost perfectly (99.7 to 100
-percent), and the book's ratio (0.82 to 0.99) falls among the novels' (0.68 to 1.84).[[ref:data/lab/reruns/voice_diversity/encoders.json]]
-
-The Isaiah check of the who-or-where comparison failed on small common words. The second encoder
-passes it in every draw, and the author models pass it too (Isaiah in 2 Nephi is 0.28 from Nephi in 2
-Nephi; Nephi in 1 Nephi is 0.006). On the second encoder a different speaker in the same part is
-further away than the same speaker in another part 59 percent of the time; on the author models, 56
-percent, from only 16 pairs. That leans toward the speaker mattering more than the part, but not by
-much. Mormon in Helaman, on the second encoder, sits nearer Samuel the Lamanite (0.25) than his own
-narration in Mormon (0.30).[[ref:data/lab/reruns/voice_diversity/encoders.json]][[ref:data/lab/reruns/voice_diversity/author_models.json]]
-BOM-30's encoder misses the Isaiah check (86 percent against 90).
-
-**A second labelling.** Every number above rests on one model's reading of who speaks each stretch
-of the book, checked against Larsen's word counts. Hilton (1990, *BYU Studies* 30/3) used another
-labelling, the line headers of the FARMS critical text (author and literary form), but his paper does
-not print which passages he took, and that text is not held. So a second model (Opus; the first was
-Sonnet) labelled the whole book again, blind to the first, with the same instructions and the same
-15-word units. This is simulated labelling by an AI model, not a person's reading. It agreed with the
-first on 94 percent of 18,051 units (Cohen's kappa 0.93).[[ref:data/lab/reruns/voice_diversity/second_labelling.json]]
-
-On the second labelling the five largest speakers are Mormon, Nephi, Alma, Moroni and Jesus (the Lord
-drops to sixth). Their spread is 1.09, against 1.07 on the first labelling, which this run reproduced
-exactly. It is "beyond" one playwright's characters, as before.[[ref:data/lab/reruns/voice_diversity/second_labelling.json]]
-The who-or-where comparison on the second labelling misses its Isaiah check again (42 percent against
-90), and its pair kinds come out as before: a different speaker in the same part is further away than
-the same speaker in another part 54 percent of the time.[[ref:data/lab/reruns/voice_diversity/who_where_second.json]]
-
-**Hilton's design.** Hilton compared three 5,000-word texts of Nephi with three of Alma: the six
-distances within each speaker against the nine between them. He found Nephi and Alma as far apart as
-two different control authors. The same design was run here, with the three texts spread evenly
-through each speaker's words, and once more on a control he did not have: one narrator in two parts,
-Mormon in the book of Alma against Mormon elsewhere.[[ref:data/lab/reruns/voice_diversity/second_labelling.json]]
-
-| Three texts of 5,000 words each | Between pairs further apart than within pairs |
-| --- | --- |
-| Nephi against Alma, first labelling | 89% |
-| Nephi against Alma, second labelling | 89% |
-| Mormon in Alma against Mormon elsewhere, first labelling | 57% |
-| Mormon in Alma against Mormon elsewhere, second labelling | 67% |
-
-Nephi and Alma do separate, on both labellings, more cleanly than one narrator split across two parts.
-That fits Hilton's reading. It also fits the part-of-the-book reading from above, because Nephi's words
-are all in 1 and 2 Nephi and Alma's are all in the book of Alma: a split by speaker is here also a split
-by part, and the one-narrator control shows that a split by part alone moves the measure too, though
-less.[[ref:data/lab/reruns/voice_diversity/second_labelling.json]]
-
-**What it means, and what it doesn't.** On small common words, the book's speakers do differ more
-than a playwright's characters, and that part of the claim survives a fairer comparison. But most of the difference
-belongs to the book changing subject and kind, not to the speaker changing: random stretches of
-the book are nearly as far apart as its named speakers. A spread this size is what one writer
-produces when he moves between kinds of writing, so the test cannot tell several hands from one
-hand writing in several kinds.
-
-The added tests point the same way. In novels told in letters, knowing the writer adds 3 to 10
-percent over random stretches; in the book it adds 7. On the two style encoders and on author
-models, the book's speakers are within the range of one playwright's leading characters. Only the
-small common words put them beyond. The test meant to split speaker from part of the book could not
-see a known different hand on small common words; on the instruments that could, the speaker matters
-a little more than the part, 56 to 59 times in 100. A second labelling of the speakers changes none
-of this.
-
-For the believing reading, the result neither confirms nor rules out distinct ancient writers. A
-"tight" translation predicts distinct voices, and the voices are distinct, but no more than the
-passages are. A "loose" translation, or Mormon's editing, would also produce this. For the
-1820s-composition reading, the spread is larger than one playwright's characters, but no larger
-than one writer moving between story, sermon and prophecy.
-
-Limits of the evidence: plays are dialogue, much of it in verse, and a century and a half older
-than the book; the novels told in letters are closer, but there are only eight. The book's speaker
-labels are two models' labellings, checked against Larsen's counts and against each other, not a
-person's. The function-word instrument only just passed its check on plays, and failed the Isaiah
-check inside the book. The author models had enough text for sets of three voices, not five.
+**What it means, and what it doesn't.** On small common words, the Book of Mormon's speakers really
+do spread wider than a playwright's or novelist's characters — yet almost all of that spread comes
+from the book shifting genre and topic across passages (random stretches score 0.99 vs. speakers'
+1.07). Knowing who is speaking adds +7%, right inside single-author epistolary novels (+3% to
++10%), and two neural style encoders plus author language models all place the book's speakers
+*within* a single playwright's range. Neither reading is ruled out: distinct ancient writers under
+a tight translation (or Mormon's editing / loose translation) and one 1820s author shifting between
+history, sermon and prophecy both fit what is measured here. Limits: speaker labels are simulated
+AI labellings (94% agreement, not human), only eight letter novels were tested, and author models
+had enough text for three voices rather than five.
 
 ### Do its debates date to the 1820s? (BOM-103)
 
