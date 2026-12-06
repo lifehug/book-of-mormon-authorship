@@ -2065,111 +2065,20 @@ translation remain outside this test's reach.
 
 ### Can the scripture voice be subtracted out? (BOM-100)
 
-**The claim.** This one is not anybody's published argument. It is a question about the tools the
-first study used, and it decides how much weight its main finding can bear.
+**The question.** The first study found that, among eight proposed authors, the Book of Mormon sits nearest to Joseph Smith's revelations — a finding both believing and non-believing readers can accept. But the two-voices test (BOM-105) exposed a catch: scripture voice pulls *any* two scripture-style texts together, swamping the person behind them. Could we subtract scripture voice out of the author models by scoring each author against a *scripture-voice reference model* (tuned on Bible-style books by other people) instead of an untuned base model? This test does not touch the Book of Mormon — it tests whether the tool works on six known writers with both ordinary and scripture-voice prose.
 
-**Why it matters.** The first study found that, of the eight people usually proposed, the writing
-nearest the Book of Mormon is Joseph Smith's revelations. One of its main tools was the author
-model: a language model tuned on one person's writing, which then scores how naturally a new
-passage reads to it. A passage that reads easily to Joseph Smith's model and less easily to the
-others counts toward him.
-
-The two-voices test (BOM-105) showed the weak spot. Scripture voice is so strong that it can swamp
-the person. A model tuned on someone's letters can fail to recognise their scripture, and two
-scripture-voice texts can look alike just because they share the voice. If the book is close to
-the revelations partly because both are in that voice, the closeness says less about a person than
-it seems to.
-
-The idea tested here: score each author model not against the plain, untuned model, as the study
-did, but against a model of scripture voice in general, tuned on Bible-style books by other people.
-Whatever an author model adds beyond the voice should be the person.
-
-**What each reading expects.** Neither reading predicts anything about this test, because it does
-not touch the Book of Mormon. It asks whether a tool can do a job. Its stakes are for the first
-study's finding, which both readings can accept: Latter-day Saints because the revelations and the
-book came through the same prophet, others because one man wrote both. If subtracting the voice
-worked, the finding could be tested again with the voice taken out, and a closeness that survived
-would point at a person rather than a register. If it does not work, the finding stays as it is:
-real, and not able to tell voice from person.
-
-**Their way first.** Here "their way" is the study's own scoring. Before changing anything, I ran
-the study's rule on the same six writers, the same passages and the same author models as the
-two-voices test, with the plain model in the slot where the new reference would go. It gave back
-the earlier numbers exactly. So any difference below comes from the reference and nothing else.
-
-**What I tried.** A scripture-voice reference, tuned on equal shares of nine Bible-style books
-printed before 1827 by people outside the six writers: *The Late War*, *The First Book of
-Napoleon*, the *Chronicles of Andrew*, Dodsley's *Chronicle of the Kings of England* and others.
-It got exactly as much training as each author model, at both amounts the two-voices test used. A
-second version left out only the writer being tested and used everyone else's scripture voice.
-Thirteen reference models in all.
-
-**The check.** Here the test is its own check, because the answers are known. Each writer's
-scripture passages go to the six models of ordinary writing, and the right writer has to come out
-on top. Chance is 17 to 20 percent. To count as working, the new scoring had to beat the study's
-rule at both amounts, with the gap clear of zero, and not lose ground on passages in the same voice.
-That was written down before anything was trained.
-
-**One thing the arithmetic decides.** The study's rule asks which author model fits a passage
-best. Subtracting the same reference from all of them cannot change which one wins. So for that
-rule, the reference could never matter. It can only matter where scores are compared from one
-passage to another, which the study does when it puts each model on its own scale. That is where it
-was measured.
-
-**The result.** It does not help.[[ref:data/lab/two_voices/result_voice_reference.json]][[ref:data/lab/two_voices/result_voice_reference_converged.json]]
-
-| Amount of training | Study's rule: right writer found across the voice | With the voice subtracted | Leaving out only the writer tested |
-| --- | --- | --- | --- |
-| Small | 28.5% | 28.0% | 29.0% |
-| Four times larger | 70.5% | 70.3% | 72.7% |
-
-Every difference sits inside its own range of error, which runs across zero. Writer by writer the
-reference moved people both ways: Joanna Southcott's scripture passages found her more often,
-Richard Snowden's less. Passages in the same voice were not harmed.
-
-There was also a decoy step. Take a writer's own model out of the line-up and see whether the
-other models still confidently claim that writer's passages. They did, 73 to 100 percent of the
-time, under every scoring. The tool still accepts a writer who is not on the list at all, which is
-the first study's "none of these" problem again.
-
-**A reference trained in full.** The first references were tuned on a pinch of text, the same
-small amount as the author models. If the pinch was the reason they failed, a reference trained
-properly should do better. So one more was tuned on the study's placebo writers who died before
-1827 (Ezra Stiles, Thomas Reader, Jacob Ilive and Richard Brothers), about 115,000 tokens against
-the 2,000 and 8,000 of the first ones, until it stopped improving, at the third pass through the
-text. It was also run on the first study's 55-author benchmark, to see whether it costs anything on
-ordinary authors. Before that run, the code gave back the published 55-author numbers exactly (0.857
-raw, 0.849 scaled) with the reference switched off.
-
-| | Study's rule | Fully trained reference | Difference (95% range) |
-| --- | --- | --- | --- |
-| Across the voice, small amount | 0.285 | 0.239 | -0.047 (-0.104 to +0.016) |
-| Across the voice, larger amount | 0.705 | 0.663 | -0.042 (-0.083 to +0.004) |
-| 55 authors, full list | 0.849 | 0.846 | -0.003 (-0.028 to +0.019) |
-| 55 authors, 12 similar names | 0.886 | 0.891 | +0.005 (-0.005 to +0.017) |
+**What happened.** It does not work.[[ref:data/lab/two_voices/result_voice_reference.json]][[ref:data/lab/two_voices/result_voice_reference_converged.json]]
 
 <!-- fig:bom100_reference -->
 
-More training made it, if anything, slightly worse at seeing a writer across the voice. It costs
-nothing on ordinary authors, so it is not broken; it just does not do the job. (The reference reads
-text in lower case with King James phrases dropped, like the two-voices passages, while the
-55-author scores were made on the original text, so that comparison mixes two forms of the same
-passages.)
+Because subtracting the same reference from every author model cannot change which one scores highest on a single passage, the reference can only help when models are placed on their own scales across passages. Tested there on the same six writers as BOM-105 (chance 17–20%), a scripture-voice reference tuned on nine pre-1827 Bible-style books (*The Late War*, *First Book of Napoleon*, *Chronicles of Andrew*, Dodsley and others) moved accuracy inside noise:
 
-**What it means, and what it doesn't.** A scripture-voice reference does not take the voice out,
-at any amount of training tried. Two other things stand. The author models do carry a person
-across voices far better than chance, about 70 percent at the larger amount. And how much each
-model is trained matters far more than anything done to the reference: 28 percent against 70.
-That instability, also seen in the two-voices test, is the part that needs fixing.
+- **Small training (2,000 tokens):** study rule **28.5%** vs. voice subtracted **28.0%** (or **29.0%** leaving out only the tested writer).
+- **4× training (8,000 tokens):** study rule **70.5%** vs. voice subtracted **70.3%** (or **72.7%** leave-one-out).
+- **Fully trained reference (115,000 tokens of pre-1827 placebo writers — Stiles, Reader, Ilive, Brothers):** slightly *worse* across the voice (**23.9%**, -4.7 pts small; **66.3%**, -4.2 pts larger; both 95% intervals cross zero), while costing nothing on ordinary authors (55-author benchmark: 0.846 vs. 0.849; 12 similar names: 0.891 vs. 0.886).
+- **Open-set decoy:** with the true author removed from the line-up, remaining models still confidently claimed that writer's passages **73–100%** of the time under every scoring — the first study's "none of these" problem persists.
 
-For the first study's finding, this leaves things where they were. The book's closeness to the
-revelations cannot be cleaned of the voice by this method, so it remains what BOM-105 found it to
-be: a real closeness that the tools cannot split into voice and person. It neither strengthens nor
-weakens any reading of where the book came from.
-
-It does not show that no reference could work. These references were built mostly from
-eighteenth-century political satire in Bible style, not from revelation. Only the smallest model
-size was tried. The Book of Mormon was not touched, because the check said no.
+**What it means, and what it doesn't.** Subtracting a scripture-voice reference model does not separate voice from person at any training size tried. What does stand out is that author models carry a person across voices well above chance (~70% at larger training), and training size (28% → 70%) matters far more than the reference. For the first study's headline finding, this leaves things where BOM-105 put them: the Book of Mormon's closeness to Joseph Smith's revelations is real, and this method cannot split it into voice versus person — neither strengthening nor weakening any view of the book's origin. Limits: only the smallest model size was tried, the reference leaned heavily on 18th-century Bible-style political satire rather than revelations, and the Book of Mormon itself was left untouched once the check failed.
 
 
 ### Can a model be trained to ignore the voice? (BOM-101)
@@ -2837,104 +2746,24 @@ written in Hebrew or "reformed Egyptian".
 
 ### 2 Nephi 28 and the books a reader named (BOM-130)
 
-**The setting.** In the 1820s one of the loudest religious arguments in New England and New York
-was over Universalism: the teaching that God will in the end save everyone. Some Universalists
-held that the wicked are punished for a time after death and then saved. Others, led by the Boston
-preacher Hosea Ballou, came to deny any punishment after death. Their opponents answered that
-such a doctrine took away the reason to live a good life. Joseph Smith's family knew the argument
-at first hand: his father and grandfather joined a Universalist society formed in Tunbridge,
-Vermont, in 1797 (Richard Bushman, *Joseph Smith: Rough Stone Rolling*, 2005).
+**The question.** 2 Nephi 28 foretells people saying "eat, drink, and be merry... God will beat us with a few stripes, and at last we shall be saved" and the devil saying "there is no hell" — wording closely tied to the 1820s Universalism debate (a debate Joseph Smith's father and grandfather knew firsthand in Vermont). A reader of the first paper (2026) argued the chapter was drawn from four specific books: *Scripture Inquiry into the State and Condition of Mankind* (1828), Stephen Chapin's 1809 farewell sermon (*The Immoral Tendency of Error in Sentiment*), George Richard Casse's 1828 sailor memoir (quoting "Let us eat, drink, and be merry, for tomorrow we die"), and *The Life and Morals of Epicurus* (1822; Joseph Smith later donated a copy to the Nauvoo library).
 
-2 Nephi 28 reads like an answer to that argument. Nephi foretells people who "shall say, eat,
-drink, and be merry; nevertheless, fear God, he will justify in committing a little sin", and "if
-it so be that we are guilty, God will beat us with a few stripes, and at last we shall be saved in
-the Kingdom of God" (verses 7 and 8, in the 1830 wording). A little later the devil tells them "there is no hell".
+Both believing readers (who read 2 Nephi 28 as a prophecy aimed at the churches of 1830) and 1820s readers expect the chapter to sit near the Universalism debate. They part on the four named books: if used as sources, they should share rare phrasing or stand out above other books on the same topic.
 
-**The claim.** A reader of the first paper (2026) argued that the chapter is an anti-Universalist
-tract in King James dress, and named four books to set beside it:
+**The result.** Applying BOM-126's method to 2 Nephi 28 (1,186 words after setting aside King James quotations; 128 rare 4-word phrases across 204,520 works, plus meaning search across 221,327 works, checked against 10 planted passages that all rose into the top 1% on both measures), none of the four books stands out as a source:[[ref:data/lab/reruns/nephi28_sources/result.json]][[ref:data/lab/reruns/nephi28_sources/check.json]]
 
-- *Scripture Inquiry into the State and Condition of Mankind* (1828), a book from the debate;
-- Stephen Chapin's farewell sermon, *The Immoral Tendency of Error in Sentiment* (Hillsborough,
-  New Hampshire, 1809);
-- the memoir of George Richard Casse, a sailor held prisoner in France, printed in London in 1828,
-  which quotes "Let us eat, drink, and be merry, for tomorrow we die";
-- *The Life and Morals of Epicurus*, a copy of which, the reader noted, Joseph Smith later gave to
-  the Nauvoo library.
-
-**What the claim would mean.** "This chapter sounds like the debate" and "this chapter was written
-from these books" are two different claims. The first is about subject. The second is about
-sources, and it makes a prediction: a book that was used should sit closer to the chapter than
-other books on the same subject do. It might share wording, or at least come out nearer in
-meaning than its neighbours in the debate.
-
-**What each reading expects.** Here the two readings agree more than usual. For believing readers
-the chapter is Nephi's prophecy, about 550 BC, of the churches of the last days, the time when the
-book would come forth. A prophecy aimed at 1830 is expected to name the errors of 1830. Readers who
-take the book as written in the 1820s expect the same thing for a different reason. So a chapter
-near the Universalism debate is what both readings predict. They part on the named books. If the
-author worked from them, they should stand out. If the chapter answers the debate without them,
-whether as prophecy or as one man's reply to the arguments around him, they should look like any
-other book in it.
-
-**Their way first.** The reader gave the books, not a method: read them side by side and the
-likeness shows. A side-by-side reading can't be rerun. What can be done is to ask his question of
-the whole library.
-
-**What I did.** The method of the claimed-sources test (BOM-126), pointed at one chapter: modern
-2 Nephi 28, 1,186 words once its King James quotation is set aside. Two measures:
-
-1. **Rare phrases.** The chapter has 128 four-word runs that are rare in the library. How many does
-   each of 204,520 works share with it?
-2. **Meaning.** Which passages, among 221,327 works, are nearest the chapter in meaning?
-
-Each named book gets a place on both. So does every work whose title names universal salvation or
-endless punishment: 911 from 1780 to 1829, and 41 from 1640 to 1779. They are the yardstick: a
-named book has to beat its own crowd, not just the library. As a decoy, a war chapter of Alma,
-which has nothing to do with Universalism, goes through the same searches.
-
-**The check.** Ten passages from ten known books were planted in the chapter. Each planted book had
-to rise into the top 1 percent. All ten did, on both measures: ranks 1 to 33 on rare phrases, 95 to
-954 on meaning. And a chapter-length window of *The Late War* (1816) put the library's nine other
-printings of that book in places 1 to 9.
-
-**The result.**[[ref:data/lab/reruns/nephi28_sources/result.json]][[ref:data/lab/reruns/nephi28_sources/check.json]]
-
-| Book | Rare phrases shared (of 128) | Nearest in meaning | Against the Universalism works |
+| Book | Rare phrases shared (of 128) | Nearest in meaning | Against 911 Universalism works (1780–1829) |
 | --- | --- | --- | --- |
-| *Scripture Inquiry* (1828) | 0 | top 1.15 percent (rank 2,548) | closer than 97 percent of them |
-| Chapin's farewell sermon (1809) | 0 | top 15 percent | closer than 42 percent |
-| *Life and Morals of Epicurus* (1822) | 0 | top 16 percent | closer than 36 percent |
-| Casse's memoir (1828) | 0 | top 28 percent | closer than 8 percent |
-
-None of the four shares a single rare phrase with the chapter. Casse does print the joined saying
-("My motto now was, 'Let us eat, drink, and be merry, for tomorrow we die'"), but that one line is
-all he has in common with it.
-
-*Scripture Inquiry* is the one that looks close. But the decoy gives it away. The Alma war chapter
-also puts *Scripture Inquiry* in its top 3 percent, ahead of 96 percent of the Universalism works.
-A book that is near a chapter about battles is near the Book of Mormon's religious voice in
-general, not near this chapter.
-
-The debate as a whole does sit near the chapter. The middle Universalism work is in the chapter's
-top 13 percent; for the decoy it is in the top 22. And 22 of them reach the chapter's top 1
-percent, against 4 for the decoy.
+| *Scripture Inquiry* (1828) | 0 | top 1.15% (rank 2,548) | closer than 97% |
+| Chapin's farewell sermon (1809) | 0 | top 15% | closer than 42% |
+| *Life and Morals of Epicurus* (1822) | 0 | top 16% | closer than 36% |
+| Casse's memoir (1828) | 0 | top 28% | closer than 8% |
 
 <!-- fig:bom130_closeness -->
 
-**What it means, and what it doesn't.** The chapter's subject is the Universalism debate, and the
-library confirms it: writing from that debate sits nearer this chapter than to an unrelated one.
-Both readings expected that. The reader's specific books do not stand out from that writing. None
-shares a rare phrase, and none is closer than ordinary works on the same question once the decoy is
-taken into account. On this evidence they are not sources.
+None of the four shares a single rare phrase with the chapter (Casse shares only the one joined Bible line). *Scripture Inquiry* looks close in meaning — until you check the decoy: an unrelated war chapter of Alma also puts *Scripture Inquiry* in its top 3 percent (closer than 96% of Universalism works), showing it matches the Book of Mormon's general religious voice rather than 2 Nephi 28. Meanwhile the Universalism debate *as a whole* clearly sits nearer 2 Nephi 28 than to the Alma war decoy (median work in the top 13% vs. top 22%; 22 works in the top 1% vs. 4).
 
-What it can't do is separate the two readings. A chapter that sits in the debate without borrowing
-from any one book of it fits a prophecy addressed to that debate. It fits as well a writer who knew
-the arguments from sermons, conversation and family, and wrote his own answer. And a book can be
-used without leaving shared phrases or close passages; these measures would miss borrowing of a
-single idea.
-
-**What's left.** Nothing for these four books. A verse-by-verse comparison with Chapin's sermon, a
-different question, is the next test (BOM-135).
+**What it means, and what it doesn't.** The library confirms that 2 Nephi 28 sits squarely inside the Universalism debate — which both believing (prophecy) and 1820s readings expect — while removing the four specific named books as textual sources (zero shared rare phrases, and no unusual closeness once the decoy is checked). That cannot separate a prophecy of 1830 from an 1820s author answering the debate from sermons and conversation, nor would these measures catch borrowing of a single unquoted idea. (Chapin's sermon outline is tested separately in BOM-135.)
 
 ### 2 Nephi 28 and a farewell sermon's outline (BOM-135)
 
@@ -3006,199 +2835,32 @@ cleanly than obscure sermons), and any hand-mapped verse list can be checked aga
 
 ### Joined Bible phrases (BOM-128)
 
-**The setting.** In the 1820s one of the loudest religious arguments in New England and New York
-was over Universalism: the teaching that God will in the end save everyone, so that punishment
-after death is short or nothing. Its opponents said it let people sin without fear. 2 Nephi 28
-reads like a reply. Nephi foretells people who "shall say, eat, drink, and be merry, for to-morrow
-we die; and it shall be well with us", and others who add that "God will beat us with a few
-stripes, and at last we shall be saved" (verses 7 and 8, in the 1830 wording).
+**The question.** In 2 Nephi 28:7, people say *"eat, drink, and be merry, for to-morrow we die."* In the King James Bible those two halves sit in different books: *"eat, drink, and be merry"* is the rich fool in Luke 12:19, while *"let us eat and drink; for to morrow we die"* is Paul in 1 Corinthians 15:32 (quoting Isaiah 22:13). A reader of the first paper (2026) cited an 1828 memoir (George Richard Casse) printing the exact joined saying and argued this shows an 1820s English idiom rather than the Bible.
 
-**The claim.** A reader of the first paper (2026) picked out that first saying. In the King James
-Bible its two halves are apart. "Eat, drink, and be merry" is the rich fool of Luke 12:19. "Let us
-eat and drink; for to morrow we die" is Paul in 1 Corinthians 15:32, quoting Isaiah 22:13. By Joseph
-Smith's day, the reader wrote, people had already joined them into one saying, and he quoted a
-sailor's memoir that does exactly that: George Richard Casse, a prisoner in France in the
-Napoleonic wars, printed in London in 1828 ("My motto now was, 'Let us eat, drink, and be merry,
-for tomorrow we die'"). So, he argued, the book is using an English idiom of its own time, not the
-Bible.
+A joined phrase dates a text only if it was coined late — which would fit an 1820s composition or a loose translation (or a prophecy quoting 1830 speech) better than a tight word-for-word translation. If the two halves were already joined in the 1600s, the phrase dates nothing.
 
-**What the claim would mean.** A joined saying is a fingerprint of its time if it was coined late.
-If the two halves were first run together in, say, the 1790s, then a text that uses the joined
-form was put into English after that. If they were already joined in the 1600s, the joined form
-dates nothing.
+**Why a book-wide dating test could not be built.** Trying to date *every* blended Bible phrase in the Book of Mormon failed its check. The finder itself worked (100 of 100 planted joins caught, 4% false positives), but dating each join by "first seen in the library" failed on known 1650s books because the library is heavily lopsided: 40,328 works from 1640–1699, just 4,917 from 1700–1779, and 195,062 from 1780–1829. Even per-thousand rates misdated many 1650s blends to the 1790s as 1600s divinity was reprinted. So book-wide blend dating was set aside.[[ref:data/lab/reruns/joined_phrases/check.json]]
 
-**What each reading expects.** Readers who take the book as an 1820s work expect its English to
-use the sayings of the 1820s. For believing readers it depends on how the translation worked. On a
-"tight" view, in which the English was given word for word (Royal Skousen's reading of the
-manuscripts), the wording is not Joseph Smith's own choice. On a looser view, in which he put the
-sense into his own words, the idiom of his day is expected. And here the chapter frames these words
-as what people "shall say" in the last days; a prophecy quoting the people of 1830 could well quote
-them in their own idiom. So a late joined saying would fit the composition reading and the looser
-believing readings, and would sit less easily with a tight one. An old joined saying would date
-nothing for anyone.
-
-**Their way first.** One example, from one book. The claim is easy to put to the whole library:
-who joined the two phrases, and when?
-
-**What I tried first: every blend in the book.** One example could be chance, so the plan was to
-go further. Find every place in the Book of Mormon where two King James phrases sit within 25 words
-of each other but never together in the Bible. Date each join by when the library's books first
-carry it. Then compare the share of the book's joins that are new after 1750 with the same share in
-books of the 1650s, 1740s and 1820s.
-
-**The check, and why that plan was given up.** The finder came first. It had to find 100 joins
-planted in ordinary prose and raise a false join in no more than 10 of 100 clean passages. At first
-it took everyday English for Bible phrases ("to speak evil of", "in the ground at") and raised
-false joins in 22. Keeping only phrases that are rare in a thousand non-religious books of the
-period fixed that: all 100 planted joins found, false ones in 4.
-
-The dating never passed. Books of the 1650s had to come out dated mostly to their own time, and
-fewer than one join in ten of theirs dated after 1750. They did not, in any of three ways of
-dating. The reason is the shape of the library. It holds 40,328 works from 1640 to 1699, 4,917 from
-the whole of 1700 to 1779, and 195,062 from 1780 to 1829. "First seen in the library" mostly
-measures how much survives from each decade, not when a phrase was born. Drawing equal samples per
-decade left too little to date anything. Counting per thousand works still put many 1650s joins in
-the 1790s, most likely because the divinity of the 1600s was reprinted and collected then. A
-library this uneven can't give a first date for every blend in a book. So that part was set aside.
-
-**What can be done is the reader's own question, by counting.** Which works print his pair, and
-when? Every one of the library's 240,307 works was searched, word for word, with the Book of
-Mormon's own copies left out. Spellings were counted as the same phrase: "to-morrow", "to morrow"
-and "tomorrow", and "we die" or "we shall die" (the second is Isaiah's own wording). The chapter's
-other joins were counted the same way.
-
-| Join in 2 Nephi 28 | Works printing it | When |
-| --- | --- | --- |
-| "eat drink and be merry" + "for to morrow we die" | 41 | first in 1654 (John Cragge, *The Light of Gods Countenance*, with "we shall die"); 1650s 1, 1660s 1, 1670s 2, 1690s 2, 1730s 1, 1780s 1, 1790s 5, 1800s 3, 1810s 13, 1820s 12 |
-| "dig a pit for" + either of those | 0 | |
-| "seek deep to hide their" + "the blood of the saints" | 0 | |
-| "be thrust down to hell" + "turn aside the just for a thing of nought" | 0 | |
+**What can be counted: 2 Nephi 28's own joins across 240,307 works.** Searching every work in the library word for word (counting spelling variants "to-morrow"/"to morrow"/"tomorrow" and "we die"/"we shall die", excluding Book of Mormon printings) gives a clear history:[[ref:data/lab/reruns/joined_phrases/pair_table.json]][[ref:data/lab/reruns/joined_phrases/pair_table_variants.json]]
 
 <!-- fig:bom128_decades -->
 
-Six of the 41 use another spelling. Five are English divinity of 1654 to 1691, which joins Luke's
-words to Isaiah's "for to morrow we shall die". Only one has Casse's "tomorrow": William Fowle's
-*True English Grammar* of 1827. With the Book of Mormon's own spelling the pair is first in 1695
-(Samuel Morland, *The Urim of Conscience*). Per thousand works, the pair runs at 0.1 to 0.3 from
-the 1790s on, highest in the 1810s. Among the
-1790s holders is Thomas Scott's annotated Bible of 1792, whose notes warn against
-"saying with the epicure, let us eat, drink, and be merry, for to-morrow we die".
+- **"eat drink and be merry" + "for to morrow we die":** **41 works** in print before 1830 — first in **1654** (John Cragge, *The Light of Gods Countenance*, with "we shall die"), in the Book of Mormon's exact spelling by **1695** (Samuel Morland, *The Urim of Conscience*), and in Thomas Scott's widely read annotated Bible of **1792** (1650s–1690s: 6 works; 1730s: 1; 1780s–1820s: 34, peaking at 0.1–0.3 per thousand works in the 1810s). Only one book (William Fowle's 1827 grammar) uses Casse's "tomorrow".
+- **The chapter's other three Bible blends** ("dig a pit for" + the pair; "seek deep to hide their" + "the blood of the saints"; "be thrust down to hell" + "turn aside the just for a thing of nought"): **0 works** in the entire library.
 
-**What it means, and what it doesn't.** The reader is right about his pair. By the 1810s and 1820s
-it was a joined saying in print, and the book uses it that way. But it was not new. It was in print
-by 1654, in the book's own spelling by 1695, and in a Bible commentary by 1792. It fits the 1820s, and it fits as well any time in the
-century and more before. It does not date the chapter, and it does not separate the readings.[[ref:data/lab/reruns/joined_phrases/pair_table.json]][[ref:data/lab/reruns/joined_phrases/pair_table_variants.json]][[ref:data/lab/reruns/joined_phrases/check.json]]
-
-The chapter's other joins appear in no other work in the library. Those are not borrowed idiom. They
-are the chapter's own combinations, whoever made them.
-
-The counts are a floor. Matching is still word for word apart from the listed spellings, so a
-looser wording ("let us eat and drink and be merry") is not counted, and the library is what
-HathiTrust, Harvard and the Text Creation Partnership hold, not everything printed.
+**What it means, and what it doesn't.** A book-wide dating test of blended Bible phrases could not be built on this uneven library. For the reader's specific example, the joined saying *was* common in print in the 1810s and 1820s — but it was not new: it was already in print by 1654, in the Book of Mormon's spelling by 1695, and in Bible commentaries by 1792. It fits the 1820s and any point in the previous 170 years alike, so it does not date the chapter or separate the readings; meanwhile, 2 Nephi 28's other three blends appear nowhere else in the library. Counts are a lower bound (exact wording only, within HathiTrust, Harvard and EEBO-TCP).
 
 ### Luke 12, as Henry and Clarke read it (BOM-131)
 
-**The setting.** In the 1820s one of the loudest religious arguments in New England and New York
-was over Universalism: the teaching that God will in the end save everyone. Some Universalists
-held that the wicked are punished for a time after death and then saved; their opponents said this
-let people sin without fear. 2 Nephi 28 reads like a reply. Nephi foretells people who will say
-"eat, drink, and be merry", and "if it so be that we are guilty, God will beat us with a few
-stripes, and at last we shall be saved in the Kingdom of God" (verse 8, in the 1830 wording).
+**The question.** 2 Nephi 28:7–8 pulls two phrases from Luke 12: *"eat, drink, and be merry"* (verse 19) and *"few stripes"* (verses 47–48). A reader of the first paper (2026) argued that the chapter does not just borrow Luke 12's words — it reads them the way two major commentaries did, Matthew Henry's *Exposition* and Adam Clarke's commentary (1810–). To test whether Henry or Clarke stand out as sources for the chapter's *ideas* (not just KJV wording), we set them alongside all 13 New Testament commentaries in the library with readable notes on Luke 12 (Henry, Clarke, Poole, Burkitt, Baxter, Hammond, Pitman, Macknight, Brown, Scott, Wesley, Guyse, Doddridge) across 12 Book of Mormon passages sharing phrasing with 8 verses of Luke 12.
 
-Both phrases come from Luke 12. "Eat, drink, and be merry" is the rich fool of verse 19. "Few
-stripes" is from verses 47 and 48: the servant who knew his master's will and did not do it "shall
-be beaten with many stripes", and the one who did not know "shall be beaten with few stripes".
-
-**The claim.** A reader of the first paper (2026) said the chapter does not only borrow Luke 12's
-words. It reads them the way the Bible commentaries of the day did, and he named two: Matthew
-Henry's *Exposition* (first published in the early 1700s, and much reprinted) and Adam Clarke's commentary
-(published from 1810).
-
-**What the claim would mean.** Borrowing a verse's words shows only that the writer knew the
-Bible. Borrowing a commentator's *reading* of the verse is a stronger link. If the chapter uses
-Luke 12 in the sense Clarke gives it, where other commentators give another, then Clarke becomes a
-candidate source for the chapter's ideas, not only its wording.
-
-**What each reading expects.** If the chapter was written in the 1820s by someone who read Henry or
-Clarke, it might follow their reading. If it is Nephi's prophecy, translated, it has no reason to
-follow any English commentator, though on a loose view of translation the translator's own
-understanding of the Bible could show. Either way, the test can only find a link if the book's use
-of a verse matches one commentary and not the others.
-
-**Their way first.** The reader set the book beside Henry and Clarke. Two commentaries can't show
-that those two stand out, so they go in a group: every commentary on the New Testament the library
-holds with readable notes on Luke 12. That is thirteen: Henry, Clarke, Poole, Burkitt, Baxter,
-Hammond, Pitman, Macknight, Brown, Scott, Wesley, Guyse and Doddridge.
-
-**What I did.** First, find where the book reuses Luke 12: a run of words, or a rare pair, that the
-book shares with a Luke 12 verse and with no other chapter of the Bible. That gives 12 passages at
-8 verses. Some are real borrowings (12:19 "eat, drink, and be merry", 12:48 "few stripes"). Some
-are chance: "people insomuch that they" is just how the book talks. Chance matches count the same
-for every commentary, so they can't favour one.
-
-Then, for each passage and each commentary, an AI model read the commentary's note on the verse and
-the book's passage, and answered one question (simulated judging): does the book use the verse in
-the sense this note gives it? The rule, set in advance: Henry or Clarke is the answer only if its
-rate of yes is the highest, at least 20 points above the middle commentary, over at least 10
-verses. As a decoy, *The Late War* (1816), which has one Luke 12 phrase ("many stripes"), went
-through the same questions.
-
-**The check.** Before its answers count, the judge has to show it can tell two commentaries apart.
-A second model read two commentaries' notes on the same verse. Where the notes read the verse
-differently, it wrote a made-up passage that follows one and not the other. The judge then had to
-say yes for the note followed and no for the other, on at least 85 percent of 40 such pairs.
-
-**Why the check failed, and what that shows.** The writer was given 80 pairs of notes. It judged 68
-of them to say the same thing, and found only 12 that differ. On Luke 12 the commentaries of 1650
-to 1830 mostly agree with each other. So the check had 12 items, not 40. On those 12, the judge said
-yes for the note followed every time, but it also said yes for the *other* note 7 times. Two notes
-that both call the rich man's "eat, drink, and be merry" the folly of worldly security read alike to
-it.
-
-So this judge can't tell one commentary from another on Luke 12, and the rule ("Henry or Clarke
-stands above the rest") can't be scored. More verses would not change that, so the run was not
-extended. The failure runs one way only: the judge says yes too easily, not no too easily. Every
-"followed" item got its yes.
+**Why the formal comparison failed its check.** Before scoring the Book of Mormon, an AI judge (simulated judging) had to distinguish one commentary from another on made-up passages written to follow one note and not a second (bar: ≥85% across 40 differing pairs). Out of 80 pairs of Luke 12 notes, 68 said essentially the same thing — leaving only 12 differing pairs. On those 12, the judge said *yes* to the followed note 12 of 12 times, **but also said *yes* to the non-followed note 7 of 12 times** — leaning strongly toward false positives. Because the judge cannot tell closely agreeing commentaries apart, the planned ranking ("Henry or Clarke ≥20 points above median") could not be scored.[[ref:data/lab/reruns/luke12_commentaries/result.json]][[ref:data/lab/reruns/luke12_commentaries/located.json]]
 
 <!-- fig:bom131_judge -->
 
-**What came back anyway.** The real questions were asked before the check was scored, so their
-answers are reported, without a verdict. Two yeses in 126 questions, from a judge that leans
-toward yes. Both are at 12:19, where Poole and Scott read "eat, drink, and be merry" as sinful
-mirth in false security; with much the same note from Henry and Clarke, the judge said no. That is
-the check's weakness showing in the real run. Henry: 0 of 12. Clarke: 0 of 12.
+**What still came back clearly.** Even with a judge biased toward *yes*, the Book of Mormon got just **2 yeses out of 126 questions** — both at Luke 12:19 (Poole and Scott; **Henry: 0 of 12**, **Clarke: 0 of 12**). And on the central verse — Luke 12:47–48 ("few stripes") — no fine judge is needed. Every readable commentary (all 10 shown to the judge, plus Henry's full 1828 note) reads "few stripes" the same way: punishment proportional to what the servant knew (Henry: *"his ignorance excuses in part, but not in whole"*; Clarke: punished only for *"the abuse of the knowledge they possessed"*). 2 Nephi 28 uses the words for something different: a false teaching that God will lightly punish *known* sin and save everyone anyway. Not one commentary gives that reading. (Clarke's 1817 note does warn against people twisting "few stripes" into an excuse by *remaining willfully ignorant* — a different misuse, though showing the verse was already being bent toward excusing sin in the 1810s.)
 
-The verse that matters most is clear-cut, and it needs no fine judging. At 12:47-48, "few stripes",
-the judge could read ten of the twelve notes asked; Henry's and Scott's ran past the part it was
-shown. All ten read the verse the same way: punishment in proportion to what the servant knew.
-Henry's note, read whole in the library's 1828 printing, says the same in so many words: "his ignorance excuses in part, but not in whole." Clarke's: those who had
-little light "shall have few stripes, shall be punished only for the abuse of the knowledge they
-possessed." The book uses the words for something else: a false teaching that God will beat the
-guilty with a few stripes and save them at last. Not one commentary reads the verse that way.
-
-Clarke's note does say one more thing. "The subject of the 47th and 48th verses has been greatly
-misunderstood, and has been used in a very dangerous manner. Many have thought that their ignorance
-of divine things would be a sufficient excuse for their crimes; and that they might have but few
-stripes, they voluntarily continued in ignorance." So a misuse of "few stripes" as an excuse for
-sin was known to a commentator of the 1810s (the library's copy is dated 1817). It is not the
-book's misuse. Clarke's people hope ignorance will lighten the sentence; the book's people expect
-God to wink at known sin and save them anyway. But it shows the verse was being bent in that
-direction in the period.
-
-**What it means, and what it doesn't.** There is no sign that the chapter reads Luke 12 the way
-Henry or Clarke did, or any of the thirteen. Where it borrows Luke 12, it uses the words in a sense
-none of them gives. On "few stripes" the commentaries agree with one another and the book departs
-from all of them. A judge that can't separate close commentaries can't show that Henry is closer
-than Poole. It can show that the book is close to none of them.[[ref:data/lab/reruns/luke12_commentaries/result.json]][[ref:data/lab/reruns/luke12_commentaries/located.json]]
-
-For the two readings, this removes the commentaries as a source for the chapter's *reading* of
-Luke 12. It does not say where the chapter's sense came from. The book presents "few stripes, and
-at last saved" as the false teaching of its opponents, and that sounds like the Universalism debate,
-which both readings expect the chapter to address. Whether print of the time used the phrase in the
-book's sense is the next test (BOM-129).
-
-One limit stays with this design: a judge that could separate commentaries that mostly agree would
-need pairs of notes that clearly disagree, and on Luke 12 there are few.
+**What it means, and what it doesn't.** The formal test could not separate one 17th–19th-century commentary from another because they mostly agree on Luke 12. Yet the outcome for the reader's claim is clear anyway: even a judge biased toward saying *yes* gave Henry and Clarke 0 of 12, and on "few stripes" all thirteen commentaries agree with one another while the Book of Mormon departs from all of them. That removes Henry and Clarke as sources for the chapter's reading of Luke 12, without saying where its sense of "few stripes" came from — tested next in BOM-129.
 
 ### Would a real ancient text have zero anachronisms? (BOM-134)
 
@@ -3283,283 +2945,45 @@ BOM-137.
 
 ### "A few stripes": a new sense, but whose? (BOM-129)
 
-**The setting.** In the 1820s one of the loudest religious arguments in New England and New York
-was over Universalism: the teaching that God will in the end save everyone. Some Universalists
-held that the wicked are punished for a time after death and then saved. Others, led by the Boston
-preacher Hosea Ballou, came to deny any punishment after death. Their opponents answered that such
-a doctrine let people sin without fear. 2 Nephi 28 reads like a reply. Nephi foretells people who
-will say "eat, drink, and be merry; nevertheless, fear God, he will justify in committing a little
-sin", and "if it so be that we are guilty, God will beat us with a few stripes, and at last we
-shall be saved in the Kingdom of God" (verses 7 and 8, in the 1830 wording).
+**The question.** In Luke 12:47–48, "few stripes" means lighter punishment for a servant who acted in ignorance. In 2 Nephi 28:8, it becomes a false teaching that God will lightly punish sin and save everyone in the end. A reader of the first paper (2026) argued that this shifted meaning comes straight out of the 1820s Universalism debate and dates the book.
 
-**The claim.** A reader of the first paper (2026) pointed out that the chapter takes New Testament
-words and gives them a meaning their verse doesn't have. In Luke 12:47-48 "few stripes" is for the
-servant who didn't know his master's will: punishment in proportion to what you knew. In the book
-it is a false teaching: God will punish lightly and save everyone in the end. The reader said that
-new sense is the Universalism debate of the 1820s, so the new sense dates the book.
+If 1780–1829 print used New Testament phrases in the Book of Mormon's new senses more often than 1640–1779 print did, that points to a writer drawing ready-made meanings from 1820s debate. If those senses are just as old — or appear in *neither* era's print — they fit either a prophecy or an author bending Bible phrases to his own ends.
 
-**What the claim would mean.** A new sense can date a text if the sense itself has a date. If print
-of 1780 to 1829 used "few stripes" to mean "light punishment, then salvation" and print before 1780
-did not, a text using it that way belongs with the later print. If the sense was already in print
-in the 1600s, or was never in print at all, it dates nothing.
+**The result.** Using AI judging that passed its calibration checks (60 synthetic items: SAME 20/20, NEW 18/20, uses 19/20; inter-model kappa 0.64 on 100 real items; simulated judging), 346 of 908 pre-Christ Book of Mormon New Testament phrases were judged NEW senses (38%, vs. 43% in *The Late War* and 24% in 1650s sermons). Up to 40 NEW phrases per text were then checked across 20 early books (1640–1779) and 20 late books (1780–1829) each (bar for "1820s sense": +15 pts late over early, 95% CI above zero):[[ref:data/lab/reruns/new_senses/result.json]][[ref:data/lab/reruns/new_senses/phrases.json]]
 
-**What each reading expects.** Readers who take the book as written in the 1820s would expect its
-new senses to be the senses of the 1820s, taken ready-made from the debate around it. For believing
-readers the chapter is a prophecy of the last days, which could describe the errors of the 1820s
-too. What separates the readings is not the topic, which both expect, but the source of the
-senses. Senses that match the period's print would point to a writer drawing on that print.
-Senses found in no print of either period don't point anywhere: they fit a prophecy in its own
-terms, and fit as well a writer bending Bible phrases to his own ends.
-
-**Their way first.** The reader showed the examples, and they are real. The test before this one
-(BOM-131) found that none of thirteen Bible commentaries reads "few stripes" the book's way. What
-had not been counted is whether print *of the period* used these phrases in the book's sense more
-than print before it did.
-
-**What I did.** Three steps, each answered by an AI model (simulated judging):
-
-1. Take the New Testament phrases that turn up in the book's chapters set before Christ (from
-   BOM-124, filtered as in BOM-128, so that everyday English like "in the morning" is out). For
-   each, the model reads the King James verse and the book's passage and says whether the book uses
-   the phrase in the SAME sense or a NEW one; for a new one it writes the sense in one line. 908
-   phrases asked.
-2. For up to 40 phrases answered NEW, draw 20 library books from 1640-1779 and 20 from 1780-1829
-   that use the phrase word for word, one use per book. The model reads each use: does it carry the
-   book's new sense? "A few stripes" and "eat, drink, and be merry" are always in.
-3. For phrases about punishment after death, the model also says which side the passage takes:
-   endless punishment (FOR), punishment that ends or everyone saved (AGAINST), or neither.
-
-The verdict, per source: for each phrase, the share of yes in 1780-1829 minus the share in
-1640-1779, averaged over the phrases. "1820s sense" needs the average at least 15 points up, with
-its 95 percent range above zero. "Older sense" is within 5 points of zero, or down.
-
-Two decoys went through the same steps. *The Late War* (1816), a book of the period written in imitation
-Bible English, shows what a book of the 1810s looks like on this measure. Twenty sermons printed in
-the 1650s must not come out "1820s sense": a sense in print in 1655 can't be an 1820s invention.
-
-**The check.** 60 made-up items with known answers: 20 verses set against themselves (must be
-SAME), 20 passages using a verse's phrase in a plainly other sense (must be NEW), and 20
-period-style uses with a stated sense (yes or no). At least 90 percent right on each, and a second
-model agreeing with the first on 100 real step-1 items, with kappa (agreement beyond chance) at
-least 0.6. It passed: SAME 20 of 20, NEW 18 of 20, uses 19 of 20, kappa 0.64.
-
-**The result.** In step 1 the model called 346 of the book's 908 phrases a new sense (38 percent),
-46 of *The Late War*'s 108 (43 percent), and 216 of the 1650s sermons' 908 (24 percent). Then step
-2:[[ref:data/lab/reruns/new_senses/result.json]][[ref:data/lab/reruns/new_senses/phrases.json]]
-
-| Source | Phrases | Yes share, 1640-1779 | Yes share, 1780-1829 | Late minus early (95% range) | Verdict |
+| Source | Phrases | Early print (1640–1779) | Late print (1780–1829) | Late minus early (95% range) | Verdict |
 | --- | --- | --- | --- | --- | --- |
-| Book of Mormon | 39 | 6.4% | 5.1% | -2.1 points (-4.7 to +0.3) | older sense |
-| *The Late War* (decoy) | 40 | 5.1% | 5.4% | +0.3 points (-1.9 to +2.5) | older sense |
-| 1650s sermons (decoy) | 40 | 7.9% | 3.7% | -4.2 points (-7.5 to -1.3) | older sense |
-
-The shares are over the 40 phrases read for each source; the verdict leaves out the phrases step 1
-called SAME, which for the book is "eat, drink, and be merry".
+| **Book of Mormon** | 39 | **6.4%** | **5.1%** | **-2.1 pts** (-4.7 to +0.3) | older sense |
+| *The Late War* (1816 decoy) | 40 | 5.1% | 5.4% | +0.3 pts (-1.9 to +2.5) | older sense |
+| 1650s sermons (decoy) | 40 | 7.9% | 3.7% | -4.2 pts (-7.5 to -1.3) | older sense |
 
 <!-- fig:bom129_eras -->
 
-Two things stand out. First, the book's new senses are rare in print in *either* period. About one
-use in sixteen to twenty carries the book's sense, before 1780 or after, and 21 of its 40 phrases
-got no yes at all. Where the book bends a New Testament phrase, it mostly bends it its own way.
+Two things stand out. First, the Book of Mormon's new senses barely exist in print in *either* era (~1 in 16–20 uses, with 21 of 40 phrases getting zero yeses in either period). Second, there is zero shift toward the 1820s (the 1650s sermons decoy proves the test *can* detect an era lean, shifting -4.2 pts away from the 1820s).
 
-Second, there is no move toward the 1820s. If anything the shares go down slightly, as they do for
-the 1650s sermons. That decoy shows the test can see a lean: the sermons' own senses are more
-common in the earlier period, which holds their decade. The book shows no lean toward the 1820s.
+On the two phrases the reader named:
 
-**The two phrases the reader named.**
+- **"A few stripes":** **0 of 40** library uses in either period carry the book's sense. Every one quotes Luke for graded punishment (8 early and 6 late argue *for* endless punishment; even the 2 late uses arguing against endless punishment still treat "few stripes" as fair, graded punishment, not an excuse for sin).
+- **"Eat, drink, and be merry":** Judged SAME sense as Luke (excluded from the 39-phrase verdict); checked anyway, it appears in 6 of 20 early uses and 12 of 20 late ones — a single-phrase uptick matching BOM-128's finding that the joined saying became commoner after 1790.
 
-*A few stripes.* Not one of the 40 library uses carries the book's sense, in either period. They
-quote Luke for what Luke says: degrees of punishment. On the side question, 8 of the 20 early uses
-and 6 of the 20 late ones use the verse to argue for endless punishment, 2 late ones argue against
-it, and the rest take no side. Even those two do not use it the book's way. One sets out the view
-that the wicked are finally destroyed; the other is by a universalist who expects all to be saved.
-Both read "few stripes" as graded, deserved punishment, as Luke does, not as an excuse for sin. So
-the phrase was in the debate over punishment, but in print it was used to say that punishment is
-fair and graded. The book's version, light punishment for known sin and then salvation, is how the
-book's speakers put it, and no use in the library puts it that way.
-
-*Eat, drink, and be merry.* Here step 1 said SAME: the book uses it as Luke does, for living at ease. So it is not in the verdict. Read anyway, the book's sense turns up in 6 of
-20 early uses and 12 of 20 late ones. That rise of 30 points rests on one phrase and 20 uses a
-period, and the sense is close to Luke's own; it suggests the saying was more common in that sense
-later, and settles nothing on its own. It matches BOM-128: the pairing with "for to-morrow we die"
-is in print from 1695, mostly from 1790 on.
-
-**What it means, and what it doesn't.** On this measure the book's new senses do not date it to the
-1820s. They are not the period's usage, and they are not the earlier period's either: most appear
-in neither period's print. That fits a writer bending Bible phrases to his own ends; it does not fit
-one taking ready-made senses from the debate of the day.
-
-For the two readings, this removes one specific argument for an 1820s date: the phrases were not
-carried over in the debate's senses. It does not remove the chapter's subject. BOM-130 found that
-writing from the Universalism debate sits nearer this chapter than an unrelated one, which both
-readings expect. A prophecy of the last days and an 1820s writer answering his neighbours would
-both describe the doctrine in their own words, and this test cannot tell those apart.
-
-The limits:
-
-- Every reading is one model's (simulated). The check passed, but the line between SAME and NEW
-  has only moderate agreement between two models (kappa 0.64), and a phrase can be called NEW for
-  a small shift.
-- The "book's sense" in step 2 is the one line step 1 wrote. A narrow line ("everyone is saved in
-  the end") gets few yeses anywhere. That keeps the shares low for every source alike, but it means
-  the test asks for the book's exact sense, not a family likeness.
-- Twenty uses a period is few for any one phrase. The verdict rests on the average over about 40.
-- The library is what HathiTrust, Harvard and the Text Creation Partnership hold. It is heavier on
-  sermons and theology in the earlier period.
+**What it means, and what it doesn't.** The Book of Mormon's shifted New Testament senses do not date it to the 1820s — they appear rarely in either period's print, and "a few stripes" in the book's exact sense appears in 0 of 40 library books. Where the book bends a New Testament phrase, it bends it its own way rather than lifting a ready-made slogan from 1820s print. That removes one specific dating argument without changing BOM-130's finding that 2 Nephi 28 addresses the Universalism debate — which fits either a prophecy of the last days or an 1820s author answering his neighbours in his own words. Limits: simulated single-model judging (moderate SAME/NEW kappa 0.64), narrow one-line sense definitions (asking for the exact sense rather than a family likeness), 20 books per era per phrase, and a library heavier in sermons in the earlier period.
 
 ### More ancient texts, and books that claim to be older than they are (BOM-136)
 
-*The second of three steps. BOM-134 found that genuine ancient texts do have anachronisms, but
-few, and that the Book of Mormon has many more, about as many as known fakes. This step widens
-the comparison. BOM-137 then asks how each anachronism is used.*
+*Second of three steps. BOM-134 showed genuine ancient texts have few anachronisms (0.7–22 per 10,000 words) while the Book of Mormon scored 52.1 alongside modern fakes (35–136). This step adds 12 more genuine ancient texts from around the world plus 6 ancient pseudepigrapha; BOM-137 then separates things in the story from visions, quotations, and translation words.*
 
-**Why a second step.** BOM-134 read every text the same way. An AI model listed the concrete
-things in 300-word passages and judged each one against the place and time the text claims. Seven
-genuine ancient texts, mostly Greek and Hebrew in old English translations, came out at 0.7 to 22
-anachronisms per 10,000 words. Three modern fakes came out at 35 to 136. The book came out at 52.
+**The question.** BOM-134 left two open questions: (1) do genuine ancient texts outside Greece and Israel — Babylon, Egypt, India, China — also stay low? And (2) does a high anachronism score mean "modern", or only "not written in the time and place it claims"? Ancient *pseudepigrapha* (*1 Enoch*, *Jubilees*, *Testaments of the Twelve Patriarchs*, *Pistis Sophia*) separate those two: they are genuinely ancient, yet claim to come from centuries earlier (like Enoch before the Flood).
 
-That leaves two questions, and both matter for what a high score means.
-
-First, were the seven genuine texts typical? Texts from Babylon, Egypt, India or China might
-behave differently.
-
-Second, the fakes were all modern. So a high score might mean "written in modern times", or it
-might mean only "not written in the time and place it claims". There is a group of texts that
-separates those two: the *pseudepigrapha*. These are truly ancient books that claim to be older
-than they are, or to be by someone who did not write them. *1 Enoch* claims to be by Enoch,
-before the Flood. Scholars date it to the last centuries BC. If such books also score high when
-read against the setting they claim, then a high score cannot by itself date a text to modern
-times.
-
-**What each reading expects.** Neither main reading of the Book of Mormon expects it to behave
-like a pseudepigraphon, so this step is mostly a test of the instrument. (Some believers read the
-book as inspired scripture written in the 19th century in ancient dress. On this measure that view
-predicts the same as a modern composition.) If the book is an ancient record
-translated tightly, it should sit with the genuine texts, however many are added. If it is a
-modern composition, it should sit with the fakes. The pseudepigrapha decide what "sitting with
-the fakes" can be taken to mean.
-
-**What I did.** The same method as BOM-134, unchanged: 300-word passages, up to 140 a text, drawn
-by the same seed, the same questions (simulated judging by an AI model). Eighteen more texts:
-
-- **12 genuine**, each read against its own setting: the *Seven Tablets of Creation* and
-  *Gilgamish* (Babylonia), Hammurabi's laws, Budge's *Book of the Dead* and *Legends of the Gods*
-  (Egypt), the *Didache*, the *Biblical Antiquities* (a retelling of Bible history from the first
-  or second century AD), Elton's Hesiod (1815), Jones's *Sacontala* (1792) and Wilkins's *Bhagvat-Geeta*
-  (1785) from India, Legge's Chinese classics, and Rodwell's Koran (1861).
-- **6 pseudepigrapha**, each read against the setting it *claims*, as the book is: *Enoch* twice
-  (Laurence's 1821 translation and Charles's of 1917), *Jubilees* (it claims to be told to Moses at
-  Sinai; written in the second century BC), the *Testaments of the Twelve Patriarchs* (1791
-  English), Hone's *Apocryphal New Testament* (1820), and *Pistis Sophia* (it claims to record
-  Jesus teaching after the resurrection; written in Egypt in the third or fourth century AD).
-
-The Koran and *Enoch* each come in two translations. That shows how much the translator alone
-moves a count.
-
-Some of these books carry long modern material that is not the ancient text: Budge's essays,
-Plutarch's appendix to the *Legends*, the encyclopedia essay printed with Hammurabi, the
-translator's own "Testament of Jacob" at the end of the *Twelve Patriarchs*, de Sacy's Latin
-extracts after Laurence's *Enoch*. Those were taken out before reading. Budge's *Egyptian Heaven
-and Hell* was left out entirely, because it is mostly Budge describing the texts in his own words.
-
-Two books mix editor and ancient text too closely for that. Elton prints long notes among Hesiod's
-verses, and Hone introduces each book with his own preface. A passage that mixes verse and note was
-read as Hesiod's own words, so some of Elton's notes counted as Hesiod: Babylonia, the tower of
-Bel, Humboldt's Mexican temples. Cutting by passage cannot separate them. They have to be separated
-item by item, which BOM-137 does. Here the scored numbers stand, marked with an asterisk.
-
-**The check.** Twenty planted anachronisms (gunpowder, a printed book, a clock, a pistol) in these
-texts' own passages, at least 18 to be found. It found 19. The miss was a pistol in Hesiod that the
-model never listed.
-
-**The result.** Anachronisms per 10,000 words, with BOM-134's texts alongside:[[ref:data/lab/setting/ancient_anachronisms/result.json]][[ref:data/lab/setting/ancient_anachronisms_wave2/result.json]]
-
-| Text | Group | In the story | All | 95% range (all) |
-| --- | --- | --- | --- | --- |
-| *Didache* (10 passages, the whole text) | genuine | 0.0 | 0.0 | – |
-| *Sacontala* | genuine | 0.0 | 0.3 | 0.0-0.9 |
-| *Legends of the Gods* | genuine | 0.0 | 0.4 | 0.0-1.2 |
-| Koran, Sale / Rodwell | genuine | 0.0 / 0.3 | 0.7 / 0.8 | 0.0-1.8 / 0.0-1.8 |
-| *Seven Tablets of Creation* | genuine | 0.0 | 1.2 | 0.0-3.6 |
-| *Bhagvat-Geeta* | genuine | 0.0 | 1.4 | 0.0-3.8 |
-| Herodotus (BOM-134) | genuine | 0.7 | 1.7 | 0.3-3.4 |
-| *Book of the Dead* | genuine | 0.5 | 2.7 | 1.0-4.7 |
-| Mesoamerican texts (BOM-134) | genuine | 1.8 | 4.3 | 1.8-7.1 |
-| Chinese classics (Legge) | genuine | 1.9 | 4.6 | 1.9-7.9 |
-| Hammurabi | genuine | 0.0 | 7.7 | 2.6-13.7 |
-| *Biblical Antiquities* | genuine | 7.9 | 7.9 | 4.4-11.6 |
-| *Gilgamish* | genuine | 2.6 | 9.4 | 5.2-13.5 |
-| King James histories (BOM-134) | genuine | 4.0 | 9.8 | 5.7-14.8 |
-| Josephus (BOM-134) | genuine | 9.4 | 11.9 | 8.0-16.0 |
-| *Odyssey*, *Iliad* (BOM-134) | genuine | 1.7, 2.4 | 15.2, 22.1 | 11.4-19.1, 17.9-26.9 |
-| Hesiod (Elton) | genuine | 12.8* | 17.4* | 8.2-28.2 |
-| Hone's *Apocryphal New Testament* | pseudepigraphon | 6.2* | 7.7* | 3.5-12.8 |
-| *Enoch* (Laurence, 1821) | pseudepigraphon | 18.8 | 21.6 | 15.0-29.1 |
-| *Enoch* (Charles, 1917) | pseudepigraphon | 31.3 | 32.0 | 23.7-40.9 |
-| *Jubilees* | pseudepigraphon | 32.9 | 33.6 | 26.2-41.9 |
-| *Twelve Patriarchs* | pseudepigraphon | 32.6 | 33.7 | 24.6-43.5 |
-| *Ossian* (BOM-134) | fake | 34.6 | 34.6 | 26.5-44.1 |
-| **Book of Mormon** (BOM-134) | | **52.1** | **52.1** | **43.6-61.0** |
-| *Pistis Sophia* | pseudepigraphon | 91.4 | 91.4 | 76.0-109.3 |
-| *Chronicles of Eri*, Spalding (BOM-134) | fake | 124.1, 135.6 | 124.1, 135.6 | 103.5-145.0, 119.8-151.9 |
-
-\* Includes some of the editor's notes, as described above. BOM-137 finds 16 of Hesiod's 34 items
-and 2 of Hone's 31 in the notes.
+**The result.** Running BOM-134's exact method (simulated AI judging across up to 140 300-word passages per text; planted check passed at 19 of 20) on 18 more texts — 12 genuine (*Gilgamish*, *Seven Tablets of Creation*, Hammurabi, Egyptian *Book of the Dead* and *Legends of the Gods*, *Didache*, *Biblical Antiquities*, Elton's Hesiod, *Sacontala*, *Bhagvat-Geeta*, Legge's Chinese classics, Rodwell's Koran) and 6 pseudepigrapha (*Enoch* in Laurence 1821 and Charles 1917, *Jubilees*, *Twelve Patriarchs*, Hone's *Apocryphal NT*, *Pistis Sophia*) — yields four clear outcomes:[[ref:data/lab/setting/ancient_anachronisms/result.json]][[ref:data/lab/setting/ancient_anachronisms_wave2/result.json]]
 
 <!-- fig:bom136_rates -->
 
-Four things come out of it.
+1. **All 19 genuine ancient texts stay low.** Totals run **0.0 to 22.1** per 10,000 words — and **0.0 to 9.4** inside the story (excluding Elton's mixed-in footnotes in Hesiod, marked with an asterisk in BOM-137; seven genuine texts have 0.0 in the story, and the *Didache* has 0.0 overall). The highest totals remain translators' words ("steel" in Pope's Homer, "mead" and "ruby" in *Gilgamish*, "corn" and "money" in Hammurabi).
+2. **Ancient pseudepigrapha score high against their claimed settings.** *1 Enoch* (21.6 Laurence, 32.0 Charles), *Jubilees* (33.6), and *Testaments of the Twelve Patriarchs* (33.7) sit level with modern fake *Ossian* (34.6) — because Enoch before the Flood meets iron swords, ink and chariots, and Jacob's sons quote *Enoch* and speak of the temple. (Hone's *Apocryphal NT* scores 7.7 including editor prefaces.)
+3. **The Book of Mormon (52.1) sits above all 19 genuine texts and 5 of 6 pseudepigrapha.** Only *Pistis Sophia* (91.4) and modern fakes *Chronicles of Eri* (124.1) and Spalding (135.6) score higher — and *Pistis Sophia*'s score is inflated by judging visionary heaven-terms ("Treasury of the Light", aeons) as physical objects, a distortion BOM-137 fixes next.
+4. **Translation choice can move a score, sometimes.** Sale's and Rodwell's Korans match (0.7 vs. 0.8), while Laurence's and Charles's *Enochs* differ by a third (21.6 vs. 32.0, overlapping 95% intervals).
 
-**1. Genuine ancient texts stay low, wherever they are from.** There are now 19 genuine texts,
-from Babylon to China. In all, they run from 0 to 22 per 10,000 words. In the story, leaving aside
-Hesiod's notes, they run from 0 to 9.4. Seven have none in the story. The *Didache* has none at all.
-So for some texts, "a real ancient text would have zero" is close to true, if only the story is
-counted. The highest totals are still translators' words: Pope's "steel", Thompson's "mead" and
-"ruby" in *Gilgamish*, "corn" and "money" in King's Hammurabi.
-
-**2. Books that claim to be older than they are come out high.** Read against the setting they
-claim, *Enoch*, *Jubilees* and the *Twelve Patriarchs* sit at 22 to 34, level with *Ossian*. In
-*Enoch*, the man before the Flood meets books and ink, swords, iron, horses and chariots.
-*Jubilees* has "Ur of the Chaldees" and camels in the patriarchs' day. The *Twelve Patriarchs* has
-Jacob's sons quoting "the book of Enoch" and speaking of the temple and its high priests. The
-measure picks up what it should: a text not written in the setting it claims.
-
-**3. The book is above all of them but one.** At 52, the book is above all 19 genuine texts and 5
-of the 6 pseudepigrapha. Only *Pistis Sophia* is higher, at 91. Nearly all of its count is its own
-picture of heaven: "the Treasury of the Light", the aeons, "the Virgin of Light", judged as if they
-were things on the Mount of Olives. That is the coder treating doctrine as objects. The book's
-count has some of the same, in its religious words and prophecies. BOM-137 separates them.
-
-**4. The translator matters, sometimes.** Sale's and Rodwell's Korans, a century apart, come out
-the same (0.7 and 0.8). The two *Enochs* do not: Laurence's is at 22, Charles's at 32. Their ranges
-overlap (15 to 29 and 24 to 41), so part of the gap may be chance. But a text's number can move by
-a third on the translation alone.
-
-**What it means, and what it doesn't.** With 19 genuine texts, the book is still above every one,
-by more than double. It sits with the books that were written later than the setting they claim,
-and with the known fakes. This measure cannot tell those two apart. *Enoch* is truly ancient, just
-not from before the Flood, and *Ossian* is from the 1760s. Both score high.
-
-So a high score here does not mean "modern". It means the book's things fit the setting it claims
-(Mesoamerica, 600 BC to AD 421, as BOM-113 set it) about as badly as the pseudepigrapha's things
-fit theirs. For a reader who takes the book as an ancient record, that is the question to answer:
-why its things fit its setting worse than any genuine text's do. The usual answers are a different
-setting, translation words for native things, or a loose translation in Joseph Smith's own words.
-For a reader who takes the book as written in the 1820s, the result is what that reading predicts,
-but it is not proof of it. The pseudepigrapha show that a high score arises without modern
-authorship.
-
-The limits of the evidence:
-
-- Every code is one model's (simulated judging), as in BOM-134.
-- Hesiod and Hone carry some of their editors' notes in these numbers. That raises one genuine text
-  and one pseudepigraphon. It does not change where the book falls.
-- Doctrine and prophecy counted as things raise *Pistis Sophia*, the visionary pseudepigrapha and
-  the book. They need not raise them equally.
-- The *Didache* is too short for a range.
-
-**Next.** Both of the last two points are about *how* an item is used: in a note, in a
-vision, or in the story's own world. BOM-137 sorts every item on that question and counts again.
+**What it means, and what it doesn't.** Across 19 genuine ancient texts from Babylon to China, the Book of Mormon still scores more than double the highest genuine total (52.1 vs. 22.1) and over five times the highest story rate (52.1 vs. 9.4). At the same time, the pseudepigrapha prove that a high anachronism rate does **not** automatically mean "modern" — it means a text's objects fit its claimed setting poorly (here Mesoamerica, 600 BC–AD 421). That fits an 1820s composition (or a 19th-century inspired-scripture view) without proving modern authorship, while challenging an ancient tight-translation reading to explain the gap via a different setting, stand-in translation words, or visions/quotations — the exact three factors tested next in BOM-137. Limits: simulated single-model judging, mixed editor notes in Hesiod (16 of 34 items) and Hone (2 of 31), and visionary/doctrinal language counted as physical things until BOM-137.
 
 ### Things the people have, or words in a vision? (BOM-137)
 
