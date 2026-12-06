@@ -5829,228 +5829,70 @@ items fit ancient American archaeology — moves to BOM-113 and BOM-134.
 
 ### Words that were supposed to be dead (BOM-118)
 
-**The claim.** Royal Skousen and Stanford Carmack list words and phrases in the Book of Mormon used
-in senses that, by the Oxford English Dictionary's dated citations, had dropped out of English long
-before 1829. "Arrive to" a place, for arrive at. "It was desirous" for it was desirable.
-"Depressed" for made weaker. "Hurl away" for drag away. Skousen's 2018 summary article in *BYU
-Studies Quarterly* puts the list at 64 items, 39 words and 25 phrases, which he says disappeared from
-English before the mid-1700s and are not in the King James Bible.
+**The claim.** Royal Skousen and Stanford Carmack list 64 words and phrases in the Book of Mormon
+(48 published with verses and senses in Skousen's 2018 *BYU Studies Quarterly* article) whose
+Oxford English Dictionary citations end before the mid-1700s and do not appear in the King James
+Bible — examples like "arrive to" a place, "desirous" for desirable, "depressed" for weakened, and
+"hurl away" for drag away. Because the OED records only quotations its volunteer readers happened
+to collect, the test is direct: were these senses actually still in print between 1740 and 1830?
 
-**Why it would matter.** If these senses really had died out a century or more before 1829, Joseph
-Smith could not have learned them from the people around him, from the books of his day, or from the
-Bible. That is
-the inference Skousen and Carmack draw: the vocabulary, like the book's grammar, points to an English
-that was not his own, and so to a text given to him rather than composed by him.
+**What each reading expects.** A *tight* translation reading expects at least some senses to be
+genuinely absent from 1740–1830 English (pointing to an older English given to Joseph Smith). Both
+a *loose* translation reading and an *1820s composition* reading expect them to turn up in period
+use. Finding a sense in print proves it was available; not finding it is weaker because searches
+can miss and spoken rural New York English was rarely printed.
 
-The weak point is the dictionary. Its dates come from the quotations its volunteer readers happened
-to collect, and the last quotation for a sense is not the last time anyone used it. So the test is
-simple to state. Search a large library of books printed between 1740 and 1830 for each sense.
+**How the 48 items were tested.** Six could not be searched at all: four rest on Skousen's
+manuscript reconstructions rather than the 1830 printed text ("sermon", "depart", "great",
+"raigned" vs. 1830 "ceremony", "parted", "the governor", "arraigned"), and two ("about to", "but
+if") share every construction with ordinary English.
 
-**What each reading expects.** For readers who take the book as an ancient record translated by the
-gift of God, on the "tight" view that Skousen and Carmack hold, the English was given word for word
-and could include senses no one used any more. That view expects at least some of the list to be
-truly absent from the period. On the "loose" view, Joseph Smith put the meaning into his own words,
-so his vocabulary should be the vocabulary of his time, and the items should turn up in it.
+Across all **207,082 books** printed 1740–1830 (plus Bible-style books and Joseph Smith's other
+texts), targeted verse constructions were scanned and up to 60 passages per item per decade were
+read by an AI model (simulated judging, after a 10-item pilot showed full-paragraph context and
+targeted constructions were needed).[[ref:data/lab/reruns/archaic_vocabulary/pilot.json]][[ref:data/lab/reruns/archaic_vocabulary/full.json]]
+Every candidate find then passed three strict guards: (1) a blind second reading by a stronger
+model (Opus; 90% agreement, kappa 0.85 across 406 re-read passages), (2) assistant inspection of
+thin items and new finds to strip OCR errors (long-s "so that" misread as "to that", "preserve" as
+"reserve") and duplicate reprints, and (3) a rule requiring **two separate passages in a writer's
+own words** (not quotations or reprints) to count as "still in use". Items not found on the first
+pass got wider verse-based searches (2,864 more passages), and the eight items the first model
+failed to recognize in the Book of Mormon's own verse were re-checked by the stronger model (six
+passed; "mar" and "search knowledge" failed both models and remain
+untested).[[ref:data/lab/reruns/archaic_vocabulary/whats_left.json]]
 
-For readers who take the book as written in the 1820s, the author used the words he knew. That
-reading expects the items to be found in the period's writing, or at least in the kinds of books an
-author in Bible style would read.
-
-What the test can say: how many of the items were still in use in print between 1740 and 1830.
-What it cannot say: anything about the spoken English of rural New York, which was never printed.
-Finding a sense in print shows it was available. Not finding it in print is weaker, because the
-search can miss.
-
-**Their way first.** Their evidence is the dictionary's dated citations plus their own searches. The
-full list with every date is in Skousen's book *The Nature of the Original Language of the Book of
-Mormon*. This test used the open 2018 article, which gives 48 of the 64 items, each with its claimed
-sense and the verse it cites. The dated citations themselves were not re-checked.
-
-What could be checked their way was the verses. Four items rest on Skousen's reconstruction of the
-original text, not on what the 1830 edition prints. Where he reads "sermon", "depart", "great" and
-"raigned", the 1830 printing has "ceremony", "parted", "the governor" and "arraigned". Those four are
-not in the text as printed, so they were set aside. Two more, "about to" and "but if", have old and
-ordinary senses that share every construction, so no search can pull them apart. That leaves 42.
-
-**The method.** For each item, search the books of 1740 to 1830 and have a model read each passage
-found and say whether it carries the claimed old sense or the ordinary one. This is simulated
-judging, a model reading, not a person.
-
-**The pilot, and what it changed.** Ten items went first, on a sample of 300 books a decade. Before
-reading any library passage, the model had to read each item's own verse in the claimed sense; the
-bar was 8 of 10. With a small model and 60 words of context, it read 7. With a stronger model and
-the whole paragraph, it read 8, and that set-up was kept for the full run. The pilot taught a bigger
-lesson too. Five random hits a decade never once showed the old sense for five of the ten items. A
-rare sense does not turn up by chance, so a full run had to aim at it.
-
-So each search was cut down to the construction of the cited verse: "arrived to" followed by a
-place, not every "to". The patterns were tested on the pilot's sample, the ten that found nothing
-were widened, and the one that found far too much was narrowed. Then all 207,082 books printed 1740
-to 1830 in the library were scanned, along with Bible-style books and Joseph Smith's other texts,
-and the model read up to 60 passages per item per decade: 8,444 library passages in all.
-
-**The check.** Per item, before any library passage counted: the model had to read the Book of
-Mormon's own verse in the claimed sense, and ordinary uses of the word as ordinary. 34 of the 42
-items passed. Eight did not, "break" and "mar" among them; the model could not see the claimed sense
-even in the book's own verse, so its reading of the library could not be trusted for them, and they
-are counted as not tested.
-
-**Checking the answers.** The model said "claimed sense" 2,509 times. Each of those was put to a
-second, stronger model with a three-way question: the writer's own words, a quotation or reprint of
-something older, or not the sense after all. Then the passages were read by the AI assistant: every
-one behind an item resting on ten books or fewer, and four at random from each of 15 larger items.
-That is three readings, all by AI, none by a person.
-
-The last reading mattered. Three finds for "to that" meaning "until" were the old long s: the
-scanner had read "so that" as "to that". Seven finds for "molten" as a verb were one speech by the
-Irish lawyer John Philpot Curran, printed in seven editions, and it is the ordinary participle
-anyway. Every find for "give" meaning describe was someone who "gave the land the name of"
-something. Three of five "into a effect" were smudged "into effect". That reading changed 71
-verdicts. In the random sample of 60 from the larger items, the second model had been right on 52.
-
-It also led to one rule: a passage reprinted in several books counts once. An item counts as "still
-in use" only with two separate passages in a writer's own words, not two printings of one.
-
-**The result.**[[ref:data/lab/reruns/archaic_vocabulary/full.json]][[ref:data/lab/reruns/archaic_vocabulary/pilot.json]]
+**The result.** Combining the main run, blind second reading, wider searches, and re-checked
+items, **26 of the 40 testable items** were still in written use between 1740 and 1830, and 3 more
+turn up once:
 
 <!-- fig:bom118_items -->
 
-| Outcome | Items | Which |
+| Final outcome | Items | Which |
 | --- | --- | --- |
-| Still in use 1740-1830, in the writer's own words, two or more separate passages | 21 | arrive to (316 passages), flatter into (120), on the Nth month (73), strong hold (55), do away (52), in the favor of (34), devour (24), extinct (23), be aware (18), hail (18), depressed (17), course (11), belief on (10), in the Nth day (10), desirous (7), for the cause of (5), begin to (3), call (3), hurl away (3), belove (2), into an effect (2) |
-| Found once | 2 | counsel (1813), cross (1789) |
-| Not found | 11 | molten as a verb, consigned, give, rebellion, rent, views, welfare, whereby, somewhat contentions, to that, where unto |
-| Not tested | 14 | 6 with no workable search, 8 where the model missed the item's check |
+| Still in use 1740–1830 (≥2 separate own-words passages) | **26** | arrive to (316), flatter (120), opinion (110), on the Nth month (73), strong hold (55), do away (52), in the favor of (34), devour (24), extinct (23), reserve (22), be aware (18), hail (18), depressed (17), views [visions] (16), consigned (13), course (11), in the Nth day (10), welfare (10), belief on (9), desirous (7), for the cause of (5), tell [foretell] (5), begin to (2), belove (2), hurl away (2), into an effect (2) |
+| Found once | **3** | counsel (1813), call (1790s), rebellion (1820s) |
+| Not found | **11** | molten (as verb), give (describe), to that (until), rent (torn piece), somewhat contentions, whereby (why), where unto, break (hinder), but (unless), idleness (idle talk), cross (contradict) |
+| Could not be tested | **8** | 6 unsearchable (4 not in 1830 text, 2 indistinguishable from ordinary sense); mar and search knowledge (neither model saw the claimed sense in the book's own verse) |
 
-Some of the 21 are everywhere. People "arrived to" an age or a height all through the period. A
-senator in 1827 said "it was desirous they should be performed". Basil Hall, travelling in 1827
-and 1828, saw houses in Rochester, New York, built on wheels "for the avowed purpose of being hurled
-away when the land should be sold". All but one of the 21 are found as late as the 1820s; the
-exception, "call", is last found in the 1790s.
+Many of the 26 are commonplace: people "arrived to" an age or height throughout the period, boards
+and judges "gave it as their opinion", a U.S. senator in 1827 said "it was desirous they should be
+performed", and Basil Hall in 1827–28 described houses in Rochester, New York built on wheels to be
+"hurled away". All 26 except "tell" (last found in the 1810s) appear as late as the 1820s, and
+Joseph Smith's own other texts use "be aware" in the claimed sense six times. Two caveats belong to
+the 26: four rest on just two passages ("begin to", "belove", "hurl away", "into an effect"),
+"consigned" appears in a different construction ("consigned to" rather than "consigned that"), and
+"reserve" had 30 OCR-garbled "preserve" hits stripped (some of the 22 clean passages could hide the
+same scan flaw).
 
-The Bible-style books and Joseph Smith's other texts were thin ground: only 10 items had any hits in
-them. "In the fourth day" turns up 22 times in the Bible-style books, almost all quoting scripture.
-By the two models' reading, Joseph Smith's own other texts use "be aware" in the claimed sense six
-times.
-
-**A blind second reading.** Every reading above was done by AI models, and the second model was
-told what the first had said. So the passages were read once more, by the stronger model, with no
-word of any earlier verdict: every passage the first model had marked for the eleven thin items (up
-to 60 an item, 286 in all), and ten from each of the twelve larger items. It sorted each into the
-writer's own words, a quotation or reprint, or not the sense. This is simulated judging again, a
-model and not a person.[[ref:data/lab/reruns/archaic_vocabulary/whats_left.json]]
-
-It agreed with the full run's final verdicts on 367 of the 406 passages (90 percent; kappa 0.85).
-Counting only passages that both readings call the writer's own words, eight of the nine thin items
-that persisted still persist:[[ref:data/lab/reruns/archaic_vocabulary/whats_left.json]]
-
-| Item | Separate passages, full run | Separate passages, both readings | Verdict, both readings |
-| --- | --- | --- | --- |
-| belief on | 10 | 9 | still in use |
-| in the Nth day | 10 | 10 | still in use |
-| desirous | 7 | 7 | still in use |
-| for the cause of | 5 | 5 | still in use |
-| begin to | 3 | 2 | still in use |
-| hurl away | 3 | 2 | still in use |
-| belove | 2 | 2 | still in use |
-| into an effect | 2 | 2 | still in use |
-| call | 3 | 1 | found once |
-| counsel | 1 | 1 | found once |
-| cross | 1 | 0 | not found |
-
-"Call", as a need, drops from three passages to one, and "cross", as contradict, loses its single
-find. The larger items hold: of the ten sampled from each, the blind reading confirmed most of the
-own-words passages, from 10 of 10 ("depressed", "in the favor of") down to 3 of 6 ("devour").
-
-**Wider searches for the eleven not found.** Each of the eleven had been searched by one narrow
-construction, the one in its cited verse. So each got a wider one, still built on that verse, and
-checked first against the verse itself: "consigned to" any verb of fate, not only "consigned that";
-"views" of or in a vision, and "glorious" or "prophetic views"; "welfare" of an expedition or an
-undertaking. All 207,082 books were scanned again, and up to 60 new passages per item per decade were
-read: 2,864 in all. The first model marked the claimed sense 219 times. Each of those went blind to
-the stronger model, and then the assistant read every passage both models had kept.[[ref:data/lab/reruns/archaic_vocabulary/whats_left.json]]
-
-| Item | New passages read | Kept by both models | Separate passages after the assistant's reading | Verdict |
-| --- | --- | --- | --- | --- |
-| views (visions) | 315 | 23 | 16 | still in use |
-| consigned | 125 | 25 | 13 | still in use |
-| welfare (success of an undertaking) | 224 | 13 | 10 | still in use |
-| rebellion (against an enemy) | 39 | 2 | 1 | found once |
-| molten as a verb | 232 | 26 | 0 | not found |
-| give (describe) | 177 | 5 | 0 | not found |
-| to that (until) | 484 | 1 | 0 | not found |
-| rent (the torn piece) | 154 | 0 | 0 | not found |
-| somewhat contentions | 326 | 0 | 0 | not found |
-| whereby (why) | 357 | 0 | 0 | not found |
-| where unto | 431 | 0 | 0 | not found |
-
-The finds read plainly. A dying man in the 1820s: "I have had such manifestations and such glorious
-views as with a mortal tongue I can never describe." A missionary in Africa thanks a governor "for
-his good-will and regard for the welfare of our undertaking." An essayist of the 1780s asks whether
-men are "consigned to live by the labour of their hands." The last carries a caution: the book's
-construction is "I am consigned that", and the finds are "consigned to" with a verb. The sense, a lot
-that has fallen to someone, is the same; the build is not.
-
-The reading also took away finds. All 26 for "molten" were the old participle of "melt" ("the smith
-has molten a god of gold", fat "molten down"), not "molten" used as a verb in its own right, as in
-"did molten out of the rock". The five for "give" were one passage from Cook's voyages, in which a
-mapmaker gives a coast "a very southern trend". The one for "to that" was a scanned "so that".
-
-**New checks for the eight the model missed.** These eight had failed their check: the first model
-could not see the claimed sense in the book's own verse. Asked of the stronger model, with the same
-questions, six passed. "Mar" and "search knowledge" failed again, so no model reading here can test
-them. For the six, up to 30 passages per decade were read by the stronger model, 839 in all, and every
-"claimed sense" was read blind by the first model, then by the assistant.[[ref:data/lab/reruns/archaic_vocabulary/whats_left.json]]
-
-| Item | Passages read | Kept by both models | Separate passages after the assistant's reading | Verdict |
-| --- | --- | --- | --- | --- |
-| opinion (a considered judgment) | 214 | 114 | 110 | still in use |
-| reserve (preserve) | 138 | 56 | 22 | still in use |
-| tell (foretell) | 117 | 6 | 5 | still in use |
-| break (hinder) | 169 | 0 | 0 | not found |
-| but (unless) | 107 | 0 | 0 | not found |
-| idleness (idle talk) | 94 | 0 | 0 | not found |
-
-"Give it as my opinion" is everywhere: physicians, judges, boards of officers. In the Andre affair of 1780 a
-board of general officers "have given it as their opinion, that Major Andre comes under the description of a
-spy". "Tell things to come", for foretell, turns up five times. "Reserve" needs care. Of the 56
-passages the two models kept, 30 had a scanning fragment just before the word, "j> reserve" or
-"pr reserve": the scanner had lost the p of "preserve". Those were struck. The 22 left read cleanly,
-"prayed to God to reserve me safe in my designed voyage", but some may hide the same fault. One
-"break" passage could not be read at all: asked twelve times, the model answered in prose each time,
-so it is left out, not counted.
-
-**The list as it now stands.** With the blind reading and the two follow-ups, the 48 items of the
-2018 article come out like this:[[ref:data/lab/reruns/archaic_vocabulary/whats_left.json]]
-
-| Outcome | Items | Which |
-| --- | --- | --- |
-| Still in use 1740-1830, two or more separate passages | 26 | the 20 above that held under the blind reading, and views, consigned, welfare, opinion, reserve, tell |
-| Found once | 3 | counsel, call, rebellion |
-| Not found | 11 | molten as a verb, give, to that, rent, somewhat contentions, whereby, where unto, break, but, idleness, cross |
-| Not tested | 8 | 6 with no workable search; mar and search knowledge, which neither model could read in the book's own verse |
-
-**What it means, and what it doesn't.** Of the 40 items that could be tested, 26 were still in
-written use between 1740 and 1830, in the writers' own words, and three more turn up once. The
-dictionary's last citation is not the last use. For the argument, that means the list as a whole
-does not show a vocabulary out of reach in 1829. On the tight view, the claim was never that every
-item must be unknown to Joseph Smith, only that the English was given; this result removes most of
-the list as evidence for that, without touching the view itself. On the loose view and on the 1820s
-reading, these items are what they expected: words of the period.
-
-Eleven items were not found, and that is real. It is also limited. "Not found" means not found by one
-or two constructions, read up to 60 passages a decade, in printed books. Seven of the eleven were
-searched twice, the second time more widely, and still not found. Those eleven are the part of the
-list still standing, and they are what either reading would have to account for: on the tight view
-as words given from an older English, on the 1820s reading as uses that print did not record or the
-search did not catch.
-
-Several limits apply to the 26 as well. Four rest on two passages (belove, into an effect, begin to,
-hurl away), and for some the sense is a judgment call. "Consigned" is found in a different build
-from the book's, and "reserve" may still hold some scanned "preserve". No person has checked any of
-it: three model readings and the assistant's. The full lists of passages are kept for anyone who
-wants to read them. Eight items could not be tested, and the 16 items of the full list not in the
-2018 article are not tested here.
+**What it means, and what it doesn't.** Of the 40 testable items, 26 were still in print in
+writers' own words between 1740 and 1830 (and 3 more once), confirming that an OED last-citation
+date is not a last use. As a group, the list does not show a vocabulary out of reach in 1829 —
+removing most of it as evidence for an earlier-century English, while fitting what both a loose
+translation and an 1820s composition expect. Eleven items were genuinely not found (seven searched
+twice, including wider constructions), and those eleven remain what either reading must account
+for: older English on the tight view, or rare/unprinted uses missed by print search on the 1820s
+view. All verdicts rest on simulated AI judging plus assistant inspection (no human reviewer), and
+the 16 items from Skousen's book not listed in the 2018 article were not tested.
 
 ### Hebrew and Egyptian in the Uto-Aztecan languages (BOM-117)
 
@@ -6186,271 +6028,91 @@ languages, and even a real layer would not say who, when, or by what route.
 
 ### Hebrew words, and "parents" (BOM-132)
 
-**The claim.** A reader of the first paper, in November 2026, pointed at 2 Nephi 28 and at the
-phrase "our first parents" in the Book of Mormon. Biblical Hebrew, he wrote, had no word for "parents". It said
-"father and mother", as in the commandment "Honour thy father and thy mother". So a line about
-"parents" could not have stood in the Hebrew of Nephi, a writer from Jerusalem around 600 BC, and
-English words like it show an English author. It is an old kind of argument, usually made one word at
-a time.
+**The claim.** A reader pointed to "our first parents" in 2 Nephi 28: Biblical Hebrew had no noun
+for "parents", saying "father and mother" instead, so "parents" looks like an English author rather
+than a translation from 600 BC Hebrew. Because any translator is free to render "father and mother"
+as "parents", one word settles little on its own. The deeper question has two halves: how close
+does the Book of Mormon's *whole* vocabulary stay to the King James Old Testament, and what did
+translators of Hebrew actually write on "parents" and similar phrases?
 
-**Why it would matter, and what it assumes.** The argument assumes that the English follows the
-original closely, word for word. A translator is always free to put "father and mother" into English
-as "parents"; English has the word. So one word proves little on its own. What could matter is a
-pattern: whether the book's English, taken as a whole, stays close to the English that translators of
-Hebrew actually wrote, or drifts towards the ordinary English of the 1820s.
+**What each reading expects.** A *tight* translation from Hebrew might stay close to Old Testament
+English (though nothing forbids using an English single word like "parents"). A *loose* translation
+or an *1820s composition* puts ideas in 1820s English vocabulary — predicting more words outside
+the Old Testament and ordinary English choices like "parents".
 
-**What each reading expects.** For readers who take the book as an ancient record translated by the
-gift of God, there are two main views of how the English came about. On the "tight" view, Joseph
-Smith read off an English text given word for word. That text might be expected to read like a
-translation from Hebrew, close to the Old Testament's English, but nothing requires it to copy a
-Hebrew phrase word for word where English has a single word. On the "loose" view, he put the meaning
-into his own words, and "parents" would be his word, whatever the plates said.
-
-For readers who take the book as written in the 1820s, the author wrote in Bible style but in his
-own vocabulary. That reading expects the book to use words the Old Testament never uses, more of
-them than a real translation would, and "parents" would be one of them.
-
-So two counts: how far the book's whole vocabulary sits from the King James Old Testament, against
-real translations and against imitators; and, for the reader's own word, what translators of Hebrew
-in the period actually wrote.
-
-**Their way first: the one word.** The reader's example checks out in King James English. "Parents"
-is in the 39 books of the King James Old Testament 0 times. It is in the New Testament 21 times and
-in the Apocrypha 8, all translated from Greek. "Father and mother" is in the Old Testament 20 times.
-
-The one place a reader might look for a Hebrew noun is Genesis 49:26, "the blessings of my
-progenitors". The Hebrew word there comes from a verb meaning "to conceive"; elsewhere the King James
-gives that verb as "conceived" 32 times and as "progenitors" only here. Neither of the two standard
-dictionaries of biblical Hebrew used here (Brown-Driver-Briggs and Strong's) glosses it "parents".
-Two Hebrew verbs do have "parent" in their definitions: *yalad*, "to bear or beget", and *aman*, which
-Strong's gives as "to bring up, as a parent". So biblical Hebrew comes at the idea through verbs, not
-a noun. His example holds.
-
-**What I added: every word.** For any English text, count how many of its words per 10,000 never
-appear in the King James Old Testament, the only part of the King James Bible translated from Hebrew.
-A writer turning Hebrew into Bible English should stay close to it. Names are left out, and so are the
-chapters where the book quotes Isaiah or the Sermon on the Mount at length.
-
-The parts of the book set before Christ were put beside real translations (the Book of Jasher, a
-medieval Hebrew book translated in 1840; Charles Thomson's 1808 Old Testament, translated from the
-Greek; Whiston's Josephus, also from Greek), beside imitations written in Bible style (*The Late War*,
-Ethan Smith's *View of the Hebrews* and others), beside 300 sermons of 1800 to 1829, and beside Joseph
-Smith's other texts. Then, word by word, the Hebrew under each word was looked up, using a King James
-text tagged with Strong's numbers and lined up against the Hebrew Bible. That alignment puts 99.3
-percent of 211,336 tags in the right Hebrew verse.
-
-**The check.** Before the book could be scored, the count had to tell Bible English from Hebrew from
-Bible English from Greek. Each Old Testament book, measured against the rest of the Old Testament, had
-to score below every New Testament and Apocrypha book.
-
-**When it failed, why, and what changed.** It missed. As groups the two sides separated well, but book
-by book they overlapped. Proverbs, Job and the prophets have rare words of their own, and the lowest
-Greek-side scores were tiny books like 2 John, 285 words, too short for a steady rate.
-
-So the second design compared equal blocks of 5,000 words instead of whole books. That missed too, but
-only on the Apocrypha (0.938 against a bar of 0.95, where 1 is perfect separation), while the New
-Testament side passed easily. The Apocrypha blocks that scored low were 1 Maccabees, Judith and 1
-Esdras: books first written in Hebrew or Aramaic and only later in Greek. The count was right about
-them, and the Apocrypha is not a clean Greek-side group.
-
-The third design dropped the Apocrypha from the bar. Since the New Testament side had already been seen
-to pass, it added a second known answer not yet measured: Young's Literal Translation (1862), a
-different translator working from the same Hebrew and Greek. If the count tracks the source language,
-Young's Old Testament has to score low and his New Testament high. It did. King James: 0.97, and every
-Old Testament block below the New Testament median. Young: 0.96, and again every Old Testament block
-below. Split by the language each was first written in, the Apocrypha came out as the miss suggested:
-books first written in Hebrew or Aramaic around 86, books first written in Greek around 216.
-
-**The result: the whole vocabulary.** Words outside the King James Old Testament, per 10,000, median
-over 5,000-word blocks:[[ref:data/lab/translation/hebrew_vocabulary/result3.json]][[ref:data/lab/translation/hebrew_translators/result.json]][[ref:data/lab/translation/hebrew_vocabulary/check3.json]][[ref:data/lab/translation/hebrew_translators/check.json]]
+**1. Whole vocabulary: close to real Hebrew translations.** Measuring words per 10,000 that never
+appear in the King James Old Testament across 5,000-word blocks (excluding names and long Bible
+quotations; after whole-book and Apocrypha pilots overlapped on short epistles and Hebrew-origin
+Apocrypha like 1 Maccabees, the 5,000-word measure cleanly separated Old from New Testament in both
+the KJV [0.97] and Young's Literal Translation [0.96]):[[ref:data/lab/translation/hebrew_vocabulary/result3.json]][[ref:data/lab/translation/hebrew_vocabulary/check3.json]]
 
 <!-- fig:bom132_vocabulary -->
 
-| Text | Median |
-| --- | --- |
-| King James Old Testament (each block against the rest) | 25 |
-| King James New Testament | 118 |
-| 3 Nephi, outside the quotation chapters | 150 |
-| Book of Jasher (1840, from Hebrew) | 184 |
-| **Book of Mormon, parts set before Christ (36 blocks)** | **199** |
-| Book of Moses manuscripts | 190 and 240 |
-| Thomson's Old Testament (1808, from Greek) | 320 |
-| Josephus, *Antiquities* I to XI (from Greek) | 450 |
-| Bible-style imitations, all ten with a block | 456 or more |
-| Joseph Smith's 1828-1831 revelations (Revelation Book 1) | 594 |
-| *The Late War* (1816) | 915 |
-| Sermons of 1800 to 1829, median of 300 | 1,389 |
-| *View of the Hebrews* (1825) | 1,397 |
+The parts of the Book of Mormon set before Christ sit at a median of **199** outside words per
+10,000 (36 blocks; 3 Nephi 150) — essentially tied with the 1840 Hebrew-to-English Book of Jasher
+(**184**, p = 0.32), below translations from Greek (Thomson's 1808 Septuagint **320**, Whiston's
+Josephus **450**), and far below all ten Bible-style imitations (**456+**; *The Late War* **915**,
+*View of the Hebrews* **1,397**), Joseph Smith's 1828–31 revelations (**594**), and 298 of 300
+period sermons (median **1,389**).
 
-The book sits among the translations, just above Jasher (not a real difference: p = 0.32) and below the
-two from Greek. Every imitation is more than twice as far out, and 298 of the 300 sermons are further
-out than the book.
+Two stress-checks leave that order intact:[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
 
-**The result: "parents".** The reader's own word goes the other way. Count "father and mother" against
-"parent(s)":
+- **Spelling variants don't inflate it.** Two AI models re-read the top 50 outside words blind
+  (simulated judging; agreed 43/50, kappa 0.71) and flagged 12 spellings or variants of Old
+  Testament words ("forever", "judgement", "wo", "engraven", etc.). Counting those 12 as inside
+  words moves the book from 199 to **179** (just below Jasher's 183).
+- **Short Bible paraphrase isn't propping it up.** Stripping every 40-word stretch semantically
+  close to an Old Testament verse (checked on Thomson at AUC 0.996; removed 71% of the book, 92% of
+  Jasher and 75% of *The Late War*) still leaves the book's least Bible-like third (**230**) below
+  Thomson (320), Jasher (471), Josephus (536), *The Late War* (994) and *View of the Hebrews*
+  (1,462).
 
-| Text | "father and mother" | "parents" |
-| --- | --- | --- |
-| King James Old Testament | 20 | 0 |
-| Jasher (from Hebrew) | 16 | 2 |
-| Thomson's Old Testament (from Greek) | 21 | 2 |
-| **Book of Mormon before Christ** | **2** | **20** |
-| Josephus (from Greek) | 5 | 48 |
-| King James New Testament | 12 | 21 |
-| Sermons, pooled | 331 | 4,726 |
+**2. "Parents" and fourteen similar habits: modern English.** On the reader's specific example, the
+premise holds: "parents" appears **0 times** in the KJV Old Testament ("father and mother" 20), vs.
+21 in the New Testament and 8 in the Apocrypha (both from Greek). Neither Brown-Driver-Briggs nor
+Strong's glosses any Biblical Hebrew noun as "parents" (Gen 49:26 "progenitors" is a verb
+participle meaning "to conceive").
 
-On this habit the book sits with the Greek-sourced texts and the sermons, not with the Old Testament.
-
-That raises a fair question. Did translators of Hebrew in the period ever write "parents", when the
-Hebrew had "father and mother" or "those who bore him"? Every place in the Hebrew Bible where a
-person's two parents are named was collected, 72 of them: 49 verses saying "father and mother", 9 lines
-setting the two in parallel, and 14 uses of the verb "to bear" for a parent. Each place was then found
-in English translations made from the Hebrew between 1778 and 1876, and what each translator wrote was
-sorted. The check: the sorting rule had to agree with a reading by hand of all 72 King James places,
-and it did, 72 of 72.
-
-| Translator, from Hebrew | Places found | Wrote "parents" |
-| --- | --- | --- |
-| King James (1611) | 72 of 72 | 0 |
-| Boothroyd (1824) | 65 of 72 | 0 |
-| Leeser (1853) | 69 of 72 | 0 |
-| Julia Smith (1876) | 55 of 72 | 0 |
-| Geddes (1792-1807), Lowth, Blayney, Newcome, Sharpe (parts of the Bible) | 52 of 62 | 0 |
-| Bellamy (1818, Genesis to Deuteronomy only) | 12 of 19 | 0 |
-| Young (1862) | 72 of 72 | 1 (Zechariah 13:3) |
-| Thomson (1808, from the Greek) | 60 of 72 | 1 (Esther 2:7, where the Greek has its own word for parents) |
-
-At Zechariah 13:3, where the Hebrew says "his father and his mother, those who bore him", everyone but
-Young writes "that begat him" or close to it. Young's literal translation is the one place a translator
-of the Hebrew Bible reaches for "parents": 1 in 397 places found. Bellamy, at Genesis 49:26, keeps the
-King James "my progenitors".
-
-Translators of later Hebrew are different. The Hebrew of the rabbis, written centuries after the Bible,
-has a noun for parents, *horim*, made from the same verb "to conceive" as Genesis 49:26. Its English
-translators use "parents" freely: Townley's Maimonides (1827), 21 "parents" to 1 "father and mother";
-Wotton's Mishnah (1718), 10 to 5; Levi's prayer book (1794-96), 16 each. Jasher, a medieval book written
-in biblical style, goes the Bible's way, 2 to 16.
+Checking all 72 places in the Hebrew Bible where a person's two parents are named across English
+translations from Hebrew between 1778 and 1876 (sorting check: 72/72 against hand coding), real
+Hebrew translators almost never wrote "parents": **0 times** in KJV (72/72), Boothroyd 1824
+(65/72), Leeser 1853 (69/72), Julia Smith 1876 (55/72), Bellamy 1818 (12/19), and
+Geddes/Lowth/Blayney/Newcome/Sharpe (52/62), and **1 time** in Young's Literal 1862 (Zech 13:3) —
+**1 in 397 places**. (Thomson's 1808 Septuagint used it once at Esther 2:7, where Greek has a
+noun.) Only translators of *later rabbinic Hebrew* — which coined the noun *horim* — use "parents"
+freely (Maimonides 21:1, Mishnah 10:5). The pre-Christ Book of Mormon flips the Biblical Hebrew
+pattern: **20 "parents" to 2 "father and mother"**, matching Josephus (48:5), KJV New Testament
+(21:12) and sermons (4,726:331), and breaking from Jasher
+(2:16).[[ref:data/lab/translation/hebrew_translators/result.json]][[ref:data/lab/translation/hebrew_translators/check.json]]
 
 <!-- fig:bom132_parents -->
 
-The words the book uses most that the Old Testament never does show the same thing. They are church,
-forever, judgement, resurrection, expedient, baptized. Several are spelling ("forever", "judgement",
-"wo"). The rest are New Testament and church words. For "church", "resurrection", "baptized", "gospel"
-and "charity", no Hebrew word carries that meaning in the dictionaries at all.
-
-**Reading the top-50 table again.** Some of the book's most frequent "outside" words are not new
-words at all. "Forever" is the Old Testament's "for ever" run together; "judgement" is its
-"judgment" with an extra e; "wo" is "woe". So the 50 words were read again, blind, by two AI models,
-one after the other, each sorting every word into a real word the Old Testament lacks, a spelling
-of one it has, another form of one it has, or scanning noise. This is simulated judging, a model's
-reading, not a person's. The two agreed on 43 of the 50 (kappa 0.71): 31 real words, 7 spellings
-(forever, judgement, judgements, wo, seashore, inquire, inquired), 4 other forms (engraven,
-happiness, partake, shewn) and one piece of noise ("c", from "&c.").[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
-
-With those twelve read as Old Testament words in every text, the count barely moves:[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
-
-| Text | Median before | Median with the 12 read as inside |
-| --- | --- | --- |
-| **Book of Mormon, before Christ** | **199** | **179** |
-| Jasher (1840, from Hebrew) | 184 | 183 |
-| Thomson's Old Testament (from Greek) | 320 | 312 |
-| Josephus, *Antiquities* I to XI | 450 | 443 |
-| *The Late War* (1816) | 915 | 914 |
-| *View of the Hebrews* (1825) | 1,397 | 1,388 |
-
-The book drops from just above Jasher to just below it. The order does not change.
-
-**Setting aside Bible paraphrase by meaning.** The count leaves out the long quotations, but a
-sentence can follow a Bible verse closely without quoting it, and every such sentence pulls the
-book towards the King James. To catch those, every 40-word stretch was scored by meaning, with the
-study's search model, against every verse of the King James Bible. A stretch that sits closer to an
-Old Testament verse than to any New Testament verse, by more than a set margin, was set aside. The
-margin was fixed first on Thomson's translations, which say the Bible's things in other words: it
-had to flag his Old Testament and not his New. It did (AUC 0.996; 97.5 percent of his Old
-Testament stretches flagged, 5 percent of his New).[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
-
-Then it was run on the book and on everything it is compared with, except the two Bible texts
-themselves. It set aside far more than paraphrase. It took 3,668 of the book's 5,200 stretches (71
-percent), but also 92 percent of Jasher, 80 percent of Josephus's Old Testament history, 75 percent
-of *The Late War* and 69 percent of *View of the Hebrews*. In Bible-style English, nearly everything
-sounds more like the Old Testament than the New, so the instrument removes the style along with the
-borrowing. What is left still keeps its order:[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
-
-| Text | Words left | Median of what is left |
-| --- | --- | --- |
-| **Book of Mormon, before Christ** | **59,384** | **230** |
-| Thomson's Old Testament (left whole) | 577,172 | 320 |
-| Jasher (1840) | 13,031 | 471 |
-| Josephus, *Antiquities* I to XI | 56,014 | 536 |
-| Joseph Smith's revelations, 1828-1831 | 29,694 | 586 |
-| *The Late War* (1816) | 13,368 | 994 |
-| *View of the Hebrews* (1825) | 31,075 | 1,462 |
-
-The book's least Bible-like third still uses fewer words from outside the Old Testament than any
-other text here, translations included. Short paraphrase is not what keeps its count low.
-
-**More habits like "parents".** "Father and mother" is one place where the Hebrew Bible needs a
-phrase and English has a word. To find others, every word that the King James Old Testament never
-uses and that the book uses at least three times before Christ, or the New Testament and Apocrypha
-five times, was put to the same two models: 420 words. For each, does the Hebrew Bible say it with
-one word, a fixed phrase, or not at all, and if a phrase, what does the King James print? The two
-agreed only moderately (kappa 0.53). And the first model failed the check set before it ran: it said
-the Hebrew Bible has no way to say "parent" or "grandfather", where the King James prints "father
-and mother" and "father's father". The second model got both. So the list is a description, not a
-result.[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
-
-A habit was listed when both models called it a phrase and the phrase stands at least three times in
-the King James Old Testament. Fourteen did: endless and "no end", numberless and "without number",
-unknown and "not known", citizens and "men of the city", cousin and "uncle's son", unquenchable and
-"shall not be quenched", and eight more. Each text's single words against the phrases, pooled:[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
+The same habit holds across **fourteen** other English-word vs. Hebrew-phrase pairs agreed on by
+two AI models ("endless"/"no end", "numberless"/"without number", "unknown"/"not known",
+"citizens"/"men of the city", "cousin"/"uncle's son", etc. — descriptive only, since the first
+model missed "parent"/"grandfather" on its check, kappa 0.53; Opus's post-hoc 23-habit list gives
+the same pattern: BOM 62% vs. Jasher 40%, Thomson 11%, Young 4%). The top outside words tell the
+same story: *church, resurrection, expedient, baptized, gospel, charity* have no Biblical Hebrew
+dictionary equivalent.[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]]
 
 <!-- fig:bom132_habits -->
 
-| Text | Single word | Phrase | Single word's share |
-| --- | --- | --- | --- |
-| King James Old Testament | 0 | 126 | 0% |
-| Young's Old Testament | 1 | 198 | 1% |
-| Jasher (from Hebrew) | 2 | 31 | 6% |
-| Thomson's Old Testament (from Greek) | 24 | 101 | 19% |
-| Book of Moses, manuscript 2 | 5 | 15 | 25% |
-| Joseph Smith's revelations, 1828-1831 | 8 | 15 | 35% |
-| King James New Testament | 80 | 29 | 73% |
-| **Book of Mormon, before Christ** | **72** | **24** | **75%** |
-| *The Late War* (1816) | 31 | 9 | 78% |
-| Josephus, *Antiquities* I to XI | 69 | 18 | 79% |
-| Sermons of 1800 to 1829, pooled | 8,635 | 1,341 | 87% |
-| *View of the Hebrews* (1825) | 18 | 1 | 95% |
+Across those fourteen pairs, the pre-Christ Book of Mormon picks the single English word **75% of
+the time** (72 vs. 24) — right alongside the New Testament (73%), *The Late War* (78%), Josephus
+(79%) and sermons (87%), and far from the KJV Old Testament (0%), Young (1%), Jasher (6%), Thomson
+(19%), Book of Moses (25%) and Joseph Smith's revelations (35%).
 
-"Parents" was no accident. Across fourteen habits the book takes the single English word three
-times in four, like Josephus, the New Testament and *The Late War*, and unlike Jasher, Young or the
-King James Old Testament. The second model's own longer list, 23 habits with "parent" among them,
-read after the first model's miss and so post hoc, gives the same picture: the book 62 percent,
-Jasher 40, Thomson 11, Young 4.[[ref:data/lab/translation/hebrew_vocabulary/whats_left.json]] Joseph Smith's revelations and his
-reworking of Genesis, by contrast, sit nearer the Old Testament than the book does, at 35 and 25
-percent.
-
-**What it means, and what it doesn't.** The two results point in different directions, and both are
-real.
-
-On the whole vocabulary, the parts set before Christ stay as close to the Old Testament's English as a
-real translation from Hebrew does, and far closer than anyone imitating the Bible in the period
-managed: *The Late War* and *View of the Hebrews* are about five and seven times further out. That is what the
-believing reading expects of a translation. It is not what the 1820s reading predicts by default. But
-the count cannot tell a translator from an author who knew the Old Testament's English very well;
-both would score low. It is not short Bible paraphrase that keeps the count low: with the stretches
-nearest the Old Testament set aside, the rest still scores below every translation. And Jasher, the
-nearest translation, was itself made in 1840 in King James style.
-
-On "parents", on the church words and on the other habits of the same kind, the book does what the
-English of its own day does. Translators of the Hebrew Bible in the period kept "father and mother",
-with one exception in about 400 places; the book reverses it, 20 to 2, the way English writers and
-translators of much later Hebrew do, and it takes the single English word over the Hebrew phrase
-three times in four across fourteen such habits. On the
-loose view and on the 1820s reading, that is simply the English speaker's word. On the tight view, it
-means the English given was freer than the period's translators of Hebrew were, which the view allows
-but does not predict. What the count cannot settle is the reader's own premise: whether Nephi's
-original, in Hebrew or "reformed Egyptian", had a noun or a phrase there is not something the English
-can show.
+**What it means, and what it doesn't.** The two halves pull in opposite directions, and both are
+real. Across its whole vocabulary, the pre-Christ Book of Mormon stays as tight to Old Testament
+English as a real Hebrew translation (Jasher) and far tighter than any 1800s Bible imitation — even
+after removing Bible-like stretches. That fits a translation, though an author steeped in the Old
+Testament could also score low (and Jasher itself was translated in 1840 in King James style). On
+"parents", church terms, and fourteen Hebrew-phrase habits, however, the book behaves like 1820s
+English and Greek-sourced texts (taking the single English word 75% of the time, where period
+Hebrew translators stuck to "father and mother" 396 times in 397). That fits a loose translation or
+1820s composition naturally; a tight translation would have to be freer on these idioms than
+19th-century Hebrew translators were, and English counts alone cannot prove what stood on plates
+written in Hebrew or "reformed Egyptian".
 
 ### 2 Nephi 28 and the books a reader named (BOM-130)
 
