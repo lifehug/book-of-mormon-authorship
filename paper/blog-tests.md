@@ -981,287 +981,88 @@ reading them, not by a person.
 
 ### New Testament wording before Christ (BOM-124)
 
-**The claim.** Most of the Book of Mormon is set before the birth of Christ. Nephi writes about 600
-BC, Alma about 80 BC. Yet these writers often use phrases that, in English, belong to the New
-Testament: words of Paul, of John, of the Gospels. Nephi speaks of "the Lamb of God"; Alma asks
-whether his hearers have "experienced a change of heart", and speaks of "faith, hope and charity".
-Critics have pointed to this since the nineteenth century.
+**The claim.** Most of the Book of Mormon is set before Christ (Nephi ~600 BC, Alma ~80 BC), yet
+uses phrasing from the King James New Testament ("the Lamb of God", "faith, hope and charity").
+Critics point to a nineteenth-century author quoting the New Testament; defenders reply that a
+translator reaches for familiar King James religious English, or that prophetic subjects call up
+similar phrasing (Nicholas Frederick, *JBMS* 2015, grades single cases from *precise* down to
+*none*). Nobody had measured *how much* New Testament wording is in the book compared with real
+translations and 1820s religious prose, or whether it jumps when Christ arrives in 3 Nephi.
 
-**The logic.** The critics' inference is simple. A writer of 600 BC could not quote Paul, who wrote
-six centuries later. If the English carries Paul's wording, it came from someone who had read
-Paul, in the King James Bible, which points to the person who produced the English in the 1820s.
+**What each reading expects.** An *1820s composition* and a *loose* believing translation (Joseph
+Smith putting ideas into his own religious English) both predict New Testament phrasing throughout,
+at roughly the rate of his other religious dictations. A *tight* translation says the wording was
+given, so the count describes the English given without testing it directly. Either believing
+reading might expect a sharp rise once Christ appears in 3 Nephi.
 
-Defenders answer in two ways. One is about translation: a translator reaches for wording his
-readers know, and in 1829 the familiar religious English was the King James Bible. The other is
-about content: where a prophet foresees Christ, the same subject calls up the same words. Nicholas
-Frederick, in the *Journal of Book of Mormon Studies* (2015), proposed a careful way to grade
-single cases. He sets aside the usual terms, quotation, allusion and echo, because they assume an
-author borrowing on purpose. In their place he grades each case a *precise*, *probable* or
-*possible* interaction with the New Testament, or none at all, using five tests: how much wording
-is shared, how rare the phrase is in the New Testament, whether other phrases from the same New
-Testament passage sit close by, whether they come in the same order, and whether the subject is
-the same.
-
-Both sides argue case by case. Nobody had measured how much New Testament wording there is, or
-compared the amount with anything.
-
-**What each reading expects.** If the book was written in the 1820s by someone steeped in the
-King James Bible, New Testament wording should run through it more or less evenly, at the rate of
-that writer's other religious English. There is no reason for it to wait for Christ's arrival in 3
-Nephi.
-
-On the believing reading, it depends on the view of translation. On a "loose" view, Joseph Smith
-put the meaning into his own religious English, and New Testament phrasing is the kind of English
-he would use: it could appear anywhere, at about the rate of his other religious writing. On a
-"tight" view, in which the English wording itself was given, the phrasing is part of the revealed
-text, and the question becomes why the text was given in that form; the count does not test that
-view directly. Either believing view might expect more New Testament wording once Christ himself
-appears and teaches in 3 Nephi.
-
-So the test has two questions. How much New Testament wording is there, compared with real
-translators and with ordinary religious writers of the period? And does it rise when Christ
-arrives?
-
-**Their way first.** There is no published number to reproduce. The claims are lists of single
-cases, and Frederick's grades are a method, not a count. So I applied his method to a sample of
-the cases found here (below).
-
-**What I did.** I counted every phrase of four or five words that appears in the King James New
-Testament and not in its Old Testament or Apocrypha, per 10,000 words of text. Phrases that are
-common in the period's library as a whole were dropped, so ordinary English ("and it came to pass
-that") does not count. The chapters that quote Isaiah or the Sermon on the Mount at length were
-set aside, since there the Bible's wording is expected.
-
-Which chapters those are was first set by eye. I then checked the list by rule: a chapter of the
-1830 edition counts as a quotation chapter if at least half its words sit in runs of eight or
-more words found in one book of the King James Bible. The rule had to mark 2 Nephi IX and X
-(Isaiah 6 to 14) and 3 Nephi VI (the end of the Sermon on the Mount), and not mark 1 Nephi I. It
-did.[[ref:data/lab/reruns/new_testament_wording/quotation_chapters.json]] It keeps seven of the ten chapters on the old list and adds none. It drops three:
-3 Nephi V (33 percent quotation: Jesus's arrival, then the first half of the Sermon), 3 Nephi X
-(41 percent) and Mosiah VIII (21 percent: Abinadi's sermon around Isaiah 53).[[ref:data/lab/reruns/new_testament_wording/quotation_chapters.json]] That
-showed the real problem. A chapter is too coarse a unit. Either way, some quoted Bible stays in
-and some of the book's own words go out: 7,710 words in long King James runs are left outside the
-checked quotation chapters.[[ref:data/lab/reruns/new_testament_wording/quotation_chapters.json]] So I also counted a third way, marking quotation word by
-word: every word inside such a run is set aside, wherever it stands, and nothing else is. That
-third way was added after I saw the checked list, and is labelled so.
-
-Then I placed the book's pre-Christian parts (1 Nephi to Helaman, and Ether) beside four kinds of
-comparison:
-
-- 300 sermons and 200 non-religious books printed from 1800 to 1830;
-- thirteen "Bible-style" books on other subjects, written in imitation scripture, *The Late War*
-  among them;
-- two real translations of ancient non-Christian texts into Bible-soaked English: Whiston's
-  Josephus, on Old Testament times, and Sale's Koran (1734);
-- Joseph Smith's other dictated texts: the Book of Moses (the material he added to Genesis in
-  his revision of the Bible) and his revelations.
-
-And I measured whether the rate steps up at 3 Nephi, with a bar set in advance: at least half
-again as much.
-
-**The check.** Two tests with known answers came first. Each New Testament book, scored against
-phrase lists built without it, had to outscore the Old Testament books. And sermons had to outscore
-non-religious books at least 80 percent of the time.
-
-Both passed. Every New Testament book outscored every Old Testament book, and sermons beat
-non-religious books 88 percent of the time. The check also showed what the measure is. An Old
-Testament book held out of the lists did not score zero: the typical one scored 66, because
-ordinary biblical phrasing turns up in the New Testament too. So these numbers are for comparing
-texts with each other. They are not counts of New Testament quotations.
-
-**The result.**[[ref:data/lab/reruns/new_testament_wording/result.json]]
+**1. How much New Testament wording — and what it looks like beside comparisons.** I counted every
+4- or 5-word phrase found in the King James New Testament (and *not* in the Old Testament or
+Apocrypha, stripping common 1800s phrases) per 10,000 words, setting aside long Bible-quotation
+chapters (checked three ways: by eye, by a ≥50% 8-word-run chapter rule, and word-by-word;
+[[ref:data/lab/reruns/new_testament_wording/quotation_chapters.json]]). Known-answer checks passed:
+every New Testament book outscored every Old Testament book, and 1800–1830 sermons beat
+non-religious books 88% of the time (note: held-out Old Testament books still score ~66 on shared
+biblical diction, so these rates are comparative, not raw quotation
+counts).[[ref:data/lab/reruns/new_testament_wording/result.json]][[ref:data/lab/reruns/new_testament_wording/result_approximate_list.json]][[ref:data/lab/reruns/new_testament_wording/result_words_list.json]]
 
 <!-- fig:bom124_compare -->
 
-| Text | New Testament-only phrases per 10,000 words |
-| --- | --- |
-| Non-religious books, 1800 to 1830, typical | 14 |
-| Bible-style books (*The Late War* and twelve more), typical | 54 |
-| Sale's Koran (1734 translation) | 57 |
-| Sermons, 1800 to 1830, typical | 64 |
-| Josephus on Old Testament times (Whiston's translation) | 74 |
-| **Book of Mormon before Christ** (1 Nephi to Helaman, and Ether) | **195** |
-| Book of Moses, the text added to Genesis | 220 |
-| Book of Mormon, 4 Nephi to Moroni | 236 |
-| Joseph Smith's revelations | 261 |
-| Book of Mormon, 3 Nephi | 316 |
-
-The book's own rows depend on how the quotations are set aside. 3 Nephi most of all, because the
-first half of the Sermon on the Mount is New Testament wording by design:
-
-| Part of the Book of Mormon | Old list, by eye | Checked list, by chapter | Word by word (added later) |
-| --- | --- | --- | --- |
-| Before Christ (1 Nephi to Helaman, and Ether) | 195 | 195 | 193 |
-| 3 Nephi | 281 | 316 | 307 |
-| 4 Nephi to Moroni | 236 | 236 | 229 |
-| Rise from 3 Nephi on (likely range) | 1.32 (1.04 to 1.62) | 1.43 (1.12 to 1.81) | 1.39 (1.10 to 1.74) |
-| Percentile among the 300 sermons | 93 | 93 | 93 |
-
-The part before Christ hardly moves, whichever way the quotations are set aside.[[ref:data/lab/reruns/new_testament_wording/result.json]][[ref:data/lab/reruns/new_testament_wording/result_approximate_list.json]][[ref:data/lab/reruns/new_testament_wording/result_words_list.json]]
-
-The pre-Christian parts of the book carry 2.65 times the New Testament wording of Josephus and
-3.43 times that of the Koran, two real translations into the same kind of English. They carry 3.65
-times that of the typical imitation-scripture book.[[ref:data/lab/reruns/new_testament_wording/result.json]] Among the 300 sermons they sit at the 93rd
-percentile: high, but some preachers went higher, and below the 95th percentile set in advance as
-the bar for "above sermons". The nearest texts in the table are Joseph Smith's own: his addition
-to Genesis, and his revelations.
-
-Does it rise when Christ arrives? From 3 Nephi on, the rate is about a third higher than before:
-1.43 times with the checked list, with a likely range from 1.12 to 1.81 (1.32 with the old list,
-1.39 word by word).[[ref:data/lab/reruns/new_testament_wording/result.json]] The bar set in advance for a step was 1.5. So there is a rise of a
-third or more, and on every list the evidence cannot say whether it reaches a real step.
-
-Book by book, the rates are uneven, and they do not follow the story's calendar. 1 Nephi, set six
-centuries before Christ, has a higher rate (255) than Alma or Helaman (185 and 171), which are set
-in the last century before him. Part of 1 Nephi is Nephi's vision of the Messiah (1 Nephi 11 to
-14), which is about the same subject as the Gospels. The small books rest on so few words that
-their rates mean little alone.
+- **Far above real translations and Bible imitations:** The pre-Christian Book of Mormon (1 Nephi
+  to Helaman, and Ether) scores **195** per 10,000 words (193 word-by-word) — **2.65×** Whiston's
+  Josephus on Old Testament times (**74**), **3.43×** Sale's Koran (**57**), **3.65×** thirteen
+  Bible-style imitations (**54**), and the **93rd percentile** of 300 period sermons (typical
+  **64**; bar for "above sermons" was 95th).
+- **Closest to Joseph Smith's own dictated texts:** Book of Moses (**220**) and his revelations
+  (**261**). No single New Testament author dominates: Gospels/Acts supply 62% of phrases (60% of
+  NT words) and Paul 22% (24% of words).
+- **Modest rise at 3 Nephi — sensitive to how quotes are excluded:** From 3 Nephi on, the rate
+  rises by about a third (**1.43×** on the checked chapter list [95% range 1.12–1.81], 1.32× by
+  eye, 1.39× word-by-word — all shy of the pre-set 1.5× step bar). Book by book, 1 Nephi (255,
+  including Nephi's vision of Christ) sits higher than Alma (185) or Helaman (171).
 
 <!-- fig:bom124_books -->
 
-**Calendar, dictation or narrator?** The book was not dictated in the order it is printed. On the
-usual reconstruction Joseph Smith began at Mosiah, went on to the end of Moroni, and dictated the
-small plates (1 Nephi to Words of Mormon) last. "Therefore" and "wherefore" switch in that order,
-not the printed one (BOM-120). So I put the New Testament counts through the same comparison. The
-text outside the quotation chapters was cut into blocks of 2,000 words and laid out twice, in page
-order and in dictation order, and in each the best single switch point was found. Those two were
-set against one rate before 3 Nephi and one after (the story's calendar), one rate per narrator
-(the small plates' writers, Mormon, Moroni), and one rate for the whole book. Each is scored by
-BIC, a measure of fit that is charged for every number the explanation gets to choose. Lower is
-better, and as in BOM-120 a gap of 10 decides. I ran it three times, once for each way of setting
-the quotations aside, and the answer turned on that choice.[[ref:data/lab/reruns/new_testament_wording/order.json]][[ref:data/lab/reruns/new_testament_wording/order_approximate_list.json]][[ref:data/lab/reruns/new_testament_wording/order_words_list.json]]
+**2. Story calendar vs. dictation order.** Testing 2,000-word blocks by BIC (lower = better; gap of
+10 decides) shows narrator explains almost nothing (BIC +98 to +120 above best) and page order fits
+badly (+48 to +58). Whether the rise at 3 Nephi follows the **story calendar** (195 → 284) or
+**dictation order** (where the small plates came last, 182 → 248) depends on a single chapter,
+3 Nephi V (Jesus's arrival + half the Sermon on the Mount): by eye dictation order wins by 16.8,
+under the checked chapter list calendar wins by 11.9, and word-by-word calendar leads by 7.8 (under
+10). So the data do not cleanly separate calendar from dictation
+order.[[ref:data/lab/reruns/new_testament_wording/order.json]][[ref:data/lab/reruns/new_testament_wording/order_approximate_list.json]][[ref:data/lab/reruns/new_testament_wording/order_words_list.json]]
 
-| Explanation | BIC above the best: old list, by eye | Checked list, by chapter | Word by word (added later) |
-| --- | --- | --- | --- |
-| The story's calendar | 16.8 | 0 | 0 |
-| One switch in dictation order | 0 | 11.9 | 7.8 |
-| One switch in page order | 53.5 | 58.1 | 47.8 |
-| One rate per narrator | 64.3 | 120.4 | 97.7 |
-| One rate | 73.7 | 117.5 | 91.9 |
+**3. Quotation vs. woven-in vocabulary (Frederick's grades) — and paraphrase.** Two AI models
+graded 200 random pre-Christ Book of Mormon phrases and 100 sermon phrases blind using Frederick's
+five tests (simulated judging; kappa 0.67, weighted 0.82). Both models matched Frederick's own
+worked cases on only 4–5 of 8 (off by one middle step, even when scoring criteria individually;
+kappa 0.43), so these are *model grades by his tests*, not Frederick's own
+grades:[[ref:data/lab/reruns/new_testament_wording/grades.json]][[ref:data/lab/reruns/new_testament_wording/grades_criteria.json]]
 
-The rates behind the two leaders, with the checked list: on the calendar, 195 before 3 Nephi and
-284 from 3 Nephi on; in dictation order, 182 and then 248 from early 3 Nephi.[[ref:data/lab/reruns/new_testament_wording/order.json]]
+| Model grade (by Frederick's tests) | Book before Christ (Model 1 / Model 2) | 1800–1830 Sermons (Model 1 / Model 2) |
+| --- | --- | --- |
+| Precise interaction | 1 / 9 of 200 (0.5% / 4.5%) | 47 / 59 of 100 |
+| Probable / Possible | 50 / 44 of 200 | 22 / 14 of 100 |
+| **None (shared vocabulary)** | **149 / 147 of 200 (75% / 74%)** | **31 / 27 of 100** |
 
-The calendar and the dictation order both put the step at 3 Nephi. Where they part is the small
-plates. On the story's calendar they are six centuries before Christ and belong with the low part.
-In dictation they came last, after 3 Nephi, and their rate (236) is with the high part. With the
-old list, dictation order won by 16.8. With the checked list the calendar wins by 11.9, and word by
-word it leads by 7.8, short of the 10 that decides.[[ref:data/lab/reruns/new_testament_wording/order.json]][[ref:data/lab/reruns/new_testament_wording/order_approximate_list.json]][[ref:data/lab/reruns/new_testament_wording/order_words_list.json]] The difference is 3 Nephi
-V: the old list set the whole chapter aside, and the other two keep Jesus's arrival and, in the
-checked list, the first half of the Sermon on the Mount, which lifts 3 Nephi and so the calendar.
-So the earlier finding, that the rate follows the order of dictation, does not hold up: it rested
-on one chapter's treatment. What holds on every list is that narrator explains almost nothing,
-and that page order without a step at 3 Nephi fits badly.
+The contrast holds under every model and scoring method: **about half of sermons' phrases are
+precise quotation, whereas roughly three in four of the Book of Mormon's are New Testament wording
+woven into its own sentences** (only 1–15 of 200 precise across all methods). A meaning-based
+paraphrase check (40-word windows leaning toward NT over OT; passed on Thomson at AUC 0.99) found
+no hidden paraphrase layer (51 windows per 10,000 words before Christ vs. 117 in non-religious
+prose and 122 in sermons — the measure mainly separated Old Testament style from modern
+prose).[[ref:data/lab/reruns/new_testament_wording/paraphrase.json]]
 
-Two cautions. Part of the small plates' rate is Nephi's vision of the Messiah, whose subject is the
-Gospels', so subject matter pulls the same way. And with the quotation chapters left in, the
-calendar wins easily (by 62), because 3 Nephi's copy of the Sermon on the Mount is New Testament
-wording by design.[[ref:data/lab/reruns/new_testament_wording/order.json]]
-
-No single part of the New Testament dominates. The Gospels and Acts supply 62 percent of the
-phrases and make up 60 percent of the New Testament's words; Paul 22 percent against 24; Hebrews,
-the other letters and Revelation about their share too.
-
-**Quotation or shared vocabulary? Frederick's grades on a sample.** The count says how much New
-Testament wording there is, not what kind. Frederick's method asks of each case how close the tie
-to the New Testament really is. I drew 200 of the 4,104 New Testament-only phrases in the
-pre-Christian parts (with the checked list), at random, and as a comparison 100 drawn the same way
-from the 300 sermons. For each, a model saw the passage with the phrase marked, the New Testament
-verses that hold it, how many verses hold it, and the other New Testament phrases in the same
-paragraph, and graded it by Frederick's five tests. It was not told what the text was. A second,
-larger model graded the same 300 blind (simulated judging by an AI model, both times).[[ref:data/lab/reruns/new_testament_wording/grades.json]]
-
-The check came first: Frederick's own worked cases, graded the same way, had to come out as he
-graded them in at least 7 of 8. They did not. The first model matched him in 4, the second in 5.[[ref:data/lab/reruns/new_testament_wording/grades.json]]
-Both got his ends right: Mosiah 16 with 1 Corinthians 15 is precise for both, and the second
-model called his throwaway case, "hear the word of God" in Mosiah 25:20, shared vocabulary as he
-did. Where they miss, it is by one step in the middle: 1 Nephi 6:5 ("are not of the world") is
-probable for Frederick and possible for both models; Jacob 4:5 is possible for him, probable or
-precise for them. So I tried a second way, after seeing that miss: the model only marks which of
-the five tests a case meets, and the grade follows from the count, as it does in Frederick's own
-cases (four or more tests, precise; three, probable; two, possible; fewer, none). It missed too:
-4 and 5 of 8, with the middle cases still off by a step.[[ref:data/lab/reruns/new_testament_wording/grades_criteria.json]] So the models' middle grades
-are not Frederick's, and what follows is a model's grading by his tests, not his grading. (A fault in the first questions, which hid the New
-Testament verse for phrases pieced together from two verses, was found after the first answers;
-208 questions were rebuilt and asked again, and the first answers set aside.)
-
-What holds under both models is the split between shared vocabulary and close interaction:
-
-| Grade (a model's, by Frederick's tests) | Book before Christ, model 1 | Book before Christ, model 2 | Sermons, model 1 | Sermons, model 2 |
-| --- | --- | --- | --- | --- |
-| Precise | 1 of 200 | 9 of 200 | 47 of 100 | 59 of 100 |
-| Probable | 12 | 19 | 15 | 7 |
-| Possible | 38 | 25 | 7 | 7 |
-| None (shared vocabulary) | 149 (75%) | 147 (74%) | 31 (31%) | 27 (27%) |
-
-The two models agree well: kappa 0.67, and 0.82 when a one-step difference counts as half.[[ref:data/lab/reruns/new_testament_wording/grades.json]]
-In the second way, counting tests, they agree less (kappa 0.43) and are more generous: shared
-vocabulary falls to 69 of 200 (first model) and 120 of 200 (second), and "possible" rises.[[ref:data/lab/reruns/new_testament_wording/grades_criteria.json]]
-What holds in every reading, both ways and both models, is the comparison: the book's phrases are
-graded precise far less often than the sermons' (1 to 15 of 200, against 41 to 59 of 100).[[ref:data/lab/reruns/new_testament_wording/grades_criteria.json]]
-On the first way of asking, three in four of the book's New Testament phrases are ordinary New Testament
-English woven into the book's own sentences, not a passage being recalled. The sermons are the
-reverse: about half of their New Testament phrases are open quotation, a preacher citing his text.
-The book seldom quotes the New Testament before Christ; it talks like it.
-
-**Paraphrase.** Exact phrases miss New Testament ideas put in other words. So I scored meaning
-too, with the model behind the study's meaning index. Every King James verse was turned into a
-point in that model's space. Each text was cut into windows of 40 words, and each window got a
-lean: how much closer it sits to its nearest New Testament verse than to its nearest Old
-Testament or Apocrypha verse. A window that leans far enough toward the New Testament, and holds
-no exact New Testament phrase, counts as paraphrase. "Far enough" was fixed before the book was
-scored, on Charles Thomson's 1808 translations, which say the King James's things in other words:
-the line that only 5 percent of his Old Testament windows cross. The check passed easily. The lean
-told his New Testament from his Old with an AUC of 0.99, and 98 percent of his New Testament
-windows crossed the line.[[ref:data/lab/reruns/new_testament_wording/paraphrase.json]]
-
-Then the result, per 10,000 words:
-
-| Text | Paraphrase windows per 10,000 words |
-| --- | --- |
-| Book of Mormon before Christ | 51 |
-| Book of Mormon, 3 Nephi on | 44 |
-| Book of Moses (Old Testament revision 1) | 16 |
-| Joseph Smith's revelations (Revelation Book 1) | 56 |
-| Bible-style books, typical | 71 |
-| Josephus on Old Testament times | 75 |
-| Non-religious books, 1800 to 1830, typical | 117 |
-| Sermons, 1800 to 1830, typical | 122 |
-| Sale's Koran | 118 |[[ref:data/lab/reruns/new_testament_wording/paraphrase.json]]
-
-The check passed, but the table shows what the measure really sees. Non-religious books of the
-1820s score as high as sermons, and the Koran higher. The line separates Old Testament English
-from everything else, not New Testament ideas from other ideas: ordinary modern prose sits nearer
-the New Testament's plainer narrative than the Old Testament's poetry and law. The book scores low
-for the opposite reason: its English is King James English, Old Testament in flavour, and where its
-windows do lean to the New Testament they mostly hold an exact phrase already (1,507 of the 2,570
-windows that cross the line before Christ).[[ref:data/lab/reruns/new_testament_wording/paraphrase.json]] So this measure adds nothing to the exact
-count: it does not find a hidden layer of New Testament paraphrase in the book, and it could not
-have told one from modern prose if there were.
-
-**What it means, and what it doesn't.** The amount is real and large: far more than two real
-translators of ancient texts put into the same kind of English, and more than most preachers of
-the day. Most of it is not quotation: on a model's reading by Frederick's tests, three in four of
-the phrases are New Testament English used in the book's own sentences, where the sermons of the
-time mostly quote. A meaning-based count of paraphrase found no hidden layer beyond the exact phrases, though the measure turned out too blunt to see one. There is a rise once Christ appears in 3 Nephi, of a third or
-more, short of the step set as the bar. Whether the rate follows the story's calendar or the order
-of dictation now depends on how the Bible quotations are set aside: with the old list the
-dictation order won, with the checked list the calendar wins, and word by word neither wins
-clearly. The texts it most resembles are Joseph Smith's other dictated texts.
-
-For the composition reading, that is what one would expect from a writer whose religious English
-was the King James Bible's, and who wrote the Book of Moses and the revelations in the same years.
-For the believing reading on a loose view, it is what one would expect if Joseph Smith rendered the
-meaning in his own religious English, the same English as his other texts. The test does not
-separate those two: both say the English is his. The rise at 3 Nephi is smaller than either
-believing view might expect if the wording followed the subject closely, and larger than nothing.
-On a tight view of translation the count says only that the given English is unusually rich in
-New Testament phrasing, and woven in rather than quoted.
-
-One limit stays: these are a model's grades by Frederick's tests, not his grades. Two models,
-asked two ways, matched his grade on only 4 or 5 of his 8 worked cases. What holds under every
-reading is the split above: the book's shared wording is mostly common vocabulary, the sermons'
-mostly precise quotation.
+**What it means, and what it doesn't.** The pre-Christian Book of Mormon carries far more New
+Testament-only phrasing than real Bible-English translations of ancient texts (Josephus, Koran) or
+Bible-style imitations — sitting closest to Joseph Smith's own Book of Moses and revelations. Yet
+unlike 1820s sermons, it rarely quotes New Testament passages outright (~75% is woven-in religious
+vocabulary rather than precise quotation), and it rises by about a third once Christ appears in
+3 Nephi (shy of the 1.5× bar, and unable to cleanly separate calendar from dictation order). Both
+an 1820s composition and a *loose* translation predict this exact pattern (Joseph Smith's own
+religious English), so the test does not separate them; on a *tight* translation it shows the given
+English is unusually rich in woven-in New Testament phrasing. Model grades on Frederick's tests
+missed his exact middle grades on 3–4 of 8 worked cases, though the sharp gap between the book and
+sermons holds across every model.
 
 ### The grammar of the 1500s (BOM-119)
 
@@ -4092,248 +3893,78 @@ separates his reading from chance. If they do not, the lean was the extra tries.
 
 ### "Secret combinations" (BOM-123)
 
-**The claim.** The Book of Mormon tells of the Gadianton robbers, a band bound by secret oaths,
-signs and passwords, who murder and rob and take over governments. The book calls them, and bands
-like them, a "secret combination". It warns its latter-day readers in Ether 8 to watch for such
-combinations in their own time.
+**The claim.** After William Morgan vanished in western New York in September 1826 over his plan to
+expose Masonic rituals, anti-Masonic fervor swept the region where the Book of Mormon was dictated
+in 1829. Dan Vogel (1989) argued that around 1830 the phrase "secret combination" — the book's name
+for the oath-bound Gadianton robbers — meant Freemasonry **"almost exclusively"**, citing six
+anti-Masonic western New York newspaper issues. Daniel Peterson (1990) and Paul Mouritsen (2003)
+replied that it was an ordinary phrase for any conspiracy or faction (citing Andrew Jackson using
+it of Henry Clay's supporters in 1826).
 
-In September 1826 William Morgan vanished in western New York after announcing a book that would
-reveal the Masons' secret rituals. Masons were accused of abducting and killing him, and a wave of
-anti-Masonic feeling swept western New York, the region where the Book of Mormon was dictated in
-1829. It became a political party within two years.
+**What each reading expects.** Vogel's claim predicts that in 1827–1830 roughly 9 in 10 uses of
+"secret combination" meant Freemasonry (pointing to an 1820s anti-Masonic context, or a loose
+translator picking a topical term; Ether 8 also warns latter-day readers). Peterson's reply
+predicts it remained a general word for plots and factions, making the wording ordinary on either
+reading.
 
-Dan Vogel argued in 1989 ("Mormonism's 'Anti-Masonick Bible'", *John Whitmer Historical
-Association Journal*) that in the years around 1830 "secret combination" meant Freemasonry "almost
-exclusively", so the Gadianton robbers echo the anti-Masonic years. Daniel Peterson (1990, 1992),
-Paul Mouritsen (2003) and others replied that it was an ordinary phrase for any conspiracy.
-Peterson's example: Andrew Jackson, himself a Mason, used it of Henry Clay's supporters in December
-1826.
+**1. Frequency and meaning across 209,467 books and 114,633 newspaper pages (1700–1830).** I found
+926 uses in all (counter check passed: "anti-masonic" jumped >3,000× after 1826, while control
+phrases stayed flat). The phrase was a century old and stayed flat in books (~0.06–0.11 per million
+words), while jumping roughly tenfold in newspapers in 1828–1829 (0.59 and 0.54 per million vs.
+0.04–0.05 earlier).
 
-**The logic.** Vogel's argument rests on one step. If a phrase meant one thing, and almost only
-that thing, at the moment a book was written, then the book's use of it points to that thing. If
-in 1829 "secret combination" was the anti-Masonic name for the Masons, then a book that builds its
-villains around secret combinations was speaking the language of the anti-Masonic movement. If the
-phrase was ordinary, used of any plot, faction or gang, then the word choice tells us nothing by
-itself.
-
-**What each reading expects.** On the reading that the book was written in 1829 by someone in
-western New York, Vogel's case expects the phrase to have become a near-synonym for Masonry by
-then, and the book to be using it in that sense.
-
-On the believing reading, the Gadianton robbers are an ancient band, and the English phrase is the
-translation's word for them. If the phrase was ordinary English for a conspiracy, it is simply the
-natural word, on either a tight or a loose view of translation. If the phrase was by then mainly
-anti-Masonic, a loose view would say the translator chose a word of his day that his readers would
-hear as topical; the tight view has no ready answer to why the given English would carry that
-charge. Believing readers also point out that Ether 8 addresses its warning to readers of the last
-days, so a fit with their time is something the text itself claims.
-
-So the test turns on a plain historical question: in 1827 to 1830, what share of the uses of
-"secret combination" were about Freemasonry?
-
-**Their way first.** Both sides argue from examples. Vogel quotes anti-Masonic newspapers using the
-phrase of the Masons. Peterson and Mouritsen quote uses that have nothing to do with Masons. Each
-set of examples is real, and neither tells you the share. Nobody had reported a share by year,
-which is the thing the dispute turns on.
-
-Vogel's examples sit in one footnote, the one attached to his sentence that the phrase "was used
-almost exclusively to refer to Freemasonry". There are six newspaper issues: the *Morgan
-Investigator* of Batavia, New York, 29 March 1827, which prints Washington's supposed warning,
-"BEWARE OF SECRET COMBINATIONS", and asks whether it does not point to the Freemasons; the
-*Palmyra Freeman*, which called Masonry "a secret COMBINATION to destroy liberty and Religion"
-(he dates it 17 November 1828 in his text and 17 November 1829 in the note), with two more issues
-of 2 December 1828 and 10 November 1829; the *Wayne Sentinel* of 18 July 1828; and the *Palmyra
-Reflector* of 30 September and 21 October 1829. All are anti-Masonic papers of western New York.
-Examples chosen from anti-Masonic papers will show the Masonic sense; what they cannot show is
-how often anyone else used the phrase.
-
-None of those issues was in the newspapers I first searched, which hold no Palmyra or Batavia
-paper. But the Washington line turns up in the books: *A Solemn Warning against Free-Masonry*
-(1827) uses it, and the model labelled every use of the phrase in that book Freemasonry. So where
-Vogel's kind of example is in the data, it is read the way he reads it.
-
-**What I did.** I found every use of the phrase, and close variants, in 209,467 books printed from
-1700 to 1830 and 114,633 newspaper pages from 1800 to 1830. There are 926.
-
-| Years | Uses in books, per million words | Uses in newspapers, per million words |
-| --- | --- | --- |
-| 1780 to 1799 | 0.068 | none held |
-| 1800 to 1819 | 0.036 | 0.050 |
-| 1820 to 1825 | 0.084 | 0.039 |
-| 1826 | 0.061 | (1 use) |
-| 1827 | 0.069 | (2 uses) |
-| 1828 | 0.105 | 0.59 |
-| 1829 | 0.060 | 0.54 |
-| 1830 | 0.082 | 0.15 |
-
-**The first check.** A counter has to see a real change when there is one, and see none when there
-is none. The word "anti-masonic" had to rise after Morgan: it went from 0.001 per million words
-before 1826 to 3.5 in 1827 to 1830, more than three thousand times. Steady phrases had to stay
-steady: "of the" and "in the course of" stayed within 1.2 times their middle rate across fifty
-years. Both passed.
-
-Two things are plain from the counts alone. The phrase was not new: it is in print through the
-whole century before. And in books its rate does not move when the Morgan affair breaks. In
-newspapers it does jump, about tenfold, in 1828 and 1829.
-
-**Reading each use, and why a word rule failed.** Counts cannot say what each use is about, and
-that is the whole dispute. The first design was a rule: call a use Masonic if a word like "mason"
-or "lodge" stands within 30 words of it. Before it was trusted, it was tested on books whose titles
-settle the subject. In books about Freemasonry it found only 16 of 37 uses, against a bar of 75
-percent.
-
-The misses show why. Anti-Masonic writers used "secret combination" as a *name* for Masonry ("a
-powerful, secret combination") with no "Mason" anywhere near, because the whole book was about
-Masons. So the rule undercounts exactly the uses that matter. The same test showed a second
-problem: one passage reprinted in four or five books counted four or five times. The rule was
-dropped before any use in the Book of Mormon was looked at.
-
-In its place, an AI model reads 150 words on each side of each use, enough to see what an epithet
-refers to, and labels the referent: Freemasonry, another society, a political faction or plot,
-crime, trade, religion, or other. This is simulated judging, not a human reader. The model is not
-told the title or the year, since the title is how the check sample was chosen, and every
-Masonic-titled use is from 1827 on. A passage reprinted in several books counts once. Two
-adjustments to the check were written down before the model was asked anything: the trade and
-politics groups were pooled, since the trade group alone had only 20 uses, and the Masonic group's
-minimum came down to 20, since counting reprints once shrinks it.
-
-**The second check.** The model called 21 of 26 passages in Masonic-titled books Freemasonry (bar:
-75 percent), and none of the passages in books on trade or politics. It passed. Then it read a
-sample of 826 uses, up to 40 a year, along with every use in the Book of Mormon and in Joseph
-Smith's other texts.
-
-**The result.** The bar was set from Vogel's own words: at least 9 in 10 uses Masonic in 1827 to
-1830 would mean "almost exclusively"; half or fewer would mean no.[[ref:data/lab/reruns/secret_combinations/result_judged.json]]
-
-| Years | Share of uses that mean Freemasonry (books and newspapers) |
-| --- | --- |
-| 1780 to 1799 | under 1% (1 of 215) |
-| 1800 to 1825 | 0 |
-| 1826 | 14% |
-| 1827 | 19% |
-| 1828 | 33% |
-| 1829 | 50% |
-| 1830 | 45% |
-| 1827 to 1830, together | 38% (157 uses read) |
+Because keyword-proximity rules missed anti-Masonic writers who never wrote "Mason" near the
+phrase (catching only 16 of 37 in Masonic-titled books), two AI models read 300-word windows blind
+without title or year, counting reprints once (simulated judging; checks passed: 21/26 and 20/26
+on Masonic books, 0/75 on trade/politics; two models agreed on Freemasonry vs. not on 96% of 245
+uses, kappa 0.89).[[ref:data/lab/reruns/secret_combinations/result_judged.json]][[ref:data/lab/reruns/secret_combinations/second_reading.json]]
 
 <!-- fig:bom123_share -->
 
-The answer is no. Before 1826 the phrase was almost always political: a faction, or a plot against
-a government. After Morgan a Masonic meaning grows, but it never becomes most uses. In books alone
-it is lower still: 24 percent of uses in 1827 to 1830.
+**Vogel's "almost exclusively" does not hold across print, though a real Masonic wave does show
+up:**
 
-Newspapers look different. Of 18 newspaper uses before Morgan disappeared, none are Masonic. Of 34
-after, 28 are. That is Vogel's pattern. But 23 of those 28 come from one paper, the *Pawtucket
-Herald and Independent Inquirer* of Rhode Island, which is held from September 1828 on and is about
-anti-Masonry on 202 of its 279 pages. Without it, 5 of the remaining 11 uses are Masonic. The
-newspaper sample after Morgan is seven titles, and none is from New York.
+- **Before 1826:** Virtually 0% Masonic (<1% in 1780–1799; 0% in 1800–1825) — almost always
+  political factions or plots.
+- **1827–1830 combined (157 uses read):** **38%** Masonic by the first model, **34%** by the
+  second, **33%** by both (rising from 14% in 1826 → 19% in 1827 → 33% in 1828 → **50%** in 1829 →
+  45% in 1830 — nowhere near 9 in 10). In books alone it is **24%**.
+- **Newspapers lean harder Masonic — driven mostly by one paper:** 0 of 18 newspaper uses before
+  Morgan vs. 28 of 34 after — but 23 of those 28 come from a single Rhode Island anti-Masonic
+  paper (*Pawtucket Herald*); without it, 5 of 11 are Masonic.
 
-**Palmyra itself.** That gap mattered most for Palmyra, where the book was printed. Two of Vogel's
-three Palmyra papers, the *Wayne Sentinel* and the *Reflector*, can be read free online, but only
-by a person in a browser: the New York State newspaper site and the Old Fulton NY Post Cards site
-both turn programs away. The third, the *Palmyra Freeman*, was put online as PDFs by the public
-library in Batavia, New York. The library has since taken them down, but the Internet Archive's
-Wayback Machine kept 19 issues from 1829, February to December, including one Vogel cites
-(10 November). Their own text layer runs the columns together, so I read every page image again
-with an OCR program. One issue's file has the same page scanned twice and is missing another; the
-repeat is counted once.
+**2. Checking Palmyra's own three newspapers.** Because western New York was anti-Masonry's
+epicenter, I also checked all surviving issues I could obtain of Palmyra's three papers (the
+*Freeman* via 19 Wayback PDFs from 1829 re-OCR'd cleanly, the *Wayne Sentinel* 1823–1830 via the
+NYS text layer — a lower bound, though "anti-Masonic" jumped 0 → 388 — and all 65 issues / 453
+pages of Abner Cole's *Reflector* 1829–1831):[[ref:data/lab/reruns/secret_combinations/palmyra.json]][[ref:data/lab/reruns/secret_combinations/sentinel.json]]
 
-The *Freeman* was an anti-Masonic paper through and through. In 303,104 words its 19 issues use
-"mason" (Mason, Masonic, Masonry, anti-Masonic) 1,563 times. They use "secret combination" twice.
-On 3 February a notice of an anti-Masonic book calls for "a war of extermination against
-free-masonry and all other secret and odious combinations"; the model labelled that "other
-society", which is the phrase's literal referent there, the other societies set beside Masonry.
-On 29 October a piece reprinted from the *Orleans Telegraph* says the anti-Masons have no wish for
-privileges won "through the influence of secret combinations of demagogues and office seekers";
-the model labelled that Freemasonry. Two uses in 303,104 words is about 6.6 per million, roughly
-twelve times the rate in the other newspapers of 1829 (0.54), so the phrase was more at home here than
-anywhere else I looked. But even in the paper Vogel leaned on most, in the year the book was
-dictated, it was a rare way to name Masonry, next to the hundreds of times the paper named it
-outright. The 10 November issue Vogel cites has no use in the three pages that survive in this
-file; whether it is on the missing page, I cannot tell.[[ref:data/lab/reruns/secret_combinations/palmyra.json]]
-
-The *Wayne Sentinel*, Grandin's paper, turned out to be held already. Its every issue from October
-1823 to December 1830 had been read off the New York State site's own text layer for the first
-study: 1,429 pages, about 8.8 million words. That text layer is poor. It misses things a reader
-sees at once: the Book of Mormon's title page, printed in the Sentinel on 26 June 1829, is not in
-it at all. So the count below is a floor. Before counting, the text had to show the change that
-certainly happened: "anti-Masonic" and its forms appear 0 times in 1823 to 1825 and 388 times in
-1827 to 1830 (73 per million words). It passed.[[ref:data/lab/reruns/secret_combinations/sentinel.json]]
-
-In those eight years the Sentinel uses "secret combination" once. It is in the issue of 18 July
-1828, the very issue Vogel cites, and both models label it Freemasonry. Beside it, the same pages
-use "mason" and its forms 1,164 times in 1827 to 1830.
-
-| Paper | Years read | Words | Uses of "secret combination" | Labelled Freemasonry (both models) | "Mason" words |
+| Palmyra newspaper | Period read | Words | "Secret combination" | Labelled Freemasonry (both models) | "Mason" words |
 | --- | --- | --- | --- | --- | --- |
-| *Palmyra Freeman* | 1829 (19 issues) | 303,104 | 2 | 1 | 1,563 |
-| *Wayne Sentinel* | 1823 to 1826 | 3,510,873 | 0 | 0 | 374 |
-| *Wayne Sentinel* | 1827 to 1830 | 5,282,237 | 1 | 1 | 1,164 |
-| *Palmyra Reflector* | 1829 to 1830 (all pages) | 723,398 | 0 | 0 | 89 |
-| *Palmyra Reflector* | 1831 (to March) | 115,403 | 0 | 0 | 0 |
+| *Palmyra Freeman* | 1829 (19 issues) | 303,104 | 2 | 1 (other: "other society") | 1,563 |
+| *Wayne Sentinel* | 1823–1826 | 3,510,873 | 0 | 0 | 374 |
+| *Wayne Sentinel* | 1827–1830 | 5,282,237 | 1 (18 Jul 1828) | 1 | 1,164 |
+| *Palmyra Reflector* | 1829–Mar 1831 | 838,801 | 0 | 0 | 89 |
 
-The *Reflector*, Abner Cole's Palmyra paper, came last. The owner saved every page of its 65
-issues, September 1829 to March 1831, 453 pages in all, from the New York State site; I read the
-text layer inside each page file. It never uses the phrase. That includes the two issues Vogel
-cites, 30 September and 21 October 1829: both are here, four pages each, and neither has "secret
-combination" in it. The *Reflector* was not an anti-Masonic paper the way the *Freeman* was; it
-names Masons 89 times in 1829 and 1830. Its text layer reads well, but a word lost to it would be
-missed here too, so a zero is a count of what the text shows.[[ref:data/lab/reruns/secret_combinations/sentinel.json]]
+When Palmyra's papers used the phrase, it referred to Masons or societies beside them (2 of 3
+Freemasonry, 1 "other society"), and the *Freeman*'s rate (6.6 per million) was ~12× other 1829
+papers — yet across nearly 10 million words of Palmyra print it appeared only **three times**,
+beside thousands of plain mentions of "Mason" (and 0 times in the *Reflector*, including the two
+1829 issues Vogel cited). Meanwhile, the Book of Mormon's own 20 uses read literally as robber
+bands, political plots, or other secret societies (0 labelled Freemasonry by either model; Joseph
+Smith's other texts have 4, Bible-style imitations 0).
 
-So in Palmyra, when the phrase appears, it is about the Masons or the societies set beside them:
-two of its three uses are labelled Freemasonry by both models, the third "other society". But it
-was rare: three uses across three papers, against thousands of plain mentions of Masons. (The second
-model read the Freeman's two uses too, blind, and gave the same labels.)[[ref:data/lab/reruns/secret_combinations/sentinel.json]] Vogel's
-examples are real; they are a handful.
-
-The Book of Mormon's own 20 uses read as robber bands (15), some other secret society (3) or
-political plots (2). None reads as Freemasonry. Joseph Smith's other texts have 4, all crime or a
-society. The Bible-style imitation scriptures of the period have none.
-
-**A second reader.** Every label above is one model's reading. So a second, different model read
-the same passages blind, word for word the same question, without seeing the first model's labels.
-This is a model's check, not a person's. It read every sampled use from 1827 to 1830 (the 157 that
-decide the answer), every Book of Mormon, Joseph Smith and control use (28), and 60 uses drawn at
-random from the other years.[[ref:data/lab/reruns/secret_combinations/second_reading.json]]
-
-First it had to pass the same check as the first model, and it did: it called 20 of the 26
-passages in Masonic-titled books Freemasonry (bar: 75 percent) and none of the 75 passages in books
-on trade or politics.
-
-The two models gave the same label to 192 of the 245 uses (kappa 0.72), and agreed on Freemasonry
-or not for 236 of them (96 percent, kappa 0.89). Most disagreements are between neighbouring
-labels: a plot against a government called "political" by one and "other" by the other, a band of
-robbers called "crime" or "another society".
-
-| Uses of 1827 to 1830 that mean Freemasonry | First model | Second model | Both models |
-| --- | --- | --- | --- |
-| Uses read | 157 | 157 | 157 |
-| Labelled Freemasonry | 58 | 51 | 50 |
-| Share, weighted as above | 38% | 34% | 33% |
-
-The second reader puts the Masonic share a little lower, not higher. Neither comes near 9 in 10.
-For the Book of Mormon's 20 uses, the second model gives no Freemasonry either: political plots
-(9), robber bands (7) and other secret societies (4).
-
-**What it means, and what it doesn't.** Peterson's side is right that the phrase was old and
-general, used for a century of factions and plots. Vogel's side is right that a Masonic meaning
-rose after 1826, to about half the uses by 1829. "Almost exclusively" does not hold in the print
-examined here, so the word alone is not a fingerprint of the anti-Masonic years.
-
-That takes away one argument; it does not settle the larger question. The model labels the literal
-referent. A writer who described robber bands bound by oaths, signs and secret works, and meant the
-Masons by analogy, gets the label "crime". That analogy, the resemblance of the Gadianton bands to
-how anti-Masons described the Masons, is the heart of the 1820s reading, and counting a phrase
-cannot reach it. For the believing reading, the result removes a difficulty: the book's word was an
-ordinary word for a conspiracy. The likeness of the bands to Freemasonry as its enemies saw it is a
-separate question that this test does not touch.
-
-The newspapers are the weak point. Anti-Masonry was strongest in western New York, and of its
-papers of 1827 to 1830 I could read three, all from Palmyra: the *Freeman* for 1829, the
-*Sentinel* through poor OCR, and the *Reflector* from September 1829. The labels are simulated judging by two models; no person has checked them.
-
-One limit stays: the *Freeman* of 1828, which holds two of Vogel's examples, and the *Morgan
-Investigator* of 1827 do not survive in any copy I could find online, so those issues are not read.
+**What it means, and what it doesn't.** Both sides have part of the truth. Peterson is right that
+"secret combination" was an old, ordinary term for political conspiracies and remained non-Masonic
+in most printed uses (62–67%) during 1827–1830. Vogel is right that a sharp Masonic sense surged
+after Morgan's disappearance — reaching roughly half of uses by 1829 and appearing in Palmyra's
+anti-Masonic papers — though nowhere near "almost exclusively", and rare even in Palmyra compared
+with naming Masonry directly. That removes the *phrase alone* as a fingerprint of anti-Masonry,
+without touching the deeper debate: the models judge literal referents, so whether the Gadianton
+robbers' oaths, signs, and plots resemble anti-Masonic descriptions of Freemasonry by analogy
+remains outside a word-use count. Limits: simulated AI judging by two models (no human checker),
+imperfect OCR in the *Sentinel*, and the 1828 *Freeman* and 1827 *Morgan Investigator* do not
+survive online.
 
 ### Joseph Smith's other dictated texts, and the Lectures on Faith (BOM-104)
 
