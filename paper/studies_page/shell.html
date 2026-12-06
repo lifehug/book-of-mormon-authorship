@@ -81,6 +81,12 @@ ol.refs a{color:var(--text-2);text-decoration-thickness:2px}
 .tools{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:1.5rem 0 0}
 details.t.hide{display:none}
 h2.hide,.acc.hide{display:none}
+/* Instant hover/focus tooltips on chart elements with data-tip. */
+svg .sq{cursor:pointer}
+svg rect.sq:hover,svg rect.sq:focus-visible{stroke:var(--text);stroke-width:1.4;outline:none}
+svg g.sq:hover text,svg g.sq:focus-visible text{text-decoration:underline;outline:none}
+.tip{position:fixed;z-index:99;pointer-events:none;font-family:var(--sans);font-size:.78rem;line-height:1.35;background:var(--text);color:#fff;padding:5px 9px;border-radius:4px;max-width:300px;box-shadow:0 2px 8px rgba(0,0,0,.18);opacity:0;transition:opacity .08s}
+.tip.on{opacity:1}
 @media (max-width:560px){
   details.t>summary{grid-template-columns:1fr}
   .meta{flex-direction:row;flex-wrap:wrap;align-items:center}
@@ -170,6 +176,23 @@ h2.hide,.acc.hide{display:none}
   window.addEventListener('hashchange',reveal); reveal();
   document.querySelectorAll('details.t').forEach(function(d){d.addEventListener('toggle',function(){
     if(d.open&&window.gtag) gtag('event','open_test',{test:d.id});});});
+  /* Instant hover/focus tooltips for interactive SVG elements with data-tip. */
+  var tip=document.createElement('div'); tip.className='tip'; tip.setAttribute('role','tooltip'); document.body.appendChild(tip);
+  document.querySelectorAll('[data-tip]').forEach(function(el){
+    var t=el.querySelector('title'); if(t) t.remove();
+    function show(x,y){
+      tip.textContent=el.getAttribute('data-tip'); tip.classList.add('on');
+      var w=tip.offsetWidth, h=tip.offsetHeight;
+      var lx=Math.min(Math.max(8,x-w/2),window.innerWidth-w-8);
+      var ly=y-h-10; if(ly<8) ly=y+16;
+      tip.style.left=lx+'px'; tip.style.top=ly+'px';
+    }
+    el.addEventListener('mouseenter',function(e){show(e.clientX,e.clientY)});
+    el.addEventListener('mousemove',function(e){show(e.clientX,e.clientY)});
+    el.addEventListener('mouseleave',function(){tip.classList.remove('on')});
+    el.addEventListener('focus',function(){var r=el.getBoundingClientRect(); show(r.left+r.width/2,r.top)});
+    el.addEventListener('blur',function(){tip.classList.remove('on')});
+  });
 })();
 </script>
 </body>
