@@ -5180,8 +5180,6 @@ It does not show that no reference could work. These references were built mostl
 eighteenth-century political satire in Bible style, not from revelation. Only the smallest model
 size was tried. The Book of Mormon was not touched, because the check said no.
 
-**Later phase.** A reference built from writers in revelation voice rather than satire, at a larger
-model size.
 
 ### Can a model be trained to ignore the voice? (BOM-101)
 
