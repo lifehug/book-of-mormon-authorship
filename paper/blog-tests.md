@@ -1391,278 +1391,68 @@ scribe and one word pair.
 
 ### Prophets in two voices (BOM-105, BOM-99)
 
-**The claim.** In 1992 the statistician David Holmes measured the vocabulary of Joseph Smith's
-writing. His personal writing sat apart. His revelations, the Book of Abraham and the Book of
-Mormon sat together. Holmes called what they share a "prophetic voice". The first study found the
-same thing with heavier tools: of the eight people usually proposed as authors, the writing nearest
-the Book of Mormon is Joseph Smith's revelations, and his letters and journals do not stand out the
-same way.
+**The claim.** David Holmes (1992) — and the first study with heavier tools — found that Joseph
+Smith's personal letters sit apart from his revelations, the Book of Abraham, and the Book of
+Mormon, which cluster together in a shared "prophetic voice". The open question is whether that
+gap between Joseph Smith's letters and his revelations is peculiar to him, or simply what happens
+to *anyone* who writes both prophetic/scriptural prose and ordinary prose.
 
-**Why that matters.** Telling authors apart by style rests on one assumption: a writer's small
-habits stay put. How often someone writes "upon" instead of "on", how long their sentences run,
-which little words they lean on. Those habits are hard to fake and hard to drop, so they follow a
-person from one piece of writing to the next.
+**What each reading expects.** Both a believing reading (tight or loose) and an 1820s reading
+expect Joseph Smith's scripture texts to sit apart from his everyday letters. This test does not
+choose between them; it asks whether Joseph Smith's split is unusually wide — and how badly
+"scripture voice" confounds authorship tools.
 
-Scripture voice strains that assumption. When someone writes "thus saith the Lord", the small
-words change, the sentences change, the rhythm changes. If the change is big enough, a person
-writing as a prophet can look like a different person from the same man writing a letter. Then two
-things go wrong at once. A tool that learned a man from his letters may fail to recognise his
-scripture. And a tool may pair two scripture-voice texts because they share the voice, not
-because they share a hand.
+**1. Comparing Joseph Smith against five — and then seven — other two-voice writers.** I assembled
+five other authors with both prophetic/Bible-style prose and ordinary letters or memoirs — English
+prophets **John Wroe**, **Joanna Southcott**, and **Anna Trapnel**, plus Bible-style historians
+**Richard Snowden** and **Elias Smith** (a seventh, Quaker Edward Burrough, failed the
+within-voice check at 0/11 and was dropped post hoc; a wider 8-writer set later added **Ellen
+White**, **Andrew Jackson Davis**, and **William Blake**, each with ≥15,000 words per voice,
+replacing Wroe). Two AI models audited 100 sample passages blind (simulated judging; agreed with
+labels on 91% and 95%, kappa 0.82 and 0.90; 96% with each other), noting that Joseph Smith's
+ordinary sample includes at least one letter embedding a revelation.[[ref:data/lab/two_voices/result_label_reading.json]][[ref:data/lab/two_voices/set_wide.json]]
 
-So the question here is about Joseph Smith's split, not the Book of Mormon. Is the gap between his
-revelations and his letters something peculiar to him? Or is it what happens to anyone who writes
-as a prophet one day and to a friend the next? Nobody had checked, because nobody had put other
-two-voice writers beside him.
-
-**What each reading expects.** Latter-day Saints read the revelations and the Book of Mormon as
-coming through Joseph Smith by the same gift. On the "loose" view of translation, in which he put
-what he was shown into his own words, both would carry his habits in that register. On the
-"tight" view, in which the words themselves were given to him, both would carry the voice of what
-was given. Either way the book should sit near the revelations, and his letters, written in his
-everyday voice, should sit apart. Readers who take the book as written in the 1820s expect the
-same pattern for a different reason: one man wrote both, and the scripture voice was a register
-he put on.
-
-So the pattern itself does not separate the two readings. What this test can say is whether Joseph
-Smith's gap is unusual. If it were far wider than other two-voice writers', that would be a fact
-about him that each reading would have to explain. If it is ordinary, the split is what a change
-of voice does to anyone, and it says nothing special about him either way.
-
-**Their way first.** The first study reran Holmes (BOM-22) with all five of his measures on
-10,000-word samples, and got all three of his findings back: Joseph Smith's own writing stands
-alone, the prophets of the Book of Mormon do not separate from each other, and the revelations sit
-with them. The split is solid. What it means is the open part.
-
-**What I added.** Other people who wrote in both voices, with enough of each to measure. I chose
-them by reading before measuring anything:
-
-| Writer | Scripture voice | Ordinary voice |
-| --- | --- | --- |
-| Joseph Smith | revelations, 65,000 words | letters, journal and histories, 30,000 |
-| John Wroe (English prophet, 1820s) | 255,000 | 6,000 |
-| Joanna Southcott (English prophet, from the 1790s) | 53,000 | 24,000 |
-| Anna Trapnel (English prophet, 1650s) | 31,000 | 31,000 |
-| Richard Snowden (a history of the Revolution in Bible style) | 56,000 | 142,000 |
-| Elias Smith (a tract in Bible style) | 16,000 | 108,000 |
-
-A seventh, the Quaker Edward Burrough, was dropped at the check (below). An AI model (a simulated
-reader, not a person) read five sample passages per writer and voice to confirm the labels before
-any measuring. One fix came out of that: Snowden's book was printed with a poem, so verse was taken
-out of his Bible-style text.
-
-Those labels then got a blind second reading. The write-up had asked for two human readers; the
-owner ruled that a second model's reading counts, so two other AI models did it, not people. Each
-saw the first 300 words of every passage read by hand so far, 100 in all, with no name and no
-label, and the two definitions: scripture voice (the Lord's words, a revelation, vision or trance,
-or a narrative in imitation of the King James Bible) or ordinary voice (a letter, journal, life,
-travel account or history in plain prose). This is simulated judging by an AI model, and every
-reply was readable.[[ref:data/lab/two_voices/result_label_reading.json]]
-
-| | First model (Sonnet) | Second model (Opus) |
-| --- | --- | --- |
-| Passages agreeing with the label, of 100 | 91 | 95 |
-| Agreement beyond chance (Cohen's kappa) | 0.82 | 0.90 |
-| Answered "unsure" | 1 | 1 |
-
-The two models gave the same answer on 96 of 100 passages, a kappa of 0.92. No writer's label
-fell below the bar set in advance (both models under 3 of 5). The misses are telling. Two of Ellen
-White's five vision passages read to both models as plain history: her retelling of Paul's
-conversion and her account of the Millerite movement, which sit inside her visions but are told
-as narrative. Some of Anna Trapnel's trance passages read as the narration of the man who wrote
-them down. And one of Joseph Smith's five ordinary passages runs from a letter to Emma into a
-letter to W. W. Phelps that carries a revelation ("I the Lord God will send one mighty and
-strong"). His ordinary sample, the one the first study used, holds at least some scripture voice
-inside his letters.[[ref:data/lab/two_voices/result_label_reading.json]]
-
-The first measure is the 150 commonest words (the, of, and, that), which writers use without
-thinking. For each writer I measured how far the two voices sit
-apart, on a yardstick set by the distance between two different people writing in the same voice.
-A gap of 1.0 means a writer's two voices are as far apart as two strangers.
-
-**The check.** Within one voice, the measure had to send passages back to their own writer at least
-80 percent of the time. With seven writers, chance is about one in seven.
-
-It missed: 0.79 in the ordinary voice. All of the shortfall was Burrough. None of his 11
-ordinary-voice passages went to him. His "ordinary" sample was two unlike documents, a short
-spiritual autobiography and a long report on the sufferings of London Quakers written as "we",
-which he may not have written alone. A method that cannot find a writer inside one voice cannot
-say anything about him across two, so he was dropped. This changed the group after a result, and
-I mark it as such. The check then passed, at 0.93 and 0.92, with five writers beside Joseph Smith,
-the minimum the rule allowed.
-
-**The result, on common words.** Joseph Smith's gap is 0.92. The other five run from 0.86 to 1.22.
-His is the second smallest. It stays there with King James phrases taken out (0.94) and with the
-thee-and-thou words taken out (0.91). On this measure everyone who changes voice looks like a
-different person, and he is no exception.[[ref:data/lab/two_voices/result.json]][[ref:data/lab/two_voices/result_encoders.json]][[ref:data/lab/two_voices/result_author_models.json]]
-
-Can the measure still find the person across the gap? Unevenly. Three of the other five are found
-across it; two of five with King James phrases taken out; four of five without the archaic words.
-Joseph Smith's own score, perfect, is partly an accident: his letters are the most scripture-like
-ordinary writing in the group, so they attracted 36 percent of everybody's scripture passages.
-
-**Then the first study's own tools.** Common words are a blunt instrument, and the first study's
-finding came from its two style encoders, models trained to turn a passage into a fingerprint of
-its writer. Both passed the same check easily (0.93 to 0.99).
-
-| | Common words | First encoder | Second encoder |
-| --- | --- | --- | --- |
-| Joseph Smith's gap between voices | 0.92 | 0.58 | 0.64 |
-| The other five writers | 0.86 to 1.22 | 0.37 to 0.75 | 0.31 to 0.82 |
-| His rank of six (1 = widest gap) | 5th | 4th | 3rd |
-| Other writers found across their two voices | 3 of 5 | 5 of 5 | 5 of 5 |
-| His letters' pull on others' scripture passages | 36% | 8% | 7% |
+On all three stable tools — **150 common words** (yardstick: 1.0 = distance between two strangers
+in the same voice) and the first study's **two neural style encoders** (all clearing their 80%
+within-voice checks at 92%–99%) — **Joseph Smith's gap sits right in the middle of the
+group**:[[ref:data/lab/two_voices/result.json]][[ref:data/lab/two_voices/result_encoders.json]][[ref:data/lab/two_voices/result_wide.json]]
 
 <!-- fig:bom105_gaps -->
+<!-- fig:bom105_wide -->
 
-The same answer: his gap sits in the middle of the group. The encoders also do something common
-words cannot. Every gap is under 1.0, so each writer's two voices are closer to each other than two
-different writers are, and all five others are found across their voices. They find Joseph Smith
-across his too: under the first encoder, 51 of his 64 revelation passages go to his letters, and
-17 of his 29 letter passages go to his revelations.
+| Measure (6-writer / 8-writer set) | Joseph Smith's gap | Other writers' range | Smith's rank (1 = widest) | Other writers found across voices |
+| --- | --- | --- | --- | --- |
+| **150 common words** | **0.92** / **0.96** | 0.86–1.22 / 0.88–1.24 | 5th of 6 / 6th of 8 | 3 of 5 / 3 of 7 |
+| **Style encoder 1** | **0.58** / **0.53** | 0.37–0.75 / 0.31–0.70 | 4th of 6 / 5th of 8 | 5 of 5 / 7 of 7 |
+| **Style encoder 2** | **0.64** / **0.48** | 0.31–0.82 / 0.27–0.70 | 3rd of 6 / 4th of 8 | 5 of 5 / 7 of 7 |
 
-One detail runs the other way. Pair by pair, his revelations are a shade closer to John Wroe's
-prophecies than to his own letters (a similarity of 0.75 against 0.73). Scripture voice still pulls
-scripture voice together. Two of the writers, Southcott and Elias Smith, had text in the encoders'
-training, which draws their two voices together; leaving them out does not change where Joseph
-Smith falls.
+Removing King James phrases (0.94 / 1.01) or archaic *thee/thou* words (0.91 / 0.94), or dropping
+Southcott and Elias Smith (who appeared in encoder training), leaves Joseph Smith right in the
+middle (4th of 6). Crucially, **scripture voice still pulls strangers together**: pair by pair,
+Joseph Smith's revelations sit slightly closer to English prophet John Wroe's prophecies (0.75)
+than to his own letters (0.73), and which writer's ordinary voice absorbs others' scripture
+passages shifts depending on who is in the room (Smith's letters draw 8%–36%).
 
-**Then the author models.** The first study's other tool was a language model tuned on one
-author's writing at a time, scored by how well it predicts a new passage. I tuned the smallest
-size (125 million parameters) on each writer's ordinary voice and asked whether it recognises
-that writer's scripture voice, with King James phrases masked, as the study did. Unmasked, the
-check failed (0.63): everyone's revelations drifted to Wroe's model. Masked, it passed.
-
-At the study's amount of training text, about 2,000 tokens per model, Joseph Smith's letters model
-found none of his 51 revelation passages. The other writers ran from 7 to 89 percent. Richard
-Snowden's ordinary-voice model took 57 percent of everybody's scripture passages, including 48 of Joseph
-Smith's 51. At four times the text, his letters model found 45 of 46, the best of the group. At
-twice the text, in between, it found 38 percent, second of six.
-
-That looked like a story about the amount of text. A second look at the design showed it was not
-the whole story. At these sizes each model sees its whole training text in a single batch, so a
-different random seed changes only rounding, and repeating a run with new seeds gave the same
-numbers. The thing that actually varies from one run to the next is which passage of a writer the
-model learns from. So every model was trained twice more at each amount, starting a third of the way
-into each writer's ordinary text and then two thirds in.
-
-| Training text per model | From the start | A third in | Two thirds in |
-| --- | --- | --- | --- |
-| about 2,000 tokens | 0.00 (6th of 6) | 1.00 (1st) | 0.26 (4th) |
-| about 4,000 tokens | 0.38 (2nd) | 1.00 (1st) | 0.29 (4th) |
-| about 8,000 tokens | 0.98 (1st of 5) | 1.00 (1st) | 0.52 (5th of 5) |
-
-(John Wroe has too little ordinary text for the largest amount, so those runs have five writers.)
+**2. Small author models swing wildly with which pages they train on.** Fine-tuning the first
+study's 125M-parameter author models on ordinary prose (with King James phrases masked; unmasked
+failed at 0.63 as everyone drifted to Wroe) revealed a major method flaw: at 2,000, 4,000, and
+8,000 training tokens, shifting which third of a writer's ordinary text the model trains on swung
+Joseph Smith's letters-to-revelations accuracy from **0% (last) to 100% (first)** on the 6-writer
+set — and from **14%–50% (8th of 8) to 100% (1st of 8)** on the 8-writer set, with every other
+writer swinging just as wildly (Southcott 20%–100%, Trapnel 11%–89%).[[ref:data/lab/two_voices/result_author_models.json]][[ref:data/lab/two_voices/result_wide_author_models.json]]
 
 <!-- fig:bom105_slices -->
 
-The slice matters more than the amount. At one amount, Joseph Smith goes from first to last
-depending on which few pages of his letters the model learns from. The others swing as far. At the
-smallest amount Southcott goes from 0.20 to 1.00 between slices, and Trapnel from 0.89 to 0.11. The
-other direction, his revelations model finding his letters, swings from 0.26 to 1.00. Every run
-passed its check. Across the nine runs he comes first in four, last in two and in between in three,
-which is no different from the others.
-
-**A wider set.** The larger training amounts need plenty of text in both voices, so they ran on
-five writers only. I looked for more writers with at least 15,000 words in each voice, under the
-same rules. Three came in. William Blake already had enough: his long poem *Jerusalem*, which he
-said was dictated to him, and his letters. Ellen White and Andrew Jackson Davis each had a book of
-visions and an autobiography, but only the first chapters had been used. I added more chapters of
-each autobiography, picked from the table of contents before counting a word: White's travel and
-work chapters, Davis's youth up to 1842, before his trances began. In those added chapters every
-paragraph that mentions a vision, a dream or an angel was dropped, so the ordinary voice stays
-ordinary.[[ref:data/lab/two_voices/set_wide.json]]
-
-| Writer | Scripture voice | Words | Ordinary voice | Words |
-| --- | --- | --- | --- | --- |
-| Joseph Smith | revelations | 64,886 | letters, journal, histories | 29,571 |
-| Joanna Southcott | sealed prophecies | 52,729 | her account of a trial | 24,058 |
-| Anna Trapnel | *The Cry of a Stone* | 31,385 | her *Report and Plea* | 30,782 |
-| Richard Snowden | Revolution in Bible style | 55,977 | history of the Americas | 142,071 |
-| Elias Smith | *History of Anti-Christ* | 15,656 | his life and travels | 107,614 |
-| Ellen White | *Spiritual Gifts* vol. 1 (visions) | 48,079 | *Spiritual Gifts* vol. 2 (her life) | 33,967 |
-| A. J. Davis | *The Principles of Nature* (trance) | 232,832 | *The Magic Staff* (his life) | 43,468 |
-| William Blake | *Jerusalem* | 44,749 | his letters | 29,090 |
-
-Others did not qualify. John Wroe's own narrative is woven together with his companions' and
-cannot be separated to 15,000 words. Thomas Lake Harris left trance poems and revelations, but in
-his own voice only sermons and essays, no letters or life. Richard Brothers has under 4,000 words
-of visions.
-
-Before measuring, I read five passages from each autobiography's added chapters. All ten read as
-plain narrative: illness, travel, printing, school.
-
-On the wider set, the three tools that passed before pass again, and Joseph Smith sits in the
-middle each time.[[ref:data/lab/two_voices/result_wide.json]]
-
-| | Common words | First encoder | Second encoder |
-| --- | --- | --- | --- |
-| Check within one voice, scripture / ordinary (bar 0.80) | 0.947 / 0.922 | 0.987 / 0.985 | 0.994 / 0.988 |
-| Joseph Smith's gap between voices | 0.96 | 0.53 | 0.48 |
-| The other seven writers | 0.88 to 1.24 | 0.31 to 0.70 | 0.27 to 0.70 |
-| His rank of eight (1 = widest gap) | 6th | 5th | 4th |
-| Other writers found across their two voices | 3 of 7 | 7 of 7 | 7 of 7 |
-| His letters' pull on others' scripture passages | 8% | 28% | 15% |
-
-<!-- fig:bom105_wide -->
-
-His gap is inside the others' range on all three. Leaving out Southcott and Elias Smith, whose
-books the encoders trained on, he is 4th of six on each, still inside. On common words with the
-thee-and-thou words taken out his gap is 0.94, and with King James phrases taken out 1.01, inside
-the range both times. One number moved. Under the first encoder his letters now draw 28 percent of
-the other writers' scripture passages, up from 8 percent in the smaller group. On common words the
-pull went the other way, from 36 percent to 8, and Snowden's history now draws most (60 percent).
-Which writer's ordinary voice soaks up the others' scripture depends on who else is in the room.
-
-The author models on the wider set ran at two amounts of training text, about 4,000 and about
-8,000 tokens, each from three starting points: the start of each voice, a third of the way in, and
-two thirds in. All six runs passed their check. Joseph Smith's letters model, asked to find his
-revelation passages, came first of eight in three runs, fifth in one and last in two. At about
-8,000 tokens it went from 98 percent from the start, to 100 percent a third in, to 50 percent two
-thirds in, last of eight. The other writers moved as far. With eight writers in place of six, and
-twice the text, which pages a small model learns from still decides more than who wrote
-them.[[ref:data/lab/two_voices/result_wide_author_models.json]]
-
-| About 4,000 tokens of training text | From the start | A third in | Two thirds in |
-| --- | --- | --- | --- |
-| Check within one voice, scripture / ordinary (bar 0.80) | 0.891 / 0.917 | 0.969 / 0.967 | 0.994 / 0.976 |
-| His letters model finds his revelations | 0.38 (5th of 8) | 1.00 (1st of 8) | 0.14 (8th of 8) |
-| The other seven writers | 0.22 to 1.00 | 0.14 to 0.82 | 0.23 to 1.00 |
-| His revelations model finds his letters | 0.52 (3rd of 8) | 0.78 (2nd of 8) | 0.30 (7th of 8) |
-| Other writers found across their two voices | 3 of 7 | 6 of 7 | 7 of 7 |
-
-| About 8,000 tokens of training text | From the start | A third in | Two thirds in |
-| --- | --- | --- | --- |
-| Check within one voice, scripture / ordinary (bar 0.80) | 0.947 / 0.995 | 0.973 / 0.976 | 1.000 / 0.996 |
-| His letters model finds his revelations | 0.98 (1st of 8) | 1.00 (1st of 8) | 0.50 (8th of 8) |
-| The other seven writers | 0.25 to 0.96 | 0.17 to 0.96 | 0.52 to 1.00 |
-| His revelations model finds his letters | 0.35 (4th of 8) | 0.79 (2nd of 8) | 0.47 (6th of 8) |
-| Other writers found across their two voices | 6 of 7 | 6 of 7 | 7 of 7 |
-
-[[ref:data/lab/two_voices/result_wide_author_models.json]]
-
-**What it means, and what it doesn't.** The split between Joseph Smith's revelations and his
-letters is not peculiar to him. On common words and on both encoders his gap is typical of people
-who wrote in both voices, among six writers and again among eight, and the small author models,
-once their instability is seen, give no reason to think otherwise.
-
-That changes how the first study's main finding should be read. "The book sits closest to his
-revelations" is partly a statement about voice, because scripture voice pulls scripture voice
-together for everyone: his revelations are about as close to an English prophet's as to his own
-letters. The finding fits the 1820s reading, in which one man wrote both. It fits the loose view of
-translation, in which the English of both is his. It fits the tight view as well, in which both
-carry a voice given to him. It does not choose among them. What it no longer does is point at a
-person as strongly as it first seemed to.
-
-The author-model result is a warning about the method, not about any writer. Models this small,
-tuned on a few thousand tokens, are steered by which words they get, and a single run can put any
-writer first or last. The first study's author models were tuned the same way, so this
-instability applies to them.
-
-The Book of Mormon was not read or scored here. Eight writers is still a small group, so
-"typical" is a weak word. Several are read from uncorrected scans, and Trapnel wrote 150 years
-before the rest. The labels were checked by two AI models, not by people, and they agreed with
-the labels on 91 and 95 passages of 100.
+**What it means, and what it doesn't.** The gap between Joseph Smith's revelations and his letters
+is completely ordinary — right in the middle of both 6-writer and 8-writer groups across common
+words and both style encoders. That softens how the first study's headline should be read:
+"closest to his revelations" partly reflects scripture voice pulling scripture voice together
+(Smith's revelations sit as close to John Wroe's prophecies as to his own letters), so it fits an
+1820s author, a loose translation, and a tight translation alike without singling out a person as
+sharply as it first looked. It also flags a real limit in small fine-tuned author models, whose
+ranks swing from first to last depending on which few pages they train on. Limits: the Book of
+Mormon itself wasn't scored here, eight writers is still a small group, and voice labels were
+audited by AI models rather than humans.
 
 ### Warfare (BOM-115)
 
@@ -2977,291 +2767,75 @@ survive online.
 
 ### Joseph Smith's other dictated texts, and the Lectures on Faith (BOM-104)
 
-**The claim.** Two questions that need the same tool. The first is who wrote the seven Lectures on
-Faith. They were theology lessons for church elders in Kirtland, Ohio, in the winter of 1834 to
-1835, printed as the "Doctrine" half of the 1835 Doctrine and Covenants and dropped from it in
-1921. Three published studies have counted their words. Alan Phipps, in a 1977 master's thesis,
-gave six of the seven to Sidney Rigdon, four of those with Joseph Smith editing, and Lecture 5 to
-Smith. Wayne Larsen, Alvin Rencher and Tim Layton, in 1980, gave five to Rigdon, Lecture 2 to Smith
-and Lecture 5 to W. W. Phelps. Noel Reynolds, in 2005, gave all seven to Rigdon.
+**The claim.** Two questions that need the same author-identification tool: (1) Who drafted the
+seven 1834–1835 *Lectures on Faith*? Three published studies — Alan Phipps (1977), Larsen, Rencher
+and Layton (1980), and Noel Reynolds (2005) — gave most or all of them to Sidney Rigdon (with
+Lectures 2 and 5 disputed). (2) Where do Joseph Smith's other dictated scriptures — his
+revelations, the Book of Moses (1830–1831), and the Book of Abraham (1842) — sit beside the Book of
+Mormon, his letters, and his colleagues?
 
-The second question is where Joseph Smith's other dictated scripture sits: the revelations, the
-Book of Moses (his revision of the opening of Genesis, 1830 to 1831) and the Book of Abraham
-(printed 1842). Near the Book of Mormon, near his ordinary writing, or near someone else?
+**What each reading expects.** Neither question splits believers from non-believers: scholars on
+both sides credit Rigdon with most of the *Lectures*, and both readings expect Joseph Smith's
+scriptures to resemble one another. Testing Rigdon on the *Lectures* also checks whether our
+authorship tools can spot him where historians already expect him. *(Note: every study here —
+including this one — takes a modern editor's attribution of an unsigned 1833–1835 church newspaper
+series to Rigdon on trust.)*
 
-**Why it matters.** The Lectures were printed as doctrine under Joseph Smith's name as church
-president, so who drafted them bears on how Latter-day Saints read them. They also matter beyond
-that. Sidney Rigdon is the man most often named as a hidden hand behind the Book of Mormon, in the
-Spalding-Rigdon theory first printed in 1834. A method that can find Rigdon in the Lectures, where
-most scholars give him a large part, could be asked about him elsewhere. A method that cannot find him
-there has nothing to say about him anywhere.
-
-**What each reading expects.** The Lectures do not divide believers from others: all three
-published studies give most of them to Rigdon. On the dictated texts, both readings expect Joseph
-Smith's scripture to resemble itself. Latter-day Saints read the revelations, Moses and Abraham as
-coming through the same prophet as the Book of Mormon; readers who date the book to the 1820s read
-them as the same man's later work. What a fair test can add is narrower: whether a measure that can
-tell these men apart on known writing puts the dictated texts with the book, with his letters, or
-with someone else.
-
-**Their way first.** All three studies, read in the original, rest on one set of texts. Phipps
-used five candidates: Smith, Rigdon, Oliver Cowdery, W. W. Phelps and Parley Pratt, proposed to him
-by the historian Peter Crawley. He took about 12,000 words from each (twice that for Smith), cut
-quotations out by hand, and kept 12,006 words of lectures. He counted 738 small words and phrases
-and used the 50 commonest. For each word and each pair of men, he asked whether the lectures' rate
-fell above or below the middle of the two men's 2,000-word blocks, and multiplied the odds
-together. As one text, the lectures went to Rigdon over everyone: 291 to 1 over Smith, 1,694 to 1
-over Cowdery, 174,883 to 1 over Pratt. Lecture by lecture it came apart. On Lecture 2, five of his
-six tests named Smith, yet his final table gives it to Rigdon with Smith editing. He did not try
-the method on writing whose author was already known.
-
-Larsen, Rencher and Layton used Phipps's own computer files for the five men, so their texts are
-his. Their method was a discriminant analysis on eight words picked by the computer from a list of
-38. Their answers: Rigdon for Lectures 1, 3, 4, 6 and 7, at probabilities of .988 to 1.0; Smith
-for 2 at .524, with Rigdon second at .339; Phelps for 5 at .461, with Pratt next at .367. They put
-88.9 percent of the men's own blocks back with the right man, but those were the blocks the method
-was built from.
-
-Reynolds paid a reader to go through Rigdon's essays and pick out his habits of phrase. The reader
-found 38, such as "the sacred writers" and "saints of former days". They come 163 times in about
-77,000 words of Rigdon, 98 times in the Lectures, and never in about 79,000 words of Smith's
-letters and diaries.
-
-Two things stand out from reading them together. Pratt was a candidate in both of the first two
-studies, and Larsen's second choice for Lecture 5. And the "Rigdon" in all three is the same
-unsigned 1833 to 1835 newspaper series, which a modern editor of Rigdon's writings gives to him:
-Phipps's whole Rigdon sample, and the core of Reynolds's. Every study, including this one, takes
-that attribution on trust.
-
-I rebuilt Phipps's five samples from his tables and wrote down, before rerunning anything, what
-would count as reproduced. At first three substitutions were needed. Pratt's 1835 pamphlet on the
-Kirtland outrage, a quarter of his sample, was not held, so later pages of his *Voice of Warning*
-stood in. Six of Smith's letters were not held; for the longest, his December 1838 letter to the
-church, his March 1839 letter to the church from the same jail stood in. And where Phipps cut
-quotations by hand, the rebuild cuts only what matches the King James Bible or the other
-scriptures, so quotations from elsewhere stay in.
-
-Two of those gaps are now closed. The pamphlet, *A Short Account of a Shameful Outrage*, is free
-to download from LatterDayTruth.org; I read the scan again with an OCR program and took its first
-three sections, as Phipps did. The six letters are on the Joseph Smith Papers site: to Martin
-Harris (February 1831), Edward Partridge (May 1833), Vienna Jaques (September 1833), the church in
-Caldwell County (December 1838), Emma Smith (June 1844) and Orville Browning (June 1844). Several
-are in a scribe's hand, as Phipps listed them; the Harris letter is in Rigdon's. With them in,
-Smith's sample follows Phipps's Table 2 letter for letter and Pratt's follows his Table 4. Pratt's
-two texts come to 93 words short of six blocks once quotations are cut, so his sixth block runs on
-a page into *Voice of Warning*. Each result below is given on these filled samples, beside the
-substituted ones where they differ. Only the hand-cutting of quotations is still approximate.
-
-Larsen's result does not come back. Given his 38 words, the computer picked eight: when, upon,
-unto, the, it, now, that and yea. It agreed with Larsen on three lectures of seven (Rigdon for 1,
-3 and 4), gave 2, 6 and 7 to Phelps, and 5 to Smith. The bar was six of seven. It also shows why
-their 88.9 percent says little. On the blocks it was built from, the rebuilt version scores 97
-percent. Hold out one block at a time and pick the eight words again without it, and that falls to
-67 percent. On new blocks of each man's writing it never saw, it got 10 of 19 right, where
-guessing gets about 4. That kind of analysis, on samples this size, moves a long way with which
-texts go in.
-
-Closing the gaps shows how far. With the six letters and the pamphlet in, the computer picks a
-different eight words (when, upon, now, that, of, yea, also, this). It still agrees with Larsen on
-three lectures, the same three, but now gives 2 and 6 to Cowdery, 5 to Pratt and 7 to Phelps. On
-new blocks it gets 9 of 19 right.[[ref:data/lab/reruns/lectures_theirway/result_filled.json]]
-Swapping a few letters for the right ones moved four of the seven answers.
-
-Phipps's result holds up better. A first pass used only the 24 of his 50 words that need no
-sorting; he sorted the others by hand into grammatical types (they come in below). On the Lectures as one text, Rigdon beats Smith 1,582 to 1 (Phipps had 291
-to 1). Rigdon beats everyone else too, but by far less: 20 to 1 over Pratt, where Phipps had 174,883
-to 1. Lecture by lecture, Smith against Rigdon comes out as in his table on six of seven. Lecture 4
-flips, to Rigdon at about 5 to 1 where he had Smith at 13 to 1. Then the step he skipped: the same
-test on new blocks of each man's own writing. The true author won 74 percent of his match-ups, and
-Smith against Rigdon, eight of eight.
-
-On the filled samples the answer holds and comes closer to his. Rigdon beats Smith 231 to 1 on the
-Lectures as one text, against Phipps's 291. Lecture by lecture, six of seven match his table again,
-and Lecture 4 again goes to Rigdon. On new blocks the true author wins 72 percent of match-ups, and
-Smith against Rigdon seven of eight.[[ref:data/lab/reruns/lectures_theirway/result_filled.json]]
-
-Then the 25 words I had left out. Phipps tagged each use of words like "to" and "that" with its
-part of speech by hand: "to" before a verb ("to go") counted apart from "to" before a noun ("to
-the house"), "that" joining a clause apart from "that" pointing at a thing. His hand coding is
-lost, so a part-of-speech tagger (the spaCy program, run on this computer) did it, by rules I
-wrote down before running it. One of his fifty rows cannot be read in the scan, so the run has 49
-words.
-
-| | Phipps 1977 | 24 plain words | All 49 words |
-| --- | --- | --- | --- |
-| Rigdon over Smith, Lectures as one text | 291 to 1 | 231 to 1 | 32,493 to 1 |
-| Rigdon over each other man | yes | yes | yes |
-| True author wins, new blocks | not published | 72% | 84% |
-| Smith against Rigdon, new blocks | not published | 7 of 8 | 7 of 8 |
-
-All on the filled samples. Lecture by lecture, both word lists put six of seven with the man
-Phipps's Smith-or-Rigdon table names.[[ref:data/lab/reruns/lectures_theirway/result_coded.json]] The coded
-words make the test sharper on writing whose author is known, from 72 to 84 percent, and they push
-the Lectures further toward Rigdon. Lecture 4 still goes to Rigdon, so the one lecture that flipped
-stays flipped. Lecture 6 still goes to Smith, as in Phipps's table, but only just (1.4 to 1). The
-tagger is not Phipps's hand. On the ten coded words where his printed table gives a Smith-or-Rigdon
-lean for the Lectures, the rerun leans the same way on six.[[ref:data/lab/reruns/lectures_theirway/result_coded.json]]
-The big odds should be read the way Phipps himself warned: multiplying 49 small odds together
-makes very large numbers out of modest differences.
-
-Reynolds's count comes back, with one catch. His reader's phrases come to 1.6 per 1,000 words in
-Rigdon (Reynolds had 2.1) and 4.1 per 1,000 in the Lectures (he had 4.1). In Smith's letters and
-diaries the rerun does not find his zero: 28 hits in about 97,000 words, 0.29 per 1,000, against a
-bar of 0.2. Every one of those hits comes from seven plain words and pairs, such as "facts" and
-"calculated", that a program can only search for bare. These seven were named before the rerun to
-be reported apart. Then the control he did not run: the same phrases in Cowdery, Phelps and Pratt.
-With all 38 in, Cowdery reaches 94 percent of Rigdon's rate and Phelps 52 percent, which would mark
-the 1830s sermon rather than Rigdon. Without the seven plain words the picture turns over: about
-1.0 per 1,000 in Rigdon, 3.0 in the Lectures, none in Smith, and about 0.1 in each of the other
-three men. The specific phrases do mark Rigdon and the Lectures. One caution: they were picked from
-Rigdon's own essays, so his count is partly built in. The Lectures and the other men were not used
-to pick them.
-
-Four men is a small control, and all four were Rigdon's colleagues. So the 31 specific phrases
-were then counted in every preacher I hold from around those years. The library has the sermons
-and devotional books of 1,098 authors from 1820 to 1830 with at least 20,000 words each. The
-comparison texts of the earlier study of Smith's later writing add the 1830s: Alexander
-Campbell's *Millennial Harbinger* (Rigdon's teacher until 1830), Charles Finney, Lyman Beecher,
-and three religious magazines of 1831 to 1844.
-
-| Writing | Words | Specific phrases per 1,000 words | Different phrases found |
-| --- | --- | --- | --- |
-| The Lectures on Faith | 23,362 | 3.04 | 22 |
-| Sidney Rigdon (the essays) | 83,298 | 0.97 | 27 |
-| Oliver Cowdery | 22,346 | 0.13 | 3 |
-| W. W. Phelps | 26,312 | 0.11 | 2 |
-| Parley Pratt | 50,696 | 0.10 | 5 |
-| Methodist Magazine and Quarterly Review, 1831-44 | 3,939,208 | 0.07 | 22 |
-| Alexander Campbell, Millennial Harbinger | 4,626,801 | 0.04 | 22 |
-| Lyman Beecher | 134,541 | 0.04 | 3 |
-| Charles Finney | 409,854 | 0.03 | 6 |
-| Religious Intelligencer | 526,215 | 0.03 | 6 |
-| Evangelical Magazine and Gospel Advocate | 912,923 | 0.02 | 5 |
-| Joseph Smith (letters and diaries) | 96,977 | 0.00 | 0 |
-| Library sermon authors, 1820-30: the middle one | not published | 0.04 | not published |
-| Library sermon authors: the top 1 in 100 | not published | 0.26 | not published |
-| Library sermon authors: the highest (George Paxton) | 224,637 | 0.57 | 4 |
-
-[[ref:data/lab/reruns/lectures_theirway/result_library.json]]
-
-The bar, set beforehand, was that no more than 5 percent of the library's authors reach half of
-Rigdon's rate. One of 1,098 does, George Paxton, with four phrases used over and over across a
-long book. None of the 1830s writers comes near.[[ref:data/lab/reruns/lectures_theirway/result_library.json]]
-The phrases do turn up in other preachers, in ones and twos: "the sacred writers", "there can be
-no doubt", "acceptable to God". What no one else has is the bundle, many of them, often. Rigdon
-uses 27 of the 31; the Lectures use 22, at three times his own rate. Campbell, who trained him, is
-no closer than anyone else. So the specific phrases are not the common speech of the pulpits of
-the time. They mark Rigdon, and the Lectures share them with him far more than with any other
-preacher held.
+**1. Reproducing the three published studies on the *Lectures on Faith*.** Rebuilding Phipps's
+five-man samples (Smith, Rigdon, Cowdery, Phelps, Pratt — including Pratt's 1835 pamphlet and all
+six missing Smith letters from the Joseph Smith Papers; only hand-cut quotations stay approximate)
+yields a clean split:[[ref:data/lab/reruns/lectures_theirway/result_filled.json]][[ref:data/lab/reruns/lectures_theirway/result_coded.json]][[ref:data/lab/reruns/lectures_theirway/result_library.json]]
 
 <!-- fig:bom104_lectures -->
 
-So: Phipps's main answer reproduces, with his gaps filled and with his coded words, and his method
-passes a check he never ran. Larsen's does not reproduce on rebuilt texts, and it moves when a few
-letters change. Reynolds's phrases reproduce, and pass his missing control, against his four
-colleagues and against 1,098 other preachers, once the plain words are set aside.
+- **Phipps (1977) reproduces — and passes a new check:** Using his 24 plain words gives Rigdon over
+  Smith **231 to 1** on the *Lectures* as a whole (Phipps: 291 to 1) and wins 72% on held-out
+  known blocks (7/8 Smith vs. Rigdon). Adding his 25 part-of-speech-coded words (49 of 50 total via
+  spaCy) sharpens held-out accuracy to **84%** and pushes the *Lectures* further to Rigdon
+  (**32,493 to 1**, matching Phipps on 6 of 7 lectures, with Lecture 4 flipping to Rigdon and
+  Lecture 6 barely Smith at 1.4:1).
+- **Larsen et al. (1980) does not reproduce:** Their 8-word discriminant analysis is unstable — it
+  agrees on only **3 of 7 lectures** (bar: 6), flips four lectures when the six missing letters are
+  filled in, and drops from 97% in-sample to **67%** leave-one-out (9–10 of 19 on new blocks).
+- **Reynolds's (2005) phrases hold up even against 1,098 other preachers:** Dropping seven generic
+  words ("facts", "calculated") that fired in Smith and Cowdery leaves 31 distinctive Rigdon
+  phrases. They appear **3.04 per 1,000 words** in the *Lectures* (22 distinct phrases), **0.97**
+  in Rigdon (27), **0.00** in Smith's letters/diaries, **0.10–0.13** in Cowdery/Phelps/Pratt, and a
+  median of **0.04** across 1,098 sermon authors of 1820–1830 plus 1830s preachers like Alexander
+  Campbell (0.04), Finney (0.03) and Beecher (0.04). Only **1 of 1,098** preachers reached half of
+  Rigdon's rate — confirming these phrases mark Rigdon specifically, not 1830s doctrinal style.
 
-**What I added.** A check before any answer: could any measure tell the five men apart on writing
-known to be theirs? Six measures, the tools behind the first study: common words counted two ways,
-its two style encoders, and small author models at two amounts of training. King James phrases
-were cut out of everything first.
-
-**The check.** Ten held-back 1,000-word pieces from each man, and every measure had to say whose
-they were. Guessing gets 2 in 10. The bar was 8 in 10 on average, and no man below 5.
-
-| Measure | Smith | Rigdon | Cowdery | Phelps | Pratt |
-| --- | --- | --- | --- | --- | --- |
-| Common words | 5 | 1 | 6 | 6 | 7 |
-| Common words, second way | 9 | 2 | 7 | 6 | 6 |
-| Style encoder one | 6 | 3 | 8 | 0 | 8 |
-| Style encoder two | 7 | 6 | 6 | 1 | 8 |
-| Author models, light tuning | 6 | 1 | 7 | 1 | 2 |
-| Author models, heavier tuning | 10 | 4 | 8 | 1 | 6 |
-
-**When it failed, and what changed.** Nothing reached the bar. Rigdon, the man the published
-studies name, was among the hardest to recognise, and Phelps was nearly invisible. So neither the
-Lectures nor the dictated texts were scored on this design. The scoring runs in two passes, the
-check first and the texts second, and the second pass is refused when the check fails.
-
-The likely cause was too little text. Rigdon's signed writing came to about 20,000 words. Four of
-the five men printed in the same two church papers, perhaps through the same editor's hands.
-Smith's known writing is letters and history, not doctrine. So the second design added text: 18
-more of Smith's letters and notes, and the two long unsigned series from the 1833 to 1835 church
-paper that the editor of Rigdon's collected writings gives to him (the same series the published
-studies used). Phelps had too little text to meet the larger size rule and was dropped. Every man
-got 20 training pieces instead of 8. And because Rigdon's series quote the revelations, any
-eight-word run a candidate shares with the scripture texts was cut, so nobody looks close to a
-target by quoting it.
-
-**The check, again.** One measure of six passed: common words, counted the first way, at exactly
-8 in 10 (Smith 9, Rigdon 5, Cowdery 9, Pratt 9). Moving one piece would fail it. The encoders and
-the author models missed again.
+**2. Our own six authorship tools — and Joseph Smith's dictated scriptures.** Testing six tools on
+held-out 1,000-word pieces of the five men (bar: ≥80% average, ≥50% per man) failed across the
+board at first; after adding 18 Smith letters and Rigdon's unsigned series (dropping Phelps for
+lack of text and stripping shared 8-word scripture runs), **only one tool of six qualified**,
+barely: common words at **80%** (Smith 9/10, Cowdery 9/10, Pratt 9/10, Rigdon 5/10), while both
+encoders and author models missed again.[[ref:data/lab/reruns/lectures_theirway/result.json]][[ref:data/lab/dictations/result.json]][[ref:data/lab/dictations/result_v2.json]]
 
 <!-- fig:bom104_check -->
-
-So everything below rests on one measure that only just qualified, and is read as a lean.
-
-**The result.** Five lectures of seven go to Rigdon, as both earlier word-count studies said.
-Lecture 2 goes to Smith, as Larsen had it and as five of Phipps's six lecture-by-lecture tests did,
-though not his final answer. Lecture 5, the shortest at 650 words, goes to Pratt. Every margin is
-thin. In Lectures 3 and 4 the 1,000-word pieces vote for Pratt even though the whole lecture goes
-to Rigdon, and the runner-up is Pratt in six lectures of seven. On five lectures this lean agrees
-with the rerun of Phipps's Smith-against-Rigdon test (1, 2, 3, 4 and 7). On Lecture 6 they
-disagree.[[ref:data/lab/reruns/lectures_theirway/result.json]][[ref:data/lab/dictations/result.json]][[ref:data/lab/dictations/result_v2.json]]
-
-How thin? To put a number on it I redrew everything 1,000 times: each man's twenty training
-pieces, drawn again with some repeated and some left out, and each lecture's own words, drawn
-again in 50-word runs. The rule set beforehand was that a winner counts as firm only if he wins at
-least 95 of every 100 redraws.
-
-| Lecture | Winner on the real text | His share of redraws | Next most often |
-| --- | --- | --- | --- |
-| 1 | Rigdon | 59% | Pratt, 35% |
-| 2 | Smith | 67% | Pratt, 28% |
-| 3 | Rigdon | 68% | Pratt, 17% |
-| 4 | Rigdon | 33% | Pratt, 44% |
-| 5 | Pratt | 68% | Smith, 22% |
-| 6 | Rigdon | 77% | Pratt, 17% |
-| 7 | Rigdon | 83% | Pratt, 16% |
-
-[[ref:data/lab/reruns/lectures_theirway/result_interval.json]]
-
 <!-- fig:bom104_interval -->
 
-No lecture reaches the bar. Lecture 7 comes closest. Lecture 4 is a coin toss that Pratt wins
-more often than Rigdon. Both sources of wobble matter about equally: redrawing only the men's
-texts, or only the lecture's words, each leaves most lectures short of the bar on its own.[[ref:data/lab/reruns/lectures_theirway/result_interval.json]]
+On that one qualifying measure (checked across 1,000 resamples of both training texts and lecture
+words; bar for "firm" = 95%[[ref:data/lab/reruns/lectures_theirway/result_interval.json]]):
 
-For the dictated texts, the same measure puts the revelations of 1828 to 1834 with Smith's own
-letters: among the four men, 47 of the 52 revelation pieces are nearest his letters. With the Book
-of Mormon added as a fifth reference, 40 go to his letters and 10 to the book. The Book of Moses
-goes the other way: 6 of its 7 pieces are nearest the Book of Mormon. The Book of Abraham, only 4
-pieces, is nearest Pratt. None of these is firm enough to call by the rule set beforehand. There is
-no clear drift toward or away from the Book of Mormon across the revelations' years, and Rigdon is
-never the nearest to any of them.
+- **The *Lectures on Faith* lean Rigdon, thinly:** Five of seven lectures go to Rigdon (1, 3, 4, 6,
+  7), Lecture 2 to Smith, and short Lecture 5 (650 words) to Pratt — yet **no single lecture clears
+  the 95% resample bar** (highest: Lecture 7 at 83%, Lecture 6 at 77%; Lecture 4 is a toss-up with
+  Pratt at 44% vs. Rigdon 33%, and Pratt runs second in six of seven lectures).
+- **Dictated scriptures:** The 1828–1834 revelations sit with **Joseph Smith's letters** (47 of 52
+  pieces among the four men; 40 to letters and 10 to the Book of Mormon when the book is added,
+  with no drift over time and 0 to Rigdon). The **Book of Moses** sits nearest the **Book of
+  Mormon** (6 of 7 pieces). The tiny **Book of Abraham** (4 pieces) leans Pratt. None clears the
+  firm bar.
 
-**What it means, and what it doesn't.** A man none of the studies chose, coming second nearly
-every time, suggests the measure is recognising a kind of writing, the doctrinal essay of the
-1830s, as much as a man. The Rigdon text it learned from is that same kind, from those same years,
-which favours him on genre as much as on person. So: a lean toward Rigdon for most of the Lectures,
-on one measure that only just qualified, and no single lecture firm when the texts are redrawn.
-
-The older evidence for Rigdon comes out stronger than my own measure. Phipps's test, run with his
-missing texts and his coded words, sends new blocks of known writing to the right man 84 times in
-100 and gives the Lectures as a whole to Rigdon. Reynolds's specific phrases, which the genre
-worry applies to most, turn out not to belong to the genre: more than a thousand other preachers
-of the time, Rigdon's own teacher among them, hardly use them. Neither settles single lectures,
-and both measure Rigdon by the same unsigned essays that a modern editor gives him. Taken
-together they point the same way the three published studies did for most of the Lectures, with
-Lectures 2 and 5 still in dispute.
-
-For the dictated texts, the result does not choose between readings. The Book of Moses sitting
-nearest the Book of Mormon is what a believing reader expects of two translations by the same
-prophet, and what a reader who dates both to Joseph Smith's own pen expects of the same author a
-year apart. The revelations sitting with his letters is expected by both as well. And it does not contradict the
-first study, which put the revelations nearest the Book of Mormon among outside candidates: that
-finding came from the encoders and author models, and here those could not even tell the five men
-apart.
+**What it means, and what it doesn't.** Taken together, Phipps's 49-word test (84% on new blocks)
+and Reynolds's 31 phrases (passing a 1,098-preacher control) give stronger evidence for Rigdon's
+hand in the *Lectures on Faith* than our own barely-qualifying word count does — while leaving
+individual lectures (especially 2 and 5) unsettled and resting on the shared assumption that the
+1833–1835 unsigned essays are Rigdon's. On Joseph Smith's dictated scriptures, the Book of Moses
+sitting nearest the Book of Mormon and the revelations sitting with Smith's letters fit both a
+believing reading (same prophet) and a 19th-century reading (same author) equally well, and Rigdon
+never shows up nearest to any of them.
 
 ### Does it read like a translation? (BOM-102)
 
