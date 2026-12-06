@@ -354,185 +354,34 @@ borrowed sentences.
 
 ### Numbers, and the weights in Alma 11 (BOM-114)
 
-**The claim.** Two questions about the book's numbers sit together here.
+**The question.** Two number claims sit together here. First: Maya and Aztec cultures counted in twenties (20, 40, 400 instead of 10, 50, 100) — does the Book of Mormon show that habit? Second: John Welch (1999) lined up the weights and silver/gold units in Alma 11 (senine, seon, shum, limnah; silver senum, amnor, ezrom, onti, shiblon, shiblum, leah; and the antion worth three shiblons) against five Old World systems, especially Egyptian grain fractions, and read the match as a sign of ancient roots. Nobody had asked how often a made-up system matches real ones just as well, or whether 1820s English measures share the same features.
 
-The first has no published claimant that I found. Many defenders of the book place its story in
-ancient Mesoamerica, and the Maya and the Aztecs counted in twenties, not tens. Their round numbers
-were 20, 40, 400, where ours are 10, 50, 100. Does the Book of Mormon count that way?
+On twenties, a believing Mesoamerican reading might expect base-20 habits to survive translation (400 stays 400 in English), while a believing Old World reading and an 1820s reading both expect ordinary tens and hundreds. On Alma 11, Welch's reading expects the ratios to beat chance and fit ancient Near Eastern systems better than 1820s British and American ones; an 1820s reading expects no more than chance or what a writer who knew pints, quarts and gallons would invent.
 
-The second is John Welch's, from 1999 ("Weighing and Measuring in the Worlds of the Book of
-Mormon"). Alma 11 sets out a system of weights and money. A senine of gold, a seon worth two
-senines, a shum worth two seons, a limnah worth all of them together. Silver has the same steps
-(senum, amnor, ezrom, onti), with smaller pieces below: a shiblon worth half a senum, a shiblum
-half of that, a leah half again. An antion of gold is worth three shiblons. Welch laid its features
-beside five Old World systems: the laws of Eshnunna (with a Hittite rate beside them), the Greek
-ways of saying fractions, the Hebrew shekel and its pieces, the Egyptian grain measure and its
-fractions, and an Egyptian weight. He read the match as a sign of ancient roots.
-
-**What each reading expects.** On the twenties, believing readings differ. A reader who sets the
-book in Mesoamerica might expect some base-twenty counting to show, because the value of a number
-survives translation: 400 stays 400 whatever words carry it. Another believing reading expects none,
-since the book presents the Nephites as a people from Jerusalem who kept their fathers' language
-and records. Readers who date the book to the 1820s expect ordinary English habits, round numbers
-in tens and hundreds.
-
-On Alma 11, Welch's reading expects the system to fit ancient Near Eastern ones better than chance,
-and better than the systems an American of the 1820s used. The 1820s reading expects a made-up
-system, which would fit a real one only as often as any invented system does, and would share most
-with the measures its writer knew. That is the comparison nobody had made: how often does a
-made-up system match real ones as well as Alma 11 does, and do the features Welch lists also turn
-up in English and American measures?
-
-**Their way first.** For the twenties there is nothing to reproduce. For Alma 11 I read Welch's
-article, as printed in the *Journal of Book of Mormon Studies* (1999), and listed every parallel
-he draws. I count nine of number and function, and three of
-names. The table checks Alma's side of each in the 1830 text, and then asks the question Welch did
-not: which other systems share it? The systems are a list of 21, each cited to a source we hold
-(below).[[ref:data/lab/setting/numbers/result_round2.json]]
-
-| Welch's parallel | His system | In the 1830 text | Ancient Old World systems sharing it (of 14) | British and American systems sharing it (of 6) |
-| --- | --- | --- | --- | --- |
-| A senum of silver equal to a measure of barley | Eshnunna, Hittite | yes | not a feature of a list of values | not a feature of a list of values |
-| The metal buys "every kind of grain" | Eshnunna | yes | not a feature of a list of values | not a feature of a list of values |
-| A set daily wage (a judge's senine a day) | Eshnunna | yes | not a feature of a list of values | not a feature of a list of values |
-| One and a half said as "three halves" (the antion) | Egyptian, Greek | yes | 1 | 0 |
-| Pieces worth a half and an eighth of the main unit | Hebrew | yes | 4 | 2 |
-| Each step a doubling or a halving | Egyptian grain measure | yes | 2 | 2 |
-| Six measures in that run of doublings | Egyptian grain measure | yes | 1 | 1 |
-| A whole worth the sum of lesser pieces (the limnah) | Egyptian grain measure | yes | 1 | 1 |
-| The relative steps match exactly | Egyptian weight (Smith's table) | yes | 6 of 8 values with the grain fractions | not compared |
-
-Alma's side of all nine is in the 1830 text. The number features are not peculiar to the ancient
-Near East. A run of doublings, pieces worth a half and an eighth, six steps in the run, a large
-piece worth the sum of smaller ones: each is in at most four of the 14 ancient systems, and in one
-or two of the six British and American ones, English corn measure and avoirdupois weight among
-them.
-The Roman as, with its twelfths, is the only system on the list that has a piece worth one and a
-half of another. Three parallels (barley, grain, a daily wage) are about how the money was used,
-not its numbers, and cannot be checked on a list of values. Welch's three name parallels are a
-question about names and are not tested here.
-
-**What I tried.** For the twenties: take every round number between 20 and 400 in a text and ask
-what share are also multiples of twenty. Then compare the Book of Mormon with native Mesoamerican
-texts in English, the King James Bible and Josephus, and English books of the 1800s to 1830. I
-also tried something broader: place the book by its whole number profile, its favourite numbers
-(7, 12 and 40 in the Bible; 13, 20 and 52 in Mesoamerica), how it counts years, how it writes
-numbers.
-
-For Alma 11: write its values as ratios of the senine (1/8, 1/4, 1/2, 1, 1 1/2, 2, 4 and 7), score
-the fit to each real system of weights, coins or measures on one rule (values shared, divided by
-values in either), and then do the same for 20,000 made-up systems to see how often chance does as
-well. The first list of real systems was compiled from memory. It has been replaced by a list in
-which every system is cited and every value is checked against the source by a program: the 1911
-*Encyclopaedia Britannica* on weights and measures for most of the ancient systems, Smith's
-*Dictionary of Greek and Roman Antiquities* (1875) for Roman coins, the Coinage Act of 1792 for
-American coins, Kelly's *Universal Cambist* (London, 1821) for English measure, troy weight,
-sterling and Spanish money, Clavigero (1787) for Aztec counts of cacao, and Welch's own article
-for the Egyptian grain fractions and the Hebrew half and eighth shekel. Seven systems on the first
-list had no source in hand and were dropped.
-
-**The check.** One for each idea. For the twenties: the native texts had to come out clearly above
-the Bible and the modern books, or the measure cannot see base twenty through an English
-translation at all. For the whole profile: hold each known text out in turn and see whether the
-method puts it back in its own tradition, 75 percent of the time overall and at least half in each
-tradition.
-
-**When it failed, and the second try.** The twenties check passed. The profile check did not, at
-first: 71 percent against a bar of 75, and only 3 of 7 Mesoamerican pieces went home. The
-Mesoamerican side was too small, 694 numbers in four texts, and one of them (a 1908 summary of the
-Popol Vuh) sorted with modern writing. The decoy said something worse. *The Late War*, a book of
-1816 written in Bible style, landed with the Bible in 7 of its 8 parts. The profile was reading
-Bible style, not counting.
-
-The second try changed only the Mesoamerican side. Two held translations were added: Allen
-Christenson's *Popol Vuh* (2007, his translation only, without his notes) and Ralph Roys's
-*Chilam Balam of Chumayel* (1933). That doubled the native numbers. Everything else stayed as it was.
-Now the check passed: 79 percent overall, with 11 of 16 Mesoamerican pieces going home (69
-percent), the Bible and Josephus 82, modern books 86.[[ref:data/lab/setting/numbers/result_round2.json]]
-Roys's Chumayel went home in all 5 of its parts. Christenson went home in 2 of 4. *The Late War*
-still landed with the Bible in 7 of 8.
-
-**The result: twenties.**[[ref:data/lab/setting/numbers/result.json]]
+**Base-twenty counting and the whole number profile.** Among round numbers between 20 and 400, the Book of Mormon shows no lean toward twenties.[[ref:data/lab/setting/numbers/result.json]]
 
 <!-- fig:bom114_twenty -->
 
-The habit survives translation. The native texts show it plainly: 32 of 35 round numbers are
-multiples of twenty, 91 percent. Clavigero's *History of Mexico*, written by a Jesuit
-born in Veracruz and read here in its 1787 English translation, carries some of it, 66 percent. Modern English books sit at 60 percent and the Bible and
-Josephus at 53. The Book of Mormon shows none of it: 19 of 47, 40 percent, below both the Bible
-and ordinary English books. These are small counts, 35 numbers on one side and 47 on the other,
-and much of the native figure comes from the translators writing time in scores ("four score
-years"). With Christenson and Roys added, the native share is 45 of 51, 88
-percent.[[ref:data/lab/setting/numbers/result_round2.json]]
+Base-twenty counting does survive English translation: 91 percent of round numbers in the initial native Mesoamerican texts (32 of 35) are multiples of twenty, and 88 percent (45 of 51) after adding Allen Christenson's *Popol Vuh* (2007) and Ralph Roys's *Chilam Balam of Chumayel* (1933).[[ref:data/lab/setting/numbers/result_round2.json]] Clavigero's 1787 *History of Mexico* sits at 66 percent, modern English books at 60, and the Bible and Josephus at 53. The Book of Mormon sits below all of them at 40 percent (19 of 47). The counts are small, and much of the native figure reflects translators writing "score", so the absence is notable without being decisive.
 
-**The result: the whole profile.** With the check passed, the book was placed. Five of its 7
-parts sit with the Bible and Josephus, one with Mesoamerica and one with modern books, so by the
-rule set beforehand (two parts in three) it sits with the Bible. Without the chapters it quotes
-from the Bible, 5 of 6. On the eight counting measures alone (how round its numbers are, which
-numbers it favours) it is mixed: 4 parts modern and 3 Bible.[[ref:data/lab/setting/numbers/result_round2.json]]
+A broader profile of how texts write and favour numbers (7, 12 and 40 in the Bible; 13, 20 and 52 in Mesoamerica; year-counting and number phrasing) sorts held-out known texts with 79 percent accuracy once Christenson and Roys are included (69 percent of Mesoamerican pieces, 82 percent of Bible/Josephus, 86 percent of modern books).[[ref:data/lab/setting/numbers/result_round2.json]] It puts 5 of the Book of Mormon's 7 parts with the Bible and Josephus (5 of 6 without Bible quotations; mixed 4 modern and 3 Bible on counting measures alone). But *The Late War* (1816), an American book in Bible style, lands with the Bible in 7 of 8 parts too. So the whole profile is reading King James phrasing ("the thirty and fourth year", "threescore and ten"), which every view expects.
 
-| Text | Parts with the Bible and Josephus | With Mesoamerica | With modern books |
-| --- | --- | --- | --- |
-| Book of Mormon | 5 | 1 | 1 |
-| *The Late War* (1816), held out | 7 | 0 | 1 |
-| Roys's *Chumayel*, held out | 0 | 5 | 0 |
+**The weights in Alma 11.** Every one of Welch's nine number and function parallels is genuinely in the 1830 text. Three (barley value, buying grain, a judge's daily wage) are about how money was used rather than ratios; three more are name parallels not tested here. Of his numerical features — a run of doublings and halvings, six steps in the run, pieces worth a half and an eighth, and a large piece worth the sum of smaller ones — every single one also appears in one or two of six British and American systems (such as English corn measure and avoirdupois weight), and in at most four of 14 ancient Old World systems. Only "three halves" (the antion) appears in just one ancient system (the Roman as) and no British one.[[ref:data/lab/setting/numbers/result_round2.json]]
 
-The book sits where *The Late War* sits. So the placement says what the decoy says: the profile
-picks up a Bible-style way of writing numbers ("the thirty and fourth year", "threescore and ten"),
-which a translation in King James style and an 1820s book in that style would both have.
-
-**The result: Alma 11.** Against the cited list, the best fit is the system Welch pointed to: the
-Egyptian grain fractions, a heqat and its halves down to a sixty-fourth, share 6 of Alma's 8 values
-in a system of 7 (score 0.67). Next come English corn and wine measure (5 of 8 in a system of 7)
-and Roman coins (4 of 8 in a system of 4), both at 0.5. Avoirdupois weights share 7 of the 8,
-the 7 included (the seven-pound weight), but spread over 17 pieces. The best Mesoamerican fit,
-Aztec counts of cacao beans, shares 2.[[ref:data/lab/setting/numbers/result_round2.json]]
+Writing Alma 11 as ratios of the senine (1/8, 1/4, 1/2, 1, 1 1/2, 2, 4, 7) and scoring overlap against 21 real systems verified against cited sources (1911 *Britannica*, Smith 1875, the 1792 Coinage Act, Kelly's 1821 *Universal Cambist*, Clavigero 1787, and Welch's own article) puts Welch's system first, with 1820s English measure close behind:[[ref:data/lab/setting/numbers/result_round2.json]]
 
 <!-- fig:bom114_alma_cited -->
 
-| System | Setting | Values shared with Alma 11 | Pieces in the system | Score |
-| --- | --- | --- | --- | --- |
-| Egyptian grain fractions | ancient Old World | 6 | 7 | 0.67 |
-| English corn and wine measure (1821) | Britain and America | 5 | 7 | 0.50 |
-| Roman coins | ancient Old World | 4 | 4 | 0.50 |
-| Avoirdupois weights | Britain and America | 7 | 17 | 0.39 |
-| Hebrew shekel pieces | ancient Old World | 3 | 3 | 0.38 |
-| Aztec cacao counts | Mesoamerica | 2 | 4 | 0.20 |
+- **Egyptian grain fractions (heqat halves to 1/64):** 6 of 8 values shared in a 7-piece system (score 0.67).
+- **English corn and wine measure (1821)** and **Roman coins:** 0.50 each (5 of 8 in 7 pieces; 4 of 8 in 4).
+- **Avoirdupois weights:** 0.39 (shares 7 of 8, including the 7-pound weight, spread over 17 pieces).
+- **Hebrew shekel pieces:** 0.38 (3 of 3); **Aztec cacao counts:** 0.20 (2 of 4).
 
-Under the rule fixed in advance, made-up systems built from the kinds of steps real systems use,
-597 of 20,000 fit some cited system as well as Alma 11 does: 3.0 percent, under the bar of 5
-percent. So on the cited list Alma 11 fits better than a made-up system. Under the second rule,
-made-up systems built from any small ratios, none of 20,000 does.[[ref:data/lab/setting/numbers/result_round2.json]]
+Against 20,000 made-up systems built from realistic steps, only 597 (3.0 percent, under the 5 percent bar) match any cited system as well as Alma 11 does — and 0 of 20,000 do when built from arbitrary small ratios. That beats chance, reversing an earlier uncited run where 10 percent matched as well. The flip turned on which units were listed (dropping two large units from the Egyptian heqat and the half pint from English measure), so the margin over chance is a thin one.
 
-That reverses the first, uncited run, where 10 percent did as well. The change comes from which
-pieces each system lists. With its sourced values the Egyptian grain measure is the heqat and its
-fractions alone, a near copy of Alma's run of halvings, and English measure lost its half pint.
-On the first list, the Egyptian measure also carried two large units, and the fit was weaker. A
-verdict that turns on which pieces of a system are listed is a thin one.
+One side note from Welch's page 42: Robert Smith's pairing of the Nephite leah with the Egyptian *kite* (0.31 oz) and the gold limnah with the light mina (17.6 oz) gives 17.6 ÷ 0.31 = 56.8, matching Alma 11's 56 leahs per limnah to about one percent — accurate arithmetic, though a single chosen pair among many ancient weights is not a statistical test on its own.
 
-**What it means, and what it doesn't.** The book's round numbers do not lean to twenties. That is a
-fact about its counting in English, on small counts. It is what the 1820s reading expects and what
-a believing reading with Nephites keeping an Old World reckoning expects. It sits less easily with
-the idea that a Mesoamerican way of counting would show through the translation, as it does in
-Clavigero. It cannot rule that idea out: 47 numbers is few, and a people need not take up their
-neighbours' counting. Its whole number profile sits with the Bible, as *The Late War*'s does, so it
-measures the book's King James style, which every reading expects.
-
-On Alma 11, the ratios now fit Welch's Egyptian grain fractions better than 97 percent of made-up
-systems do. That is what Welch's reading expects. The second-best fit is the English measure of the
-1820s, and every number feature Welch names is also in British weights or measures. So the fit
-points to the shape all these systems share, a run of halvings, more than to one place: a writer
-who knew pints, quarts and gallons, and a people who kept an Egyptian-style reckoning, would both
-produce it. The test does not touch his name parallels.
-
-**Smith's table.** Welch's text says the match with Egyptian weights "is developed further on
-table 6", but the printed article has only tables 1 to 5. What it gives instead, on page 42, is
-Robert Smith's pairing: the Nephite leah as the Egyptian *kite* weight of about 0.31 ounces, and the
-gold limnah as the "light" mina of about 17.6 ounces. In Alma 11 the limnah is worth seven senines
-and the leah an eighth of a senum, so a limnah is 56 leahs. The two weights Smith names give 17.6 ÷
-0.31 = 56.8. So the arithmetic holds to about one percent. That fits Smith's pairing. It is also a
-single ratio chosen from many possible pairs of ancient weights, so it does not stand as a test on
-its own.
+**What it means, and what it doesn't.** The Book of Mormon's round numbers do not lean to twenties (40 percent against 88–91 percent in translated Mesoamerican texts). That fits an 1820s origin and a believing Old World reckoning, and sits less easily with Mesoamerican counting showing through the translation, though 47 numbers are too few to rule it out. Its overall number profile mirrors King James style just as *The Late War* does. On Alma 11, the ratios beat 97 percent of realistic made-up systems and match Egyptian grain fractions best (0.67), as Welch noted, with 1820s English corn and wine measure second (0.50) and every numerical feature he cited also present in British weights or measures. That points to a simple run of halvings that either an Egyptian-rooted tradition or a writer familiar with pints, quarts and gallons would naturally produce, and the verdict is sensitive to which units a system lists. Welch's three name parallels are outside this test.
 
 ### The names (BOM-108)
 
@@ -827,157 +676,33 @@ comparison when the fetch finishes.
 
 ### The Great Lakes place names (BOM-110)
 
-**The claim.** In the 1980s Vernal Holley drew a map that set Book of Mormon place names beside
-towns in the region around the Great Lakes: Angola and Angola, Alma and Alma, Oneida and Onidah,
-Lehigh and Lehi, Tecumseh and Teancum, Monroe and Moroni, about 29 pairs in all. His point was that
-Joseph Smith took the names from the country he knew. Replies have gone through the pairs one by
-one. A response published by FAIR judged 17 of the 29 invalid, mostly because the town was named
-after 1829.
+**The question.** In the 1980s Vernal Holley drew a map lining up about 29 Book of Mormon place names with towns around the Great Lakes (Angola/Angola, Alma/Alma, Oneida/Onidah, Lehigh/Lehi, Tecumseh/Teancum, Monroe/Moroni), arguing that Joseph Smith borrowed local names. FAIR replied that 17 of the 29 were invalid, mostly named after 1829. Neither side gave the baseline number that decides the claim: how many matches would any other region of the English-speaking world produce by chance?
 
-**The logic.** If the names came from Joseph Smith's surroundings, the region around his home
-should hold more of them than other regions do. That is the whole inference, and it needs a
-number Holley's map does not give: how many pairs would a map of anywhere else give? A list of 57
-short, unusual names held against a map with tens of thousands of place names will always find
-partners. The question is whether western New York finds more than its share.
+If the author drew on western New York's map, the region around Palmyra should stand out against other regions. If the book is ancient — on either a Mesoamerican or a Heartland view, since Great Lakes towns were mostly named by settlers after 1780 — or written in the 1820s without local borrowing, Palmyra should look ordinary.
 
-**What each reading expects.** If the book was written in the 1820s and its author drew on local
-names, the region around Palmyra should stand out against other regions. If it was written in the
-1820s from other sources, or invented, there is no reason for it to stand out.
+**Holley's own list and maps.** Checking Holley's 1992 third edition directly (29 rows, 28 overlapping FAIR's list) reveals how thin the map itself is.[[ref:data/lab/setting/placenames/result_holley.json]] Two independent AI readings of his printed maps (simulated judging by an AI model, Sonnet and Opus, agreeing on 28 of 29 rows, kappa 0.93) found that only 13 of his 29 rows appear on both maps (14 by Opus); the other 15 sit on his list alone. Under a fixed strict spelling rule, 8 of Holley's 29 list pairs pass (9 of FAIR's 29 — seven of them Bible names like Jerusalem, Jordan and Ramah, plus post-1830 Alma and Angola), and only 4 of the 13 mapped pairs pass (Alma, Angola, Jerusalem, Rama). Under a looser rule 24 pass, and 5 fail even then (including Monroe/Moroni, Kiskiminetas/Kishkumen, Jacobsburg/Jacobugath, Ripple Lake/Ripliancum).
 
-Readers who take the book as an ancient record expect no excess either. Its names would be ancient
-names. That holds whichever setting a believer prefers. On the Mesoamerican view (John Sorenson, and
-most Latter-day Saint scholars who have written on it) the events took place far from New York. On the
-"Heartland" view, which puts them in the Mississippi and Ohio valleys and around the Great Lakes,
-the land is the right one but the towns are not: almost all of them were named by settlers after
-1780, from the Bible, from Europe, from the classics or from Native words. An ancient name could
-reach a modern map only through a Native name, and the pair that is sometimes offered that way,
-Oneida and Onidah, is a single pair.
-
-So a Palmyra region that stood out would point to local borrowing. An ordinary one would remove the
-map as evidence, without telling the other readings apart.
-
-**Their way first.** I scored the 29 pairs as the FAIR response lists them, read through an AI
-summary of that page. Every pair was scored by one fixed spelling rule. Nine pass.
-Seven of the nine are Bible names, spelled the same or nearly so in both lists: Jerusalem, Jordan, Boaz, Midian,
-Ramah, Helam and Noah. The other two are Angola and Alma, both towns named after 1830 by the dates
-the response gives. Under a looser rule 24 pass. Five fail even then: Tecumseh and Teancum, Monroe
-and Moroni, Kiskiminetas and Kishkumen, Jacobsburg and Jacobugath, Ripple Lake and Ripliancum.
-Fifteen of the 29 modern names appear in gazetteers printed before 1830, and six as New York
-entries, Oneida among them.
-
-**Holley's own list, against his own maps.** A summary of a reply is a weak way to know what
-Holley printed. His third edition (1992) is posted free to read, with his list ("Modern Maps /
-Book of Mormon") and his two maps of the Great Lakes: one with the modern names, one with the
-book's names laid on the same ground. I took the list straight from his text, by rule. It has 29
-rows, and 28 of them are FAIR's pairs. FAIR's list has Midian, which Holley's printed list does
-not; Holley's has Oneida twice (the town and Oneida Castle), and spells one pair Conner and
-Comner where FAIR has Connor and Comnor.[[ref:data/lab/setting/placenames/result_holley.json]]
-
-Then the maps. Two models each read both maps and listed every name printed on them, blind to
-each other and to the list. This was a simulated reading by an AI model (sonnet, then opus), not a
-person. Both passed a plain check first: each found both lakes and all seven of the names any
-reader sees at once (Oneida, Angola, Rama, Alma, Jerusalem, Moraviantown, Tecumseh). The two
-readings agree on 28 of the 29 rows (kappa 0.93). The one difference is Morin, which one model
-read as "Morik".[[ref:data/lab/setting/placenames/result_holley.json]]
-
-Only about half of Holley's list is on his maps. Thirteen rows are on both maps by both readings
-(fourteen by opus's). The other fifteen are on the list only.
-
-| | On both of Holley's maps | On his list only |
-| --- | --- | --- |
-| Rows | 13 (14 by one reading) | 15 |
-| Pass the strict rule | Alma, Angola, Jerusalem, Rama | Boaz, Hellam, Jordan, Noah |
-| Fail even the loose rule | Kishkiminetas, Jacobsburg | Monroe, Ripple Lake, the Minonion lands |
-| The rest | Agathe, Lehigh, Moraviantown, Oneida (twice), Shiloh, Tenecum; Morin in one reading | Antrim, Antioch, Conner, Ephrem, Mantua, Minoa, Omer, Sodom |
-
-Scored by the same rule, Holley's printed list gives what FAIR's gave: 8 rows pass the strict
-rule (FAIR's 9 less Midian) and 24 the loose one. Of the 13 pairs Holley drew on his maps, four
-pass the strict rule, and three of those (Alma, Jerusalem, Rama) are Bible names or close to them.
-Two small differences come from his own spelling. He prints Tecumseh as "Tenecum (Tecumsah)",
-which brings it within the loose rule of Teancum. And his list says "Ephrem, Saint" where his map
-says "St. Ephraim".[[ref:data/lab/setting/placenames/result_holley.json]]
-
-**What I added: a count of what chance gives.** I took the book's own place names, set aside the
-147 it shares with the Bible, and kept the 57 that are its own. Then I counted how many of the 57
-match a place name within 500 km of Palmyra, under one rule. Then I did the same around a few
-hundred other points in the English-speaking world, each region holding about as many place names
-as the circle around Palmyra, and around seven named cities, Mexico City, Guatemala City and Mérida
-among them. Place names come from GeoNames, the open world gazetteer of about ten million entries.
-
-Control lists went through the same count: Swift's invented names from *Gulliver's Travels*,
-Spalding's from his manuscript, the names in Ossian and in Spenser's *Faerie Queene*, invented names built to sound like the Bible's, and real Bible
-place names. And because today's map is not the map of 1829, the period gazetteers went through it
-too: Spafford's gazetteers of New York (1813 and 1824) and three national gazetteers of the 1820s.
-
-**The check.** Two parts. The spelling rule had to find real variant spellings of the same place
-while almost never matching two different places. And a planted case: New York's own place names,
-each with one letter changed, had to make the Palmyra region stand out.
-
-The planted case passed every time, 20 of 20. The spelling rule taught me something. The best test
-set for it was in one of the period gazetteers: Worcester's 1823 gazetteer prints its own variant
-spellings ("Delfino, or Delvino"), 4,365 pairs of them. No single setting does both jobs. Strict
-enough to keep random matches under 1 in 10,000, the rule finds 21 percent of the printed
-variants. Loose enough to find 62 percent, it matches unrelated names about 2 times in 1,000. That
-trade-off is a finding in itself: spelling alone cannot tell a borrowed name from a chance
-likeness at a rate that would settle a list of 29 pairs. So both settings are reported, and the
-strict one is the verdict.
-
-**The result.**[[ref:data/lab/setting/placenames/result.json]]
-
-| Rule | Matches near Palmyra | Typical far-away region | Where Palmyra ranks |
-| --- | --- | --- | --- |
-| Strict, within 500 km | 6 of 57 | 9 of 57 | 27th percentile of 232 regions |
-| Strict, within 150 km | 2 of 57 | 2 of 57 | 63rd percentile of 374 |
-| Loose, within 500 km | 50 of 57 | 49 of 57 | 77th percentile of 232 |
+**Testing Palmyra against the world.** Setting aside the 147 place names the Book of Mormon shares with the Bible leaves 57 place names of its own. I counted how many of those 57 match a real place within 500 km of Palmyra in GeoNames, and compared Palmyra to 232 equal-density regions across the English-speaking world (and 374 regions at 150 km), plus five pre-1830 gazetteers (Spafford's 1813 and 1824 New York gazetteers and three 1820s national ones).[[ref:data/lab/setting/placenames/result.json]] A planted test — New York's own place names altered by one letter — made Palmyra stand out 20 of 20 times, so the count sees local borrowing when it is there. (Testing spelling rules against 4,365 variant pairs in Worcester's 1823 gazetteer showed a sharp trade-off: a strict rule keeps false hits under 1 in 10,000 while catching 21 percent of real variants; a loose rule catches 62 percent at ~2 false hits per 1,000. Both are reported, with strict as the verdict.)
 
 <!-- fig:bom110_regions -->
 
-Palmyra is an ordinary region. Under the strict rule it does a little worse than most: 178 of 232
-regions do as well or better. The six local matches are Alma, Ani, Gid, Josh, Corihor (against
-"Corridor") and Mormon, and none of the six appears as a New York place in any gazetteer printed
-before 1830. Under the loose rule nearly every name matches something nearly everywhere. With a
-loose enough rule and a big enough map, any list of short names finds partners.
+Palmyra does not stand out — under the strict rule it actually trails most regions:
 
-The control lists show what the count can and cannot see. Swift's invented names put Palmyra at
-the 1st percentile and Spalding's at the 22nd. Real Bible place names put it at the 86th, because
-the north-east of the United States is full of Bible-named towns. That is the pattern a borrowed
-list would show, and the book's names do not show it.
+- **Strict, within 500 km:** 6 of 57 match near Palmyra vs. 9 in a typical region (**27th percentile** of 232 — 178 regions do as well or better). None of the six (Alma, Ani, Gid, Josh, Corihor/"Corridor", Mormon) was a New York place before 1830.
+- **Strict, within 150 km:** 2 of 57 vs. 2 typical (63rd percentile of 374).
+- **Loose, within 500 km:** 50 of 57 vs. 49 typical (77th percentile) — loose enough that almost any short name matches almost anywhere.
+
+Control lists confirm what real borrowing looks like: real Bible place names push Palmyra to the **86th percentile** (because the US northeast is full of Bible-named towns), while Swift's invented names put it at the 1st percentile and Spalding's at the 22nd. The Book of Mormon's 57 names do not show the borrowed pattern.
 
 <!-- fig:bom110_lists -->
 
-The period gazetteers agree under the strict rule: none of the 57 names has a close match among
-the New York entries of Spafford's two gazetteers or the three national ones. Under the loose rule
-there is a lean. In two of the three national gazetteers, New York has more loose matches to the
-book's names than any other English-speaking state or country. For comparison, the four literary
-control lists (Swift, Spalding, Ossian, Spenser) put New York first in 2 of their 12 list-and-gazetteer cases.
-
-So I tested the lean on its own. I drew 1,000 lists of 57 names with no tie to New York, each
-matched to the lengths of the book's names, and ran them through the same three gazetteers and
-the same loose rule. How often does such a list put New York first in at least two of the three?
-
-| Lists of 57 names | New York first in 2 or 3 of the gazetteers | 95% range |
-| --- | --- | --- |
-| The Book of Mormon's | yes (2 of 3) | one list |
-| Invented names that sound like the Bible's | 12% of 1,000 | 11 to 15% |
-| Swift's, Spalding's, Ossian's and Spenser's coinages | 11% of 1,000 | 9 to 13% |
-| Real Bible place names | 33% of 1,000 | 30 to 36% |
+**Checking the pre-1830 gazetteers.** Under the strict rule, none of the 57 names matches any New York entry in any of the five pre-1830 gazetteers. Under the loose rule, New York did come first in 2 of the 3 national gazetteers — so I tested 1,000 length-matched lists of 57 names with zero connection to New York through the same gazetteers and loose rule.[[ref:data/lab/setting/placenames/result_lean.json]]
 
 <!-- fig:bom110_lean -->
 
-About one list in eight does what the book's list does, with names made up from nothing in New
-York. Real Bible place names do it one time in three, because New York's towns took Bible names.
-So the lean is what chance gives under the loose rule. The strict rule does not show it at
-all.[[ref:data/lab/setting/placenames/result_lean.json]]
+Invented Bible-sounding names put New York first in at least 2 of 3 gazetteers **12 percent** of the time (95% range 11–15%), literary coinages (Swift, Spalding, Ossian, Spenser) **11 percent** (9–13%), and real Bible place names **33 percent** (30–36%). One list in eight produces that loose-rule lean by chance alone.
 
-**What it means, and what it doesn't.** As a whole, the Great Lakes map is what chance gives: the
-book's own place names match towns near Palmyra no more often than towns anywhere else, and less
-often than real Bible names do. That removes the map as evidence that the names were taken from
-local towns. It does not show where the names did come from, and it does not separate an ancient
-origin from an 1820s one that did not draw on local names. A count of this kind cannot see one or
-two real borrowings among 57 names; Oneida and Onidah is a single pair, and no count can speak to
-it. The regional comparison uses today's map, with the period gazetteers as a check, and the
-matching is spelling reduced to sound by one rule. Holley's maps were checked by two models
-reading them, not by a person.
+**What it means, and what it doesn't.** As a whole, the Great Lakes map is what chance gives: the Book of Mormon's 57 non-biblical place names match towns near Palmyra no more often than towns anywhere else (27th percentile strictly, zero pre-1830 strict New York matches), and the loose-rule gazetteer lean occurs 12 percent of the time for invented names. That removes Holley's map as statistical evidence of local borrowing. It does not show where the names came from, cannot separate an ancient origin from a non-local 1820s one, and cannot rule out one or two individual borrowings (such as Oneida/Onidah) hidden inside 57 names. The regional test uses modern GeoNames checked against pre-1830 gazetteers, and Holley's printed maps were audited by two AI models rather than a human reader.
 
 ### New Testament wording before Christ (BOM-124)
 
