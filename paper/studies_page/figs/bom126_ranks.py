@@ -89,9 +89,11 @@ def _svg(res: dict) -> str:
                     'font-size="11" fill="var(--text-3)">none</text>'
                 )
             else:
+                tip = f"{label}: rank {r:,}"
                 out.append(
-                    f'<circle cx="{xf(r):.1f}" cy="{y:.1f}" r="5" fill="{col}">'
-                    f"<title>{label}: rank {r:,}</title></circle>"
+                    f'<circle class="sq" cx="{xf(r):.1f}" cy="{y:.1f}" r="5" fill="{col}" '
+                    f'tabindex="0" data-tip="{tip}" aria-label="{tip}">'
+                    f"<title>{tip}</title></circle>"
                 )
     out.append("</svg>")
     return "".join(out)

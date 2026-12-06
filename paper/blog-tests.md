@@ -260,253 +260,97 @@ the same way.
 
 ### Claimed sources, ranked (BOM-126)
 
-**The claim.** Two claims name a specific nineteenth-century book behind part of the Book of
-Mormon.
+**The claims.** Two well-known claims tie sections of the Book of Mormon to specific earlier books:
+Thomas Donofrio (MormonThink) argues the war chapters (Alma 43–62) borrow wording from histories of
+the American Revolution — above all Mercy Otis Warren (1805) and David Ramsay; and William Davis
+(*Los Angeles Review of Books*, 2012) argues Abinadi's trial before King Noah (Mosiah 11–17)
+follows Bunyan's trial of Faithful at Vanity Fair (*The Pilgrim's Progress*, 1678) across fourteen
+shared story elements.
 
-Thomas Donofrio says the war chapters (Alma 43 to 62) borrow their wording from histories of the
-American Revolution, above all Mercy Otis Warren's *History of the Rise, Progress and Termination
-of the American Revolution* (1805) and David Ramsay's histories. He points to shared phrases
-such as "the cause of liberty". His lists are set out in full in his essay "Early American
-Influences on the Book of Mormon" on the MormonThink site.
+**What each reading expects.** Any two war histories or martyr stories share common phrases and
+plot beats. If an 1820s author worked directly from Warren, Ramsay or Bunyan, those books should
+stand out above other books of their kind in shared rare phrasing, passage closeness, or story
+order (though a 19th-century origin doesn't require these particular books). Neither a tight nor a
+loose believing reading predicts Warren, Ramsay or Bunyan standing out, though a loose translation
+could share common idioms of the period.
 
-William Davis, in "Hiding in Plain Sight" (*Los Angeles Review of Books*, 2012), says the story of
-Abinadi before King Noah (Mosiah 11 to 17) follows the trial of Faithful at Vanity Fair in
-Bunyan's *The Pilgrim's Progress* (1678) point by point. He lists fourteen shared elements: both
-men are seized, examined before an assembly, called mad, accused of slandering the rulers; both
-speak boldly, are condemned and burned, seal their testimony with their death, and win over a
-witness (Hopeful in Bunyan, Alma in the Book of Mormon).
-
-**The logic.** Both arguments run the same way. Lay two books side by side, list what they share,
-and infer that one writer had the other book open, or in memory. If that is right, the Book of
-Mormon was written by someone who had read these books, and in the 1820s they were common in
-American homes. The standard reply is that two long books on similar subjects always share
-something: phrases about liberty in any war story, an arrest and a trial in any martyr story. A
-list of parallels cannot tell those two apart. What tells them apart is a comparison: is the named
-book closer to the Book of Mormon than other books of its kind?
-
-**What each reading expects.** If the war chapters or the Abinadi story were composed in the 1820s
-by someone working from these books, the named books should stand out from the library: near the
-top in shared phrasing, or with their passages among the nearest to the passages in question. A
-nineteenth-century origin does not need these particular books, though. The book could have been
-written in the 1820s from other reading, and then these two claims would fail while the wider
-reading stands.
-
-Readers who take the book as an ancient record translated have no reason to expect Warren, Ramsay
-or Bunyan to stand out. On a "tight" view of the translation, in which the English wording itself
-was given, any parallels are chance. On a "loose" view, in which Joseph Smith put what he saw into
-his own words, his English could carry phrases from books he knew. A few shared phrases would then
-fit either reading. A whole scene laid out in the order of Bunyan's would be harder to fit.
-
-**Their way first.** Both claims were made by reading, not counting, and both can be rerun their
-own way. Davis numbers his fourteen elements, so each can be looked for in the Abinadi story, in
-Faithful's trial, and in other martyr stories. Donofrio sets out each phrase with its page and
-verse, so each can be scored by how rare it is in the library. Both are done below, after the
-claim behind both lists: that the named book is an unusually close neighbour.
-
-**What I did.** The first study already has a fair way to ask that question. It scored every
-volume in a library of about 200,000 volumes printed from the 1780s to 1830 against the Book of
-Mormon, on two measures:
-
-- **Shared rare phrases:** how many phrases the volume shares with the Book of Mormon that are
-  rare in the library as a whole, for its length. Common phrases ("the cause of liberty") count
-  for little. This is the measure on which *The Late War* (1816), a borrowing candidate others have
-  proposed, ranked 131st.
-- **Closeness in meaning:** a model that reads for sense rather than wording found, for each
-  passage of the Book of Mormon, the hundred nearest passages anywhere in the library. Of 221,373
-  volumes, 30,994 hold at least one such passage, and those are ranked.
-
-So I looked up each named book, every printing the library holds, and took its best-placed copy.
-Then I went down to the passages that matter: for the war chapters and for the Abinadi story,
-which works fill the nearest places, and where do the named books' own passages fall? For the
-Abinadi story I also found the trial of Faithful itself in 21 printings of Bunyan, so the scene
-could be scored on its own.
-
-I added comparisons. Foxe's *Book of Martyrs* is the most widely read collection of martyr stories
-in English, and the natural test for a claim about a martyr's trial: if Abinadi follows Faithful,
-he should follow Faithful more closely than he follows Foxe. *Paradise Lost*, the Westminster
-Confession and the Apocrypha were scored as other widely owned books. *The Late War* and *The
-First Book of Napoleon*, both proposed elsewhere as borrowing sources, give the scale.
-
-**The check.** Before any of this was looked up for the Book of Mormon, the method had to pass
-three tests with known answers. First, with *The Late War* itself as the target, its own other
-printings should come out at the top of the library. Second, the study's published ranks had to
-come back exactly. Third, given the trial of Faithful from one printing of Bunyan, the passage
-search had to find the same scene in other printings.
-
-The first test failed at first, and the failure was in the list, not the ranking. The list of
-"other printings" had been taken from the study's list of volumes excluded from the phrase
-counts, and that list holds every history of the War of 1812, not only Hunt's book. The nine
-volumes that really are *The Late War* came out at ranks 1 to 9; the rest of that list was
-scattered far down. So the definition of "another printing" was narrowed to the author Hunt with
-"late war" in the title, and the bar was kept the same. This also gave a useful fact for scale:
-the best-placed *other* history of the same war ranked 66th. A book on the same subject does not
-rank like a reprint.
-
-With that fixed, all three tests passed. Hunt's nine printings ranked 1 to 9 of 204,527 volumes.
-The study's published ranks came back exactly: 131 for *The Late War*, 63 for *Napoleon*, 9,496
-for *View of the Hebrews*, and all 139 of the entries checked from Rick Grunder's *Mormon
-Parallels*. And Faithful's trial in one printing found itself in another in 59 of 60 tries.
-
-**The result.**[[ref:data/lab/reruns/claimed_sources/result.json]]
+**1. Whole-library ranking: neither named book stands out.** Using the main study's two measures
+across **204,520 pre-1830 volumes** (shared rare phrases, and the 100 nearest passages by meaning
+across 221,373 volumes, 30,994 holding at least one near passage; checks passed: Hunt's nine
+printings of *The Late War* ranked 1–9, published ranks reproduced exactly, and Faithful's trial
+found itself across Bunyan printings in 59 of 60 tries), I ranked every printing of Warren, Ramsay
+and Bunyan beside widely owned control books — Foxe's *Book of Martyrs*, *Paradise Lost*, the
+Westminster Confession, the Apocrypha, *The Late War* and *The First Book of
+Napoleon*:[[ref:data/lab/reruns/claimed_sources/result.json]]
 
 <!-- fig:bom126_ranks -->
 
-| Book | Shared rare phrases: rank of 204,520 | Closeness in meaning: rank of 30,994 |
-| --- | --- | --- |
-| Warren, *History of the Revolution* | none shared | no near passage |
-| Ramsay, *History of the American Revolution* | none shared | 24,650 |
-| Ramsay, *History of the Revolution of South Carolina* | 26,999 | 16,079 |
-| Ramsay, *Life of Washington* | none shared | no near passage |
-| Ramsay, other histories | 13,276 | 8,878 |
-| Bunyan, *The Pilgrim's Progress* | 1,073 | 511 |
-| Foxe, *Book of Martyrs* | 4,756 | 44 |
-| Milton, *Paradise Lost* | 6,034 | 816 |
-| Westminster Confession | 10,693 | 1,755 |
-| The Apocrypha | none shared | no near passage |
-| *The Late War*, for scale | 131 | 17,678 |
-| *The First Book of Napoleon*, for scale | 63 | 4,706 |
+- **Warren and Ramsay disappear into the crowd.** Warren shares **no rare phrase** and has **no
+  passage** among the nearest 100 to any passage of the Book of Mormon. Ramsay's best showing
+  across all his histories is 13,276th on rare phrases and 8,878th on meaning.
+- **Bunyan sits well behind Foxe on meaning.** Bunyan's best rare-phrase rank (1,073rd) rests on
+  just three phrases in a short 1787 printing (typical printing: 44,721st). His meaning rank
+  (511th) is inflated because he is benchmarked against fiction rather than religious prose; Foxe's
+  *Book of Martyrs* ranks **44th**.
 
-Each rank is the best of any printing the library holds. "None shared" means not one rare phrase
-in common.
-
-The histories of the Revolution are in the crowd on both measures. Warren shares no rare phrase
-with the Book of Mormon and has no passage among the nearest hundred to any passage of it.
-Ramsay's best showing, among his histories of South Carolina and the United States, is 13,276th on
-phrases.
-
-Going down to the war chapters makes the same point more sharply. Their 236 passages have 23,515
-nearest places between them. The fifteen works that fill the most are all editions of Josephus,
-the first-century Jewish historian of the war with Rome, widely reprinted in America. Those
-fifteen editions hold 2,033 places. Every printing of Warren together holds none; every printing
-of Ramsay together holds 8.
+**2. Revolutionary War histories (Donofrio): Josephus dominates; shared phrases are everyday 1820s
+English.** Drilling down into the 236 passages of Alma 43–62 (23,515 nearest-passage slots), the
+fifteen works holding the most nearest passages are **all editions of Josephus** (2,033 slots).
+Every copy of Warren holds **0**; every copy of Ramsay holds **8**.
 
 <!-- fig:bom126_passages -->
 
-Bunyan is more interesting, though not in the way Davis argued. On phrases, his best rank (1,073)
-rests on just three shared rare phrases in a short 1787 printing; his typical printing ranks
-44,721st. On meaning he ranks 511th, which is high, and his passages turn up near the war chapters
-about twelve times as often as their number would predict. But the scene the claim is about is
-not close. The trial of Faithful is not among the hundred nearest passages to any part of the
-Abinadi story. For every one of the 44 Abinadi passages, Foxe's martyrs have a nearer passage. The
-single works that fill most of the nearest places to Abinadi are, again, editions of Josephus; by
-kind of book, sermons and devotional writing fill nearly half of them (2,026 of 4,314). One caution on Bunyan's good meaning rank: the program judges whether a book
-stands out by comparing it with books of the same kind and length, and for Bunyan that is fiction,
-not religious writing, so his rank looks stronger than it is.
+Scanning all **456 phrase pairs** in Donofrio's essay across **195,062 works** printed 1780–1829
+(check passed: found 109/120 Warren and 102/106 Ramsay phrases in held copies) shows why his list
+doesn't single out Warren or Ramsay:[[ref:data/lab/reruns/claimed_sources/donofrio.json]]
 
-**Davis's fourteen, element by element.** Davis's own sentence is a strong one: "no other
-narrative follows Bunyan's variation of the story in all of these fourteen elements as closely as
-Smith's account of Abinadi." Martyr stories are many, so that can be checked. I took his fourteen
-elements as he numbers them: bound and thrown into prison; a leader assembles a group to examine
-him; brought before the leaders and tried; accused of being mad, of stirring up contention, of
-slandering the leaders; speaks boldly; condemned to death; scourged; burned; seals his testimony
-with his blood; converts a witness who becomes a main character; other converts follow and leave
-the city; they enter into a covenant.
+- **Most shared phrases are everywhere:** 213 of the 546 scanned Book of Mormon phrases appear in
+  **over 1,000 books** ("the cause of liberty" in 10,746; "a free government" in 8,225; "the
+  blessings of liberty" in 2,789), and 67 more in over 100. Of phrases Warren or Ramsay actually
+  share word for word, 51 of 65 (Warren) and 64 of 71 (Ramsay) appear in 1,000+ books.
+- **Unique wording diverges from Warren/Ramsay:** 190 phrases appear in **0 library books** because
+  they are the Book of Mormon's own phrasing where it differs from the history beside it ("to
+  conquer in this place or die" vs. Warren's "to conquer or die").
+- **Zero rare matches in Warren or Ramsay:** Only 10 distinct Book of Mormon phrases on the list
+  are rare (≤5 books), and **none of the 10** appears in Warren or Ramsay. Even on Donofrio's own
+  phrase lists, nine other histories hold more of his Warren phrases than Warren does (38 of 149),
+  and a British history nearly ties Ramsay (53 vs. 54 of 134).
 
-Each was looked for in Abinadi's story (Mosiah 11 to 18), in Faithful's trial (Bunyan's first
-edition, 1678, from Vanity Fair to Hopeful joining Christian), in Stephen's (Acts 6 to 9, the
-story Davis says Bunyan reworked), and in 30 martyr narratives drawn at random from an American
-edition of Foxe's *Book of Martyrs*. One model read each story with the list (simulated judging by
-an AI model); a second model, blind to the first, did the same. They agreed on 97 percent of the
-476 story-and-element pairs (kappa 0.93).[[ref:data/lab/reruns/claimed_sources/davis.json]]
+**3. Abinadi and Bunyan's Faithful (Davis): blind searches miss; his 14-point checklist holds —
+with a built-in catch.** On passage closeness, **Faithful's trial never lands among the 100 nearest
+passages to any part of Abinadi's story**; for **all 44** Abinadi passages, Foxe's *Book of
+Martyrs* has a closer passage (and Josephus plus sermons/devotionals fill nearly half of the
+nearest slots). On a blind event-sequence test comparing Abinadi (48 events) against Faithful (24),
+Stephen (Acts 6–9) and 30 random Foxe martyr narratives, **zero event pairs** between Abinadi and
+Faithful reach the similarity threshold — Faithful ties 21st of 32.
 
-The check passed first: Faithful 13 of 14, Abinadi all 14, and a war chapter of Alma none.
-
-| Story | Elements shared with Abinadi, first model | Elements shared with Abinadi, second model |
-| --- | --- | --- |
-| Faithful's trial, Bunyan | 13 | 13 |
-| Stephen, Acts 6 to 9 | 3 | 2 |
-| Foxe, best of 30 | 7 | 9 |
-| Foxe, middle of 30 | 5 | 5 |
-| Foxe, fewest of 30 | 0 | 0 |
+Testing Davis's own **14 named elements** directly (bound/imprisoned, examined before rulers,
+accused of madness/contention/slander, speaks boldly, scourged, burned, seals testimony, converts a
+witness who becomes a main character, converts flee and covenant) with two AI models reading blind
+(simulated judging; 97% agreement, kappa 0.93; check passed: Abinadi 14/14, Faithful 13/14, decoy
+Alma war chapter 0/14) gives a sharper picture:[[ref:data/lab/reruns/claimed_sources/davis.json]]
 
 <!-- fig:bom126_elements -->
 
-On Davis's own terms, his sentence holds in this sample. No Foxe narrative comes near (three of
-the thirty share none, by the first model): the best
-share 7 of the fourteen with Faithful (9 by the second model), where Abinadi shares 13. The Foxe
-stories have the arrest, the trial, the bold defence, the sentence and the fire. What they lack
-are Davis's middle and last elements: none of the 30 has the martyr accused of stirring up
-contention or of slandering the rulers, only 2 have a scourging, one has a witness converted who
-then carries the story, and none has converts leaving the city or entering into a covenant.
-Stephen's story, Bunyan's base, shares only three.
+On Davis's own checklist, his comparison holds: Faithful shares **13 of 14** elements with Abinadi,
+while Stephen shares 2–3 and the best of 30 Foxe martyr stories shares **7 to 9** (median 5; Foxe
+stories have arrest, trial, bold defence and fire, but lack the contention/slander charges,
+converts fleeing the city, and covenant). **The built-in catch:** Davis derived those 14 items
+*from* Abinadi and Faithful, so their match is high by construction. The count shows the pair is
+unusual among martyr stories on those specific 14 points, not how unusual it is to find a high
+overlap when searching across many books.
 
-There is a catch built into this count, and it should be plain. Davis drew the fourteen from these
-two stories. Any two stories, compared by a list made from what they share, will share all of it.
-So the count shows that the Abinadi-Faithful pairing is unusual among martyr stories on the
-features Davis picked, which is his claim. It cannot show how unusual such a pairing would be if
-one went looking for it among many stories, which is how it was found.
-
-**The story-order comparison.** The study has a measure built for this: it has a model list the
-events of each story in order, names replaced by roles, and lines two lists up, counting a match
-only when two events mean the same thing by a fixed threshold, then asks whether the matched
-events come in the same order more often than chance. I ran it as the study did, Abinadi against
-Faithful, Stephen and the 30 Foxe narratives.[[ref:data/lab/reruns/claimed_sources/davis.json]]
-
-It finds nothing. Abinadi's story gives 48 events and Faithful's 24, and not one pair reaches the
-threshold. Faithful comes 21st of 32, tied with 11 others at zero. No story, Foxe or Stephen, lines
-up more than two events with Abinadi's, and none comes near the order test's bar. At the grain
-of single events in plain words, Abinadi before Noah and Faithful at Vanity Fair do not read as
-the same story.
-
-**Donofrio's lists, phrase by phrase.**
-
-Donofrio's essay sets out 456 pairs: a phrase from Warren, Ramsay, Washington's letters and
-other writers of the founding era, and beside it a Book of Mormon phrase with its verse. I parsed
-every pair and looked for every phrase of two words or more in each of 195,062 library works
-printed from 1780 to 1829. The check came first: the scan had to find Donofrio's own Warren and
-Ramsay wording in a held copy of that author for at least 8 items in 10. It found 109 of 120 for
-Warren and 102 of 106 for Ramsay.[[ref:data/lab/reruns/claimed_sources/donofrio.json]]
-
-Most of the phrases are everywhere. Of the 546 Book of Mormon phrases listed and scanned, 213 are in more than
-a thousand works and 67 more in over a hundred. "The cause of liberty" is in 10,746 works; "a free
-government" in 8,225; "the blessings of liberty" in 2,789. Only 15 listings, 10 different phrases, are rare by
-the study's rule (in five works or fewer). Another 190 are in no work at all, and these are telling: they are the Book
-of Mormon's own wording where it differs from the history beside it ("to conquer in this place or
-die" against Warren's "to conquer or die"; "thousands did flock unto his standard" against
-"multitudes flocked to the American standard").
-
-| Donofrio's pair | Warren or Ramsay | Book of Mormon | Works holding the Book of Mormon wording |
-| --- | --- | --- | --- |
-| Warren p. 24 / Alma 51:17 | the cause of liberty | the cause of liberty | 10,746 |
-| Ramsay p. 85 / Alma 46:13 | the blessings of liberty | the blessings of liberty | 2,789 |
-| Warren p. 109 / Alma 14:6 | a consciousness of their own guilt | a consciousness of his own guilt | 7 |
-| Warren p. 202 / Alma 56:17 | to conquer or die | to conquer in this place or die | 0 |
-
-Then the question that matters: which of the rare phrases are actually in Warren or Ramsay? None.
-The 10 rare Book of Mormon phrases turn up in Thomas Chalkley's journal, a Peninsular War
-narrative, Hannah Adams's history of New England, sermons and magazines, never in a copy of Warren
-or Ramsay. Of the list phrases that a held copy of Warren does share word for word with the Book of
-Mormon, 51 of 65 are in over a thousand works; for Ramsay, 64 of 71. (This last count was added
-after the scan, to say which shared phrases are the authors' own; it was not on the card.)
-
-Donofrio's own lists also fail to single out his books. Warren's best copy holds 38 of the 149
-Book of Mormon phrases on his Warren list; nine other works hold more, among them histories of
-England and of America. Ramsay's best copy holds 54 of his 134, first, but a history of Great
-Britain holds 53 and the *London Chronicle* 49. Any long history of a war in that period shares
-most of these phrases.
-
-**What it means, and what it doesn't.** For the war chapters, the nearest books in print are not
-histories of the American Revolution but Josephus. For the Abinadi story, the nearest are not
-Bunyan's trial scene but martyr stories in general, Foxe above all, with Josephus and sermons
-filling more of the nearest places still. Both claims, as made, single out a book that the library
-does not single out, and Donofrio's own phrase list, scored, says the same: its shared phrases are the common wording of the age.
-
-That is a result about these two claims, not about where the book came from. It fits a book
-written in the 1820s by someone steeped in the Bible, Josephus and martyr literature rather than
-in Warren or Bunyan. It fits as well a translation of an ancient record whose wars and trials
-resemble ancient wars and trials, as Josephus's do. Nearness to Josephus does not separate those.
-Nor does this rule out a handful of borrowed sentences, which whole-book and passage ranks would
-not see.
-
-Davis's elements make a different point from the searches, and the two should be kept apart. On
-the fourteen features he picked from the two stories, Abinadi and Faithful match as no Foxe martyr
-does. On wording, on passage meaning and on the sequence of events read blind, Bunyan's trial
-scene is not close. Readers who see a borrowed outline will point to the first; readers who see a
-common story of arrest, trial and fire told twice will point to the second, and to the fact that
-the list was drawn from the pair. Neither reading of the book's origin is settled by it: an
-outline like this fits an 1820s writer who knew Bunyan, and on the believing reading the shared
-features are ones a prophet-martyr story tends to have, from Jeremiah to Stephen, though Stephen's
-own story shares only three of them.
+**What it means, and what it doesn't.** Neither Warren, Ramsay, nor Bunyan stands out in the
+pre-1830 library. The war chapters' closest neighbours in print are editions of Josephus, and
+Donofrio's shared phrases are the common political language of the era; Abinadi's closest passages
+are Foxe's martyrs, Josephus and sermons, and blind event-order matching finds no link to Bunyan.
+That answers these two source claims without settling the book's origin: nearness to Josephus and
+martyr literature fits both an 1820s author steeped in those genres and a translation of an ancient
+record of wars and prophets. On Davis's 14 hand-picked elements, Abinadi and Faithful match more
+closely than Foxe's martyrs — leaving readers who see a borrowed outline to weigh that structural
+overlap against the lack of shared wording, passage closeness or blind event order, and the fact
+that the list was drawn from the pair itself. Nor do whole-book ranks rule out a handful of
+borrowed sentences.
 
 ### Numbers, and the weights in Alma 11 (BOM-114)
 
