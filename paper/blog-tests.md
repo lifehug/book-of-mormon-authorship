@@ -2408,505 +2408,147 @@ hellfire rate do not mirror the anti-Universalist preachers Vogel quotes.
 
 ### Chiasmus, with something to compare it to (BOM-107)
 
-**The claim.** A chiasm says things and then says them again in reverse order: A, B, C, then C,
-B, A. Matthew 10:39 is a short one: "He that findeth his life shall lose it: and he that loseth
-his life for my sake shall find it." Bible scholars have long described the form as a feature of
-Hebrew writing. In 1967 John Welch, then a young missionary, noticed chiasms in the Book of
-Mormon, and published them in 1969 ("Chiasmus in the Book of Mormon", *BYU Studies* 10/1). The
-best known is Alma 36, a whole chapter he reads as one large chiasm.
+**The claim.** A chiasm repeats ideas or words in reverse order (A, B, C, C, B, A — like Matthew
+10:39). John Welch (1969, *BYU Studies*) pointed to Hebrew-style chiasms in the Book of Mormon —
+above all Alma 36 — arguing Joseph Smith was unlikely to know the form in 1829. Boyd and Farrell
+Edwards (2004, *BYU Studies*) computed a 0.00018 chance probability for Alma 36's eight elements
+(their arithmetic reproduces within 8%, though their opportunity counts can't be independently
+derived). Critics reply that chiasms arise by chance in repetitive prose or by imitating the King
+James Bible. Nobody had measured the base rate across ordinary books.
 
-**The logic.** Chiasmus is a Hebrew way of building a passage. The Book of Mormon says its first
-writers came from Jerusalem. Joseph Smith, Welch argued, was unlikely to have known of the form:
-in 1829 it had been described in English only in a few specialist books, such as John Jebb's of
-1820 and Thomas Boys's of 1824. So elaborate chiasms in the book would point to writers trained in
-the Hebrew tradition.
+**What each reading expects.** A believing reading with a *tight* translation predicts more verbal
+chiasmus than ordinary 1800s prose (a *loose* translation could preserve mirrored ideas without
+repeating the same English words). An *1820s reading* predicts chiasmus at the level of ordinary
+prose or Bible-style imitations.
 
-The reply has always been that chiasms turn up anywhere if you look, especially in repetitive
-writing, and that someone steeped in the King James Bible could pick up its patterns without
-knowing their name. Boyd and Farrell Edwards, two physicists, put a number on the first point in
-2004 ("Does Chiasmus Appear in the Book of Mormon by Chance?", *BYU Studies* 43/2). For a chiasm
-of a given number of elements, they computed the chance of that order arising by accident. For
-Alma 36, with eight elements, they gave 0.00018. They argued the number shows design, not that it
-shows ancient origin. What nobody had measured was how often chiasms of this kind occur in
-ordinary books.
-
-**What each reading expects.** For Latter-day Saints, the book's writers were Hebrew in
-background, so they would build passages this way, and the book should hold more chiasmus than an
-ordinary English book of its time, perhaps as much as the Bible. How much survives into English
-depends on the translation. A "tight" translation that keeps word order would keep the mirror
-pattern in the repeated words. A "loose" one might keep the ideas in mirror order while changing
-the words.
-
-For readers who take the book as written in the 1820s, chiasms in it would come from imitating the
-Bible's style, on purpose or not, or from chance in a repetitive text. The book should then hold
-about as much as other books of its time, or as much as other imitations of the Bible.
-
-**Their way first.** Welch's chiasms are found by reading, judging which ideas match. There is no
-rule to rerun. The Edwards formula can be checked. Their program is no longer online, so I worked
-backwards: their published chances for Alma 36 and Leviticus 24 each imply how many
-"opportunities" for a chance chiasm they counted (365 and 338). One number reproduces both within
-8 percent. Their arithmetic holds together, but how they counted the opportunities cannot be
-reproduced from what they published.
-
-**What I added.** One fixed rule, run on everything. Reduce the text to its content words (leaving
-out small words like "the" and "and"). Around every point in the text, count how many words repeat
-in mirror order going outward, each word exactly twice, once on each side, within a window of 40
-content words each side. Three or more levels is a chiasm. Then run the same rule on the Book of
-Mormon, the King James Bible, 360 library books of 1650 to 1830, 120 translations, 25 Bible-style
-books and Joseph Smith's other texts.
-
-A more repetitive text will throw up more chance chiasms, so each text needs its own baseline. The
-plan was to compare each text with a shuffled copy of itself.
-
-**The check.** Three parts, before the Book of Mormon was counted. Find at least 4 of 5 well-known
-Bible chiasms (in Leviticus, Genesis, Matthew, Isaiah and Mark). Find at least 90 percent of
-chiasms planted in ordinary prose. And on ordinary library prose, don't fire much above the
-baseline (at most 1.25 times).
-
-**What failed, and what changed.** It failed twice, and both fixes came before the book was
-counted.
-
-First it found only 2 of the 5 Bible chiasms. Two faults explained the misses. Short words kept
-their endings, so "lose" did not match "loseth". And a chiasm's span was measured to the wrong
-word, so every famous case seemed to spill outside its own passage. Both were fixed. The
-one-word-twice rule was kept, because with those fixes it found 4 of 5. The miss is Mark 2:27
-("The sabbath was made for man, and not man for the sabbath"), where the next verse says
-"sabbath" and "man" a third time.
-
-Then the plain-prose part failed: ordinary books came out at 1.30 times their shuffled copies,
-over the bar. The reason is that shuffling sentences also breaks the way ordinary prose echoes a
-word in the next sentence or two, so any real text beats its own shuffle. The shuffle was not a
-fair baseline. It was replaced with a better one: count the same repeated words at the same
-distances, but in plain repeated order (A, B, C, A, B, C). For any set of repeated words, mirror
-order and plain order are equally likely unless the writer prefers one. That control keeps a
-text's repetitiveness exactly and changes only the order. Its bar was set before its number was
-seen. Ordinary prose came out at 0.95, and the check passed: 4 of 5 Bible chiasms, 300 of 300
-planted ones.
-
-**The result.**
-
-| Text | Chiasms per 10,000 words |
-| --- | --- |
-| Book of Mormon | 34.8 |
-| King James Bible | 36.5 |
-| Library books (360) | 34.7 |
-| Translations (120) | 36.6 |
-| Bible-style books (25) | 37.3 |
-| Joseph Smith's other texts (revelations, Bible revision, letters; 12) | 37.1 |
-
-The Book of Mormon sits in the middle of the library, at the 48th percentile.[[ref:data/lab/reruns/chiasmus/result.json]]
-
-The plain-order comparison is the sharper test. If a writer used mirror order on purpose, mirror
-order should beat plain order. In the Book of Mormon, mirror order comes out at 0.89 of plain
-order. In the King James Bible it is 0.94, and in the library 0.95. Nothing is above 1. The book's
-figure is lower than 80 percent of library books. It is about the same with the quoted Bible
-chapters taken out (0.88).[[ref:data/lab/reruns/chiasmus/result.json]]
+**1. Whole-book count: no higher than ordinary books — and neither is the Bible.** Counting
+3+-level mirror runs of content words (each word appearing once on each side within 40 content
+words; check passed after stemming and replacing a biased shuffle baseline with plain repeated
+order A-B-C-A-B-C: 4/5 textbook Bible chiasms, 300/300 planted, ordinary prose 0.95) across 360
+books of 1650–1830, 120 translations, 25 Bible-style imitations and Joseph Smith's other
+texts:[[ref:data/lab/reruns/chiasmus/result.json]]
 
 <!-- fig:bom107_rates -->
 
-**Alma 36.** By this rule, in a tight window of 15 content words each side, its deepest mirror run
-is 5 levels, and none of 300 library passages of the same length goes as deep. But the same
-chapter read in plain order reaches 6. It is a very repetitive chapter, in both directions. At the
-widest window, 400 content words each side, the rule finds Edwards's eight levels, and 24 percent
-of library passages of the same length go as deep.[[ref:data/lab/reruns/chiasmus/result.json]] Odds computed for one passage, with no rate
-from other books beside them, are not a guide to how rare it is.
+- **Dead center of ordinary prose:** The Book of Mormon averages **34.8** per 10,000 words (48th
+  percentile of 360 library books at 34.7), beside the King James Bible (36.5), translations
+  (36.6), Bible-style books (37.3) and Joseph Smith's other texts (37.1).
+- **No preference for mirror order over plain repetition:** Mirror runs occur at **0.89** of plain
+  A-B-C-A-B-C order in the Book of Mormon (0.88 without Bible quotes; lower than 80% of library
+  books), 0.94 in the King James Bible, and 0.95 in ordinary prose.
+
+**2. Alma 36 and 360 published chiasms, with real base rates.** Scoring Alma 36 and every
+passage-level chiasm listed in Welch (1969, 1995, 2002) and Donald Parry (2007 index of 360; 2020)
+against 300 ordinary library passages of the exact same
+length:[[ref:data/lab/reruns/chiasmus/published.json]]
 
 <!-- fig:bom107_alma36 -->
-
-**The published chiasms, each with a base rate.** The count above is for the whole book. The
-chiasms people actually point to are particular passages, found by reading. So I typed up every
-passage-level chiasm in four published sources: Welch's 1969 article, his 1995 criteria paper,
-his chapter in *Echoes and Evidences* (2002), and Parry's chapter in *Preserved in Translation*
-(2020). That gave 13 Book of Mormon passages and 23 from the Bible. Then I added Parry's whole
-index: his *Poetic Parallelisms in the Book of Mormon* (2007) lists 360 chiasms. Each passage
-was found in the 1830 text by its opening and closing words (106 of Parry's, too short or too
-changed to find that way, were read from the 1920 edition instead). Each was scored by the same
-rule, and set beside 300 library passages of exactly its length: how many of them go as deep?
-Welch's whole-book outline of Mosiah was left out; no window of the rule can hold a book.[[ref:data/lab/reruns/chiasmus/published.json]]
-
-If a published chiasm were no more patterned in its words than any passage of its length, about
-1 in 20 would come out rarer than 95 percent of the library passages. Far more do:
-
-| Group | Passages | Rarer than 95% of library passages | Mirror deeper than plain order | Plain order deeper than mirror |
-| --- | --- | --- | --- | --- |
-| Book of Mormon: Welch's and Parry's chosen examples | 13 | 6 | 5 | 2 |
-| Book of Mormon: Parry's whole index | 360 | 109 | 97 | 109 |
-| Bible: the same authors' examples | 23 | 11 | 10 | 0 |
-
 <!-- fig:bom107_published -->
 
-So the hand-found chiasms are not chance passages: by repeated words alone, about a third of
-Parry's and half of the chosen ones are rarer than 95 percent of ordinary passages of their
-length.[[ref:data/lab/reruns/chiasmus/published.json]] But part of that is repetition rather than
-mirror order. Of the 109 of Parry's passages that are rare, 64 are just as rare when the same words
-are read in plain order. And across his whole index, as many passages repeat more deeply in plain
-order as in mirror order (109 against 97). The Bible examples differ: in 10 their mirror run goes
-deeper than plain order, and in none the other way. They are mostly short sayings, though (a
-median of 10 content words, against Parry's 25), where a plain-order run has little room.[[ref:data/lab/reruns/chiasmus/published.json]]
+- **Alma 36:** At a tight 15-word window, its 5-level mirror run beats all 300 library passages —
+  yet plain forward order reaches **6 levels** (it is extraordinarily repetitive in *both*
+  directions). At a wide 400-word window where the rule finds Edwards's 8 levels, **24%–28%** of
+  ordinary library passages of the same length also reach 8 levels.
+- **Published chiasms:** About a third of Parry's 360 (**109**) and half of Welch/Parry's 13
+  showcase examples (**6**) are rarer than 95% of same-length library passages — proving they are
+  not ordinary prose (some like Mosiah 2:5–6 hit 0% in the library and Helaman 6:10 hits 0.3%).
+  Yet **64 of Parry's 109** rare passages are just as rare in plain forward order, and across all
+  360, plain order runs deeper slightly *more* often than mirror order (**109 vs. 97**). On 23
+  short Bible examples (median 10 content words vs. Parry's 25), mirror beats plain 10–0 (though
+  10 of 23 are conceptual rather than word-repeating and score 0 under this rule).
 
-Side by side, a few of the passages, with the share of library passages of the same length that
-go as deep:
+**3. Two published tight-chiasmus detectors (A-B-B-A within 30 words).** Porting Dubremetz & Nivre
+(2015) and Schneider et al. (2021, scored on Dubremetz & Nivre's word-repeating candidates; checks
+passed at AUC 0.91 and 0.98) places the Book of Mormon **between ordinary prose and the King James
+Bible** (below the 97.5th-percentile bar for setting the book
+apart):[[ref:data/lab/reruns/chiasmus/detectors.json]]
 
-| Passage | Levels as published | Deepest mirror run by the rule | Library passages as deep |
+| Text | Dubremetz–Nivre (per 10,000w) | Schneider on same candidates (per 10,000w) | Library percentile |
 | --- | --- | --- | --- |
-| Mosiah 2:5-6 (Parry) | 4 | 4 | 0% |
-| Helaman 6:10 (Welch) | 5 | 4 | 0.3% |
-| 1 Nephi 15:9-11 (Welch) | 4 | 3 | 1.3% |
-| Mosiah 3:18-19 (Welch; Parry) | 7; 6 | 3 | 4.3% |
-| Alma 36 (Welch) | 10 | 8 | 28% |
-| Alma 41:13-15 (Welch) | 5 | 2 | 44% |
-| Isaiah 60:1-3 (Welch; Parry) | 7 | 4 | 0% |
-| Genesis 7:21-23 (Welch) | 9 | 3 | 3.7% |
-| Psalm 58 (Welch) | 9 | 3 | 52% |
+| **Book of Mormon** | **0.71** | **3.17** | 81st / 92nd |
+| King James Bible | 1.52 | 3.42 | 96th / 94th |
+| 360 library books / 25 Bible-style books | 0.29 / 0.34 | 1.25 / 1.19 | — |
+| Joseph Smith's other texts (12; driven by 2 texts) | 5.36 | 4.78 | — |
 
-Some of the most cited chiasms are not rare by this measure: Alma 36, as a whole chapter, and
-Alma 41's list of pairs, where the reversal is of ideas, not repeated words. Some of the plainest
-are very rare: Mosiah 2:5-6 ("they pitched their tents round about ... round about the
-temple") and the centre of Helaman 6.[[ref:data/lab/reruns/chiasmus/published.json]] The rule
-cannot see a chiasm built from matched ideas. In "whosoever shall exalt himself shall be abased;
-and he that shall humble himself shall be exalted" (Matthew 23:12), only one word comes back, so
-the rule finds nothing; ten of the 23 Bible examples score zero for that reason.
+The book's top tight hits include Isaiah quotes ("bitter for sweet, and sweet for bitter") alongside
+biblical-style reversals ("husbands love their wives, and their wives love their husbands"), at
+~2.5× ordinary prose and Bible-style imitations — yet still below the King James Bible.
 
-**Two published detectors, as a second rule.** My rule counts repeated words in mirror order.
-Two published programs look at more than that, so I ran them as well, on the same texts.
-Dubremetz and Nivre (2015) look for the short, tight kind ("all for one, and one for all"):
-two words, then the same two in reverse order, within 30 words. They rank each candidate by
-punctuation, stop words, the words in between and similar cues, with weights they trained on
-hand-marked English. Schneider and others (2021) add a model trained on word meanings, so it can
-match words that are not identical. Their code is public. I ported both, using a standard English
-tagger in place of their parser. Schneider's program comes trained on German, and the only
-English examples marked by hand are Dubremetz and Nivre's, so I trained it on those.
-
-Both ports had to pass a check first: on Dubremetz and Nivre's own held-out examples, rank the
-true chiasms above the rest. Dubremetz and Nivre's ranked them with an AUC of 0.91 (average
-precision 0.56, against the 0.61 they published); Schneider's 0.98.[[ref:data/lab/reruns/chiasmus/detectors.json]]
-A cut-off set on their training examples then counted the candidates in every text.
-
-| Text | Dubremetz-Nivre, per 10,000 words | Schneider's model on the same candidates, per 10,000 words |
-| --- | --- | --- |
-| Book of Mormon | 0.71 | 3.17 |
-| King James Bible | 1.52 | 3.42 |
-| Library (360 books, 10,000 words each, pooled) | 0.29 | 1.25 |
-| Bible-style books (25) | 0.34 | 1.19 |
-| Joseph Smith's other texts (12) | 5.36 | 4.78 |
-
-The book comes out above the library on both, and below the Bible on both. Among the 360 library
-books it sits at the 81st percentile by Dubremetz and Nivre's count and the 92nd by Schneider's;
-the Bible at the 96th and 94th. The bar set in advance for "sets the book apart" was the 97.5th;
-neither the book nor the Bible reaches it.[[ref:data/lab/reruns/chiasmus/detectors.json]] Cut
-into pieces as long as the library samples, 35 percent of the book's pieces have at least one
-such chiasm, against 19 percent of library samples and 42 percent of the Bible's pieces. Joseph
-Smith's figure comes from two texts: his first Bible revision (Genesis) and his revelations of
-1832, at 22 per 10,000 words each; the rest are near the library.[[ref:data/lab/reruns/chiasmus/detectors.json]]
-
-The book's highest-ranked candidates show what the detectors see, side by side with the
-Bible's:
-
-| Book of Mormon | King James Bible |
-| --- | --- |
-| "husbands love their wives, and their wives love their husbands" (Jacob) | "The fathers shall not be put to death for the children, nor the children ... for the fathers" (2 Kings 14:6) |
-| "bitter for sweet, and sweet for bitter" (quoting Isaiah 5:20) | "a good for a bad, or a bad for a good" (Leviticus 27:10) |
-| "the last shall be first, and the first shall be last" (1 Nephi) | "the mother against the daughter, and the daughter against the mother" (Luke 12:53) |
-| the people of Coriantumr and the people of Shiz, and again (Ether) | "all mine are thine, and thine are mine" (John 17:10) |
-
-Several of the book's best are its Isaiah quotations; the rest are the same short reversals the
-Bible has.[[ref:data/lab/reruns/chiasmus/detectors.json]]
-
-One result had to be set aside. Run on its own candidates (any two pairs of words of the same
-part of speech), Schneider's model marked about one candidate in ten as a chiasm in every text,
-the book and the library alike. Trained only on the tight, word-repeating kind, it cannot tell a
-general chiasm from a common sentence pattern. That count measures sentence patterns, not
-chiasmus, so the table uses its scores on Dubremetz and Nivre's candidates, the kind it was
-trained on (a choice made after seeing the first count, and labelled so).[[ref:data/lab/reruns/chiasmus/detectors.json]]
-
-So the second rule agrees with the first on the main point and adds one thing. The book is not
-set apart from ordinary books. But counted the tight way, two words and their reversal, it has
-about two and a half times the library's rate, and less than the Bible's (half of it by one
-count, nearly level by the other). That middle place fits a translation that kept some Hebrew
-reversals, and it fits a writer steeped in the King James Bible. The Bible-style imitations,
-which also copy the Bible's manner, show none of that lift (0.34 and 1.19, at the library's
-level).
-
-**What it means, and what it doesn't.** Counted by repeated words over the whole text, the Book
-of Mormon has no more chiasmus than an ordinary book of its time, and leans slightly away from
-mirror order. But the King James Bible does not stand out either, though its chiasms are the
-reason the question is asked. A whole-text count of word repetition cannot tell the Bible from
-ordinary prose.
-
-Passage by passage it is different. The chiasms people have found by hand, in the book and in
-the Bible alike, are much more patterned in their words than ordinary passages of their length;
-but in the book a good share of that is repetition in any order, not mirror order. And counted the
-tight way, a pair of words and its reversal, the book sits between the library and the Bible.
-
-So the result separates less than it might seem. For the believing reading, it does not show that
-the chiasms found by hand are absent: many are rare by any standard here, and a "loose"
-translation that kept ideas in mirror order but not words would be invisible to the rule by
-design. For the 1820s-composition reading, the book is not unusual as a whole, and many of its
-hand-found chiasms repeat as deeply in plain order as in mirror order; the Bible-style
-imitations, though, do not show the book's lift in tight reversals. What the test does settle is
-narrower: the whole-text counts do not set the book apart, odds for one passage mean little
-without the rate in other books, and with that rate supplied, about a third of Parry's chiasms are
-rare, many of them for repetition rather than order.
+**What it means, and what it doesn't.** Across whole books, word-repetition chiasmus does not set
+the Book of Mormon (or the King James Bible) apart from ordinary 1800s prose, and single-passage
+probabilities like Alma 36's overstate rarity when checked against same-length library passages.
+Passage by passage, roughly a third of Parry's 360 hand-found chiasms genuinely stand out from
+ordinary prose, though most of that reflects heavy repetition in *both* directions rather than a
+preference for mirror order. On tight A-B-B-A reversals, the book sits above ordinary prose and
+Bible-style imitations yet below the Bible — fitting either a translation preserving some Hebrew
+reversals or an author steeped in King James cadence. Because automated rules only catch repeated
+*words*, conceptual chiasms built from synonymous ideas (invisible to the rule in both the Bible
+and a loose translation) remain outside this test.
 
 ### Other books that were dictated or "received" (BOM-125)
 
-**The claim.** Brian Hales made the case most fully in 2019, in *Dialogue* and again in
-*Interpreter*: the Book of Mormon is unlike other books that were dictated, channelled, or said to
-be given by a spirit. It is longer, more complex, and was produced faster, by a man with less
-schooling. His figures for the book: 269,528 words, a reading level of about grade 11, 5,600 to
-5,900 different words, 337 names. Scott Dunn had argued the other side in 2002 ("Automaticity and
-the Dictation of the Book of Mormon", in *American Apocrypha*): automatic writing and trance
-dictation do produce long, complex books from people with little schooling, so the Book of Mormon
-is not unique in that way.
+**The claim.** Brian Hales (2019, *Dialogue* and *Interpreter*) argues the Book of Mormon stands
+apart from other dictated or "channelled" texts in length, complexity, speed, and its maker's
+limited schooling (citing 269,528 words, grade ~11, 5,600–5,900 unique words, 337 names). Scott
+Dunn (2002) argued the opposite: trance and automatic dictation routinely produce long, complex
+books. Hales didn't measure the language of his sixteen comparison texts, so I put the Book of
+Mormon on one consistent scale beside **23 dictated/received works** (Milton, Swedenborg, Andrew
+Jackson Davis, *Oahspe*, Koran, Mary Baker Eddy, Patience Worth, Henry James, Walter Scott,
+Joanna Southcott, Richard Brothers, John Wroe, plus *The Urantia Book*) and **13 of Hales's own
+16 texts** — including *A Course in Miracles*.
 
-**The logic.** Many people have produced books they said came from outside themselves: Emanuel
-Swedenborg's visions, the spirit "Patience Worth" dictating novels through Pearl Curran, Andrew
-Jackson Davis's trance lectures. If the Book of Mormon is one more of these, an ordinary human
-process can explain how it was made. Hales's argument is that it stands apart from all of them, so
-that explanation falls short. Dunn's is that it falls within their range.
+**What each reading expects.** Hales's argument predicts the Book of Mormon should stand out in
+vocabulary richness and linguistic complexity (though believing readers also note the book calls
+itself "plain"). An *1820s rapid-dictation* reading predicts narrow vocabulary, heavy repetition,
+and King James phrasing — sitting at the plain, repetitive end of dictated books. *(This test
+measures language only; plot coherence, flashbacks, and dictation speed are not measured here.)*
 
-**What each reading expects.** For Latter-day Saints, the book is a translation of an ancient
-record, made by the gift and power of God. Hales's argument expects it to stand above the other
-received books in length, complexity and richness. A believing reader need not expect rich
-English, though: the book speaks of its own "plainness" (2 Nephi 25 and 31), and a translation
-can be plain.
-
-For readers who take the book as written in the 1820s, it was dictated at speed by a young man
-with little schooling, leaning on the King James Bible. That expects a narrow vocabulary, much
-repetition and borrowed phrasing, within the range of the other received books or at its plain
-end.
-
-Hales's case rests on several legs: length, complexity of language, the plot holding together,
-speed, and the dictator's schooling. This test can measure the language. It cannot measure the
-others.
-
-**Their way first.** Hales compared sixteen channelled texts by length, by how they were produced
-and by their makers' schooling. He gives no vocabulary or reading figures for any of them, so his
-own comparison is a table of lengths, not a measurement. What can be checked is his count for the
-Book of Mormon, on the 1830 text, with the rules written down:
-
-| | Hales | Counted here |
-| --- | --- | --- |
-| Words | 269,528 | 265,197 |
-| Different words | 5,600 to 5,900 | 5,818 |
-| Names | 337 | 381 (a different rule) |
-| Reading grade | about 11 | 15.6 |
-
-The first three come out close. The reading grade does not, and the reason is printing, not
-writing. The 1830 printer ran clauses together into very long sentences, and reading-grade
-formulas count sentence length. Hales used a modern edition, with shorter sentences.
-
-**What I added.** Hales's comparison is length and schooling. Dunn's is a list of cases. Neither
-puts the books on one scale. So I collected 23 long books that were dictated or said to be
-received, and measured every one the same way, 20,000 words at a time: Milton's *Paradise Lost*
-(dictated after he went blind), five works of Swedenborg, Davis's *Principles of Nature*, the first
-volume of *Oahspe*, the Koran in Sale's English, Mary Baker Eddy's *Science and Health*, two
-Patience Worth novels, three late novels Henry James dictated to a typist, Scott's *Bride of
-Lammermoor* (dictated during an illness), and the English prophets Joanna Southcott, Richard
-Brothers and John Wroe, among others. The measures: how many different words, sentence length,
-reading grade, names, how often the text repeats its own six-word phrases, and how much of it is
-in King James phrasing.
-
-**The check.** Before the Book of Mormon was measured, each measure had to get known cases right.
-The six McGuffey readers, graded first to sixth by their compiler, plus Gibbon above them, had to
-come out in order. They did, on every vocabulary and sentence measure (rank correlation 0.93 to
-1.00; the bar was 0.85). The name count had to track the number of people and places a Bible
-reference database gives for each book of the King James Bible; it did (0.99). And when repeated
-phrases and King James verses were planted into Gibbon and the sixth reader, the measures had to
-find them; they recovered them in full (median 100 percent; every run between 95 and 101).
-
-**What failed, and what changed.** One measure missed. A second way of counting names, counting
-only names that turn up at least twice, tracked the Bible database in order but came out at about
-half its totals, short of the bar set in advance. It was dropped, not adjusted until it passed.
-Ten measures were left.
-
-**The result.**[[ref:data/lab/reruns/dictated_texts/result.json]][[ref:data/lab/reruns/dictated_texts/check.json]]
-
-| Measure, per 20,000 words | Book of Mormon | The 23, middle | The 23, lowest to highest |
-| --- | --- | --- | --- |
-| Different words | 1,679 | 2,625 | 1,672 to 4,226 |
-| Words per sentence | 39.9 | 24.4 | 11.3 to 44.8 |
-| School grade needed to read it | 15.8 | 10.3 | 4.1 to 18.3 |
-| Names | 75 | 106 | 30 to 442 |
-| Share of words in King James phrases | 24% | 2% | 0.4% to 26% |
-| Share that repeats its own earlier phrases | 7.0% | 0.9% | 0 to 4.5% |
+**1. On 23 dictated/received books — and 13 of Hales's own 16: simpler vocabulary, far more
+repetition.** Ten measures passed their known-answer checks (ordering McGuffey Readers 1–6 +
+Gibbon at 0.93–1.00, tracking Bible names at 0.99, recovering planted repeats and KJV verses at
+100%; one redundant name count was dropped), measured per 20,000-word
+block:[[ref:data/lab/reruns/dictated_texts/result.json]][[ref:data/lab/reruns/dictated_texts/check.json]][[ref:data/lab/reruns/dictated_texts/result_more.json]][[ref:data/lab/reruns/dictated_texts/acim_prep.json]][[ref:data/lab/reruns/dictated_texts/result_acim.json]]
 
 <!-- fig:bom125_measures -->
-
-On eight of the ten measures the Book of Mormon is inside the range of the other received books.
-On two it is outside, and both point the same way. Its vocabulary is the second narrowest of all
-24, next to Swedenborg's *Divine Love and Wisdom* (1,672 different words in 20,000), and on the
-5,000-word version of the count it falls below the lowest received book by two and a half words.
-And it repeats its own six-word phrases more than any of them. A typical book in the library uses
-3,753 different words in 20,000; the Book of Mormon uses 1,679. Its King James share is second only
-to the English prophet Richard Brothers.
-
-The sentence and grade measures read the 1830 punctuation, so the book's high grade belongs to
-the printer as much as to the dictation.
-
-For scale, the books closest to it in repeating themselves are not received books but
-imitations of the Bible. Two Bible-style books of the 1810s and 1820s that were long enough use
-2,387 to 2,555 different words in 20,000 and repeat their own phrases 5 to 8 percent of the time
-(the book: 7.0). Joseph Smith's other dictated texts, pooled, use 1,918 different words, repeat
-themselves 6.8 percent of the time, and are 17 percent King James phrasing.
-
-*The Urantia Book* (1955) was added after the first result, once its copyright position was clear
-(a US court held the copyright invalid, and its publisher gives the text away). It is reported
-beside the first result, not merged into it. Its vocabulary, 3,042 different words in 20,000, is
-in the upper third of the set. With it, the book stays inside on the same eight measures and
-outside on the same two.
-
-**Hales's own sixteen.** The 23 were my list. Hales printed his own: sixteen texts, from Jakob
-Lorber's *Great Gospel of John* (1851 to 1864) to *Conversations with God* (1995). Twelve could be
-had free. Four were already here (Davis, Dowling's *Aquarian Gospel*, *The Sorry Tale*, *The Urantia
-Book*). Seven more are on the Internet Archive in printings before 1930: Stainton Moses's
-*Spirit-Identity*, Anna Kingsford's *Clothed with the Sun*, Flournoy's *From India to the Planet
-Mars* (his study of the medium Hélène Smith, with her trance messages), Oliver's *A Dweller on Two
-Planets*, Benner's *The Impersonal Life*, Geraldine Cummins's *The Scripts of Cleophas* and the whole
-of *Oahspe*. Lorber wrote in German; only a modern English translation of his first volume is offered
-free, so that row measures a translator's English. The other four are not free to read: Edgar
-Cayce's readings (held by a foundation, and not one text), *The Seth Material*, *A Course in Miracles*
-and *Conversations with God*. *A Course in Miracles* has since been added, and has its own part
-below.[[ref:data/lab/reruns/dictated_texts/result_more.json]]
-
-Measured exactly as before, the Book of Mormon is outside Hales's twelve on eight of the ten measures.[[ref:data/lab/reruns/dictated_texts/result_more.json]]
-
-| Measure, per 20,000 words | Book of Mormon | Hales's twelve, lowest to highest | Where the book sits |
-| --- | --- | --- | --- |
-| Different words | 1,679 | 2,021 to 3,747 | below all |
-| Words per sentence | 39.6 | 14.4 to 35.1 | above all |
-| School grade needed to read it | 15.6 | 4.6 to 15.3 | above all |
-| Names | 74 | 64 to 253 | inside |
-| Share of words in King James phrases | 24% | 0.6% to 6.3% | above all |
-| Share that repeats its own earlier phrases | 7.2% | 0.07% to 2.4% | above all |
-
 <!-- fig:bom125_hales -->
 
-Every measure points the way the first list did, only further. The narrowest vocabulary on his list
-is *The Sorry Tale*, which Pearl Curran dictated in an imitation of old English (2,021 different
-words in 20,000); the book uses 1,679. The texts closest to it in repeating themselves are Lorber in
-translation (2.4 percent) and Dowling (1.5); the book is at 7.2. Only one of Hales's texts reaches a
-grade over 15, *The Impersonal Life*, a short book of long sentences.[[ref:data/lab/reruns/dictated_texts/result_more.json]] Hales's own word counts
-match ours for most of them (Davis 340,000 and 338,049 here; Cummins 128,986 and 127,321). Three do
-not: *Oahspe* (298,840 against 680,817 here), *The Urantia Book* (650,070 against 1,103,930) and *The
-Impersonal Life* (79,670 against 32,936 in the 1920 printing held).[[ref:data/lab/reruns/dictated_texts/result_more.json]]
-
-The book's numbers here differ slightly from the table above (1,679 different words either way; 7.2
-percent self-repetition against 7.0). Since the first run the 1830 table was corrected: the opening of
-Mormon 4, 3,152 words, had been filed as a chapter summary and is now body text.
-
-**A Course in Miracles.** Helen Schucman took the Course down in shorthand between 1965 and
-1972, from a voice she said was not her own, and read her notes to William Thetford, who typed them.
-The typescript before the later editing is called the Urtext. I measured a privately held copy of it,
-the seven-volume combined edition of 2009. Its copyright is contested, so nothing from it is quoted
-here, and the prepared text stays private.
-
-Which parts count as the dictated text? Volumes I to IV, the Text, the Workbook, the Manual for
-Teachers and its Use of Terms. That is the Course as Hales counted it. Volumes V and VI, two later
-pamphlets also said to be taken down by Schucman, were scored as a second row to see whether the
-choice matters. Volume VII, *The Gifts of God*, was left out: it is mostly Schucman's own poems,
-published as hers.
-
-The edition is heavily annotated. Most pages carry the editor's footnotes on variant readings, and
-the text is broken by paragraph numbers, the typescript's page markers and headings with note
-references. Every one of these is set in a different type size from the dictated words. So only the
-words set at the body size were kept, and paragraph numbers that share the body size were removed by
-their pattern. That removed 17 percent of the words on those pages. After that, the text went through
-the same cleaning and the same measures as every other book here. The rule and a check were written
-down before anything was measured: the editor's stock phrases ("crossed out", "mark-up", "Urtext
-manuscript") had to be gone, and they were, with none left.[[ref:data/lab/reruns/dictated_texts/acim_prep.json]]
-
-The Urtext, Volumes I to IV, comes to 501,486 words after cleaning. Hales gives 413,230. The
-difference is expected: his count is of the published Course, from which much of the typescript was
-cut, including many personal asides to Schucman and Thetford.[[ref:data/lab/reruns/dictated_texts/result_acim.json]]
-
-| Measure, per 20,000 words | Book of Mormon | *A Course in Miracles* | Hales's twelve, lowest to highest | The 23, lowest to highest |
+| Measure (per 20,000 words) | Book of Mormon (1830 / 1920) | 23 dictated/received (range) | Hales's 12 free texts (range) | *A Course in Miracles* (Urtext) |
 | --- | --- | --- | --- | --- |
-| Different words | 1,679 | 1,990 | 2,021 to 3,747 | 1,672 to 4,226 |
-| Words per sentence | 39.6 | 15.5 | 14.4 to 35.1 | 11.3 to 44.8 |
-| School grade needed to read it | 15.6 | 6.8 | 4.6 to 15.3 | 4.1 to 18.3 |
-| Names | 74 | 19 | 64 to 253 | 30 to 442 |
-| Share of words in King James phrases | 24% | 1.1% | 0.6% to 6.3% | 0.4% to 26% |
-| Share that repeats its own earlier phrases | 7.2% | 0.5% | 0.07% to 2.4% | 0.02% to 4.5% |
+| **Different words** | **1,679** | 1,672–4,226 (mid 2,625) | 2,021–3,747 | 1,990 |
+| **Words per sentence** | **39.6** / 35.3 | 11.3–44.8 (mid 24.4) | 14.4–35.1 | 15.5 |
+| **Reading grade** | **15.6** / 14.0 | 4.1–18.3 (mid 10.3) | 4.6–15.3 | 6.8 |
+| **Names** | **74** | 30–442 (mid 106) | 64–253 | 19 |
+| **King James phrasing share** | **24%** | 0.4%–26% (mid 2%) | 0.6%–6.3% | 1.1% |
+| **Self-repetition (6-word phrases)** | **7.2%** (7.0% 1st run) | 0.0%–4.5% (mid 0.9%) | 0.07%–2.4% | 0.5% |
 
-The Course is a plain book, but plain in a different way from the Book of Mormon. Its vocabulary is
-the narrowest on Hales's list, narrower than *The Sorry Tale*, and narrower than all but two of my
-23. It has the fewest names of any received text measured: it is an argument, not a story. Its sentences are
-short and its grade is low, about seventh grade. It hardly repeats its own phrases (0.5 percent) and
-hardly uses King James phrasing (1.1 percent). The Book of Mormon has a still narrower vocabulary,
-four times the names, sentences two and a half times as long, fourteen times the self-repetition and
-more than twenty times the King James share.[[ref:data/lab/reruns/dictated_texts/result_acim.json]]
-Adding Volumes V and VI changes almost nothing (1,978 different words in 20,000; grade 6.8).[[ref:data/lab/reruns/dictated_texts/result_acim.json]]
+- **Narrowest vocabulary and highest self-repetition:** The Book of Mormon uses **1,679** unique
+  words per 20,000 (vs. 3,753 in ordinary 1800s prose), narrower than every one of Hales's 13
+  measured texts (including *The Sorry Tale* at 2,021 and *A Course in Miracles* Urtext at 1,990,
+  cleaned of 17% editorial apparatus with 0 editorial strings left) and second narrowest of all 24
+  (next to Swedenborg's 1,672; lowest of all at 5,000-word blocks). Its **7.2%** self-repetition is
+  far above every received book — matching instead Joseph Smith's other dictations (**6.8%**, 1,918
+  unique words, 17% KJV) and Bible-style imitations (5%–8%).
+- **Why reading grade looks high (15.6 vs. Hales's ~11):** The 1830 printer ran clauses into long
+  sentences (39.6 words). Modern 1920 punctuation cuts sentences to 35.3 words and grade to **14.0**
+  (inside the received range; Hales's ~11 comes from proprietary Lexile, a different scale).
+- **Inside the book (5,000-word blocks across 10 books ≥5,000w):** Vocabulary stays narrow across
+  every book (650–851 unique words; four — 1 Nephi, Jacob, 3 Nephi, Ether — sit below Swedenborg's
+  749). Self-repetition peaks in Jacob (19.6%, the olive-tree allegory) and Ether (11.2%); King
+  James share runs 16% (Jacob, Moroni) to 44% (2 Nephi). Mormon and Moroni sit inside the received
+  range on every measure. (Adding *The Urantia Book* [1.1M words, 3,042 unique words], all of
+  *Oahspe* [681k words, 2,961], and *A Course in Miracles* Urtext [501k words] leaves the Book of
+  Mormon outside Hales's list on the exact same 8 of 10 measures.)
 
-With the Course added, Hales's list has thirteen measured texts, and the Book of Mormon is still
-outside them on the same eight of ten measures; at 5,000 words, on the same six of eight. The Course
-moves the low end of the vocabulary range from 2,021 to 1,990 words, not far enough to reach the
-book's 1,679. Added to my 23, it widens no range the book falls outside.[[ref:data/lab/reruns/dictated_texts/result_acim.json]]
-
-**All of *Oahspe*.** The first list had only its first volume (1882). The whole book, in a 1942
-printing, is 680,817 words. It uses 2,961 different words in 20,000 (the first volume 2,577), names
-253, and repeats itself 0.66 percent of the time.[[ref:data/lab/reruns/dictated_texts/result_more.json]] It sits in the middle of both lists.
-
-**The 1830 punctuation, and the 1920.** The grade formula counts sentence length, and the 1830 printer
-ran clauses together. So the same measures were run on the 1920 edition's text, with its own
-punctuation (Project Gutenberg's copy).[[ref:data/lab/reruns/dictated_texts/result_more.json]]
-
-| | 1830 printing | 1920 edition | The 23 received, lowest to highest | Hales's twelve |
-| --- | --- | --- | --- | --- |
-| Words per sentence, per 20,000 | 39.6 | 35.3 | 11.3 to 44.8 | 14.4 to 35.1 |
-| School grade, per 20,000 | 15.6 | 14.0 | 4.1 to 18.3 | 4.6 to 15.3 |
-| School grade, whole book | 15.5 | 13.9 | | |
-
-Modern punctuation shortens the sentences by about a tenth and lowers the grade by about one and a
-half school years. It does not bring it to Hales's grade 11. That figure is a Lexile score (1150),
-a different formula he converts to a grade; this test cannot compute Lexile, which is proprietary,
-so the two are not the same scale. On the grade it can compute, the book in modern punctuation is
-inside both lists, and its sentences are still a shade longer than any on Hales's list.[[ref:data/lab/reruns/dictated_texts/result_more.json]]
-
-**The book's own parts.** One window size cannot see inside the book, so each of its fifteen books
-was scored on its own, at 5,000 words (five of them are shorter than that and were left out).[[ref:data/lab/reruns/dictated_texts/result_more.json]]
-
-| Part | Words | Different words per 5,000 | Repeats its own phrases | King James share | Grade, 1830 | Grade, 1920 | Outside the 23 on |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 Nephi | 25,211 | 715 | 8.3% | 30% | 15.0 | 13.2 | vocabulary, repetition, King James |
-| 2 Nephi | 29,514 | 851 | 3.1% | 44% | 12.6 | 11.8 | King James |
-| Jacob | 9,171 | 650 | 19.6% | 16% | 13.9 | 13.6 | vocabulary, repetition |
-| Mosiah | 31,339 | 787 | 5.2% | 23% | 15.3 | 14.3 | repetition |
-| Alma | 85,430 | 764 | 6.1% | 17% | 16.9 | 14.9 | repetition |
-| Helaman | 20,490 | 761 | 5.6% | 19% | 17.6 | 15.0 | repetition |
-| 3 Nephi | 28,726 | 736 | 4.3% | 35% | 16.4 | 14.1 | vocabulary, King James |
-| Mormon | 9,444 | 775 | 4.3% | 19% | 14.4 | 13.6 | none |
-| Ether | 16,683 | 706 | 11.2% | 24% | 14.9 | 12.5 | vocabulary, repetition |
-| Moroni | 6,133 | 780 | 2.2% | 16% | 15.1 | 14.0 | none |
-
-The parts are not alike. The King James share runs from 16 percent (Jacob, Moroni) to 44 percent
-(2 Nephi, with its Isaiah chapters). Self-repetition is highest in Jacob (19.6 percent; Jacob holds
-the allegory of the olive tree, which repeats its own lines) and in Ether, and lowest in Moroni. The
-narrow vocabulary is spread through the book: every part uses between 650 and 851 different words in
-5,000, and four parts (1 Nephi, Jacob, 3 Nephi, Ether) fall below the narrowest of the 23 received
-books, Swedenborg's *Divine Love and Wisdom* at 749. Mormon and Moroni, the two last books, are inside
-the received range on every measure; the rest are outside on one to three, most often on
-self-repetition.[[ref:data/lab/reruns/dictated_texts/result_more.json]]
-
-**What it means, and what it doesn't.** By these counts the Book of Mormon is not more complex
-than other dictated and received books, on my list or on Hales's own. It is a long book made from few words, much repeated,
-with a quarter of it in the Bible's phrasing. In how much it repeats itself, it sits with Joseph
-Smith's other dictations and with imitations of the Bible rather than with the received books. That cuts
-against the part of Hales's case that rests on the complexity of the vocabulary and sentences.
-
-It does not answer the rest of his case. His strongest points are things this test does not
-count: the plot holding together across 265,000 words, its flashbacks, and the speed
-of dictation, roughly April to June 1829. Speed is not measured here: it would need a dated
-record of how each of the 23 books was produced, set beside the book's. A believing reader can also note that a plain,
-repetitive English is what the book says of itself, and that a translation's vocabulary tells
-little about its source. A reader who takes it as an 1820s composition can note that its language
-is what a fast, Bible-steeped dictation would produce. The measures do not choose between those.
-
-Limits of the evidence: ten measures are really about five families, so "eight of ten" is less
-independent than it sounds. Thirteen of Hales's sixteen were measured. The Course is the Urtext, not the published
-edition Hales counted, and its editorial matter was removed by type size, which may miss a few words
-either way. Lorber's row is a modern translation. The parts are measured only at 5,000
-words, where the measures are noisier.
+**What it means, and what it doesn't.** On vocabulary and sentence complexity, the Book of Mormon
+does not stand *above* other dictated and received books — it stands at the opposite end: a long
+book built from a very narrow vocabulary, heavily repeated, with a quarter in King James phrasing,
+resembling Joseph Smith's other dictations and Bible-style imitations more than channelled books.
+That undercuts the linguistic-complexity leg of Hales's case, while leaving his strongest other
+legs untested here: plot consistency across 265,000 words, flashbacks, and the roughly three-month
+dictation speed. Both broader readings remain open: believers can point to the book's own claim of
+"plainness", while an 1820s reading expects exactly this narrow, repetitive, Bible-steeped oral
+style. Limits: 13 of Hales's 16 texts were available (excluding Cayce, Seth, *Conversations with
+God*), Lorber is in modern translation, and the ten measures cluster into five correlated families.
 
 ### The geography (BOM-116)
 
