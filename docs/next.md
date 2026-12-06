@@ -30,6 +30,14 @@ comment gives its state and the next action:
 - **Running: BOM-108 (#119), the names.** Done except the Late Period Egyptian names, which wait
   on the Trismegistos people fetch (tmux `tm_people`, log `logs/lab/sources_tm.log`; id 301,000
   of 500,000 at 12:38; about 2026-12-19).
+- **Running: more text (BOM-80 #91, BOM-82 #93, BOM-83 #94, BOM-85 #96; owner's go 2026-12-06).**
+  The study's searches rerun with existing models over library plus older books and newspapers.
+  ECCO-TCP and Evans-TCP were already held whole and indexed (only the 1780-1830 window left them
+  out), so nothing is fetched. Card `data/private/lab/owner/2026-12-06-more-text/card.md`; code
+  `lab.moretext`; tmux `moretext` / `moretext2` (CPU: reprints, scans, rare phrases, copied
+  wording, sweep masking, dating) and `moretext_gpu` (waits for `bom101full`, then newspaper
+  embedding, paraphrase scan, style vectors). Logs `logs/lab/moretext_*.log`; results
+  `data/lab/moretext/`. Each issue's latest comment has the next action.
 - **Later phase (open, labelled):** only Part 2, stages 1 to 3 (BOM-78 to BOM-85, rented GPU,
   about $650 for stage 1). Two items depend on results still to come, and neither has an issue:
   BOM-100's larger reference model (decide after BOM-101), and *An Ancient American Setting* for
