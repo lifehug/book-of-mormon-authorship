@@ -5,43 +5,39 @@ everything ahead, never sit waiting). A job monitor (`scripts/jobwatch.py`) repo
 stall or finish at once; an hourly check-in walks this file. Rules: never two heavy GPU jobs on the
 Mac at once; rented GPUs within approvals given; the issue comment carries the next action.
 
-## Where things stand (2026-12-05, 13:00) — read this first when coming back
+## Where things stand (2026-12-07, 15:00) — read this first when coming back
 
 **Rule (owner, 2026-12-05):** every GitHub issue is closed except (a) issues labelled
 `later-phase`, which need a purchase or rented GPU *that could change a verdict* (anything that
-couldn't is dropped without mention), and (b) whatever is running now. Each open issue's latest
-comment gives its state and the next action:
+couldn't is dropped without mention; none are left), and (b) whatever is running now. Each open
+issue's latest comment gives its state and the next action:
 `gh issue list --state open --json number,title,labels --jq '.[] | "\(.number) \(.title) [\(.labels|map(.name)|join(","))]"'`
 
-- **The page.** The owner is writing the final draft of the lifehug.com "Book of Mormon Studies"
-  page on another machine. Everything needed is in `paper/studies_page/README.md`: where the text
-  lives (`paper/blog-tests.md`), how to build, the lifehug.com branch and draft PR #4, and the
-  owner's writing rules (copied there from the AI's local memory, which other machines don't have).
-  On 2026-12-05: 37 tests, 31 done, 1 partly done, 5 couldn't be tested, 0 not done.
-- **Running: BOM-101 (#112), full-size voice-ignoring encoder.** One Secure H100 SXM on RunPod
-  ($4.39/h, pod `bom101-voice-full`), training since 12:26, 0.8 s a step for 20,000 steps:
-  ends about 17:00, projected about $24. The owner lifted the $40 cap ("just finish"). The driver
-  is `lab.voiceenc_pod` (log `logs/lab/voiceenc_pod/watch.log`, state `state.json`). It brings
-  every snapshot to `data/corpus/lab/voice_encoder_full/` with SHA-256 checks, then terminates the
-  pod. Then `lab.voiceenc_full_eval` scores on the Mac and the BOM-101 section is redrafted.
-  **If the session is lost:** check RunPod for a live pod first (GraphQL `myself { pods
-  currentSpendPerHr }`, token in ~/.config/runpod/token). Never leave one running once its
-  snapshots are home. Issue #112 carries the restart steps.
-- **Running: BOM-108 (#119), the names.** Done except the Late Period Egyptian names, which wait
-  on the Trismegistos people fetch (tmux `tm_people`, log `logs/lab/sources_tm.log`; id 301,000
-  of 500,000 at 12:38; about 2026-12-19).
-- **Running: more text (BOM-80 #91, BOM-82 #93, BOM-83 #94, BOM-85 #96; owner's go 2026-12-06).**
-  The study's searches rerun with existing models over library plus older books and newspapers.
-  ECCO-TCP and Evans-TCP were already held whole and indexed (only the 1780-1830 window left them
-  out), so nothing is fetched. Card `data/private/lab/owner/2026-12-06-more-text/card.md`; code
-  `lab.moretext`; tmux `moretext` / `moretext2` (CPU: reprints, scans, rare phrases, copied
-  wording, sweep masking, dating) and `moretext_gpu` (waits for `bom101full`, then newspaper
-  embedding, paraphrase scan, style vectors). Logs `logs/lab/moretext_*.log`; results
-  `data/lab/moretext/`. Each issue's latest comment has the next action.
-- **Later phase (open, labelled):** only Part 2, stages 1 to 3 (BOM-78 to BOM-85, rented GPU,
-  about $650 for stage 1). Two items depend on results still to come, and neither has an issue:
-  BOM-100's larger reference model (decide after BOM-101), and *An Ancient American Setting* for
-  Sorenson's stated north turn (written up as "What could be tested further" in BOM-116).
+- **The page is live** at https://lifehug.com/book-of-mormon-research/ (lifehug.com PR #4,
+  merged by the owner 2026-12-06; BOM-138 closed). The owner edits wording on another machine and
+  pushes "Tighten BOM-..." commits: pull before touching `paper/blog-tests.md`. Build steps and
+  the writing rules are in `paper/studies_page/README.md`. Changes to the live page go on a new
+  lifehug.com branch and PR, merged only by the owner.
+- **BOM-101 (#112): runs finished, write-up pending.** The pod ended 2026-12-05 18:35 ($29.55, no
+  pod live). Kept snapshot step 3,250. No gain on never-seen writers (paired difference -0.0195,
+  range -0.0704 to +0.0185); Mac rules A, B, C all false. The 727-book library check ended
+  2026-12-07 14:26 (`logs/lab/bom101_full_chain.log`, result
+  `data/lab/two_voices/result_voice_encoder_full.json`). Next: commit the result, splice
+  `paper/studies_page/drafts/BOM-101.md`, page PR, close #112.
+- **More text (BOM-80 #91, BOM-82 #93, BOM-83 #94, BOM-85 #96): GPU half running.** CPU half done
+  (results in `data/lab/moretext/`; rare-phrase top 20 gains 16 older and 5 newspaper units, mostly
+  short sheets). tmux `moretext_gpu` (`logs/lab/moretext_gpu.zsh`) started 14:28: newspaper
+  embedding (4,479,535 passages at about 218/s, about 20:15), then the paraphrase scan and score,
+  then the author-sweep style vectors and score. The card requires a two-model reading of any
+  added top-20 source. Next: on `gpu chain done`, read and draft `drafts/BOM-80-83.md`, page PR,
+  close all four.
+- **BOM-108 (#119), the names.** Waits on the Trismegistos people fetch (tmux `tm_people`, log
+  `logs/lab/sources_tm.log`; id 346,000 of 500,000 at 15:00, about 900 an hour, so about
+  2026-12-14). Then the Late Period Egyptian names go through the sound comparison; it could
+  change the verdict (the believing reading points to Paanchi, Pahoran, Korihor).
+- **Later phase:** none. Part 2's bigger-model stages (BOM-78, 79, 81, 84) and BOM-100's larger
+  model were closed: bigger models did not do better. *An Ancient American Setting* is recorded
+  only as "What could be tested further" in BOM-116.
 - **Closed 2026-12-05:** BOM-103, 104, 107, 110 to 114, 115 (Becan, with Webster 1976 pp. 96-97
   from the owner's borrowed copy, private), 116 (Sorenson's Source Book models), 117 (Stubbs
   2025), 119, 120, 123 to 126, 125 (A Course in Miracles). Also BOM-99, 102, 105, 106, 118, 121
