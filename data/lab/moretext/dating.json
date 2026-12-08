@@ -1,0 +1,51 @@
+{
+ "config_sha256": "b312ca1a008261530b8c2d42c614460ab3b2a3656e1ab912a7bc958f606ca1c6",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "fa1c02ad099e56f96c434fc3029d32ebdac50d40",
+ "card": "data/private/lab/owner/2026-12-06-more-text/card.md",
+ "pages_sampled": 1240,
+ "segment_words": 2000,
+ "grammar": {
+  "segments": 2238,
+  "pages": 1211,
+  "mae_years": 17.13155721849266,
+  "bias_years": -16.19905374713996,
+  "median_abs_error": 14.713034874946175,
+  "interval_coverage": 0.8672922252010724,
+  "share_median_in_1780_1830": 0.9821268990169795,
+  "study_held_out_1780_1830": {
+   "mae_years": 24.365861898512655,
+   "bias_years": -17.499680333229172,
+   "interval_coverage": 0.9084410228210064,
+   "share_median_window": 0.8460269452845752
+  },
+  "by_decade": {
+   "1800": 8.28627836486513,
+   "1810": 14.143091914674402,
+   "1820": 22.808236923610025,
+   "1830": 40.369367489269145
+  }
+ },
+ "lexical": {
+  "segments": 2238,
+  "pages": 1211,
+  "mae_years": 7.379396859035383,
+  "bias_years": -3.8481633968789493,
+  "median_abs_error": 5.234102691956878,
+  "interval_coverage": 0.7256478999106345,
+  "share_median_in_1780_1830": 0.9991063449508489,
+  "study_held_out_1780_1830": {
+   "mae_years": 13.019976787256583,
+   "bias_years": -5.258251823636953,
+   "interval_coverage": 0.7113005224085786,
+   "share_median_window": 0.937036018696728
+  },
+  "by_decade": {
+   "1800": 7.32993306571446,
+   "1810": 6.323320432896987,
+   "1820": 7.8733148366553305,
+   "1830": 10.33956401234484
+  }
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "config_sha256": "b312ca1a008261530b8c2d42c614460ab3b2a3656e1ab912a7bc958f606ca1c6",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "b19c9129c9e35036685b7819b0c0dbd58e96d727",
+ "card": "data/private/lab/owner/2026-12-06-more-text/card.md",
+ "code_check": {
+  "authors": 200,
+  "mfw_max_abs_diff": 2.127111939920212e-07,
+  "style_max_abs_diff": 8.660771301238768e-07,
+  "passes": true
+ },
+ "older_authors": 11084,
+ "thresholds": {
+  "mfw": 0.21137464819565943,
+  "style": 0.0920920720924998
+ },
+ "query_chunks": 22,
+ "style_done": true,
+ "leads": [],
+ "lead_count": 0,
+ "nearest_20": [
+  {
+   "author": "joseph ben gorion, ha kohen attributed name howell james ibn daud abraham ben david halevi ca ca fuller thomas",
+   "mfw": 0.49932152817940084,
+   "style": 0.33450163345874073,
+   "kind": "older"
+  },
+  {
+   "author": "morwen, peter ibn daud abraham ben david halevi ca ca sefer ha kabalah joseph ben gorion ha kohen attributed name",
+   "mfw": 0.5291003301618251,
+   "style": 0.4149591275216932,
+   "kind": "older"
+  },
+  {
+   "author": "wroe, john",
+   "mfw": 0.624904453754425,
+   "style": 0.3525521457195282,
+   "kind": "study"
+  },
+  {
+   "author": "bullinger, heinrich coverdale miles",
+   "mfw": 0.591960772397423,
+   "style": 0.39185053699708233,
+   "kind": "older"
+  },
+  {
+   "author": "huntington",
+   "mfw": 0.580800473690033,
+   "style": 0.4082007110118866,
+   "kind": "study"
+  },
+  {
+   "author": "fox, george penn william fox margaret askew fell",
+   "mfw": 0.5436289450869343,
+   "style": 0.46200607934715765,
+   "kind": "older"
+  },
+  {
+   "author": "eusebius, of caesarea bishop of caesarea ca 260 ca 340 caton william",
+   "mfw": 0.5867450752947069,
+   "style": 0.4206189615263706,
+   "kind": "older"
+  },
+  {
+   "author": "evans, katharine d cheevers sarah d aut d b daniel baker fl",
+   "mfw": 0.5723817180161466,
+   "style": 0.4413919205005449,
+   "kind": "older"
+  },
+  {
+   "author": "gilby, anthony ca grosseteste robert golding arthur attributed name",
+   "mfw": 0.5728366557580643,
+   "style": 0.4469295408340797,
+   "kind": "older"
+  },
+  {
+   "author": "bres, guy de scottow joshua",
+   "mfw": 0.5909253402963047,
+   "style": 0.43940044435655545,
+   "kind": "older"
+  },
+  {
+   "author": "foster, george",
+   "mfw": 0.6231879265628346,
+   "style": 0.40806929839755973,
+   "kind": "older"
+  },
+  {
+   "author": "munster, sebastian eliazar bar isajah",
+   "mfw": 0.5608977007116676,
+   "style": 0.47043202357336183,
+   "kind": "older"
+  },
+  {
+   "author": "caton, william",
+   "mfw": 0.5938231235278741,
+   "style": 0.43848416997410505,
+   "kind": "older"
+  },
+  {
+   "author": "clark, henry 17th cent",
+   "mfw": 0.6332133449445955,
+   "style": 0.4001354553197374,
+   "kind": "older"
+  },
+  {
+   "author": "fox, george",
+   "mfw": 0.6204356551170349,
+   "style": 0.4130503833293915,
+   "kind": "study"
+  },
+  {
+   "author": "howgill, francis copeland j r john r hodgson robert norton humphrey fl rous john d",
+   "mfw": 0.5684329779852777,
+   "style": 0.46930197864673723,
+   "kind": "older"
+  },
+  {
+   "author": "fuce, joseph",
+   "mfw": 0.6060082689964453,
+   "style": 0.4332168328450049,
+   "kind": "older"
+  },
+  {
+   "author": "bres, guy de scottow joshua tr",
+   "mfw": 0.6062485738608377,
+   "style": 0.43848045582620543,
+   "kind": "older"
+  },
+  {
+   "author": "bullinger, heinrich r h fl",
+   "mfw": 0.5802231368192051,
+   "style": 0.46848588690247883,
+   "kind": "older"
+  },
+  {
+   "author": "merbecke, john ca ca",
+   "mfw": 0.5688389111131369,
+   "style": 0.481931500755306,
+   "kind": "older"
+  }
+ ],
+ "older_in_nearest": [
+  "joseph ben gorion, ha kohen attributed name howell james ibn daud abraham ben david halevi ca ca fuller thomas",
+  "morwen, peter ibn daud abraham ben david halevi ca ca sefer ha kabalah joseph ben gorion ha kohen attributed name",
+  "bullinger, heinrich coverdale miles",
+  "fox, george penn william fox margaret askew fell",
+  "eusebius, of caesarea bishop of caesarea ca 260 ca 340 caton william",
+  "evans, katharine d cheevers sarah d aut d b daniel baker fl",
+  "gilby, anthony ca grosseteste robert golding arthur attributed name",
+  "bres, guy de scottow joshua",
+  "foster, george",
+  "munster, sebastian eliazar bar isajah",
+  "caton, william",
+  "clark, henry 17th cent",
+  "howgill, francis copeland j r john r hodgson robert norton humphrey fl rous john d",
+  "fuce, joseph",
+  "bres, guy de scottow joshua tr",
+  "bullinger, heinrich r h fl",
+  "merbecke, john ca ca"
+ ],
+ "nearest_older": [
+  {
+   "author": "joseph ben gorion, ha kohen attributed name howell james ibn daud abraham ben david halevi ca ca fuller thomas",
+   "mfw": 0.49932152817940084,
+   "style": 0.33450163345874073,
+   "kind": "older"
+  },
+  {
+   "author": "morwen, peter ibn daud abraham ben david halevi ca ca sefer ha kabalah joseph ben gorion ha kohen attributed name",
+   "mfw": 0.5291003301618251,
+   "style": 0.4149591275216932,
+   "kind": "older"
+  },
+  {
+   "author": "bullinger, heinrich coverdale miles",
+   "mfw": 0.591960772397423,
+   "style": 0.39185053699708233,
+   "kind": "older"
+  },
+  {
+   "author": "fox, george penn william fox margaret askew fell",
+   "mfw": 0.5436289450869343,
+   "style": 0.46200607934715765,
+   "kind": "older"
+  },
+  {
+   "author": "eusebius, of caesarea bishop of caesarea ca 260 ca 340 caton william",
+   "mfw": 0.5867450752947069,
+   "style": 0.4206189615263706,
+   "kind": "older"
+  },
+  {
+   "author": "evans, katharine d cheevers sarah d aut d b daniel baker fl",
+   "mfw": 0.5723817180161466,
+   "style": 0.4413919205005449,
+   "kind": "older"
+  },
+  {
+   "author": "gilby, anthony ca grosseteste robert golding arthur attributed name",
+   "mfw": 0.5728366557580643,
+   "style": 0.4469295408340797,
+   "kind": "older"
+  },
+  {
+   "author": "bres, guy de scottow joshua",
+   "mfw": 0.5909253402963047,
+   "style": 0.43940044435655545,
+   "kind": "older"
+  },
+  {
+   "author": "foster, george",
+   "mfw": 0.6231879265628346,
+   "style": 0.40806929839755973,
+   "kind": "older"
+  },
+  {
+   "author": "munster, sebastian eliazar bar isajah",
+   "mfw": 0.5608977007116676,
+   "style": 0.47043202357336183,
+   "kind": "older"
+  },
+  {
+   "author": "caton, william",
+   "mfw": 0.5938231235278741,
+   "style": 0.43848416997410505,
+   "kind": "older"
+  },
+  {
+   "author": "clark, henry 17th cent",
+   "mfw": 0.6332133449445955,
+   "style": 0.4001354553197374,
+   "kind": "older"
+  },
+  {
+   "author": "howgill, francis copeland j r john r hodgson robert norton humphrey fl rous john d",
+   "mfw": 0.5684329779852777,
+   "style": 0.46930197864673723,
+   "kind": "older"
+  },
+  {
+   "author": "fuce, joseph",
+   "mfw": 0.6060082689964453,
+   "style": 0.4332168328450049,
+   "kind": "older"
+  },
+  {
+   "author": "bres, guy de scottow joshua tr",
+   "mfw": 0.6062485738608377,
+   "style": 0.43848045582620543,
+   "kind": "older"
+  },
+  {
+   "author": "bullinger, heinrich r h fl",
+   "mfw": 0.5802231368192051,
+   "style": 0.46848588690247883,
+   "kind": "older"
+  },
+  {
+   "author": "merbecke, john ca ca",
+   "mfw": 0.5688389111131369,
+   "style": 0.481931500755306,
+   "kind": "older"
+  },
+  {
+   "author": "bayley, charles 17th century",
+   "mfw": 0.6440530042089191,
+   "style": 0.40785828655408024,
+   "kind": "older"
+  },
+  {
+   "author": "perrin, j p jean paul lennard samson d",
+   "mfw": 0.6091567507348601,
+   "style": 0.44578537802346413,
+   "kind": "older"
+  },
+  {
+   "author": "smith, humphrey d",
+   "mfw": 0.5985086919197607,
+   "style": 0.4604966243419609,
+   "kind": "older"
+  }
+ ],
+ "changes_answer": false,
+ "changes_list": true
+}

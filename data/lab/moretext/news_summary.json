@@ -1,0 +1,23 @@
+{
+ "config_sha256": "b312ca1a008261530b8c2d42c614460ab3b2a3656e1ab912a7bc958f606ca1c6",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "0ce68a4ac2778c9283dfd2cd37c628875c8eeedc",
+ "pages": 158960,
+ "by_reason": {
+  "kept": 114174,
+  "ocr": 44233,
+  "all_reprint": 458,
+  "duplicate_page": 94,
+  "no_passages": 1
+ },
+ "passages": 4479535,
+ "tested": 4479323,
+ "reprint_passages": 1176526,
+ "kept_words": 419517913,
+ "words_on_kept_pages": 567326318,
+ "chained_components_over_one": 279145,
+ "largest_chained_component": 446983,
+ "most_direct_copies": 4210,
+ "note": "direct_links not recorded in this run; keys renamed after the run (chained components flag nothing)"
+}

@@ -56,3 +56,13 @@ def test_settings_present() -> None:
     s = M.settings(load())
     assert s["reprints"]["bands"] * 2 == s["reprints"]["hashes"]
     assert s["rare"]["max_p"] == 0.01
+
+
+def test_reprint_links_point_later_to_earlier() -> None:
+    seeds = M.hash_seeds(128, "test", load())
+    other = "a letter from the governor to the legislature concerning the militia " * 3
+    sig = np.stack([_sig(t, seeds) for t in (TEXT, other, TEXT, other)])
+    s, d = M.reprint_links(sig, np.array([0, 1, 2, 3]), 64, 0.3)
+    pairs = set(zip(s.tolist(), d.tolist(), strict=True))
+    assert (2, 0) in pairs and (3, 1) in pairs
+    assert all(a > b for a, b in pairs)

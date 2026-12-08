@@ -1,0 +1,1487 @@
+{
+ "config_sha256": "b312ca1a008261530b8c2d42c614460ab3b2a3656e1ab912a7bc958f606ca1c6",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "fa1c02ad099e56f96c434fc3029d32ebdac50d40",
+ "card": "data/private/lab/owner/2026-12-06-more-text/card.md",
+ "study_reproduced": {
+  "population": true,
+  "rare_grams": true,
+  "significant": true,
+  "top20": true,
+  "named": true
+ },
+ "sealed_added": [],
+ "views": {
+  "none": {
+   "population": 204520,
+   "added_units": 0,
+   "rare_grams": 25814,
+   "null_p99_density": 1.0894643005706126,
+   "significant": 2044,
+   "significant_added": 0,
+   "top": [
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_my-dear-parishioners-if_1799",
+     "kind": "study",
+     "year": 1799,
+     "title": "My dear parishioners, if you have any reverence for the Commandment of God, ... 1799",
+     "density": 56.81818181818182,
+     "p": 9.778946905207778e-06,
+     "rank": 1,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_academy-at-the-revd-m_britton-r-revd-mr_1789",
+     "kind": "study",
+     "year": 1789,
+     "title": "Academy, at the Rev'd. Mr. R. Britton's meeting, Hope-Street, Spitalfields. ... 1789",
+     "density": 42.918454935622314,
+     "p": 1.4668420357811667e-05,
+     "rank": 2,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-new-form-of-worship-f_1782",
+     "kind": "study",
+     "year": 1782,
+     "title": "A new form of worship, for the 27th of July, which is ever to be held as a day of fasting and humili",
+     "density": 27.17391304347826,
+     "p": 1.9557893810415556e-05,
+     "rank": 3,
+     "shared": 3
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-farmers-ramble-to-l_1785",
+     "kind": "study",
+     "year": 1785,
+     "title": "The farmer's ramble to London. A favourite medley. 1785",
+     "density": 25.44529262086514,
+     "p": 2.4447367263019446e-05,
+     "rank": 4,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-book-of-bobs-being-_1795",
+     "kind": "study",
+     "year": 1795,
+     "title": "The book of Bobs. Being a serious caution to the pensioned tribe of Albo. 1795",
+     "density": 23.059185242121444,
+     "p": 2.9336840715623334e-05,
+     "rank": 5,
+     "shared": 3
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_to-every-honest-and-thin_1792",
+     "kind": "study",
+     "year": 1792,
+     "title": "To every honest and thinking man in Great-Britain. 1792",
+     "density": 20.0,
+     "p": 3.422631416822722e-05,
+     "rank": 6,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-chapter-of-the-times_1788",
+     "kind": "study",
+     "year": 1788,
+     "title": "A chapter of the times! 1788",
+     "density": 14.144271570014144,
+     "p": 3.911578762083111e-05,
+     "rank": 7,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:jstor-30074742",
+     "kind": "study",
+     "year": 1813,
+     "title": "Orange Certificate",
+     "density": 12.15066828675577,
+     "p": 4.4005261073435e-05,
+     "rank": 8,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_an-account-of-a-young-pr_1795",
+     "kind": "study",
+     "year": 1795,
+     "title": "An account of a young prince: shewing his setting out to return to his father's Kingdom, and of the ",
+     "density": 11.071132023249378,
+     "p": 4.889473452603889e-05,
+     "rank": 9,
+     "shared": 4
+    },
+    {
+     "work_id": "hathitrust:emu.010002701861",
+     "kind": "study",
+     "year": 1797,
+     "title": "Very dear brethren, as it has ever been our desire to give you all the satisfaction in our power res",
+     "density": 11.037527593818984,
+     "p": 5.378420797864278e-05,
+     "rank": 10,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:jstor-20495553",
+     "kind": "study",
+     "year": 1825,
+     "title": "The Cradle",
+     "density": 10.718113612004288,
+     "p": 5.867368143124667e-05,
+     "rank": 11,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_to-englishmen-who-praise_1795",
+     "kind": "study",
+     "year": 1795,
+     "title": "To Englishmen who praise liberty, and despise tyranny! The visit of the Angel Gabriel, to Britannia;",
+     "density": 9.82318271119843,
+     "p": 6.356315488385056e-05,
+     "rank": 12,
+     "shared": 1
+    },
+    {
+     "work_id": "institutional_books:HWJNU2",
+     "kind": "study",
+     "year": 1828,
+     "title": "An epistle from the Yearly Meeting of Friends held in Philadelphia, by adjournments from the fourtee",
+     "density": 9.615384615384615,
+     "p": 6.845262833645444e-05,
+     "rank": 13,
+     "shared": 1
+    },
+    {
+     "work_id": "hathitrust:mcg.ark:/13960/t7tm8vt6d",
+     "kind": "study",
+     "year": 1820,
+     "title": "Molly O'Rigge ; Sit ye awhile and tipple a bit, The delights of wine, Caledonia! Native land!, The w",
+     "density": 9.328358208955224,
+     "p": 7.334210178905833e-05,
+     "rank": 14,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:paper-doi-10_1098_rspl_1800_0109",
+     "kind": "study",
+     "year": 1805,
+     "title": "On the Reproduction of Buds.",
+     "density": 9.191176470588236,
+     "p": 7.823157524166222e-05,
+     "rank": 15,
+     "shared": 1
+    },
+    {
+     "work_id": "hathitrust:mcg.ark:/13960/t73v2d831",
+     "kind": "study",
+     "year": 1823,
+     "title": "The battle of Roslin : fought on the Plains of Roslin, 1303 l ; and John Highlandman's remarks on Gl",
+     "density": 8.968609865470851,
+     "p": 8.312104869426611e-05,
+     "rank": 16,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:N20008",
+     "kind": "study",
+     "year": 1793,
+     "title": "An account of the terrible effects of the pestilential infection in the city of Philadelphia. With a",
+     "density": 8.869179600886918,
+     "p": 8.801052214687e-05,
+     "rank": 17,
+     "shared": 2
+    },
+    {
+     "work_id": "institutional_books:32044081829434",
+     "kind": "study",
+     "year": 1829,
+     "title": "Life and journal; with divine communications revealed to him.",
+     "density": 8.661395322846525,
+     "p": 9.28999955994739e-05,
+     "rank": 18,
+     "shared": 62
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-sermon-applicable-to-_mackenzie-w_1793",
+     "kind": "study",
+     "year": 1793,
+     "title": "A sermon, applicable to the present times, preached at Huntingdon, at the assizes, March 17, 1793, .",
+     "density": 8.547008547008547,
+     "p": 9.778946905207779e-05,
+     "rank": 19,
+     "shared": 3
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-letter-from-philip-thi_thicknesse-philip_1780",
+     "kind": "study",
+     "year": 1780,
+     "title": "A Letter from Philip Thickskull, Esq 1780",
+     "density": 8.343763037129746,
+     "p": 0.00010267894250468168,
+     "rank": 20,
+     "shared": 2
+    }
+   ],
+   "named": {
+    "the_late_war": {
+     "work_id": "internet_archive:latewarbetween_00hunt",
+     "kind": "study",
+     "year": 1816,
+     "title": "The late war, between the United States and Great Britain, from June 1812, to February 1815 : writte",
+     "density": 3.8594459940704877,
+     "p": 0.0006454104957437133,
+     "rank": 131,
+     "shared": 22,
+     "passes": true
+    },
+    "first_book_of_napoleon": {
+     "work_id": "institutional_books:HH2NE7",
+     "kind": "study",
+     "year": 1809,
+     "title": "The first book of Napoleon, the tyrant of the earth : written in the 5813th year of the world, and 1",
+     "density": 5.45404963185165,
+     "p": 0.0003129263009666489,
+     "rank": 63,
+     "shared": 12,
+     "passes": true
+    },
+    "view_of_the_hebrews": {
+     "work_id": "institutional_books:AH3M5I",
+     "kind": "study",
+     "year": 1823,
+     "title": "View of the Hebrews; exhibiting the destruction of Jerusalem; the certain restoration of Judah and I",
+     "density": 0.366905155017428,
+     "p": 0.04643532937937914,
+     "rank": 9496,
+     "shared": 2,
+     "passes": false
+    }
+   },
+   "added_in_top": 0,
+   "added_passing_with_min_shared": [],
+   "named_lost": [],
+   "changes_list": false,
+   "changes_answer": false
+  },
+  "older": {
+   "population": 261890,
+   "added_units": 57370,
+   "rare_grams": 27049,
+   "null_p99_density": 1.2631398197869497,
+   "significant": 2617,
+   "significant_added": 1763,
+   "top": [
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_my-dear-parishioners-if_1799",
+     "kind": "study",
+     "year": 1799,
+     "title": "My dear parishioners, if you have any reverence for the Commandment of God, ... 1799",
+     "density": 56.81818181818182,
+     "p": 7.63676491364728e-06,
+     "rank": 1,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A03154",
+     "kind": "older_pre1700",
+     "year": 1625,
+     "title": "A Comfortable new ballad of a dreame of a sinner ...",
+     "density": 48.07692307692308,
+     "p": 1.1455147370470922e-05,
+     "rank": 2,
+     "shared": 2
+    },
+    {
+     "work_id": "tcp:A29284",
+     "kind": "older_pre1700",
+     "year": 1649,
+     "title": "A vision which one Mr. Brayne (one of the ministers of Winchester) had in September, 1647.",
+     "density": 45.87155963302752,
+     "p": 1.527352982729456e-05,
+     "rank": 3,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:N03143",
+     "kind": "older_1700",
+     "year": 1734,
+     "title": "Grammar of the holy tongue. Proposals for printing by subscription, a Hebrew grammar ... by ... Juda",
+     "density": 36.496350364963504,
+     "p": 1.90919122841182e-05,
+     "rank": 4,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:B04907",
+     "kind": "older_pre1700",
+     "year": 1681,
+     "title": "The Parliament dissolv'd at Oxford, March 28. 1681. From Devonshire.",
+     "density": 32.57328990228013,
+     "p": 2.2910294740941844e-05,
+     "rank": 5,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A52884",
+     "kind": "older_pre1700",
+     "year": 1664,
+     "title": "A New ballad of the souldier and Peggy to a new northern tune.",
+     "density": 32.102728731942214,
+     "p": 2.6728677197765484e-05,
+     "rank": 6,
+     "shared": 2
+    },
+    {
+     "work_id": "tcp:N29430",
+     "kind": "older_pre1700",
+     "year": 1675,
+     "title": "At a Council held at Boston the 25th. of June, 1675. The governour and magistrates being assembled i",
+     "density": 27.624309392265193,
+     "p": 3.054705965458912e-05,
+     "rank": 7,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A78109",
+     "kind": "older_pre1700",
+     "year": 1660,
+     "title": "To all that observe dayes.",
+     "density": 27.247956403269754,
+     "p": 3.436544211141276e-05,
+     "rank": 8,
+     "shared": 2
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-new-form-of-worship-f_1782",
+     "kind": "study",
+     "year": 1782,
+     "title": "A new form of worship, for the 27th of July, which is ever to be held as a day of fasting and humili",
+     "density": 27.17391304347826,
+     "p": 3.81838245682364e-05,
+     "rank": 9,
+     "shared": 3
+    },
+    {
+     "work_id": "tcp:A94628",
+     "kind": "older_pre1700",
+     "year": 1647,
+     "title": "To the Right Honourable the Lord Mayor, aldermen, and commons, of the City of London, in common-coun",
+     "density": 25.77319587628866,
+     "p": 4.200220702506005e-05,
+     "rank": 10,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-farmers-ramble-to-l_1785",
+     "kind": "study",
+     "year": 1785,
+     "title": "The farmer's ramble to London. A favourite medley. 1785",
+     "density": 25.44529262086514,
+     "p": 4.582058948188369e-05,
+     "rank": 11,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A66316",
+     "kind": "older_pre1700",
+     "year": 1690,
+     "title": "By the King and Queen, a proclamation for the confinement of popish recusants within five miles of t",
+     "density": 23.923444976076556,
+     "p": 4.963897193870733e-05,
+     "rank": 12,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:B06921",
+     "kind": "older_pre1700",
+     "year": 1650,
+     "title": "An excellent ballad, intituled, The constancy of Susanna. To an excellent new tune.",
+     "density": 23.529411764705884,
+     "p": 5.345735439553097e-05,
+     "rank": 13,
+     "shared": 2
+    },
+    {
+     "work_id": "tcp:A66536",
+     "kind": "older_pre1700",
+     "year": 1685,
+     "title": "O inhabitants of the earth, hear the Word of the Lord, his powerful Word, concerning his purpose and",
+     "density": 23.391812865497077,
+     "p": 5.727573685235461e-05,
+     "rank": 14,
+     "shared": 2
+    },
+    {
+     "work_id": "tcp:A13144",
+     "kind": "older_pre1700",
+     "year": 1640,
+     "title": "An excellent ballad intituled, the constancy of Susanna To an excellent new tune.; Ballad of constan",
+     "density": 23.31002331002331,
+     "p": 6.109411930917824e-05,
+     "rank": 15,
+     "shared": 2
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-book-of-bobs-being-_1795",
+     "kind": "study",
+     "year": 1795,
+     "title": "The book of Bobs. Being a serious caution to the pensioned tribe of Albo. 1795",
+     "density": 23.059185242121444,
+     "p": 6.491250176600188e-05,
+     "rank": 16,
+     "shared": 3
+    },
+    {
+     "work_id": "tcp:A62532",
+     "kind": "older_pre1700",
+     "year": 1659,
+     "title": "General Monks welcome (from the Citie) to Whitehall To the tune of, When the King enjoys his own aga",
+     "density": 21.459227467811157,
+     "p": 6.873088422282552e-05,
+     "rank": 17,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:B04397",
+     "kind": "older_pre1700",
+     "year": 1688,
+     "title": "The maiden's tragedy: or, A brief account of a young damsel near Wolverhampton, who cut her throat i",
+     "density": 20.79002079002079,
+     "p": 7.254926667964916e-05,
+     "rank": 18,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:B06785",
+     "kind": "older_pre1700",
+     "year": 1684,
+     "title": "The young-mans unfortunate destiny. It being the true lovers lamentable overthrow. When they devise ",
+     "density": 20.04008016032064,
+     "p": 7.63676491364728e-05,
+     "rank": 19,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A49099",
+     "kind": "older_pre1700",
+     "year": 1683,
+     "title": "Londons lamentation, or, An excellent new song on the loss of London's Charter to the tune of Packin",
+     "density": 19.455252918287936,
+     "p": 8.018603159329644e-05,
+     "rank": 20,
+     "shared": 1
+    }
+   ],
+   "named": {
+    "the_late_war": {
+     "work_id": "internet_archive:latewarbetweenun00hunt_0",
+     "kind": "study",
+     "year": 1819,
+     "title": "The Late War, Between the United States and Great Britain From June, 1812, to February, 1815. Writte",
+     "density": 2.088634033342194,
+     "p": 0.004696610421893077,
+     "rank": 1229,
+     "shared": 11,
+     "passes": true
+    },
+    "first_book_of_napoleon": {
+     "work_id": "institutional_books:HH2NE7",
+     "kind": "study",
+     "year": 1809,
+     "title": "The first book of Napoleon, the tyrant of the earth : written in the 5813th year of the world, and 1",
+     "density": 3.1815289519134624,
+     "p": 0.002558316246071839,
+     "rank": 669,
+     "shared": 7,
+     "passes": true
+    },
+    "view_of_the_hebrews": {
+     "work_id": "institutional_books:AH3M5I",
+     "kind": "study",
+     "year": 1823,
+     "title": "View of the Hebrews; exhibiting the destruction of Jerusalem; the certain restoration of Judah and I",
+     "density": 0.366905155017428,
+     "p": 0.04502636593086437,
+     "rank": 11791,
+     "shared": 2,
+     "passes": false
+    }
+   },
+   "added_in_top": 16,
+   "added_passing_with_min_shared": [
+    {
+     "work_id": "tcp:A46295",
+     "kind": "older_pre1700",
+     "year": 1671,
+     "title": "The wonderful, and most deplorable history of the latter times of the Jews with the destruction of t",
+     "density": 1.3152950018789928,
+     "p": 0.009397039226242979,
+     "rank": 2460,
+     "shared": 14
+    },
+    {
+     "work_id": "tcp:A17641",
+     "kind": "older_pre1700",
+     "year": 1570,
+     "title": "Commentaries of the diuine Iohn Caluine, vpon the prophet Daniell, translated into Englishe, especia",
+     "density": 1.2841641161740471,
+     "p": 0.009771240707011696,
+     "rank": 2558,
+     "shared": 12
+    }
+   ],
+   "named_lost": [],
+   "changes_list": true,
+   "changes_answer": true
+  },
+  "older_1700": {
+   "population": 209437,
+   "added_units": 4917,
+   "rare_grams": 25953,
+   "null_p99_density": 1.1570913536171052,
+   "significant": 2093,
+   "significant_added": 363,
+   "top": [
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_my-dear-parishioners-if_1799",
+     "kind": "study",
+     "year": 1799,
+     "title": "My dear parishioners, if you have any reverence for the Commandment of God, ... 1799",
+     "density": 56.81818181818182,
+     "p": 9.549365444666202e-06,
+     "rank": 1,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_academy-at-the-revd-m_britton-r-revd-mr_1789",
+     "kind": "study",
+     "year": 1789,
+     "title": "Academy, at the Rev'd. Mr. R. Britton's meeting, Hope-Street, Spitalfields. ... 1789",
+     "density": 42.918454935622314,
+     "p": 1.4324048166999303e-05,
+     "rank": 2,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:N03143",
+     "kind": "older_1700",
+     "year": 1734,
+     "title": "Grammar of the holy tongue. Proposals for printing by subscription, a Hebrew grammar ... by ... Juda",
+     "density": 36.496350364963504,
+     "p": 1.9098730889332403e-05,
+     "rank": 3,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-new-form-of-worship-f_1782",
+     "kind": "study",
+     "year": 1782,
+     "title": "A new form of worship, for the 27th of July, which is ever to be held as a day of fasting and humili",
+     "density": 27.17391304347826,
+     "p": 2.3873413611665507e-05,
+     "rank": 4,
+     "shared": 3
+    },
+    {
+     "work_id": "tcp:A84282",
+     "kind": "older_1700",
+     "year": 1700,
+     "title": "An excellent sonnet of the unfortunate loves of Hero and Leander To the tune of, Gerhard's mistress,",
+     "density": 26.7022696929239,
+     "p": 2.8648096333998606e-05,
+     "rank": 5,
+     "shared": 2
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-farmers-ramble-to-l_1785",
+     "kind": "study",
+     "year": 1785,
+     "title": "The farmer's ramble to London. A favourite medley. 1785",
+     "density": 25.44529262086514,
+     "p": 3.3422779056331706e-05,
+     "rank": 6,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-book-of-bobs-being-_1795",
+     "kind": "study",
+     "year": 1795,
+     "title": "The book of Bobs. Being a serious caution to the pensioned tribe of Albo. 1795",
+     "density": 23.059185242121444,
+     "p": 3.8197461778664806e-05,
+     "rank": 7,
+     "shared": 3
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_to-every-honest-and-thin_1792",
+     "kind": "study",
+     "year": 1792,
+     "title": "To every honest and thinking man in Great-Britain. 1792",
+     "density": 20.0,
+     "p": 4.2972144500997906e-05,
+     "rank": 8,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A51692",
+     "kind": "older_1700",
+     "year": 1701,
+     "title": "A malicious rich man makes acceptable pleasant reasons, and most people for money, take the rich vil",
+     "density": 14.814814814814815,
+     "p": 4.774682722333101e-05,
+     "rank": 9,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A58255",
+     "kind": "older_1700",
+     "year": 1720,
+     "title": "Reasons humbly offered, for not doubling the subsidy on tobacco from Virginia and Maryland, &c.",
+     "density": 14.727540500736376,
+     "p": 5.252150994566411e-05,
+     "rank": 10,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A35595",
+     "kind": "older_1700",
+     "year": 1700,
+     "title": "The Case concerning wools, &c.",
+     "density": 14.388489208633093,
+     "p": 5.729619266799721e-05,
+     "rank": 11,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:N10323",
+     "kind": "older_1700",
+     "year": 1774,
+     "title": "The First book of the American chronicles of the times. Chap. I.",
+     "density": 14.280614066404855,
+     "p": 6.207087539033031e-05,
+     "rank": 12,
+     "shared": 4
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-chapter-of-the-times_1788",
+     "kind": "study",
+     "year": 1788,
+     "title": "A chapter of the times! 1788",
+     "density": 14.144271570014144,
+     "p": 6.684555811266341e-05,
+     "rank": 13,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:jstor-30074742",
+     "kind": "study",
+     "year": 1813,
+     "title": "Orange Certificate",
+     "density": 12.15066828675577,
+     "p": 7.162024083499651e-05,
+     "rank": 14,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:N31113",
+     "kind": "older_1700",
+     "year": 1761,
+     "title": "The copy of a letter written by our Blessed Lord and Saviour Jesus Christ; and found eighty-four mil",
+     "density": 11.461318051575931,
+     "p": 7.639492355732961e-05,
+     "rank": 15,
+     "shared": 2
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_an-account-of-a-young-pr_1795",
+     "kind": "study",
+     "year": 1795,
+     "title": "An account of a young prince: shewing his setting out to return to his father's Kingdom, and of the ",
+     "density": 11.071132023249378,
+     "p": 8.116960627966271e-05,
+     "rank": 16,
+     "shared": 4
+    },
+    {
+     "work_id": "hathitrust:emu.010002701861",
+     "kind": "study",
+     "year": 1797,
+     "title": "Very dear brethren, as it has ever been our desire to give you all the satisfaction in our power res",
+     "density": 11.037527593818984,
+     "p": 8.594428900199581e-05,
+     "rank": 17,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:K059163.000",
+     "kind": "older_1700",
+     "year": 1717,
+     "title": "A declaration of truth to Benjamin Hoadly: one of the high priests of the land, and of the degree wh",
+     "density": 10.844306738962045,
+     "p": 9.071897172432891e-05,
+     "rank": 18,
+     "shared": 7
+    },
+    {
+     "work_id": "internet_archive:jstor-20495553",
+     "kind": "study",
+     "year": 1825,
+     "title": "The Cradle",
+     "density": 10.718113612004288,
+     "p": 9.549365444666203e-05,
+     "rank": 19,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_to-englishmen-who-praise_1795",
+     "kind": "study",
+     "year": 1795,
+     "title": "To Englishmen who praise liberty, and despise tyranny! The visit of the Angel Gabriel, to Britannia;",
+     "density": 9.82318271119843,
+     "p": 0.00010026833716899513,
+     "rank": 20,
+     "shared": 1
+    }
+   ],
+   "named": {
+    "the_late_war": {
+     "work_id": "internet_archive:latewarbetweenun00hunt_0",
+     "kind": "study",
+     "year": 1819,
+     "title": "The Late War, Between the United States and Great Britain From June, 1812, to February, 1815. Writte",
+     "density": 3.797516424258535,
+     "p": 0.0008355694764082927,
+     "rank": 174,
+     "shared": 20,
+     "passes": true
+    },
+    "first_book_of_napoleon": {
+     "work_id": "institutional_books:HH2NE7",
+     "kind": "study",
+     "year": 1809,
+     "title": "The first book of Napoleon, the tyrant of the earth : written in the 5813th year of the world, and 1",
+     "density": 5.45404963185165,
+     "p": 0.0004392708104546453,
+     "rank": 91,
+     "shared": 12,
+     "passes": true
+    },
+    "view_of_the_hebrews": {
+     "work_id": "institutional_books:AH3M5I",
+     "kind": "study",
+     "year": 1823,
+     "title": "View of the Hebrews; exhibiting the destruction of Jerusalem; the certain restoration of Judah and I",
+     "density": 0.366905155017428,
+     "p": 0.047235936172041366,
+     "rank": 9892,
+     "shared": 2,
+     "passes": false
+    }
+   },
+   "added_in_top": 8,
+   "added_passing_with_min_shared": [
+    {
+     "work_id": "tcp:A43227",
+     "kind": "older_1700",
+     "year": 1700,
+     "title": "A plain account of certain Christian experiences, labours, services and sufferings, of that ancient ",
+     "density": 4.313133491481562,
+     "p": 0.0006111593884586369,
+     "rank": 127,
+     "shared": 12
+    },
+    {
+     "work_id": "tcp:N01640",
+     "kind": "older_1700",
+     "year": 1718,
+     "title": "Psalterium Americanum. The Book of Psalms, in a translation exactly conformed unto the original; but",
+     "density": 1.4693727615024337,
+     "p": 0.006168890077254367,
+     "rank": 1291,
+     "shared": 16
+    },
+    {
+     "work_id": "tcp:N02519",
+     "kind": "older_1700",
+     "year": 1728,
+     "title": "The wisdom of God in the redemption of fallen man, illustrated in several dscourses, from Eph. I. vi",
+     "density": 1.2261341741110527,
+     "p": 0.008804514939982239,
+     "rank": 1843,
+     "shared": 14
+    }
+   ],
+   "named_lost": [],
+   "changes_list": true,
+   "changes_answer": true
+  },
+  "news": {
+   "population": 318694,
+   "added_units": 114174,
+   "rare_grams": 25743,
+   "null_p99_density": 0.9748663365226664,
+   "significant": 3185,
+   "significant_added": 811,
+   "top": [
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_my-dear-parishioners-if_1799",
+     "kind": "study",
+     "year": 1799,
+     "title": "My dear parishioners, if you have any reverence for the Commandment of God, ... 1799",
+     "density": 56.81818181818182,
+     "p": 6.275592651281005e-06,
+     "rank": 1,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_academy-at-the-revd-m_britton-r-revd-mr_1789",
+     "kind": "study",
+     "year": 1789,
+     "title": "Academy, at the Rev'd. Mr. R. Britton's meeting, Hope-Street, Spitalfields. ... 1789",
+     "density": 42.918454935622314,
+     "p": 9.413388976921509e-06,
+     "rank": 2,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-new-form-of-worship-f_1782",
+     "kind": "study",
+     "year": 1782,
+     "title": "A new form of worship, for the 27th of July, which is ever to be held as a day of fasting and humili",
+     "density": 27.17391304347826,
+     "p": 1.255118530256201e-05,
+     "rank": 3,
+     "shared": 3
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-farmers-ramble-to-l_1785",
+     "kind": "study",
+     "year": 1785,
+     "title": "The farmer's ramble to London. A favourite medley. 1785",
+     "density": 25.44529262086514,
+     "p": 1.5688981628202514e-05,
+     "rank": 4,
+     "shared": 1
+    },
+    {
+     "work_id": "chronicling_america:sn83021531/1814-02-19-ed1-seq3",
+     "kind": "news",
+     "year": 1814,
+     "title": "The telescope",
+     "density": 23.557126030624264,
+     "p": 1.8826777953843017e-05,
+     "rank": 5,
+     "shared": 4
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-book-of-bobs-being-_1795",
+     "kind": "study",
+     "year": 1795,
+     "title": "The book of Bobs. Being a serious caution to the pensioned tribe of Albo. 1795",
+     "density": 23.059185242121444,
+     "p": 2.1964574279483517e-05,
+     "rank": 6,
+     "shared": 3
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_to-every-honest-and-thin_1792",
+     "kind": "study",
+     "year": 1792,
+     "title": "To every honest and thinking man in Great-Britain. 1792",
+     "density": 20.0,
+     "p": 2.510237060512402e-05,
+     "rank": 7,
+     "shared": 1
+    },
+    {
+     "work_id": "chronicling_america:sn84024513/1823-12-22-ed1-seq2",
+     "kind": "news",
+     "year": 1823,
+     "title": "The Alexandria herald",
+     "density": 18.026137899954936,
+     "p": 2.8240166930764524e-05,
+     "rank": 8,
+     "shared": 8
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-chapter-of-the-times_1788",
+     "kind": "study",
+     "year": 1788,
+     "title": "A chapter of the times! 1788",
+     "density": 14.144271570014144,
+     "p": 3.137796325640503e-05,
+     "rank": 9,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:jstor-30074742",
+     "kind": "study",
+     "year": 1813,
+     "title": "Orange Certificate",
+     "density": 12.15066828675577,
+     "p": 3.451575958204553e-05,
+     "rank": 10,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_an-account-of-a-young-pr_1795",
+     "kind": "study",
+     "year": 1795,
+     "title": "An account of a young prince: shewing his setting out to return to his father's Kingdom, and of the ",
+     "density": 11.071132023249378,
+     "p": 3.7653555907686034e-05,
+     "rank": 11,
+     "shared": 4
+    },
+    {
+     "work_id": "hathitrust:emu.010002701861",
+     "kind": "study",
+     "year": 1797,
+     "title": "Very dear brethren, as it has ever been our desire to give you all the satisfaction in our power res",
+     "density": 11.037527593818984,
+     "p": 4.0791352233326534e-05,
+     "rank": 12,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:jstor-20495553",
+     "kind": "study",
+     "year": 1825,
+     "title": "The Cradle",
+     "density": 10.718113612004288,
+     "p": 4.3929148558967034e-05,
+     "rank": 13,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_to-englishmen-who-praise_1795",
+     "kind": "study",
+     "year": 1795,
+     "title": "To Englishmen who praise liberty, and despise tyranny! The visit of the Angel Gabriel, to Britannia;",
+     "density": 9.82318271119843,
+     "p": 4.706694488460754e-05,
+     "rank": 14,
+     "shared": 1
+    },
+    {
+     "work_id": "chronicling_america:sn84023378/1800-02-19-ed1-seq4",
+     "kind": "news",
+     "year": 1800,
+     "title": "The Republican ledger",
+     "density": 9.633911368015415,
+     "p": 5.020474121024804e-05,
+     "rank": 15,
+     "shared": 1
+    },
+    {
+     "work_id": "institutional_books:HWJNU2",
+     "kind": "study",
+     "year": 1828,
+     "title": "An epistle from the Yearly Meeting of Friends held in Philadelphia, by adjournments from the fourtee",
+     "density": 9.615384615384615,
+     "p": 5.334253753588855e-05,
+     "rank": 16,
+     "shared": 1
+    },
+    {
+     "work_id": "chronicling_america:sn83025442/1817-04-29-ed1-seq3",
+     "kind": "news",
+     "year": 1817,
+     "title": "The Rhode-Island American, and general advertiser",
+     "density": 9.413241292751804,
+     "p": 5.648033386152905e-05,
+     "rank": 17,
+     "shared": 3
+    },
+    {
+     "work_id": "hathitrust:mcg.ark:/13960/t7tm8vt6d",
+     "kind": "study",
+     "year": 1820,
+     "title": "Molly O'Rigge ; Sit ye awhile and tipple a bit, The delights of wine, Caledonia! Native land!, The w",
+     "density": 9.328358208955224,
+     "p": 5.961813018716955e-05,
+     "rank": 18,
+     "shared": 1
+    },
+    {
+     "work_id": "chronicling_america:sn84024361/1829-12-16-ed1-seq1",
+     "kind": "news",
+     "year": 1829,
+     "title": "Morning star",
+     "density": 9.267840593141798,
+     "p": 6.275592651281005e-05,
+     "rank": 19,
+     "shared": 3
+    },
+    {
+     "work_id": "internet_archive:paper-doi-10_1098_rspl_1800_0109",
+     "kind": "study",
+     "year": 1805,
+     "title": "On the Reproduction of Buds.",
+     "density": 9.191176470588236,
+     "p": 6.589372283845055e-05,
+     "rank": 20,
+     "shared": 1
+    }
+   ],
+   "named": {
+    "the_late_war": {
+     "work_id": "internet_archive:latewarbetween_00hunt",
+     "kind": "study",
+     "year": 1816,
+     "title": "The late war, between the United States and Great Britain, from June 1812, to February 1815 : writte",
+     "density": 3.6840166307036473,
+     "p": 0.0007279687475485967,
+     "rank": 231,
+     "shared": 21,
+     "passes": true
+    },
+    "first_book_of_napoleon": {
+     "work_id": "institutional_books:HH2NE7",
+     "kind": "study",
+     "year": 1809,
+     "title": "The first book of Napoleon, the tyrant of the earth : written in the 5813th year of the world, and 1",
+     "density": 4.545041359876375,
+     "p": 0.00043615368926402985,
+     "rank": 138,
+     "shared": 10,
+     "passes": true
+    },
+    "view_of_the_hebrews": {
+     "work_id": "institutional_books:AH3M5I",
+     "kind": "study",
+     "year": 1823,
+     "title": "View of the Hebrews; exhibiting the destruction of Jerusalem; the certain restoration of Judah and I",
+     "density": 0.366905155017428,
+     "p": 0.03152857748003577,
+     "rank": 10047,
+     "shared": 2,
+     "passes": false
+    }
+   },
+   "added_in_top": 5,
+   "added_passing_with_min_shared": [],
+   "named_lost": [],
+   "changes_list": true,
+   "changes_answer": false
+  },
+  "both": {
+   "population": 376064,
+   "added_units": 171544,
+   "rare_grams": 27025,
+   "null_p99_density": 1.1138420778196514,
+   "significant": 3759,
+   "significant_added": 2653,
+   "top": [
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_my-dear-parishioners-if_1799",
+     "kind": "study",
+     "year": 1799,
+     "title": "My dear parishioners, if you have any reverence for the Commandment of God, ... 1799",
+     "density": 56.81818181818182,
+     "p": 5.318229561379017e-06,
+     "rank": 1,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A03154",
+     "kind": "older_pre1700",
+     "year": 1625,
+     "title": "A Comfortable new ballad of a dreame of a sinner ...",
+     "density": 48.07692307692308,
+     "p": 7.977344342068526e-06,
+     "rank": 2,
+     "shared": 2
+    },
+    {
+     "work_id": "tcp:A29284",
+     "kind": "older_pre1700",
+     "year": 1649,
+     "title": "A vision which one Mr. Brayne (one of the ministers of Winchester) had in September, 1647.",
+     "density": 45.87155963302752,
+     "p": 1.0636459122758034e-05,
+     "rank": 3,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:N03143",
+     "kind": "older_1700",
+     "year": 1734,
+     "title": "Grammar of the holy tongue. Proposals for printing by subscription, a Hebrew grammar ... by ... Juda",
+     "density": 36.496350364963504,
+     "p": 1.3295573903447542e-05,
+     "rank": 4,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:B04907",
+     "kind": "older_pre1700",
+     "year": 1681,
+     "title": "The Parliament dissolv'd at Oxford, March 28. 1681. From Devonshire.",
+     "density": 32.57328990228013,
+     "p": 1.595468868413705e-05,
+     "rank": 5,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A52884",
+     "kind": "older_pre1700",
+     "year": 1664,
+     "title": "A New ballad of the souldier and Peggy to a new northern tune.",
+     "density": 32.102728731942214,
+     "p": 1.8613803464826558e-05,
+     "rank": 6,
+     "shared": 2
+    },
+    {
+     "work_id": "tcp:N29430",
+     "kind": "older_pre1700",
+     "year": 1675,
+     "title": "At a Council held at Boston the 25th. of June, 1675. The governour and magistrates being assembled i",
+     "density": 27.624309392265193,
+     "p": 2.1272918245516068e-05,
+     "rank": 7,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A78109",
+     "kind": "older_pre1700",
+     "year": 1660,
+     "title": "To all that observe dayes.",
+     "density": 27.247956403269754,
+     "p": 2.3932033026205577e-05,
+     "rank": 8,
+     "shared": 2
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-new-form-of-worship-f_1782",
+     "kind": "study",
+     "year": 1782,
+     "title": "A new form of worship, for the 27th of July, which is ever to be held as a day of fasting and humili",
+     "density": 27.17391304347826,
+     "p": 2.6591147806895084e-05,
+     "rank": 9,
+     "shared": 3
+    },
+    {
+     "work_id": "tcp:A94628",
+     "kind": "older_pre1700",
+     "year": 1647,
+     "title": "To the Right Honourable the Lord Mayor, aldermen, and commons, of the City of London, in common-coun",
+     "density": 25.77319587628866,
+     "p": 2.9250262587584593e-05,
+     "rank": 10,
+     "shared": 1
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-farmers-ramble-to-l_1785",
+     "kind": "study",
+     "year": 1785,
+     "title": "The farmer's ramble to London. A favourite medley. 1785",
+     "density": 25.44529262086514,
+     "p": 3.19093773682741e-05,
+     "rank": 11,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:A66316",
+     "kind": "older_pre1700",
+     "year": 1690,
+     "title": "By the King and Queen, a proclamation for the confinement of popish recusants within five miles of t",
+     "density": 23.923444976076556,
+     "p": 3.456849214896361e-05,
+     "rank": 12,
+     "shared": 1
+    },
+    {
+     "work_id": "chronicling_america:sn83021531/1814-02-19-ed1-seq3",
+     "kind": "news",
+     "year": 1814,
+     "title": "The telescope",
+     "density": 23.557126030624264,
+     "p": 3.7227606929653116e-05,
+     "rank": 13,
+     "shared": 4
+    },
+    {
+     "work_id": "tcp:B06921",
+     "kind": "older_pre1700",
+     "year": 1650,
+     "title": "An excellent ballad, intituled, The constancy of Susanna. To an excellent new tune.",
+     "density": 23.529411764705884,
+     "p": 3.988672171034263e-05,
+     "rank": 14,
+     "shared": 2
+    },
+    {
+     "work_id": "tcp:A66536",
+     "kind": "older_pre1700",
+     "year": 1685,
+     "title": "O inhabitants of the earth, hear the Word of the Lord, his powerful Word, concerning his purpose and",
+     "density": 23.391812865497077,
+     "p": 4.2545836491032135e-05,
+     "rank": 15,
+     "shared": 2
+    },
+    {
+     "work_id": "tcp:A13144",
+     "kind": "older_pre1700",
+     "year": 1640,
+     "title": "An excellent ballad intituled, the constancy of Susanna To an excellent new tune.; Ballad of constan",
+     "density": 23.31002331002331,
+     "p": 4.520495127172164e-05,
+     "rank": 16,
+     "shared": 2
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-book-of-bobs-being-_1795",
+     "kind": "study",
+     "year": 1795,
+     "title": "The book of Bobs. Being a serious caution to the pensioned tribe of Albo. 1795",
+     "density": 23.059185242121444,
+     "p": 4.7864066052411155e-05,
+     "rank": 17,
+     "shared": 3
+    },
+    {
+     "work_id": "tcp:A62532",
+     "kind": "older_pre1700",
+     "year": 1659,
+     "title": "General Monks welcome (from the Citie) to Whitehall To the tune of, When the King enjoys his own aga",
+     "density": 21.459227467811157,
+     "p": 5.052318083310066e-05,
+     "rank": 18,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:B04397",
+     "kind": "older_pre1700",
+     "year": 1688,
+     "title": "The maiden's tragedy: or, A brief account of a young damsel near Wolverhampton, who cut her throat i",
+     "density": 20.79002079002079,
+     "p": 5.318229561379017e-05,
+     "rank": 19,
+     "shared": 1
+    },
+    {
+     "work_id": "tcp:B06785",
+     "kind": "older_pre1700",
+     "year": 1684,
+     "title": "The young-mans unfortunate destiny. It being the true lovers lamentable overthrow. When they devise ",
+     "density": 20.04008016032064,
+     "p": 5.584141039447968e-05,
+     "rank": 20,
+     "shared": 1
+    }
+   ],
+   "named": {
+    "the_late_war": {
+     "work_id": "internet_archive:latewarbetweenun00hunt_0",
+     "kind": "study",
+     "year": 1819,
+     "title": "The Late War, Between the United States and Great Britain From June, 1812, to February, 1815. Writte",
+     "density": 2.088634033342194,
+     "p": 0.004124287024849428,
+     "rank": 1550,
+     "shared": 11,
+     "passes": true
+    },
+    "first_book_of_napoleon": {
+     "work_id": "institutional_books:HH2NE7",
+     "kind": "study",
+     "year": 1809,
+     "title": "The first book of Napoleon, the tyrant of the earth : written in the 5813th year of the world, and 1",
+     "density": 2.727024815925825,
+     "p": 0.002600614255514339,
+     "rank": 977,
+     "shared": 6,
+     "passes": true
+    },
+    "view_of_the_hebrews": {
+     "work_id": "institutional_books:AH3M5I",
+     "kind": "study",
+     "year": 1823,
+     "title": "View of the Hebrews; exhibiting the destruction of Jerusalem; the certain restoration of Judah and I",
+     "density": 0.366905155017428,
+     "p": 0.032627338359060266,
+     "rank": 12269,
+     "shared": 2,
+     "passes": false
+    }
+   },
+   "added_in_top": 16,
+   "added_passing_with_min_shared": [
+    {
+     "work_id": "tcp:A46295",
+     "kind": "older_pre1700",
+     "year": 1671,
+     "title": "The wonderful, and most deplorable history of the latter times of the Jews with the destruction of t",
+     "density": 1.3152950018789928,
+     "p": 0.007980003456849214,
+     "rank": 3000,
+     "shared": 14
+    },
+    {
+     "work_id": "tcp:A17641",
+     "kind": "older_pre1700",
+     "year": 1570,
+     "title": "Commentaries of the diuine Iohn Caluine, vpon the prophet Daniell, translated into Englishe, especia",
+     "density": 1.2841641161740471,
+     "p": 0.008264528738382992,
+     "rank": 3107,
+     "shared": 12
+    },
+    {
+     "work_id": "tcp:A37290",
+     "kind": "older_pre1700",
+     "year": 1654,
+     "title": "An exposition of the Book of the Prophet Isaiah by the endeavours of W. Day ...",
+     "density": 1.2566034511357183,
+     "p": 0.008509167298206426,
+     "rank": 3199,
+     "shared": 50
+    },
+    {
+     "work_id": "tcp:A11006",
+     "kind": "older_pre1700",
+     "year": 1619,
+     "title": "Fiue and twentie lectures, vpon the last sermon and conference of our Lord Iesus Christ, with his di",
+     "density": 1.246164150972787,
+     "p": 0.008623509233776076,
+     "rank": 3242,
+     "shared": 16
+    },
+    {
+     "work_id": "tcp:A13758",
+     "kind": "older_pre1700",
+     "year": 1550,
+     "title": "The hystory writtone by Thucidides the Athenyan of the warre, whiche was betwene the Peloponesians a",
+     "density": 1.181425215783841,
+     "p": 0.00930690173241328,
+     "rank": 3499,
+     "shared": 34
+    },
+    {
+     "work_id": "tcp:A10086",
+     "kind": "older_pre1700",
+     "year": 1581,
+     "title": "The Psalmes of Dauid truly opened and explaned by paraphrasis, according to the right sense of eueri",
+     "density": 1.145636885982692,
+     "p": 0.009695132490393948,
+     "rank": 3645,
+     "shared": 13
+    },
+    {
+     "work_id": "tcp:A05236",
+     "kind": "older_pre1700",
+     "year": 1597,
+     "title": "The auncient historie, of the destruction of Troy Conteining the founders and foundation of the said",
+     "density": 1.133963628116628,
+     "p": 0.009820110885086355,
+     "rank": 3692,
+     "shared": 24
+    }
+   ],
+   "named_lost": [],
+   "changes_list": true,
+   "changes_answer": true
+  }
+ },
+ "control": {
+  "kind": "planted: The Late War appended to seeded kept pages",
+  "sealed_news_pages": 0,
+  "pages": [
+   {
+    "page": "chronicling_america:sn83021527/1806-08-16-ed1-seq1",
+    "words": 59846,
+    "density": 1.8380509975604051,
+    "p": 0.004983167848196859,
+    "shared": 11,
+    "rank": 1873,
+    "passes": true
+   },
+   {
+    "page": "chronicling_america:sn83025442/1811-05-24-ed1-seq3",
+    "words": 61002,
+    "density": 1.9671486180780957,
+    "p": 0.004509846675849452,
+    "shared": 12,
+    "rank": 1695,
+    "passes": true
+   },
+   {
+    "page": "chronicling_america:sn84024735/1830-03-09-ed1-seq3",
+    "words": 68185,
+    "density": 1.613258047957762,
+    "p": 0.005988310562507645,
+    "shared": 11,
+    "rank": 2251,
+    "passes": true
+   },
+   {
+    "page": "chronicling_america:sn84024735/1815-10-14-ed1-seq1",
+    "words": 63267,
+    "density": 1.7386631261163008,
+    "p": 0.005355442927571224,
+    "shared": 11,
+    "rank": 2013,
+    "passes": true
+   },
+   {
+    "page": "chronicling_america:sn83016082/1814-09-26-ed1-seq1",
+    "words": 60981,
+    "density": 1.8038405404962201,
+    "p": 0.005113464125977887,
+    "shared": 11,
+    "rank": 1922,
+    "passes": true
+   },
+   {
+    "page": "chronicling_america:sn85025006/1828-02-23-ed1-seq3",
+    "words": 61832,
+    "density": 1.779014102729978,
+    "p": 0.005195896464982211,
+    "shared": 11,
+    "rank": 1953,
+    "passes": true
+   },
+   {
+    "page": "chronicling_america:sn83045242/1807-07-01-ed1-seq3",
+    "words": 60923,
+    "density": 1.805557835300297,
+    "p": 0.0051081459105582535,
+    "shared": 11,
+    "rank": 1920,
+    "passes": true
+   },
+   {
+    "page": "chronicling_america:sn85025815/1807-07-03-ed1-seq2",
+    "words": 60731,
+    "density": 1.8112660749864156,
+    "p": 0.005070918402620817,
+    "shared": 11,
+    "rank": 1906,
+    "passes": true
+   },
+   {
+    "page": "chronicling_america:sn83025442/1811-07-26-ed1-seq3",
+    "words": 60483,
+    "density": 1.818692855843791,
+    "p": 0.005054963756361915,
+    "shared": 11,
+    "rank": 1900,
+    "passes": true
+   },
+   {
+    "page": "chronicling_america:sn83025561/1829-08-20-ed1-seq2",
+    "words": 61779,
+    "density": 1.7805403130513604,
+    "p": 0.00518791914185276,
+    "shared": 11,
+    "rank": 1950,
+    "passes": true
+   }
+  ],
+  "passes": true
+ }
+}

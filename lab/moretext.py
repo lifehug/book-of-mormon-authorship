@@ -27,6 +27,9 @@ trained or tuned. The card, written first, is
 6. ``sweep-*``: the author sweep over the older books' authors who have no study profile: the
    study's unit rules, King James masking, vocabulary, z-scoring, encoder and lead thresholds.
 7. ``dating``: the study's dating models, not refitted, on newspaper pages they never saw.
+8. ``paraphrase-*`` and ``story``: the added top-20 sources' best pairs read by two AI models
+   (simulated judging, the study's triage question), and their story order (simulated event
+   extraction, ``semantic.skeleton``'s settings).
 
 Writes ids and numbers only under ``data/lab/moretext/``; derived tables that are large stay
 under ``data/corpus/lab/moretext/`` (no text either).
@@ -36,6 +39,7 @@ Usage::
     python -m lab.moretext news [--workers 8]   # -> data/lab/moretext/news_pages.parquet
     python -m lab.moretext scan [--workers 8]   # -> data/corpus/lab/moretext/hits.parquet
     python -m lab.moretext rare                 # -> data/lab/moretext/rare.json
+    python -m lab.moretext control              # newspapers' positive control -> rare.json
     python -m lab.moretext copied [--workers 8] # -> data/lab/moretext/copied.json
     python -m lab.moretext embed-news           # GPU -> data/corpus/lab/moretext/news_index/
     python -m lab.moretext semantic-scan        # GPU -> data/corpus/lab/moretext/semantic/
@@ -46,6 +50,10 @@ Usage::
     python -m lab.moretext sweep-embed          # GPU -> data/corpus/lab/moretext/sweep/style.npz
     python -m lab.moretext sweep-score          # -> data/lab/moretext/sweep.json
     python -m lab.moretext dating               # -> data/lab/moretext/dating.json
+    python -m lab.moretext paraphrase-jobs      # private jobs for lab.judge (first reading)
+    python -m lab.moretext paraphrase-second-jobs
+    python -m lab.moretext paraphrase-read      # -> paraphrase.json "reading"
+    python -m lab.moretext story                # -> data/lab/moretext/story.json
 """
 
 from __future__ import annotations
@@ -125,13 +133,12 @@ def band_key(sig: np.ndarray, b: int, bands: int) -> np.ndarray:
     return acc
 
 
-def reprint_clusters(sig: np.ndarray, page: np.ndarray, bands: int, jaccard: float) -> np.ndarray:
-    """Component label per passage. Rows are in priority order (earliest first). In each LSH
-    bucket every member is compared with the bucket's first (earliest) row; a pair joins when the
-    two rows are on different pages and agree on at least ``jaccard`` of the signature."""
-    from scipy.sparse import coo_matrix
-    from scipy.sparse.csgraph import connected_components
-
+def reprint_links(sig: np.ndarray, page: np.ndarray, bands: int,
+                  jaccard: float) -> tuple[np.ndarray, np.ndarray]:  # fmt: skip
+    """Direct reprint links (later row, earlier row). Rows are in priority order (earliest first).
+    In each LSH bucket every member is compared with the bucket's first (earliest) row; a link is
+    made when the two rows are on different pages and agree on at least ``jaccard`` of the
+    signature. A row with a link matches an earlier passage directly: it is a reprint."""
     n = sig.shape[0]
     src, dst = [], []
     idx = np.arange(n)
@@ -150,8 +157,20 @@ def reprint_clusters(sig: np.ndarray, page: np.ndarray, bands: int, jaccard: flo
             src.append(ac[ok])
             dst.append(rc[ok])
     if not src:
-        return idx
-    s, d = np.concatenate(src), np.concatenate(dst)
+        return np.zeros(0, dtype=np.int64), np.zeros(0, dtype=np.int64)
+    return np.concatenate(src), np.concatenate(dst)
+
+
+def reprint_clusters(sig: np.ndarray, page: np.ndarray, bands: int, jaccard: float) -> np.ndarray:
+    """Component label per passage over the direct links (for reporting only: chained links
+    join passages that do not match each other)."""
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import connected_components
+
+    n = sig.shape[0]
+    s, d = reprint_links(sig, page, bands, jaccard)
+    if not len(s):
+        return np.arange(n)
     g = coo_matrix((np.ones(len(s), dtype=np.int8), (s, d)), shape=(n, n))
     return connected_components(g, directed=False)[1]
 
@@ -245,23 +264,32 @@ def news(workers: int) -> int:
     t_idx = np.flatnonzero(tested)
     n_pass = len(page)
     print(f"{n_pass:,} passages, {len(t_idx):,} tested for reprints", flush=True)
-    comp_t = reprint_clusters(sig[t_idx], page[t_idx], rp["bands"], rp["jaccard"])
+    ls, ld = reprint_links(sig[t_idx], page[t_idx], rp["bands"], rp["jaccard"])
+    # a passage is a reprint when it matches an earlier passage on another page directly
+    reprint = np.zeros(n_pass, dtype=bool)
+    reprint[t_idx[np.unique(ls)]] = True
+    # how many later passages match each earlier one directly (its reprint count, reported)
+    copies = np.zeros(n_pass, dtype=np.int64)
+    if len(ld):
+        u, c = np.unique(ld, return_counts=True)
+        copies[t_idx[u]] = c
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import connected_components
+
+    nt = len(t_idx)
+    g = coo_matrix((np.ones(len(ls), dtype=np.int8), (ls, ld)), shape=(nt, nt))
+    comp_t = connected_components(g, directed=False)[1]
     comp = np.full(n_pass, -1, dtype=np.int64)
     comp[t_idx] = comp_t
     size = np.bincount(comp_t)
-    # rows are in priority order: a cluster's first row keeps it, every later row is a reprint
-    ct = comp[t_idx]
-    _, first_pos = np.unique(ct, return_index=True)
-    reprint = np.zeros(n_pass, dtype=bool)
-    reprint[t_idx] = size[ct] > 1
-    reprint[t_idx[first_pos]] = False
     csize = np.ones(n_pass, dtype=np.int64)
-    csize[t_idx] = size[ct]
+    csize[t_idx] = size[comp_t]
     wids = np.array([r["work_id"] for r in kept], dtype=object)
     passages = pa.table({
         "work_id": pa.array(wids[page].tolist()), "passage": meta["passage"],
         "char_begin": meta["char_begin"], "char_end": meta["char_end"], "words": meta["words"],
         "tested": tested, "cluster": comp, "cluster_size": csize, "reprint": reprint,
+        "direct_copies": copies,
     })  # fmt: skip
     pq.write_table(passages, out(WORK / "news_passages.parquet"), compression="zstd")
     np_ = np.bincount(page, minlength=len(kept))
@@ -291,8 +319,10 @@ def news(workers: int) -> int:
         "passages": n_pass,
         "tested": int(len(t_idx)),
         "reprint_passages": int(reprint.sum()),
-        "clusters_over_one": int((size > 1).sum()),
-        "largest_cluster": int(size.max()) if len(size) else 0,
+        "direct_links": int(len(ls)),
+        "most_direct_copies": int(copies.max()) if len(copies) else 0,
+        "chained_components_over_one": int((size > 1).sum()),
+        "largest_chained_component": int(size.max()) if len(size) else 0,
         "kept_words": int(sum(r["kept_words"] for r in rows if not r["set_aside"])),
         "words_on_kept_pages": int(sum(r["words"] for r in rows if not r["set_aside"])),
     }
@@ -562,6 +592,58 @@ def rare() -> int:
            "views": views}  # fmt: skip
     (out(RES / "rare.json")).write_text(json.dumps(res, indent=1) + "\n")
     print(f"reproduced: {repro} -> {RES / 'rare.json'}")
+    return 0
+
+
+def control() -> int:
+    """The newspapers' positive control: pages the seal check marks; with fewer than
+    ``control.min_sealed_pages``, seeded kept pages with the full text of *The Late War* appended
+    (the study's catalog copy), each scored alone against the "both" population by the study's
+    rare-phrase rule. Every planted page must pass (p at most 0.01)."""
+    import random
+
+    from ocr_fix.normalize import norm_path
+    from reuse.rare import STAND_IN, gram_ids, tokens
+
+    cfg = load_config()
+    sc = settings(cfg)["control"]
+    added, sealed = _added(cfg)
+    sealed_news = [r for r in sealed if r["kind"] == "news"]
+    res = json.loads((RES / "rare.json").read_text())
+    if len(sealed_news) >= sc["min_sealed_pages"]:
+        res["control"] = {"kind": "sealed pages", "pages": len(sealed_news)}
+        out(RES / "rare.json").write_text(json.dumps(res, indent=1) + "\n")
+        print("sealed pages exist; score them unsealed (not implemented)")
+        return 1
+    study = study_rare_population(cfg)
+    base = study + [{"work_id": r["work_id"], "words": r["words"], "hits": r["hits4"],
+                     "kind": r["kind"], "year": r["year"]} for r in added]  # fmt: skip
+    target = {int(x) for x in Path("data/reuse/bom/target_grams.txt").read_text().split()}
+    cat = {r["work_id"]: r for r in pq.read_table(
+        "data/catalog/catalog.parquet", columns=["work_id", "source", "text_path"]).to_pylist()
+        if r["work_id"] == STAND_IN}  # fmt: skip
+    lw = Path(norm_path(cat[STAND_IN])).read_text(encoding="utf-8", errors="replace")
+    units = {u["work_id"]: u for u in added_units(cfg) if u["kind"] == "news"}
+    rng = random.Random(derive_seed(sc["planted_seed"], cfg))
+    pick = rng.sample(sorted(units), sc["planted_pages"])
+    rows = []
+    for w in pick:
+        u = units[w]
+        toks = tokens(news_text(u["path"], u["keep"]) + " " + lw)
+        rec = {"work_id": f"planted:{w}", "words": len(toks), "kind": "planted", "year": u["year"],
+               "hits": sorted(gram_ids(toks, 4) & target)}  # fmt: skip
+        rk = rare_rank(base + [rec], cfg)
+        d = rk["dens"][rec["work_id"]]
+        rows.append({"page": w, "words": rec["words"], "density": d, "p": rk["p"](d),
+                     "shared": sum(g in rk["rare"] for g in rec["hits"]),
+                     "rank": rk["order"].index(rec["work_id"]) + 1,
+                     "passes": rk["p"](d) <= settings(cfg)["rare"]["max_p"]})  # fmt: skip
+        print(rows[-1], flush=True)
+    res["control"] = {"kind": "planted: The Late War appended to seeded kept pages",
+                      "sealed_news_pages": len(sealed_news), "pages": rows,
+                      "passes": all(r["passes"] for r in rows)}  # fmt: skip
+    out(RES / "rare.json").write_text(json.dumps(res, indent=1) + "\n")
+    print(f"control passes: {res['control']['passes']}")
     return 0
 
 
@@ -1022,7 +1104,7 @@ def semantic_score() -> int:
     v0 = res_views["none"]
     repro = {"sources": v0["sources"] == ref["sources"],
              "stand_out": v0["stand_out"] == ref["stand_out"],
-             "top20": [r["work_id"] for r in v0["top"]] == ref["top_search_sources"],
+             "top20": {r["work_id"] for r in v0["top"]} == set(ref["top_search_sources"]),  # ties
              "top_scores": all(abs(a["score"] - b["score"]) < 1e-9 for a, b in
                                zip(v0["top"], ref["ranking"][:20], strict=True))}  # fmt: skip
     ref_named = {k: v for k, v in v0["named"].items()}
@@ -1417,38 +1499,181 @@ def dating() -> int:
     return 0
 
 
+# 8. reading the new pairs, and story order --------------------------------------------------
+
+NOTES = Path("data/private/lab/owner/2026-12-06-more-text")
+
+
+def parse_label(reply: str, job: dict | None = None) -> str | None:
+    """The study's triage label (BIBLICAL, COMMON, SPECIFIC) from a reply, or None."""
+    from semantic.triage import parse
+
+    got = parse(reply or "")
+    return got[0] if got else None
+
+
+def _added_top(cfg: dict) -> list[dict]:
+    res = json.loads((RES / "paraphrase.json").read_text())
+    return [r for r in res["views"]["both"]["top"] if r["kind"] != "study"]
+
+
+def _passage_text(work_id: str, a: int, b: int, cfg: dict) -> str:
+    from ocr_fix.normalize import norm_path
+
+    if work_id.startswith(NEWS):
+        row = next(r for r in news_rows(cfg) if r["work_id"] == work_id)
+    else:
+        row = next(r for r in older_rows(cfg) if r["work_id"] == work_id)
+    return " ".join(Path(norm_path(row)).read_text(encoding="utf-8", errors="replace")[a:b].split())
+
+
+def paraphrase_jobs() -> int:
+    """For each added source in the paraphrase top 20, its best pairs (largest margin over the
+    query's bar) as the study's triage question; first reading (private job file)."""
+    from semantic.search import bom_queries
+    from semantic.triage import PROMPT
+
+    cfg = load_config()
+    ms = settings(cfg)["paraphrase"]
+    top = _added_top(cfg)
+    par = pq.read_table(SEM / "parallels_added.parquet").to_pylist()
+    queries = bom_queries(cfg["semantic"]["passage_words"])
+    jobs = []
+    for r in top:
+        best = sorted((p for p in par if p["work_id"] == r["work_id"]),
+                      key=lambda p: p["bar"] - p["score"])[: ms["pairs_per_source"]]  # fmt: skip
+        for p in best:
+            b = _passage_text(p["work_id"], p["char_begin"], p["char_end"], cfg)
+            jobs.append({"id": f"{p['work_id']}:{p['query']}:{p['passage']}",
+                         "source": p["work_id"],
+                         "prompt": PROMPT.format(title=r["title"], year=r["year"],
+                                                 a=queries[p["query"]]["text"], b=b)})  # fmt: skip
+    path = out(NOTES / "jobs_first.jsonl")
+    path.write_text("".join(json.dumps(j) + "\n" for j in jobs))
+    print(f"{len(jobs)} pairs from {len(top)} added top-20 sources -> {path}")
+    return 0
+
+
+def _answers(name: str) -> dict[str, str]:
+    p = NOTES / name
+    if not p.exists():
+        return {}
+    rows = [json.loads(ln) for ln in p.read_text().splitlines() if ln.strip()]
+    return {r["id"]: lab for r in rows if (lab := parse_label(r["reply"])) is not None}
+
+
+def paraphrase_second_jobs() -> int:
+    """Every first-reading SPECIFIC and a seeded share of the rest, for the blind second model."""
+    import random
+
+    cfg = load_config()
+    ms = settings(cfg)["paraphrase"]
+    jobs = [json.loads(ln) for ln in (NOTES / "jobs_first.jsonl").read_text().splitlines()]
+    first = _answers("answers_first.jsonl")
+    rng = random.Random(derive_seed(ms["second_seed"], cfg))
+    pick = [j for j in jobs if j["id"] in first
+            and (first[j["id"]] == "SPECIFIC" or rng.random() < ms["second_share"])]  # fmt: skip
+    path = out(NOTES / "jobs_second.jsonl")
+    path.write_text("".join(json.dumps(j) + "\n" for j in pick))
+    print(f"{len(pick)} of {len(first)} pairs for the second reading -> {path}")
+    return 0
+
+
+def paraphrase_read() -> int:
+    """Labels of both readings (simulated judging by an AI model): counts, agreement, Cohen's
+    kappa, and the pairs both call SPECIFIC; merged into paraphrase.json's reading."""
+    from collections import Counter
+
+    jobs = [json.loads(ln) for ln in (NOTES / "jobs_first.jsonl").read_text().splitlines()]
+    f1, f2 = _answers("answers_first.jsonl"), _answers("answers_second.jsonl")
+    both = [i for i in f2 if i in f1]
+    agree = sum(f1[i] == f2[i] for i in both)
+    po = agree / len(both) if both else None
+    c1, c2 = Counter(f1[i] for i in both), Counter(f2[i] for i in both)
+    pe = (sum(c1[k] * c2[k] for k in ("BIBLICAL", "COMMON", "SPECIFIC")) / len(both) ** 2
+          if both else None)  # fmt: skip
+    kappa = (po - pe) / (1 - pe) if both and pe is not None and pe < 1 else None
+    spec = sorted(i for i in both if f1[i] == f2[i] == "SPECIFIC")
+    src = {j["id"]: j["source"] for j in jobs}
+    reading = {"note": "simulated judging by an AI model (first sonnet, second opus, blind)",
+               "pairs": len(jobs), "first_labelled": len(f1), "second_labelled": len(both),
+               "first_counts": dict(Counter(f1.values())), "agreement": po, "kappa": kappa,
+               "confusion": {f"{a}|{b}": n for (a, b), n in
+                             sorted(Counter((f1[i], f2[i]) for i in both).items())},
+               "specific_both": [{"pair": i, "source": src[i]} for i in spec]}  # fmt: skip
+    p = RES / "paraphrase.json"
+    res = json.loads(p.read_text())
+    res["reading"] = reading
+    res["changes_answer"] = bool(res["changes_answer_by_rank"] or spec)
+    out(p).write_text(json.dumps(res, indent=1) + "\n")
+    print(json.dumps(reading, indent=1))
+    return 0
+
+
+def story(workers: int = 4, procs: int = 4) -> int:
+    """Story order for each added source in the paraphrase top 20, as ``semantic.skeleton top``
+    does; the Book of Mormon's events read from the study's files, the new texts' written to the
+    lab (simulated extraction by an AI model)."""
+    from ocr_fix.normalize import norm_path
+    from semantic import skeleton as sk
+
+    cfg = load_config()
+    ss, s = settings(cfg)["story"], cfg["skeleton"]
+    thr = json.loads((sk.OUT / "check.json").read_text())["event_match"]
+    top = _added_top(cfg)
+    bom_events = sk._rows("bom")
+    nb = len(bom_events)
+    assert nb and all(bom_events[i]["blocks"] == nb for i in range(nb)), "study events missing"
+    ev = {"bom": [bom_events[i]["events"] for i in range(nb)]}
+    sk.EVENTS = out(WORK / "skeleton" / "events" / "x").parent  # new texts' events: lab only
+    texts = {}
+    for r in top:
+        w = r["work_id"]
+        row = (next(x for x in news_rows(cfg) if x["work_id"] == w) if w.startswith(NEWS)
+               else next(x for x in older_rows(cfg) if x["work_id"] == w))  # fmt: skip
+        texts[w] = Path(norm_path(row)).read_text(encoding="utf-8", errors="replace")
+    got = sk.extract_all(texts, cfg, workers)
+    if set(got) != set(texts):
+        print("extraction incomplete; rerun to finish")
+        return 1
+    ev |= got
+    vec, blk = sk._vectors(ev, cfg)
+    res = sk._compare_many([("bom", w) for w in texts], vec, blk, thr, cfg, procs)
+    rows = []
+    for r in top:
+        x = res[("bom", r["work_id"])]
+        rows.append({"work_id": r["work_id"], "kind": r["kind"], "search_rank": r["rank"],
+                     "events": x.get("events_b"), "matched": x.get("matched"),
+                     "score": x.get("score"), "order_p": x.get("order_p")})  # fmt: skip
+    changed = [x for x in rows if (x["matched"] or 0) > ss["study_longest_run"]
+               and (x["order_p"] or 1) <= ss["max_p"]]  # fmt: skip
+    doc = {**stamp(), "note": "events extracted by an AI model (simulated)",
+           "event_match": thr, "bom_events": len(vec["bom"]), "sources": rows,
+           "max_order_p": s["max_order_p"], "changes_answer": bool(changed)}  # fmt: skip
+    out(RES / "story.json").write_text(json.dumps(doc, indent=1) + "\n")
+    print(json.dumps(rows, indent=1))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for c in ("news", "scan", "copied", "sweep-tokens", "sweep-score"):
+    with_workers = {"news": news, "scan": scan, "copied": copied, "sweep-tokens": sweep_tokens,
+                    "sweep-score": sweep_score}  # fmt: skip
+    plain = {"rare": rare, "control": control, "embed-news": embed_news,
+             "semantic-scan": semantic_scan, "semantic-score": semantic_score,
+             "sweep-units": sweep_units, "sweep-mask": sweep_mask, "sweep-embed": sweep_embed,
+             "dating": dating, "paraphrase-jobs": paraphrase_jobs,
+             "paraphrase-second-jobs": paraphrase_second_jobs,
+             "paraphrase-read": paraphrase_read, "story": story}  # fmt: skip
+    for c in with_workers:
         sub.add_parser(c).add_argument("--workers", type=int, default=8)
-    for c in (
-        "rare",
-        "embed-news",
-        "semantic-scan",
-        "semantic-score",
-        "sweep-units",
-        "sweep-mask",
-        "sweep-embed",
-    ):
+    for c in plain:
         sub.add_parser(c)
     a = ap.parse_args(argv)
-    if a.cmd == "news":
-        return news(a.workers)
-    if a.cmd == "scan":
-        return scan(a.workers)
-    if a.cmd == "copied":
-        return copied(a.workers)
-    if a.cmd == "sweep-tokens":
-        return sweep_tokens(a.workers)
-    if a.cmd == "sweep-score":
-        return sweep_score(a.workers)
-    return {
-        "rare": rare,
-        "embed-news": embed_news,
-        "semantic-scan": semantic_scan,
-        "semantic-score": semantic_score,
-    }[a.cmd]()
+    if a.cmd in with_workers:
+        return with_workers[a.cmd](a.workers)
+    return plain[a.cmd]()
 
 
 if __name__ == "__main__":

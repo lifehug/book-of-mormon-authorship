@@ -1,0 +1,250 @@
+{
+ "config_sha256": "b312ca1a008261530b8c2d42c614460ab3b2a3656e1ab912a7bc958f606ca1c6",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "fa1c02ad099e56f96c434fc3029d32ebdac50d40",
+ "card": "data/private/lab/owner/2026-12-06-more-text/card.md",
+ "study_volumes": 221344,
+ "added_units": 171544,
+ "seeds": 63744,
+ "seeds_study": 56504,
+ "added_candidates": 12888,
+ "study_candidates": 56086,
+ "study_candidates_still": 50503,
+ "passages": 9,
+ "sources": 9,
+ "target_tokens": 250486,
+ "added_share_shared_period_phrase": 0.0006187970585182405,
+ "longest_added_passage_tokens": 36,
+ "by_kind": {
+  "later quotation": 0,
+  "missed Bible text": 0,
+  "shared period phrase": 9
+ },
+ "by_unit": {
+  "older_1700": 0,
+  "older_pre1700": 9,
+  "news": 0
+ },
+ "changes_answer": false,
+ "volumes": [
+  {
+   "work_id": "tcp:A00665",
+   "kind_of_unit": "older_pre1700",
+   "year": 1633,
+   "passages": 1,
+   "tokens": 36,
+   "longest_tokens": 36,
+   "mean_identity": 0.3889,
+   "modal_year": 1548,
+   "after_target": false,
+   "seal_strings": 1,
+   "kjv_share": [
+    0.0
+   ],
+   "kind": "shared period phrase"
+  },
+  {
+   "work_id": "tcp:A09506",
+   "kind_of_unit": "older_pre1700",
+   "year": 1630,
+   "passages": 1,
+   "tokens": 30,
+   "longest_tokens": 30,
+   "mean_identity": 0.2667,
+   "modal_year": 1630,
+   "after_target": false,
+   "seal_strings": 0,
+   "kjv_share": [
+    0.0
+   ],
+   "kind": "shared period phrase"
+  },
+  {
+   "work_id": "tcp:A41801",
+   "kind_of_unit": "older_pre1700",
+   "year": 1676,
+   "passages": 1,
+   "tokens": 20,
+   "longest_tokens": 20,
+   "mean_identity": 0.4,
+   "modal_year": 1675,
+   "after_target": false,
+   "seal_strings": 3,
+   "kjv_share": [
+    0.0
+   ],
+   "kind": "shared period phrase"
+  },
+  {
+   "work_id": "tcp:A51246",
+   "kind_of_unit": "older_pre1700",
+   "year": 1677,
+   "passages": 1,
+   "tokens": 36,
+   "longest_tokens": 36,
+   "mean_identity": 0.5278,
+   "modal_year": 1677,
+   "after_target": false,
+   "seal_strings": 0,
+   "kjv_share": [
+    0.0625
+   ],
+   "kind": "shared period phrase"
+  },
+  {
+   "work_id": "tcp:A51846",
+   "kind_of_unit": "older_pre1700",
+   "year": 1684,
+   "passages": 1,
+   "tokens": 33,
+   "longest_tokens": 33,
+   "mean_identity": 0.3939,
+   "modal_year": 1684,
+   "after_target": false,
+   "seal_strings": 2,
+   "kjv_share": [
+    0.10344827586206896
+   ],
+   "kind": "shared period phrase"
+  },
+  {
+   "work_id": "tcp:A54483",
+   "kind_of_unit": "older_pre1700",
+   "year": 1659,
+   "passages": 1,
+   "tokens": 29,
+   "longest_tokens": 29,
+   "mean_identity": 0.3103,
+   "modal_year": 1625,
+   "after_target": false,
+   "seal_strings": 0,
+   "kjv_share": [
+    0.0
+   ],
+   "kind": "shared period phrase"
+  },
+  {
+   "work_id": "tcp:A56583",
+   "kind_of_unit": "older_pre1700",
+   "year": 1654,
+   "passages": 1,
+   "tokens": 24,
+   "longest_tokens": 24,
+   "mean_identity": 0.5417,
+   "modal_year": 1654,
+   "after_target": false,
+   "seal_strings": 0,
+   "kjv_share": [
+    0.0
+   ],
+   "kind": "shared period phrase"
+  },
+  {
+   "work_id": "tcp:A77730",
+   "kind_of_unit": "older_pre1700",
+   "year": 1644,
+   "passages": 1,
+   "tokens": 29,
+   "longest_tokens": 29,
+   "mean_identity": 0.5517,
+   "modal_year": 1644,
+   "after_target": false,
+   "seal_strings": 0,
+   "kjv_share": [
+    0.038461538461538464
+   ],
+   "kind": "shared period phrase"
+  },
+  {
+   "work_id": "tcp:A89503",
+   "kind_of_unit": "older_pre1700",
+   "year": 1657,
+   "passages": 1,
+   "tokens": 27,
+   "longest_tokens": 27,
+   "mean_identity": 0.4074,
+   "modal_year": 1658,
+   "after_target": false,
+   "seal_strings": 0,
+   "kjv_share": [
+    0.043478260869565216
+   ],
+   "kind": "shared period phrase"
+  }
+ ],
+ "rows": [
+  {
+   "work_id": "tcp:A00665",
+   "t_tok_begin": 30956,
+   "t_tok_end": 30992,
+   "tokens": 36,
+   "identity": 0.3889,
+   "seeds": 7
+  },
+  {
+   "work_id": "tcp:A09506",
+   "t_tok_begin": 30955,
+   "t_tok_end": 30985,
+   "tokens": 30,
+   "identity": 0.2667,
+   "seeds": 4
+  },
+  {
+   "work_id": "tcp:A41801",
+   "t_tok_begin": 205218,
+   "t_tok_end": 205238,
+   "tokens": 20,
+   "identity": 0.4,
+   "seeds": 4
+  },
+  {
+   "work_id": "tcp:A51246",
+   "t_tok_begin": 60034,
+   "t_tok_end": 60070,
+   "tokens": 36,
+   "identity": 0.5278,
+   "seeds": 4
+  },
+  {
+   "work_id": "tcp:A51846",
+   "t_tok_begin": 139497,
+   "t_tok_end": 139530,
+   "tokens": 33,
+   "identity": 0.3939,
+   "seeds": 5
+  },
+  {
+   "work_id": "tcp:A54483",
+   "t_tok_begin": 30955,
+   "t_tok_end": 30984,
+   "tokens": 29,
+   "identity": 0.3103,
+   "seeds": 5
+  },
+  {
+   "work_id": "tcp:A56583",
+   "t_tok_begin": 30958,
+   "t_tok_end": 30982,
+   "tokens": 24,
+   "identity": 0.5417,
+   "seeds": 7
+  },
+  {
+   "work_id": "tcp:A77730",
+   "t_tok_begin": 26121,
+   "t_tok_end": 26150,
+   "tokens": 29,
+   "identity": 0.5517,
+   "seeds": 4
+  },
+  {
+   "work_id": "tcp:A89503",
+   "t_tok_begin": 139497,
+   "t_tok_end": 139524,
+   "tokens": 27,
+   "identity": 0.4074,
+   "seeds": 5
+  }
+ ]
+}

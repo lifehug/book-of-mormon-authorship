@@ -1,0 +1,1693 @@
+{
+ "config_sha256": "b312ca1a008261530b8c2d42c614460ab3b2a3656e1ab912a7bc958f606ca1c6",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "b19c9129c9e35036685b7819b0c0dbd58e96d727",
+ "card": "data/private/lab/owner/2026-12-06-more-text/card.md",
+ "study_reproduced": {
+  "sources": true,
+  "stand_out": true,
+  "top20": true,
+  "top_scores": true
+ },
+ "views": {
+  "none": {
+   "gallery_volumes": 221373,
+   "parallels": 214549,
+   "sources": 30994,
+   "stand_out": 622,
+   "stand_out_added": 0,
+   "top": [
+    {
+     "rank": 1,
+     "work_id": "institutional_books:HN33GK",
+     "kind": "study",
+     "year": 1821,
+     "genre": "history_chronicle",
+     "words": 951383,
+     "score": 19.05424469051346,
+     "score_ci95_low": 17.624210357666016,
+     "null_p99": 3.367924710611238,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus ... containing the twenty books of the Jewish antiquities, sev"
+    },
+    {
+     "rank": 2,
+     "work_id": "institutional_books:HXQ2K3",
+     "kind": "study",
+     "year": 1830,
+     "genre": "history_chronicle",
+     "words": 927488,
+     "score": 17.972056351092817,
+     "score_ci95_low": 16.53684425354004,
+     "null_p99": 2.708176319400156,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus... : with three dissertations, concerning Jesus Christ, John the Bapti"
+    },
+    {
+     "rank": 3,
+     "work_id": "institutional_books:HW2J64",
+     "kind": "study",
+     "year": 1825,
+     "genre": "history_chronicle",
+     "words": 446844,
+     "score": 15.305235086091947,
+     "score_ci95_low": 13.969993591308594,
+     "null_p99": 3.0606605213828755,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... with three dissertations concerning Jesus Christ, John the Baptist"
+    },
+    {
+     "rank": 4,
+     "work_id": "internet_archive:genuineworksoffl18251jose",
+     "kind": "study",
+     "year": 1825,
+     "genre": "history_chronicle",
+     "words": 498219,
+     "score": 14.880089667033838,
+     "score_ci95_low": 13.566003799438477,
+     "null_p99": 3.7895916671497845,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus, the Jewish historian : containing twenty books of the Jewish "
+    },
+    {
+     "rank": 5,
+     "work_id": "internet_archive:worksofflaviusjo00jose",
+     "kind": "study",
+     "year": 1828,
+     "genre": "history_chronicle",
+     "words": 914339,
+     "score": 14.880089667033838,
+     "score_ci95_low": 13.561758041381836,
+     "null_p99": 4.0690281562216075,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... : with three dissertations, concerning Jesus Christ, John and Bapt"
+    },
+    {
+     "rank": 6,
+     "work_id": "internet_archive:worksofflaviusjo01jose",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 455481,
+     "score": 12.32921715268518,
+     "score_ci95_low": 11.13107967376709,
+     "null_p99": 3.2492704891104776,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... containing twenty books of the Jewish antiquities, seven books of "
+    },
+    {
+     "rank": 7,
+     "work_id": "internet_archive:worksofflaviusjo00injose",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 910562,
+     "score": 12.135969234931494,
+     "score_ci95_low": 10.912677764892578,
+     "null_p99": 5.03101629079946,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus : the learned and authentic Jewish historian... with three dissertatio"
+    },
+    {
+     "rank": 8,
+     "work_id": "internet_archive:biblicalreaderor00blak",
+     "kind": "study",
+     "year": 1826,
+     "genre": "sermon_devotional",
+     "words": 216901,
+     "score": 11.169729646163063,
+     "score_ci95_low": 10.007109642028809,
+     "null_p99": 2.9779504125843026,
+     "stands_out": true,
+     "title": "The Biblical reader; or, Interesting extracts from the Sacred Scriptures; with practical observation"
+    },
+    {
+     "rank": 9,
+     "work_id": "institutional_books:HW3CRW",
+     "kind": "study",
+     "year": 1823,
+     "genre": "history_chronicle",
+     "words": 232811,
+     "score": 11.053780895510851,
+     "score_ci95_low": 9.894293785095215,
+     "null_p99": 1.0435387558699054,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus, the Jewish historian : containing twenty books of the Jewish "
+    },
+    {
+     "rank": 10,
+     "work_id": "internet_archive:bim_eighteenth-century_sacred-literature-shewi_simpson-david_1788_4",
+     "kind": "study",
+     "year": 1788,
+     "genre": "newspaper_periodical",
+     "words": 323328,
+     "score": 10.08754130674242,
+     "score_ci95_low": 9.005352973937988,
+     "null_p99": 0.6972384872552984,
+     "stands_out": true,
+     "title": "Sacred literature: shewing the holy scriptures to be superior to the most celebrated writings of ant"
+    },
+    {
+     "rank": 11,
+     "work_id": "institutional_books:HW2JS4",
+     "kind": "study",
+     "year": 1822,
+     "genre": "history_chronicle",
+     "words": 231073,
+     "score": 9.894293388988734,
+     "score_ci95_low": 8.809347152709961,
+     "null_p99": 1.9382766150694672,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... to which are added, three dissertations, concerning Jesus Christ, "
+    },
+    {
+     "rank": 12,
+     "work_id": "tcp:N28090",
+     "kind": "study",
+     "year": 1800,
+     "genre": "history_chronicle",
+     "words": 437172,
+     "score": 9.81699422188726,
+     "score_ci95_low": 8.732071876525879,
+     "null_p99": 4.261116586468772,
+     "stands_out": true,
+     "title": "A journal or historical account of the life, travels, sufferings, Christian experiences, and labour "
+    },
+    {
+     "rank": 13,
+     "work_id": "institutional_books:HXJ9AU",
+     "kind": "study",
+     "year": 1806,
+     "genre": "history_chronicle",
+     "words": 263808,
+     "score": 9.082652134423252,
+     "score_ci95_low": 8.000463485717773,
+     "null_p99": 2.437242738709488,
+     "stands_out": true,
+     "title": "The Works of Flavius Josephus, the Learned and Authentic Jewish Historian and celebrated Warrior. To"
+    },
+    {
+     "rank": 14,
+     "work_id": "institutional_books:HWJN6I",
+     "kind": "study",
+     "year": 1830,
+     "genre": "sermon_devotional",
+     "words": 200704,
+     "score": 9.044002550872515,
+     "score_ci95_low": 7.961751937866211,
+     "null_p99": 3.517112103117089,
+     "stands_out": true,
+     "title": "A collection of the several writings of that true prophet faithful servant of God, and sufferer for "
+    },
+    {
+     "rank": 15,
+     "work_id": "institutional_books:HN26TR",
+     "kind": "study",
+     "year": 1794,
+     "genre": "history_chronicle",
+     "words": 169847,
+     "score": 8.928053800220303,
+     "score_ci95_low": 7.882047653198242,
+     "null_p99": 1.1606469940286384,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus."
+    },
+    {
+     "rank": 16,
+     "work_id": "internet_archive:collectionofsund00innayl",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 289024,
+     "score": 8.696156298915879,
+     "score_ci95_low": 7.616352558135986,
+     "null_p99": 1.4308075830482918,
+     "stands_out": true,
+     "title": "A collection of sundry books, epistles and papers"
+    },
+    {
+     "rank": 17,
+     "work_id": "internet_archive:wholegenuinework01joseuoft",
+     "kind": "study",
+     "year": 1817,
+     "genre": "history_chronicle",
+     "words": 239280,
+     "score": 8.541557964712931,
+     "score_ci95_low": 7.498019218444824,
+     "null_p99": 2.048814424024581,
+     "stands_out": true,
+     "title": "Whole genuine works"
+    },
+    {
+     "rank": 18,
+     "work_id": "institutional_books:HXIH8Y",
+     "kind": "study",
+     "year": 1820,
+     "genre": "history_chronicle",
+     "words": 224032,
+     "score": 8.155062129205557,
+     "score_ci95_low": 7.147935390472412,
+     "null_p99": 1.084893810269192,
+     "stands_out": true,
+     "title": "Works ..."
+    },
+    {
+     "rank": 19,
+     "work_id": "institutional_books:HXIH8X",
+     "kind": "study",
+     "year": 1820,
+     "genre": "history_chronicle",
+     "words": 227876,
+     "score": 7.9231646279011345,
+     "score_ci95_low": 6.918275356292725,
+     "null_p99": 1.0435387558699054,
+     "stands_out": true,
+     "title": "Works ..."
+    },
+    {
+     "rank": 20,
+     "work_id": "internet_archive:collectionofsund00nayl_0",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 289536,
+     "score": 7.9231646279011345,
+     "score_ci95_low": 6.916110515594482,
+     "null_p99": 1.897694552341195,
+     "stands_out": true,
+     "title": "A collection of sundry books, epistles and papers"
+    }
+   ],
+   "josephus_in_top": 11,
+   "named": {
+    "view_of_the_hebrews": {
+     "work_id": "institutional_books:AH692E",
+     "rank": 684,
+     "stands_out": false
+    },
+    "late_war": {
+     "work_id": "hathitrust:loc.ark:/13960/t2r49rr4v",
+     "rank": 12497,
+     "stands_out": false
+    },
+    "napoleon": {
+     "work_id": "institutional_books:HH2NE7",
+     "rank": 4766,
+     "stands_out": true
+    }
+   },
+   "added_in_top": [],
+   "bible_listed": [
+    {
+     "work_id": "hathitrust:mdp.39015009053300",
+     "kind": "study",
+     "year": 1827,
+     "score": 15.69173092159932
+    },
+    {
+     "work_id": "hathitrust:yale.39002005600409",
+     "kind": "study",
+     "year": 1829,
+     "score": 13.1795079908014
+    },
+    {
+     "work_id": "institutional_books:32044018745133",
+     "kind": "study",
+     "year": 1827,
+     "score": 12.32921715268518
+    },
+    {
+     "work_id": "hathitrust:mdp.39015011586065",
+     "kind": "study",
+     "year": 1827,
+     "score": 11.401627147467487
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-holy-scriptures-of-t_1800_1",
+     "kind": "study",
+     "year": 1800,
+     "score": 9.430498386379886
+    },
+    {
+     "work_id": "hathitrust:ia.ark:/13960/t6tx3p89j",
+     "kind": "study",
+     "year": 1808,
+     "score": 9.353199219278412
+    },
+    {
+     "work_id": "internet_archive:bwb_W9-AAB-530",
+     "kind": "study",
+     "year": 1798,
+     "score": 9.314549635727674
+    },
+    {
+     "work_id": "hathitrust:mdp.39015074649271",
+     "kind": "study",
+     "year": 1817,
+     "score": 8.773455466017353
+    },
+    {
+     "work_id": "internet_archive:holybiblecontain00unse_34",
+     "kind": "study",
+     "year": 1819,
+     "score": 8.348310046959243
+    },
+    {
+     "work_id": "tcp:N18799",
+     "kind": "study",
+     "year": 1794,
+     "score": 8.27101087985777
+    },
+    {
+     "work_id": "hathitrust:mdp.39015017669501",
+     "kind": "study",
+     "year": 1827,
+     "score": 8.039113378553346
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-new-and-complete-unive_kimpton-rev-edward_1785",
+     "kind": "study",
+     "year": 1785,
+     "score": 7.459369625292288
+    },
+    {
+     "work_id": "hathitrust:yale.39002005600383",
+     "kind": "study",
+     "year": 1829,
+     "score": 7.150172956886389
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-holy-bible-containi_1792_4",
+     "kind": "study",
+     "year": 1792,
+     "score": 7.034224206234178
+    },
+    {
+     "work_id": "hathitrust:mdp.39015080088035",
+     "kind": "study",
+     "year": 1810,
+     "score": 6.956925039132703
+    },
+    {
+     "work_id": "internet_archive:historyofholybib0002revt",
+     "kind": "study",
+     "year": 1817,
+     "score": 6.763677121379017
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_bible-english-authorise_1789",
+     "kind": "study",
+     "year": 1789,
+     "score": 6.7250275378282796
+    },
+    {
+     "work_id": "hathitrust:mdp.39015073325006",
+     "kind": "study",
+     "year": 1809,
+     "score": 6.7250275378282796
+    },
+    {
+     "work_id": "institutional_books:AH4DPZ",
+     "kind": "study",
+     "year": 1816,
+     "score": 6.338531702320908
+    },
+    {
+     "work_id": "institutional_books:HN1LEZ",
+     "kind": "study",
+     "year": 1804,
+     "score": 6.106634201016484
+    }
+   ],
+   "added_first": false
+  },
+  "older": {
+   "gallery_volumes": 278743,
+   "parallels": 214817,
+   "sources": 37714,
+   "stand_out": 679,
+   "stand_out_added": 231,
+   "top": [
+    {
+     "rank": 1,
+     "work_id": "tcp:A11777",
+     "kind": "older",
+     "year": 1609,
+     "genre": "sermon_devotional",
+     "words": 1130880,
+     "score": 16.194175507758903,
+     "score_ci95_low": 14.802790641784668,
+     "null_p99": 12.023112450963344,
+     "stands_out": true,
+     "title": "The holie Bible faithfully translated into English, out of the authentical Latin. Diligently conferr"
+    },
+    {
+     "rank": 2,
+     "work_id": "institutional_books:HN33GK",
+     "kind": "study",
+     "year": 1821,
+     "genre": "history_chronicle",
+     "words": 951383,
+     "score": 15.537132587396371,
+     "score_ci95_low": 14.218595504760742,
+     "null_p99": 2.669526735849419,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus ... containing the twenty books of the Jewish antiquities, sev"
+    },
+    {
+     "rank": 3,
+     "work_id": "tcp:A30510",
+     "kind": "older",
+     "year": 1672,
+     "genre": "sermon_devotional",
+     "words": 641792,
+     "score": 15.227935918990473,
+     "score_ci95_low": 13.875200271606445,
+     "null_p99": 7.624403347053937,
+     "stands_out": true,
+     "title": "The memorable works of a son of thunder and consolation namely that true prophet and faithful servan"
+    },
+    {
+     "rank": 4,
+     "work_id": "institutional_books:HXQ2K3",
+     "kind": "study",
+     "year": 1830,
+     "genre": "history_chronicle",
+     "words": 927488,
+     "score": 14.068448412468356,
+     "score_ci95_low": 12.789008140563965,
+     "null_p99": 2.669526735849419,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus... : with three dissertations, concerning Jesus Christ, John the Bapti"
+    },
+    {
+     "rank": 5,
+     "work_id": "internet_archive:worksofflaviusjo00jose",
+     "kind": "study",
+     "year": 1828,
+     "genre": "history_chronicle",
+     "words": 914339,
+     "score": 12.870311322395501,
+     "score_ci95_low": 11.598505973815918,
+     "null_p99": 4.722979109900083,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... : with three dissertations, concerning Jesus Christ, John and Bapt"
+    },
+    {
+     "rank": 6,
+     "work_id": "institutional_books:HW2J64",
+     "kind": "study",
+     "year": 1825,
+     "genre": "history_chronicle",
+     "words": 446844,
+     "score": 12.522465070438866,
+     "score_ci95_low": 11.282146453857422,
+     "null_p99": 2.167468645525342,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... with three dissertations concerning Jesus Christ, John the Baptist"
+    },
+    {
+     "rank": 7,
+     "work_id": "tcp:A17698",
+     "kind": "older",
+     "year": 1583,
+     "genre": "sermon_devotional",
+     "words": 1488000,
+     "score": 12.17461881848223,
+     "score_ci95_low": 10.94125747680664,
+     "null_p99": 12.646143737801216,
+     "stands_out": false,
+     "title": "The sermons of M. Iohn Caluin vpon the fifth booke of Moses called Deuteronomie faithfully gathered "
+    },
+    {
+     "rank": 8,
+     "work_id": "internet_archive:genuineworksoffl18251jose",
+     "kind": "study",
+     "year": 1825,
+     "genre": "history_chronicle",
+     "words": 498219,
+     "score": 11.285678396815275,
+     "score_ci95_low": 10.087541580200195,
+     "null_p99": 2.4755058264247185,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus, the Jewish historian : containing twenty books of the Jewish "
+    },
+    {
+     "rank": 9,
+     "work_id": "internet_archive:worksofflaviusjo01jose",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 455481,
+     "score": 10.280789224496106,
+     "score_ci95_low": 9.159951210021973,
+     "null_p99": 2.552032001855179,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... containing twenty books of the Jewish antiquities, seven books of "
+    },
+    {
+     "rank": 10,
+     "work_id": "tcp:A16036",
+     "kind": "older",
+     "year": 1548,
+     "genre": "sermon_devotional",
+     "words": 844072,
+     "score": 10.280789224496106,
+     "score_ci95_low": 9.159951210021973,
+     "null_p99": 11.905617716969058,
+     "stands_out": false,
+     "title": "The first tome or volume of the Paraphrase of Erasmus vpon the Newe Testamente; Paraphrases in Novum"
+    },
+    {
+     "rank": 11,
+     "work_id": "internet_archive:worksofflaviusjo00injose",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 910562,
+     "score": 9.082652134423252,
+     "score_ci95_low": 8.000463485717773,
+     "null_p99": 3.13795968848435,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus : the learned and authentic Jewish historian... with three dissertatio"
+    },
+    {
+     "rank": 12,
+     "work_id": "tcp:A10405",
+     "kind": "older",
+     "year": 1540,
+     "genre": "sermon_devotional",
+     "words": 980224,
+     "score": 8.81210504956809,
+     "score_ci95_low": 7.768566131591797,
+     "null_p99": 13.8539432237618,
+     "stands_out": false,
+     "title": "The Byble in Englyshe that is to saye, the content of all the holye scrypture, bothe of the olde and"
+    },
+    {
+     "rank": 13,
+     "work_id": "institutional_books:HW3CRW",
+     "kind": "study",
+     "year": 1823,
+     "genre": "history_chronicle",
+     "words": 232811,
+     "score": 8.773455466017353,
+     "score_ci95_low": 7.727497577667236,
+     "null_p99": 0.6195528243183169,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus, the Jewish historian : containing twenty books of the Jewish "
+    },
+    {
+     "rank": 14,
+     "work_id": "internet_archive:biblicalreaderor00blak",
+     "kind": "study",
+     "year": 1826,
+     "genre": "sermon_devotional",
+     "words": 216901,
+     "score": 8.734805882466617,
+     "score_ci95_low": 7.693675518035889,
+     "null_p99": 1.8563394979419086,
+     "stands_out": true,
+     "title": "The Biblical reader; or, Interesting extracts from the Sacred Scriptures; with practical observation"
+    },
+    {
+     "rank": 15,
+     "work_id": "tcp:A10933",
+     "kind": "older",
+     "year": 1615,
+     "genre": "sermon_devotional",
+     "words": 517551,
+     "score": 8.077762962104083,
+     "score_ci95_low": 7.072873592376709,
+     "null_p99": 5.566313022977177,
+     "stands_out": true,
+     "title": "A commentary vpon the vvhole booke of Iudges Preached first and deliuered in sundrie lectures; since"
+    },
+    {
+     "rank": 16,
+     "work_id": "institutional_books:HW2JS4",
+     "kind": "study",
+     "year": 1822,
+     "genre": "history_chronicle",
+     "words": 231073,
+     "score": 7.768566293698186,
+     "score_ci95_low": 6.800197601318359,
+     "null_p99": 1.1262488646684783,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... to which are added, three dissertations, concerning Jesus Christ, "
+    },
+    {
+     "rank": 17,
+     "work_id": "internet_archive:bim_eighteenth-century_sacred-literature-shewi_simpson-david_1788_4",
+     "kind": "study",
+     "year": 1788,
+     "genre": "newspaper_periodical",
+     "words": 323328,
+     "score": 7.691267126596711,
+     "score_ci95_low": 6.725027561187744,
+     "null_p99": 0.4641814984443539,
+     "stands_out": true,
+     "title": "Sacred literature: shewing the holy scriptures to be superior to the most celebrated writings of ant"
+    },
+    {
+     "rank": 18,
+     "work_id": "institutional_books:HN26TR",
+     "kind": "study",
+     "year": 1794,
+     "genre": "history_chronicle",
+     "words": 169847,
+     "score": 7.575318375944499,
+     "score_ci95_low": 6.606198787689209,
+     "null_p99": 0.9275900052176937,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus."
+    },
+    {
+     "rank": 19,
+     "work_id": "tcp:A46816",
+     "kind": "older",
+     "year": 1682,
+     "genre": "sermon_devotional",
+     "words": 363205,
+     "score": 7.42072004174155,
+     "score_ci95_low": 6.452460289001465,
+     "null_p99": 2.435310259531953,
+     "stands_out": true,
+     "title": "Annotations upon the whole book of Isaiah wherein first, all such passages in the text are explained"
+    },
+    {
+     "rank": 20,
+     "work_id": "tcp:A44786",
+     "kind": "older",
+     "year": 1676,
+     "genre": "sermon_devotional",
+     "words": 434555,
+     "score": 7.343420874640076,
+     "score_ci95_low": 6.340516567230225,
+     "null_p99": 2.824125070052368,
+     "stands_out": true,
+     "title": "The dawnings of the gospel-day and its light and glory discovered by Francis Howgil."
+    }
+   ],
+   "josephus_in_top": 10,
+   "named": {
+    "view_of_the_hebrews": {
+     "work_id": "institutional_books:AH692E",
+     "rank": 916,
+     "stands_out": false
+    },
+    "late_war": {
+     "work_id": "hathitrust:loc.ark:/13960/t2r49rr4v",
+     "rank": 14515,
+     "stands_out": false
+    },
+    "napoleon": {
+     "work_id": "institutional_books:HH2NE7",
+     "rank": 5411,
+     "stands_out": true
+    }
+   },
+   "added_in_top": [
+    "tcp:A11777",
+    "tcp:A30510",
+    "tcp:A17698",
+    "tcp:A16036",
+    "tcp:A10405",
+    "tcp:A10933",
+    "tcp:A46816",
+    "tcp:A44786"
+   ],
+   "bible_listed": [
+    {
+     "work_id": "tcp:A34874",
+     "kind": "older",
+     "year": 1683,
+     "score": 16.38742342551259
+    },
+    {
+     "work_id": "tcp:A10392",
+     "kind": "older",
+     "year": 1539,
+     "score": 12.445165903337392
+    },
+    {
+     "work_id": "hathitrust:mdp.39015009053300",
+     "kind": "study",
+     "year": 1827,
+     "score": 11.981370900728544
+    },
+    {
+     "work_id": "hathitrust:yale.39002005600409",
+     "kind": "study",
+     "year": 1829,
+     "score": 9.546447137032098
+    },
+    {
+     "work_id": "institutional_books:32044018745133",
+     "kind": "study",
+     "year": 1827,
+     "score": 9.082652134423252
+    },
+    {
+     "work_id": "hathitrust:mdp.39015011586065",
+     "kind": "study",
+     "year": 1827,
+     "score": 8.425609214060719
+    },
+    {
+     "work_id": "tcp:A10349",
+     "kind": "older",
+     "year": 1535,
+     "score": 8.386959630509981
+    },
+    {
+     "work_id": "tcp:A55368",
+     "kind": "older",
+     "year": 1685,
+     "score": 8.155062129205557
+    },
+    {
+     "work_id": "internet_archive:bwb_W9-AAB-530",
+     "kind": "study",
+     "year": 1798,
+     "score": 7.266121707538601
+    },
+    {
+     "work_id": "hathitrust:ia.ark:/13960/t6tx3p89j",
+     "kind": "study",
+     "year": 1808,
+     "score": 6.99557462268344
+    },
+    {
+     "work_id": "tcp:N18799",
+     "kind": "study",
+     "year": 1794,
+     "score": 6.918275455581966
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-holy-scriptures-of-t_1800_1",
+     "kind": "study",
+     "year": 1800,
+     "score": 6.802326704929754
+    },
+    {
+     "work_id": "hathitrust:mdp.39015074649271",
+     "kind": "study",
+     "year": 1817,
+     "score": 6.7250275378282796
+    },
+    {
+     "work_id": "internet_archive:holybiblecontain00unse_34",
+     "kind": "study",
+     "year": 1819,
+     "score": 6.29988211877017
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-new-and-complete-unive_kimpton-rev-edward_1785",
+     "kind": "study",
+     "year": 1785,
+     "score": 6.029335033915009
+    },
+    {
+     "work_id": "hathitrust:mdp.39015017669501",
+     "kind": "study",
+     "year": 1827,
+     "score": 5.87473669971206
+    },
+    {
+     "work_id": "hathitrust:yale.39002005600383",
+     "kind": "study",
+     "year": 1829,
+     "score": 5.256343362900265
+    },
+    {
+     "work_id": "tcp:A55363",
+     "kind": "older",
+     "year": 1683,
+     "score": 5.217693779349528
+    },
+    {
+     "work_id": "hathitrust:mdp.39015080088035",
+     "kind": "study",
+     "year": 1810,
+     "score": 5.024445861595841
+    },
+    {
+     "work_id": "internet_archive:historyofholybib0002revt",
+     "kind": "study",
+     "year": 1817,
+     "score": 4.985796278045104
+    }
+   ],
+   "added_first": true
+  },
+  "news": {
+   "gallery_volumes": 335547,
+   "parallels": 214549,
+   "sources": 31089,
+   "stand_out": 650,
+   "stand_out_added": 7,
+   "top": [
+    {
+     "rank": 1,
+     "work_id": "institutional_books:HN33GK",
+     "kind": "study",
+     "year": 1821,
+     "genre": "history_chronicle",
+     "words": 951383,
+     "score": 19.05424469051346,
+     "score_ci95_low": 17.624210357666016,
+     "null_p99": 3.367924710611238,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus ... containing the twenty books of the Jewish antiquities, sev"
+    },
+    {
+     "rank": 2,
+     "work_id": "institutional_books:HXQ2K3",
+     "kind": "study",
+     "year": 1830,
+     "genre": "history_chronicle",
+     "words": 927488,
+     "score": 17.972056351092817,
+     "score_ci95_low": 16.53684425354004,
+     "null_p99": 2.708176319400156,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus... : with three dissertations, concerning Jesus Christ, John the Bapti"
+    },
+    {
+     "rank": 3,
+     "work_id": "institutional_books:HW2J64",
+     "kind": "study",
+     "year": 1825,
+     "genre": "history_chronicle",
+     "words": 446844,
+     "score": 15.305235086091947,
+     "score_ci95_low": 13.969993591308594,
+     "null_p99": 2.9841343459524152,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... with three dissertations concerning Jesus Christ, John the Baptist"
+    },
+    {
+     "rank": 4,
+     "work_id": "internet_archive:genuineworksoffl18251jose",
+     "kind": "study",
+     "year": 1825,
+     "genre": "history_chronicle",
+     "words": 498219,
+     "score": 14.880089667033838,
+     "score_ci95_low": 13.566003799438477,
+     "null_p99": 3.7895916671497845,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus, the Jewish historian : containing twenty books of the Jewish "
+    },
+    {
+     "rank": 5,
+     "work_id": "internet_archive:worksofflaviusjo00jose",
+     "kind": "study",
+     "year": 1828,
+     "genre": "history_chronicle",
+     "words": 914339,
+     "score": 14.880089667033838,
+     "score_ci95_low": 13.561758041381836,
+     "null_p99": 4.0690281562216075,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... : with three dissertations, concerning Jesus Christ, John and Bapt"
+    },
+    {
+     "rank": 6,
+     "work_id": "internet_archive:worksofflaviusjo01jose",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 455481,
+     "score": 12.32921715268518,
+     "score_ci95_low": 11.13107967376709,
+     "null_p99": 3.2492704891104776,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... containing twenty books of the Jewish antiquities, seven books of "
+    },
+    {
+     "rank": 7,
+     "work_id": "internet_archive:worksofflaviusjo00injose",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 910562,
+     "score": 12.135969234931494,
+     "score_ci95_low": 10.912677764892578,
+     "null_p99": 5.03101629079946,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus : the learned and authentic Jewish historian... with three dissertatio"
+    },
+    {
+     "rank": 8,
+     "work_id": "internet_archive:biblicalreaderor00blak",
+     "kind": "study",
+     "year": 1826,
+     "genre": "sermon_devotional",
+     "words": 216901,
+     "score": 11.169729646163063,
+     "score_ci95_low": 10.007109642028809,
+     "null_p99": 2.9779504125843026,
+     "stands_out": true,
+     "title": "The Biblical reader; or, Interesting extracts from the Sacred Scriptures; with practical observation"
+    },
+    {
+     "rank": 9,
+     "work_id": "institutional_books:HW3CRW",
+     "kind": "study",
+     "year": 1823,
+     "genre": "history_chronicle",
+     "words": 232811,
+     "score": 11.053780895510851,
+     "score_ci95_low": 9.894293785095215,
+     "null_p99": 1.0435387558699054,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus, the Jewish historian : containing twenty books of the Jewish "
+    },
+    {
+     "rank": 10,
+     "work_id": "internet_archive:bim_eighteenth-century_sacred-literature-shewi_simpson-david_1788_4",
+     "kind": "study",
+     "year": 1788,
+     "genre": "newspaper_periodical",
+     "words": 323328,
+     "score": 10.048891723191682,
+     "score_ci95_low": 8.966703414916992,
+     "null_p99": 0.6972384872552984,
+     "stands_out": true,
+     "title": "Sacred literature: shewing the holy scriptures to be superior to the most celebrated writings of ant"
+    },
+    {
+     "rank": 11,
+     "work_id": "institutional_books:HW2JS4",
+     "kind": "study",
+     "year": 1822,
+     "genre": "history_chronicle",
+     "words": 231073,
+     "score": 9.855643805437996,
+     "score_ci95_low": 8.77338695526123,
+     "null_p99": 1.9382766150694672,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... to which are added, three dissertations, concerning Jesus Christ, "
+    },
+    {
+     "rank": 12,
+     "work_id": "tcp:N28090",
+     "kind": "study",
+     "year": 1800,
+     "genre": "history_chronicle",
+     "words": 437172,
+     "score": 9.81699422188726,
+     "score_ci95_low": 8.732071876525879,
+     "null_p99": 4.261116586468772,
+     "stands_out": true,
+     "title": "A journal or historical account of the life, travels, sufferings, Christian experiences, and labour "
+    },
+    {
+     "rank": 13,
+     "work_id": "institutional_books:HXJ9AU",
+     "kind": "study",
+     "year": 1806,
+     "genre": "history_chronicle",
+     "words": 263808,
+     "score": 9.082652134423252,
+     "score_ci95_low": 8.000463485717773,
+     "null_p99": 2.437242738709488,
+     "stands_out": true,
+     "title": "The Works of Flavius Josephus, the Learned and Authentic Jewish Historian and celebrated Warrior. To"
+    },
+    {
+     "rank": 14,
+     "work_id": "institutional_books:HWJN6I",
+     "kind": "study",
+     "year": 1830,
+     "genre": "sermon_devotional",
+     "words": 200704,
+     "score": 9.044002550872515,
+     "score_ci95_low": 7.961751937866211,
+     "null_p99": 3.517112103117089,
+     "stands_out": true,
+     "title": "A collection of the several writings of that true prophet faithful servant of God, and sufferer for "
+    },
+    {
+     "rank": 15,
+     "work_id": "institutional_books:HN26TR",
+     "kind": "study",
+     "year": 1794,
+     "genre": "history_chronicle",
+     "words": 169847,
+     "score": 8.928053800220303,
+     "score_ci95_low": 7.882047653198242,
+     "null_p99": 1.1606469940286384,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus."
+    },
+    {
+     "rank": 16,
+     "work_id": "internet_archive:collectionofsund00innayl",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 289024,
+     "score": 8.696156298915879,
+     "score_ci95_low": 7.616352558135986,
+     "null_p99": 1.4308075830482918,
+     "stands_out": true,
+     "title": "A collection of sundry books, epistles and papers"
+    },
+    {
+     "rank": 17,
+     "work_id": "internet_archive:wholegenuinework01joseuoft",
+     "kind": "study",
+     "year": 1817,
+     "genre": "history_chronicle",
+     "words": 239280,
+     "score": 8.541557964712931,
+     "score_ci95_low": 7.498019218444824,
+     "null_p99": 2.048814424024581,
+     "stands_out": true,
+     "title": "Whole genuine works"
+    },
+    {
+     "rank": 18,
+     "work_id": "institutional_books:HXIH8Y",
+     "kind": "study",
+     "year": 1820,
+     "genre": "history_chronicle",
+     "words": 224032,
+     "score": 8.155062129205557,
+     "score_ci95_low": 7.147935390472412,
+     "null_p99": 1.084893810269192,
+     "stands_out": true,
+     "title": "Works ..."
+    },
+    {
+     "rank": 19,
+     "work_id": "institutional_books:HXIH8X",
+     "kind": "study",
+     "year": 1820,
+     "genre": "history_chronicle",
+     "words": 227876,
+     "score": 7.9231646279011345,
+     "score_ci95_low": 6.918275356292725,
+     "null_p99": 1.0435387558699054,
+     "stands_out": true,
+     "title": "Works ..."
+    },
+    {
+     "rank": 20,
+     "work_id": "internet_archive:collectionofsund00nayl_0",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 289536,
+     "score": 7.9231646279011345,
+     "score_ci95_low": 6.916110515594482,
+     "null_p99": 1.8594314646259646,
+     "stands_out": true,
+     "title": "A collection of sundry books, epistles and papers"
+    }
+   ],
+   "josephus_in_top": 11,
+   "named": {
+    "view_of_the_hebrews": {
+     "work_id": "institutional_books:AH692E",
+     "rank": 684,
+     "stands_out": false
+    },
+    "late_war": {
+     "work_id": "hathitrust:loc.ark:/13960/t2r49rr4v",
+     "rank": 12512,
+     "stands_out": false
+    },
+    "napoleon": {
+     "work_id": "institutional_books:HH2NE7",
+     "rank": 4764,
+     "stands_out": false
+    }
+   },
+   "added_in_top": [],
+   "bible_listed": [
+    {
+     "work_id": "hathitrust:mdp.39015009053300",
+     "kind": "study",
+     "year": 1827,
+     "score": 15.69173092159932
+    },
+    {
+     "work_id": "hathitrust:yale.39002005600409",
+     "kind": "study",
+     "year": 1829,
+     "score": 13.140858407250661
+    },
+    {
+     "work_id": "institutional_books:32044018745133",
+     "kind": "study",
+     "year": 1827,
+     "score": 12.32921715268518
+    },
+    {
+     "work_id": "hathitrust:mdp.39015011586065",
+     "kind": "study",
+     "year": 1827,
+     "score": 11.401627147467487
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-holy-scriptures-of-t_1800_1",
+     "kind": "study",
+     "year": 1800,
+     "score": 9.430498386379886
+    },
+    {
+     "work_id": "hathitrust:ia.ark:/13960/t6tx3p89j",
+     "kind": "study",
+     "year": 1808,
+     "score": 9.353199219278412
+    },
+    {
+     "work_id": "internet_archive:bwb_W9-AAB-530",
+     "kind": "study",
+     "year": 1798,
+     "score": 9.275900052176938
+    },
+    {
+     "work_id": "hathitrust:mdp.39015074649271",
+     "kind": "study",
+     "year": 1817,
+     "score": 8.773455466017353
+    },
+    {
+     "work_id": "internet_archive:holybiblecontain00unse_34",
+     "kind": "study",
+     "year": 1819,
+     "score": 8.348310046959243
+    },
+    {
+     "work_id": "tcp:N18799",
+     "kind": "study",
+     "year": 1794,
+     "score": 8.232361296307033
+    },
+    {
+     "work_id": "hathitrust:mdp.39015017669501",
+     "kind": "study",
+     "year": 1827,
+     "score": 8.039113378553346
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-new-and-complete-unive_kimpton-rev-edward_1785",
+     "kind": "study",
+     "year": 1785,
+     "score": 7.459369625292288
+    },
+    {
+     "work_id": "hathitrust:yale.39002005600383",
+     "kind": "study",
+     "year": 1829,
+     "score": 7.150172956886389
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-holy-bible-containi_1792_4",
+     "kind": "study",
+     "year": 1792,
+     "score": 7.034224206234178
+    },
+    {
+     "work_id": "hathitrust:mdp.39015080088035",
+     "kind": "study",
+     "year": 1810,
+     "score": 6.956925039132703
+    },
+    {
+     "work_id": "internet_archive:historyofholybib0002revt",
+     "kind": "study",
+     "year": 1817,
+     "score": 6.763677121379017
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_bible-english-authorise_1789",
+     "kind": "study",
+     "year": 1789,
+     "score": 6.7250275378282796
+    },
+    {
+     "work_id": "hathitrust:mdp.39015073325006",
+     "kind": "study",
+     "year": 1809,
+     "score": 6.7250275378282796
+    },
+    {
+     "work_id": "institutional_books:AH4DPZ",
+     "kind": "study",
+     "year": 1816,
+     "score": 6.338531702320908
+    },
+    {
+     "work_id": "institutional_books:HN1LEZ",
+     "kind": "study",
+     "year": 1804,
+     "score": 6.106634201016484
+    }
+   ],
+   "added_first": false
+  },
+  "both": {
+   "gallery_volumes": 392917,
+   "parallels": 214817,
+   "sources": 37787,
+   "stand_out": 697,
+   "stand_out_added": 238,
+   "top": [
+    {
+     "rank": 1,
+     "work_id": "tcp:A11777",
+     "kind": "older",
+     "year": 1609,
+     "genre": "sermon_devotional",
+     "words": 1130880,
+     "score": 16.194175507758903,
+     "score_ci95_low": 14.802790641784668,
+     "null_p99": 12.023112450963344,
+     "stands_out": true,
+     "title": "The holie Bible faithfully translated into English, out of the authentical Latin. Diligently conferr"
+    },
+    {
+     "rank": 2,
+     "work_id": "institutional_books:HN33GK",
+     "kind": "study",
+     "year": 1821,
+     "genre": "history_chronicle",
+     "words": 951383,
+     "score": 15.498483003845633,
+     "score_ci95_low": 14.184396743774414,
+     "null_p99": 2.669526735849419,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus ... containing the twenty books of the Jewish antiquities, sev"
+    },
+    {
+     "rank": 3,
+     "work_id": "tcp:A30510",
+     "kind": "older",
+     "year": 1672,
+     "genre": "sermon_devotional",
+     "words": 641792,
+     "score": 15.227935918990473,
+     "score_ci95_low": 13.875200271606445,
+     "null_p99": 7.624403347053937,
+     "stands_out": true,
+     "title": "The memorable works of a son of thunder and consolation namely that true prophet and faithful servan"
+    },
+    {
+     "rank": 4,
+     "work_id": "institutional_books:HXQ2K3",
+     "kind": "study",
+     "year": 1830,
+     "genre": "history_chronicle",
+     "words": 927488,
+     "score": 14.068448412468356,
+     "score_ci95_low": 12.789008140563965,
+     "null_p99": 2.669526735849419,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus... : with three dissertations, concerning Jesus Christ, John the Bapti"
+    },
+    {
+     "rank": 5,
+     "work_id": "internet_archive:worksofflaviusjo00jose",
+     "kind": "study",
+     "year": 1828,
+     "genre": "history_chronicle",
+     "words": 914339,
+     "score": 12.831661738844764,
+     "score_ci95_low": 11.591246604919434,
+     "null_p99": 4.722979109900083,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... : with three dissertations, concerning Jesus Christ, John and Bapt"
+    },
+    {
+     "rank": 6,
+     "work_id": "institutional_books:HW2J64",
+     "kind": "study",
+     "year": 1825,
+     "genre": "history_chronicle",
+     "words": 446844,
+     "score": 12.522465070438866,
+     "score_ci95_low": 11.282146453857422,
+     "null_p99": 2.167468645525342,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... with three dissertations concerning Jesus Christ, John the Baptist"
+    },
+    {
+     "rank": 7,
+     "work_id": "tcp:A17698",
+     "kind": "older",
+     "year": 1583,
+     "genre": "sermon_devotional",
+     "words": 1488000,
+     "score": 12.17461881848223,
+     "score_ci95_low": 10.94125747680664,
+     "null_p99": 12.646143737801216,
+     "stands_out": false,
+     "title": "The sermons of M. Iohn Caluin vpon the fifth booke of Moses called Deuteronomie faithfully gathered "
+    },
+    {
+     "rank": 8,
+     "work_id": "internet_archive:genuineworksoffl18251jose",
+     "kind": "study",
+     "year": 1825,
+     "genre": "history_chronicle",
+     "words": 498219,
+     "score": 11.285678396815275,
+     "score_ci95_low": 10.087541580200195,
+     "null_p99": 2.4755058264247185,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus, the Jewish historian : containing twenty books of the Jewish "
+    },
+    {
+     "rank": 9,
+     "work_id": "tcp:A16036",
+     "kind": "older",
+     "year": 1548,
+     "genre": "sermon_devotional",
+     "words": 844072,
+     "score": 10.280789224496106,
+     "score_ci95_low": 9.159951210021973,
+     "null_p99": 11.905617716969058,
+     "stands_out": false,
+     "title": "The first tome or volume of the Paraphrase of Erasmus vpon the Newe Testamente; Paraphrases in Novum"
+    },
+    {
+     "rank": 10,
+     "work_id": "internet_archive:worksofflaviusjo01jose",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 455481,
+     "score": 10.24213964094537,
+     "score_ci95_low": 9.121301651000977,
+     "null_p99": 2.552032001855179,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... containing twenty books of the Jewish antiquities, seven books of "
+    },
+    {
+     "rank": 11,
+     "work_id": "internet_archive:worksofflaviusjo00injose",
+     "kind": "study",
+     "year": 1829,
+     "genre": "history_chronicle",
+     "words": 910562,
+     "score": 9.082652134423252,
+     "score_ci95_low": 8.000463485717773,
+     "null_p99": 3.13795968848435,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus : the learned and authentic Jewish historian... with three dissertatio"
+    },
+    {
+     "rank": 12,
+     "work_id": "tcp:A10405",
+     "kind": "older",
+     "year": 1540,
+     "genre": "sermon_devotional",
+     "words": 980224,
+     "score": 8.81210504956809,
+     "score_ci95_low": 7.768566131591797,
+     "null_p99": 13.8539432237618,
+     "stands_out": false,
+     "title": "The Byble in Englyshe that is to saye, the content of all the holye scrypture, bothe of the olde and"
+    },
+    {
+     "rank": 13,
+     "work_id": "institutional_books:HW3CRW",
+     "kind": "study",
+     "year": 1823,
+     "genre": "history_chronicle",
+     "words": 232811,
+     "score": 8.773455466017353,
+     "score_ci95_low": 7.727497577667236,
+     "null_p99": 0.6195528243183169,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus, the Jewish historian : containing twenty books of the Jewish "
+    },
+    {
+     "rank": 14,
+     "work_id": "internet_archive:biblicalreaderor00blak",
+     "kind": "study",
+     "year": 1826,
+     "genre": "sermon_devotional",
+     "words": 216901,
+     "score": 8.734805882466617,
+     "score_ci95_low": 7.693675518035889,
+     "null_p99": 1.8563394979419086,
+     "stands_out": true,
+     "title": "The Biblical reader; or, Interesting extracts from the Sacred Scriptures; with practical observation"
+    },
+    {
+     "rank": 15,
+     "work_id": "tcp:A10933",
+     "kind": "older",
+     "year": 1615,
+     "genre": "sermon_devotional",
+     "words": 517551,
+     "score": 8.077762962104083,
+     "score_ci95_low": 7.072873592376709,
+     "null_p99": 5.566313022977177,
+     "stands_out": true,
+     "title": "A commentary vpon the vvhole booke of Iudges Preached first and deliuered in sundrie lectures; since"
+    },
+    {
+     "rank": 16,
+     "work_id": "institutional_books:HW2JS4",
+     "kind": "study",
+     "year": 1822,
+     "genre": "history_chronicle",
+     "words": 231073,
+     "score": 7.768566293698186,
+     "score_ci95_low": 6.800197601318359,
+     "null_p99": 1.1262488646684783,
+     "stands_out": true,
+     "title": "The works of Flavius Josephus ... to which are added, three dissertations, concerning Jesus Christ, "
+    },
+    {
+     "rank": 17,
+     "work_id": "internet_archive:bim_eighteenth-century_sacred-literature-shewi_simpson-david_1788_4",
+     "kind": "study",
+     "year": 1788,
+     "genre": "newspaper_periodical",
+     "words": 323328,
+     "score": 7.691267126596711,
+     "score_ci95_low": 6.725027561187744,
+     "null_p99": 0.4641814984443539,
+     "stands_out": true,
+     "title": "Sacred literature: shewing the holy scriptures to be superior to the most celebrated writings of ant"
+    },
+    {
+     "rank": 18,
+     "work_id": "institutional_books:HN26TR",
+     "kind": "study",
+     "year": 1794,
+     "genre": "history_chronicle",
+     "words": 169847,
+     "score": 7.575318375944499,
+     "score_ci95_low": 6.606198787689209,
+     "null_p99": 0.9275900052176937,
+     "stands_out": true,
+     "title": "The genuine works of Flavius Josephus."
+    },
+    {
+     "rank": 19,
+     "work_id": "tcp:A46816",
+     "kind": "older",
+     "year": 1682,
+     "genre": "sermon_devotional",
+     "words": 363205,
+     "score": 7.42072004174155,
+     "score_ci95_low": 6.452460289001465,
+     "null_p99": 2.435310259531953,
+     "stands_out": true,
+     "title": "Annotations upon the whole book of Isaiah wherein first, all such passages in the text are explained"
+    },
+    {
+     "rank": 20,
+     "work_id": "tcp:A44786",
+     "kind": "older",
+     "year": 1676,
+     "genre": "sermon_devotional",
+     "words": 434555,
+     "score": 7.343420874640076,
+     "score_ci95_low": 6.340516567230225,
+     "null_p99": 2.824125070052368,
+     "stands_out": true,
+     "title": "The dawnings of the gospel-day and its light and glory discovered by Francis Howgil."
+    }
+   ],
+   "josephus_in_top": 10,
+   "named": {
+    "view_of_the_hebrews": {
+     "work_id": "institutional_books:AH692E",
+     "rank": 916,
+     "stands_out": false
+    },
+    "late_war": {
+     "work_id": "hathitrust:loc.ark:/13960/t2r49rr4v",
+     "rank": 14523,
+     "stands_out": false
+    },
+    "napoleon": {
+     "work_id": "institutional_books:HH2NE7",
+     "rank": 5407,
+     "stands_out": false
+    }
+   },
+   "added_in_top": [
+    "tcp:A11777",
+    "tcp:A30510",
+    "tcp:A17698",
+    "tcp:A16036",
+    "tcp:A10405",
+    "tcp:A10933",
+    "tcp:A46816",
+    "tcp:A44786"
+   ],
+   "bible_listed": [
+    {
+     "work_id": "tcp:A34874",
+     "kind": "older",
+     "year": 1683,
+     "score": 16.38742342551259
+    },
+    {
+     "work_id": "tcp:A10392",
+     "kind": "older",
+     "year": 1539,
+     "score": 12.445165903337392
+    },
+    {
+     "work_id": "hathitrust:mdp.39015009053300",
+     "kind": "study",
+     "year": 1827,
+     "score": 11.981370900728544
+    },
+    {
+     "work_id": "hathitrust:yale.39002005600409",
+     "kind": "study",
+     "year": 1829,
+     "score": 9.546447137032098
+    },
+    {
+     "work_id": "institutional_books:32044018745133",
+     "kind": "study",
+     "year": 1827,
+     "score": 9.082652134423252
+    },
+    {
+     "work_id": "hathitrust:mdp.39015011586065",
+     "kind": "study",
+     "year": 1827,
+     "score": 8.425609214060719
+    },
+    {
+     "work_id": "tcp:A10349",
+     "kind": "older",
+     "year": 1535,
+     "score": 8.386959630509981
+    },
+    {
+     "work_id": "tcp:A55368",
+     "kind": "older",
+     "year": 1685,
+     "score": 8.155062129205557
+    },
+    {
+     "work_id": "internet_archive:bwb_W9-AAB-530",
+     "kind": "study",
+     "year": 1798,
+     "score": 7.266121707538601
+    },
+    {
+     "work_id": "hathitrust:ia.ark:/13960/t6tx3p89j",
+     "kind": "study",
+     "year": 1808,
+     "score": 6.99557462268344
+    },
+    {
+     "work_id": "tcp:N18799",
+     "kind": "study",
+     "year": 1794,
+     "score": 6.918275455581966
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_the-holy-scriptures-of-t_1800_1",
+     "kind": "study",
+     "year": 1800,
+     "score": 6.802326704929754
+    },
+    {
+     "work_id": "hathitrust:mdp.39015074649271",
+     "kind": "study",
+     "year": 1817,
+     "score": 6.7250275378282796
+    },
+    {
+     "work_id": "internet_archive:holybiblecontain00unse_34",
+     "kind": "study",
+     "year": 1819,
+     "score": 6.29988211877017
+    },
+    {
+     "work_id": "internet_archive:bim_eighteenth-century_a-new-and-complete-unive_kimpton-rev-edward_1785",
+     "kind": "study",
+     "year": 1785,
+     "score": 6.029335033915009
+    },
+    {
+     "work_id": "hathitrust:mdp.39015017669501",
+     "kind": "study",
+     "year": 1827,
+     "score": 5.87473669971206
+    },
+    {
+     "work_id": "hathitrust:yale.39002005600383",
+     "kind": "study",
+     "year": 1829,
+     "score": 5.256343362900265
+    },
+    {
+     "work_id": "tcp:A55363",
+     "kind": "older",
+     "year": 1683,
+     "score": 5.217693779349528
+    },
+    {
+     "work_id": "hathitrust:mdp.39015080088035",
+     "kind": "study",
+     "year": 1810,
+     "score": 5.024445861595841
+    },
+    {
+     "work_id": "internet_archive:historyofholybib0002revt",
+     "kind": "study",
+     "year": 1817,
+     "score": 4.985796278045104
+    }
+   ],
+   "added_first": true
+  }
+ },
+ "named_flips": {
+  "view_of_the_hebrews": [
+   false,
+   false
+  ],
+  "late_war": [
+   false,
+   false
+  ],
+  "napoleon": [
+   true,
+   false
+  ]
+ },
+ "changes_list": true,
+ "changes_answer_by_rank": true
+}
