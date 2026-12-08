@@ -66,3 +66,16 @@ def test_reprint_links_point_later_to_earlier() -> None:
     pairs = set(zip(s.tolist(), d.tolist(), strict=True))
     assert (2, 0) in pairs and (3, 1) in pairs
     assert all(a > b for a, b in pairs)
+
+
+def test_kappa_and_context() -> None:
+    import hashlib
+
+    f1 = {"a": "COMMON", "b": "BIBLICAL", "c": "COMMON", "d": "SPECIFIC"}
+    f2 = {"a": "COMMON", "b": "BIBLICAL", "c": "SPECIFIC", "d": "SPECIFIC"}
+    k = M.kappa(f1, f2, list(f1))
+    assert k["agreement"] == 0.75 and 0.6 < k["kappa"] < 0.7
+    g = int.from_bytes(hashlib.blake2b(b"and it came to", digest_size=8).digest(), "big") >> 1
+    got = M._context_at("Now, And it came to pass that he went.", g, 1)
+    assert got == "Now, And it came to pass"
+    assert M._context_at("nothing here", g, 1) is None

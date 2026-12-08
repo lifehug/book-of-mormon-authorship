@@ -53,6 +53,9 @@ Usage::
     python -m lab.moretext paraphrase-jobs      # private jobs for lab.judge (first reading)
     python -m lab.moretext paraphrase-second-jobs
     python -m lab.moretext paraphrase-read      # -> paraphrase.json "reading"
+    python -m lab.moretext rare-jobs            # private jobs for lab.judge (rare phrases)
+    python -m lab.moretext rare-second-jobs
+    python -m lab.moretext rare-read            # -> rare.json "reading"
     python -m lab.moretext story                # -> data/lab/moretext/story.json
 """
 
@@ -1562,51 +1565,173 @@ def _answers(name: str) -> dict[str, str]:
     return {r["id"]: lab for r in rows if (lab := parse_label(r["reply"])) is not None}
 
 
-def paraphrase_second_jobs() -> int:
-    """Every first-reading SPECIFIC and a seeded share of the rest, for the blind second model."""
+READ_FILES = {  # group -> (first jobs, first answers, second jobs, second answers)
+    "paraphrase": ("jobs_first.jsonl", "answers_first.jsonl", "jobs_second.jsonl",
+                   "answers_second.jsonl"),
+    "rare": ("jobs_rare_first.jsonl", "answers_rare_first.jsonl", "jobs_rare_second.jsonl",
+             "answers_rare_second.jsonl"),
+}  # fmt: skip
+
+
+def _context_at(text: str, gram: int, n: int) -> str | None:
+    """``n`` words either side of the first 4-gram of ``text`` whose hashed id is ``gram`` (the
+    study's tokenisation, ``reuse.rare``), cut from the original text."""
+    import unicodedata
+
+    from reuse.rare import _WORD
+
+    t = unicodedata.normalize("NFKC", text)
+    spans = [(m.start(), m.end(), m.group(0).lower()) for m in _WORD.finditer(t)]
+    for i in range(len(spans) - 3):
+        g = " ".join(x[2] for x in spans[i : i + 4])
+        h = int.from_bytes(hashlib.blake2b(g.encode(), digest_size=8).digest(), "big") >> 1
+        if h == gram:
+            lo, hi = spans[max(0, i - n)][0], spans[min(len(spans), i + 4 + n) - 1][1]
+            return " ".join(t[lo:hi].split())
+    return None
+
+
+def rare_units(res: dict) -> list[tuple[str, str]]:
+    """(work_id, view) for every added unit in a rare-phrase top 20 or passing with at least
+    ``rare.min_shared`` phrases, each with the first view (both, older, older_1700, news) that
+    lists it."""
+    seen: dict[str, str] = {}
+    for view in ("both", "older", "older_1700", "news"):
+        v = res["views"][view]
+        for r in v["top"] + v["added_passing_with_min_shared"]:
+            if r["kind"] != "study" and r["work_id"] not in seen:
+                seen[r["work_id"]] = view
+    return list(seen.items())
+
+
+def rare_jobs() -> int:
+    """The rare phrases each added top-20 (or strongly passing) unit shares with the masked Book
+    of Mormon, at most ``reading.rare_per_unit`` a unit (seeded), each 40 words either side in both
+    texts, as the study's triage question; first reading (private job file)."""
     import random
 
+    from reuse.rare import bom_text
+    from semantic.triage import CONTEXT, PROMPT
+
     cfg = load_config()
-    ms = settings(cfg)["paraphrase"]
-    jobs = [json.loads(ln) for ln in (NOTES / "jobs_first.jsonl").read_text().splitlines()]
-    first = _answers("answers_first.jsonl")
-    rng = random.Random(derive_seed(ms["second_seed"], cfg))
-    pick = [j for j in jobs if j["id"] in first
-            and (first[j["id"]] == "SPECIFIC" or rng.random() < ms["second_share"])]  # fmt: skip
-    path = out(NOTES / "jobs_second.jsonl")
-    path.write_text("".join(json.dumps(j) + "\n" for j in pick))
-    print(f"{len(pick)} of {len(first)} pairs for the second reading -> {path}")
+    rs = settings(cfg)["reading"]
+    res = json.loads((RES / "rare.json").read_text())
+    units = rare_units(res)
+    study = study_rare_population(cfg)
+    added, _ = _added(cfg)
+    added = [{"work_id": r["work_id"], "words": r["words"], "hits": r["hits4"], "kind": r["kind"],
+              "year": r["year"]} for r in added]  # fmt: skip
+    rare_by_view = {}
+    for view in {v for _, v in units}:
+        recs = study + [r for r in added if r["kind"] in VIEWS[view]]
+        rare_by_view[view] = rare_rank(recs, cfg)["rare"]
+    hits = {r["work_id"]: r["hits"] for r in added}
+    au = {u["work_id"]: u for u in added_units(cfg)}
+    titles = {r["work_id"]: (r["title"], r["year"]) for v in res["views"].values()
+              for r in v["top"] + v["added_passing_with_min_shared"]}  # fmt: skip
+    bom = bom_text()
+    rng = random.Random(derive_seed(rs["rare_seed"], cfg))
+    jobs, missing = [], 0
+    for w, view in units:
+        grams = sorted(g for g in hits[w] if g in rare_by_view[view])
+        pick = sorted(rng.sample(grams, min(rs["rare_per_unit"], len(grams))))
+        u = au[w]
+        text = (news_text(u["path"], u["keep"]) if u["keep"] is not None
+                else Path(u["path"]).read_text(encoding="utf-8", errors="replace"))  # fmt: skip
+        title, year = titles[w]
+        for g in pick:
+            a, b = _context_at(bom, g, CONTEXT), _context_at(text, g, CONTEXT)
+            if not a or not b:
+                missing += 1
+                continue
+            jobs.append({"id": f"rare:{w}:{g}", "source": w, "view": view, "shared": len(grams),
+                         "prompt": PROMPT.format(title=title, year=year, a=a, b=b)})  # fmt: skip
+    path = out(NOTES / READ_FILES["rare"][0])
+    path.write_text("".join(json.dumps(j) + "\n" for j in jobs))
+    print(f"{len(jobs)} phrases from {len(units)} added units ({missing} not located) -> {path}")
     return 0
 
 
-def paraphrase_read() -> int:
-    """Labels of both readings (simulated judging by an AI model): counts, agreement, Cohen's
-    kappa, and the pairs both call SPECIFIC; merged into paraphrase.json's reading."""
+def second_jobs(group: str) -> int:
+    """Every first-labelled pair for the blind second model (card addendum 2026-12-08)."""
+    f_jobs, f_ans, s_jobs, _ = READ_FILES[group]
+    jobs = [json.loads(ln) for ln in (NOTES / f_jobs).read_text().splitlines()]
+    first = _answers(f_ans)
+    pick = [j for j in jobs if j["id"] in first]
+    path = out(NOTES / s_jobs)
+    path.write_text("".join(json.dumps(j) + "\n" for j in pick))
+    print(f"{len(pick)} of {len(jobs)} pairs for the second reading -> {path}")
+    return 0
+
+
+def kappa(f1: dict[str, str], f2: dict[str, str], ids: list[str]) -> dict:
+    """Agreement and Cohen's kappa of two label maps over ``ids``."""
     from collections import Counter
 
-    jobs = [json.loads(ln) for ln in (NOTES / "jobs_first.jsonl").read_text().splitlines()]
-    f1, f2 = _answers("answers_first.jsonl"), _answers("answers_second.jsonl")
-    both = [i for i in f2 if i in f1]
-    agree = sum(f1[i] == f2[i] for i in both)
-    po = agree / len(both) if both else None
-    c1, c2 = Counter(f1[i] for i in both), Counter(f2[i] for i in both)
-    pe = (sum(c1[k] * c2[k] for k in ("BIBLICAL", "COMMON", "SPECIFIC")) / len(both) ** 2
-          if both else None)  # fmt: skip
-    kappa = (po - pe) / (1 - pe) if both and pe is not None and pe < 1 else None
-    spec = sorted(i for i in both if f1[i] == f2[i] == "SPECIFIC")
+    n = len(ids)
+    if not n:
+        return {"n": 0, "agreement": None, "kappa": None}
+    po = sum(f1[i] == f2[i] for i in ids) / n
+    c1, c2 = Counter(f1[i] for i in ids), Counter(f2[i] for i in ids)
+    pe = sum(c1[k] * c2[k] for k in ("BIBLICAL", "COMMON", "SPECIFIC")) / n**2
+    return {"n": n, "agreement": po, "kappa": (po - pe) / (1 - pe) if pe < 1 else None}
+
+
+def _card_subset(jobs: list[dict], first: dict[str, str], cfg: dict) -> list[str]:
+    """The pairs the card's first rule would have sent to the second model: every first-reading
+    SPECIFIC and a seeded share of the rest."""
+    import random
+
+    ms = settings(cfg)["paraphrase"]
+    rng = random.Random(derive_seed(ms["second_seed"], cfg))
+    return [j["id"] for j in jobs if j["id"] in first
+            and (first[j["id"]] == "SPECIFIC" or rng.random() < ms["second_share"])]  # fmt: skip
+
+
+def read(group: str) -> int:
+    """Labels of both readings (simulated judging by an AI model): counts, agreement, Cohen's
+    kappa (all pairs, and the card's first subset), the pairs both call SPECIFIC, per source;
+    merged into the group's result file as ``reading``."""
+    from collections import Counter
+
+    cfg = load_config()
+    f_jobs, f_ans, _, s_ans = READ_FILES[group]
+    jobs = [json.loads(ln) for ln in (NOTES / f_jobs).read_text().splitlines()]
+    f1, f2 = _answers(f_ans), _answers(s_ans)
+    both = [j["id"] for j in jobs if j["id"] in f1 and j["id"] in f2]
+    sub = [i for i in _card_subset(jobs, f1, cfg) if i in f2]
+    spec = [i for i in both if f1[i] == f2[i] == "SPECIFIC"]
     src = {j["id"]: j["source"] for j in jobs}
-    reading = {"note": "simulated judging by an AI model (first sonnet, second opus, blind)",
-               "pairs": len(jobs), "first_labelled": len(f1), "second_labelled": len(both),
-               "first_counts": dict(Counter(f1.values())), "agreement": po, "kappa": kappa,
+    per = {}
+    for w in dict.fromkeys(j["source"] for j in jobs):
+        ids = [i for i in both if src[i] == w]
+        per[w] = {"read": len(ids),
+                  "first": dict(Counter(f1[i] for i in ids)),
+                  "second": dict(Counter(f2[i] for i in ids)),
+                  "specific_both": sum(i in spec for i in ids)}  # fmt: skip
+    reading = {"note": "simulated judging by an AI model (first sonnet, second opus, blind to the "
+                       "first); a model, not a person, did this reading",
+               "items": len(jobs), "first_labelled": len(f1), "both_labelled": len(both),
+               "first_counts": dict(Counter(f1[i] for i in both)),
+               "second_counts": dict(Counter(f2[i] for i in both)),
+               "all": kappa(f1, f2, both), "card_subset": kappa(f1, f2, sub),
                "confusion": {f"{a}|{b}": n for (a, b), n in
                              sorted(Counter((f1[i], f2[i]) for i in both).items())},
-               "specific_both": [{"pair": i, "source": src[i]} for i in spec]}  # fmt: skip
-    p = RES / "paraphrase.json"
+               "specific_both": [{"item": i, "source": src[i]} for i in spec],
+               "by_source": per}  # fmt: skip
+    p = RES / ("paraphrase.json" if group == "paraphrase" else "rare.json")
     res = json.loads(p.read_text())
     res["reading"] = reading
-    res["changes_answer"] = bool(res["changes_answer_by_rank"] or spec)
+    if group == "paraphrase":
+        res["changes_answer"] = bool(res["changes_answer_by_rank"] or spec)
+    else:
+        mp = settings(cfg)["rare"]["max_p"]
+        passing = {r["work_id"] for v in res["views"].values()
+                   for r in v["top"] + v["added_passing_with_min_shared"]
+                   if r["kind"] != "study" and r["p"] <= mp}  # fmt: skip
+        res["reading_changes_answer"] = any(src[i] in passing for i in spec)
     out(p).write_text(json.dumps(res, indent=1) + "\n")
-    print(json.dumps(reading, indent=1))
+    print(json.dumps({k: v for k, v in reading.items() if k != "by_source"}, indent=1))
     return 0
 
 
@@ -1663,9 +1788,11 @@ def main(argv: list[str] | None = None) -> int:
     plain = {"rare": rare, "control": control, "embed-news": embed_news,
              "semantic-scan": semantic_scan, "semantic-score": semantic_score,
              "sweep-units": sweep_units, "sweep-mask": sweep_mask, "sweep-embed": sweep_embed,
-             "dating": dating, "paraphrase-jobs": paraphrase_jobs,
-             "paraphrase-second-jobs": paraphrase_second_jobs,
-             "paraphrase-read": paraphrase_read, "story": story}  # fmt: skip
+             "dating": dating, "paraphrase-jobs": paraphrase_jobs, "rare-jobs": rare_jobs,
+             "paraphrase-second-jobs": lambda: second_jobs("paraphrase"),
+             "rare-second-jobs": lambda: second_jobs("rare"),
+             "paraphrase-read": lambda: read("paraphrase"), "rare-read": lambda: read("rare"),
+             "story": story}  # fmt: skip
     for c in with_workers:
         sub.add_parser(c).add_argument("--workers", type=int, default=8)
     for c in plain:
