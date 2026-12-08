@@ -1124,6 +1124,18 @@ lab:                              # the research lab (exploratory tooling; reads
       splices_n: 1000              # synthetic King James recombinations
       splice_piece_min: 2          # each part of a recombination has at least this many letters
       examples_shown: 40           # held-out renderings written out in the result
+    late_period:                   # BOM-108 addendum (2026-12-08): Third Intermediate and Late Period Egyptian names from Trismegistos People; provisional on the ids fetched so far (card data/private/lab/owner/2026-12-08-names-late-period)
+      seed: 20261208
+      centuries_bc_wide: [4, 11]   # main list: every TM century code BC and within the 11th-4th centuries BC (Third Intermediate and Late Periods)
+      centuries_bc_late: [4, 7]    # second list: 7th-4th centuries BC (Late Period only)
+      drop_periods: [Ptolemaic, Roman, Byzantine, Arab]   # a record whose TM period label names one of these is dropped
+      regions: [Egypt, Aethiopia, Sudan]                  # TM region begins with one of these
+      three_lists: [kjv, classical]   # design B: these lists and the new one, head to head
+      bootstrap: 1000              # near matches: resamples of each target's names for the 95% interval
+      named_cases: [paanchi, pahoran, korihor]   # the believing reading's own examples: nearest TM names reported
+      nearest_shown: 3             # nearest TM names written out per named case
+      ids_kept: 3                  # TM person ids written out per name form
+      fetch_last_id: 500000        # the fetch's last id; a run on fewer is marked provisional and written to late_period_provisional.json
   judge:                           # lab: paced model judging on the owner's Claude subscription (owner, 2026-11-20); simulated judging, labelled so
     model: haiku                   # the small model; a test may name another for a check
     per_hour: 300                  # most calls an hour
@@ -4424,6 +4436,9 @@ lab:                              # the research lab (exploratory tooling; reads
       second_seed: bom82-second
       first_model: sonnet
       second_model: opus
+    reading:                       # card addendum 2026-12-08: the rare-phrase lists read too (simulated judging)
+      rare_per_unit: 10            # at most this many shared rare phrases read per unit
+      rare_seed: bom80-rare-read
     story:
       study_longest_run: 9
       max_p: 0.01

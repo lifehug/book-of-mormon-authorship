@@ -19,6 +19,7 @@ Usage::
     python -m lab.names run       # -> data/lab/names/result.json
     python -m lab.names sounds    # every list in one sound form -> data/lab/names/sounds.json
     python -m lab.names render    # ancient lists in King James dress -> data/lab/names/render.json
+    python -m lab.names late      # Late Period Egyptian names -> data/lab/names/late_period*.json
 """
 
 from __future__ import annotations
@@ -1443,7 +1444,7 @@ def sounds(cfg: dict) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["lists", "check", "run", "sounds", "render"])
+    ap.add_argument("cmd", choices=["lists", "check", "run", "sounds", "render", "late"])
     a = ap.parse_args(argv)
     cfg = config.load()
     if a.cmd == "lists":
@@ -1478,6 +1479,32 @@ def main(argv: list[str] | None = None) -> int:
                 for d, v in res["designs"].items()
             },
         }
+        print(json.dumps(brief, indent=1))
+        return 0
+    if a.cmd == "late":
+        from lab import names_late
+
+        res = names_late.run(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        name = (
+            "late_period_provisional.json" if res["coverage"]["provisional"] else "late_period.json"
+        )
+        out(OUT / name).write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
+        brief = {"coverage": res["coverage"], "lists": {}}
+        for k, v in res["lists"].items():
+            brief["lists"][k] = {x: v[x] for x in ("persons", "name_forms", "sound_forms")}
+            r = res[k]
+            brief[k] = {
+                d: {x: r[d].get(x) for x in ("mean_recall", "passed_held_out", "book_separates")}
+                for d in ("A_all_sound_lists", "B_three_lists")
+            }
+            brief[k]["C"] = {
+                x: r["C_near_matches"][x]
+                for x in ("book_separates_in_sounds", "book_separates_in_letters")
+            }
         print(json.dumps(brief, indent=1))
         return 0
     if a.cmd == "render":
