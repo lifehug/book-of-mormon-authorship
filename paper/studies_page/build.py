@@ -80,7 +80,7 @@ CLAIM = {
 # ---- outcome labels (the editor's reading of each section; to be checked by the owner)
 NOT_TESTABLE = {"BOM-103", "BOM-109", "BOM-116", "BOM-131", "BOM-128"}
 PARTLY = {"BOM-102"}
-RUNNING: dict[str, str] = {}
+RUNNING: dict[str, str] = {"BOM-108": "Running"}
 NEW = {
     "BOM-109"
 }  # shares a table row with BOM-112 (Dale and Dale), but is this project's own design

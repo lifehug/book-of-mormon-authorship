@@ -646,6 +646,71 @@ for the shuffled letters, and almost twice the recombined Bible names' rate, tho
 touch (6.1 against 7.2). It is far below real Hebrew names, 27 percent. Only one of the book's names
 equals a rendered inscription name outright: Shim, the hill.
 
+**Late Period Egyptian names.** The Egyptian list above is from the Middle Kingdom, which ends
+about 1350 BC, plus an undated dictionary list. The names Nibley paired with the book's come from
+much later: Paanchi beside Piankhy, also called Piye, a king of the 8th century BC; Korihor beside
+Herihor, of the 11th. Lehi's time, about 600 BC, falls in the Late Period. So the fair Egyptian list
+for this claim is one from those centuries. Trismegistos, at Leuven, records the people named in
+Egyptian, Greek and other documents from Egypt, with dates, and offers each record openly one at a
+time. I took every person dated wholly within the 11th to the 4th century BC, living in Egypt or
+Nubia, and dropped records marked Ptolemaic or later and names that are also Greek names in
+Lemprière.
+
+If the book's names were carried over from Egyptian of these centuries, more of them should land on
+this list, or within a sound of its names, than invented names do, and the pairs Nibley named
+should be close. If they were coined in the 1820s, they should land there no more often than other
+invented names, or the book's own letters shuffled.
+
+These numbers cover the records fetched so far: ids 1 to 363,000 of about 500,000, which hold
+276,175 people. From them come 6,274 people of those centuries and 2,155 distinct names.[[ref:data/lab/names/late_period_provisional.json]]
+Trismegistos writes names in two ways, the Greek form where there is one (Psammetichos, Inaroys)
+and a spelled-out Egyptian form where there is not (Anch-her-sa-iset, Djed-chi). Both were put into
+the same 26 sounds as every other list, by rules for those spellings: *ch* as in "loch", *dj* as in
+"judge", *oe* and *ou* as *u*.
+
+The check came first: held out of the list, Late Period names went back to it 56 percent of the
+time among 12 lists, where chance is 8. Most of the rest went to the Middle Kingdom list, which is
+right: it is the same language.[[ref:data/lab/names/late_period_provisional.json]] King James names went to the Late Period list 5 percent of the
+time, and 9.5 percent of them are within one sound of a Late Period name.[[ref:data/lab/names/late_period_provisional.json]]
+
+Then the book's names, beside the same controls as before. Units: percent of each set's names whose
+closest list is the Late Period one, with the 95 percent range; and percent within one sound of a
+Late Period name.[[ref:data/lab/names/late_period_provisional.json]]
+
+| Names | Closest to the Late Period list | Within one sound of a Late Period name |
+| --- | --- | --- |
+| Book of Mormon, non-biblical | 3.6% (0.6 to 8.2) | 6.3% (2.5 to 10.1) |
+| Spalding, Swift and Ossian together | 1.8% (0.0 to 4.8) | 2.6% (0.7 to 4.8) |
+| Spenser | 5.6% (1.9 to 11.2) | 2.3% (0.5 to 4.7) |
+| *The Chronicles of Eri* (1822) | 3.9% (0.8 to 7.3) | 6.9% (3.8 to 10.3) |
+| Book of Mormon names with letters shuffled | 7.2% (2.5 to 12.6) | 3.8% (1.3 to 6.9) |
+
+The bar, set on the card before the run, was the book's range lying above every invention
+control's. It does not, on either measure. Shuffling the book's letters sends more of them to the
+Late Period list than the names themselves, and *Eri*'s Irish-built names are as often within one
+sound of a Late Period name as the book's are.[[ref:data/lab/names/late_period_provisional.json]] Cutting the list to the Late Period proper, the
+7th to the 4th century, changes nothing: 4.1 and 4.4 percent for the book.[[ref:data/lab/names/late_period_provisional.json]]
+
+The ten names within one sound are short ones: Ani (an exact match, a man of the 11th to 7th
+century), Anti, Ahah, Mahah, Limhi (Mimi), Pachus (Patous), Sam (Sem), Shared, Shez and Shurr
+(Shoe-ri).[[ref:data/lab/names/late_period_provisional.json]] Short names find a neighbour easily in a list of 2,000; that is why the shuffled and
+invented names find some too.
+
+The names the claim itself points to, side by side with their nearest Late Period names. Distances
+count changed, added or dropped letters, and sounds.[[ref:data/lab/names/late_period_provisional.json]]
+
+| Book of Mormon name | Nearest Late Period names | Their dates | Letters apart | Sounds apart |
+| --- | --- | --- | --- | --- |
+| Paanchi | Pai-anch (also Piye's name); Na-anch | 8th-7th century BC; 7th | 2 | 3 |
+| Pahoran | Pa-has; Pa-heres; Ka-ra-n | 4th; 6th-4th; 7th-4th | 3 | 3 |
+| Korihor | Padihor; Tadihor | 4th; 6th | 3 | 3 |
+
+Piye is there, in the Egyptian form Pai-anch, two letters from Paanchi. Read aloud by an English
+reader of the 1820s, though, Paanchi's *ch* is the *ch* of "church", and Pai-anch's is the *ch* of
+"loch", so in sounds they are three apart. Names beginning with Pa-anch, "the living one", also occur
+in these centuries (Pa-anch-iir-hep, 5th century BC). Herihor is not among the records fetched so
+far, at any date.[[ref:data/lab/names/late_period_provisional.json]] No named case comes within one sound, which was the card's mark of a match.
+
 **What it means, and what it doesn't.** The names follow one clear habit: closeness to King James
 names, much more than other inventors' names do, including the one Bible-style book of the 1820s
 that coined names of its own. That cuts against the claim that the names are unlike anything a
@@ -668,11 +733,14 @@ recombined Bible names and real Hebrew names, and its range takes in both. Its n
 those names are more frequent than the recombinations' and far less frequent than real Hebrew
 names'. An ancient-record reading can point to the near matches; a nineteenth-century reading can
 point to the overlap with recombined Bible names and to the shuffled letters. The test does not
-settle it. It says nothing about Egyptian or the cuneiform names, which could not be rendered with
-open data.
+settle it. It says nothing about the cuneiform names, which could not be rendered with open data.
+The Late Period Egyptian names, the list the Egyptian claim calls for, do not separate the book
+from invented names either: the book's names reach them no more often than shuffled letters or
+*Eri*'s names do, and Paanchi, Pahoran and Korihor come no closer than two or three letters.
 
-Late Period Egyptian names from Trismegistos are being fetched and will be added to the sound
-comparison when the fetch finishes.
+**What's left.** The Late Period numbers cover the Trismegistos records fetched so far, ids 1 to
+363,000 of about 500,000. The fetch finishes about 2026-12-14, and the same code then runs on all
+of it.
 
 ### The Great Lakes place names (BOM-110)
 
