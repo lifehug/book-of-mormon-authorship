@@ -48,6 +48,16 @@ def test_name_forms_split_alias_and_drop_damaged_parts():
     assert name_forms("...") == []
 
 
+def test_an_alternative_name_in_parentheses_is_its_own_name():
+    assert name_forms("Pai-anch (Piye)") == ["Pai-anch", "Piye"]
+    assert name_forms("Petesemtheus (Potasimto) alias Horos") == [
+        "Petesemtheus",
+        "Potasimto",
+        "Horos",
+    ]
+    assert name_forms("Pesemetjek-men-(er-)neheh") == ["Pesemetjek-men-er-neheh"]
+
+
 def test_window_wants_every_century_bc_and_inside():
     assert in_window(["BC07 BC06"], 4, 7)
     assert in_window(["BC08 BC07"], 4, 11)

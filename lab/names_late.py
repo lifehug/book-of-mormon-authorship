@@ -45,7 +45,12 @@ def name_forms(raw: str) -> list[str]:
     """The usable forms in one PersonalName value: split at alias, damaged parts dropped,
     brackets removed with their letters kept, hyphens and spaces kept for ``tm_sounds``."""
     got = []
+    parts = []
+    alt = re.compile(r"\s\(([^)?]*[A-Za-z][^)?]*)\)")  # after a space, letters, no "?"
     for part in re.split(r"\s+alias\s+", raw or ""):
+        # an alternative name in parentheses is a name of its own (card addendum, 2026-12-08)
+        parts += [alt.sub("", part), *alt.findall(part)]
+    for part in parts:
         part = part.strip()
         if not part or "..." in part or "?" in part or not nm.norm(part):
             continue
@@ -53,10 +58,13 @@ def name_forms(raw: str) -> list[str]:
     return got
 
 
-def finished_parts(folder: Path = TM) -> list[Path]:
-    """Parts with all their lines written; the part being written (fewer lines) is skipped."""
+def finished_parts(folder: Path = TM, max_id: int | None = None) -> list[Path]:
+    """Parts with all their lines written; the part being written (fewer lines) is skipped.
+    With ``max_id``, only parts wholly at or below it (to rerun on the same ids)."""
     got = []
     for p in sorted(folder.glob("part_*.jsonl")):
+        if max_id is not None and (int(p.stem.split("_")[1]) + 1) * PART > max_id:
+            continue
         with p.open() as fh:
             if sum(1 for _ in fh) >= PART:
                 got.append(p)
@@ -101,10 +109,10 @@ def read_people(parts: list[Path]):
                     break
 
 
-def tm_list(cfg: dict, classical: set[str]) -> dict:
+def tm_list(cfg: dict, classical: set[str], max_id: int | None = None) -> dict:
     """The two windows' lists with the coverage stamp."""
     w = cfg["lab"]["names"]["late_period"]
-    parts = finished_parts()
+    parts = finished_parts(max_id=max_id)
     people = list(read_people(parts))
     last = max((int(p.stem.split("_")[1]) for p in parts), default=-1)
     ids = [int(p.stem.split("_")[1]) for p in parts]
@@ -177,12 +185,12 @@ def nearest(name: str, base: dict[str, list[int]], k: int) -> list[dict]:
     return [{"form": b, "distance": lev(name, b), "tm_person_id": base[b][0]} for b in ranked]
 
 
-def run(cfg: dict) -> dict:
+def run(cfg: dict, max_id: int | None = None) -> dict:
     w = cfg["lab"]["names"]
     lp = w["late_period"]
     sets, missing, english = nm.reference_sets(cfg)
     classical = set(sets.get("classical", []))
-    tm = tm_list(cfg, classical)
+    tm = tm_list(cfg, classical, max_id)
     res: dict = {
         "settings": lp,
         "coverage": tm["stamp"],

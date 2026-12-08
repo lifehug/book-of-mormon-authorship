@@ -20,6 +20,7 @@ Usage::
     python -m lab.names sounds    # every list in one sound form -> data/lab/names/sounds.json
     python -m lab.names render    # ancient lists in King James dress -> data/lab/names/render.json
     python -m lab.names late      # Late Period Egyptian names -> data/lab/names/late_period*.json
+    python -m lab.names late --max-id 363000   # the same, on the ids up to 363,000 only
 """
 
 from __future__ import annotations
@@ -1445,6 +1446,7 @@ def sounds(cfg: dict) -> dict:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument("cmd", choices=["lists", "check", "run", "sounds", "render", "late"])
+    ap.add_argument("--max-id", type=int, help="late: only Trismegistos ids up to this")
     a = ap.parse_args(argv)
     cfg = config.load()
     if a.cmd == "lists":
@@ -1484,7 +1486,7 @@ def main(argv: list[str] | None = None) -> int:
     if a.cmd == "late":
         from lab import names_late
 
-        res = names_late.run(cfg)
+        res = names_late.run(cfg, a.max_id)
         res["config_sha256"] = config.sha256_of_config()
         res["commit"] = subprocess.run(
             ["git", "rev-parse", "HEAD"], capture_output=True, text=True
