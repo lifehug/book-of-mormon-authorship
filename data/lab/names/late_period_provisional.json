@@ -48,8 +48,8 @@
  "lists": {
   "wide": {
    "persons": 6274,
-   "name_forms": 2155,
-   "sound_forms": 2105,
+   "name_forms": 2156,
+   "sound_forms": 2106,
    "window_bc_centuries": [
     4,
     11
@@ -4647,10 +4647,8 @@
      87270
     ],
     "Pai-anch": [
+     87037,
      87225
-    ],
-    "Pai-anch Piye": [
-     87037
     ],
     "Pai-ef-her": [
      59192
@@ -5352,7 +5350,7 @@
     "Peteraa": [
      61328
     ],
-    "Petesemtheus Potasimto": [
+    "Petesemtheus": [
      81555
     ],
     "Petesouchos": [
@@ -5476,6 +5474,9 @@
     "Pipi": [
      49406
     ],
+    "Piye": [
+     87037
+    ],
     "Pkamis": [
      81631
     ],
@@ -5545,6 +5546,9 @@
     ],
     "Poseidonios": [
      245373
+    ],
+    "Potasimto": [
+     81555
     ],
     "Pouoris": [
      46914,
@@ -7659,8 +7663,8 @@
   },
   "late": {
    "persons": 5549,
-   "name_forms": 1922,
-   "sound_forms": 1880,
+   "name_forms": 1923,
+   "sound_forms": 1881,
    "window_bc_centuries": [
     4,
     7
@@ -12395,7 +12399,7 @@
     "Peteraa": [
      61328
     ],
-    "Petesemtheus Potasimto": [
+    "Petesemtheus": [
      81555
     ],
     "Petesouchos": [
@@ -12577,6 +12581,9 @@
     ],
     "Poseidonios": [
      245373
+    ],
+    "Potasimto": [
+     81555
     ],
     "Pouoris": [
      46914,
@@ -14459,7 +14466,7 @@
     "classical": 2235,
     "cuneiform_ctij": 1053,
     "egyptian": 7038,
-    "egyptian_late": 1483,
+    "egyptian_late": 1484,
     "hebrew_inscr": 709,
     "kjv": 4116,
     "maya": 161,
@@ -14470,48 +14477,48 @@
    },
    "chance": 0.083,
    "held_out_recall": {
-    "census_1790": 0.479,
-    "classical": 0.519,
-    "cuneiform_ctij": 0.678,
+    "census_1790": 0.48,
+    "classical": 0.518,
+    "cuneiform_ctij": 0.683,
     "egyptian": 0.745,
-    "egyptian_late": 0.56,
-    "hebrew_inscr": 0.635,
-    "kjv": 0.382,
-    "maya": 0.581,
-    "nahuatl": 0.861,
-    "native_places": 0.478,
-    "sumerian": 0.642,
-    "treaty_signers": 0.363
+    "egyptian_late": 0.547,
+    "hebrew_inscr": 0.631,
+    "kjv": 0.378,
+    "maya": 0.586,
+    "nahuatl": 0.863,
+    "native_places": 0.468,
+    "sumerian": 0.649,
+    "treaty_signers": 0.364
    },
-   "mean_recall": 0.577,
+   "mean_recall": 0.576,
    "passed_held_out": true,
-   "kjv_held_out_sent_to_egyptian_late": 0.052,
+   "kjv_held_out_sent_to_egyptian_late": 0.055,
    "held_out_egyptian_late_sent_to": {
-    "census_1790": 0.022,
-    "classical": 0.08,
-    "cuneiform_ctij": 0.022,
-    "egyptian": 0.189,
-    "egyptian_late": 0.56,
-    "hebrew_inscr": 0.006,
-    "kjv": 0.044,
-    "maya": 0.009,
-    "nahuatl": 0.007,
-    "native_places": 0.024,
-    "sumerian": 0.008,
-    "treaty_signers": 0.028
+    "census_1790": 0.024,
+    "classical": 0.084,
+    "cuneiform_ctij": 0.025,
+    "egyptian": 0.195,
+    "egyptian_late": 0.547,
+    "hebrew_inscr": 0.007,
+    "kjv": 0.045,
+    "maya": 0.01,
+    "nahuatl": 0.004,
+    "native_places": 0.023,
+    "sumerian": 0.01,
+    "treaty_signers": 0.026
    },
    "shares": {
     "book_of_mormon": {
      "names": 159,
      "to_egyptian_late": [
-      0.036,
+      0.037,
       0.006,
-      0.082
+      0.069
      ],
      "to_kjv": [
-      0.239,
+      0.241,
       0.138,
-      0.346
+      0.352
      ],
      "to_egyptian_mk": [
       0.037,
@@ -14523,13 +14530,13 @@
      "names": 270,
      "to_egyptian_late": [
       0.018,
-      0.0,
-      0.048
+      0.004,
+      0.041
      ],
      "to_kjv": [
-      0.149,
+      0.15,
       0.089,
-      0.215
+      0.222
      ],
      "to_egyptian_mk": [
       0.009,
@@ -14540,32 +14547,32 @@
     "spenser": {
      "names": 214,
      "to_egyptian_late": [
-      0.056,
-      0.019,
-      0.112
+      0.059,
+      0.014,
+      0.103
      ],
      "to_kjv": [
       0.123,
       0.065,
-      0.192
+      0.196
      ],
      "to_egyptian_mk": [
       0.024,
-      0.0,
+      0.005,
       0.051
      ]
     },
     "eri": {
      "names": 262,
      "to_egyptian_late": [
-      0.039,
+      0.04,
       0.008,
-      0.073
+      0.076
      ],
      "to_kjv": [
-      0.13,
+      0.131,
       0.069,
-      0.202
+      0.21
      ],
      "to_egyptian_mk": [
       0.027,
@@ -14576,19 +14583,19 @@
     "book_of_mormon_letters_shuffled": {
      "names": 159,
      "to_egyptian_late": [
-      0.072,
-      0.025,
-      0.126
+      0.069,
+      0.019,
+      0.12
      ],
      "to_kjv": [
       0.116,
-      0.057,
+      0.056,
       0.195
      ],
      "to_egyptian_mk": [
-      0.062,
+      0.061,
       0.019,
-      0.119
+      0.107
      ]
     }
    },
@@ -14597,61 +14604,61 @@
   "B_three_lists": {
    "sets": {
     "classical": 2235,
-    "egyptian_late": 1483,
+    "egyptian_late": 1484,
     "kjv": 4116
    },
    "chance": 0.333,
    "held_out_recall": {
-    "classical": 0.772,
-    "egyptian_late": 0.857,
-    "kjv": 0.698
+    "classical": 0.773,
+    "egyptian_late": 0.858,
+    "kjv": 0.697
    },
    "mean_recall": 0.776,
    "passed_held_out": false,
-   "kjv_held_out_sent_to_egyptian_late": 0.076,
+   "kjv_held_out_sent_to_egyptian_late": 0.075,
    "held_out_egyptian_late_sent_to": {
-    "classical": 0.085,
-    "egyptian_late": 0.857,
-    "kjv": 0.059
+    "classical": 0.086,
+    "egyptian_late": 0.858,
+    "kjv": 0.055
    },
    "shares_for_the_record": {
     "book_of_mormon": {
      "names": 159,
      "to_egyptian_late": [
-      0.09,
-      0.038,
+      0.091,
+      0.044,
       0.151
      ],
      "to_kjv": [
-      0.562,
-      0.459,
-      0.648
+      0.558,
+      0.465,
+      0.642
      ]
     },
     "invented_pooled": {
      "names": 270,
      "to_egyptian_late": [
       0.039,
-      0.015,
-      0.07
+      0.011,
+      0.067
      ],
      "to_kjv": [
-      0.489,
-      0.385,
-      0.574
+      0.49,
+      0.392,
+      0.578
      ]
     },
     "spenser": {
      "names": 214,
      "to_egyptian_late": [
-      0.12,
-      0.07,
-      0.178
+      0.121,
+      0.075,
+      0.173
      ],
      "to_kjv": [
-      0.314,
-      0.224,
-      0.397
+      0.313,
+      0.229,
+      0.393
      ]
     },
     "eri": {
@@ -14659,25 +14666,25 @@
      "to_egyptian_late": [
       0.113,
       0.057,
-      0.172
+      0.164
      ],
      "to_kjv": [
       0.437,
-      0.347,
-      0.527
+      0.336,
+      0.519
      ]
     },
     "book_of_mormon_letters_shuffled": {
      "names": 159,
      "to_egyptian_late": [
-      0.233,
-      0.157,
-      0.314
+      0.235,
+      0.138,
+      0.315
      ],
      "to_kjv": [
-      0.453,
-      0.352,
-      0.547
+      0.451,
+      0.333,
+      0.553
      ]
     }
    },
@@ -14961,7 +14968,7 @@
      {
       "form": "Pai-anch",
       "distance": 2,
-      "tm_person_id": 87225
+      "tm_person_id": 87037
      },
      {
       "form": "Aa-cha",
@@ -15056,7 +15063,7 @@
     "classical": 2235,
     "cuneiform_ctij": 1053,
     "egyptian": 7038,
-    "egyptian_late": 1332,
+    "egyptian_late": 1333,
     "hebrew_inscr": 709,
     "kjv": 4116,
     "maya": 161,
@@ -15067,51 +15074,51 @@
    },
    "chance": 0.083,
    "held_out_recall": {
-    "census_1790": 0.474,
-    "classical": 0.523,
-    "cuneiform_ctij": 0.667,
-    "egyptian": 0.736,
-    "egyptian_late": 0.56,
+    "census_1790": 0.472,
+    "classical": 0.521,
+    "cuneiform_ctij": 0.668,
+    "egyptian": 0.735,
+    "egyptian_late": 0.555,
     "hebrew_inscr": 0.628,
-    "kjv": 0.387,
-    "maya": 0.589,
-    "nahuatl": 0.848,
-    "native_places": 0.471,
+    "kjv": 0.379,
+    "maya": 0.584,
+    "nahuatl": 0.851,
+    "native_places": 0.475,
     "sumerian": 0.65,
-    "treaty_signers": 0.375
+    "treaty_signers": 0.373
    },
-   "mean_recall": 0.576,
+   "mean_recall": 0.574,
    "passed_held_out": true,
-   "kjv_held_out_sent_to_egyptian_late": 0.054,
+   "kjv_held_out_sent_to_egyptian_late": 0.06,
    "held_out_egyptian_late_sent_to": {
     "census_1790": 0.022,
-    "classical": 0.079,
-    "cuneiform_ctij": 0.021,
-    "egyptian": 0.201,
-    "egyptian_late": 0.56,
-    "hebrew_inscr": 0.007,
+    "classical": 0.081,
+    "cuneiform_ctij": 0.023,
+    "egyptian": 0.202,
+    "egyptian_late": 0.555,
+    "hebrew_inscr": 0.008,
     "kjv": 0.037,
-    "maya": 0.011,
-    "nahuatl": 0.006,
-    "native_places": 0.023,
-    "sumerian": 0.009,
-    "treaty_signers": 0.024
+    "maya": 0.01,
+    "nahuatl": 0.004,
+    "native_places": 0.026,
+    "sumerian": 0.008,
+    "treaty_signers": 0.025
    },
    "shares": {
     "book_of_mormon": {
      "names": 159,
      "to_egyptian_late": [
-      0.041,
-      0.006,
-      0.101
+      0.04,
+      0.0,
+      0.094
      ],
      "to_kjv": [
-      0.246,
-      0.144,
-      0.371
+      0.242,
+      0.145,
+      0.365
      ],
      "to_egyptian_mk": [
-      0.041,
+      0.04,
       0.006,
       0.082
      ]
@@ -15119,14 +15126,14 @@
     "invented_pooled": {
      "names": 270,
      "to_egyptian_late": [
-      0.019,
+      0.018,
       0.0,
       0.048
      ],
      "to_kjv": [
-      0.153,
+      0.152,
       0.089,
-      0.226
+      0.23
      ],
      "to_egyptian_mk": [
       0.009,
@@ -15138,49 +15145,49 @@
      "names": 214,
      "to_egyptian_late": [
       0.061,
-      0.019,
-      0.112
+      0.023,
+      0.117
      ],
      "to_kjv": [
-      0.121,
+      0.123,
       0.061,
       0.187
      ],
      "to_egyptian_mk": [
-      0.024,
+      0.025,
       0.005,
-      0.052
+      0.056
      ]
     },
     "eri": {
      "names": 262,
      "to_egyptian_late": [
-      0.041,
+      0.04,
       0.015,
       0.084
      ],
      "to_kjv": [
-      0.134,
-      0.072,
+      0.135,
+      0.061,
       0.225
      ],
      "to_egyptian_mk": [
       0.029,
       0.008,
-      0.061
+      0.057
      ]
     },
     "book_of_mormon_letters_shuffled": {
      "names": 159,
      "to_egyptian_late": [
-      0.069,
-      0.025,
-      0.126
+      0.067,
+      0.013,
+      0.12
      ],
      "to_kjv": [
-      0.12,
-      0.05,
-      0.208
+      0.121,
+      0.057,
+      0.201
      ],
      "to_egyptian_mk": [
       0.062,
@@ -15194,35 +15201,35 @@
   "B_three_lists": {
    "sets": {
     "classical": 2235,
-    "egyptian_late": 1332,
+    "egyptian_late": 1333,
     "kjv": 4116
    },
    "chance": 0.333,
    "held_out_recall": {
-    "classical": 0.769,
-    "egyptian_late": 0.854,
-    "kjv": 0.706
+    "classical": 0.77,
+    "egyptian_late": 0.856,
+    "kjv": 0.701
    },
    "mean_recall": 0.776,
    "passed_held_out": false,
-   "kjv_held_out_sent_to_egyptian_late": 0.073,
+   "kjv_held_out_sent_to_egyptian_late": 0.071,
    "held_out_egyptian_late_sent_to": {
-    "classical": 0.093,
-    "egyptian_late": 0.854,
-    "kjv": 0.053
+    "classical": 0.091,
+    "egyptian_late": 0.856,
+    "kjv": 0.054
    },
    "shares_for_the_record": {
     "book_of_mormon": {
      "names": 159,
      "to_egyptian_late": [
-      0.09,
-      0.031,
+      0.094,
+      0.038,
       0.151
      ],
      "to_kjv": [
-      0.554,
-      0.459,
-      0.648
+      0.555,
+      0.453,
+      0.661
      ]
     },
     "invented_pooled": {
@@ -15230,51 +15237,51 @@
      "to_egyptian_late": [
       0.041,
       0.015,
-      0.074
+      0.07
      ],
      "to_kjv": [
-      0.485,
-      0.404,
-      0.57
+      0.484,
+      0.389,
+      0.578
      ]
     },
     "spenser": {
      "names": 214,
      "to_egyptian_late": [
-      0.115,
-      0.065,
+      0.119,
+      0.07,
       0.168
      ],
      "to_kjv": [
-      0.313,
-      0.238,
+      0.311,
+      0.224,
       0.402
      ]
     },
     "eri": {
      "names": 262,
      "to_egyptian_late": [
-      0.115,
-      0.061,
-      0.168
+      0.117,
+      0.069,
+      0.172
      ],
      "to_kjv": [
-      0.437,
-      0.355,
-      0.515
+      0.434,
+      0.351,
+      0.527
      ]
     },
     "book_of_mormon_letters_shuffled": {
      "names": 159,
      "to_egyptian_late": [
-      0.228,
-      0.151,
+      0.227,
+      0.144,
       0.302
      ],
      "to_kjv": [
-      0.454,
-      0.365,
-      0.56
+      0.453,
+      0.358,
+      0.541
      ]
     }
    },
@@ -15609,5 +15616,5 @@
   "book_of_mormon_letters_shuffled": 159
  },
  "config_sha256": "fe70785c15faecbe0a3170de67bfe288abc4dc52cc7b7bd529bb720a771d359e",
- "commit": "e3e2185f53f4b5d9c35b2f15efe7c4fc178cc908"
+ "commit": "e39c64430172c1deaf41e98ee5bea0ff1fb5286f"
 }
