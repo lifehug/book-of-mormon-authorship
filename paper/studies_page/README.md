@@ -13,7 +13,7 @@ simple view and a full view. It is built from this repo and lives in the lifehug
 | The builder | `paper/studies_page/build.py` |
 | Figures, one file each | `paper/studies_page/figs/<name>.py` (rules in `figs/README.md`); BOM-120 figures in `figures.py` |
 | Agent drafts of a section | `paper/studies_page/drafts/BOM-NNN.md`, spliced in with `splice.py` |
-| The built page | lifehug.com repo, branch `main`, file `book-of-mormon-research/index.html` (live). Rebuild into that path; changes to the live page go on a new branch and PR, merged only by the owner. |
+| The built page | lifehug.com repo, branch `main`, file `book-of-mormon-research/index.html` (live). Rebuild into that path; changes to the live page go on a new branch and PR, merged only by the owner. Never hand-edit the built page: a rebuild overwrites it. Change `build.py` or `shell.html` instead (the owner's 2026-12-06 edits were ported into them on 2026-12-09, checked by rebuilding the text of 13b28c03: byte-identical to the live page once BOM-108's later Running label and the modified date are set as they were then). |
 | The first pull request | https://github.com/lifehug/lifehug.com/pull/4, merged by the owner 2026-12-06. Never merged by the AI; publishing is the owner's call. |
 
 ## Build it
@@ -34,8 +34,24 @@ turns any "Commands:" lines into reference markers.
 
 - **Row label.** "Couldn't be tested" for ids in `NOT_TESTABLE`. "Partly" for ids in `PARTLY`.
   "Not done" for any section containing `**What's left` that isn't followed by "Nothing" or "None".
-  "Running" for ids in `RUNNING`. Otherwise done. All of these are in `build.py`.
-- **Row title.** The claim, from `CLAIM` and the side-by-side tables at the top of `blog-tests.md`.
+  "Running" for ids in `RUNNING`. Otherwise done. All of these are in `build.py`. The owner's tiles
+  count tests run, answered, couldn't be tested and partly answered; Running and Not-done rows are
+  in no tile and have no filter (the build prints a note when there are any).
+- **Row title and address (SEO).** Each row's heading is a question in the owner's words
+  (`SEO_TITLE`) and its `id` a descriptive slug (`SLUG`), so a link reads
+  `book-of-mormon-research/#chiasmus`. Both are keyed by the row's first BOM id, taken from the
+  owner's hand edits of the live page (lifehug.com 2615e26, 2026-12-06). The row also carries
+  `data-bom="bom-NNN ..."` (every id in the section), so an old `#bom-123` link still opens it.
+  **A new row needs a slug and a title in the same style, and every id an `ISSUE` number; the
+  build stops and names what is missing.** The claim (`CLAIM` and the side-by-side tables at the
+  top of `blog-tests.md`) is still shown in the row's simple box.
+- **Issue links.** The BOM numbers in a row header link to that test's GitHub issue (its lab log),
+  from `ISSUE`; clicking one does not toggle the row.
+- **Cross-links.** Any "BOM-NNN" in a row's text (simple box, write-up, figure captions) that has
+  a row of its own links to it as `#slug`. Text inside a figure's drawing (SVG) stays plain.
+- **Page head.** Title, description, Open Graph and schema.org data name the page "Book of Mormon
+  Research" at https://lifehug.com/book-of-mormon-research/, with the test count filled in from the
+  rows; published 2026-12-06 (`PUBLISHED`), modified on the source text's last commit date.
 - **Reference notes.** `[[ref:data/lab/.../result.json]]` after a sentence becomes a superscript
   number. Each section gets a list linking the result file and the code that wrote it (from its
   `eval/README.md` row), on GitHub, at the commit that last wrote the result, with that date.

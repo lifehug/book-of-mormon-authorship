@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- DRAFT: local only, not linked from the homepage. Built from paper/blog-tests.md. -->
-<meta name="robots" content="noindex">
-<title>Book of Mormon Studies</title>
-<meta name="description" content="Every test run on the Book of Mormon arguments, old and new: the claim, what it was compared with, and what came out.">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
 <meta name="author" content="Dave Taylor">
-<meta property="og:title" content="Book of Mormon Studies">
-<meta property="og:description" content="Every test run on the Book of Mormon arguments, old and new: the claim, what it was compared with, and what came out.">
-<meta property="og:image" content="https://lifehug.com/book-of-mormon-studies/preview.png">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:image" content="https://lifehug.com/book-of-mormon-research/preview.png">
+<meta property="og:url" content="https://lifehug.com/book-of-mormon-research/">
+<meta property="og:site_name" content="Dave Taylor">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<link rel="canonical" href="https://lifehug.com/book-of-mormon-studies/">
+<link rel="canonical" href="https://lifehug.com/book-of-mormon-research/">
 <link rel="stylesheet" href="/assets/post.css">
 <script type="application/ld+json">{{LD}}</script>
 <!-- Google tag. Required on every page; do not remove or change. -->
@@ -63,6 +63,8 @@ details.t>summary:focus-visible{outline:2px solid var(--text);outline-offset:2px
 .lab.nd{background:var(--surface);border:1px dashed var(--text-3);color:var(--text-2)}
 .kind{border:0;background:none;padding:0 2px;color:var(--text-3)}
 .id{font-size:.72rem;color:var(--text-3)}
+.id a{color:var(--text-3);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:2px}
+.id a:hover{background:var(--lime);color:#000;text-decoration-color:var(--lime)}
 .body{padding:0 0 1.5rem}
 .sec{font-family:var(--sans);font-size:.8125rem;color:var(--text-3);margin:0 0 .5rem}
 .full h4{font-family:var(--sans);font-size:1rem;margin:1.5rem 0 .4rem}
@@ -102,17 +104,16 @@ svg g.sq:hover text,svg g.sq:focus-visible text{text-decoration:underline;outlin
 <main>
 
 <div class="kicker"><a class="home" href="../" aria-label="Home"><img src="/assets/icon.svg" alt="" width="28" height="28"></a><a href="../#musings">Musings</a></div>
-<h1>Book of Mormon Studies</h1>
-<div class="byline"><a class="viewsw" id="viewsw" href="?eli5">Simple version</a>Dave Taylor &middot; draft</div>
+<h1>Book of Mormon Research</h1>
+<div class="byline"><a class="viewsw" id="viewsw" href="?eli5">Simple version</a>Dave Taylor &middot; <time datetime="{{PUBLISHED}}">{{PUBLISHED_LONG}}</time></div>
 
 <p class="lede">For two hundred years people have argued about the Book of Mormon by pointing at things in it. This phrase is old English. That name is Hebrew. These place names are towns near Palmyra. Each argument is a count, and almost every one stops at the count. Here each one is run again with the comparison it never had.</p>
 
-<p>After <a href="../book-of-mormon/">the authorship study</a>, the library and models were still sitting here: about 60,000 English books printed before 1830, the manuscripts, and language models that have read nothing written after 1830. So I took the arguments people already make, from every side, and tested them. Each row below is one claim. Open it to see what I did and what came out.</p>
+<p>After <a href="../book-of-mormon/">the authorship study</a>, the library and models were still sitting here: about 60,000 English books printed before 1830, the manuscripts, and language models that have read nothing written after 1830. So I took the arguments people already make, from every side, and tested them. Each row below is one claim. Open it to see what I did and what came out. Every test’s code, data, and full lab log — including failed checks and revisions — is public on <a href="https://github.com/lifehug/book-of-mormon-authorship" target="_blank" rel="noopener">GitHub</a>; click any row’s BOM number to open its issue.</p>
 
 <div class="tiles">
-  <div class="tile"><b>{{N}}</b><span>tests run, or running now</span></div>
-  <div class="tile"><b>{{OK}}</b><span>done: answered, nothing left open</span></div>
-  <div class="tile"><b>{{ND}}</b><span>not done: something still open (see each test's "What's left")</span></div>
+  <div class="tile"><b>{{N}}</b><span>tests run</span></div>
+  <div class="tile"><b>{{OK}}</b><span>answered</span></div>
   <div class="tile"><b>{{NT}}</b><span>couldn't be tested: the method failed on cases with a known answer</span></div>
   <div class="tile"><b>{{PA}}</b><span>partly answered</span></div>
 </div>
@@ -124,8 +125,6 @@ svg g.sq:hover text,svg g.sq:focus-visible text{text-decoration:underline;outlin
   <div class="r"><b>Couldn't be tested</b><span>Before the Book of Mormon is measured, the method has to get known cases right. When it can't, the book isn't scored. That failure is itself a finding about the claim.</span></div>
 </div>
 
-<div class="note">Every reading by an AI model here is simulated judging, and says so. None of these tests can say where the book came from. Each one asks something narrower: is this feature of the book unusual, and unusual compared with what?</div>
-
 <div class="tools">
   <div class="filters" role="group" aria-label="Show">
     <button class="btn" data-f="all" aria-pressed="true">All</button>
@@ -133,7 +132,6 @@ svg g.sq:hover text,svg g.sq:focus-visible text{text-decoration:underline;outlin
     <button class="btn" data-f="rd" aria-pressed="false">Readers' claims</button>
     <button class="btn" data-f="nq" aria-pressed="false">New questions</button>
     <button class="btn" data-f="nt" aria-pressed="false">Couldn't be tested</button>
-    <button class="btn" data-f="nd" aria-pressed="false">Not done</button>
   </div>
   <button class="btn" id="openall" aria-pressed="false">Open all</button>
 </div>
@@ -167,15 +165,67 @@ svg g.sq:hover text,svg g.sq:focus-visible text{text-decoration:underline;outlin
     });
   })});
   /* Open all / close all. */
+  var bulk=false;
   var oa=document.getElementById('openall');
   oa.addEventListener('click',function(){var v=oa.getAttribute('aria-pressed')!=='true';
+    bulk=true;
     document.querySelectorAll('details.t').forEach(function(d){d.open=v});
+    bulk=false;
+    if(!v&&location.hash){history.replaceState(null,'',location.pathname+(on()?'?eli5':'')); paint();}
     oa.setAttribute('aria-pressed',v?'true':'false'); oa.textContent=v?'Close all':'Open all';});
-  /* A link to #bom-123 opens that row. */
-  function reveal(){var id=location.hash.slice(1); var d=id&&document.getElementById(id); if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView();}}
-  window.addEventListener('hashchange',reveal); reveal();
+  /* Clicking a BOM-### link in a row header opens GitHub without toggling the row. */
+  document.querySelectorAll('details.t>summary .id a').forEach(function(a){
+    a.addEventListener('click',function(e){e.stopPropagation();});
+  });
+  /* Hash navigation: supports descriptive #slugs and legacy #bom-### anchors. */
+  function findRow(id){
+    if(!id) return null;
+    var el=document.getElementById(id);
+    if(el&&el.tagName==='DETAILS') return el;
+    var byBom=document.querySelector('details.t[data-bom~="'+id.toLowerCase()+'"]');
+    return byBom||null;
+  }
+  var revealing=false;
+  function reveal(){
+    var id=decodeURIComponent(location.hash.slice(1));
+    var d=findRow(id);
+    if(!d) return;
+    if(d.classList.contains('hide')){
+      var allBtn=document.querySelector('.filters .btn[data-f="all"]');
+      if(allBtn) allBtn.click();
+    }
+    revealing=true;
+    d.open=true;
+    revealing=false;
+    if(location.hash.slice(1)!==d.id){
+      history.replaceState(null,'',location.pathname+(on()?'?eli5':'')+'#'+d.id);
+      paint();
+    }
+    d.scrollIntoView();
+  }
+  window.addEventListener('hashchange',reveal);
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]');
+    if(!a) return;
+    var targetId=a.getAttribute('href').slice(1);
+    if(targetId&&location.hash.slice(1)===targetId){
+      var d=findRow(targetId);
+      if(d){e.preventDefault(); reveal();}
+    }
+  });
+  reveal();
+  /* Update URL hash when opening or closing a row. */
   document.querySelectorAll('details.t').forEach(function(d){d.addEventListener('toggle',function(){
-    if(d.open&&window.gtag) gtag('event','open_test',{test:d.id});});});
+    if(bulk||revealing) return;
+    if(d.open){
+      history.replaceState(null,'',location.pathname+(on()?'?eli5':'')+'#'+d.id);
+      paint();
+      if(window.gtag) gtag('event','open_test',{test:d.id});
+    }else if(location.hash.slice(1)===d.id){
+      history.replaceState(null,'',location.pathname+(on()?'?eli5':''));
+      paint();
+    }
+  });});
   /* Instant hover/focus tooltips for interactive SVG elements with data-tip. */
   var tip=document.createElement('div'); tip.className='tip'; tip.setAttribute('role','tooltip'); document.body.appendChild(tip);
   document.querySelectorAll('[data-tip]').forEach(function(el){
