@@ -5,7 +5,7 @@ everything ahead, never sit waiting). A job monitor (`scripts/jobwatch.py`) repo
 stall or finish at once; an hourly check-in walks this file. Rules: never two heavy GPU jobs on the
 Mac at once; rented GPUs within approvals given; the issue comment carries the next action.
 
-## Where things stand (2026-12-07, 15:00) — read this first when coming back
+## Where things stand (2026-12-08, evening) — read this first when coming back
 
 **Rule (owner, 2026-12-05):** every GitHub issue is closed except (a) issues labelled
 `later-phase`, which need a purchase or rented GPU *that could change a verdict* (anything that
@@ -18,23 +18,15 @@ issue's latest comment gives its state and the next action:
   pushes "Tighten BOM-..." commits: pull before touching `paper/blog-tests.md`. Build steps and
   the writing rules are in `paper/studies_page/README.md`. Changes to the live page go on a new
   lifehug.com branch and PR, merged only by the owner.
-- **BOM-101 (#112): runs finished, write-up pending.** The pod ended 2026-12-05 18:35 ($29.55, no
-  pod live). Kept snapshot step 3,250. No gain on never-seen writers (paired difference -0.0195,
-  range -0.0704 to +0.0185); Mac rules A, B, C all false. The 727-book library check ended
-  2026-12-07 14:26 (`logs/lab/bom101_full_chain.log`, result
-  `data/lab/two_voices/result_voice_encoder_full.json`). Next: commit the result, splice
-  `paper/studies_page/drafts/BOM-101.md`, page PR, close #112.
-- **More text (BOM-80 #91, BOM-82 #93, BOM-83 #94, BOM-85 #96): GPU half running.** CPU half done
-  (results in `data/lab/moretext/`; rare-phrase top 20 gains 16 older and 5 newspaper units, mostly
-  short sheets). tmux `moretext_gpu` (`logs/lab/moretext_gpu.zsh`) started 14:28: newspaper
-  embedding (4,479,535 passages at about 218/s, about 20:15), then the paraphrase scan and score,
-  then the author-sweep style vectors and score. The card requires a two-model reading of any
-  added top-20 source. Next: on `gpu chain done`, read and draft `drafts/BOM-80-83.md`, page PR,
-  close all four.
+- **Closed 2026-12-08:** BOM-101 (#112; no gain, spliced) and more text (BOM-80 #91, BOM-82
+  #93, BOM-83 #94, BOM-85 #96; no new source, new section spliced). Page PR lifehug/lifehug.com#6
+  is waiting for the owner to merge.
 - **BOM-108 (#119), the names.** Waits on the Trismegistos people fetch (tmux `tm_people`, log
   `logs/lab/sources_tm.log`; id 346,000 of 500,000 at 15:00, about 900 an hour, so about
-  2026-12-14). Then the Late Period Egyptian names go through the sound comparison; it could
-  change the verdict (the believing reading points to Paanchi, Pahoran, Korihor).
+  2026-12-14). A provisional run on ids 1-363,000 is done (2,156 Late Period names; the book does not
+  separate from invented names; `data/lab/names/late_period_provisional.json`); the row shows
+  Running. Next: when the fetch ends, `uv run python -m lab.names late`, then update the section,
+  remove BOM-108 from `RUNNING` in build.py, page PR, and close.
 - **Later phase:** none. Part 2's bigger-model stages (BOM-78, 79, 81, 84) and BOM-100's larger
   model were closed: bigger models did not do better. *An Ancient American Setting* is recorded
   only as "What could be tested further" in BOM-116.
