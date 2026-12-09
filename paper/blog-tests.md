@@ -98,7 +98,6 @@ compares against.
 | BOM-131 | 2 Nephi 28 reads Luke 12 the way Henry and Clarke did | a reader of the first paper, 2026 | two commentaries | the 13 commentaries held with notes on Luke 12, against the book's 12 uses (simulated reading) | **Check failed: the commentaries mostly agree and the judge can't tell them apart; reported: 2 yes of 126, Henry 0 of 12, Clarke 0 of 12; at "few stripes" all ten readable notes read graded punishment, a sense the book doesn't use** |
 | BOM-135 | 2 Nephi 28 follows the order of argument of Chapin's 1809 farewell sermon: three reasons, then seven "improvements" | a reader on Reddit (r/mormon), 2026 | the two read side by side | ordered outlines (simulated reading), lined up in page order, against 60 sermons and debate pieces of 1780 to 1829 and *Scripture Inquiry* | **No: Chapin lines up with 1 of the chapter's 12 points, 41st of 61, the middle of the group; that removes this sermon as a link, and a chapter following no particular sermon fits both readings** |
 | BOM-103 | The book answers the religious debates of 1820s New York | Campbell 1831; Vogel 1993 | a list of twenty topics, read off the book | his twenty topics counted in print from the 1640s to the 1820s; three designs to date a text by its topics | **His list is no mark of the 1820s: print of the 1640s covers 13 of 20, as the 1820s do; only secret societies stand out (7.2 per 100,000 once read); dating by topics failed three checks, so neither reading gains** |
-| BOM-80, BOM-82, BOM-83, BOM-85 | A source the study missed sits in older books or period newspapers | this project | the 1780-1830 library (204,520 volumes) | plus 57,370 texts of 1473-1779 and 114,174 newspaper pages of 1800-1830, every search rerun with the study's models | **No new source: lists change (old Bibles the filter missed, short ballads, older religious books), no lead, nothing copied longer; rare-phrase ties to Napoleon and The Late War halve but still pass** |
 
 ### 3. How was it produced?
 
@@ -116,13 +115,13 @@ compares against.
 | --- | --- | --- | --- | --- | --- |
 | BOM-104 | The Books of Moses and Abraham share the voice; Rigdon wrote the *Lectures on Faith* | Phipps 1977; Larsen, Rencher and Layton 1980; Reynolds 2005 | Phipps's samples of five men, used by all three | their samples rebuilt and rerun; six measures that had to tell the men apart first | **Phipps and Reynolds reproduce, Larsen does not; one measure just qualified and leans Rigdon for five lectures; it puts the revelations with Smith's letters and Moses nearest the book, which both readings expect** |
 | BOM-105, BOM-99 | Smith's revelations and his letters look like two different writers | Holmes 1992; the first study | Smith alone | other writers with two voices (Southcott, Wroe, Trapnel, Snowden, Elias Smith) | **His gap between voices is typical: 0.92 against 0.86 to 1.22 for the other five on common words, and mid-group on both encoders; the small author models swing first to last with the training slice; fits every reading** |
-| BOM-100, BOM-101 | A model can be taught to see the person and not the scripture voice | this project | the first study's own scoring and encoders | a scripture-voice reference model (BOM-100); an encoder trained on 45,364 two-register pairs (BOM-101); known two-voice writers | **No gain from either: with the reference, 70.3% against 70.5%; the new encoder met none of its checks, and on 727 known books cross-genre first place stayed 11.8%; voice and person still can't be split** |
+| BOM-100, BOM-101 | A model can be taught to see the person and not the scripture voice | this project | the first study's own scoring and encoders | a scripture-voice reference model (BOM-100); an encoder trained against the voice, on a Mac and at full size on a rented GPU (BOM-101); known two-voice writers | **No gain from either: with the reference, 70.3% against 70.5%; the new encoder, small or full size, met none of its checks (0.71 against 0.73 on seven never-seen writers), and on 727 known books cross-genre first place stayed 11.8%; voice and person still can't be split** |
 
 ### 5. Whose world is it?
 
 | Test | The claim | Who | Before | Here | Status |
 | --- | --- | --- | --- | --- | --- |
-| BOM-108 | The names are Hebrew, or Egyptian, or invented | Nibley; Tvedtnes, Gee and Roper 2000; Wilcox 2013, 2019 | 124 names against census names, Spalding, Tolkien | letter patterns of King James, Hebrew, Egyptian, Maya, Aztec, classical and census names, and four inventing authors | **The names look like King James names (55% nearest, against 19% for Spalding, Swift and Ossian); that fits a Bible-steeped inventor and Hebrew names spelled the King James way alike; Hebrew and Egyptian could not be compared fairly** |
+| BOM-108 | The names are Hebrew, or Egyptian, or invented | Nibley; Tvedtnes, Gee and Roper 2000; Wilcox 2013, 2019 | 124 names against census names, Spalding, Tolkien | letter patterns of King James, Hebrew, Egyptian, Maya, Aztec, classical and census names, and four inventing authors | **The names look like King James names (55% nearest, against 19% for Spalding, Swift and Ossian), which fits both readings; against Hebrew names not in the Bible they sit between invented and real; against Late Period Egyptian names they don't stand out from invented names (provisional)** |
 | BOM-110 | Place names come from towns around the Great Lakes | Holley, 1980s; FAIR's reply | pair by pair | the same spelling rule around 232 regions, control name lists and 1820s gazetteers | **What chance gives: 6 of the book's 57 names match near Palmyra under the strict rule, 9 in a typical region (27th percentile); that removes the map as evidence of local borrowing, without separating the readings** |
 | BOM-111 | Its animals, plants and metals do or do not fit ancient America | Coe 1973; Sorenson | item by item | 1,980 things counted against Bible, Mesoamerican, 1820s American and ordinary books; a test of translators' stand-in words | **The book's things are the Bible's (0.50; Mesoamerica 0.17), with no New World things at all, and stand-in words do not close the gap; this compares vocabularies, not what the people had** |
 | BOM-109, BOM-112 | 131 details match the ancient Maya | Dale and Dale 2019; Sorenson, Roper, Vogel | one book, coded by the authors | the Dales' 131 items read in six other books; features where the Bible's, Mexico's and the 1820s' worlds disagree (simulated reading) | BOM-112 **the book has 107 of 131, more than any control; the King James histories 88, which fits a people from Jerusalem and a Bible-steeped author alike**; BOM-109 **closed after three designs missed the known-text check (Díaz among the misses); it can't place the book's world** |
@@ -386,362 +385,70 @@ One side note from Welch's page 42: Robert Smith's pairing of the Nephite leah w
 
 ### The names (BOM-108)
 
-**The claim.** The Book of Mormon has 163 names that are not in the Bible: Nephi, Moroni,
-Zarahemla, Coriantumr. On one side they are read as Hebrew or Egyptian, name by name. Hugh Nibley
-paired Paanchi and Korihor with Egyptian names. John Tvedtnes, John Gee and Matthew Roper in 2000
-found 16 of the book's names in ancient Hebrew inscriptions. Black and Wilcox in 2011
-argued the names break the habits fiction writers follow. And Wilcox and colleagues, in 2013 and
-2019, compared the sounds of 124 names with 100 census names, Solomon Spalding's invented names and
-Tolkien's, and found the book's names patterned like real names rather than one author's
-inventions. On the other side, the names are read as made up.
+**The question.** The Book of Mormon has 163 names that are not in the Bible: Nephi, Moroni, Zarahemla, Coriantumr. Are they ancient names, or invented ones? Hugh Nibley paired Paanchi and Korihor with Egyptian names. Tvedtnes, Gee and Roper (2000) found 16 of the book's names in ancient Hebrew inscriptions. Wilcox and colleagues (2013, 2019) compared the sounds of 124 names with census names and with Solomon Spalding's and Tolkien's invented names, and found the book's names patterned like real names, not one author's inventions. On the other side, the names are read as made up.
 
-**Why it matters.** A name is a small, hard-to-fake piece of a language. If a writer in the 1820s
-invented 163 names, they should carry his habits: the sounds and spellings of the names he knew.
-If they came from Hebrew, Egyptian or an older language, they should carry the habits of those
-languages, at least as far as English spelling lets them through. Either way the names should look
-like something. The question is what.
+A name is a small, hard-to-fake piece of a language. Invented names should carry their inventor's habits; ancient names should carry their language's. The difficulty is that both readings predict the same first result. Latter-day Saints read the names as ancient names brought into English, and a Hebrew name brought into English in the 1820s would naturally be spelled the King James way. Readers who date the book to the 1820s expect invented names, and a man steeped in the King James Bible would invent names that look like its names. So the test has to go further than "they look biblical".
 
-**What each reading expects.** Latter-day Saints read the names as ancient names, brought into
-English with the rest of the book. On the "tight" view of translation (some witnesses said Joseph Smith
-spelled unfamiliar names out letter by letter, so the spellings would be as given); on a looser view
-he spelled them as an English speaker would. Either way, a Hebrew name brought into English in the
-1820s would most naturally be spelled the way the King James Bible spells Hebrew names. Readers who
-date the book to the 1820s expect invented names, and a man steeped in the King James Bible would
-invent names that look like its names.
-
-So both readings predict names that look like King James names. That is the difficulty this test
-runs into, and it is why the result needs care.
-
-**Their way first.** Wilcox's study cannot be rerun as it was. It needs a hand transcription of
-every name into sounds and a particular online calculator, and the data were not released. So I
-built a rough stand-in with letters instead of sounds, labelled as a stand-in. It points the same
-way: the book's names sit closer to names from the 1790 census than to Spalding's.
-
-For Tvedtnes, Gee and Roper, names were reduced to a skeleton of consonants. All 7 of their 16 names
-that could be tested this way match a Hebrew inscription name. But the same rule matches 26 percent
-of all the book's names, 27 percent of King James names, and 20 percent of the book's names with
-their letters shuffled. Their matches come back, and so do matches for almost anything.
-
-**What I added.** Lists to compare with: 4,673 King James names, 752 Hebrew names from inscriptions,
-8,451 Egyptian names, 2,774 Native American treaty signers, Maya rulers, Aztec names, classical names
-as printed in English, the 1790 census, and names four authors invented (Spalding, Jonathan Swift,
-Edmund Spenser, and James Macpherson's *Ossian*). For each list, a simple model of its letter
-patterns. Then the question: which list does each Book of Mormon name look most like? Invented names
-scored the same way are the comparison the earlier work lacked at this size.
-
-Then two more steps. First, sounds instead of letters. Every list was rewritten in one set of 26
-sounds, by rules that follow each list's own convention: English spelling read as an English reader
-would say it, Hebrew and Akkadian as scholars transliterate them, Egyptian the way Egyptologists say
-their consonant-only spellings aloud, Nahuatl in Spanish colonial spelling, Maya in the epigraphers'
-alphabet. "Joshua" becomes *joxua*, the inscription name Ḥašab-Yahū becomes *haxabyahu*, the
-Egyptian ꜥnḫ becomes *anez*. The rules are in the code and anyone can change them. This is Wilcox's
-idea, sounds rather than spellings, rebuilt with open tools.
-
-Second, a fairer invention baseline. Swift and Spenser did not write scripture. The better
-comparison is the people who wrote in Bible style in the 1810s and 1820s, the Book of Mormon's
-nearest neighbours. Seven such books are held, and the same rule pulled every name from each.
-
-**The check.** Two. Names held out of each list had to be sorted back into their own list well
-above chance. And a spelling check, which turned out to decide what the test can say. King James
-names were rewritten the way scholars transcribe Hebrew. If the method sorts by language, they
-should still go to the King James list.
-
-The sound version had one more check before those two. The English rules were set against the
-Carnegie Mellon pronouncing dictionary, which is open and gives how many names are said. For the
-690 King James names it holds, the rules gave the same consonants 93 percent of the time; for 717
-census first names, 94 percent. The bar was 75.[[ref:data/lab/names/sounds.json]] Where they
-differ it is mostly Greek and Latin names said the modern way: "Caesar" as *seezer*, "Cornelius"
-with a *y*.
-
-**When it failed, and what changed.** The held-out check missed twice on the English-spelled lists
-before it passed. First (49 percent against a bar of 50), census given names kept going to King
-James names and to census surnames. That is fair: a given name in 1790 was very often a Bible name,
-and a surname is often a given name. The two census lists were merged. Second (58 percent against
-60), every list had been cut to 120 names to fit two tiny lists that are not part of this
-comparison; the English lists were allowed 600. The third run passed, at 68 percent.
-
-The spelling check failed every time, and that failure sets the limit. Only 8 percent of the King
-James names in scholarly dress were still recognised as King James names; 47 percent went to the
-Hebrew-inscription list. A letter model like this sorts names mostly by how they are spelled, not by
-what language they come from. Comparing "Nephi" in 1830 English spelling with a Hebrew name in
-scholarly transcription is not a fair comparison, so the test draws no conclusion about Hebrew,
-Egyptian, Maya or Aztec. Stripping names down to consonants did not rescue it.
-
-Sounds did not rescue it either, and the way they failed is the useful part. In sounds, the
-held-out check passed: names went back to their own list 59 percent of the time, among 11 lists.
-But the King James names in scholarly dress still went mostly to the Hebrew inscriptions, 47
-percent, and only 8.5 percent to the King James list.[[ref:data/lab/names/sounds.json]] The
-coarser version, with sounds merged into Dolgopolsky's ten classes as linguists do to compare words
-across languages, did no better (10 percent) and also missed the held-out bar.
-
-| King James names, as scholars transcribe the Hebrew | Sent to the King James list | Sent to the Hebrew inscriptions |
-| --- | --- | --- |
-| Letters (the first design) | 7.6% | 46.9% |
-| Sounds | 8.5% | 46.8% |
-| Sound classes | 10.0% | 42.7% |
-
-<!-- fig:bom108_spelling -->
-
-So this was not only spelling. A Bible name said in English is a different sound from the same name
-said in Hebrew: *joxua* against *yahoxu*, *jeremia* against *yarimyahu*. The English forms came
-through Greek and Latin, and they sound like it. And the model did recognise Hebrew as Hebrew: given
-Bible names in their Hebrew sounds, it sent them to the Hebrew inscriptions. What it cannot do is
-see through the English form to the Hebrew behind it, and nothing working on English forms can. A
-Hebrew name brought into English the King James way would sound like a King James name, not like a
-Hebrew one.
-
-**The result.** What can be compared fairly is lists that are all in English spelling.[[ref:data/lab/names/result.json]]
+**1. What the names look like.** Every name was compared with lists of real and invented names: 4,673 King James names, Hebrew inscription names, Egyptian, Maya, Aztec, Native American and classical names, the 1790 census, and the names invented by Spalding, Swift, Spenser and *Ossian*. The fairest invented comparison is *The Chronicles of Eri* (1822), the one Bible-style book of the period that, like the Book of Mormon, presents itself as an ancient record and coins its own names (265 of them, such as Ardfear and Cathluan). Before scoring, the method had to sort names held out of each list back to their own list, and it did, 68% of the time.[[ref:data/lab/names/result.json]][[ref:data/lab/names/sounds.json]]
 
 <!-- fig:bom108_closest -->
 
 | Names | Closest to King James | Closest to classical | Closest to the 1790 census |
 | --- | --- | --- | --- |
 | Book of Mormon, non-biblical | 55% | 20% | 11% |
-| Spalding, Swift and Ossian together | 19% | 23% | 33% |
-| Book of Mormon names with letters shuffled | 38% | 16% | 14% |
-| *The Chronicles of Eri* (1822), invented names | 18% | 24% | 31% |
+| *The Chronicles of Eri* (1822) | 18% | 24% | 31% |
+| Spalding, Swift and *Ossian* | 19% | 23% | 33% |
+| Book of Mormon names, letters shuffled | 38% | 16% | 14% |
 
-The book's names look like King James names far more than other authors' invented names do. The
-new row is the fairest comparison: a Bible-style book of the 1820s that presents itself as an
-ancient record translated, and invents its own names.[[ref:data/lab/names/sounds.json]]
+The book's names look like King James names far more than any inventor's names do. 58% of them are one letter or one splice away from a King James name (Nephi, Lehi, Laban), against 35% for Spalding and 26% for *Eri*.
 
-Most Bible-style books of the period did not invent names at all. Of the seven held from 1811 to
-1830, five name only real people and places of their day. *The Late War* (1816) gives 66 names the
-rule had not seen before, and they are Tecumseh, Pensacola, Bladensburgh and the ships *Guerriere*
-and *Epervier*. *The Chronicles of Andrew* (1815) names the Creek towns of the war it tells. One
-book, *The First Book of the Chronicles of John* (1812), yields none. Only Roger O'Connor's *The
-Chronicles of Eri* coins names on the Book of Mormon's scale: 265, such as Ardfear, Feargus,
-Cathluan and Breoccean, built from Irish. Here they are beside the book's.
+**2. The earlier claims, rerun.** Both published arguments come back, but so does their answer for names nobody thinks are ancient:
 
-| Book | Names not in any list the rule checks | Examples |
-| --- | --- | --- |
-| Book of Mormon (1830) | 163 | Nephi, Moroni, Zarahemla, Coriantumr |
-| *The Chronicles of Eri* (1822) | 265 | Ardfear, Feargus, Cathluan, Breoccean |
-| *The Late War* (1816) | 66 (real places, people and ships) | Tecumseh, Pensacola, Bladensburgh |
-| *The Chronicles of Andrew* (1815) | 8 (real Creek towns and people) | Tallapoosa, Oakfusky, Packenham |
-| *History of Anti-Christ* (1811) | 5 (church offices and a real heretic) | Cerenthius, Dominic |
-| *The Book of Nullification* (1830) | 9 (real places and political words) | Coosawhatchie, Nullifier |
-| *A Chronicle of the Chiefs of Muttonville* (1830) | 3 | Houndsburg, Lemmy, Nabby |
-| *The First Book of the Chronicles of John* (1812) | 0 | none |
-The shuffled row matters: the letters alone, in any order, already send 38 percent to King James;
-their order adds the rest. Jaredite names, Nephite names and place names all come out alike, just
-over half to King James in each group.
+- **Tvedtnes, Gee and Roper:** reduced to consonants, all 7 of their testable names match a Hebrew inscription name. But the same rule matches 26% of all the book's names, 27% of King James names, and 20% of the book's names with letters shuffled.
+- **Wilcox:** rebuilt in sounds, the book's name profile is far from Spalding's (0.046) and near real census names (0.012). But it is just as near *Eri*'s invented names (0.011). Spalding's 42 names are simply unusual; they don't stand for invented names in general.[[ref:data/lab/names/sounds.json]]
 
-A second count: how many names are one changed letter, or one splice of two names, away from a King
-James name? Nephi, Lehi and Laban are that close.
+**3. Comparing with Hebrew fairly.** The first designs could not compare the book with Hebrew. When King James names were written the way scholars transcribe Hebrew, only 8% were still recognised as King James names. The method sorts by spelling convention before it sorts by language, and rewriting every list in sounds didn't fix that: an English Bible name, which came through Greek and Latin, sounds different from the same name in Hebrew.[[ref:data/lab/names/sounds.json]]
 
-<!-- fig:bom108_edits -->
+<!-- fig:bom108_spelling -->
 
-The Book of Mormon has 58 percent. Spalding has 35, Ossian 33, *Eri* 26, Spenser 14, Swift none.
-For scale, real King James names held out of the list score 82.[[ref:data/lab/names/sounds.json]]
+So the Hebrew inscription names were put into King James spelling first, using rules learned from the translators' own work, not written by hand. 1,179 Bible names were paired with their scholarly transcriptions, and a program learned what each letter becomes (*š* to *sh*, *ṣ* to *z*, aleph to nothing). On 233 names held back, half came out exactly right (ʾȧbīšay to Abishai, ʾilyaqīm to Eliakim), and the rendered names sorted like real King James spellings. The check passed.[[ref:data/lab/names/render.json]]
 
-**Wilcox's measure, in sounds.** Wilcox and colleagues took the chance of each sound in each place
-in a name, measured against ordinary English, and compared lists by those profiles. They found the
-Book of Mormon's names far from Spalding's and near real names. Rebuilt in sounds with the
-dictionary's English words as the base, the same holds: the book's profile is 0.012 from the
-census first names and 0.046 from Spalding's. But it is just as near to *Eri*'s invented names,
-0.011.[[ref:data/lab/names/sounds.json]] On this measure, invented names from a Bible-style book of
-1822 look as "real" as real ones. Spalding's few names (42) are simply unusual; they do not stand for
-invented names in general.
-
-**The ancient lists in King James dress.** The spelling check points to the fair comparison: put
-the ancient lists into King James spelling first, the way the translators spelled Hebrew names,
-and compare after that. The rules for doing it should come from data, not from me. DAHPN gives the
-Bible's names in the same scholarly transcription as its inscription list. I joined 1,179 of them
-through their pointed Hebrew to Strong's lexicon, and through Strong's numbers to the King James
-text, which gives each name's King James spelling.[[ref:data/lab/names/render.json]] A program
-then learned, from 80 percent of the King James spellings, what each transcribed letter becomes in
-King James spelling, and next to which letters. Nobody wrote the rules by hand. They come out as a
-translator's habits would: *š* became *sh* 166 times and *s* 12; aleph became nothing 241 times;
-*y* became *i* 234 times and *j* 140; *ṣ* became *z*; *k* after a vowel became *ch*, as in
-Abimelech; a final long *a* often became *ah*.[[ref:data/lab/names/render.json]]
-
-The check came first, on the 233 King James names held back from the learning. Half came out
-exactly right, and 11.5 letters in 100 were wrong.[[ref:data/lab/names/render.json]]
-
-| Scholarly transcription | Rendered by the learned rules | King James |
-| --- | --- | --- |
-| ʾȧbīšay | abishai | Abishai |
-| ʾȧḥīmaʿṣ | ahimaaz | Ahimaaz |
-| ʾilyaqīm | eliakim | Eliakim |
-| ʾȧḥīnuʿm | ahineam | Ahinoam |
-| ʾuhlīʾab | ohliab | Aholiab |
-| ʾaytan | aithan | Ethan |
-
-The bar was set on the test card before the run: the rendered names had to go to the King James
-list at least as often as the low end of the range for the same names in their real King James
-spelling. Rendered, they went there 35 percent of the time; in their real spelling, 39 percent
-(range 30.5 to 47). The check passed.[[ref:data/lab/names/render.json]] Both went even more often to
-the inscription names in King James dress: 54 and 49 percent. That is what should happen. Once
-both lists are in one spelling, Hebrew names from inscriptions and Hebrew names from the Bible look
-alike. The convention gap that sank the first two designs is closed.
-
-The other lists did not get that far. The Judean names in cuneiform are written in a different
-convention again. DAHPN gives the cuneiform spelling of 262 Bible names, and rules learned from
-those failed their own check: 4 percent exact, 55 letters in 100 wrong, and the rendered names went
-to the King James list 7 percent of the time against a bar of 12.[[ref:data/lab/names/render.json]]
-So the cuneiform list is left out. Egyptian cannot be done this way with what is open. No list I
-hold gives the King James Egyptian names (Potiphar, Asenath, Shishak) beside their Egyptologists'
-spelling, and Strong's has only 41 name entries that mention Egypt, in Hebrew letters
-only.[[ref:data/lab/names/render.json]] Far too few to learn rules from and hold some back. The King
-James Bible has no Sumerian names to learn from at all.
-
-**The comparison, in one spelling.** Here are the book's names and the controls against every list
-in King James or other English spelling, the Hebrew inscriptions now among
-them.[[ref:data/lab/names/render.json]]
-
-| Names | King James | Hebrew inscriptions, King James dress | Classical | 1790 census |
-| --- | --- | --- | --- | --- |
-| Book of Mormon, non-biblical | 37% | 22% | 19% | 10% |
-| Spalding, Swift and Ossian together | 16% | 8% | 22% | 29% |
-| *The Chronicles of Eri* (1822) | 15% | 9% | 23% | 29% |
-| Bible-style books of 1811-1830, pooled | 14% | 7% | 22% | 30% |
-| Book of Mormon names with letters shuffled | 22% | 23% | 15% | 11% |
-
-The book's names go to the Hebrew inscriptions in King James dress more than twice
-as often as invented names do. But shuffling the letters of the book's names sends them there just
-as often, 23 percent.[[ref:data/lab/names/render.json]] So the pull toward the Hebrew list comes
-from which letters the names use, not from the order they come in. The order adds only to the King
-James share. And with the Hebrew list in the comparison, no single list leads for the book any
-more: King James (26 to 48 percent) and the Hebrew in King James dress (14 to 33) overlap.
-
-**Hebrew names that are not in the Bible.** This is the comparison that could separate the two
-readings, and it is worth saying first why the last one cannot. If the book's names are Hebrew
-names put into English by someone steeped in the King James Bible, they should sit close to
-Hebrew names in King James dress. If they were coined in the 1820s by recombining Bible names, they
-should sit close to King James names, and so also close to Hebrew names in King James dress,
-because those look like King James names whatever their source. Both readings predict closeness to
-rendered Hebrew. What differs is closeness to the Hebrew names the Bible does *not* contain. A
-recombiner of Bible names has no way to reach those, except by chance. A translator of real Hebrew
-names would reach them as often as real Hebrew names do.
-
-So I kept the 511 inscription names that are not Bible names, rendered, and made a model of the
-1820s reading: 1,000 names each made of the start of one King James name and the end of another,
-the lengths matched to the book's names. For each set of names, the measure is the share that goes
-to the non-biblical Hebrew out of those that go to either it or the King James
-list.[[ref:data/lab/names/render.json]]
+That makes possible the comparison that separates the readings: Hebrew names that are not in the Bible. Someone recombining Bible names in the 1820s could reach those only by chance. A translator of real Hebrew names would reach them as often as real Hebrew names do. As the 1820s model, 1,000 names were built from the start of one King James name and the end of another.[[ref:data/lab/names/render.json]]
 
 <!-- fig:bom108_kjvdress -->
 
-| Names | Hebrew not in the Bible, of Hebrew plus King James | Within one letter or one splice of a non-biblical Hebrew name |
+| Names | Share going to non-biblical Hebrew (of Hebrew plus King James) | Within one letter or splice of a non-biblical Hebrew name |
 | --- | --- | --- |
-| Real King James names, held out | 50% (39 to 59) | 27% (23 to 33) |
+| Real King James names | 50% (39 to 59) | 27% (23 to 33) |
 | Book of Mormon, non-biblical | 36% (21 to 52) | 10.4% (6.1 to 14.7) |
-| King James names recombined | 29% (25 to 34) | 5.8% (4.3 to 7.2) |
+| Recombined King James names | 29% (25 to 34) | 5.8% (4.3 to 7.2) |
 | *The Chronicles of Eri* (1822) | 37% (19 to 54) | 4.5% (2.3 to 7.5) |
-| Spalding, Swift and Ossian together | 34% (18 to 50) | 1.8% (0.4 to 3.3) |
-| Book of Mormon names with letters shuffled | 51% (36 to 66) | 3.1% (0.6 to 6.1) |
+| Book of Mormon names, letters shuffled | 51% (36 to 66) | 3.1% (0.6 to 6.1) |
 
-The card said in advance how to read the first column: the ancient reading is supported if the
-book's range lies above the recombined names' range, the 1820s reading if it does not. It does not:
-the book's 21 to 52 overlaps the recombinations' 25 to 34.[[ref:data/lab/names/render.json]] But
-it overlaps the real King James names too, 39 to 59. The book sits between the two, and 163 names
-are too few to place it. *Eri*'s invented Irish names land in the same place, and so do the
-book's shuffled letters, which reach the top of the table. This column does not separate the
-readings.
+The book sits between recombined Bible names and real Hebrew names, and its range takes in both. One in ten of its names is a near match to a non-biblical Hebrew name, more than any invented list and almost twice the recombined names, though the ranges touch. Only one matches outright: Shim, the hill. Cuneiform names could not be done this way: the rules learned for them failed their own check.
 
-The second column is sharper, because it looks at near matches name by name. One in ten of the
-book's names is a single letter or one splice from a rendered Hebrew inscription name that is not in
-the Bible.[[ref:data/lab/names/render.json]] That is more than for any invented list, more than
-for the shuffled letters, and almost twice the recombined Bible names' rate, though the two ranges
-touch (6.1 against 7.2). It is far below real Hebrew names, 27 percent. Only one of the book's names
-equals a rendered inscription name outright: Shim, the hill.
-
-**Late Period Egyptian names.** The Egyptian list above is from the Middle Kingdom, which ends
-about 1350 BC, plus an undated dictionary list. The names Nibley paired with the book's come from
-much later: Paanchi beside Piankhy, also called Piye, a king of the 8th century BC; Korihor beside
-Herihor, of the 11th. Lehi's time, about 600 BC, falls in the Late Period. So the fair Egyptian list
-for this claim is one from those centuries. Trismegistos, at Leuven, records the people named in
-Egyptian, Greek and other documents from Egypt, with dates, and offers each record openly one at a
-time. I took every person dated wholly within the 11th to the 4th century BC, living in Egypt or
-Nubia, and dropped records marked Ptolemaic or later and names that are also Greek names in
-Lemprière.
-
-If the book's names were carried over from Egyptian of these centuries, more of them should land on
-this list, or within a sound of its names, than invented names do, and the pairs Nibley named
-should be close. If they were coined in the 1820s, they should land there no more often than other
-invented names, or the book's own letters shuffled.
-
-These numbers cover the records fetched so far: ids 1 to 363,000 of about 500,000, which hold
-276,175 people. From them come 6,274 people of those centuries and 2,156 distinct names.[[ref:data/lab/names/late_period_provisional.json]]
-Trismegistos writes names in two ways, the Greek form where there is one (Psammetichos, Inaroys)
-and a spelled-out Egyptian form where there is not (Anch-her-sa-iset, Djed-chi). Both were put into
-the same 26 sounds as every other list, by rules for those spellings: *ch* as in "loch", *dj* as in
-"judge", *oe* and *ou* as *u*.
-
-The check came first: held out of the list, Late Period names went back to it 55 percent of the
-time among 12 lists, where chance is 8. Most of the rest went to the Middle Kingdom list, which is
-right: it is the same language.[[ref:data/lab/names/late_period_provisional.json]] King James names went to the Late Period list 5.5 percent of the
-time, and 9.5 percent of them are within one sound of a Late Period name.[[ref:data/lab/names/late_period_provisional.json]]
-
-Then the book's names, beside the same controls as before. Units: percent of each set's names whose
-closest list is the Late Period one, with the 95 percent range; and percent within one sound of a
-Late Period name.[[ref:data/lab/names/late_period_provisional.json]]
+**4. Late Period Egyptian names.** Nibley's Egyptian pairs come from the centuries around Lehi (about 600 BC): Paanchi beside Piankhy (Piye), a king of the 8th century BC, and Korihor beside Herihor. So the fair list is Egyptian names from the 11th to the 4th century BC. Trismegistos, at Leuven, records the people named in documents from Egypt, with dates. From the 363,000 of its roughly 500,000 records fetched so far, there are 2,156 names from those centuries. Held out of the list, they went back to it 55% of the time among 12 lists, against 8% by chance, so the method can recognise them.[[ref:data/lab/names/late_period_provisional.json]]
 
 | Names | Closest to the Late Period list | Within one sound of a Late Period name |
 | --- | --- | --- |
 | Book of Mormon, non-biblical | 3.7% (0.6 to 6.9) | 6.3% (2.5 to 10.1) |
-| Spalding, Swift and Ossian together | 1.8% (0.4 to 4.1) | 2.6% (0.7 to 4.8) |
-| Spenser | 5.9% (1.4 to 10.3) | 2.3% (0.5 to 4.7) |
 | *The Chronicles of Eri* (1822) | 4.0% (0.8 to 7.6) | 6.9% (3.8 to 10.3) |
-| Book of Mormon names with letters shuffled | 6.9% (1.9 to 12.0) | 3.8% (1.3 to 6.9) |
+| Spalding, Swift and *Ossian* | 1.8% (0.4 to 4.1) | 2.6% (0.7 to 4.8) |
+| Book of Mormon names, letters shuffled | 6.9% (1.9 to 12.0) | 3.8% (1.3 to 6.9) |
 
-The bar, set on the card before the run, was the book's range lying above every invention
-control's. It does not, on either measure. Shuffling the book's letters sends more of them to the
-Late Period list than the names themselves, and *Eri*'s Irish-built names are as often within one
-sound of a Late Period name as the book's are.[[ref:data/lab/names/late_period_provisional.json]] Cutting the list to the Late Period proper, the
-7th to the 4th century, changes nothing: 4.0 and 4.4 percent for the book.[[ref:data/lab/names/late_period_provisional.json]]
+The book's names reach the Egyptian list no more often than *Eri*'s or their own shuffled letters. The ten within one sound are all short names (Ani, Sam, Shez), which find a neighbour easily in a list of 2,000. The names the claim points to, side by side:[[ref:data/lab/names/late_period_provisional.json]]
 
-The ten names within one sound are short ones: Ani (an exact match, a man of the 11th to 7th
-century), Anti, Ahah, Mahah, Limhi (Mimi), Pachus (Patous), Sam (Sem), Shared, Shez and Shurr
-(Shoe-ri).[[ref:data/lab/names/late_period_provisional.json]] Short names find a neighbour easily in a list of 2,000; that is why the shuffled and
-invented names find some too.
+| Book of Mormon name | Nearest Late Period names | Letters apart | Sounds apart |
+| --- | --- | --- | --- |
+| Paanchi | Pai-anch (Piye's name), 8th–7th century BC | 2 | 3 |
+| Pahoran | Pa-has; Pa-heres | 3 | 3 |
+| Korihor | Padihor | 3 | 3 |
 
-The names the claim itself points to, side by side with their nearest Late Period names. Distances
-count changed, added or dropped letters, and sounds.[[ref:data/lab/names/late_period_provisional.json]]
+Piye is there, two letters from Paanchi. But read by an English reader of the 1820s, Paanchi's *ch* is the *ch* of "church", and the Egyptian one is the *ch* of "loch". Herihor is not in the records fetched so far. When the rest of the records are in, the same code runs again on the full list.
 
-| Book of Mormon name | Nearest Late Period names | Their dates | Letters apart | Sounds apart |
-| --- | --- | --- | --- | --- |
-| Paanchi | Pai-anch (also Piye's name); Na-anch | 8th-7th century BC; 7th | 2 | 3 |
-| Pahoran | Pa-has; Pa-heres; Ka-ra-n | 4th; 6th-4th; 7th-4th | 3 | 3 |
-| Korihor | Padihor; Tadihor | 4th; 6th | 3 | 3 |
+**What it means, and what it doesn't.** The names have one clear habit: they look like King James names, far more than any inventor's names do, including the one Bible-style book of the 1820s that coined its own. They are not random, and they are not like Spalding's. That cuts against the claim that they are the kind of names a fiction writer produces. But the habit fits both readings: an inventor steeped in the King James Bible and a translator following its spelling would both produce it.
 
-Piye is there, in the Egyptian form Pai-anch, two letters from Paanchi. Read aloud by an English
-reader of the 1820s, though, Paanchi's *ch* is the *ch* of "church", and Pai-anch's is the *ch* of
-"loch", so in sounds they are three apart. Names beginning with Pa-anch, "the living one", also occur
-in these centuries (Pa-anch-iir-hep, 5th century BC). Herihor is not among the records fetched so
-far, at any date.[[ref:data/lab/names/late_period_provisional.json]] No named case comes within one sound, which was the card's mark of a match.
-
-**What it means, and what it doesn't.** The names follow one clear habit: closeness to King James
-names, much more than other inventors' names do, including the one Bible-style book of the 1820s
-that coined names of its own. That cuts against the claim that the names are unlike anything a
-fiction writer would produce; they are not random, and they are not like Spalding's, Swift's or
-O'Connor's. And Wilcox's measure, the sound profile against English, does not tell real names from
-invented ones once a Bible-style inventor is in the comparison.
-
-But the habit fits both readings equally well. Someone steeped in the King James Bible, inventing
-names, would produce it. So would Hebrew names brought into English in the King James way of
-spelling them. King James spelling is both the model an inventor would copy and the convention a
-translator would follow. Writing every list in sounds showed that the King James forms are not just
-spellings of Hebrew names but English sounds, and a name brought into English the King James way
-carries them whatever its origin.
-
-Putting the Hebrew inscriptions into King James dress, by rules learned from the translators' own
-work, removes that obstacle, and it passed its check. With it, the book's names lean toward Hebrew
-names more than invented names do, but no more than their own letters shuffled. Against the Hebrew
-names the Bible does not contain, the place where the two readings part, the book sits between
-recombined Bible names and real Hebrew names, and its range takes in both. Its near matches to
-those names are more frequent than the recombinations' and far less frequent than real Hebrew
-names'. An ancient-record reading can point to the near matches; a nineteenth-century reading can
-point to the overlap with recombined Bible names and to the shuffled letters. The test does not
-settle it. It says nothing about the cuneiform names, which could not be rendered with open data.
-The Late Period Egyptian names, the list the Egyptian claim calls for, do not separate the book
-from invented names either: the book's names reach them no more often than shuffled letters or
-*Eri*'s names do, and Paanchi, Pahoran and Korihor come no closer than two or three letters.
-
-**What's left.** The Late Period numbers cover the Trismegistos records fetched so far, ids 1 to
-363,000 of about 500,000. The fetch finishes about 2026-12-14, and the same code then runs on all
-of it.
+Where the readings part, the result is open. Against Hebrew names the Bible doesn't contain, the book sits between recombined Bible names and real Hebrew names, with more near matches than invention gives and far fewer than real Hebrew names have. A believing reader can point to the near matches; an 1820s reader can point to the overlap with recombined names. Against Late Period Egyptian names, the book does not stand out from invented names, and Paanchi, Pahoran and Korihor come no closer than two or three letters. This tests whole lists, not single names: a few genuine Egyptian or Hebrew names among invented ones would barely move these numbers.
 
 ### The Great Lakes place names (BOM-110)
 
@@ -2152,218 +1859,44 @@ Because subtracting the same reference from every author model cannot change whi
 
 ### Can a model be trained to ignore the voice? (BOM-101)
 
-**The claim.** Like BOM-100, this is a question about the first study's tools, not a published
-argument. It is the other half of the same idea.
+**The question.** The first study's style encoder turns a passage into a fingerprint of its writer. It put the Book of Mormon nearest to Joseph Smith's revelations, and in a search of 23,872 authors it ranked those revelations first or second at every setting. But the two-voices test (BOM-105) showed that scripture voice pulls any two scripture-style texts together, whoever wrote them. So is the book close to the revelations because of the person, or because of the voice?
 
-**Why it matters.** The first study's other main tool was the style encoder: a model that turns a
-passage into a fingerprint of its writer, so that passages by the same person land close together.
-It found the Book of Mormon's nearest writing among the usual candidates to be Joseph Smith's
-revelations, and in a search of 23,872 authors it put those revelations first or second at every
-setting. The two-voices test (BOM-105) showed why that is hard to read: scripture voice pulls
-scripture voice together, for every writer measured. An encoder that partly fingerprints the voice
-will pair the book with any text in that voice.
+The fix to try: train the encoder against the voice. Show it one person writing in two registers (a sermon and a letter, a history and a poem) and teach it that these are the same writer. Show it different people in the same register and teach it that these are different. If it learns to keep the person and drop the voice, it can be pointed at the Book of Mormon. If it still puts the book beside the revelations, the closeness points to a person: the one who produced the English of both, which the 1820s reading and the "loose" view of translation take to be Joseph Smith. If it puts the book elsewhere, the closeness was the voice. Like BOM-100, this tests the tool first. The Book of Mormon is scored only if the tool works on writers whose answer is known.
 
-The idea: train the encoder against the voice. Show it pairs where one person writes in two
-registers, a sermon and a letter, a history and a poem, and teach it those are the same. Show it
-pairs where different people write in the same register, and teach it those are different. It
-should learn to keep the person and drop the register.
+**How it was tested.** 45,364 pairs of one author's books in two registers, after removing 5,604 pairs where one book contains the other (collected "Works" volumes, reprints under new titles). The rule, written before training: the new encoder must find known writers across their two voices better than the current one, with the 95% range clear of zero; lose nothing within one voice; and lose nothing on "none of these".
 
-**What each reading expects.** As with BOM-100, neither reading predicts anything here, because the
-Book of Mormon is not scored. The stakes are for the first study's finding. If an encoder that
-ignores the voice still put the book beside the revelations, the closeness would point at a person:
-the person who produced the English of both, which the 1820s reading and the "loose" view of
-translation both take to be Joseph Smith, and the "tight" view does not. If such an encoder put
-the book elsewhere, the closeness would have been the voice. The first step is to build an encoder
-that can do the job, shown on writers whose answer is known.
+It was run twice:
 
-**Their way first.** The baseline is the two encoders the study already has. Before training, I
-reran both on the six writers of the two-voices test and on the study's "none of these" check. The
-second encoder gave 0.955 on "none of these", the number already published for it, so the measuring
-stick was the same one.
+- **Small, on a Mac:** about 2% of the current encoder's training. Almost no pairs had a Bible-style book in them, because "religious" in the library mostly means sermons.
+- **Full size, on a rented GPU** (6.7 hours, $29.55): the current encoder's own training size, with half the pairs built around the voice itself. Every passage was scored by its count of old scripture words (*thee, thou, hath, unto, behold*), and quotations of the King James Bible were removed. That gave 2,268 writers with enough of their own words in both voices, each taught to match their scripture voice to their ordinary voice.[[ref:data/lab/two_voices/result_voice_encoder_full.json]]
 
-**What I tried.** First, the pairs. The library gave 50,968 candidate pairs of one author's books in
-two different registers. Every pair where one book contains the other had to go, or the encoder
-would learn to match copied text rather than a person. The library's own list of duplicates removed
-none; a rule on titles removed 1,261; a check for long runs of shared words removed 4,343, mostly
-collected "Works" volumes holding another of the author's books, and extracts and reprints under new
-titles (Hopkins's *Exposition of the Ten Commandments* against his *Works*, for example). The plan
-set a bar of 5 percent for what the list and the title rule could miss; they missed 8.7 percent, so
-they would not have been enough alone. The text check was part of the plan from the start and
-catches them, so all three rules were used together.
+**What happened.** It does not work at either size.[[ref:data/lab/two_voices/result_voice_encoder_full.json]][[ref:data/lab/two_voices/result_voice_encoder_more.json]]
 
-That left 45,364 pairs from about 4,500 authors. Training started from the second encoder and ran
-for eleven hours on the Mac. Joanna Southcott and Elias Smith were kept out of the new training so
-they could be tested on.
+The headline test is seven writers no encoder had trained on, people who wrote in both voices: Joseph Smith, Wroe, Trapnel, Snowden, Ellen G. White, Andrew Jackson Davis and William Blake. It counts how often their passages are matched across the voice:
 
-**The check.** Three conditions, written before training. The new encoder had to find the six
-writers across their two voices better than both old encoders, with the difference clear of zero.
-It had to keep finding writers within one voice. And on library authors it had never seen, it had
-to match people across registers at least as well as the second encoder.
-
-**The result.**[[ref:data/lab/two_voices/result_voice_encoder.json]][[ref:data/lab/two_voices/result_voice_encoder_more.json]][[ref:data/lab/two_voices/voice_encoder_727/coverage_episodes_voice.json]]
-
-| Measure | First encoder | Second | New |
-| --- | --- | --- | --- |
-| Six writers, found across their two voices | 0.700 | 0.749 | 0.735 |
-| Held-out library authors, across registers | 0.801 | 0.809 | 0.796 |
-| "None of these", all books | 0.954 | 0.955 | 0.954 |
-
-It met none of the three, so it was not pointed at the Book of Mormon. It also got slightly worse on
-its own practice set from the first saved snapshot and never recovered. The best snapshot was the
-least trained one, after 250 of 1,600 steps.
-
-**Two leads, and a test of them.** Two things leaned the other way, both noticed after the rule had
-already said no. On the four writers no encoder had trained on, the new one did a little better,
-0.71 against 0.66, mostly through Joseph Smith: his letter passages matched against everyone's
-revelation-voice writing went to his own revelations 93 percent of the time, against 69. And on 62
-known books written across genres, it accepted fewer false matches, 43 percent against 67. Against
-that, Southcott got worse: her letter passages went to her own scripture half the time, down from
-0.83.
-
-Four writers is too few to trust a lead, so I looked for more people who wrote in both voices,
-under the two-voices test's rules unchanged: at least 5,000 words in each voice, the two voices
-separable, and never trained on by either encoder. Three qualified:
-
-- **Ellen G. White:** her visions of 1858, and the plain chapters of her 1860 autobiography.
-- **Andrew Jackson Davis:** his trance lectures of 1847, and *The Magic Staff* of 1857.
-- **William Blake:** *Jerusalem*, which he said was dictated to him, and his own letters.
-
-Richard Brothers missed, with only 3,745 words of visions; 39 other names are listed with the
-reason each was left out. Nothing was retrained; the saved snapshots simply read the new writers.
-
-On the seven writers neither encoder had seen (Joseph Smith, Wroe, Trapnel, Snowden, White, Davis,
-Blake):
-
-| Encoder | Found across the voice (95% range) |
+| Encoder | Seven never-seen writers (95% range) |
 | --- | --- |
-| Second encoder | 0.73 (0.68 to 0.77) |
-| New, best snapshot (250 steps) | 0.70 (0.64 to 0.75) |
-| New, fully trained (1,600 steps) | 0.67 (0.60 to 0.73) |
-| First encoder | 0.66 (0.60 to 0.72) |
-
-<!-- fig:bom101_steps -->
-
-The lead was four writers' worth of luck. With seven, the second encoder is ahead, and no snapshot
-of the new one beats it. The second encoder is especially good on the three new writers, 0.88.
-
-**The whole library.** One last row was held back: the full library search, on the 727 books whose
-authors are known, with the new encoder in place of the second. Every unit of the library was read again
-with the new encoder. The question is how often each book's true author comes first, or in
-the top ten, out of 23,872 authors:
-
-| Books | Author first: second encoder → new | In the top ten |
-| --- | --- | --- |
-| All 727 | 27.4% → 26.5% | 54.9% → 53.2% |
-| Author's other writing in another genre (212) | 11.8% → 11.8% | 36.8% → 34.4% |
-| Same genre (403) | 38.0% → 37.5% | 67.7% → 67.0% |
-| Sermons and devotional books (98) | 28.6% → 27.6% | 54.1% → 52.0% |
-
-<!-- fig:bom101_library -->
-
-Training against the voice was meant to help the cross-genre row above all. It did not move first
-place at all, and lost a little in the top ten. Across almost every row the new encoder is level or
-slightly behind.
-
-**Why that was not the end.** Two things limited the run on the Mac. It was small: about 2 percent
-of the training the second encoder had, with 15 decoy writers in each batch instead of 63. And its
-pairs hardly held the case in point. "Religious" in the library's labels means sermons; almost no
-author has both a Bible-style book and an ordinary one. Only three of the 45,364 pairs had a
-Bible-style book in them. So I ran it again at full size, with both limits removed.
-
-**The full-size run.** Same starting point, the second encoder, and the second encoder's own
-training size: 20,000 steps of 64 writers, on one rented H100. It took 6.7 hours and cost $29.55.
-Half the steps were the Mac run's pairs. The other half were new, built around the voice itself.
-Every training passage (128 tokens, roughly a hundred words) was given a count of 15 old scripture words (thee, thou, ye, hath,
-unto, behold and the like). Four or more, the King James Bible's own middle value, put it in
-scripture voice; none put it in ordinary voice. Scripture-voice passages that shared a run of 10 tokens
-with the King James Bible were dropped as quotations, so each side held the writer's own words.
-That gave 2,268 library writers with at least eight passages in each voice.[[ref:data/lab/two_voices/result_voice_encoder_full.json]]
-In each of these steps, a writer's scripture voice was taught to match the same writer's ordinary
-voice, against 63 other writers in scripture voice.
-
-**The rule, written before training.** Every 250 steps a snapshot was saved, 80 in all. One was
-kept, chosen only by the training's own validation check: step 3,250. The headline is the seven
-writers no encoder had trained on. The new encoder counts as better only if it beats the second
-encoder there with the paired 95% range clear of zero. It also had to pass the Mac run's three
-conditions, and lose nothing on "none of these". The Book of Mormon would be read only after a
-gain.
-
-**The result at full size.** It is no better. On the seven never-seen writers, the kept snapshot
-found them across the voice 70.8 percent of the time, against 73.1 for the second encoder. The
-paired difference is -0.020, with a 95% range of -0.070 to +0.019.[[ref:data/lab/two_voices/result_voice_encoder_full.json]]
-It met none of the Mac run's three conditions either.[[ref:data/lab/two_voices/result_voice_encoder_full.json]]
-
-Writers found across their two voices (middle of 1,000 resamples, 95% range in brackets):
-
-| Writers | First encoder | Second encoder | Mac run (250 steps) | Full size, kept (3,250 steps) | Full size, last (20,000 steps) |
-| --- | --- | --- | --- | --- | --- |
-| Seven never seen | 0.66 (0.60 to 0.72) | 0.73 (0.68 to 0.77) | 0.70 (0.64 to 0.75) | 0.71 (0.65 to 0.76) | 0.73 (0.67 to 0.78) |
-| The six of the two-voices test | 0.60 (0.53 to 0.67) | 0.70 (0.63 to 0.75) | 0.67 (0.61 to 0.72) | 0.64 (0.57 to 0.71) | 0.64 (0.58 to 0.71) |
-| The three new writers | 0.73 (0.62 to 0.82) | 0.88 (0.81 to 0.94) | 0.76 (0.63 to 0.87) | 0.85 (0.77 to 0.91) | 0.86 (0.77 to 0.92) |
-
-[[ref:data/lab/two_voices/result_voice_encoder_full.json]][[ref:data/lab/two_voices/result_voice_encoder_more.json]]
-The six here are scored the same way as the seven, so they differ a little from the first table.
-
-Checks on the library (AUC, where 1 is perfect and 0.5 is chance):
-
-| Check | First encoder | Second encoder | Mac run | Full size, kept | Full size, last |
-| --- | --- | --- | --- | --- | --- |
-| Held-out authors, across registers (400) | 0.801 | 0.809 | 0.796 | 0.803 | 0.793 |
-| Held-out authors, across the two voices (254) | 0.904 | 0.927 | not measured | 0.924 | 0.922 |
-| "None of these", all 200 books | 0.954 | 0.955 | 0.954 | 0.952 | 0.953 |
-
-[[ref:data/lab/two_voices/result_voice_encoder_full.json]][[ref:data/lab/two_voices/result_voice_encoder.json]]
-
-Against the three conditions: on the six writers it fell below the second encoder, 0.64 against
-0.70, with the range clear of zero on the wrong side. Within one voice it held 0.98 in scripture
-voice but 0.94 in ordinary voice, more than 0.03 below the first encoder's 0.99. And on held-out
-library authors it came in at 0.803, under the second encoder's 0.809. "None of these" held, 0.952
-against 0.955.[[ref:data/lab/two_voices/result_voice_encoder_full.json]]
-
-The two leads from the Mac run did not come back. In the set of nine writers, Joseph Smith's letter passages went to his own
-revelations 69 percent of the time, against 78 for the second encoder. And on the 62 known books
-written across genres, the kept snapshot accepted more false matches than the second encoder, 77
-percent against 67, where the Mac run had accepted 43.[[ref:data/lab/two_voices/result_voice_encoder_full.json]]
+| Current encoder | 0.73 (0.68 to 0.77) |
+| Small run | 0.70 (0.64 to 0.75) |
+| Full size, snapshot chosen during training | 0.71 (0.65 to 0.76) |
+| Full size, end of training | 0.73 (0.67 to 0.78) |
 
 <!-- fig:bom101_full_steps -->
 
-**Every snapshot, read after the rule.** The kept snapshot was not the best one on the seven
-writers. Of the 80 snapshots, 50 sit above the second encoder and 30 below. Three of them clear it
-with the range above zero: steps 2,750, 5,500 and 5,750, the best at 81 percent.[[ref:data/lab/two_voices/result_voice_encoder_full.json]]
-Picking that one now would be choosing by the test's answer. Neighbouring snapshots rise and fall
-together, and the run ends level: 0.73 at step 20,000, the same as where it started. The training's own check did not single out those snapshots, so nothing in
-training would have chosen them.
+- **No gain on the headline:** the full-size encoder minus the current one is −0.02, with a 95% range of −0.07 to +0.02.
+- **The other conditions failed too:** it fell behind on the six writers of the two-voices test (0.64 against 0.70), and slipped within ordinary voice (0.94, against the first encoder's 0.99).
+- **Snapshots:** of the 80 saved during training, a few beat the current encoder, the best at 0.81. Picking one now would be choosing by the answer. Training's own check didn't pick them, and the run ended where it started.
+- **Whole library:** the 727 books with known authors, each searched for among 23,872 authors. The cross-genre row is the one this training was for, and it didn't move.[[ref:data/lab/two_voices/voice_encoder_full_727/coverage_episodes_voicefull.json]]
 
-**The whole library, at full size.** The kept snapshot read all 727 known books again, each
-searched for among 23,872 authors. How often each book's true author comes first, or in the top
-ten:[[ref:data/lab/two_voices/voice_encoder_full_727/coverage_episodes_voicefull.json]]
+| Books | True author ranked first: current encoder | Small run | Full size |
+| --- | --- | --- | --- |
+| All 727 | 27.4% | 26.5% | 27.5% |
+| Author's other writing in another genre (212) | 11.8% | 11.8% | 11.8% |
+| Sermons and devotional books (98) | 28.6% | 27.6% | 27.6% |
 
-| Books | First: second encoder | First: Mac run | First: full size | Top ten: second encoder | Top ten: Mac run | Top ten: full size |
-| --- | --- | --- | --- | --- | --- | --- |
-| All 727 | 27.4% | 26.5% | 27.5% | 54.9% | 53.2% | 53.6% |
-| Author's other writing in another genre (212) | 11.8% | 11.8% | 11.8% | 36.8% | 34.4% | 34.9% |
-| Same genre (403) | 38.0% | 37.5% | 39.2% | 67.7% | 67.0% | 65.8% |
-| Sermons and devotional books (98) | 28.6% | 27.6% | 27.6% | 54.1% | 52.0% | 50.0% |
+Because there was no gain, the Book of Mormon was not scored, as the rule said before training.
 
-The cross-genre row is the one this training was for. First place did not move at either size:
-11.8 percent, the same 25 books of 212. The top ten fell a little.[[ref:data/lab/two_voices/voice_encoder_full_727/coverage_episodes_voicefull.json]]
-
-Because there was no gain, the Book of Mormon was not read or scored by either new encoder, as the
-rule said before training.[[ref:data/lab/two_voices/result_voice_encoder_full.json]]
-
-**What it means, and what it doesn't.** Teaching an encoder to ignore the voice did not help,
-small or full size: not on six writers, not on seven never seen, and not on the whole library. At
-full size, with pairs built around writers who wrote in both voices, the snapshots wander around
-the second encoder and end where they began. So there is still no tool, in this project or the
-first study, that can separate a person from the voice they write in. The first study's finding
-that the book sits nearest the revelations stands as found. It still cannot say whether that
-closeness belongs to a person, the one who produced the English of both, or to the voice the two
-share. So it favours neither reading of the book, and neither view of translation.
-
-It does not show that no method could work. This is one recipe: one backbone size, one way of
-marking the voice by counting old words, and one kind of training. A different marker of voice, or
-a model that learns the voice as a separate part rather than learning to drop it, might do better.
-What it does show is that more of this training, on the right pairs, is not the missing piece.
+**What it means, and what it doesn't.** Training an encoder to ignore the voice did not separate person from voice, small or full size, on known writers or on the whole library. So the first study's finding stands as found: the Book of Mormon sits nearest Joseph Smith's revelations. But it still can't say whether that closeness belongs to a person or to the voice the two share, so it favours neither reading of the book and neither view of translation. This is one recipe, one model size and one way of marking the voice. It doesn't show that no method could work, only that more of this training is not the missing piece.
 
 ### The 131 correspondences (BOM-112)
 
@@ -3260,178 +2793,3 @@ a *loose* translation (or items archaeology has not found, or native equivalents
 or an *1820s composition*, and this test cannot separate those two. Every code here is simulated AI
 judging (checked by a second model, not a person), disputed items like judges and churches remain
 open to argument, and only two proposed American settings were tested.
-
-### More text: older books and period newspapers (BOM-80, BOM-82, BOM-83, BOM-85)
-
-**The question.** The first study searched one library: about 204,000 books and pamphlets printed
-from 1780 to 1830. A fair objection, from both sides, is that the library stopped too soon at
-both ends of the shelf. A source could be older than 1780. Or it could be in a newspaper, which the
-study left out. So I ran the study's searches again, with the same models and the same rules, over
-the library plus two kinds of text it never searched.
-
-**What was added.** Two things, both already held.
-
-- **Older books, 1473 to 1779.** The Text Creation Partnership's hand-typed texts: Early English
-  Books Online (to 1700), Eighteenth Century Collections Online and Evans (American printing to
-  1800). They were already cleaned, dated and indexed for the study, and its searches left them
-  out only by date. That is 57,370 more texts: 4,917 from 1700 to 1779 and 52,453 before 1700.
-  [[ref:data/lab/moretext/rare.json]]
-- **Newspapers, 1800 to 1830.** Chronicling America, 158,960 pages. I applied the study's own OCR
-  rule (44,233 pages too garbled to search were set aside, as in the study) and its duplicate
-  rule (94 pages). Newspapers reprint each other constantly, so a passage that matches an earlier
-  passage on another page was flagged as a reprint and only the earliest kept: 1,176,526 of
-  4,479,535 passages. 114,174 pages and 420 million words remain.
-  [[ref:data/lab/moretext/news_summary.json]]
-
-The rules for what would count as a change were written down before any search ran: for each
-search, what changes the list, and what changes the answer.
-
-**What each reading expects.** If the book was written in the 1820s, more text could turn up a
-closer source than the study found: an older book a writer owned, or a newspaper story he read.
-If it is an ancient record translated, tightly or loosely, no source in English print is expected;
-older books should look closer only where they share the Bible's language, which both readings
-expect the book to share. Neither reading predicts that more text, by itself, changes much.
-
-**The reproduction and the checks.** With nothing added, every search gave back the study's
-numbers exactly: the same 2,044 volumes passing on rare phrases, the same 622 sources standing out
-on meaning, the same top 20, and 200 authors' distances in the author sweep to within 0.0000009.
-[[ref:data/lab/moretext/rare.json]] [[ref:data/lab/moretext/paraphrase.json]]
-[[ref:data/lab/moretext/sweep.json]] No newspaper page quotes the Book of Mormon (no page is
-marked by the study's sealing check), so the newspapers' known answer was planted: ten seeded
-pages, each with the whole of *The Late War* added. All ten passed the rare-phrase rule (p 0.0045
-to 0.0060), as *The Late War* does in the study. [[ref:data/lab/moretext/rare.json]] On meaning,
-old Bibles of 1683 and 1539 head the list of Bibles, as the 1820s Bibles do in the study.
-[[ref:data/lab/moretext/paraphrase.json]]
-
-**The results, search by search.** One row per search. "Study" is the 1780-1830 library;
-"with added text" is the library plus both additions.
-
-| Search | Study | With added text | What changed |
-| --- | --- | --- | --- |
-| Copied wording | 30 books share passages; the longest is 46 words; 0.16% of the text | 9 more books share passages, all printed before 1700; the longest is 36 words; 0.06% more of the text | nothing: all 9 are stock religious phrasing, shorter than the study's longest |
-| Rare shared phrases | *Napoleon* and *The Late War* pass (p 0.0003 and 0.0006); the top 20 are short pieces sharing one to four phrases | both still pass (p 0.0026 and 0.0041); 16 of the top 20 are added texts, mostly ballads and broadsides; 7 added books pass with 12 or more shared phrases | the list changes; the card's answer bar is met (see below) |
-| Meaning (paraphrase) | Josephus takes 14 of the top 20; 622 sources stand out; *Napoleon* stands out | a 1609 Bible ranks first; 8 added books in the top 20; Josephus 10; 697 stand out; *Napoleon* no longer stands out | the list changes; the card's answer bar is met twice (see below) |
-| Story order | longest shared run among the top 20: 9 events (p 0.24) | two Bibles (1609 and 1540) follow the book's order for 19 and 10 events (p 0.001); both runs are the Isaiah chapters the book quotes | the card's answer bar is met, by the Bible (see below) |
-| Author sweep | no author close enough to be a lead | still none; 17 of the nearest 20 are older authors; the nearest is far outside the lead line | the list changes; the answer does not |
-| Dating models | error on held-out 1780-1830 books: 13.0 years (word model), 24.4 (grammar model) | error on 1,240 newspaper pages they never saw: 7.4 and 17.1 years | a check of the models, not a new date for the book |
-
-[[ref:data/lab/moretext/copied.json]] [[ref:data/lab/moretext/rare.json]]
-[[ref:data/lab/moretext/paraphrase.json]] [[ref:data/lab/moretext/story.json]]
-[[ref:data/lab/moretext/sweep.json]] [[ref:data/lab/moretext/dating.json]]
-
-**Rare phrases: why the list fills with old ballads.** The rare-phrase score is shared phrases per
-10,000 words, so a short text that shares one phrase scores high. The study's top 20 was already
-short pieces sharing a phrase or two. The added text brings tens of thousands more short pieces,
-and they take over the top: *A Comfortable new ballad of a dreame of a sinner* (1625, 2 phrases),
-a 1681 broadside on Parliament (1 phrase), *An excellent ballad, intituled, The constancy of
-Susanna* (1650, 2 phrases). The newspapers add one page to the combined top 20 (*The Telescope*,
-1814, 4 phrases) and five to the newspapers-only list, each sharing one to eight phrases.
-[[ref:data/lab/moretext/rare.json]] Both readings expect short pieces with a phrase or two in
-common to rise in a bigger pile. This says nothing about a source.
-
-The card's harder bar is an added text that passes with at least 12 shared phrases, as many as
-*Napoleon*. Seven older books do, with 12 to 50 shared phrases each:
-
-| Added book | Year | Shared rare phrases | p |
-| --- | --- | --- | --- |
-| *The wonderful, and most deplorable history of the latter times of the Jews* (Josippon) | 1671 | 14 | 0.0080 |
-| Calvin, *Commentaries upon the prophet Daniel* | 1570 | 12 | 0.0083 |
-| *An exposition of the Book of the Prophet Isaiah* | 1654 | 50 | 0.0085 |
-| *Fiue and twentie lectures, vpon the last sermon and conference of our* Lord | 1619 | 16 | 0.0086 |
-| Thucydides, *The history of the war* (Nicolls's translation) | 1550 | 34 | 0.0093 |
-| *The Psalmes of Dauid truly opened and explaned by paraphrasis* | 1581 | 13 | 0.0097 |
-| *The auncient historie, of the destruction of Troy* | 1597 | 24 | 0.0098 |
-
-[[ref:data/lab/moretext/rare.json]] Three more, from 1700 to 1728 (*A plain account of certain Christian experiences*, 1700; the *Psalterium Americanum*, 1718;
-*The wisdom of God in the redemption of fallen man*, 1728), pass on the 1700s-only list.
-These are long books on prophets, Psalms, Jewish history and ancient war: the book's own subjects.
-Two AI models read these phrases (see "The readings" below): none was called a link
-specific to the two texts by both.
-
-A second effect matters more. Counting older books makes some of the study's rare phrases common.
-*Napoleon* shared 12 rare phrases in the study; with the older books counted, 6 of those turn up
-in more than five texts and stop being rare. *The Late War*'s best copy falls from 22 to 11. Both
-still pass, but on half the evidence. [[ref:data/lab/moretext/rare.json]] Half the phrases that
-tied these two Bible-style books to the Book of Mormon were older stock wording, not something only
-they shared.
-
-**Meaning: a Bible on top, and Napoleon's flip.** The study's meaning search leaves out Bibles, by
-a title rule ("holy bible", "new testament" and so on). The old spellings slip past it. The book
-that ranks first is *The holie Bible faithfully translated into English, out of the authentical
-Latin* (Douay, 1609); *The Byble in Englyshe* (1540) is 12th. So the "added source ranks first"
-bar is met by a Bible the filter missed, not by a new candidate. The other six added books in the
-top 20 are Edward Burrough's collected works (Quaker, 1672), Calvin's sermons on Deuteronomy (1583),
-Erasmus's paraphrase of the New Testament (1548), commentaries on Judges (1615) and Isaiah (1682), and Francis Howgill's *Dawnings of the gospel-day* (Quaker, 1676).
-[[ref:data/lab/moretext/paraphrase.json]] Three of the eight (the 1540 Bible, Calvin and Erasmus) don't
-beat their own comparison group, because their comparison group is other long religious books that
-score high too. Josephus falls from 14 of the top 20 to 10, the bar's edge.
-
-*The First Book of Napoleon* stood out in the study. With newspapers added it does not. Its own
-score barely moves (rank 4,766 to 4,764). What moves is its comparison group: the catalog labels
-it a periodical, so newspaper pages of its length join the 500 texts it is measured against.
-[[ref:data/lab/moretext/paraphrase.json]] That is a fact about the yardstick, not about
-*Napoleon*, but by the card it counts as a flip.
-
-**Story order: the Isaiah chapters.** The card asked for the study's story-order test on every
-added book in the meaning top 20. A model reduced each of the eight to a list of events, 3,205
-blocks of 2,000 words (simulated extraction by an AI model), and each list was lined up against
-the Book of Mormon's 1,421 events, with 1,000 shuffles to see whether the order matters.
-[[ref:data/lab/moretext/story.json]] The 1609 Douay Bible follows the book's order for 19 events
-in a row (p 0.001) and the 1540 Great Bible for 10 (p 0.001), more than the study's longest run of
-9. Both runs sit in the same place in the book: the chapters of 2 Nephi that quote Isaiah, from
-"ye have eaten up the vineyard" (Isaiah 3) to the king of Assyria's "by the strength of my hand"
-(Isaiah 10). A 1682 commentary on Isaiah lines up with the same chapters for 10 events (p 0.018).
-The other five books line up for 3 to 11 events, none in order (p 0.37 to 1). So the bar is met by
-a Bible matching the Bible chapters the book quotes, which every reading expects. The study's
-search couldn't see this because its Bible filter caught the 1820s Bibles; it is a fact about the
-filter, not a new source.
-
-**The author sweep.** 11,084 older authors had no profile in the study and were added, built by
-the study's rules. None is a lead: a lead must sit within 0.21 on common words and 0.09 on the
-style model. The nearest added author is the Josippon again, the Hebrew history of the Jews in
-its English translation, at 0.50 and 0.33. The study's nearest, John Wroe, was at 0.62 and 0.35.
-17 of the nearest 20 are now older authors, mostly 1500s and 1600s religious writers: Bullinger,
-George Fox and other Quakers, Eusebius, Calvin's translator Gilby, Münster. [[ref:data/lab/moretext/sweep.json]]
-They are closer than anyone in 1780-1830, and still about twice as far as the line for a lead.
-
-**The dating models on newspapers.** The models were not refitted, so the book's date can't move.
-What this checks is whether the models work on text they were never shown. On 1,240 sampled
-newspaper pages, 40 a year, the word model misses by 7.4 years on average (5.2 at the median),
-better than on held-out books; the grammar model misses by 17.1 and dates pages 16 years too
-early, as it does books. [[ref:data/lab/moretext/dating.json]]
-
-**The readings.** Every added text in a top 20, and every added book that passes with 12 or more
-phrases, had its matches read by two AI models with the study's question: does this pair share
-King James wording (BIBLICAL), period stock phrasing (COMMON), or something specific to the two
-texts (SPECIFIC)? Sonnet read first; Opus read every pair again without seeing the first answer.
-This is simulated judging by an AI model; a second model, not a person, stands in for a person's
-check. [[ref:data/lab/moretext/paraphrase.json]] [[ref:data/lab/moretext/rare.json]]
-
-| What was read | Pairs | First model (Sonnet): Biblical / common / specific | Second model (Opus): Biblical / common / specific | Agreement | Cohen's kappa | Specific in both |
-| --- | --- | --- | --- | --- | --- | --- |
-| Meaning: the 8 added top-20 books, 5 best pairs each | 40 | 31 / 9 / 0 | 34 / 6 / 0 | 92.5% | 0.76 | 0 |
-| Rare phrases: 33 older texts and 5 newspaper pages, up to 10 phrases each | 159 | 31 / 127 / 1 | 45 / 114 / 0 | 83.6% | 0.56 | 0 |
-
-The two models disagree mostly over where King James wording ends and stock religious phrasing
-begins. The one pair the first model called specific is a 1761 American chapbook, *The copy of a
-letter written by our Blessed Lord and Saviour*, where King Abgarus's letter to Jesus lists cures
-("casteth out Devils and unclean Spirits") as 3 Nephi 7 lists Nephi's ("did he cast out devils
-and unclean spirits"); the second model called it Bible wording. The ten books that pass with 12
-or more phrases (100 phrases read) got no specific call from either model.
-
-**What it means, and what it doesn't.** With 57,370 older texts and 114,174 newspaper pages added,
-no new source appears. Nothing copied is longer than the study's longest. Nothing passes the lead
-line in the author sweep. On rare phrases, meaning and story order, the list does change, and by the bars
-written in advance the answer does too, but each change has a plain cause: old Bibles the title
-filter missed (two of them following the Isaiah chapters the book quotes), short ballads that share one phrase, long books on the Bible's own subjects, and a
-comparison group that grew. The newspapers add almost nothing. What the older books do show is
-that the book's nearest neighbours in print are older than the study's window: a 1609 Bible,
-Josippon's history of the Jews, Calvin, Isaiah commentaries, Quaker writers. A reader who sees an
-ancient record in King James dress expects that. So does a reader who sees an 1820s writer steeped
-in old religious books. And the extra text halves the rare-phrase tie to *Napoleon* and *The Late
-War*, because much of what they share with the book was already common before 1780. This search
-covers what is in the library and the newspapers held. It can't speak to a book that isn't in
-them, and it uses the study's models without retraining them on the new text.
-
-**What could be tested further.** The Internet Archive holds about 185,000 more items from 1700 to
-1779, roughly as many as the study's whole 1780-1830 holding from that archive.
