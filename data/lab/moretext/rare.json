@@ -1483,5 +1483,445 @@
    }
   ],
   "passes": true
- }
+ },
+ "reading": {
+  "note": "simulated judging by an AI model (first sonnet, second opus, blind to the first); a model, not a person, did this reading",
+  "items": 159,
+  "first_labelled": 159,
+  "both_labelled": 159,
+  "first_counts": {
+   "COMMON": 127,
+   "BIBLICAL": 31,
+   "SPECIFIC": 1
+  },
+  "second_counts": {
+   "BIBLICAL": 45,
+   "COMMON": 114
+  },
+  "all": {
+   "n": 159,
+   "agreement": 0.8364779874213837,
+   "kappa": 0.5605867346938777
+  },
+  "card_subset": {
+   "n": 28,
+   "agreement": 0.8571428571428571,
+   "kappa": 0.6897506925207755
+  },
+  "confusion": {
+   "BIBLICAL|BIBLICAL": 25,
+   "BIBLICAL|COMMON": 6,
+   "COMMON|BIBLICAL": 19,
+   "COMMON|COMMON": 108,
+   "SPECIFIC|BIBLICAL": 1
+  },
+  "specific_both": [],
+  "by_source": {
+   "tcp:A03154": {
+    "read": 2,
+    "first": {
+     "COMMON": 2
+    },
+    "second": {
+     "BIBLICAL": 2
+    },
+    "specific_both": 0
+   },
+   "tcp:A29284": {
+    "read": 1,
+    "first": {
+     "BIBLICAL": 1
+    },
+    "second": {
+     "BIBLICAL": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:N03143": {
+    "read": 1,
+    "first": {
+     "COMMON": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:B04907": {
+    "read": 1,
+    "first": {
+     "BIBLICAL": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:A52884": {
+    "read": 2,
+    "first": {
+     "COMMON": 2
+    },
+    "second": {
+     "COMMON": 2
+    },
+    "specific_both": 0
+   },
+   "tcp:N29430": {
+    "read": 1,
+    "first": {
+     "COMMON": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:A78109": {
+    "read": 2,
+    "first": {
+     "COMMON": 2
+    },
+    "second": {
+     "COMMON": 2
+    },
+    "specific_both": 0
+   },
+   "tcp:A94628": {
+    "read": 1,
+    "first": {
+     "COMMON": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:A66316": {
+    "read": 1,
+    "first": {
+     "COMMON": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "chronicling_america:sn83021531/1814-02-19-ed1-seq3": {
+    "read": 4,
+    "first": {
+     "COMMON": 4
+    },
+    "second": {
+     "COMMON": 4
+    },
+    "specific_both": 0
+   },
+   "tcp:B06921": {
+    "read": 2,
+    "first": {
+     "COMMON": 2
+    },
+    "second": {
+     "BIBLICAL": 2
+    },
+    "specific_both": 0
+   },
+   "tcp:A66536": {
+    "read": 2,
+    "first": {
+     "BIBLICAL": 1,
+     "COMMON": 1
+    },
+    "second": {
+     "BIBLICAL": 1,
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:A13144": {
+    "read": 2,
+    "first": {
+     "COMMON": 2
+    },
+    "second": {
+     "COMMON": 2
+    },
+    "specific_both": 0
+   },
+   "tcp:A62532": {
+    "read": 1,
+    "first": {
+     "COMMON": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:B04397": {
+    "read": 1,
+    "first": {
+     "COMMON": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:B06785": {
+    "read": 1,
+    "first": {
+     "COMMON": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:A46295": {
+    "read": 10,
+    "first": {
+     "BIBLICAL": 1,
+     "COMMON": 9
+    },
+    "second": {
+     "COMMON": 9,
+     "BIBLICAL": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:A17641": {
+    "read": 10,
+    "first": {
+     "COMMON": 10
+    },
+    "second": {
+     "COMMON": 8,
+     "BIBLICAL": 2
+    },
+    "specific_both": 0
+   },
+   "tcp:A37290": {
+    "read": 10,
+    "first": {
+     "BIBLICAL": 1,
+     "COMMON": 9
+    },
+    "second": {
+     "BIBLICAL": 4,
+     "COMMON": 6
+    },
+    "specific_both": 0
+   },
+   "tcp:A11006": {
+    "read": 10,
+    "first": {
+     "COMMON": 8,
+     "BIBLICAL": 2
+    },
+    "second": {
+     "BIBLICAL": 3,
+     "COMMON": 7
+    },
+    "specific_both": 0
+   },
+   "tcp:A13758": {
+    "read": 10,
+    "first": {
+     "COMMON": 10
+    },
+    "second": {
+     "COMMON": 10
+    },
+    "specific_both": 0
+   },
+   "tcp:A10086": {
+    "read": 10,
+    "first": {
+     "COMMON": 9,
+     "BIBLICAL": 1
+    },
+    "second": {
+     "COMMON": 8,
+     "BIBLICAL": 2
+    },
+    "specific_both": 0
+   },
+   "tcp:A05236": {
+    "read": 10,
+    "first": {
+     "COMMON": 10
+    },
+    "second": {
+     "COMMON": 10
+    },
+    "specific_both": 0
+   },
+   "tcp:A49099": {
+    "read": 1,
+    "first": {
+     "COMMON": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:A84282": {
+    "read": 2,
+    "first": {
+     "COMMON": 2
+    },
+    "second": {
+     "COMMON": 2
+    },
+    "specific_both": 0
+   },
+   "tcp:A51692": {
+    "read": 1,
+    "first": {
+     "COMMON": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:A58255": {
+    "read": 1,
+    "first": {
+     "COMMON": 1
+    },
+    "second": {
+     "BIBLICAL": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:A35595": {
+    "read": 1,
+    "first": {
+     "BIBLICAL": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:N10323": {
+    "read": 4,
+    "first": {
+     "BIBLICAL": 4
+    },
+    "second": {
+     "BIBLICAL": 3,
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:N31113": {
+    "read": 2,
+    "first": {
+     "SPECIFIC": 1,
+     "BIBLICAL": 1
+    },
+    "second": {
+     "BIBLICAL": 2
+    },
+    "specific_both": 0
+   },
+   "tcp:K059163.000": {
+    "read": 7,
+    "first": {
+     "COMMON": 6,
+     "BIBLICAL": 1
+    },
+    "second": {
+     "COMMON": 6,
+     "BIBLICAL": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:A43227": {
+    "read": 10,
+    "first": {
+     "COMMON": 8,
+     "BIBLICAL": 2
+    },
+    "second": {
+     "COMMON": 7,
+     "BIBLICAL": 3
+    },
+    "specific_both": 0
+   },
+   "tcp:N01640": {
+    "read": 10,
+    "first": {
+     "COMMON": 4,
+     "BIBLICAL": 6
+    },
+    "second": {
+     "BIBLICAL": 7,
+     "COMMON": 3
+    },
+    "specific_both": 0
+   },
+   "tcp:N02519": {
+    "read": 10,
+    "first": {
+     "COMMON": 8,
+     "BIBLICAL": 2
+    },
+    "second": {
+     "COMMON": 8,
+     "BIBLICAL": 2
+    },
+    "specific_both": 0
+   },
+   "chronicling_america:sn84024513/1823-12-22-ed1-seq2": {
+    "read": 8,
+    "first": {
+     "COMMON": 4,
+     "BIBLICAL": 4
+    },
+    "second": {
+     "COMMON": 3,
+     "BIBLICAL": 5
+    },
+    "specific_both": 0
+   },
+   "chronicling_america:sn84023378/1800-02-19-ed1-seq4": {
+    "read": 1,
+    "first": {
+     "COMMON": 1
+    },
+    "second": {
+     "COMMON": 1
+    },
+    "specific_both": 0
+   },
+   "chronicling_america:sn83025442/1817-04-29-ed1-seq3": {
+    "read": 3,
+    "first": {
+     "COMMON": 3
+    },
+    "second": {
+     "COMMON": 3
+    },
+    "specific_both": 0
+   },
+   "chronicling_america:sn84024361/1829-12-16-ed1-seq1": {
+    "read": 3,
+    "first": {
+     "BIBLICAL": 2,
+     "COMMON": 1
+    },
+    "second": {
+     "BIBLICAL": 3
+    },
+    "specific_both": 0
+   }
+  }
+ },
+ "reading_changes_answer": false
 }

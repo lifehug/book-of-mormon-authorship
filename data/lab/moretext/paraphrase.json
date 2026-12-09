@@ -1689,5 +1689,121 @@
   ]
  },
  "changes_list": true,
- "changes_answer_by_rank": true
+ "changes_answer_by_rank": true,
+ "reading": {
+  "note": "simulated judging by an AI model (first sonnet, second opus, blind to the first); a model, not a person, did this reading",
+  "items": 40,
+  "first_labelled": 40,
+  "both_labelled": 40,
+  "first_counts": {
+   "BIBLICAL": 31,
+   "COMMON": 9
+  },
+  "second_counts": {
+   "BIBLICAL": 34,
+   "COMMON": 6
+  },
+  "all": {
+   "n": 40,
+   "agreement": 0.925,
+   "kappa": 0.7560975609756099
+  },
+  "card_subset": {
+   "n": 7,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "confusion": {
+   "BIBLICAL|BIBLICAL": 31,
+   "COMMON|BIBLICAL": 3,
+   "COMMON|COMMON": 6
+  },
+  "specific_both": [],
+  "by_source": {
+   "tcp:A11777": {
+    "read": 5,
+    "first": {
+     "BIBLICAL": 5
+    },
+    "second": {
+     "BIBLICAL": 5
+    },
+    "specific_both": 0
+   },
+   "tcp:A30510": {
+    "read": 5,
+    "first": {
+     "COMMON": 4,
+     "BIBLICAL": 1
+    },
+    "second": {
+     "COMMON": 2,
+     "BIBLICAL": 3
+    },
+    "specific_both": 0
+   },
+   "tcp:A17698": {
+    "read": 5,
+    "first": {
+     "BIBLICAL": 5
+    },
+    "second": {
+     "BIBLICAL": 5
+    },
+    "specific_both": 0
+   },
+   "tcp:A16036": {
+    "read": 5,
+    "first": {
+     "BIBLICAL": 5
+    },
+    "second": {
+     "BIBLICAL": 5
+    },
+    "specific_both": 0
+   },
+   "tcp:A10405": {
+    "read": 5,
+    "first": {
+     "BIBLICAL": 5
+    },
+    "second": {
+     "BIBLICAL": 5
+    },
+    "specific_both": 0
+   },
+   "tcp:A10933": {
+    "read": 5,
+    "first": {
+     "COMMON": 5
+    },
+    "second": {
+     "COMMON": 4,
+     "BIBLICAL": 1
+    },
+    "specific_both": 0
+   },
+   "tcp:A46816": {
+    "read": 5,
+    "first": {
+     "BIBLICAL": 5
+    },
+    "second": {
+     "BIBLICAL": 5
+    },
+    "specific_both": 0
+   },
+   "tcp:A44786": {
+    "read": 5,
+    "first": {
+     "BIBLICAL": 5
+    },
+    "second": {
+     "BIBLICAL": 5
+    },
+    "specific_both": 0
+   }
+  }
+ },
+ "changes_answer": true
 }

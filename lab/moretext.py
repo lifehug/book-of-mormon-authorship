@@ -1769,7 +1769,9 @@ def story(workers: int = 4, procs: int = 4) -> int:
         x = res[("bom", r["work_id"])]
         rows.append({"work_id": r["work_id"], "kind": r["kind"], "search_rank": r["rank"],
                      "events": x.get("events_b"), "matched": x.get("matched"),
-                     "score": x.get("score"), "order_p": x.get("order_p")})  # fmt: skip
+                     "score": x.get("score"), "order_p": x.get("order_p"),
+                     "bom_blocks": x.get("a_blocks"),
+                     "source_blocks": x.get("b_blocks")})  # fmt: skip
     changed = [x for x in rows if (x["matched"] or 0) > ss["study_longest_run"]
                and (x["order_p"] or 1) <= ss["max_p"]]  # fmt: skip
     doc = {**stamp(), "note": "events extracted by an AI model (simulated)",

@@ -1,0 +1,149 @@
+{
+ "config_sha256": "fe70785c15faecbe0a3170de67bfe288abc4dc52cc7b7bd529bb720a771d359e",
+ "config_path": "/Users/ea/Workspace/book-of-mormon-authorship/config/preregistered.yaml",
+ "registered": true,
+ "git_commit": "b7a26633a82b37efb4edb32852da501d7f5895c1",
+ "note": "events extracted by an AI model (simulated)",
+ "event_match": 0.6998229622840881,
+ "bom_events": 1421,
+ "sources": [
+  {
+   "work_id": "tcp:A11777",
+   "kind": "older",
+   "search_rank": 1,
+   "events": 4520,
+   "matched": 19,
+   "score": 16.5,
+   "order_p": 0.000999000999000999,
+   "bom_blocks": [
+    20,
+    21
+   ],
+   "source_blocks": [
+    392,
+    393
+   ]
+  },
+  {
+   "work_id": "tcp:A30510",
+   "kind": "older",
+   "search_rank": 3,
+   "events": 533,
+   "matched": 3,
+   "score": 3.0,
+   "order_p": 1.0,
+   "bom_blocks": [
+    39,
+    39
+   ],
+   "source_blocks": [
+    257,
+    257
+   ]
+  },
+  {
+   "work_id": "tcp:A17698",
+   "kind": "older",
+   "search_rank": 7,
+   "events": 781,
+   "matched": 7,
+   "score": 5.5,
+   "order_p": 1.0,
+   "bom_blocks": [
+    20,
+    21
+   ],
+   "source_blocks": [
+    365,
+    382
+   ]
+  },
+  {
+   "work_id": "tcp:A16036",
+   "kind": "older",
+   "search_rank": 9,
+   "events": 4107,
+   "matched": 7,
+   "score": 5.5,
+   "order_p": 1.0,
+   "bom_blocks": [
+    56,
+    57
+   ],
+   "source_blocks": [
+    293,
+    294
+   ]
+  },
+  {
+   "work_id": "tcp:A10405",
+   "kind": "older",
+   "search_rank": 12,
+   "events": 4266,
+   "matched": 10,
+   "score": 8.0,
+   "order_p": 0.000999000999000999,
+   "bom_blocks": [
+    20,
+    21
+   ],
+   "source_blocks": [
+    228,
+    228
+   ]
+  },
+  {
+   "work_id": "tcp:A10933",
+   "kind": "older",
+   "search_rank": 15,
+   "events": 1611,
+   "matched": 11,
+   "score": 5.0,
+   "order_p": 0.36563436563436563,
+   "bom_blocks": [
+    36,
+    38
+   ],
+   "source_blocks": [
+    55,
+    57
+   ]
+  },
+  {
+   "work_id": "tcp:A46816",
+   "kind": "older",
+   "search_rank": 19,
+   "events": 229,
+   "matched": 10,
+   "score": 6.0,
+   "order_p": 0.017982017982017984,
+   "bom_blocks": [
+    20,
+    20
+   ],
+   "source_blocks": [
+    14,
+    22
+   ]
+  },
+  {
+   "work_id": "tcp:A44786",
+   "kind": "older",
+   "search_rank": 20,
+   "events": 594,
+   "matched": 4,
+   "score": 3.0,
+   "order_p": 1.0,
+   "bom_blocks": [
+    38,
+    38
+   ],
+   "source_blocks": [
+    136,
+    136
+   ]
+  }
+ ],
+ "max_order_p": 0.01,
+ "changes_answer": true
+}
