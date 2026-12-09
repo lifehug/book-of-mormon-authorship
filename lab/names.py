@@ -1445,7 +1445,7 @@ def sounds(cfg: dict) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("cmd", choices=["lists", "check", "run", "sounds", "render", "late"])
+    ap.add_argument("cmd", choices=["lists", "check", "run", "sounds", "render", "late", "dates"])
     ap.add_argument("--max-id", type=int, help="late: only Trismegistos ids up to this")
     a = ap.parse_args(argv)
     cfg = config.load()
@@ -1508,6 +1508,18 @@ def main(argv: list[str] | None = None) -> int:
                 for x in ("book_separates_in_sounds", "book_separates_in_letters")
             }
         print(json.dumps(brief, indent=1))
+        return 0
+    if a.cmd == "dates":
+        from lab import names_dates
+
+        res = names_dates.run(cfg)
+        res["config_sha256"] = config.sha256_of_config()
+        res["commit"] = subprocess.run(
+            ["git", "rev-parse", "HEAD"], capture_output=True, text=True
+        ).stdout.strip()
+        out(OUT / "dates.json").write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
+        print(json.dumps({k: res[k] for k in ("hebrew_inscriptions", "herihor")}, indent=1))
+        print(json.dumps({k: v for k, v in res["late_period"].items() if k != "rule"}))
         return 0
     if a.cmd == "render":
         from lab import names_render

@@ -389,6 +389,10 @@ One side note from Welch's page 42: Robert Smith's pairing of the Nephite leah w
 
 A name is a small, hard-to-fake piece of a language. Invented names should carry their inventor's habits; ancient names should carry their language's. The difficulty is that both readings predict the same first result. Latter-day Saints read the names as ancient names brought into English, and a Hebrew name brought into English in the 1820s would naturally be spelled the King James way. Readers who date the book to the 1820s expect invented names, and a man steeped in the King James Bible would invent names that look like its names. So the test has to go further than "they look biblical".
 
+The comparison lists are chosen by date. By the book's own count, Lehi's family leaves Jerusalem 600 years before Christ. The Hebrew names found in inscriptions date mostly from the 8th to the 6th century BC, right around that. The Egyptian names Nibley pointed to come from the same few centuries. An older Egyptian list, from the Middle Kingdom, is a thousand years too early, so the Egyptian test uses names from the 11th to the 4th century BC.[[ref:data/lab/names/dates.json]]
+
+<!-- fig:bom108_timeline -->
+
 **1. What the names look like.** Every name was compared with lists of real and invented names: 4,673 King James names, Hebrew inscription names, Egyptian, Maya, Aztec, Native American and classical names, the 1790 census, and the names invented by Spalding, Swift, Spenser and *Ossian*. The fairest invented comparison is *The Chronicles of Eri* (1822), the one Bible-style book of the period that, like the Book of Mormon, presents itself as an ancient record and coins its own names (265 of them, such as Ardfear and Cathluan). Before scoring, the method had to sort names held out of each list back to their own list, and it did, 68% of the time.[[ref:data/lab/names/result.json]][[ref:data/lab/names/sounds.json]]
 
 <!-- fig:bom108_closest -->
@@ -417,34 +421,17 @@ That makes possible the comparison that separates the readings: Hebrew names tha
 
 <!-- fig:bom108_kjvdress -->
 
-| Names | Share going to non-biblical Hebrew (of Hebrew plus King James) | Within one letter or splice of a non-biblical Hebrew name |
-| --- | --- | --- |
-| Real King James names | 50% (39 to 59) | 27% (23 to 33) |
-| Book of Mormon, non-biblical | 36% (21 to 52) | 10.4% (6.1 to 14.7) |
-| Recombined King James names | 29% (25 to 34) | 5.8% (4.3 to 7.2) |
-| *The Chronicles of Eri* (1822) | 37% (19 to 54) | 4.5% (2.3 to 7.5) |
-| Book of Mormon names, letters shuffled | 51% (36 to 66) | 3.1% (0.6 to 6.1) |
+The book sits between the two, and its range takes in both. One in ten of its names is within a letter or splice of a non-biblical Hebrew name, more than any invented list and almost twice the recombined names, though the ranges touch. Only one matches outright: Shim, the hill. Cuneiform names could not be done this way: the rules learned for them failed their own check.
 
-The book sits between recombined Bible names and real Hebrew names, and its range takes in both. One in ten of its names is a near match to a non-biblical Hebrew name, more than any invented list and almost twice the recombined names, though the ranges touch. Only one matches outright: Shim, the hill. Cuneiform names could not be done this way: the rules learned for them failed their own check.
+**4. Late Period Egyptian names.** Nibley paired Paanchi with Piankhy (Piye), a king of the 8th century BC, and Korihor with Herihor, of the 11th. Trismegistos, at Leuven, records the people named in documents from Egypt, with dates. Its fetch is not finished: from 363,000 of its roughly 500,000 records there are 2,156 names from the 11th to the 4th century BC, so these results are provisional. Held out of the list, those names went back to it 55% of the time among 12 lists, against 8% by chance, so the method can recognise them.[[ref:data/lab/names/late_period_provisional.json]]
 
-**4. Late Period Egyptian names.** Nibley's Egyptian pairs come from the centuries around Lehi (about 600 BC): Paanchi beside Piankhy (Piye), a king of the 8th century BC, and Korihor beside Herihor. So the fair list is Egyptian names from the 11th to the 4th century BC. Trismegistos, at Leuven, records the people named in documents from Egypt, with dates. From the 363,000 of its roughly 500,000 records fetched so far, there are 2,156 names from those centuries. Held out of the list, they went back to it 55% of the time among 12 lists, against 8% by chance, so the method can recognise them.[[ref:data/lab/names/late_period_provisional.json]]
+<!-- fig:bom108_lateperiod -->
 
-| Names | Closest to the Late Period list | Within one sound of a Late Period name |
-| --- | --- | --- |
-| Book of Mormon, non-biblical | 3.7% (0.6 to 6.9) | 6.3% (2.5 to 10.1) |
-| *The Chronicles of Eri* (1822) | 4.0% (0.8 to 7.6) | 6.9% (3.8 to 10.3) |
-| Spalding, Swift and *Ossian* | 1.8% (0.4 to 4.1) | 2.6% (0.7 to 4.8) |
-| Book of Mormon names, letters shuffled | 6.9% (1.9 to 12.0) | 3.8% (1.3 to 6.9) |
+The book's names reach the Egyptian list no more often than *Eri*'s or their own shuffled letters. The ten within one sound are all short names (Ani, Sam, Shez), which find a neighbour easily in a list of 2,000.[[ref:data/lab/names/late_period_provisional.json]]
 
-The book's names reach the Egyptian list no more often than *Eri*'s or their own shuffled letters. The ten within one sound are all short names (Ani, Sam, Shez), which find a neighbour easily in a list of 2,000. The names the claim points to, side by side:[[ref:data/lab/names/late_period_provisional.json]]
+<!-- fig:bom108_paanchi -->
 
-| Book of Mormon name | Nearest Late Period names | Letters apart | Sounds apart |
-| --- | --- | --- | --- |
-| Paanchi | Pai-anch (Piye's name), 8th–7th century BC | 2 | 3 |
-| Pahoran | Pa-has; Pa-heres | 3 | 3 |
-| Korihor | Padihor | 3 | 3 |
-
-Piye is there, two letters from Paanchi. But read by an English reader of the 1820s, Paanchi's *ch* is the *ch* of "church", and the Egyptian one is the *ch* of "loch". Herihor is not in the records fetched so far. When the rest of the records are in, the same code runs again on the full list.
+Piye is there, two letters from Paanchi. But read by an English reader of the 1820s, Paanchi's *ch* is the *ch* of "church", and the Egyptian one is the *ch* of "loch". Herihor is not in the records fetched so far. When the rest are in, the same code runs again on the full list.
 
 **What it means, and what it doesn't.** The names have one clear habit: they look like King James names, far more than any inventor's names do, including the one Bible-style book of the 1820s that coined its own. They are not random, and they are not like Spalding's. That cuts against the claim that they are the kind of names a fiction writer produces. But the habit fits both readings: an inventor steeped in the King James Bible and a translator following its spelling would both produce it.
 

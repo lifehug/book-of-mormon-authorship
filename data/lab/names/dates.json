@@ -1,0 +1,92 @@
+{
+ "hebrew_inscriptions": {
+  "names": 874,
+  "names_dated": 852,
+  "names_per_century_bc": {
+   "1": 1,
+   "2": 1,
+   "4": 100,
+   "5": 2,
+   "6": 339,
+   "7": 547,
+   "8": 545,
+   "9": 22,
+   "10": 7,
+   "11": 3
+  },
+  "rule": "a name counts once in each century BC in which DAHPN dates one of its attestations ('8. Jh.', 'Ende 7. Jh.', 'ca. 600 v. Chr.'); undated ones are left out"
+ },
+ "late_period": {
+  "window_bc_centuries": [
+   4,
+   11
+  ],
+  "ids_covered": 363000,
+  "persons": 6445,
+  "persons_per_century_bc": {
+   "4": 1890,
+   "5": 1467,
+   "6": 3438,
+   "7": 2434,
+   "8": 657,
+   "9": 325,
+   "10": 277,
+   "11": 17
+  },
+  "piye": {
+   "tm_person_id": 87037,
+   "name": "Pai-anch (Piye)",
+   "tm_date": "BC08 BC07",
+   "centuries_bc": [
+    7,
+    8
+   ]
+  },
+  "rule": "persons the late command keeps for its wide list (before classical names are dropped), each counted once in every century BC of its TM date"
+ },
+ "herihor": {
+  "tla_sentences": 1,
+  "date_not_before": -1076,
+  "date_not_after": -712,
+  "century_bc": 11,
+  "source": "Thesaurus Linguae Aegyptiae, Late Egyptian sentences (names/tla_late_egyptian.jsonl), the sentence naming Herihor; its earliest date"
+ },
+ "fixed": {
+  "middle_kingdom": {
+   "from_bc": 2055,
+   "to_bc": 1550,
+   "label": "Middle Kingdom and Second Intermediate Period (11th to 17th Dynasties)",
+   "source": "PNM's scope, its dating thesaurus entry 43823 '11th - 17th Dyn.'; years from I. Shaw (ed.), The Oxford History of Ancient Egypt (2000), chronology: Middle Kingdom 2055-1650 BC, Second Intermediate Period 1650-1550 BC"
+  },
+  "kjv": {
+   "year_ad": 1611,
+   "label": "King James Bible",
+   "source": "first printed 1611"
+  },
+  "eighteen_twenties": {
+   "from_ad": 1820,
+   "to_ad": 1830,
+   "label": "the 1820s; the Book of Mormon printed 1830",
+   "source": "title page of the 1830 edition (data/bom/1830)"
+  }
+ },
+ "story": [
+  {
+   "key": "lehi_leaves",
+   "year": 600,
+   "era": "BC",
+   "label": "Lehi leaves Jerusalem, 600 years before Christ",
+   "words": "six hundred years from the time that my father left Jerusalem"
+  },
+  {
+   "key": "record_sealed",
+   "year": 420,
+   "era": "AD",
+   "label": "Moroni seals the record, more than 420 years after Christ",
+   "words": "more than four hundred and twenty years has passed away, since the sign was given"
+  }
+ ],
+ "jaredites": "the book gives the Jaredites no date",
+ "config_sha256": "fe70785c15faecbe0a3170de67bfe288abc4dc52cc7b7bd529bb720a771d359e",
+ "commit": "e702214c50d1b781158ed3251ac868c411e73261"
+}
