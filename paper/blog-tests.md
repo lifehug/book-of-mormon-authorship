@@ -98,6 +98,7 @@ compares against.
 | BOM-131 | 2 Nephi 28 reads Luke 12 the way Henry and Clarke did | a reader of the first paper, 2026 | two commentaries | the 13 commentaries held with notes on Luke 12, against the book's 12 uses (simulated reading) | **Check failed: the commentaries mostly agree and the judge can't tell them apart; reported: 2 yes of 126, Henry 0 of 12, Clarke 0 of 12; at "few stripes" all ten readable notes read graded punishment, a sense the book doesn't use** |
 | BOM-135 | 2 Nephi 28 follows the order of argument of Chapin's 1809 farewell sermon: three reasons, then seven "improvements" | a reader on Reddit (r/mormon), 2026 | the two read side by side | ordered outlines (simulated reading), lined up in page order, against 60 sermons and debate pieces of 1780 to 1829 and *Scripture Inquiry* | **No: Chapin lines up with 1 of the chapter's 12 points, 41st of 61, the middle of the group; that removes this sermon as a link, and a chapter following no particular sermon fits both readings** |
 | BOM-103 | The book answers the religious debates of 1820s New York | Campbell 1831; Vogel 1993 | a list of twenty topics, read off the book | his twenty topics counted in print from the 1640s to the 1820s; three designs to date a text by its topics | **His list is no mark of the 1820s: print of the 1640s covers 13 of 20, as the 1820s do; only secret societies stand out (7.2 per 100,000 once read); dating by topics failed three checks, so neither reading gains** |
+| BOM-80, BOM-82, BOM-83, BOM-85 | A source the study missed sits in older books or period newspapers | this project | the 1780-1830 library (204,520 volumes) | plus 57,370 texts of 1473-1779 and 114,174 newspaper pages of 1800-1830, every search rerun with the study's models | **No new source: lists change (old Bibles the filter missed, short ballads, older religious books), no lead, nothing copied longer; rare-phrase ties to Napoleon and The Late War halve but still pass** |
 
 ### 3. How was it produced?
 
@@ -3260,3 +3261,177 @@ or an *1820s composition*, and this test cannot separate those two. Every code h
 judging (checked by a second model, not a person), disputed items like judges and churches remain
 open to argument, and only two proposed American settings were tested.
 
+### More text: older books and period newspapers (BOM-80, BOM-82, BOM-83, BOM-85)
+
+**The question.** The first study searched one library: about 204,000 books and pamphlets printed
+from 1780 to 1830. A fair objection, from both sides, is that the library stopped too soon at
+both ends of the shelf. A source could be older than 1780. Or it could be in a newspaper, which the
+study left out. So I ran the study's searches again, with the same models and the same rules, over
+the library plus two kinds of text it never searched.
+
+**What was added.** Two things, both already held.
+
+- **Older books, 1473 to 1779.** The Text Creation Partnership's hand-typed texts: Early English
+  Books Online (to 1700), Eighteenth Century Collections Online and Evans (American printing to
+  1800). They were already cleaned, dated and indexed for the study, and its searches left them
+  out only by date. That is 57,370 more texts: 4,917 from 1700 to 1779 and 52,453 before 1700.
+  [[ref:data/lab/moretext/rare.json]]
+- **Newspapers, 1800 to 1830.** Chronicling America, 158,960 pages. I applied the study's own OCR
+  rule (44,233 pages too garbled to search were set aside, as in the study) and its duplicate
+  rule (94 pages). Newspapers reprint each other constantly, so a passage that matches an earlier
+  passage on another page was flagged as a reprint and only the earliest kept: 1,176,526 of
+  4,479,535 passages. 114,174 pages and 420 million words remain.
+  [[ref:data/lab/moretext/news_summary.json]]
+
+The rules for what would count as a change were written down before any search ran: for each
+search, what changes the list, and what changes the answer.
+
+**What each reading expects.** If the book was written in the 1820s, more text could turn up a
+closer source than the study found: an older book a writer owned, or a newspaper story he read.
+If it is an ancient record translated, tightly or loosely, no source in English print is expected;
+older books should look closer only where they share the Bible's language, which both readings
+expect the book to share. Neither reading predicts that more text, by itself, changes much.
+
+**The reproduction and the checks.** With nothing added, every search gave back the study's
+numbers exactly: the same 2,044 volumes passing on rare phrases, the same 622 sources standing out
+on meaning, the same top 20, and 200 authors' distances in the author sweep to within 0.0000009.
+[[ref:data/lab/moretext/rare.json]] [[ref:data/lab/moretext/paraphrase.json]]
+[[ref:data/lab/moretext/sweep.json]] No newspaper page quotes the Book of Mormon (no page is
+marked by the study's sealing check), so the newspapers' known answer was planted: ten seeded
+pages, each with the whole of *The Late War* added. All ten passed the rare-phrase rule (p 0.0045
+to 0.0060), as *The Late War* does in the study. [[ref:data/lab/moretext/rare.json]] On meaning,
+old Bibles of 1683 and 1539 head the list of Bibles, as the 1820s Bibles do in the study.
+[[ref:data/lab/moretext/paraphrase.json]]
+
+**The results, search by search.** One row per search. "Study" is the 1780-1830 library;
+"with added text" is the library plus both additions.
+
+| Search | Study | With added text | What changed |
+| --- | --- | --- | --- |
+| Copied wording | 30 books share passages; the longest is 46 words; 0.16% of the text | 9 more books share passages, all printed before 1700; the longest is 36 words; 0.06% more of the text | nothing: all 9 are stock religious phrasing, shorter than the study's longest |
+| Rare shared phrases | *Napoleon* and *The Late War* pass (p 0.0003 and 0.0006); the top 20 are short pieces sharing one to four phrases | both still pass (p 0.0026 and 0.0041); 16 of the top 20 are added texts, mostly ballads and broadsides; 7 added books pass with 12 or more shared phrases | the list changes; the card's answer bar is met (see below) |
+| Meaning (paraphrase) | Josephus takes 14 of the top 20; 622 sources stand out; *Napoleon* stands out | a 1609 Bible ranks first; 8 added books in the top 20; Josephus 10; 697 stand out; *Napoleon* no longer stands out | the list changes; the card's answer bar is met twice (see below) |
+| Story order | longest shared run among the top 20: 9 events (p 0.24) | two Bibles (1609 and 1540) follow the book's order for 19 and 10 events (p 0.001); both runs are the Isaiah chapters the book quotes | the card's answer bar is met, by the Bible (see below) |
+| Author sweep | no author close enough to be a lead | still none; 17 of the nearest 20 are older authors; the nearest is far outside the lead line | the list changes; the answer does not |
+| Dating models | error on held-out 1780-1830 books: 13.0 years (word model), 24.4 (grammar model) | error on 1,240 newspaper pages they never saw: 7.4 and 17.1 years | a check of the models, not a new date for the book |
+
+[[ref:data/lab/moretext/copied.json]] [[ref:data/lab/moretext/rare.json]]
+[[ref:data/lab/moretext/paraphrase.json]] [[ref:data/lab/moretext/story.json]]
+[[ref:data/lab/moretext/sweep.json]] [[ref:data/lab/moretext/dating.json]]
+
+**Rare phrases: why the list fills with old ballads.** The rare-phrase score is shared phrases per
+10,000 words, so a short text that shares one phrase scores high. The study's top 20 was already
+short pieces sharing a phrase or two. The added text brings tens of thousands more short pieces,
+and they take over the top: *A Comfortable new ballad of a dreame of a sinner* (1625, 2 phrases),
+a 1681 broadside on Parliament (1 phrase), *An excellent ballad, intituled, The constancy of
+Susanna* (1650, 2 phrases). The newspapers add one page to the combined top 20 (*The Telescope*,
+1814, 4 phrases) and five to the newspapers-only list, each sharing one to eight phrases.
+[[ref:data/lab/moretext/rare.json]] Both readings expect short pieces with a phrase or two in
+common to rise in a bigger pile. This says nothing about a source.
+
+The card's harder bar is an added text that passes with at least 12 shared phrases, as many as
+*Napoleon*. Seven older books do, with 12 to 50 shared phrases each:
+
+| Added book | Year | Shared rare phrases | p |
+| --- | --- | --- | --- |
+| *The wonderful, and most deplorable history of the latter times of the Jews* (Josippon) | 1671 | 14 | 0.0080 |
+| Calvin, *Commentaries upon the prophet Daniel* | 1570 | 12 | 0.0083 |
+| *An exposition of the Book of the Prophet Isaiah* | 1654 | 50 | 0.0085 |
+| *Fiue and twentie lectures, vpon the last sermon and conference of our* Lord | 1619 | 16 | 0.0086 |
+| Thucydides, *The history of the war* (Nicolls's translation) | 1550 | 34 | 0.0093 |
+| *The Psalmes of Dauid truly opened and explaned by paraphrasis* | 1581 | 13 | 0.0097 |
+| *The auncient historie, of the destruction of Troy* | 1597 | 24 | 0.0098 |
+
+[[ref:data/lab/moretext/rare.json]] Three more, from 1700 to 1728 (*A plain account of certain Christian experiences*, 1700; the *Psalterium Americanum*, 1718;
+*The wisdom of God in the redemption of fallen man*, 1728), pass on the 1700s-only list.
+These are long books on prophets, Psalms, Jewish history and ancient war: the book's own subjects.
+Two AI models read these phrases (see "The readings" below): none was called a link
+specific to the two texts by both.
+
+A second effect matters more. Counting older books makes some of the study's rare phrases common.
+*Napoleon* shared 12 rare phrases in the study; with the older books counted, 6 of those turn up
+in more than five texts and stop being rare. *The Late War*'s best copy falls from 22 to 11. Both
+still pass, but on half the evidence. [[ref:data/lab/moretext/rare.json]] Half the phrases that
+tied these two Bible-style books to the Book of Mormon were older stock wording, not something only
+they shared.
+
+**Meaning: a Bible on top, and Napoleon's flip.** The study's meaning search leaves out Bibles, by
+a title rule ("holy bible", "new testament" and so on). The old spellings slip past it. The book
+that ranks first is *The holie Bible faithfully translated into English, out of the authentical
+Latin* (Douay, 1609); *The Byble in Englyshe* (1540) is 12th. So the "added source ranks first"
+bar is met by a Bible the filter missed, not by a new candidate. The other six added books in the
+top 20 are Edward Burrough's collected works (Quaker, 1672), Calvin's sermons on Deuteronomy (1583),
+Erasmus's paraphrase of the New Testament (1548), commentaries on Judges (1615) and Isaiah (1682), and Francis Howgill's *Dawnings of the gospel-day* (Quaker, 1676).
+[[ref:data/lab/moretext/paraphrase.json]] Three of the eight (the 1540 Bible, Calvin and Erasmus) don't
+beat their own comparison group, because their comparison group is other long religious books that
+score high too. Josephus falls from 14 of the top 20 to 10, the bar's edge.
+
+*The First Book of Napoleon* stood out in the study. With newspapers added it does not. Its own
+score barely moves (rank 4,766 to 4,764). What moves is its comparison group: the catalog labels
+it a periodical, so newspaper pages of its length join the 500 texts it is measured against.
+[[ref:data/lab/moretext/paraphrase.json]] That is a fact about the yardstick, not about
+*Napoleon*, but by the card it counts as a flip.
+
+**Story order: the Isaiah chapters.** The card asked for the study's story-order test on every
+added book in the meaning top 20. A model reduced each of the eight to a list of events, 3,205
+blocks of 2,000 words (simulated extraction by an AI model), and each list was lined up against
+the Book of Mormon's 1,421 events, with 1,000 shuffles to see whether the order matters.
+[[ref:data/lab/moretext/story.json]] The 1609 Douay Bible follows the book's order for 19 events
+in a row (p 0.001) and the 1540 Great Bible for 10 (p 0.001), more than the study's longest run of
+9. Both runs sit in the same place in the book: the chapters of 2 Nephi that quote Isaiah, from
+"ye have eaten up the vineyard" (Isaiah 3) to the king of Assyria's "by the strength of my hand"
+(Isaiah 10). A 1682 commentary on Isaiah lines up with the same chapters for 10 events (p 0.018).
+The other five books line up for 3 to 11 events, none in order (p 0.37 to 1). So the bar is met by
+a Bible matching the Bible chapters the book quotes, which every reading expects. The study's
+search couldn't see this because its Bible filter caught the 1820s Bibles; it is a fact about the
+filter, not a new source.
+
+**The author sweep.** 11,084 older authors had no profile in the study and were added, built by
+the study's rules. None is a lead: a lead must sit within 0.21 on common words and 0.09 on the
+style model. The nearest added author is the Josippon again, the Hebrew history of the Jews in
+its English translation, at 0.50 and 0.33. The study's nearest, John Wroe, was at 0.62 and 0.35.
+17 of the nearest 20 are now older authors, mostly 1500s and 1600s religious writers: Bullinger,
+George Fox and other Quakers, Eusebius, Calvin's translator Gilby, Münster. [[ref:data/lab/moretext/sweep.json]]
+They are closer than anyone in 1780-1830, and still about twice as far as the line for a lead.
+
+**The dating models on newspapers.** The models were not refitted, so the book's date can't move.
+What this checks is whether the models work on text they were never shown. On 1,240 sampled
+newspaper pages, 40 a year, the word model misses by 7.4 years on average (5.2 at the median),
+better than on held-out books; the grammar model misses by 17.1 and dates pages 16 years too
+early, as it does books. [[ref:data/lab/moretext/dating.json]]
+
+**The readings.** Every added text in a top 20, and every added book that passes with 12 or more
+phrases, had its matches read by two AI models with the study's question: does this pair share
+King James wording (BIBLICAL), period stock phrasing (COMMON), or something specific to the two
+texts (SPECIFIC)? Sonnet read first; Opus read every pair again without seeing the first answer.
+This is simulated judging by an AI model; a second model, not a person, stands in for a person's
+check. [[ref:data/lab/moretext/paraphrase.json]] [[ref:data/lab/moretext/rare.json]]
+
+| What was read | Pairs | First model (Sonnet): Biblical / common / specific | Second model (Opus): Biblical / common / specific | Agreement | Cohen's kappa | Specific in both |
+| --- | --- | --- | --- | --- | --- | --- |
+| Meaning: the 8 added top-20 books, 5 best pairs each | 40 | 31 / 9 / 0 | 34 / 6 / 0 | 92.5% | 0.76 | 0 |
+| Rare phrases: 33 older texts and 5 newspaper pages, up to 10 phrases each | 159 | 31 / 127 / 1 | 45 / 114 / 0 | 83.6% | 0.56 | 0 |
+
+The two models disagree mostly over where King James wording ends and stock religious phrasing
+begins. The one pair the first model called specific is a 1761 American chapbook, *The copy of a
+letter written by our Blessed Lord and Saviour*, where King Abgarus's letter to Jesus lists cures
+("casteth out Devils and unclean Spirits") as 3 Nephi 7 lists Nephi's ("did he cast out devils
+and unclean spirits"); the second model called it Bible wording. The ten books that pass with 12
+or more phrases (100 phrases read) got no specific call from either model.
+
+**What it means, and what it doesn't.** With 57,370 older texts and 114,174 newspaper pages added,
+no new source appears. Nothing copied is longer than the study's longest. Nothing passes the lead
+line in the author sweep. On rare phrases, meaning and story order, the list does change, and by the bars
+written in advance the answer does too, but each change has a plain cause: old Bibles the title
+filter missed (two of them following the Isaiah chapters the book quotes), short ballads that share one phrase, long books on the Bible's own subjects, and a
+comparison group that grew. The newspapers add almost nothing. What the older books do show is
+that the book's nearest neighbours in print are older than the study's window: a 1609 Bible,
+Josippon's history of the Jews, Calvin, Isaiah commentaries, Quaker writers. A reader who sees an
+ancient record in King James dress expects that. So does a reader who sees an 1820s writer steeped
+in old religious books. And the extra text halves the rare-phrase tie to *Napoleon* and *The Late
+War*, because much of what they share with the book was already common before 1780. This search
+covers what is in the library and the newspapers held. It can't speak to a book that isn't in
+them, and it uses the study's models without retraining them on the new text.
+
+**What could be tested further.** The Internet Archive holds about 185,000 more items from 1700 to
+1779, roughly as many as the study's whole 1780-1830 holding from that archive.
