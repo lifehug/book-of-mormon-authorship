@@ -22,8 +22,9 @@ issue's latest comment gives its state and the next action:
   #93, BOM-83 #94, BOM-85 #96; no new source, new section spliced). Page PR lifehug/lifehug.com#6
   is waiting for the owner to merge.
 - **BOM-108 (#119), the names.** Waits on the Trismegistos people fetch (tmux `tm_people`, log
-  `logs/lab/sources_tm.log`; id 346,000 of 500,000 at 15:00, about 900 an hour, so about
-  2026-12-14). A provisional run on ids 1-363,000 is done (2,156 Late Period names; the book does not
+  `logs/lab/sources_tm.log`). It died silently 2026-12-13 17:39 at id 476,427 (tmux gone; machine
+  rebooted 2026-12-14); restarted 2026-12-15 16:55, resuming from disk, about 850 ids an hour, so done
+  about 2026-12-16 14:00. A provisional run on ids 1-363,000 is done (2,156 Late Period names; the book does not
   separate from invented names; `data/lab/names/late_period_provisional.json`); the row shows
   Running. Next: when the fetch ends, `uv run python -m lab.names late`, then update the section,
   remove BOM-108 from `RUNNING` in build.py, page PR, and close.
