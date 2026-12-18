@@ -22,8 +22,8 @@ issue's latest comment gives its state and the next action:
   #93, BOM-83 #94, BOM-85 #96; no new source, new section spliced). Page PR lifehug/lifehug.com#6
   is waiting for the owner to merge.
 - **BOM-108 (#119), the names: closed 2026-12-17.** Final run on all 500,000 Trismegistos records
-  (`data/lab/names/late_period.json`); verdict unchanged; section updated; page PR
-  lifehug/lifehug.com#7 waits for the owner to merge. No issue is running now.
+  (`data/lab/names/late_period.json`); verdict unchanged; section updated; live on
+  lifehug.com (PR #7, merged at the owner's word 2026-12-17). No issue is running now.
 - **Later phase:** none. Part 2's bigger-model stages (BOM-78, 79, 81, 84) and BOM-100's larger
   model were closed: bigger models did not do better. *An Ancient American Setting* is recorded
   only as "What could be tested further" in BOM-116.
