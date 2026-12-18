@@ -84,7 +84,8 @@ def figure() -> str:
         '<figure class="fig"><h4>Nibley\'s Egyptian names, measured</h4>'
         '<p class="sub">How many letters or sounds must change to turn each name into its '
         "nearest Late Period Egyptian name.</p>" + legend + "".join(out) + "<figcaption>"
-        "One edit adds, drops or changes one letter (or sound). Herihor is not in the records "
-        f"fetched so far. Piye's dates are his Trismegistos record's. From {path.as_posix()} "
+        "One edit adds, drops or changes one letter (or sound). Herihor is not among "
+        "Trismegistos's 500,000 people. Piye's dates are his Trismegistos record's. "
+        f"From {path.as_posix()} "
         "and data/lab/names/dates.json.</figcaption></figure>"
     )

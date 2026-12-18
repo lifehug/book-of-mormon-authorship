@@ -21,17 +21,17 @@
    4,
    11
   ],
-  "ids_covered": 363000,
-  "persons": 6445,
+  "ids_covered": 500000,
+  "persons": 8427,
   "persons_per_century_bc": {
-   "4": 1890,
-   "5": 1467,
-   "6": 3438,
-   "7": 2434,
-   "8": 657,
-   "9": 325,
-   "10": 277,
-   "11": 17
+   "4": 2904,
+   "5": 2350,
+   "6": 4105,
+   "7": 3060,
+   "8": 799,
+   "9": 354,
+   "10": 301,
+   "11": 27
   },
   "piye": {
    "tm_person_id": 87037,
@@ -88,5 +88,5 @@
  ],
  "jaredites": "the book gives the Jaredites no date",
  "config_sha256": "fe70785c15faecbe0a3170de67bfe288abc4dc52cc7b7bd529bb720a771d359e",
- "commit": "e702214c50d1b781158ed3251ac868c411e73261"
+ "commit": "3931cfc3904ca2c130912e4dd9af9762401a1a31"
 }

@@ -57,7 +57,7 @@ def figure() -> str:
         (0.15, 0.15),
         ((0, 0.05, 0.1, 0.15), (0, 0.05, 0.1, 0.15)),
         aria="Two panels. The Book of Mormon's names reach the Late Period Egyptian list about as "
-        "often as Eri's invented names and the shuffled letters do, on both measures.",
+        "often as Eri's invented names do, on both measures.",
     )
     cov = res["coverage"]
     status = (
@@ -68,7 +68,8 @@ def figure() -> str:
     )
     lo, hi = res["lists"]["wide"]["window_bc_centuries"]
     return (
-        '<figure class="fig"><h4>Late Period Egyptian names: no closer than invented ones</h4>'
+        '<figure class="fig"><h4>Late Period Egyptian names: '
+        "no closer than Eri's invented ones</h4>"
         f'<p class="sub">{status}{res["lists"]["wide"]["name_forms"]:,} names of people '
         f"recorded in Egypt and Nubia, {hi}th to {lo}th century BC.</p>" + svg + "<figcaption>"
         "Dots are the middle values, lines 95% ranges. Every list is written in the same 26 "
