@@ -21,13 +21,9 @@ issue's latest comment gives its state and the next action:
 - **Closed 2026-12-08:** BOM-101 (#112; no gain, spliced) and more text (BOM-80 #91, BOM-82
   #93, BOM-83 #94, BOM-85 #96; no new source, new section spliced). Page PR lifehug/lifehug.com#6
   is waiting for the owner to merge.
-- **BOM-108 (#119), the names.** Waits on the Trismegistos people fetch (tmux `tm_people`, log
-  `logs/lab/sources_tm.log`). It died silently 2026-12-13 17:39 at id 476,427 (tmux gone; machine
-  rebooted 2026-12-14); restarted 2026-12-15 16:55, resuming from disk, about 850 ids an hour, so done
-  about 2026-12-16 14:00. A provisional run on ids 1-363,000 is done (2,156 Late Period names; the book does not
-  separate from invented names; `data/lab/names/late_period_provisional.json`); the row shows
-  Running. Next: when the fetch ends, `uv run python -m lab.names late`, then update the section,
-  remove BOM-108 from `RUNNING` in build.py, page PR, and close.
+- **BOM-108 (#119), the names: closed 2026-12-17.** Final run on all 500,000 Trismegistos records
+  (`data/lab/names/late_period.json`); verdict unchanged; section updated; page PR
+  lifehug/lifehug.com#7 waits for the owner to merge. No issue is running now.
 - **Later phase:** none. Part 2's bigger-model stages (BOM-78, 79, 81, 84) and BOM-100's larger
   model were closed: bigger models did not do better. *An Ancient American Setting* is recorded
   only as "What could be tested further" in BOM-116.
